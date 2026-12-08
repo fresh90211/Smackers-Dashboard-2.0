@@ -1,918 +1,3155 @@
 {
+ "allstar": [
+  [
+   "J. Gibbs",
+   "RB",
+   "DET",
+   19,
+   "vs TEN, Sun 1:00 PM",
+   32,
+   32.25,
+   null,
+   "🟢 GREEN — both modifiers (TEN rush #32, DET implied 32.25)"
+  ],
+  [
+   "C. McCaffrey",
+   "RB",
+   "SF",
+   16,
+   "vs LA, Sun 4:25 PM",
+   1,
+   26.0,
+   null,
+   "🟢 GREEN — Modifier B (SF implied 26.00, exactly at the line; LA rush #1)"
+  ],
+  [
+   "J. Williams",
+   "RB",
+   "DAL",
+   15,
+   "BYE — no Week 14 game",
+   null,
+   null,
+   null,
+   "No game — bye week"
+  ],
+  [
+   "C. Hubbard",
+   "RB",
+   "CAR",
+   14,
+   "vs NO, Sun 1:00 PM",
+   14,
+   25.75,
+   null,
+   "⚪ Passes NEITHER (NO rush #14; CAR implied 25.75, misses by 0.25)"
+  ],
+  [
+   "D. Henry",
+   "RB",
+   "BAL",
+   12,
+   "vs TB, Sun 1:00 PM",
+   11,
+   22.5,
+   null,
+   "⚪ Passes NEITHER (TB rush #11; BAL implied 22.50)"
+  ],
+  [
+   "B. Irving",
+   "RB",
+   "TB",
+   12,
+   "@ BAL, Sun 1:00 PM",
+   27,
+   20.5,
+   null,
+   "🟢 GREEN — Modifier A (BAL rush #27; TB implied 20.50 as the dog)"
+  ],
+  [
+   "J. Cook",
+   "RB",
+   "BUF",
+   12,
+   "@ GB, Sun 8:20 PM (SNF)",
+   21,
+   26.0,
+   null,
+   "🟢 GREEN — Modifier B (BUF implied 26.00, exactly at the line; GB rush #21)"
+  ],
+  [
+   "D. Swift",
+   "RB",
+   "CHI",
+   12,
+   "@ MIA, Sun 1:00 PM",
+   18,
+   30.25,
+   null,
+   "🟢 GREEN — Modifier B (CHI implied 30.25; MIA rush #18)"
+  ],
+  [
+   "K. Walker",
+   "RB",
+   "KC",
+   12,
+   "@ CIN, Sun 1:00 PM",
+   12,
+   25.0,
+   null,
+   "⚪ Passes NEITHER (CIN rush #12; KC implied 25.00)"
+  ],
+  [
+   "J. Smith-Njigba",
+   "WR",
+   "SEA",
+   11,
+   "vs NYG, Sun 4:25 PM",
+   29,
+   23.75,
+   null,
+   "🟢 GREEN — Modifier A (NYG pass #29; SEA implied 23.75)"
+  ]
+ ],
+ "flags": [
+  "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
+  "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
+  "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
+  "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
+  "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
+  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
+  "MIN QB pass props SUPPRESSED — pipeline C. Wentz ≠ verified starter Kirk Cousins.",
+  "⚠️ K. Gainwell (TB RB) ON IR (shoulder) — his receptions o4.5 row (fair_p 0.781) is DEAD. B. Tuten / P. Washington / B. Strange (JAX) OUT Week 13, Week 14 status unverified.",
+  "Game lines withheld: the game model (engine/games.py) is broken — no model spread/total/margin anywhere. Props come from the player engine only.",
+  "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
+  "⚠️ Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE — the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+ ],
+ "gates": [
+  [
+   "MIN @ NE",
+   "MIN",
+   -4.5,
+   39.5,
+   22.0,
+   "NE #20",
+   "NE #22",
+   "No — Step 2 fail"
+  ],
+  [
+   "TB @ BAL",
+   "BAL",
+   -2.0,
+   43.0,
+   22.5,
+   "TB #11",
+   "TB #11",
+   "No — Gate-1 fail"
+  ],
+  [
+   "NO @ CAR",
+   "CAR",
+   -6.0,
+   45.5,
+   25.75,
+   "NO #14",
+   "NO #16",
+   "No — Step 2 fail"
+  ],
+  [
+   "ATL @ CLE",
+   "CLE",
+   -4.0,
+   36.5,
+   20.25,
+   "ATL #24 🎯",
+   "ATL #23 🎯",
+   "YES — all sections"
+  ],
+  [
+   "TEN @ DET",
+   "DET",
+   -10.0,
+   54.5,
+   32.25,
+   "TEN #32 🎯",
+   "TEN #20",
+   "YES — all sections"
+  ],
+  [
+   "CHI @ MIA",
+   "CHI",
+   -17.5,
+   43.0,
+   30.25,
+   "MIA #18",
+   "MIA #24 🎯",
+   "YES — all sections"
+  ],
+  [
+   "DEN @ NYJ",
+   "DEN",
+   -3.0,
+   41.5,
+   22.25,
+   "NYJ #25 🎯",
+   "NYJ #27 🎯",
+   "No — Gate-1 fail"
+  ],
+  [
+   "IND @ PHI",
+   "PHI",
+   -3.5,
+   43.5,
+   23.5,
+   "IND #16",
+   "IND #26 🎯",
+   "No — Gate-1 fail"
+  ],
+  [
+   "HOU @ WAS",
+   "HOU",
+   -3.5,
+   44.0,
+   23.75,
+   "WAS #15",
+   "WAS #17",
+   "No — Gate-1 fail"
+  ],
+  [
+   "KC @ CIN",
+   "KC",
+   -2.0,
+   48.0,
+   25.0,
+   "CIN #12",
+   "CIN #9 🛡️",
+   "No — Gate-1 fail"
+  ],
+  [
+   "LAC @ LV",
+   "LV",
+   -3.5,
+   44.5,
+   24.0,
+   "LAC #29 🎯",
+   "LAC #19",
+   "No — Gate-1 fail"
+  ],
+  [
+   "NYG @ SEA",
+   "SEA",
+   -7.0,
+   40.5,
+   23.75,
+   "NYG #13",
+   "NYG #29 🎯",
+   "YES — QB/Receiver only"
+  ],
+  [
+   "LA @ SF",
+   "SF",
+   -5.0,
+   47.0,
+   26.0,
+   "LA #1 🛡️",
+   "LA #2 🛡️",
+   "YES — all sections"
+  ],
+  [
+   "BUF @ GB",
+   "BUF",
+   -2.5,
+   49.5,
+   26.0,
+   "GB #21",
+   "GB #13",
+   "No — Gate-1 fail"
+  ],
+  [
+   "PIT @ JAX",
+   "JAX",
+   -6.5,
+   40.5,
+   23.5,
+   "PIT #3 🛡️",
+   "PIT #5 🛡️",
+   "No — Step 2 fail"
+  ]
+ ],
+ "header": {
+  "keyNotes": [
+   "Penix OUT Week 14 — Andy Dalton starting for ATL",
+   "K. Gainwell (TB) on IR — his receptions row is dead",
+   "MIN QB pass props suppressed — verified starter Kirk Cousins, not the pipeline QB"
+  ],
+  "weather": [
+   "KC @ CIN — rain likely 78% · run-lean shift, catch-rate dip",
+   "CHI @ MIA — wind 17 mph",
+   "ATL @ CLE — wind 13 mph",
+   "Indoor: TEN @ DET, LAC @ LV",
+   "All other games: wind 3–12 mph, neutral"
+  ]
+ },
+ "ice": {
   "allstar": [
-    [
-      "J. Gibbs",
-      "RB",
-      "DET",
-      19,
-      "vs TEN, Sun 1:00 PM",
-      32,
-      32.25,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 both modifiers (TEN rush #32, DET implied 32.25)"
-    ],
-    [
-      "C. McCaffrey",
-      "RB",
-      "SF",
-      16,
-      "vs LA, Sun 4:25 PM",
-      1,
-      26.0,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 Modifier B (SF implied 26.00, exactly at the line; LA rush #1)"
-    ],
-    [
-      "J. Williams",
-      "RB",
-      "DAL",
-      15,
-      "BYE \u2014 no Week 14 game",
-      null,
-      null,
-      null,
-      "No game \u2014 bye week"
-    ],
-    [
-      "C. Hubbard",
-      "RB",
-      "CAR",
-      14,
-      "vs NO, Sun 1:00 PM",
-      14,
-      25.75,
-      null,
-      "\u26aa Passes NEITHER (NO rush #14; CAR implied 25.75, misses by 0.25)"
-    ],
-    [
-      "D. Henry",
-      "RB",
-      "BAL",
-      12,
-      "vs TB, Sun 1:00 PM",
-      11,
-      22.5,
-      null,
-      "\u26aa Passes NEITHER (TB rush #11; BAL implied 22.50)"
-    ],
-    [
-      "B. Irving",
-      "RB",
-      "TB",
-      12,
-      "@ BAL, Sun 1:00 PM",
-      27,
-      20.5,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 Modifier A (BAL rush #27; TB implied 20.50 as the dog)"
-    ],
-    [
-      "J. Cook",
-      "RB",
-      "BUF",
-      12,
-      "@ GB, Sun 8:20 PM (SNF)",
-      21,
-      26.0,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 Modifier B (BUF implied 26.00, exactly at the line; GB rush #21)"
-    ],
-    [
-      "D. Swift",
-      "RB",
-      "CHI",
-      12,
-      "@ MIA, Sun 1:00 PM",
-      18,
-      30.25,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 Modifier B (CHI implied 30.25; MIA rush #18)"
-    ],
-    [
-      "K. Walker",
-      "RB",
-      "KC",
-      12,
-      "@ CIN, Sun 1:00 PM",
-      12,
-      25.0,
-      null,
-      "\u26aa Passes NEITHER (CIN rush #12; KC implied 25.00)"
-    ],
-    [
-      "J. Smith-Njigba",
-      "WR",
-      "SEA",
-      11,
-      "vs NYG, Sun 4:25 PM",
-      29,
-      23.75,
-      null,
-      "\ud83d\udfe2 GREEN \u2014 Modifier A (NYG pass #29; SEA implied 23.75)"
-    ]
+   {
+    "g": "COL @ STL",
+    "note": "OUT (scout pass) — excluded everywhere",
+    "oppDefWorst": 13,
+    "player": "Nathan MacKinnon",
+    "status": "OUT",
+    "team": "COL",
+    "teamTotal": 3.5
+   },
+   {
+    "g": "VGK @ MTL",
+    "note": "",
+    "oppDefWorst": 21,
+    "player": "Cole Caufield",
+    "status": "",
+    "team": "MTL",
+    "teamTotal": 3.2
+   },
+   {
+    "g": "EDM @ MIN",
+    "note": "",
+    "oppDefWorst": 29,
+    "player": "Connor McDavid",
+    "status": "",
+    "team": "EDM",
+    "teamTotal": 3.1
+   },
+   {
+    "g": "SEA @ SJS",
+    "note": "🟢 GREEN — both modifiers (Seattle 10th-worst goals-against defense; San Jose team total ~3.1)",
+    "oppDefWorst": 10,
+    "player": "Macklin Celebrini",
+    "status": "",
+    "team": "SJS",
+    "teamTotal": 3.1
+   },
+   {
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
+    "player": "Jason Robertson",
+    "status": "",
+    "team": "DAL",
+    "teamTotal": null
+   },
+   {
+    "g": "EDM @ MIN",
+    "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.3)",
+    "oppDefWorst": 8,
+    "player": "Kirill Kaprizov",
+    "status": "",
+    "team": "MIN",
+    "teamTotal": 3.3
+   },
+   {
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
+    "player": "Wyatt Johnston",
+    "status": "",
+    "team": "DAL",
+    "teamTotal": null
+   },
+   {
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
+    "player": "Nikita Kucherov",
+    "status": "",
+    "team": "TBL",
+    "teamTotal": null
+   },
+   {
+    "g": "EDM @ MIN",
+    "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.3)",
+    "oppDefWorst": 8,
+    "player": "Matt Boldy",
+    "status": "",
+    "team": "MIN",
+    "teamTotal": 3.3
+   },
+   {
+    "g": "NSH @ CGY",
+    "note": "",
+    "oppDefWorst": 12,
+    "player": "Steven Stamkos",
+    "status": "",
+    "team": "NSH",
+    "teamTotal": 3.0
+   }
   ],
-  "flags": [
-    "ATL: pipeline A. Dalton \u2192 verified starter Andy Dalton (Penix OUT Week 14, left shoulder \u2014 fixed via pipeline re-run; report prices Dalton).",
-    "NO: pipeline QB T. Shough \u2192 verified starter Spencer Rattler.",
-    "CLE: pipeline QB D. Watson \u2192 verified starter Shedeur Sanders.",
-    "IND: pipeline QB D. Jones \u2192 verified starter Anthony Richardson.",
-    "LAC: pipeline QB D. Uiagalelei \u2192 verified starter Justin Herbert.",
-    "PIT: pipeline QB A. Rodgers \u2192 verified starter Mason Rudolph.",
-    "MIN QB pass props SUPPRESSED \u2014 pipeline C. Wentz \u2260 verified starter Kirk Cousins.",
-    "\u26a0\ufe0f K. Gainwell (TB RB) ON IR (shoulder) \u2014 his receptions o4.5 row (fair_p 0.781) is DEAD. B. Tuten / P. Washington / B. Strange (JAX) OUT Week 13, Week 14 status unverified.",
-    "Game lines withheld: the game model (engine/games.py) is broken \u2014 no model spread/total/margin anywhere. Props come from the player engine only.",
-    "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
-    "\u26a0\ufe0f Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE \u2014 the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+  "assists": [
+   {
+    "adj": 1.18,
+    "fair": 0.697,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "GREEN",
+    "oppDef": "—",
+    "player": "Quinn Hughes",
+    "price": "-139",
+    "team": "MIN",
+    "teamGE": 3.3
+   },
+   {
+    "adj": 1.14,
+    "fair": 0.679,
+    "fire": true,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "GREEN",
+    "oppDef": "🛡️#7",
+    "player": "David Pastrnak",
+    "price": "-130",
+    "team": "BOS",
+    "teamGE": 3.4
+   },
+   {
+    "adj": 1.14,
+    "fair": 0.678,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "GREEN",
+    "oppDef": "🛡️#1",
+    "player": "Connor McDavid",
+    "price": "-130",
+    "team": "EDM",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.99,
+    "fair": 0.6,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "YELLOW",
+    "oppDef": "🛡️#1",
+    "player": "Leon Draisaitl",
+    "price": "-100",
+    "team": "EDM",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.98,
+    "fair": 0.598,
+    "fire": true,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "YELLOW",
+    "oppDef": "🎯#28",
+    "player": "Evgeni Malkin",
+    "price": "+101",
+    "team": "PIT",
+    "teamGE": 3.6
+   },
+   {
+    "adj": 0.98,
+    "fair": 0.593,
+    "fire": true,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#8",
+    "player": "Martin Necas",
+    "price": "+102",
+    "team": "COL",
+    "teamGE": 3.5
+   },
+   {
+    "adj": 0.97,
+    "fair": 0.587,
+    "fire": true,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#8",
+    "player": "Cale Makar",
+    "price": "+104",
+    "team": "COL",
+    "teamGE": 3.5
+   },
+   {
+    "adj": 0.94,
+    "fair": 0.572,
+    "fire": true,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Nick Suzuki",
+    "price": "+110",
+    "team": "MTL",
+    "teamGE": 3.2
+   },
+   {
+    "adj": 0.94,
+    "fair": 0.57,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "YELLOW",
+    "oppDef": "🛡️#1",
+    "player": "Evan Bouchard",
+    "price": "+111",
+    "team": "EDM",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.74,
+    "fair": 0.561,
+    "fire": true,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#5",
+    "player": "Mitch Marner",
+    "price": "+114",
+    "team": "VGK",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.78,
+    "fair": 0.558,
+    "fire": false,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "YELLOW",
+    "oppDef": "🎯#25",
+    "player": "Sebastian Aho",
+    "price": "+115",
+    "team": "CAR",
+    "teamGE": 3.4
+   },
+   {
+    "adj": 0.8,
+    "fair": 0.556,
+    "fire": false,
+    "flag": "returning (day-to-day in the scout)",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#5",
+    "player": "Mark Stone",
+    "price": "+116",
+    "team": "VGK",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.82,
+    "fair": 0.555,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "🎯#31",
+    "player": "Jake Sanderson",
+    "price": "+116",
+    "team": "OTT",
+    "teamGE": 3.6
+   },
+   {
+    "adj": 0.91,
+    "fair": 0.555,
+    "fire": false,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#5",
+    "player": "Jack Eichel",
+    "price": "+116",
+    "team": "VGK",
+    "teamGE": 3.1
+   },
+   {
+    "adj": 0.84,
+    "fair": 0.553,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "🎯#31",
+    "player": "Tim Stützle",
+    "price": "+117",
+    "team": "OTT",
+    "teamGE": 3.6
+   },
+   {
+    "adj": 0.86,
+    "fair": 0.552,
+    "fire": false,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Lane Hutson",
+    "price": "+117",
+    "team": "MTL",
+    "teamGE": 3.2
+   },
+   {
+    "adj": 0.87,
+    "fair": 0.551,
+    "fire": false,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "YELLOW",
+    "oppDef": "🎯#28",
+    "player": "Sidney Crosby",
+    "price": "+118",
+    "team": "PIT",
+    "teamGE": 3.6
+   }
   ],
-  "gates": [
-    [
-      "MIN @ NE",
-      "MIN",
-      -4.5,
-      39.5,
-      22.0,
-      "NE #20",
-      "NE #22",
-      "No \u2014 Step 2 fail"
-    ],
-    [
-      "TB @ BAL",
-      "BAL",
-      -2.0,
-      43.0,
-      22.5,
-      "TB #11",
-      "TB #11",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "NO @ CAR",
-      "CAR",
-      -6.0,
-      45.5,
-      25.75,
-      "NO #14",
-      "NO #16",
-      "No \u2014 Step 2 fail"
-    ],
-    [
-      "ATL @ CLE",
-      "CLE",
-      -4.0,
-      36.5,
-      20.25,
-      "ATL #24 \ud83c\udfaf",
-      "ATL #23 \ud83c\udfaf",
-      "YES \u2014 all sections"
-    ],
-    [
-      "TEN @ DET",
-      "DET",
-      -10.0,
-      54.5,
-      32.25,
-      "TEN #32 \ud83c\udfaf",
-      "TEN #20",
-      "YES \u2014 all sections"
-    ],
-    [
-      "CHI @ MIA",
-      "CHI",
-      -17.5,
-      43.0,
-      30.25,
-      "MIA #18",
-      "MIA #24 \ud83c\udfaf",
-      "YES \u2014 all sections"
-    ],
-    [
-      "DEN @ NYJ",
-      "DEN",
-      -3.0,
-      41.5,
-      22.25,
-      "NYJ #25 \ud83c\udfaf",
-      "NYJ #27 \ud83c\udfaf",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "IND @ PHI",
-      "PHI",
-      -3.5,
-      43.5,
-      23.5,
-      "IND #16",
-      "IND #26 \ud83c\udfaf",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "HOU @ WAS",
-      "HOU",
-      -3.5,
-      44.0,
-      23.75,
-      "WAS #15",
-      "WAS #17",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "KC @ CIN",
-      "KC",
-      -2.0,
-      48.0,
-      25.0,
-      "CIN #12",
-      "CIN #9 \ud83d\udee1\ufe0f",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "LAC @ LV",
-      "LV",
-      -3.5,
-      44.5,
-      24.0,
-      "LAC #29 \ud83c\udfaf",
-      "LAC #19",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "NYG @ SEA",
-      "SEA",
-      -7.0,
-      40.5,
-      23.75,
-      "NYG #13",
-      "NYG #29 \ud83c\udfaf",
-      "YES \u2014 QB/Receiver only"
-    ],
-    [
-      "LA @ SF",
-      "SF",
-      -5.0,
-      47.0,
-      26.0,
-      "LA #1 \ud83d\udee1\ufe0f",
-      "LA #2 \ud83d\udee1\ufe0f",
-      "YES \u2014 all sections"
-    ],
-    [
-      "BUF @ GB",
-      "BUF",
-      -2.5,
-      49.5,
-      26.0,
-      "GB #21",
-      "GB #13",
-      "No \u2014 Gate-1 fail"
-    ],
-    [
-      "PIT @ JAX",
-      "JAX",
-      -6.5,
-      40.5,
-      23.5,
-      "PIT #3 \ud83d\udee1\ufe0f",
-      "PIT #5 \ud83d\udee1\ufe0f",
-      "No \u2014 Step 2 fail"
-    ]
+  "dtd": [
+   {
+    "note": "day-to-day — gametime call",
+    "player": "Ivan Demidov",
+    "team": "MTL"
+   },
+   {
+    "note": "day-to-day — gametime call",
+    "player": "Nikolaj Ehlers",
+    "team": "CAR"
+   },
+   {
+    "note": "day-to-day — gametime call",
+    "player": "Andrei Svechnikov",
+    "team": "CAR"
+   },
+   {
+    "note": "returning (day-to-day in the scout)",
+    "player": "Mark Stone",
+    "team": "VGK"
+   }
   ],
-  "lab": [
-    [
-      "RB",
-      "J. Gibbs",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.701,
-      1.2,
-      1,
-      "Opp rush \ud83c\udfaf#32 \u00b7 game Top-TD pick \u00b7 17 rush TDs/261 att \u00b7 \u26a0\ufe0f Caution: projected for 62.8% of team carries \u2014 heavy workload concentration"
+  "games": [
+   {
+    "away": "VGK",
+    "flags": [
+     "VGK: key skater Mark Stone is day-to-day — gametime call",
+     "MTL: key skater Ivan Demidov is day-to-day — gametime call",
+     "MTL: starting goalie Jacob Fowler (confirmed) differs from projected Jakub Dobes"
     ],
-    [
-      "RB",
-      "J. Gibbs",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "rush yards",
-      64.5,
-      0.685,
-      108.7,
-      0,
-      "Opp rush \ud83c\udfaf#32 \u00b7 \u26a0\ufe0f Caution: projected for 62.8% of team carries \u2014 heavy workload concentration"
+    "g": "VGK @ MTL",
+    "ge": [
+     3.1,
+     3.2
     ],
-    [
-      "RB",
-      "K. Monangai",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.346,
-      0.4,
-      0,
-      "Opp rush #18 \u00b7 5 rush TDs/88 att \u00b7 7 logged games \u00b7 \u26a0\ufe0f Caution: projected for 35.3% of team carries \u2014 heavy workload concentration"
+    "goalies": [
+     {
+      "name": "Adin Hill",
+      "status": "confirmed",
+      "team": "VGK"
+     },
+     {
+      "name": "Jacob Fowler",
+      "status": "confirmed",
+      "team": "MTL"
+     }
     ],
-    [
-      "RB",
-      "K. Monangai",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "rush yards",
-      64.5,
-      0.134,
-      34.6,
-      0,
-      "RED \u00b7 \u26a0\ufe0f Caution: projected for 35.3% of team carries \u2014 heavy workload concentration"
+    "home": "MTL",
+    "lean": null,
+    "note": "",
+    "script": "grind",
+    "sog": [
+     29,
+     23
     ],
-    [
-      "QB",
-      "S. Sanders",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "pass yards",
-      249.5,
-      0.828,
-      424.3,
-      0,
-      "Opp pass \ud83c\udfaf#23 \u00b7 \u26a0\ufe0f Inflated +68% vs his two real starts \u00b7 \u26d4 indicator dark: profile-unknown"
+    "special": "VGK converts 24.6% of power plays vs MTL's 78.2% kill; MTL converts 23.1% vs VGK's 81.4% kill"
+   },
+   {
+    "away": "ANA",
+    "flags": [
+     "OTT: key skater William Eklund is OUT (scout pass)"
     ],
-    [
-      "QB",
-      "S. Sanders",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "pass TDs",
-      1.5,
-      0.753,
-      2.7,
-      0,
-      "\u26d4 indicator dark \u00b7 Opp pass \ud83c\udfaf#23"
+    "g": "ANA @ OTT",
+    "ge": [
+     3.1,
+     3.6
     ],
-    [
-      "QB",
-      "J. Goff",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "pass yards",
-      249.5,
-      0.871,
-      311.6,
-      1,
-      "Opp pass #20 \u00b7 \u2705 TD indicator LIT"
+    "goalies": [
+     {
+      "name": "Lukas Dostal",
+      "status": "expected",
+      "team": "ANA"
+     },
+     {
+      "name": "Linus Ullmark",
+      "status": "confirmed",
+      "team": "OTT"
+     }
     ],
-    [
-      "QB",
-      "J. Goff",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "pass TDs",
-      1.5,
-      0.456,
-      1.5,
-      0,
-      "\u2705 TD indicator LIT"
+    "home": "OTT",
+    "lean": {
+     "light": "YELLOW",
+     "reasons": [
+      "goal expectancy diff 0.5",
+      "special-teams edge favors OTT"
+     ],
+     "team": "OTT"
+    },
+    "note": "",
+    "script": "coin-flip",
+    "sog": [
+     27,
+     30
     ],
-    [
-      "QB",
-      "C. Williams",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "pass yards",
-      249.5,
-      0.81,
-      322.7,
-      1,
-      "Opp pass \ud83c\udfaf#24 \u00b7 \u26a0\ufe0f +27% elevated vs L3 \u00b7 \u26d4 indicator dark: profile-unknown"
+    "special": "ANA converts 18.6% of power plays vs OTT's 75.7% kill; OTT converts 24.0% vs ANA's 76.4% kill"
+   },
+   {
+    "away": "BOS",
+    "flags": [],
+    "g": "BOS @ FLA",
+    "ge": [
+     3.4,
+     2.9
     ],
-    [
-      "QB",
-      "C. Williams",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "pass TDs",
-      1.5,
-      0.584,
-      2.0,
-      0,
-      "\u26d4 indicator dark \u00b7 Opp pass \ud83c\udfaf#24"
+    "goalies": [
+     {
+      "name": "Jeremy Swayman",
+      "status": "confirmed",
+      "team": "BOS"
+     },
+     {
+      "name": "Jacob Markstrom",
+      "status": "confirmed",
+      "team": "FLA"
+     }
     ],
-    [
-      "QB",
-      "S. Darnold",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "pass yards",
-      249.5,
-      0.354,
-      224.4,
-      0,
-      "RED \u00b7 Opp pass \ud83c\udfaf#29 \u00b7 \u2705 TD indicator LIT"
+    "home": "FLA",
+    "lean": {
+     "light": "YELLOW",
+     "reasons": [
+      "goal expectancy diff 0.5",
+      "goalie edge favors BOS (Jeremy Swayman 0.908 sv%, +0.34 saved)",
+      "no roster flags on the pick"
+     ],
+     "team": "BOS"
+    },
+    "note": "",
+    "script": "coin-flip",
+    "sog": [
+     26,
+     30
     ],
-    [
-      "QB",
-      "S. Darnold",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "pass TDs",
-      1.5,
-      0.288,
-      1.1,
-      0,
-      "RED \u00b7 \u2705 TD indicator LIT"
+    "special": "BOS converts 23.4% of power plays vs FLA's 81.0% kill; FLA converts 19.5% vs BOS's 77.0% kill"
+   },
+   {
+    "away": "NYR",
+    "flags": [
+     "NYR: key skater Pavel Dorofeyev is OUT (scout pass)",
+     "NYR: starting goalie Dylan Garand (confirmed) differs from projected Igor Shesterkin",
+     "CAR: key skater Nikolaj Ehlers is day-to-day — gametime call",
+     "CAR: key skater Andrei Svechnikov is day-to-day — gametime call",
+     "CAR: starting goalie Pyotr Kochetkov (expected) differs from projected Brandon Bussi"
     ],
-    [
-      "QB",
-      "B. Purdy",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "pass yards",
-      249.5,
-      0.921,
-      345.8,
-      1,
-      "Opp pass \ud83d\udee1\ufe0f#2 hardest \u00b7 \u26d4 indicator dark: profile-unknown"
+    "g": "NYR @ CAR",
+    "ge": [
+     2.8,
+     3.4
     ],
-    [
-      "QB",
-      "B. Purdy",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "pass TDs",
-      1.5,
-      0.712,
-      2.5,
-      0,
-      "\u26d4 indicator dark \u00b7 Opp pass \ud83d\udee1\ufe0f#2"
+    "goalies": [
+     {
+      "name": "Dylan Garand",
+      "status": "confirmed",
+      "team": "NYR"
+     },
+     {
+      "name": "Pyotr Kochetkov",
+      "status": "expected",
+      "team": "CAR"
+     }
     ],
-    [
-      "Receiver",
-      "K. Concepcion",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "rec yards",
-      54.5,
-      0.584,
-      58.3,
-      0,
-      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.480)"
+    "home": "CAR",
+    "lean": {
+     "light": "YELLOW",
+     "reasons": [
+      "goal expectancy diff 0.6",
+      "special-teams edge favors CAR"
+     ],
+     "team": "CAR"
+    },
+    "note": "",
+    "script": "coin-flip",
+    "sog": [
+     22,
+     33
     ],
-    [
-      "Receiver",
-      "K. Concepcion",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.34,
-      0.4,
-      0,
-      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.323) \u00b7 Not Top-TD pick (B. Robinson is)"
+    "special": "NYR converts 24.7% of power plays vs CAR's 80.5% kill; CAR converts 24.9% vs NYR's 79.9% kill"
+   },
+   {
+    "away": "PHI",
+    "flags": [
+     "PHI: starting goalie Joseph Woll (confirmed) differs from projected Dan Vladar",
+     "WPG: starting goalie Nico Daws (confirmed) differs from projected Eric Comrie"
     ],
-    [
-      "Receiver",
-      "J. Jeudy",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "rec yards",
-      54.5,
-      0.343,
-      43.6,
-      0,
-      "RED \u00b7 Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.286)"
+    "g": "PHI @ WPG",
+    "ge": [
+     3.0,
+     2.7
     ],
-    [
-      "Receiver",
-      "J. Jeudy",
-      "CLE",
-      "ATL @ CLE",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.419,
-      0.5,
-      0,
-      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.399)"
+    "goalies": [
+     {
+      "name": "Joseph Woll",
+      "status": "confirmed",
+      "team": "PHI"
+     },
+     {
+      "name": "Nico Daws",
+      "status": "confirmed",
+      "team": "WPG"
+     }
     ],
-    [
-      "Receiver",
-      "A. St. Brown",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "rec yards",
-      54.5,
-      0.728,
-      76.8,
-      0,
-      "Opp pass #20 \u00b7 de-shifted (scout 0.637)"
+    "home": "WPG",
+    "lean": null,
+    "note": "",
+    "script": "grind",
+    "sog": [
+     25,
+     24
     ],
-    [
-      "Receiver",
-      "A. St. Brown",
-      "DET",
-      "TEN @ DET",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.347,
-      0.4,
-      0,
-      "Opp pass #20 \u00b7 de-shifted (scout 0.329) \u00b7 Not Top-TD pick (Gibbs is)"
+    "special": "PHI converts 15.7% of power plays vs WPG's 77.6% kill; WPG converts 18.5% vs PHI's 77.6% kill"
+   },
+   {
+    "away": "CHI",
+    "flags": [
+     "CHI: key skater Connor Bedard is OUT (scout pass)",
+     "CHI: key skater Patrick Kane is OUT (scout pass)",
+     "PIT: starting goalie Sergei Murashov (confirmed) differs from projected Arturs Silovs"
     ],
-    [
-      "Receiver",
-      "R. Odunze",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "rec yards",
-      54.5,
-      0.726,
-      72.8,
-      0,
-      "Opp pass \ud83c\udfaf#24 \u00b7 de-shifted (scout 0.629) \u00b7 hottest form on sheet"
+    "g": "CHI @ PIT",
+    "ge": [
+     2.7,
+     3.6
     ],
-    [
-      "Receiver",
-      "R. Odunze",
-      "CHI",
-      "CHI @ MIA",
-      "Early",
-      "anytime TD",
-      0.5,
-      0.607,
-      0.8,
-      1,
-      "Opp pass \ud83c\udfaf#24 \u00b7 de-shifted (scout 0.571) \u00b7 game Top-TD pick"
+    "goalies": [
+     {
+      "name": "Spencer Knight",
+      "status": "expected",
+      "team": "CHI"
+     },
+     {
+      "name": "Sergei Murashov",
+      "status": "confirmed",
+      "team": "PIT"
+     }
     ],
-    [
-      "Receiver",
-      "J. Smith-Njigba",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "rec yards",
-      54.5,
-      0.59,
-      74.5,
-      0,
-      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.514) \u00b7 \u26a0\ufe0f Caution: projected for 29.7% of team targets \u2014 heavy workload concentration"
+    "home": "PIT",
+    "lean": {
+     "light": "YELLOW",
+     "reasons": [
+      "goal expectancy diff 0.9",
+      "special-teams edge favors PIT"
+     ],
+     "team": "PIT"
+    },
+    "note": "",
+    "script": "coin-flip",
+    "sog": [
+     24,
+     31
     ],
-    [
-      "Receiver",
-      "J. Smith-Njigba",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "anytime TD",
-      0.5,
-      0.382,
-      0.4,
-      0,
-      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.363) \u00b7 Not Top-TD pick (Charbonnet is)"
+    "special": "CHI converts 16.9% of power plays vs PIT's 81.4% kill; PIT converts 24.1% vs CHI's 83.6% kill"
+   },
+   {
+    "away": "COL",
+    "flags": [
+     "COL: key skater Nathan MacKinnon is OUT (scout pass)"
     ],
-    [
-      "Receiver",
-      "C. Kupp",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "rec yards",
-      54.5,
-      0.16,
-      27.9,
-      0,
-      "RED \u00b7 Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.142)"
+    "g": "COL @ STL",
+    "ge": [
+     3.5,
+     2.4
     ],
-    [
-      "Receiver",
-      "C. Kupp",
-      "SEA",
-      "NYG @ SEA",
-      "Late",
-      "anytime TD",
-      0.5,
-      0.333,
-      0.4,
-      0,
-      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.316) \u00b7 clears YELLOW by 0.033"
+    "goalies": [
+     {
+      "name": "Scott Wedgewood",
+      "status": "confirmed",
+      "team": "COL"
+     },
+     {
+      "name": "Joel Hofer",
+      "status": "confirmed",
+      "team": "STL"
+     }
     ],
-    [
-      "Receiver",
-      "G. Kittle",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "rec yards",
-      54.5,
-      0.326,
-      63.3,
-      0,
-      "RED after de-shift (scout 0.570 was inflated) \u00b7 Opp pass \ud83d\udee1\ufe0f#2 \u00b7 \u26a0\ufe0f Caution: projected for 25.2% of team targets \u2014 heavy workload concentration"
+    "home": "STL",
+    "lean": {
+     "light": "GREEN",
+     "reasons": [
+      "goal expectancy diff 1.1",
+      "goalie edge favors COL (Scott Wedgewood 0.921 sv%, +0.60 saved)",
+      "special-teams edge favors COL"
+     ],
+     "team": "COL"
+    },
+    "note": "",
+    "script": "track-meet",
+    "sog": [
+     34,
+     24
     ],
-    [
-      "Receiver",
-      "G. Kittle",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "anytime TD",
-      0.5,
-      0.548,
-      1.1,
-      1,
-      "Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.663) \u00b7 game Top-TD pick \u00b7 best converter"
+    "special": "COL converts 17.1% of power plays vs STL's 76.7% kill; STL converts 17.6% vs COL's 84.6% kill"
+   },
+   {
+    "away": "NSH",
+    "flags": [
+     "CGY: starting goalie Devin Cooley (confirmed) differs from projected Dustin Wolf"
     ],
-    [
-      "Receiver",
-      "K. Allen",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "rec yards",
-      54.5,
-      0.354,
-      44.5,
-      0,
-      "RED \u00b7 Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.297)"
+    "g": "NSH @ CGY",
+    "ge": [
+     3.0,
+     2.8
     ],
-    [
-      "Receiver",
-      "K. Allen",
-      "SF",
-      "LA @ SF",
-      "Late",
-      "anytime TD",
-      0.5,
-      0.305,
-      0.3,
-      0,
-      "Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.286) \u00b7 thinnest Lab row \u2014 clears YELLOW by 0.005"
-    ]
+    "goalies": [
+     {
+      "name": "Juuse Saros",
+      "status": "confirmed",
+      "team": "NSH"
+     },
+     {
+      "name": "Devin Cooley",
+      "status": "confirmed",
+      "team": "CGY"
+     }
+    ],
+    "home": "CGY",
+    "lean": null,
+    "note": "",
+    "script": "track-meet",
+    "sog": [
+     30,
+     30
+    ],
+    "special": "NSH converts 23.1% of power plays vs CGY's 80.4% kill; CGY converts 16.2% vs NSH's 81.7% kill"
+   },
+   {
+    "away": "EDM",
+    "flags": [
+     "EDM: key skater Zach Hyman is OUT (scout pass)",
+     "EDM: starting goalie Devon Levi (expected) differs from projected Connor Ingram",
+     "MIN: starting goalie Jesper Wallstedt (confirmed) differs from projected Filip Gustavsson"
+    ],
+    "g": "EDM @ MIN",
+    "ge": [
+     3.1,
+     3.3
+    ],
+    "goalies": [
+     {
+      "name": "Devon Levi",
+      "status": "confirmed",
+      "team": "EDM"
+     },
+     {
+      "name": "Jesper Wallstedt",
+      "status": "confirmed",
+      "team": "MIN"
+     }
+    ],
+    "home": "MIN",
+    "lean": null,
+    "note": "explosion watch: elite PP edge (0.062) vs weak kill + EDM goalie at 0.874 sv% on 6.5 combined expectancy -- track-meet ceiling far above the median",
+    "script": "track-meet",
+    "sog": [
+     31,
+     28
+    ],
+    "special": "EDM converts 30.6% of power plays vs MIN's 79.8% kill; MIN converts 25.2% vs EDM's 77.8% kill"
+   },
+   {
+    "away": "SEA",
+    "flags": [
+     "SEA: key skater Jared McCann is OUT (scout pass)",
+     "SEA: starting goalie Nikke Kokko (expected) differs from projected Joey Daccord"
+    ],
+    "g": "SEA @ SJS",
+    "ge": [
+     3.1,
+     3.1
+    ],
+    "goalies": [
+     {
+      "name": "Nikke Kokko",
+      "status": "expected",
+      "team": "SEA"
+     },
+     {
+      "name": "Yaroslav Askarov",
+      "status": "expected",
+      "team": "SJS"
+     }
+    ],
+    "home": "SJS",
+    "lean": null,
+    "note": "",
+    "script": "coin-flip",
+    "sog": [
+     27,
+     27
+    ],
+    "special": "SEA converts 19.5% of power plays vs SJS's 76.4% kill; SJS converts 21.2% vs SEA's 72.2% kill"
+   }
+  ],
+  "goals": [
+   {
+    "fair": 0.453,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "GREEN",
+    "oppDef": "🛡️#1",
+    "player": "Connor McDavid",
+    "price": "+165",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.422,
+    "fire": true,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "GREEN",
+    "oppDef": "🎯#30",
+    "player": "Macklin Celebrini",
+    "price": "+184",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.389,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "GREEN",
+    "oppDef": "—",
+    "player": "Kirill Kaprizov",
+    "price": "+208",
+    "team": "MIN"
+   },
+   {
+    "fair": 0.388,
+    "fire": true,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "GREEN",
+    "oppDef": "🎯#25",
+    "player": "Seth Jarvis",
+    "price": "+210",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.374,
+    "fire": true,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "GREEN",
+    "oppDef": "—",
+    "player": "Matt Boldy",
+    "price": "+221",
+    "team": "MIN"
+   },
+   {
+    "fair": 0.367,
+    "fire": true,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "GREEN",
+    "oppDef": "—",
+    "player": "Cutter Gauthier",
+    "price": "+227",
+    "team": "ANA"
+   },
+   {
+    "fair": 0.349,
+    "fire": true,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Filip Forsberg",
+    "price": "+244",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.344,
+    "fire": true,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "oppDef": "🛡️#4",
+    "player": "Brady Tkachuk",
+    "price": "+249",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.341,
+    "fire": true,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "YELLOW",
+    "oppDef": "🎯#28",
+    "player": "Evgeni Malkin",
+    "price": "+252",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.337,
+    "fire": false,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "YELLOW",
+    "oppDef": "🎯#30",
+    "player": "Will Smith",
+    "price": "+257",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.337,
+    "fire": true,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#8",
+    "player": "Nazem Kadri",
+    "price": "+256",
+    "team": "COL"
+   },
+   {
+    "fair": 0.335,
+    "fire": false,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Steven Stamkos",
+    "price": "+259",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.334,
+    "fire": false,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "YELLOW",
+    "oppDef": "🎯#25",
+    "player": "Sebastian Aho",
+    "price": "+260",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "🎯#31",
+    "player": "Tim Stützle",
+    "price": "+260",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "YELLOW",
+    "oppDef": "🛡️#1",
+    "player": "Leon Draisaitl",
+    "price": "+261",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "oppDef": "🛡️#4",
+    "player": "Sam Bennett",
+    "price": "+261",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "oppDef": "🛡️#4",
+    "player": "Brad Marchand",
+    "price": "+261",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Dylan Larkin",
+    "price": "+261",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#8",
+    "player": "Brock Nelson",
+    "price": "+260",
+    "team": "COL"
+   },
+   {
+    "fair": 0.333,
+    "fire": false,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "YELLOW",
+    "oppDef": "🎯#25",
+    "player": "Nikolaj Ehlers",
+    "price": "+260",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.332,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "🎯#31",
+    "player": "Dylan Cozens",
+    "price": "+262",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.332,
+    "fire": false,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "YELLOW",
+    "oppDef": "🎯#28",
+    "player": "Sidney Crosby",
+    "price": "+261",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.332,
+    "fire": false,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "YELLOW",
+    "oppDef": "🎯#25",
+    "player": "Andrei Svechnikov",
+    "price": "+262",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.331,
+    "fire": false,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Cole Caufield",
+    "price": "+262",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.331,
+    "fire": false,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#8",
+    "player": "Martin Necas",
+    "price": "+262",
+    "team": "COL"
+   },
+   {
+    "fair": 0.331,
+    "fire": false,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Kyle Connor",
+    "price": "+262",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.33,
+    "fire": false,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "oppDef": "🛡️#7",
+    "player": "David Pastrnak",
+    "price": "+264",
+    "team": "BOS"
+   },
+   {
+    "fair": 0.33,
+    "fire": false,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#5",
+    "player": "Jack Eichel",
+    "price": "+264",
+    "team": "VGK"
+   },
+   {
+    "fair": 0.328,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Leo Carlsson",
+    "price": "+266",
+    "team": "ANA"
+   },
+   {
+    "fair": 0.328,
+    "fire": false,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "YELLOW",
+    "oppDef": "🎯#28",
+    "player": "Bryan Rust",
+    "price": "+265",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.321,
+    "fire": false,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "YELLOW",
+    "oppDef": "🎯#31",
+    "player": "Drake Batherson",
+    "price": "+274",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.317,
+    "fire": false,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "YELLOW",
+    "oppDef": "🎯#25",
+    "player": "Jackson Blake",
+    "price": "+279",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.309,
+    "fire": false,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "oppDef": "🛡️#4",
+    "player": "Sam Reinhart",
+    "price": "+288",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.307,
+    "fire": false,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Joel Eriksson Ek",
+    "price": "+291",
+    "team": "MIN"
+   },
+   {
+    "fair": 0.303,
+    "fire": false,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Jordan Eberle",
+    "price": "+296",
+    "team": "SEA"
+   },
+   {
+    "fair": 0.303,
+    "fire": false,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "YELLOW",
+    "oppDef": "🎯#24",
+    "player": "Owen Tippett",
+    "price": "+295",
+    "team": "PHI"
+   },
+   {
+    "fair": 0.299,
+    "fire": false,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "YELLOW",
+    "oppDef": "—",
+    "player": "Dylan Holloway",
+    "price": "+302",
+    "team": "STL"
+   },
+   {
+    "fair": 0.295,
+    "fire": false,
+    "flag": "returning (day-to-day in the scout)",
+    "g": "VGK @ MTL",
+    "light": "YELLOW",
+    "oppDef": "🛡️#5",
+    "player": "Mark Stone",
+    "price": "+306",
+    "team": "VGK"
+   },
+   {
+    "fair": 0.285,
+    "fire": false,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "YELLOW",
+    "oppDef": "🎯#24",
+    "player": "Travis Konecny",
+    "price": "+321",
+    "team": "PHI"
+   }
+  ],
+  "lockNotes": [
+   "9:31 PM ET lock: Mika Zibanejad (NYR) newly OUT — excluded everywhere.",
+   "Mark Stone (VGK) returning after the scout had him day-to-day.",
+   "Ivan Demidov (MTL) is a game-time decision.",
+   "Nikolaj Ehlers (CAR) is a game-time decision.",
+   "Andrei Svechnikov (CAR) is a game-time decision.",
+   "Lukas Dostal (ANA) and Pyotr Kochetkov (CAR) still expected-only in net — not confirmed."
   ],
   "meta": {
-    "labRows": 30,
-    "qualifying": "5 of 15",
-    "sub": "15 games \u00b7 TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 \u00b7 Hard Rock lines Dec 7, 4:00 PM ET pull",
-    "title": "Week 14 \u2014 December 10\u201314, 2026",
-    "top10Pool": "660 \u2192 8 alive \u2192 4 (TNF-only)"
+   "cardStatus": "Dec 8 deep scout loaded · 10 games",
+   "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
+   "sub": "Deep scout + 10:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "title": "Dec 8, 2026 — 10-game slate"
   },
-  "q1": [
-    [
-      "MIN @ NE",
-      "Thu",
-      "Q1 winner MIN \u2212190 / NE +140 \u00b7 spread MIN \u22120.5 \u00b7 total 8.5 \u00b7 team totals NE 0.5 / MIN 3.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "TB @ BAL",
-      "Early",
-      "Q1 winner BAL \u2212125 / TB \u2212105 \u00b7 spread BAL \u22120.5 \u00b7 total 7.5 \u00b7 team totals BAL 4.5 / TB 4.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "NO @ CAR",
-      "Early",
-      "Q1 winner CAR \u2212180 / NO +135 \u00b7 spread CAR \u22120.5 \u00b7 total 9.5 \u00b7 team totals CAR 6.5 (NO: no line in cache)",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "ATL @ CLE",
-      "Early",
-      "Q1 winner CLE \u2212160 / ATL +120 \u00b7 spread CLE \u22120.5 \u00b7 total 6.5 \u00b7 team totals CLE 3.5 / ATL 2.5",
-      "No Q1 TD prices in cache for this slate",
-      [
-        [
-          "S. Sanders pass yds",
-          424.3
-        ],
-        [
-          "K. Concepcion rec yds",
-          58.3
-        ],
-        [
-          "J. Jeudy rec yds",
-          43.6
-        ]
-      ]
-    ],
-    [
-      "TEN @ DET",
-      "Early",
-      "Q1 winner DET \u2212250 / TEN +175 \u00b7 spread DET \u22121.5 \u00b7 total 10.5 \u00b7 team totals DET 6.5 / TEN 4.5",
-      "No Q1 TD prices in cache for this slate",
-      [
-        [
-          "J. Gibbs rush yds",
-          108.7
-        ],
-        [
-          "J. Goff pass yds",
-          311.6
-        ],
-        [
-          "A. St. Brown rec yds",
-          76.8
-        ]
-      ]
-    ],
-    [
-      "CHI @ MIA",
-      "Early",
-      "Q1 winner CHI \u2212426 / MIA +275 \u00b7 spread CHI \u22123.5 \u00b7 total 7.5 \u00b7 team totals MIA 1.5 (CHI: no line in cache)",
-      "No Q1 TD prices in cache for this slate",
-      [
-        [
-          "C. Williams pass yds",
-          322.7
-        ],
-        [
-          "R. Odunze rec yds",
-          72.8
-        ],
-        [
-          "K. Monangai rush yds",
-          34.6
-        ]
-      ]
-    ],
-    [
-      "DEN @ NYJ",
-      "Early",
-      "Q1 winner DEN \u2212150 / NYJ +115 \u00b7 spread DEN \u22120.5 \u00b7 total 7.5 \u00b7 team totals NYJ 0.5 / DEN 3.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "IND @ PHI",
-      "Early",
-      "Q1 winner PHI \u2212140 / IND +110 \u00b7 spread PHI \u22120.5 \u00b7 total 7.5 \u00b7 team totals PHI 3.5 (IND: no line in cache)",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "HOU @ WAS",
-      "Early",
-      "Q1 winner HOU \u2212150 / WAS +115 \u00b7 spread HOU \u22120.5 \u00b7 total 8.5 \u00b7 team totals WAS 2.5 / HOU 3.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "KC @ CIN",
-      "Early",
-      "Q1 winner KC \u2212115 / CIN \u2212115 \u00b7 spread KC \u22120.5 \u00b7 total 9.5 \u00b7 team totals CIN 3.5 (KC: no line in cache)",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "LAC @ LV",
-      "Late",
-      "Q1 winner LV \u2212155 / LAC +120 \u00b7 spread LV \u22120.5 \u00b7 total 7.5 \u00b7 team totals LV 4.5 / LAC 4.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "NYG @ SEA",
-      "Late",
-      "Q1 winner SEA \u2212200 / NYG +145 \u00b7 spread SEA \u22120.5 \u00b7 total 7.5 \u00b7 team totals SEA 3.5 / NYG 2.5",
-      "No Q1 TD prices in cache for this slate",
-      [
-        [
-          "S. Darnold pass yds",
-          224.4
-        ],
-        [
-          "J. Smith-Njigba rec yds",
-          74.5
-        ],
-        [
-          "C. Kupp rec yds",
-          27.9
-        ]
-      ]
-    ],
-    [
-      "LA @ SF",
-      "Late",
-      "Q1 winner SF \u2212165 / LA +125 \u00b7 spread SF \u22120.5 \u00b7 total 9.5 \u00b7 team totals SF 6.5 / LA 4.5",
-      "No Q1 TD prices in cache for this slate",
-      [
-        [
-          "B. Purdy pass yds",
-          345.8
-        ],
-        [
-          "G. Kittle rec yds",
-          63.3
-        ],
-        [
-          "K. Allen rec yds",
-          44.5
-        ]
-      ]
-    ],
-    [
-      "BUF @ GB",
-      "SNF",
-      "Q1 winner BUF \u2212140 / GB +110 \u00b7 spread BUF \u22120.5 \u00b7 total 9.5 \u00b7 team totals GB 3.5 / BUF 6.5",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ],
-    [
-      "PIT @ JAX",
-      "Mon",
-      "Q1 winner JAX \u2212190 / PIT +140 \u00b7 spread JAX \u22120.5 \u00b7 total 7.5 \u00b7 team totals PIT 1.5 (JAX: no line in cache)",
-      "No Q1 TD prices in cache for this slate",
-      []
-    ]
+  "outs": [
+   {
+    "note": "OUT (scout pass)",
+    "player": "William Eklund",
+    "team": "OTT"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Pavel Dorofeyev",
+    "team": "NYR"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Connor Bedard",
+    "team": "CHI"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Patrick Kane",
+    "team": "CHI"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Nathan MacKinnon",
+    "team": "COL"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Zach Hyman",
+    "team": "EDM"
+   },
+   {
+    "note": "OUT (scout pass)",
+    "player": "Jared McCann",
+    "team": "SEA"
+   },
+   {
+    "note": "OUT — newly out at the 9:31 PM ET lock",
+    "player": "Mika Zibanejad",
+    "team": "NYR"
+   }
   ],
-  "top10": [
-    [
-      1,
-      "M. Hollins",
-      "NE",
-      "rec yards",
-      "o24.5",
-      -110,
-      0.692,
-      1,
-      6,
-      false,
-      "L5 53/36/48/32/42 \u00b7 med 42 \u00b7 faces \ud83d\udee1\ufe0f#6 pass D \u00b7 ALT UP to 25.5 @ \u2212105 still 100% L5"
-    ],
-    [
-      2,
-      "R. Stevenson",
-      "NE",
-      "receptions",
-      "o2.5",
-      -135,
-      0.934,
-      0.8,
-      6,
-      false,
-      "L5 3/3/1/4/4 \u00b7 med 3.0 \u00b7 faces \ud83d\udee1\ufe0f#6 pass D \u00b7 one floor game (1 catch, W10)"
-    ],
-    [
-      3,
-      "A. Jones",
-      "MIN",
-      "anytime TD",
-      "Yes",
-      135,
-      0.33,
-      0.8,
-      20,
-      false,
-      "TD in 4/5 (0/1/1/1/1) \u00b7 model fair_p 0.33 fails book bar \u2014 streak leg only"
-    ],
-    [
-      4,
-      "J. Addison",
-      "MIN",
-      "receptions",
-      "o2.5",
-      -145,
-      0.775,
-      0.6,
-      22,
-      false,
-      "L5 4/2/3/2/4 \u00b7 med 3.0 \u00b7 ALT DOWN to 1.5 @ \u2212450 (100% L5)"
-    ]
+  "topProps": [
+   {
+    "fair": 0.572,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.94 adj. assists/game on PP/unit role (team GE 3.2)",
+    "oppDef": "—",
+    "player": "Nick Suzuki",
+    "price": "+110",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.555,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.91 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#5",
+    "player": "Jack Eichel",
+    "price": "+116",
+    "team": "VGK"
+   },
+   {
+    "fair": 0.301,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.0 adj. SOG vs 2.5 line on grind pace [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Nick Suzuki",
+    "price": "+299",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.552,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.86 adj. assists/game on PP/unit role (team GE 3.2)",
+    "oppDef": "—",
+    "player": "Lane Hutson",
+    "price": "+117",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.293,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "1.9 adj. SOG vs 2.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.572] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Juraj Slafkovský",
+    "price": "+310",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.556,
+    "flag": "returning (day-to-day in the scout)",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.80 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#5",
+    "player": "Mark Stone",
+    "price": "+116",
+    "team": "VGK"
+   },
+   {
+    "fair": 0.502,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.527] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Cole Caufield",
+    "price": "+139",
+    "team": "MTL"
+   },
+   {
+    "fair": 0.561,
+    "flag": "",
+    "g": "VGK @ MTL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.74 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#5",
+    "player": "Mitch Marner",
+    "price": "+114",
+    "team": "VGK"
+   },
+   {
+    "fair": 0.553,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.84 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#31",
+    "player": "Tim Stützle",
+    "price": "+117",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.555,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.82 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#31",
+    "player": "Jake Sanderson",
+    "price": "+116",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.466,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.7 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.500] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Jackson LaCombe",
+    "price": "+158",
+    "team": "ANA"
+   },
+   {
+    "fair": 0.499,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#31",
+    "player": "Drake Batherson",
+    "price": "+141",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.488,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.65 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "—",
+    "player": "Troy Terry",
+    "price": "+146",
+    "team": "ANA"
+   },
+   {
+    "fair": 0.445,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Dylan Cozens",
+    "price": "+169",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.455,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.61 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "—",
+    "player": "Jackson LaCombe",
+    "price": "+164",
+    "team": "ANA"
+   },
+   {
+    "fair": 0.687,
+    "flag": "",
+    "g": "ANA @ OTT",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "2.5 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.450]",
+    "oppDef": "—",
+    "player": "Tim Stützle",
+    "price": "-134",
+    "team": "OTT"
+   },
+   {
+    "fair": 0.679,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "1.14 adj. assists/game on PP/unit role (team GE 3.4)",
+    "oppDef": "🛡️#7",
+    "player": "David Pastrnak",
+    "price": "-130",
+    "team": "BOS"
+   },
+   {
+    "fair": 0.549,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.90 adj. assists/game on PP/unit role (team GE 3.4)",
+    "oppDef": "🛡️#7",
+    "player": "Charlie McAvoy",
+    "price": "+118",
+    "team": "BOS"
+   },
+   {
+    "fair": 0.543,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.556] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "JJ Peterka",
+    "price": "+121",
+    "team": "BOS"
+   },
+   {
+    "fair": 0.536,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o3.5",
+    "market": "SOG",
+    "note": "3.9 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.554] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Brady Tkachuk",
+    "price": "+124",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.76,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "YELLOW",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.539]",
+    "oppDef": "—",
+    "player": "Brad Marchand",
+    "price": "-173",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.515,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.537] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Sam Bennett",
+    "price": "+133",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.495,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.524] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Sam Reinhart",
+    "price": "+142",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.452,
+    "flag": "",
+    "g": "BOS @ FLA",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.480] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Carter Verhaeghe",
+    "price": "+166",
+    "team": "FLA"
+   },
+   {
+    "fair": 0.522,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.544] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "J.T. Miller",
+    "price": "+130",
+    "team": "NYR"
+   },
+   {
+    "fair": 0.558,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.78 adj. assists/game on PP/unit role (team GE 3.4)",
+    "oppDef": "🎯#25",
+    "player": "Sebastian Aho",
+    "price": "+115",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.239,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "1.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.514] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Alexis Lafrenière",
+    "price": "+402",
+    "team": "NYR"
+   },
+   {
+    "fair": 0.463,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.497] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Andrei Svechnikov",
+    "price": "+159",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.455,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.485] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Nikolaj Ehlers",
+    "price": "+164",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.482,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.64 adj. assists/game on PP/unit role (team GE 3.4)",
+    "oppDef": "🎯#25",
+    "player": "Nikolaj Ehlers",
+    "price": "+149",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.447,
+    "flag": "",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.470] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Sebastian Aho",
+    "price": "+168",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.441,
+    "flag": "⚠️ day-to-day — gametime call",
+    "g": "NYR @ CAR",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.58 adj. assists/game on PP/unit role (team GE 3.4)",
+    "oppDef": "🎯#25",
+    "player": "Andrei Svechnikov",
+    "price": "+172",
+    "team": "CAR"
+   },
+   {
+    "fair": 0.574,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "2.0 adj. SOG vs 1.5 line on grind pace",
+    "oppDef": "—",
+    "player": "Mark Scheifele",
+    "price": "+109",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.547,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.9 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.561] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Christian Dvorak",
+    "price": "+119",
+    "team": "PHI"
+   },
+   {
+    "fair": 0.527,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.8 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.545] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Cole Perfetti",
+    "price": "+128",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.485,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.517] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Josh Morrissey",
+    "price": "+148",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.475,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.509] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Owen Tippett",
+    "price": "+153",
+    "team": "PHI"
+   },
+   {
+    "fair": 0.538,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.71 adj. assists/game on PP/unit role (team GE 2.7)",
+    "oppDef": "—",
+    "player": "Mark Scheifele",
+    "price": "+123",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.464,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.498] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Gabriel Vilardi",
+    "price": "+159",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.436,
+    "flag": "",
+    "g": "PHI @ WPG",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.56 adj. assists/game on PP/unit role (team GE 2.7)",
+    "oppDef": "—",
+    "player": "Kyle Connor",
+    "price": "+175",
+    "team": "WPG"
+   },
+   {
+    "fair": 0.598,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.99 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#28",
+    "player": "Evgeni Malkin",
+    "price": "+101",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.549,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.89 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#28",
+    "player": "Erik Karlsson",
+    "price": "+118",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.551,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.87 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#28",
+    "player": "Sidney Crosby",
+    "price": "+118",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.522,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.542] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Evgeni Malkin",
+    "price": "+130",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.485,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.516] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Bryan Rust",
+    "price": "+148",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.496,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "🎯#28",
+    "player": "Bryan Rust",
+    "price": "+142",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.444,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.466] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Sidney Crosby",
+    "price": "+170",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.442,
+    "flag": "",
+    "g": "CHI @ PIT",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.464] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Erik Karlsson",
+    "price": "+171",
+    "team": "PIT"
+   },
+   {
+    "fair": 0.593,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.98 adj. assists/game on PP/unit role (team GE 3.5)",
+    "oppDef": "🛡️#8",
+    "player": "Martin Necas",
+    "price": "+102",
+    "team": "COL"
+   },
+   {
+    "fair": 0.587,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.97 adj. assists/game on PP/unit role (team GE 3.5)",
+    "oppDef": "🛡️#8",
+    "player": "Cale Makar",
+    "price": "+104",
+    "team": "COL"
+   },
+   {
+    "fair": 0.525,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.544] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Nazem Kadri",
+    "price": "+129",
+    "team": "COL"
+   },
+   {
+    "fair": 0.46,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.492] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Cale Makar",
+    "price": "+161",
+    "team": "COL"
+   },
+   {
+    "fair": 0.46,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.6 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.490] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Pavel Buchnevich",
+    "price": "+161",
+    "team": "STL"
+   },
+   {
+    "fair": 0.458,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.489] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Martin Necas",
+    "price": "+162",
+    "team": "COL"
+   },
+   {
+    "fair": 0.45,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.477] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Dylan Holloway",
+    "price": "+166",
+    "team": "STL"
+   },
+   {
+    "fair": 0.444,
+    "flag": "",
+    "g": "COL @ STL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.58 adj. assists/game on PP/unit role (team GE 3.5)",
+    "oppDef": "🛡️#8",
+    "player": "Nazem Kadri",
+    "price": "+170",
+    "team": "COL"
+   },
+   {
+    "fair": 0.271,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "1.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.550] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Joel Farabee",
+    "price": "+342",
+    "team": "CGY"
+   },
+   {
+    "fair": 0.528,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.546] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Roman Josi",
+    "price": "+127",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.522,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.542] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Morgan Frost",
+    "price": "+130",
+    "team": "CGY"
+   },
+   {
+    "fair": 0.471,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.507] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Steven Stamkos",
+    "price": "+155",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.457,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.486] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Matt Coronato",
+    "price": "+163",
+    "team": "CGY"
+   },
+   {
+    "fair": 0.47,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.62 adj. assists/game on PP/unit role (team GE 3.0)",
+    "oppDef": "—",
+    "player": "Roman Josi",
+    "price": "+156",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.459,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.61 adj. assists/game on PP/unit role (team GE 3.0)",
+    "oppDef": "—",
+    "player": "Ryan O'Reilly",
+    "price": "+162",
+    "team": "NSH"
+   },
+   {
+    "fair": 0.422,
+    "flag": "",
+    "g": "NSH @ CGY",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.4 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.433] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Mikael Backlund",
+    "price": "+184",
+    "team": "CGY"
+   },
+   {
+    "fair": 0.697,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "1.18 adj. assists/game on PP/unit role (team GE 3.3)",
+    "oppDef": "—",
+    "player": "Quinn Hughes",
+    "price": "-139",
+    "team": "MIN"
+   },
+   {
+    "fair": 0.678,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "1.14 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#1",
+    "player": "Connor McDavid",
+    "price": "-130",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.6,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.99 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#1",
+    "player": "Leon Draisaitl",
+    "price": "-100",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.57,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.94 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🛡️#1",
+    "player": "Evan Bouchard",
+    "price": "+111",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.573,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.9 adj. SOG vs 1.5 line on track-meet pace",
+    "oppDef": "—",
+    "player": "Ryan Nugent-Hopkins",
+    "price": "+109",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.737,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "YELLOW",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "3.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.555]",
+    "oppDef": "—",
+    "player": "Connor McDavid",
+    "price": "-159",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.522,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.541] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Evan Bouchard",
+    "price": "+130",
+    "team": "EDM"
+   },
+   {
+    "fair": 0.463,
+    "flag": "",
+    "g": "EDM @ MIN",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.496] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Joel Eriksson Ek",
+    "price": "+159",
+    "team": "MIN"
+   },
+   {
+    "fair": 0.549,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.90 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🎯#30",
+    "player": "Macklin Celebrini",
+    "price": "+118",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.571,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.577] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Matty Beniers",
+    "price": "+110",
+    "team": "SEA"
+   },
+   {
+    "fair": 0.473,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o3.5",
+    "market": "SOG",
+    "note": "3.7 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.508] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Macklin Celebrini",
+    "price": "+153",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.445,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Will Smith",
+    "price": "+169",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.665,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o1.5",
+    "market": "SOG",
+    "note": "2.4 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.419]",
+    "oppDef": "—",
+    "player": "Vince Dunn",
+    "price": "-124",
+    "team": "SEA"
+   },
+   {
+    "fair": 0.424,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.53 adj. assists/game on PP/unit role (team GE 3.1)",
+    "oppDef": "🎯#30",
+    "player": "Will Smith",
+    "price": "+183",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.398,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.3 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.406] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Tyler Toffoli",
+    "price": "+202",
+    "team": "SJS"
+   },
+   {
+    "fair": 0.379,
+    "flag": "",
+    "g": "SEA @ SJS",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.2 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.388] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Jordan Eberle",
+    "price": "+217",
+    "team": "SEA"
+   }
+  ]
+ },
+ "lab": [
+  [
+   "RB",
+   "J. Gibbs",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.701,
+   1.2,
+   1,
+   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration"
   ],
-  "header": {
-    "weather": [
-      "KC @ CIN \u2014 rain likely 78% \u00b7 run-lean shift, catch-rate dip",
-      "CHI @ MIA \u2014 wind 17 mph",
-      "ATL @ CLE \u2014 wind 13 mph",
-      "Indoor: TEN @ DET, LAC @ LV",
-      "All other games: wind 3\u201312 mph, neutral"
+  [
+   "RB",
+   "J. Gibbs",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "rush yards",
+   64.5,
+   0.685,
+   108.7,
+   0,
+   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration"
+  ],
+  [
+   "RB",
+   "K. Monangai",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.346,
+   0.4,
+   0,
+   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration"
+  ],
+  [
+   "RB",
+   "K. Monangai",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "rush yards",
+   64.5,
+   0.134,
+   34.6,
+   0,
+   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration"
+  ],
+  [
+   "QB",
+   "S. Sanders",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "pass yards",
+   249.5,
+   0.828,
+   424.3,
+   0,
+   "Opp pass 🎯#23 · ⚠️ Inflated +68% vs his two real starts · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "S. Sanders",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.753,
+   2.7,
+   0,
+   "⛔ indicator dark · Opp pass 🎯#23"
+  ],
+  [
+   "QB",
+   "J. Goff",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "pass yards",
+   249.5,
+   0.871,
+   311.6,
+   1,
+   "Opp pass #20 · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "J. Goff",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.456,
+   1.5,
+   0,
+   "✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "C. Williams",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "pass yards",
+   249.5,
+   0.81,
+   322.7,
+   1,
+   "Opp pass 🎯#24 · ⚠️ +27% elevated vs L3 · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "C. Williams",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.584,
+   2.0,
+   0,
+   "⛔ indicator dark · Opp pass 🎯#24"
+  ],
+  [
+   "QB",
+   "S. Darnold",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "pass yards",
+   249.5,
+   0.354,
+   224.4,
+   0,
+   "RED · Opp pass 🎯#29 · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "S. Darnold",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "pass TDs",
+   1.5,
+   0.288,
+   1.1,
+   0,
+   "RED · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "B. Purdy",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "pass yards",
+   249.5,
+   0.921,
+   345.8,
+   1,
+   "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "B. Purdy",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "pass TDs",
+   1.5,
+   0.712,
+   2.5,
+   0,
+   "⛔ indicator dark · Opp pass 🛡️#2"
+  ],
+  [
+   "Receiver",
+   "K. Concepcion",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "rec yards",
+   54.5,
+   0.584,
+   58.3,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.480)"
+  ],
+  [
+   "Receiver",
+   "K. Concepcion",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.34,
+   0.4,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.323) · Not Top-TD pick (B. Robinson is)"
+  ],
+  [
+   "Receiver",
+   "J. Jeudy",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "rec yards",
+   54.5,
+   0.343,
+   43.6,
+   0,
+   "RED · Opp pass 🎯#23 · de-shifted (scout 0.286)"
+  ],
+  [
+   "Receiver",
+   "J. Jeudy",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.419,
+   0.5,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.399)"
+  ],
+  [
+   "Receiver",
+   "A. St. Brown",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "rec yards",
+   54.5,
+   0.728,
+   76.8,
+   0,
+   "Opp pass #20 · de-shifted (scout 0.637)"
+  ],
+  [
+   "Receiver",
+   "A. St. Brown",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.347,
+   0.4,
+   0,
+   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is)"
+  ],
+  [
+   "Receiver",
+   "R. Odunze",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "rec yards",
+   54.5,
+   0.726,
+   72.8,
+   0,
+   "Opp pass 🎯#24 · de-shifted (scout 0.629) · hottest form on sheet"
+  ],
+  [
+   "Receiver",
+   "R. Odunze",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.607,
+   0.8,
+   1,
+   "Opp pass 🎯#24 · de-shifted (scout 0.571) · game Top-TD pick"
+  ],
+  [
+   "Receiver",
+   "J. Smith-Njigba",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "rec yards",
+   54.5,
+   0.59,
+   74.5,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.514) · ⚠️ Caution: projected for 29.7% of team targets — heavy workload concentration"
+  ],
+  [
+   "Receiver",
+   "J. Smith-Njigba",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.382,
+   0.4,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.363) · Not Top-TD pick (Charbonnet is)"
+  ],
+  [
+   "Receiver",
+   "C. Kupp",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "rec yards",
+   54.5,
+   0.16,
+   27.9,
+   0,
+   "RED · Opp pass 🎯#29 · de-shifted (scout 0.142)"
+  ],
+  [
+   "Receiver",
+   "C. Kupp",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.333,
+   0.4,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.316) · clears YELLOW by 0.033"
+  ],
+  [
+   "Receiver",
+   "G. Kittle",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "rec yards",
+   54.5,
+   0.326,
+   63.3,
+   0,
+   "RED after de-shift (scout 0.570 was inflated) · Opp pass 🛡️#2 · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration"
+  ],
+  [
+   "Receiver",
+   "G. Kittle",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.548,
+   1.1,
+   1,
+   "Opp pass 🛡️#2 · de-shifted (scout 0.663) · game Top-TD pick · best converter"
+  ],
+  [
+   "Receiver",
+   "K. Allen",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "rec yards",
+   54.5,
+   0.354,
+   44.5,
+   0,
+   "RED · Opp pass 🛡️#2 · de-shifted (scout 0.297)"
+  ],
+  [
+   "Receiver",
+   "K. Allen",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.305,
+   0.3,
+   0,
+   "Opp pass 🛡️#2 · de-shifted (scout 0.286) · thinnest Lab row — clears YELLOW by 0.005"
+  ]
+ ],
+ "meta": {
+  "labRows": 30,
+  "qualifying": "5 of 15",
+  "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 7, 4:00 PM ET pull",
+  "title": "Week 14 — December 10–14, 2026",
+  "top10Pool": "660 → 8 alive → 4 (TNF-only)"
+ },
+ "q1": [
+  [
+   "MIN @ NE",
+   "Thu",
+   "Q1 winner MIN −190 / NE +140 · spread MIN −0.5 · total 8.5 · team totals NE 0.5 / MIN 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "TB @ BAL",
+   "Early",
+   "Q1 winner BAL −125 / TB −105 · spread BAL −0.5 · total 7.5 · team totals BAL 4.5 / TB 4.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "NO @ CAR",
+   "Early",
+   "Q1 winner CAR −180 / NO +135 · spread CAR −0.5 · total 9.5 · team totals CAR 6.5 (NO: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "ATL @ CLE",
+   "Early",
+   "Q1 winner CLE −160 / ATL +120 · spread CLE −0.5 · total 6.5 · team totals CLE 3.5 / ATL 2.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "S. Sanders pass yds",
+     424.3
     ],
-    "keyNotes": [
-      "Penix OUT Week 14 \u2014 Andy Dalton starting for ATL",
-      "K. Gainwell (TB) on IR \u2014 his receptions row is dead",
-      "MIN QB pass props suppressed \u2014 verified starter Kirk Cousins, not the pipeline QB"
+    [
+     "K. Concepcion rec yds",
+     58.3
+    ],
+    [
+     "J. Jeudy rec yds",
+     43.6
     ]
-  }
+   ]
+  ],
+  [
+   "TEN @ DET",
+   "Early",
+   "Q1 winner DET −250 / TEN +175 · spread DET −1.5 · total 10.5 · team totals DET 6.5 / TEN 4.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "J. Gibbs rush yds",
+     108.7
+    ],
+    [
+     "J. Goff pass yds",
+     311.6
+    ],
+    [
+     "A. St. Brown rec yds",
+     76.8
+    ]
+   ]
+  ],
+  [
+   "CHI @ MIA",
+   "Early",
+   "Q1 winner CHI −426 / MIA +275 · spread CHI −3.5 · total 7.5 · team totals MIA 1.5 (CHI: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "C. Williams pass yds",
+     322.7
+    ],
+    [
+     "R. Odunze rec yds",
+     72.8
+    ],
+    [
+     "K. Monangai rush yds",
+     34.6
+    ]
+   ]
+  ],
+  [
+   "DEN @ NYJ",
+   "Early",
+   "Q1 winner DEN −150 / NYJ +115 · spread DEN −0.5 · total 7.5 · team totals NYJ 0.5 / DEN 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "IND @ PHI",
+   "Early",
+   "Q1 winner PHI −140 / IND +110 · spread PHI −0.5 · total 7.5 · team totals PHI 3.5 (IND: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "HOU @ WAS",
+   "Early",
+   "Q1 winner HOU −150 / WAS +115 · spread HOU −0.5 · total 8.5 · team totals WAS 2.5 / HOU 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "KC @ CIN",
+   "Early",
+   "Q1 winner KC −115 / CIN −115 · spread KC −0.5 · total 9.5 · team totals CIN 3.5 (KC: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "LAC @ LV",
+   "Late",
+   "Q1 winner LV −155 / LAC +120 · spread LV −0.5 · total 7.5 · team totals LV 4.5 / LAC 4.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "NYG @ SEA",
+   "Late",
+   "Q1 winner SEA −200 / NYG +145 · spread SEA −0.5 · total 7.5 · team totals SEA 3.5 / NYG 2.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "S. Darnold pass yds",
+     224.4
+    ],
+    [
+     "J. Smith-Njigba rec yds",
+     74.5
+    ],
+    [
+     "C. Kupp rec yds",
+     27.9
+    ]
+   ]
+  ],
+  [
+   "LA @ SF",
+   "Late",
+   "Q1 winner SF −165 / LA +125 · spread SF −0.5 · total 9.5 · team totals SF 6.5 / LA 4.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "B. Purdy pass yds",
+     345.8
+    ],
+    [
+     "G. Kittle rec yds",
+     63.3
+    ],
+    [
+     "K. Allen rec yds",
+     44.5
+    ]
+   ]
+  ],
+  [
+   "BUF @ GB",
+   "SNF",
+   "Q1 winner BUF −140 / GB +110 · spread BUF −0.5 · total 9.5 · team totals GB 3.5 / BUF 6.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "PIT @ JAX",
+   "Mon",
+   "Q1 winner JAX −190 / PIT +140 · spread JAX −0.5 · total 7.5 · team totals PIT 1.5 (JAX: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ]
+ ],
+ "top10": [
+  [
+   1,
+   "M. Hollins",
+   "NE",
+   "rec yards",
+   "o24.5",
+   -110,
+   0.692,
+   1.0,
+   6,
+   false,
+   "L5 53/36/48/32/42 · med 42 · faces 🛡️#6 pass D · ALT UP to 25.5 @ −105 still 100% L5"
+  ],
+  [
+   2,
+   "R. Stevenson",
+   "NE",
+   "receptions",
+   "o2.5",
+   -135,
+   0.934,
+   0.8,
+   6,
+   false,
+   "L5 3/3/1/4/4 · med 3.0 · faces 🛡️#6 pass D · one floor game (1 catch, W10)"
+  ],
+  [
+   3,
+   "A. Jones",
+   "MIN",
+   "anytime TD",
+   "Yes",
+   135,
+   0.33,
+   0.8,
+   20,
+   false,
+   "TD in 4/5 (0/1/1/1/1) · model fair_p 0.33 fails book bar — streak leg only"
+  ],
+  [
+   4,
+   "J. Addison",
+   "MIN",
+   "receptions",
+   "o2.5",
+   -145,
+   0.775,
+   0.6,
+   22,
+   false,
+   "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
+  ]
+ ]
 }
