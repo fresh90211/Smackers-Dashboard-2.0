@@ -1,0 +1,1856 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>Smackers Dashboard</title>
+<style>
+:root{--bg:#0b120e;--panel:#121d16;--panel2:#18261d;--ink:#eef5ee;--mut:#a7b8aa;--line:#2a3d30;--grn:#35d07f;--yel:#f2c94c;--red:#ef6a5a;--acc:#ffd34d;--chip:#1d2f23}
+@media(prefers-color-scheme:light){:root{--bg:#eef2ec;--panel:#fff;--panel2:#f4f7f2;--ink:#16221a;--mut:#5b6d5f;--line:#d3ddd2;--chip:#e7efe6;--acc:#9a6b00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,select,input{min-height:40px;font:inherit}button{cursor:pointer}
+.wrap{max-width:1180px;margin:auto;padding:18px 16px 48px}
+.hero{border:1px solid var(--line);background:linear-gradient(135deg,var(--panel2),var(--panel));border-radius:18px;padding:22px}
+.hero h1{margin:0;font-size:clamp(28px,5vw,46px);letter-spacing:-.02em}.hero p{color:var(--mut);max-width:75ch}
+.infoStrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.infoStrip section{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.infoStrip h2{margin:0 0 8px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
+.infoStrip ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px}
+.infoStrip li{overflow-wrap:anywhere}
+.labChips{display:flex;flex-wrap:wrap;gap:6px}
+.labChip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.labChip span{font-weight:400;color:var(--mut)}
+@media(max-width:760px){.infoStrip{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.kpi{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px}.kpi b{font-size:24px;display:block}.kpi span{color:var(--mut);font-size:13px}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+nav.tabs button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px}
+nav.tabs button[aria-selected=true]{background:var(--grn);color:#06130b;font-weight:700;border-color:var(--grn)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+label{font-size:13px;color:var(--mut);display:block}label output{color:var(--ink);font-weight:700}
+select,input[type=search],input[type=file]{width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px}
+input[type=range]{width:100%;accent-color:var(--grn)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}.GREEN{background:#123d26;color:#5eeaa0}.YELLOW{background:#3d3410;color:#ffd34d}.RED{background:#3d1a15;color:#ff9a8a}
+@media(prefers-color-scheme:light){.GREEN{background:#d9f5e5;color:#0a6b3a}.YELLOW{background:#fff1c2;color:#7a5b00}.RED{background:#ffe0da;color:#9c2b1d}}
+.shiftBadge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;vertical-align:1px}
+.shiftBadge.bump{background:#123d26;color:#5eeaa0}.shiftBadge.subtraction{background:#3d1a15;color:#ff9a8a}
+.shiftNums{font-weight:700}.shiftNums.bump{color:var(--grn)}.shiftNums.subtraction{color:var(--red)}
+@media(prefers-color-scheme:light){.shiftBadge.bump{background:#d9f5e5;color:#0a6b3a}.shiftBadge.subtraction{background:#ffe0da;color:#9c2b1d}.shiftNums.bump{color:#0a6b3a}.shiftNums.subtraction{color:#b3261e}}
+.bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--grn)}
+.note{color:var(--mut);font-size:13px}.noteLine{display:block}.cautionLine{display:block;margin-top:6px}
+.l5{font-weight:700}.l5good{color:var(--grn)}.l5bad{color:var(--red)}
+.edgeBadge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;vertical-align:1px;background:#123d26;color:#5eeaa0}
+.l5Alt{font-weight:600}.l5Alt.good{color:var(--grn)}.l5Alt.bad{color:var(--red)}
+@media(prefers-color-scheme:light){.l5good{color:#0a6b3a}.l5bad{color:#b3261e}.edgeBadge{background:#d9f5e5;color:#0a6b3a}.l5Alt.good{color:#0a6b3a}.l5Alt.bad{color:#b3261e}}.warn{border-left:4px solid var(--yel);padding:10px 12px;background:var(--panel2);border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px}
+.leg{display:block;width:100%;text-align:left;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;margin:8px 0}
+.leg[aria-pressed=true]{outline:2px solid var(--grn)} .big{font-size:34px;font-weight:800}
+.legName{display:block;font-size:21px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin-bottom:4px}
+.legTeam{color:var(--mut);font-size:15px;font-weight:700;letter-spacing:0}
+.leg .noteLine{margin-top:2px}
+.legMeta{display:block;margin-top:7px;font-weight:600}
+.legPrice{font-weight:800}
+.matchupLine{display:block;margin-top:5px;color:var(--mut);font-size:14px;font-weight:600}
+.toughFlag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#3d3410;color:#ffd34d}
+@media(prefers-color-scheme:light){.toughFlag{background:#fff1c2;color:#7a5b00}}
+.gamblyBar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 6px}
+.gamblyBar .btn2{text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.gamblyMsg{color:var(--mut);font-size:13px}
+.selCard{cursor:pointer}.selCard:focus-visible{outline:3px solid var(--acc);outline-offset:2px}.selCard[aria-pressed=true]{outline:2px solid var(--grn);background:var(--chip)}
+tr.selRow{cursor:pointer}tr.selRow:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+tr.selRow[aria-selected=true] td{background:var(--chip)}
+tr.selRow[aria-selected=true]{box-shadow:inset 0 0 0 2px var(--grn)}
+.selMark{color:var(--grn);font-weight:800}
+.btn{background:var(--grn);color:#06130b;border:0;border-radius:10px;padding:10px 16px;font-weight:700}.btn2{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
+code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;background:var(--panel2);padding:12px;border-radius:10px;font-size:12px}
+.sportGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.sportCard{text-align:left;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:200px;display:flex;flex-direction:column;gap:8px;width:100%}
+.sportCard:hover{border-color:var(--grn)}
+.sportCard:focus-visible,.backBtn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sportCard .icon{width:54px;height:54px;color:var(--acc)}
+.sportCard .icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sportCard h2{margin:2px 0 0;font-size:26px;letter-spacing:-.01em}
+.sportCard .section{font-weight:700;color:var(--grn)}
+.sportCard p{color:var(--mut);margin:0}
+.sportCard .go{margin-top:auto;padding-top:10px;font-weight:700}
+.backBtn{background:transparent;color:var(--grn);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:12px;font-weight:700}
+[hidden]{display:none!important}
+@media(max-width:760px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:8px}td{border:0;padding:5px 6px}td::before{content:attr(data-l)": ";color:var(--mut);font-size:12px;text-transform:uppercase}}
+</style></head><body><div class="wrap">
+<header class="hero"><div id="crumb"></div><h1 id="pageTitle">Smackers Dashboard</h1>
+<p id="metaLine"></p>
+<div class="infoStrip" id="infoStrip" hidden></div>
+<div class="kpis" id="kpis"></div>
+<p class="note" id="dataStatus">Using the data baked into this file. On Netlify, drop a <code>data.json</code> next to this page and it loads that instead — no HTML rebuild.</p>
+</header>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<main id="main"></main>
+<footer class="note" id="footNote">Analysis only — no bets placed. Thresholds are uncalibrated priors. Football book prices in this snapshot are the Dec 7, 4:00 PM ET Hard Rock pull and will have moved; re-price before using any leg.</footer>
+</div>
+<script>
+"use strict";
+/* ===== WEEKLY DATA — replace this block, or host data.json beside the page ===== */
+let DATA={
+ "allstar": [
+  [
+   "J. Gibbs",
+   "RB",
+   "DET",
+   19,
+   "vs TEN, Sun 1:00 PM",
+   32,
+   32.25,
+   null,
+   "🟢 GREEN — both modifiers (TEN rush #32, DET implied 32.25)"
+  ],
+  [
+   "C. McCaffrey",
+   "RB",
+   "SF",
+   16,
+   "vs LA, Sun 4:25 PM",
+   1,
+   26.0,
+   null,
+   "🟢 GREEN — Modifier B (SF implied 26.00, exactly at the line; LA rush #1)"
+  ],
+  [
+   "J. Williams",
+   "RB",
+   "DAL",
+   15,
+   "BYE — no Week 14 game",
+   null,
+   null,
+   null,
+   "No game — bye week"
+  ],
+  [
+   "C. Hubbard",
+   "RB",
+   "CAR",
+   14,
+   "vs NO, Sun 1:00 PM",
+   14,
+   25.75,
+   null,
+   "⚪ Passes NEITHER (NO rush #14; CAR implied 25.75, misses by 0.25)"
+  ],
+  [
+   "D. Henry",
+   "RB",
+   "BAL",
+   12,
+   "vs TB, Sun 1:00 PM",
+   11,
+   22.5,
+   null,
+   "⚪ Passes NEITHER (TB rush #11; BAL implied 22.50)"
+  ],
+  [
+   "B. Irving",
+   "RB",
+   "TB",
+   12,
+   "@ BAL, Sun 1:00 PM",
+   27,
+   20.5,
+   null,
+   "🟢 GREEN — Modifier A (BAL rush #27; TB implied 20.50 as the dog)"
+  ],
+  [
+   "J. Cook",
+   "RB",
+   "BUF",
+   12,
+   "@ GB, Sun 8:20 PM (SNF)",
+   21,
+   26.0,
+   null,
+   "🟢 GREEN — Modifier B (BUF implied 26.00, exactly at the line; GB rush #21)"
+  ],
+  [
+   "D. Swift",
+   "RB",
+   "CHI",
+   12,
+   "@ MIA, Sun 1:00 PM",
+   18,
+   30.25,
+   null,
+   "🟢 GREEN — Modifier B (CHI implied 30.25; MIA rush #18)"
+  ],
+  [
+   "K. Walker",
+   "RB",
+   "KC",
+   12,
+   "@ CIN, Sun 1:00 PM",
+   12,
+   25.0,
+   null,
+   "⚪ Passes NEITHER (CIN rush #12; KC implied 25.00)"
+  ],
+  [
+   "J. Smith-Njigba",
+   "WR",
+   "SEA",
+   11,
+   "vs NYG, Sun 4:25 PM",
+   29,
+   23.75,
+   null,
+   "🟢 GREEN — Modifier A (NYG pass #29; SEA implied 23.75)"
+  ]
+ ],
+ "flags": [
+  "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
+  "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
+  "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
+  "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
+  "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
+  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
+  "MIN QB pass props SUPPRESSED — pipeline C. Wentz ≠ verified starter Kirk Cousins.",
+  "⚠️ K. Gainwell (TB RB) ON IR (shoulder) — his receptions o4.5 row (fair_p 0.781) is DEAD. B. Tuten / P. Washington / B. Strange (JAX) OUT Week 13, Week 14 status unverified.",
+  "Game lines withheld: the game model (engine/games.py) is broken — no model spread/total/margin anywhere. Props come from the player engine only.",
+  "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
+  "⚠️ Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE — the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+ ],
+ "header": {
+  "weather": [
+   "KC @ CIN — rain likely 78% · run-lean shift, catch-rate dip",
+   "CHI @ MIA — wind 17 mph",
+   "ATL @ CLE — wind 13 mph",
+   "Indoor: TEN @ DET, LAC @ LV",
+   "All other games: wind 3–12 mph, neutral"
+  ],
+  "keyNotes": [
+   "Penix OUT Week 14 — Andy Dalton starting for ATL",
+   "K. Gainwell (TB) on IR — his receptions row is dead",
+   "MIN QB pass props suppressed — verified starter Kirk Cousins, not the pipeline QB"
+  ]
+ },
+ "gates": [
+  [
+   "MIN @ NE",
+   "MIN",
+   -4.5,
+   39.5,
+   22.0,
+   "NE #20",
+   "NE #22",
+   "No — Step 2 fail"
+  ],
+  [
+   "TB @ BAL",
+   "BAL",
+   -2.0,
+   43.0,
+   22.5,
+   "TB #11",
+   "TB #11",
+   "No — Gate-1 fail"
+  ],
+  [
+   "NO @ CAR",
+   "CAR",
+   -6.0,
+   45.5,
+   25.75,
+   "NO #14",
+   "NO #16",
+   "No — Step 2 fail"
+  ],
+  [
+   "ATL @ CLE",
+   "CLE",
+   -4.0,
+   36.5,
+   20.25,
+   "ATL #24 🎯",
+   "ATL #23 🎯",
+   "YES — all sections"
+  ],
+  [
+   "TEN @ DET",
+   "DET",
+   -10.0,
+   54.5,
+   32.25,
+   "TEN #32 🎯",
+   "TEN #20",
+   "YES — all sections"
+  ],
+  [
+   "CHI @ MIA",
+   "CHI",
+   -17.5,
+   43.0,
+   30.25,
+   "MIA #18",
+   "MIA #24 🎯",
+   "YES — all sections"
+  ],
+  [
+   "DEN @ NYJ",
+   "DEN",
+   -3.0,
+   41.5,
+   22.25,
+   "NYJ #25 🎯",
+   "NYJ #27 🎯",
+   "No — Gate-1 fail"
+  ],
+  [
+   "IND @ PHI",
+   "PHI",
+   -3.5,
+   43.5,
+   23.5,
+   "IND #16",
+   "IND #26 🎯",
+   "No — Gate-1 fail"
+  ],
+  [
+   "HOU @ WAS",
+   "HOU",
+   -3.5,
+   44.0,
+   23.75,
+   "WAS #15",
+   "WAS #17",
+   "No — Gate-1 fail"
+  ],
+  [
+   "KC @ CIN",
+   "KC",
+   -2.0,
+   48.0,
+   25.0,
+   "CIN #12",
+   "CIN #9 🛡️",
+   "No — Gate-1 fail"
+  ],
+  [
+   "LAC @ LV",
+   "LV",
+   -3.5,
+   44.5,
+   24.0,
+   "LAC #29 🎯",
+   "LAC #19",
+   "No — Gate-1 fail"
+  ],
+  [
+   "NYG @ SEA",
+   "SEA",
+   -7.0,
+   40.5,
+   23.75,
+   "NYG #13",
+   "NYG #29 🎯",
+   "YES — QB/Receiver only"
+  ],
+  [
+   "LA @ SF",
+   "SF",
+   -5.0,
+   47.0,
+   26.0,
+   "LA #1 🛡️",
+   "LA #2 🛡️",
+   "YES — all sections"
+  ],
+  [
+   "BUF @ GB",
+   "BUF",
+   -2.5,
+   49.5,
+   26.0,
+   "GB #21",
+   "GB #13",
+   "No — Gate-1 fail"
+  ],
+  [
+   "PIT @ JAX",
+   "JAX",
+   -6.5,
+   40.5,
+   23.5,
+   "PIT #3 🛡️",
+   "PIT #5 🛡️",
+   "No — Step 2 fail"
+  ]
+ ],
+ "lab": [
+  [
+   "RB",
+   "J. Gibbs",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.701,
+   1.2,
+   1,
+   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration"
+  ],
+  [
+   "RB",
+   "J. Gibbs",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "rush yards",
+   64.5,
+   0.685,
+   108.7,
+   0,
+   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration"
+  ],
+  [
+   "RB",
+   "K. Monangai",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.346,
+   0.4,
+   0,
+   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration"
+  ],
+  [
+   "RB",
+   "K. Monangai",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "rush yards",
+   64.5,
+   0.134,
+   34.6,
+   0,
+   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration"
+  ],
+  [
+   "QB",
+   "S. Sanders",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "pass yards",
+   249.5,
+   0.828,
+   424.3,
+   0,
+   "Opp pass 🎯#23 · ⚠️ Inflated +68% vs his two real starts · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "S. Sanders",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.753,
+   2.7,
+   0,
+   "⛔ indicator dark · Opp pass 🎯#23"
+  ],
+  [
+   "QB",
+   "J. Goff",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "pass yards",
+   249.5,
+   0.871,
+   311.6,
+   1,
+   "Opp pass #20 · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "J. Goff",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.456,
+   1.5,
+   0,
+   "✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "C. Williams",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "pass yards",
+   249.5,
+   0.81,
+   322.7,
+   1,
+   "Opp pass 🎯#24 · ⚠️ +27% elevated vs L3 · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "C. Williams",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "pass TDs",
+   1.5,
+   0.584,
+   2.0,
+   0,
+   "⛔ indicator dark · Opp pass 🎯#24"
+  ],
+  [
+   "QB",
+   "S. Darnold",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "pass yards",
+   249.5,
+   0.354,
+   224.4,
+   0,
+   "RED · Opp pass 🎯#29 · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "S. Darnold",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "pass TDs",
+   1.5,
+   0.288,
+   1.1,
+   0,
+   "RED · ✅ TD indicator LIT"
+  ],
+  [
+   "QB",
+   "B. Purdy",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "pass yards",
+   249.5,
+   0.921,
+   345.8,
+   1,
+   "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown"
+  ],
+  [
+   "QB",
+   "B. Purdy",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "pass TDs",
+   1.5,
+   0.712,
+   2.5,
+   0,
+   "⛔ indicator dark · Opp pass 🛡️#2"
+  ],
+  [
+   "Receiver",
+   "K. Concepcion",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "rec yards",
+   54.5,
+   0.584,
+   58.3,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.480)"
+  ],
+  [
+   "Receiver",
+   "K. Concepcion",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.34,
+   0.4,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.323) · Not Top-TD pick (B. Robinson is)"
+  ],
+  [
+   "Receiver",
+   "J. Jeudy",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "rec yards",
+   54.5,
+   0.343,
+   43.6,
+   0,
+   "RED · Opp pass 🎯#23 · de-shifted (scout 0.286)"
+  ],
+  [
+   "Receiver",
+   "J. Jeudy",
+   "CLE",
+   "ATL @ CLE",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.419,
+   0.5,
+   0,
+   "Opp pass 🎯#23 · de-shifted (scout 0.399)"
+  ],
+  [
+   "Receiver",
+   "A. St. Brown",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "rec yards",
+   54.5,
+   0.728,
+   76.8,
+   0,
+   "Opp pass #20 · de-shifted (scout 0.637)"
+  ],
+  [
+   "Receiver",
+   "A. St. Brown",
+   "DET",
+   "TEN @ DET",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.347,
+   0.4,
+   0,
+   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is)"
+  ],
+  [
+   "Receiver",
+   "R. Odunze",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "rec yards",
+   54.5,
+   0.726,
+   72.8,
+   0,
+   "Opp pass 🎯#24 · de-shifted (scout 0.629) · hottest form on sheet"
+  ],
+  [
+   "Receiver",
+   "R. Odunze",
+   "CHI",
+   "CHI @ MIA",
+   "Early",
+   "anytime TD",
+   0.5,
+   0.607,
+   0.8,
+   1,
+   "Opp pass 🎯#24 · de-shifted (scout 0.571) · game Top-TD pick"
+  ],
+  [
+   "Receiver",
+   "J. Smith-Njigba",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "rec yards",
+   54.5,
+   0.59,
+   74.5,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.514) · ⚠️ Caution: projected for 29.7% of team targets — heavy workload concentration"
+  ],
+  [
+   "Receiver",
+   "J. Smith-Njigba",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.382,
+   0.4,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.363) · Not Top-TD pick (Charbonnet is)"
+  ],
+  [
+   "Receiver",
+   "C. Kupp",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "rec yards",
+   54.5,
+   0.16,
+   27.9,
+   0,
+   "RED · Opp pass 🎯#29 · de-shifted (scout 0.142)"
+  ],
+  [
+   "Receiver",
+   "C. Kupp",
+   "SEA",
+   "NYG @ SEA",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.333,
+   0.4,
+   0,
+   "Opp pass 🎯#29 · de-shifted (scout 0.316) · clears YELLOW by 0.033"
+  ],
+  [
+   "Receiver",
+   "G. Kittle",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "rec yards",
+   54.5,
+   0.326,
+   63.3,
+   0,
+   "RED after de-shift (scout 0.570 was inflated) · Opp pass 🛡️#2 · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration"
+  ],
+  [
+   "Receiver",
+   "G. Kittle",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.548,
+   1.1,
+   1,
+   "Opp pass 🛡️#2 · de-shifted (scout 0.663) · game Top-TD pick · best converter"
+  ],
+  [
+   "Receiver",
+   "K. Allen",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "rec yards",
+   54.5,
+   0.354,
+   44.5,
+   0,
+   "RED · Opp pass 🛡️#2 · de-shifted (scout 0.297)"
+  ],
+  [
+   "Receiver",
+   "K. Allen",
+   "SF",
+   "LA @ SF",
+   "Late",
+   "anytime TD",
+   0.5,
+   0.305,
+   0.3,
+   0,
+   "Opp pass 🛡️#2 · de-shifted (scout 0.286) · thinnest Lab row — clears YELLOW by 0.005"
+  ]
+ ],
+ "meta": {
+  "labRows": 30,
+  "qualifying": "5 of 15",
+  "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 7, 4:00 PM ET pull",
+  "title": "Week 14 — December 10–14, 2026",
+  "top10Pool": "660 → 8 alive → 4 (TNF-only)"
+ },
+ "q1": [
+  [
+   "MIN @ NE",
+   "Thu",
+   "Q1 winner MIN −190 / NE +140 · spread MIN −0.5 · total 8.5 · team totals NE 0.5 / MIN 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "TB @ BAL",
+   "Early",
+   "Q1 winner BAL −125 / TB −105 · spread BAL −0.5 · total 7.5 · team totals BAL 4.5 / TB 4.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "NO @ CAR",
+   "Early",
+   "Q1 winner CAR −180 / NO +135 · spread CAR −0.5 · total 9.5 · team totals CAR 6.5 (NO: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "ATL @ CLE",
+   "Early",
+   "Q1 winner CLE −160 / ATL +120 · spread CLE −0.5 · total 6.5 · team totals CLE 3.5 / ATL 2.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "S. Sanders pass yds",
+     424.3
+    ],
+    [
+     "K. Concepcion rec yds",
+     58.3
+    ],
+    [
+     "J. Jeudy rec yds",
+     43.6
+    ]
+   ]
+  ],
+  [
+   "TEN @ DET",
+   "Early",
+   "Q1 winner DET −250 / TEN +175 · spread DET −1.5 · total 10.5 · team totals DET 6.5 / TEN 4.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "J. Gibbs rush yds",
+     108.7
+    ],
+    [
+     "J. Goff pass yds",
+     311.6
+    ],
+    [
+     "A. St. Brown rec yds",
+     76.8
+    ]
+   ]
+  ],
+  [
+   "CHI @ MIA",
+   "Early",
+   "Q1 winner CHI −426 / MIA +275 · spread CHI −3.5 · total 7.5 · team totals MIA 1.5 (CHI: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "C. Williams pass yds",
+     322.7
+    ],
+    [
+     "R. Odunze rec yds",
+     72.8
+    ],
+    [
+     "K. Monangai rush yds",
+     34.6
+    ]
+   ]
+  ],
+  [
+   "DEN @ NYJ",
+   "Early",
+   "Q1 winner DEN −150 / NYJ +115 · spread DEN −0.5 · total 7.5 · team totals NYJ 0.5 / DEN 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "IND @ PHI",
+   "Early",
+   "Q1 winner PHI −140 / IND +110 · spread PHI −0.5 · total 7.5 · team totals PHI 3.5 (IND: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "HOU @ WAS",
+   "Early",
+   "Q1 winner HOU −150 / WAS +115 · spread HOU −0.5 · total 8.5 · team totals WAS 2.5 / HOU 3.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "KC @ CIN",
+   "Early",
+   "Q1 winner KC −115 / CIN −115 · spread KC −0.5 · total 9.5 · team totals CIN 3.5 (KC: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "LAC @ LV",
+   "Late",
+   "Q1 winner LV −155 / LAC +120 · spread LV −0.5 · total 7.5 · team totals LV 4.5 / LAC 4.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "NYG @ SEA",
+   "Late",
+   "Q1 winner SEA −200 / NYG +145 · spread SEA −0.5 · total 7.5 · team totals SEA 3.5 / NYG 2.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "S. Darnold pass yds",
+     224.4
+    ],
+    [
+     "J. Smith-Njigba rec yds",
+     74.5
+    ],
+    [
+     "C. Kupp rec yds",
+     27.9
+    ]
+   ]
+  ],
+  [
+   "LA @ SF",
+   "Late",
+   "Q1 winner SF −165 / LA +125 · spread SF −0.5 · total 9.5 · team totals SF 6.5 / LA 4.5",
+   "No Q1 TD prices in cache for this slate",
+   [
+    [
+     "B. Purdy pass yds",
+     345.8
+    ],
+    [
+     "G. Kittle rec yds",
+     63.3
+    ],
+    [
+     "K. Allen rec yds",
+     44.5
+    ]
+   ]
+  ],
+  [
+   "BUF @ GB",
+   "SNF",
+   "Q1 winner BUF −140 / GB +110 · spread BUF −0.5 · total 9.5 · team totals GB 3.5 / BUF 6.5",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ],
+  [
+   "PIT @ JAX",
+   "Mon",
+   "Q1 winner JAX −190 / PIT +140 · spread JAX −0.5 · total 7.5 · team totals PIT 1.5 (JAX: no line in cache)",
+   "No Q1 TD prices in cache for this slate",
+   []
+  ]
+ ],
+ "top10": [
+  [
+   1,
+   "M. Hollins",
+   "NE",
+   "rec yards",
+   "o24.5",
+   -110,
+   0.692,
+   1,
+   6,
+   false,
+   "L5 53/36/48/32/42 · med 42 · faces 🛡️#6 pass D · ALT UP to 25.5 @ −105 still 100% L5"
+  ],
+  [
+   2,
+   "R. Stevenson",
+   "NE",
+   "receptions",
+   "o2.5",
+   -135,
+   0.934,
+   0.8,
+   6,
+   false,
+   "L5 3/3/1/4/4 · med 3.0 · faces 🛡️#6 pass D · one floor game (1 catch, W10)"
+  ],
+  [
+   3,
+   "A. Jones",
+   "MIN",
+   "anytime TD",
+   "Yes",
+   135,
+   0.33,
+   0.8,
+   20,
+   false,
+   "TD in 4/5 (0/1/1/1/1) · model fair_p 0.33 fails book bar — streak leg only"
+  ],
+  [
+   4,
+   "J. Addison",
+   "MIN",
+   "receptions",
+   "o2.5",
+   -145,
+   0.775,
+   0.6,
+   22,
+   false,
+   "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
+  ]
+ ],
+ "ice": {
+ "meta": {
+  "title": "Dec 8, 2026 — 10-game slate",
+  "cardStatus": "Dec 8 deep scout loaded · 10 games",
+  "sub": "Deep scout + 4:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+  "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)"
+ },
+ "games": [
+  {"g": "VGK @ MTL", "away": "VGK", "home": "MTL", "ge": [3.1, 3.2], "sog": [29, 23], "script": "grind", "lean": null, "goalies": [{"team": "VGK", "name": "Adin Hill", "status": "confirmed"}, {"team": "MTL", "name": "Jacob Fowler", "status": "confirmed"}], "flags": ["VGK: key skater Mark Stone is day-to-day — gametime call", "MTL: key skater Ivan Demidov is day-to-day — gametime call", "MTL: starting goalie Jacob Fowler (confirmed) differs from projected Jakub Dobes"], "special": "VGK converts 24.6% of power plays vs MTL's 78.2% kill; MTL converts 23.1% vs VGK's 81.4% kill", "note": ""},
+  {"g": "ANA @ OTT", "away": "ANA", "home": "OTT", "ge": [3.1, 3.6], "sog": [27, 30], "script": "coin-flip", "lean": {"team": "OTT", "light": "YELLOW", "reasons": ["goal expectancy diff 0.5", "special-teams edge favors OTT"]}, "goalies": [{"team": "ANA", "name": "Lukas Dostal", "status": "expected"}, {"team": "OTT", "name": "Linus Ullmark", "status": "confirmed"}], "flags": ["OTT: key skater William Eklund is OUT (scout pass)"], "special": "ANA converts 18.6% of power plays vs OTT's 75.7% kill; OTT converts 24.0% vs ANA's 76.4% kill", "note": ""},
+  {"g": "BOS @ FLA", "away": "BOS", "home": "FLA", "ge": [3.4, 2.9], "sog": [26, 30], "script": "coin-flip", "lean": {"team": "BOS", "light": "YELLOW", "reasons": ["goal expectancy diff 0.5", "goalie edge favors BOS (Jeremy Swayman 0.908 sv%, +0.34 saved)", "no roster flags on the pick"]}, "goalies": [{"team": "BOS", "name": "Jeremy Swayman", "status": "confirmed"}, {"team": "FLA", "name": "Jacob Markstrom", "status": "confirmed"}], "flags": [], "special": "BOS converts 23.4% of power plays vs FLA's 81.0% kill; FLA converts 19.5% vs BOS's 77.0% kill", "note": ""},
+  {"g": "NYR @ CAR", "away": "NYR", "home": "CAR", "ge": [2.8, 3.4], "sog": [22, 33], "script": "coin-flip", "lean": {"team": "CAR", "light": "YELLOW", "reasons": ["goal expectancy diff 0.6", "special-teams edge favors CAR"]}, "goalies": [{"team": "NYR", "name": "Dylan Garand", "status": "confirmed"}, {"team": "CAR", "name": "Pyotr Kochetkov", "status": "expected"}], "flags": ["NYR: key skater Pavel Dorofeyev is OUT (scout pass)", "NYR: starting goalie Dylan Garand (confirmed) differs from projected Igor Shesterkin", "CAR: key skater Nikolaj Ehlers is day-to-day — gametime call", "CAR: key skater Andrei Svechnikov is day-to-day — gametime call", "CAR: starting goalie Pyotr Kochetkov (expected) differs from projected Brandon Bussi"], "special": "NYR converts 24.7% of power plays vs CAR's 80.5% kill; CAR converts 24.9% vs NYR's 79.9% kill", "note": ""},
+  {"g": "PHI @ WPG", "away": "PHI", "home": "WPG", "ge": [3.0, 2.7], "sog": [25, 24], "script": "grind", "lean": null, "goalies": [{"team": "PHI", "name": "Joseph Woll", "status": "confirmed"}, {"team": "WPG", "name": "Nico Daws", "status": "confirmed"}], "flags": ["PHI: starting goalie Joseph Woll (confirmed) differs from projected Dan Vladar", "WPG: starting goalie Nico Daws (confirmed) differs from projected Eric Comrie"], "special": "PHI converts 15.7% of power plays vs WPG's 77.6% kill; WPG converts 18.5% vs PHI's 77.6% kill", "note": ""},
+  {"g": "CHI @ PIT", "away": "CHI", "home": "PIT", "ge": [2.7, 3.6], "sog": [24, 31], "script": "coin-flip", "lean": {"team": "PIT", "light": "YELLOW", "reasons": ["goal expectancy diff 0.9", "special-teams edge favors PIT"]}, "goalies": [{"team": "CHI", "name": "Spencer Knight", "status": "expected"}, {"team": "PIT", "name": "Sergei Murashov", "status": "confirmed"}], "flags": ["CHI: key skater Connor Bedard is OUT (scout pass)", "CHI: key skater Patrick Kane is OUT (scout pass)", "PIT: starting goalie Sergei Murashov (confirmed) differs from projected Arturs Silovs"], "special": "CHI converts 16.9% of power plays vs PIT's 81.4% kill; PIT converts 24.1% vs CHI's 83.6% kill", "note": ""},
+  {"g": "COL @ STL", "away": "COL", "home": "STL", "ge": [3.5, 2.4], "sog": [34, 24], "script": "track-meet", "lean": {"team": "COL", "light": "GREEN", "reasons": ["goal expectancy diff 1.1", "goalie edge favors COL (Scott Wedgewood 0.921 sv%, +0.60 saved)", "special-teams edge favors COL"]}, "goalies": [{"team": "COL", "name": "Scott Wedgewood", "status": "confirmed"}, {"team": "STL", "name": "Joel Hofer", "status": "confirmed"}], "flags": ["COL: key skater Nathan MacKinnon is OUT (scout pass)"], "special": "COL converts 17.1% of power plays vs STL's 76.7% kill; STL converts 17.6% vs COL's 84.6% kill", "note": ""},
+  {"g": "NSH @ CGY", "away": "NSH", "home": "CGY", "ge": [3.0, 2.8], "sog": [30, 30], "script": "track-meet", "lean": null, "goalies": [{"team": "NSH", "name": "Juuse Saros", "status": "confirmed"}, {"team": "CGY", "name": "Devin Cooley", "status": "confirmed"}], "flags": ["CGY: starting goalie Devin Cooley (confirmed) differs from projected Dustin Wolf"], "special": "NSH converts 23.1% of power plays vs CGY's 80.4% kill; CGY converts 16.2% vs NSH's 81.7% kill", "note": ""},
+  {"g": "EDM @ MIN", "away": "EDM", "home": "MIN", "ge": [3.1, 3.3], "sog": [31, 28], "script": "track-meet", "lean": null, "goalies": [{"team": "EDM", "name": "Devon Levi", "status": "expected"}, {"team": "MIN", "name": "Jesper Wallstedt", "status": "confirmed"}], "flags": ["EDM: key skater Zach Hyman is OUT (scout pass)", "EDM: starting goalie Devon Levi (expected) differs from projected Connor Ingram", "MIN: starting goalie Jesper Wallstedt (confirmed) differs from projected Filip Gustavsson"], "special": "EDM converts 30.6% of power plays vs MIN's 79.8% kill; MIN converts 25.2% vs EDM's 77.8% kill", "note": "explosion watch: elite PP edge (0.062) vs weak kill + EDM goalie at 0.874 sv% on 6.5 combined expectancy -- track-meet ceiling far above the median"},
+  {"g": "SEA @ SJS", "away": "SEA", "home": "SJS", "ge": [3.1, 3.1], "sog": [27, 27], "script": "coin-flip", "lean": null, "goalies": [{"team": "SEA", "name": "Nikke Kokko", "status": "expected"}, {"team": "SJS", "name": "Yaroslav Askarov", "status": "expected"}], "flags": ["SEA: key skater Jared McCann is OUT (scout pass)", "SEA: starting goalie Nikke Kokko (expected) differs from projected Joey Daccord"], "special": "SEA converts 19.5% of power plays vs SJS's 76.4% kill; SJS converts 21.2% vs SEA's 72.2% kill", "note": ""}
+ ],
+ "allstar": [
+  {"player": "Nathan MacKinnon", "team": "COL", "g": "COL @ STL", "oppDefWorst": 13, "teamTotal": 3.5, "status": "OUT", "note": "OUT (scout pass) — excluded everywhere"},
+  {"player": "Cole Caufield", "team": "MTL", "g": "VGK @ MTL", "oppDefWorst": 21, "teamTotal": 3.2, "status": "", "note": ""},
+  {"player": "Connor McDavid", "team": "EDM", "g": "EDM @ MIN", "oppDefWorst": 29, "teamTotal": 3.1, "status": "", "note": ""},
+  {"player": "Wyatt Johnston", "team": "DAL", "g": null, "oppDefWorst": null, "teamTotal": null, "status": "", "note": "No game tonight"},
+  {"player": "Macklin Celebrini", "team": "SJS", "g": "SEA @ SJS", "oppDefWorst": 10, "teamTotal": 3.2, "status": "", "note": "🟢 GREEN — both modifiers (Seattle 10th-worst goals-against defense; San Jose team total ~3.2)"},
+  {"player": "Kirill Kaprizov", "team": "MIN", "g": "EDM @ MIN", "oppDefWorst": 8, "teamTotal": 3.4, "status": "", "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.4)"},
+  {"player": "Jason Robertson", "team": "DAL", "g": null, "oppDefWorst": null, "teamTotal": null, "status": "", "note": "No game tonight"},
+  {"player": "Nikita Kucherov", "team": "TBL", "g": null, "oppDefWorst": null, "teamTotal": null, "status": "", "note": "No game tonight"},
+  {"player": "Steven Stamkos", "team": "NSH", "g": "NSH @ CGY", "oppDefWorst": 12, "teamTotal": 3.0, "status": "", "note": ""},
+  {"player": "Matt Boldy", "team": "MIN", "g": "EDM @ MIN", "oppDefWorst": 8, "teamTotal": 3.4, "status": "", "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.4)"}
+ ],
+ "topProps": [
+  {"g": "VGK @ MTL", "player": "Nick Suzuki", "team": "MTL", "market": "Assists", "line": "o0.5", "fair": 0.572, "price": "+110", "light": "RED", "oppDef": "—", "note": "0.94 adj. assists/game on PP/unit role (team GE 3.2)", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Jack Eichel", "team": "VGK", "market": "Assists", "line": "o0.5", "fair": 0.555, "price": "+116", "light": "RED", "oppDef": "🛡️#5", "note": "0.91 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Nick Suzuki", "team": "MTL", "market": "SOG", "line": "o2.5", "fair": 0.301, "price": "+299", "light": "RED", "oppDef": "—", "note": "2.0 adj. SOG vs 2.5 line on grind pace [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Lane Hutson", "team": "MTL", "market": "Assists", "line": "o0.5", "fair": 0.552, "price": "+117", "light": "RED", "oppDef": "—", "note": "0.86 adj. assists/game on PP/unit role (team GE 3.2)", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Juraj Slafkovský", "team": "MTL", "market": "SOG", "line": "o2.5", "fair": 0.293, "price": "+310", "light": "RED", "oppDef": "—", "note": "1.9 adj. SOG vs 2.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.572] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Mark Stone", "team": "VGK", "market": "Assists", "line": "o0.5", "fair": 0.556, "price": "+116", "light": "RED", "oppDef": "🛡️#5", "note": "0.80 adj. assists/game on PP/unit role (team GE 3.1)", "flag": "returning (day-to-day in the scout)"},
+  {"g": "VGK @ MTL", "player": "Cole Caufield", "team": "MTL", "market": "SOG", "line": "o2.5", "fair": 0.502, "price": "+139", "light": "RED", "oppDef": "—", "note": "2.8 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.527] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "VGK @ MTL", "player": "Mitch Marner", "team": "VGK", "market": "Assists", "line": "o0.5", "fair": 0.561, "price": "+114", "light": "RED", "oppDef": "🛡️#5", "note": "0.74 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Tim Stützle", "team": "OTT", "market": "Assists", "line": "o0.5", "fair": 0.553, "price": "+117", "light": "RED", "oppDef": "🎯#31", "note": "0.84 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Jake Sanderson", "team": "OTT", "market": "Assists", "line": "o0.5", "fair": 0.555, "price": "+116", "light": "RED", "oppDef": "🎯#31", "note": "0.82 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Jackson LaCombe", "team": "ANA", "market": "SOG", "line": "o1.5", "fair": 0.466, "price": "+158", "light": "RED", "oppDef": "—", "note": "1.7 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.500] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Drake Batherson", "team": "OTT", "market": "Assists", "line": "o0.5", "fair": 0.499, "price": "+141", "light": "RED", "oppDef": "🎯#31", "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Troy Terry", "team": "ANA", "market": "Assists", "line": "o0.5", "fair": 0.488, "price": "+146", "light": "RED", "oppDef": "—", "note": "0.65 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Dylan Cozens", "team": "OTT", "market": "SOG", "line": "o2.5", "fair": 0.445, "price": "+169", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Jackson LaCombe", "team": "ANA", "market": "Assists", "line": "o0.5", "fair": 0.455, "price": "+164", "light": "RED", "oppDef": "—", "note": "0.61 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "ANA @ OTT", "player": "Tim Stützle", "team": "OTT", "market": "SOG", "line": "o1.5", "fair": 0.687, "price": "-134", "light": "RED", "oppDef": "—", "note": "2.5 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.450]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "David Pastrnak", "team": "BOS", "market": "Assists", "line": "o0.5", "fair": 0.679, "price": "-130", "light": "RED", "oppDef": "🛡️#7", "note": "1.14 adj. assists/game on PP/unit role (team GE 3.4)", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Charlie McAvoy", "team": "BOS", "market": "Assists", "line": "o0.5", "fair": 0.549, "price": "+118", "light": "RED", "oppDef": "🛡️#7", "note": "0.90 adj. assists/game on PP/unit role (team GE 3.4)", "flag": ""},
+  {"g": "BOS @ FLA", "player": "JJ Peterka", "team": "BOS", "market": "SOG", "line": "o1.5", "fair": 0.543, "price": "+121", "light": "RED", "oppDef": "—", "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.556] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Brady Tkachuk", "team": "FLA", "market": "SOG", "line": "o3.5", "fair": 0.536, "price": "+124", "light": "RED", "oppDef": "—", "note": "3.9 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.554] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Brad Marchand", "team": "FLA", "market": "SOG", "line": "o1.5", "fair": 0.76, "price": "-173", "light": "YELLOW", "oppDef": "—", "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.539]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Sam Bennett", "team": "FLA", "market": "SOG", "line": "o2.5", "fair": 0.515, "price": "+133", "light": "RED", "oppDef": "—", "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.537] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Sam Reinhart", "team": "FLA", "market": "SOG", "line": "o2.5", "fair": 0.495, "price": "+142", "light": "RED", "oppDef": "—", "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.524] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "BOS @ FLA", "player": "Carter Verhaeghe", "team": "FLA", "market": "SOG", "line": "o2.5", "fair": 0.452, "price": "+166", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.480] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NYR @ CAR", "player": "J.T. Miller", "team": "NYR", "market": "SOG", "line": "o1.5", "fair": 0.522, "price": "+130", "light": "RED", "oppDef": "—", "note": "1.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.544] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NYR @ CAR", "player": "Sebastian Aho", "team": "CAR", "market": "Assists", "line": "o0.5", "fair": 0.558, "price": "+115", "light": "RED", "oppDef": "🎯#25", "note": "0.78 adj. assists/game on PP/unit role (team GE 3.4)", "flag": ""},
+  {"g": "NYR @ CAR", "player": "Alexis Lafrenière", "team": "NYR", "market": "SOG", "line": "o2.5", "fair": 0.239, "price": "+402", "light": "RED", "oppDef": "—", "note": "1.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.514] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NYR @ CAR", "player": "Andrei Svechnikov", "team": "CAR", "market": "SOG", "line": "o2.5", "fair": 0.463, "price": "+159", "light": "RED", "oppDef": "—", "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.497] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": "⚠️ day-to-day — gametime call"},
+  {"g": "NYR @ CAR", "player": "Nikolaj Ehlers", "team": "CAR", "market": "SOG", "line": "o2.5", "fair": 0.455, "price": "+164", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.485] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": "⚠️ day-to-day — gametime call"},
+  {"g": "NYR @ CAR", "player": "Nikolaj Ehlers", "team": "CAR", "market": "Assists", "line": "o0.5", "fair": 0.482, "price": "+149", "light": "RED", "oppDef": "🎯#25", "note": "0.64 adj. assists/game on PP/unit role (team GE 3.4)", "flag": "⚠️ day-to-day — gametime call"},
+  {"g": "NYR @ CAR", "player": "Sebastian Aho", "team": "CAR", "market": "SOG", "line": "o2.5", "fair": 0.447, "price": "+168", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.470] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NYR @ CAR", "player": "Andrei Svechnikov", "team": "CAR", "market": "Assists", "line": "o0.5", "fair": 0.441, "price": "+172", "light": "RED", "oppDef": "🎯#25", "note": "0.58 adj. assists/game on PP/unit role (team GE 3.4)", "flag": "⚠️ day-to-day — gametime call"},
+  {"g": "PHI @ WPG", "player": "Mark Scheifele", "team": "WPG", "market": "SOG", "line": "o1.5", "fair": 0.574, "price": "+109", "light": "RED", "oppDef": "—", "note": "2.0 adj. SOG vs 1.5 line on grind pace", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Christian Dvorak", "team": "PHI", "market": "SOG", "line": "o1.5", "fair": 0.547, "price": "+119", "light": "RED", "oppDef": "—", "note": "1.9 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.561] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Cole Perfetti", "team": "WPG", "market": "SOG", "line": "o1.5", "fair": 0.527, "price": "+128", "light": "RED", "oppDef": "—", "note": "1.8 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.545] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Josh Morrissey", "team": "WPG", "market": "SOG", "line": "o1.5", "fair": 0.485, "price": "+148", "light": "RED", "oppDef": "—", "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.517] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Owen Tippett", "team": "PHI", "market": "SOG", "line": "o2.5", "fair": 0.475, "price": "+153", "light": "RED", "oppDef": "—", "note": "2.7 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.509] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Mark Scheifele", "team": "WPG", "market": "Assists", "line": "o0.5", "fair": 0.538, "price": "+123", "light": "RED", "oppDef": "—", "note": "0.71 adj. assists/game on PP/unit role (team GE 2.7)", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Gabriel Vilardi", "team": "WPG", "market": "SOG", "line": "o1.5", "fair": 0.464, "price": "+159", "light": "RED", "oppDef": "—", "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.498] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "PHI @ WPG", "player": "Kyle Connor", "team": "WPG", "market": "Assists", "line": "o0.5", "fair": 0.436, "price": "+175", "light": "RED", "oppDef": "—", "note": "0.56 adj. assists/game on PP/unit role (team GE 2.7)", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Evgeni Malkin", "team": "PIT", "market": "Assists", "line": "o0.5", "fair": 0.598, "price": "+101", "light": "RED", "oppDef": "🎯#28", "note": "0.99 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Erik Karlsson", "team": "PIT", "market": "Assists", "line": "o0.5", "fair": 0.549, "price": "+118", "light": "RED", "oppDef": "🎯#28", "note": "0.89 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Sidney Crosby", "team": "PIT", "market": "Assists", "line": "o0.5", "fair": 0.551, "price": "+118", "light": "RED", "oppDef": "🎯#28", "note": "0.87 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Evgeni Malkin", "team": "PIT", "market": "SOG", "line": "o2.5", "fair": 0.522, "price": "+130", "light": "RED", "oppDef": "—", "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.542] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Bryan Rust", "team": "PIT", "market": "SOG", "line": "o2.5", "fair": 0.485, "price": "+148", "light": "RED", "oppDef": "—", "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.516] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Bryan Rust", "team": "PIT", "market": "Assists", "line": "o0.5", "fair": 0.496, "price": "+142", "light": "RED", "oppDef": "🎯#28", "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Sidney Crosby", "team": "PIT", "market": "SOG", "line": "o2.5", "fair": 0.444, "price": "+170", "light": "RED", "oppDef": "—", "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.466] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "CHI @ PIT", "player": "Erik Karlsson", "team": "PIT", "market": "SOG", "line": "o2.5", "fair": 0.442, "price": "+171", "light": "RED", "oppDef": "—", "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.464] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Martin Necas", "team": "COL", "market": "Assists", "line": "o0.5", "fair": 0.593, "price": "+102", "light": "RED", "oppDef": "🛡️#8", "note": "0.98 adj. assists/game on PP/unit role (team GE 3.5)", "flag": ""},
+  {"g": "COL @ STL", "player": "Cale Makar", "team": "COL", "market": "Assists", "line": "o0.5", "fair": 0.587, "price": "+104", "light": "RED", "oppDef": "🛡️#8", "note": "0.97 adj. assists/game on PP/unit role (team GE 3.5)", "flag": ""},
+  {"g": "COL @ STL", "player": "Nazem Kadri", "team": "COL", "market": "SOG", "line": "o2.5", "fair": 0.525, "price": "+129", "light": "RED", "oppDef": "—", "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.544] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Cale Makar", "team": "COL", "market": "SOG", "line": "o2.5", "fair": 0.46, "price": "+161", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.492] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Pavel Buchnevich", "team": "STL", "market": "SOG", "line": "o1.5", "fair": 0.46, "price": "+161", "light": "RED", "oppDef": "—", "note": "1.6 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.490] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Martin Necas", "team": "COL", "market": "SOG", "line": "o2.5", "fair": 0.458, "price": "+162", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.489] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Dylan Holloway", "team": "STL", "market": "SOG", "line": "o2.5", "fair": 0.45, "price": "+166", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.477] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "COL @ STL", "player": "Nazem Kadri", "team": "COL", "market": "Assists", "line": "o0.5", "fair": 0.444, "price": "+170", "light": "RED", "oppDef": "🛡️#8", "note": "0.58 adj. assists/game on PP/unit role (team GE 3.5)", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Joel Farabee", "team": "CGY", "market": "SOG", "line": "o2.5", "fair": 0.271, "price": "+342", "light": "RED", "oppDef": "—", "note": "1.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.550] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Roman Josi", "team": "NSH", "market": "SOG", "line": "o2.5", "fair": 0.528, "price": "+127", "light": "RED", "oppDef": "—", "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.546] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Morgan Frost", "team": "CGY", "market": "SOG", "line": "o1.5", "fair": 0.522, "price": "+130", "light": "RED", "oppDef": "—", "note": "1.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.542] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Steven Stamkos", "team": "NSH", "market": "SOG", "line": "o2.5", "fair": 0.471, "price": "+155", "light": "RED", "oppDef": "—", "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.507] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Matt Coronato", "team": "CGY", "market": "SOG", "line": "o2.5", "fair": 0.457, "price": "+163", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.486] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Roman Josi", "team": "NSH", "market": "Assists", "line": "o0.5", "fair": 0.47, "price": "+156", "light": "RED", "oppDef": "—", "note": "0.62 adj. assists/game on PP/unit role (team GE 3.0)", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Ryan O'Reilly", "team": "NSH", "market": "Assists", "line": "o0.5", "fair": 0.459, "price": "+162", "light": "RED", "oppDef": "—", "note": "0.61 adj. assists/game on PP/unit role (team GE 3.0)", "flag": ""},
+  {"g": "NSH @ CGY", "player": "Mikael Backlund", "team": "CGY", "market": "SOG", "line": "o2.5", "fair": 0.422, "price": "+184", "light": "RED", "oppDef": "—", "note": "2.4 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.433] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Quinn Hughes", "team": "MIN", "market": "Assists", "line": "o0.5", "fair": 0.697, "price": "-139", "light": "RED", "oppDef": "—", "note": "1.18 adj. assists/game on PP/unit role (team GE 3.3)", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Connor McDavid", "team": "EDM", "market": "Assists", "line": "o0.5", "fair": 0.678, "price": "-130", "light": "RED", "oppDef": "🛡️#1", "note": "1.14 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Leon Draisaitl", "team": "EDM", "market": "Assists", "line": "o0.5", "fair": 0.6, "price": "-100", "light": "RED", "oppDef": "🛡️#1", "note": "0.99 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Evan Bouchard", "team": "EDM", "market": "Assists", "line": "o0.5", "fair": 0.57, "price": "+111", "light": "RED", "oppDef": "🛡️#1", "note": "0.94 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Ryan Nugent-Hopkins", "team": "EDM", "market": "SOG", "line": "o1.5", "fair": 0.573, "price": "+109", "light": "RED", "oppDef": "—", "note": "1.9 adj. SOG vs 1.5 line on track-meet pace", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Connor McDavid", "team": "EDM", "market": "SOG", "line": "o2.5", "fair": 0.737, "price": "-159", "light": "YELLOW", "oppDef": "—", "note": "3.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.555]", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Evan Bouchard", "team": "EDM", "market": "SOG", "line": "o2.5", "fair": 0.522, "price": "+130", "light": "RED", "oppDef": "—", "note": "2.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.541] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "EDM @ MIN", "player": "Joel Eriksson Ek", "team": "MIN", "market": "SOG", "line": "o2.5", "fair": 0.463, "price": "+159", "light": "RED", "oppDef": "—", "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.496] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Macklin Celebrini", "team": "SJS", "market": "Assists", "line": "o0.5", "fair": 0.549, "price": "+118", "light": "RED", "oppDef": "🎯#30", "note": "0.90 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Matty Beniers", "team": "SEA", "market": "SOG", "line": "o1.5", "fair": 0.571, "price": "+110", "light": "RED", "oppDef": "—", "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.577] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Macklin Celebrini", "team": "SJS", "market": "SOG", "line": "o3.5", "fair": 0.473, "price": "+153", "light": "RED", "oppDef": "—", "note": "3.7 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.508] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Will Smith", "team": "SJS", "market": "SOG", "line": "o2.5", "fair": 0.445, "price": "+169", "light": "RED", "oppDef": "—", "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Vince Dunn", "team": "SEA", "market": "SOG", "line": "o1.5", "fair": 0.665, "price": "-124", "light": "RED", "oppDef": "—", "note": "2.4 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.419]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Will Smith", "team": "SJS", "market": "Assists", "line": "o0.5", "fair": 0.424, "price": "+183", "light": "RED", "oppDef": "🎯#30", "note": "0.53 adj. assists/game on PP/unit role (team GE 3.1)", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Tyler Toffoli", "team": "SJS", "market": "SOG", "line": "o2.5", "fair": 0.398, "price": "+202", "light": "RED", "oppDef": "—", "note": "2.3 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.406] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""},
+  {"g": "SEA @ SJS", "player": "Jordan Eberle", "team": "SEA", "market": "SOG", "line": "o2.5", "fair": 0.379, "price": "+217", "light": "RED", "oppDef": "—", "note": "2.2 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.388] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]", "flag": ""}
+ ],
+ "assists": [
+  {"player": "Quinn Hughes", "team": "MIN", "g": "EDM @ MIN", "fair": 0.697, "light": "GREEN", "price": "-139", "fire": true, "adj": 1.18, "teamGE": 3.3, "oppDef": "—", "flag": ""},
+  {"player": "David Pastrnak", "team": "BOS", "g": "BOS @ FLA", "fair": 0.679, "light": "GREEN", "price": "-130", "fire": true, "adj": 1.14, "teamGE": 3.4, "oppDef": "🛡️#7", "flag": ""},
+  {"player": "Connor McDavid", "team": "EDM", "g": "EDM @ MIN", "fair": 0.678, "light": "GREEN", "price": "-130", "fire": true, "adj": 1.14, "teamGE": 3.1, "oppDef": "🛡️#1", "flag": ""},
+  {"player": "Leon Draisaitl", "team": "EDM", "g": "EDM @ MIN", "fair": 0.6, "light": "YELLOW", "price": "-100", "fire": true, "adj": 0.99, "teamGE": 3.1, "oppDef": "🛡️#1", "flag": ""},
+  {"player": "Evgeni Malkin", "team": "PIT", "g": "CHI @ PIT", "fair": 0.598, "light": "YELLOW", "price": "+101", "fire": true, "adj": 0.98, "teamGE": 3.6, "oppDef": "🎯#28", "flag": ""},
+  {"player": "Martin Necas", "team": "COL", "g": "COL @ STL", "fair": 0.593, "light": "YELLOW", "price": "+102", "fire": true, "adj": 0.98, "teamGE": 3.5, "oppDef": "🛡️#8", "flag": ""},
+  {"player": "Cale Makar", "team": "COL", "g": "COL @ STL", "fair": 0.587, "light": "YELLOW", "price": "+104", "fire": true, "adj": 0.97, "teamGE": 3.5, "oppDef": "🛡️#8", "flag": ""},
+  {"player": "Nick Suzuki", "team": "MTL", "g": "VGK @ MTL", "fair": 0.572, "light": "YELLOW", "price": "+110", "fire": true, "adj": 0.94, "teamGE": 3.2, "oppDef": "—", "flag": ""},
+  {"player": "Evan Bouchard", "team": "EDM", "g": "EDM @ MIN", "fair": 0.57, "light": "YELLOW", "price": "+111", "fire": true, "adj": 0.94, "teamGE": 3.1, "oppDef": "🛡️#1", "flag": ""},
+  {"player": "Mitch Marner", "team": "VGK", "g": "VGK @ MTL", "fair": 0.561, "light": "YELLOW", "price": "+114", "fire": true, "adj": 0.74, "teamGE": 3.1, "oppDef": "🛡️#5", "flag": ""},
+  {"player": "Sebastian Aho", "team": "CAR", "g": "NYR @ CAR", "fair": 0.558, "light": "YELLOW", "price": "+115", "fire": false, "adj": 0.78, "teamGE": 3.4, "oppDef": "🎯#25", "flag": ""},
+  {"player": "Mark Stone", "team": "VGK", "g": "VGK @ MTL", "fair": 0.556, "light": "YELLOW", "price": "+116", "fire": false, "adj": 0.8, "teamGE": 3.1, "oppDef": "🛡️#5", "flag": "returning (day-to-day in the scout)"},
+  {"player": "Jake Sanderson", "team": "OTT", "g": "ANA @ OTT", "fair": 0.555, "light": "YELLOW", "price": "+116", "fire": false, "adj": 0.82, "teamGE": 3.6, "oppDef": "🎯#31", "flag": ""},
+  {"player": "Jack Eichel", "team": "VGK", "g": "VGK @ MTL", "fair": 0.555, "light": "YELLOW", "price": "+116", "fire": false, "adj": 0.91, "teamGE": 3.1, "oppDef": "🛡️#5", "flag": ""},
+  {"player": "Tim Stützle", "team": "OTT", "g": "ANA @ OTT", "fair": 0.553, "light": "YELLOW", "price": "+117", "fire": false, "adj": 0.84, "teamGE": 3.6, "oppDef": "🎯#31", "flag": ""},
+  {"player": "Lane Hutson", "team": "MTL", "g": "VGK @ MTL", "fair": 0.552, "light": "YELLOW", "price": "+117", "fire": false, "adj": 0.86, "teamGE": 3.2, "oppDef": "—", "flag": ""},
+  {"player": "Sidney Crosby", "team": "PIT", "g": "CHI @ PIT", "fair": 0.551, "light": "YELLOW", "price": "+118", "fire": false, "adj": 0.87, "teamGE": 3.6, "oppDef": "🎯#28", "flag": ""}
+ ],
+ "goals": [
+  {"player": "Connor McDavid", "team": "EDM", "g": "EDM @ MIN", "fair": 0.453, "light": "GREEN", "price": "+165", "fire": true, "oppDef": "🛡️#1", "flag": ""},
+  {"player": "Macklin Celebrini", "team": "SJS", "g": "SEA @ SJS", "fair": 0.422, "light": "GREEN", "price": "+184", "fire": true, "oppDef": "🎯#30", "flag": ""},
+  {"player": "Kirill Kaprizov", "team": "MIN", "g": "EDM @ MIN", "fair": 0.389, "light": "GREEN", "price": "+208", "fire": true, "oppDef": "—", "flag": ""},
+  {"player": "Seth Jarvis", "team": "CAR", "g": "NYR @ CAR", "fair": 0.388, "light": "GREEN", "price": "+210", "fire": true, "oppDef": "🎯#25", "flag": ""},
+  {"player": "Matt Boldy", "team": "MIN", "g": "EDM @ MIN", "fair": 0.374, "light": "GREEN", "price": "+221", "fire": true, "oppDef": "—", "flag": ""},
+  {"player": "Cutter Gauthier", "team": "ANA", "g": "ANA @ OTT", "fair": 0.367, "light": "GREEN", "price": "+227", "fire": true, "oppDef": "—", "flag": ""},
+  {"player": "Filip Forsberg", "team": "NSH", "g": "NSH @ CGY", "fair": 0.349, "light": "YELLOW", "price": "+244", "fire": true, "oppDef": "—", "flag": ""},
+  {"player": "Brady Tkachuk", "team": "FLA", "g": "BOS @ FLA", "fair": 0.344, "light": "YELLOW", "price": "+249", "fire": true, "oppDef": "🛡️#4", "flag": ""},
+  {"player": "Evgeni Malkin", "team": "PIT", "g": "CHI @ PIT", "fair": 0.341, "light": "YELLOW", "price": "+252", "fire": true, "oppDef": "🎯#28", "flag": ""},
+  {"player": "Will Smith", "team": "SJS", "g": "SEA @ SJS", "fair": 0.337, "light": "YELLOW", "price": "+257", "fire": false, "oppDef": "🎯#30", "flag": ""},
+  {"player": "Nazem Kadri", "team": "COL", "g": "COL @ STL", "fair": 0.337, "light": "YELLOW", "price": "+256", "fire": true, "oppDef": "🛡️#8", "flag": ""},
+  {"player": "Steven Stamkos", "team": "NSH", "g": "NSH @ CGY", "fair": 0.335, "light": "YELLOW", "price": "+259", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Sebastian Aho", "team": "CAR", "g": "NYR @ CAR", "fair": 0.334, "light": "YELLOW", "price": "+260", "fire": false, "oppDef": "🎯#25", "flag": ""},
+  {"player": "Tim Stützle", "team": "OTT", "g": "ANA @ OTT", "fair": 0.333, "light": "YELLOW", "price": "+260", "fire": false, "oppDef": "🎯#31", "flag": ""},
+  {"player": "Leon Draisaitl", "team": "EDM", "g": "EDM @ MIN", "fair": 0.333, "light": "YELLOW", "price": "+261", "fire": false, "oppDef": "🛡️#1", "flag": ""},
+  {"player": "Sam Bennett", "team": "FLA", "g": "BOS @ FLA", "fair": 0.333, "light": "YELLOW", "price": "+261", "fire": false, "oppDef": "🛡️#4", "flag": ""},
+  {"player": "Brad Marchand", "team": "FLA", "g": "BOS @ FLA", "fair": 0.333, "light": "YELLOW", "price": "+261", "fire": false, "oppDef": "🛡️#4", "flag": ""},
+  {"player": "Dylan Larkin", "team": "MTL", "g": "VGK @ MTL", "fair": 0.333, "light": "YELLOW", "price": "+261", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Brock Nelson", "team": "COL", "g": "COL @ STL", "fair": 0.333, "light": "YELLOW", "price": "+260", "fire": false, "oppDef": "🛡️#8", "flag": ""},
+  {"player": "Nikolaj Ehlers", "team": "CAR", "g": "NYR @ CAR", "fair": 0.333, "light": "YELLOW", "price": "+260", "fire": false, "oppDef": "🎯#25", "flag": "⚠️ day-to-day — gametime call"},
+  {"player": "Dylan Cozens", "team": "OTT", "g": "ANA @ OTT", "fair": 0.332, "light": "YELLOW", "price": "+262", "fire": false, "oppDef": "🎯#31", "flag": ""},
+  {"player": "Sidney Crosby", "team": "PIT", "g": "CHI @ PIT", "fair": 0.332, "light": "YELLOW", "price": "+261", "fire": false, "oppDef": "🎯#28", "flag": ""},
+  {"player": "Andrei Svechnikov", "team": "CAR", "g": "NYR @ CAR", "fair": 0.332, "light": "YELLOW", "price": "+262", "fire": false, "oppDef": "🎯#25", "flag": "⚠️ day-to-day — gametime call"},
+  {"player": "Cole Caufield", "team": "MTL", "g": "VGK @ MTL", "fair": 0.331, "light": "YELLOW", "price": "+262", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Martin Necas", "team": "COL", "g": "COL @ STL", "fair": 0.331, "light": "YELLOW", "price": "+262", "fire": false, "oppDef": "🛡️#8", "flag": ""},
+  {"player": "Kyle Connor", "team": "WPG", "g": "PHI @ WPG", "fair": 0.331, "light": "YELLOW", "price": "+262", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "David Pastrnak", "team": "BOS", "g": "BOS @ FLA", "fair": 0.33, "light": "YELLOW", "price": "+264", "fire": false, "oppDef": "🛡️#7", "flag": ""},
+  {"player": "Jack Eichel", "team": "VGK", "g": "VGK @ MTL", "fair": 0.33, "light": "YELLOW", "price": "+264", "fire": false, "oppDef": "🛡️#5", "flag": ""},
+  {"player": "Leo Carlsson", "team": "ANA", "g": "ANA @ OTT", "fair": 0.328, "light": "YELLOW", "price": "+266", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Bryan Rust", "team": "PIT", "g": "CHI @ PIT", "fair": 0.328, "light": "YELLOW", "price": "+265", "fire": false, "oppDef": "🎯#28", "flag": ""},
+  {"player": "Drake Batherson", "team": "OTT", "g": "ANA @ OTT", "fair": 0.321, "light": "YELLOW", "price": "+274", "fire": false, "oppDef": "🎯#31", "flag": ""},
+  {"player": "Jackson Blake", "team": "CAR", "g": "NYR @ CAR", "fair": 0.317, "light": "YELLOW", "price": "+279", "fire": false, "oppDef": "🎯#25", "flag": ""},
+  {"player": "Sam Reinhart", "team": "FLA", "g": "BOS @ FLA", "fair": 0.309, "light": "YELLOW", "price": "+288", "fire": false, "oppDef": "🛡️#4", "flag": ""},
+  {"player": "Morgan Geekie", "team": "BOS", "g": "BOS @ FLA", "fair": 0.308, "light": "YELLOW", "price": "+290", "fire": false, "oppDef": "🛡️#7", "flag": ""},
+  {"player": "Joel Eriksson Ek", "team": "MIN", "g": "EDM @ MIN", "fair": 0.307, "light": "YELLOW", "price": "+291", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Jordan Eberle", "team": "SEA", "g": "SEA @ SJS", "fair": 0.303, "light": "YELLOW", "price": "+296", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Owen Tippett", "team": "PHI", "g": "PHI @ WPG", "fair": 0.303, "light": "YELLOW", "price": "+295", "fire": false, "oppDef": "🎯#24", "flag": ""},
+  {"player": "Dylan Holloway", "team": "STL", "g": "COL @ STL", "fair": 0.299, "light": "YELLOW", "price": "+302", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Mark Stone", "team": "VGK", "g": "VGK @ MTL", "fair": 0.295, "light": "YELLOW", "price": "+306", "fire": false, "oppDef": "🛡️#5", "flag": "returning (day-to-day in the scout)"},
+  {"player": "Troy Terry", "team": "ANA", "g": "ANA @ OTT", "fair": 0.291, "light": "YELLOW", "price": "+313", "fire": false, "oppDef": "—", "flag": ""},
+  {"player": "Carter Verhaeghe", "team": "FLA", "g": "BOS @ FLA", "fair": 0.288, "light": "YELLOW", "price": "+316", "fire": false, "oppDef": "🛡️#4", "flag": ""},
+  {"player": "Travis Konecny", "team": "PHI", "g": "PHI @ WPG", "fair": 0.285, "light": "YELLOW", "price": "+321", "fire": false, "oppDef": "🎯#24", "flag": ""}
+ ],
+ "outs": [
+  {"player": "Connor Bedard", "team": "CHI", "note": "OUT (scout pass)"},
+  {"player": "Patrick Kane", "team": "CHI", "note": "OUT (scout pass)"},
+  {"player": "Nathan MacKinnon", "team": "COL", "note": "OUT (scout pass)"},
+  {"player": "Zach Hyman", "team": "EDM", "note": "OUT (scout pass)"},
+  {"player": "Jared McCann", "team": "SEA", "note": "OUT (scout pass)"},
+  {"player": "William Eklund", "team": "OTT", "note": "OUT (scout pass)"},
+  {"player": "Pavel Dorofeyev", "team": "NYR", "note": "OUT (scout pass)"},
+  {"player": "Mika Zibanejad", "team": "NYR", "note": "OUT — personal reasons, newly out at the 4:31 PM ET lock"}
+ ],
+ "dtd": [
+  {"player": "Ivan Demidov", "team": "MTL", "note": "day-to-day — game-time decision"},
+  {"player": "Nikolaj Ehlers", "team": "CAR", "note": "day-to-day — gametime call"},
+  {"player": "Andrei Svechnikov", "team": "CAR", "note": "day-to-day — gametime call"},
+  {"player": "Mark Stone", "team": "VGK", "note": "returning (day-to-day in the scout)"}
+ ],
+ "lockNotes": [
+  "4:31 PM ET lock: Mika Zibanejad (NYR) newly OUT for personal reasons — excluded everywhere.",
+  "Mark Stone (VGK) returning after the scout had him day-to-day.",
+  "Ivan Demidov (MTL) is a game-time decision.",
+  "Pyotr Kochetkov (CAR) and Lukas Dostal (ANA) still expected-only in net — not confirmed."
+ ]
+}
+};
+/* ===== state + helpers ===== */
+/* The Update / Netlify view is not a public tab; it stays reachable for the
+   weekly refresh only via a query parameter (e.g. ?update=1). */
+const SHOW_UPDATE=new URLSearchParams(location.search).has("update");
+const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"Overview",window:"All",search:"",labSec:"All",minFair:0,edge:20,tdGreen:.50,ydGreen:.66,sort:"fair",
+ asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,3]),target:400,
+ iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),
+ iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set()};
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
+const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
+const isTD=prop=>/TD/.test(prop);
+function light(prop,f){const g=isTD(prop)?S.tdGreen:S.ydGreen, y=isTD(prop)?.30:.50;return f>=g?"GREEN":f>=y?"YELLOW":"RED"}
+const pill=l=>'<span class="pill '+l+'">'+l+'</span>';
+function cautionNote(s){return String(s)}
+/* When a note carries both the last-five values and a caution, the caution
+   always gets its own line underneath the last five, never beside it. */
+/* Last-five values are bold with their median shown, color-coded against the
+   card's book line: green when the median is at/above the line, red when
+   below. The green side is branded Smacker's Edge with an alt-up note; the
+   red side carries the alt-down note. Both derive at display time from the
+   row's own L5 median vs book line. TD legs have no numeric line, so they
+   stay bold with no color and no Edge/alt note. */
+function lineNum(line){if(line==null)return null;
+ if(typeof line==="number")return line;
+ const m=String(line).match(/\d+(?:\.\d+)?/);return m?parseFloat(m[0]):null}
+function medianOf(vals){const v=vals.slice().sort((a,b)=>a-b),n=v.length;
+ return n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2}
+function fmtNum(x){return String(parseFloat(x.toFixed(2)))}
+function l5Class(med,line){const ln=lineNum(line);
+ return ln==null||med==null?"l5":med>=ln?"l5 l5good":"l5 l5bad"}
+function l5MedianIn(s){const m=String(s).match(/\bL5\s+(\d+(?:\.\d+)?(?:\/\d+(?:\.\d+)?)+)/);
+ return m?medianOf(m[1].split("/").map(Number)):null}
+/* Smacker's Edge label + alt note for a green L5, alt-down note for a red
+   one; nothing when there is no numeric book line (TD legs). */
+function l5EdgeHtml(med,line){const ln=lineNum(line);
+ if(ln==null||med==null)return "";
+ return med>=ln?' <span class="edgeBadge">Smacker\'s Edge</span> <span class="l5Alt good">book line is below recent form — alt up could be worth a look</span>'
+  :' <span class="l5Alt bad">book is asking for more than recent form — alt down suggested</span>'}
+/* Style the last-five run inside one note segment, leaving the rest plain. */
+function styleL5(part,line){
+ let m=part.match(/\bL5\s+\d+(?:\.\d+)?(?:\/\d+(?:\.\d+)?)+/);
+ if(m){const med=l5MedianIn(part),rest=part.slice(m.index+m[0].length);
+  const medMatch=rest.match(/^\s*(?:·\s*)?med\s*\d+(?:\.\d+)?/);
+  const tail=medMatch?rest.slice(medMatch[0].length):rest;
+  return esc(part.slice(0,m.index))+'<strong class="'+l5Class(med,line)+'">'+esc(m[0])+
+   " · med "+fmtNum(med)+"</strong>"+l5EdgeHtml(med,line)+esc(tail)}
+ m=part.match(/\bTD(?:\s+in)?\s+\d+\/\d+\b/);
+ if(m)return esc(part.slice(0,m.index))+'<strong class="l5">'+esc(m[0])+"</strong>"+
+  esc(part.slice(m.index+m[0].length));
+ return esc(part)}
+function isL5Part(p){return /\bL5\b/.test(p)||/\bTD(?:\s+in)?\s+\d+\/\d+\b/.test(p)}
+/* Branded de-shift badge, derived at display time from the row itself:
+   the note carries the scout fair_p, the row's fair_p is the de-shifted
+   value, and the row mean is the scout mean. De-shifted fair_p above the
+   scout means the mean was raised (WR: mean / 0.90) — a Smackers Bump;
+   below means it was lowered (TE: mean / 1.35, RB: mean / 1.25) — a
+   Smackers Subtraction. The shifted mean hints the alt direction. */
+function fmtMeanPair(mean,shifted){const d=Math.abs(mean)>=10?1:2;
+ return mean.toFixed(d)+" \u2192 "+shifted.toFixed(d)}
+function shiftHtml(part,ctx){if(!ctx||ctx.fairP==null)return null;
+ const m=String(part).match(/^(.*?)de-shift(?:ed)?\s*\(scout\s+(\d+(?:\.\d+)?)([^)]*)\)\s*(.*)$/i);
+ if(!m)return null;
+ const scout=parseFloat(m[2]),de=ctx.fairP;
+ if(de===scout)return null;
+ const up=de>scout,factor=up?0.90:(ctx.section==="RB"?1.25:1.35);
+ const nums=[];
+ if(ctx.mean!=null&&isFinite(ctx.mean))nums.push("mean "+fmtMeanPair(ctx.mean,ctx.mean/factor));
+ nums.push("fair_p "+scout.toFixed(3)+" \u2192 "+de.toFixed(3));
+ const cls=up?"bump":"subtraction",label=up?"\u2795 Smackers Bump":"\u2796 Smackers Subtraction";
+ let inside=m[3].trim();
+ if(inside==="was inflated")inside="scout was inflated";
+ return (m[1].trim()?esc(m[1].trim())+" ":"")+'<span class="shiftBadge '+cls+'">'+label+"</span>"+
+  (inside?" ("+esc(inside)+")":"")+' <span class="shiftNums '+cls+'">'+nums.join(", ")+"</span>"+
+  (m[4].trim()?" "+esc(m[4].trim()):"")}
+/* Top 10 rows carry no mean of their own; borrow the matching Lab row's
+   mean/section when one exists so a de-shifted Top 10 note still badges. */
+function top10Ctx(r){const lab=(DATA.lab||[]).find(x=>x[1]===r[1]&&x[5]===r[3]);
+ return{fairP:r[6],mean:lab?lab[8]:null,section:lab?lab[0]:null}}
+function shiftLineHtml(r){const part=String(r[10]||"").split(/\s*\u00b7\s*/).find(p=>/de-shift/i.test(p));
+ const h=part?shiftHtml(part,top10Ctx(r)):null;
+ return h?'<span class="noteLine">'+h+"</span>":""}
+function noteHtml(s,line,ctx){const t=cautionNote(s);
+ let parts=t.split(/\s*·\s*/);
+ /* A median already in the data as its own segment is shown by styleL5. */
+ parts=parts.filter((p,i)=>!(/^med\s*\d/.test(p)&&i>0&&/\bL5\b/.test(parts[i-1])));
+ let ci=parts.findIndex(p=>p.includes("⚠️ Caution"));
+ let li=parts.findIndex(isL5Part);
+ if(ci>=0&&ci===li){const at=parts[ci].indexOf("⚠️ Caution");
+  parts.splice(ci,1,parts[ci].slice(0,at).trim(),parts[ci].slice(at).trim());
+  ci=parts.findIndex(p=>p.includes("⚠️ Caution"));
+  li=parts.findIndex(isL5Part)}
+ const styled=parts.map(p=>shiftHtml(p,ctx)||styleL5(p,line));
+ if(ci<0||li<0)return styled.join(" · ");
+ const caution=styled.splice(ci,1)[0];
+ li=parts.filter((p,i)=>i!==ci).findIndex(isL5Part);
+ const before=styled.slice(0,li+1).join(" · "), after=styled.slice(li+1).join(" · ");
+ return '<span class="noteLine">'+before+'</span><span class="cautionLine">'+caution+"</span>"+
+  (after?'<span class="noteLine">'+after+"</span>":"")}
+/* The last-five run from a Top 10 note, for the Lock Party legs. */
+function l5LineHtml(r){const line=r[3]==="anytime TD"?null:r[4];
+ const part=cautionNote(r[10]).split(/\s*·\s*/).find(isL5Part);
+ return part?'<span class="noteLine">'+styleL5(part,line)+"</span>":""}
+function l5HitHtml(r,label){const line=r[3]==="anytime TD"?null:r[4];
+ return '<strong class="'+l5Class(l5MedianIn(r[10]),line)+'">'+(label?"L5 ":"")+
+  Math.round(r[7]*100)+"%</strong>"}
+/* Soft matchup cue for Lock Party legs: the Top 10 row's defense rank
+   (r[8]), mirroring the Top 10 tab's "Faces def" column (🛡️ top-10
+   toughest, 🎯 bottom-10). A yellow flag marks a top-10 toughest defense.
+   Visual cue only — it never removes a leg or changes fair_p, lights, or
+   price-needed. When the note already names the matchup ("faces 🛡️#6
+   pass D"), that exact wording is reused. */
+function defType(prop){if(/rush/.test(prop))return "rush D";
+ if(/rec|reception|pass/.test(prop))return "pass D";return "defense"}
+function matchupHtml(r){const rank=r[8];if(rank==null)return "";
+ const seg=String(r[10]||"").split(/\s*·\s*/).find(p=>/^faces\b/i.test(p.trim()));
+ const base=seg?seg.trim():"faces "+(rank<=10?"🛡️":rank>=23?"🎯":"")+"#"+rank+" "+defType(r[3]);
+ return '<span class="matchupLine">'+esc(base)+
+  (rank<=10?' <span class="toughFlag">⚠️ tough defense (top-10)</span>':"")+"</span>"}
+/* One clean line per selected leg for Gambly, naming the exact rung
+   (e.g. "M. Hollins over 24.5 receiving yards (-110)") so it matches the
+   right line. */
+function gamblyProp(prop){const map={"rec yards":"receiving yards","rush yards":"rushing yards",
+ "pass yards":"passing yards","receptions":"receptions","anytime TD":"anytime touchdown"};
+ return map[prop]||prop}
+function gamblyLine(r){const price=r[5]>0?"+"+r[5]:"-"+Math.abs(r[5]);
+ if(r[3]==="anytime TD"||String(r[4]).toLowerCase()==="yes")
+  return r[1]+" "+gamblyProp(r[3])+" ("+price+")";
+ const m=String(r[4]).match(/^([ou])\s*(\d+(?:\.\d+)?)$/i);
+ const side=m?(m[1].toLowerCase()==="u"?"under ":"over ")+m[2]+" ":String(r[4])+" ";
+ return r[1]+" "+side+gamblyProp(r[3])+" ("+price+")"}
+/* Gambly copy for the Lab / Top 10 tabs: same one-leg-per-line text and
+   feedback as the Lock Party. Lab rows carry their price-needed at the
+   current edge slider (the Lab has no book price); Top 10 rows carry
+   their real book price via gamblyLine. */
+function gamblyText(player,prop,line,price){
+ if(prop==="anytime TD")return player+" "+gamblyProp(prop)+" ("+price+")";
+ return player+" over "+line+" "+gamblyProp(prop)+" ("+price+")"}
+function gamblyBarHtml(id,msgId,count){
+ return '<div class="gamblyBar"><button class="btn" id="'+id+'" type="button">Copy for Gambly</button>'+
+ '<a class="btn2" href="https://gambly.com" target="_blank" rel="noopener noreferrer">Open Gambly</a>'+
+ '<span class="gamblyMsg" id="'+msgId+'" role="status" aria-live="polite">'+
+ (count?count+" selected leg"+(count===1?"":"s")+" will copy, one per line.":"Tap rows to select legs to copy.")+"</span></div>"}
+function copyGamblyLines(lines,msgId){const msg=$("#"+msgId);
+ if(!lines.length){if(msg)msg.textContent="Select at least one leg to copy.";return}
+ const text=lines.join("\n");
+ const done=()=>{if(msg)msg.textContent="Copied "+lines.length+" leg"+(lines.length===1?"":"s")+" for Gambly — paste it there to match the exact lines."};
+ const fallback=()=>{const ta=document.createElement("textarea");ta.value=text;
+  ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);
+  ta.select();try{document.execCommand("copy");done()}
+  catch(e){if(msg)msg.textContent="Copy failed — select the legs and copy them manually."}
+  ta.remove()};
+ if(navigator.clipboard&&navigator.clipboard.writeText)
+  navigator.clipboard.writeText(text).then(done).catch(fallback);
+ else fallback()}
+/* Tappable selectable rows/cards for Gambly, shared by football and hockey.
+   Keys are numeric row indices unless a string key (Assists & Goals boards)
+   is passed through. */
+function bindSelRows(attr,set){
+ document.querySelectorAll("["+attr+"]").forEach(row=>{
+  const toggle=()=>{const raw=row.getAttribute(attr),i=/^-?\d+$/.test(raw)?+raw:raw;
+   set.has(i)?set.delete(i):set.add(i);renderBody()};
+  row.onclick=toggle;
+  row.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}}})}
+/* One clean Gambly line per hockey leg. Top Props / board rows carry
+   price-needed (no book price is attached in the Ice scout), copied as
+   the row's price exactly as the football Lab copies at price-needed. */
+function iceGamblyLine(r,market){
+ const price=String(r.price||"").replace("−","-");
+ if(market==="Goals")return r.player+" anytime goalscorer"+(price?" ("+price+")":"");
+ const m=String(r.line||"").match(/^([ou])\s*(\d+(?:\.\d+)?)$/i);
+ const side=m?(m[1].toLowerCase()==="u"?"under ":"over ")+m[2]+" ":"";
+ const name=r.market==="SOG"?"shots on goal":r.market==="Assists"?"assists":String(r.market||"").toLowerCase();
+ return r.player+" "+side+name+(price?" ("+price+")":"")}
+/* Q1 Gambly legs, parsed at render time from the Q1 rows as stored —
+   no line or price is added. Each team market in the team-lines string
+   (Q1 winner per team, spread, total, team total per team) becomes its
+   own selectable leg carrying its exact line and, where the row has
+   one, its price; a market with no line in cache stays a note, never a
+   leg. Early-script players carry no book line or price, so they copy
+   as plain text (player + Q1 market) — the Q1 prior is a neutral-prior
+   mean share, not a line, and is never copied as one. A segment that
+   does not match a known market (e.g. an app-only player special such
+   as "40+ Q1 pass yards") copies verbatim as plain text. Leg indices
+   run across all Q1 games in data order so selections survive the
+   game filter and prior slider, matching the other Gambly tabs. */
+const q1Ascii=s=>String(s).replace(/−/g,"-").replace(/\s+/g," ").trim();
+function q1PlayerText(label){
+ if(/\bQ1\b/.test(label))return q1Ascii(label);
+ const m=String(label).match(/^(.*?)\s+(pass|rush|rec)\s+yds$/i);
+ if(m)return m[1]+" Q1 "+{pass:"passing yards",rush:"rushing yards",rec:"receiving yards"}[m[2].toLowerCase()];
+ return q1Ascii(label)+" Q1"}
+function q1Parsed(){let idx=0;
+ return (DATA.q1||[]).map(g=>{
+  const team=[],notes=[];
+  String(g[2]||"").split(/\s*·\s*/).forEach(seg=>{
+   let m;
+   if(m=seg.match(/^Q1 winner\s+(.+)$/i)){
+    m[1].split(/\s*\/\s*/).forEach(part=>{
+     const p=part.match(/^(\S+)\s+([+−-]\d+)$/);
+     if(p)team.push({market:p[1]+" Q1 winner",line:"—",price:q1Ascii(p[2]),
+      text:p[1]+" Q1 winner ("+q1Ascii(p[2])+")"});
+     else team.push({market:q1Ascii(seg),line:"—",price:"—",text:g[0]+" "+q1Ascii(seg)})})}
+   else if(m=seg.match(/^spread\s+(\S+)\s+([+−-]?\d+(?:\.\d+)?)$/i)){
+    team.push({market:m[1]+" Q1 spread",line:q1Ascii(m[2]),price:"—",
+     text:m[1]+" Q1 spread "+q1Ascii(m[2])})}
+   else if(m=seg.match(/^total\s+(\d+(?:\.\d+)?)$/i)){
+    team.push({market:"Q1 total",line:m[1],price:"—",text:g[0]+" Q1 total "+m[1]})}
+   else if(m=seg.match(/^team totals?\s+(.+)$/i)){
+    let rest=m[1];
+    const miss=rest.match(/\((\S+):\s*no line in cache\)/i);
+    if(miss){notes.push(miss[1]+" Q1 team total: no line in cache");
+     rest=rest.replace(miss[0],"").trim()}
+    rest.split(/\s*\/\s*/).filter(Boolean).forEach(part=>{
+     const p=part.match(/^(\S+)\s+(\d+(?:\.\d+)?)$/);
+     if(p)team.push({market:p[1]+" Q1 team total",line:p[2],price:"—",
+      text:p[1]+" Q1 team total "+p[2]});
+     else team.push({market:q1Ascii(seg),line:"—",price:"—",text:g[0]+" "+q1Ascii(seg)})})}
+   else if(seg.trim()){
+    team.push({market:q1Ascii(seg),line:"—",price:"—",text:g[0]+" "+q1Ascii(seg)})}});
+  if(g[3]&&!/^No Q1 TD\b/i.test(g[3]))
+   team.push({market:"Q1 TD: "+q1Ascii(g[3]),line:"—",price:"—",
+    text:g[0]+" Q1 TD: "+q1Ascii(g[3])});
+  team.forEach(l=>l.idx=idx++);
+  const players=(g[4]||[]).map(p=>({label:p[0],mean:p[1],text:q1PlayerText(p[0]),idx:idx++}));
+  return{g,team,notes,players}})}
+function cautionText(r){const m=String(r[10]||"").match(/projected for ([\d.]+% of team (?:carries|targets))/);
+ return "⚠️ Caution: "+(m?"projected for "+m[1]+" — heavy workload concentration":"heavy projected share of team workload (concentration guard)")+", so decide whether to anchor on it"}
+function tbl(head,rows){return "<table><thead><tr>"+head.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows+"</tbody></table>"}
+function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
+const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
+const SPORTS=[
+{id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder and Q1 props.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
+{id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, and the assists & anytime-goals cheat-sheet boards.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
+{id:"nba",name:"NBA",section:"Smackers Hoops",desc:"Matchup engine, PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
+{id:"soccer",name:"Soccer",section:"Soccer",desc:"Match and prop sections will land here.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
+function vHome(){
+ return '<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"}
+function vSport(){
+ const sp=SPORTS.find(x=>x.id===S.sport);
+ return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
+const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags"];
+function renderTabs(){const nav=$("#tabs");
+ const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:null;
+ nav.style.display=tabs?"":"none";
+ if(!tabs){nav.innerHTML="";return}
+ const cur=S.sport==="football"?S.tab:S.iceTab;
+ nav.innerHTML=tabs.map(t=>'<button role="tab" aria-selected="'+(cur===t)+'" data-tab="'+t+'">'+t+"</button>").join("");
+ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
+  if(S.sport==="football")S.tab=b.dataset.tab;else S.iceTab=b.dataset.tab;render()})}
+/* Header info strip (football only): Lab games come from the gate verdicts,
+   weather and key notes from DATA.header — all refresh with the weekly data. */
+function infoStripHtml(){
+ const lab=(DATA.gates||[]).filter(g=>/^YES\b/.test(String(g[7]||"")));
+ const weather=(DATA.header&&DATA.header.weather)||[];
+ const notes=(DATA.header&&DATA.header.keyNotes)||[];
+ let h="";
+ if(lab.length)h+='<section aria-label="Lab games"><h2>⭐ Lab games</h2><div class="labChips">'+
+  lab.map(g=>{const scope=String(g[7]).replace(/^YES\s*[—-]\s*/,"");
+   return '<span class="labChip">⭐ '+esc(g[0])+(scope?' <span>('+esc(scope)+')</span>':"")+"</span>"}).join("")+"</div></section>";
+ if(weather.length)h+='<section aria-label="Notable weather"><h2>Notable weather</h2><ul>'+
+  weather.map(w=>"<li>"+esc(w)+"</li>").join("")+"</ul></section>";
+ if(notes.length)h+='<section aria-label="Key notes"><h2>Key notes</h2><ul>'+
+  notes.map(n=>"<li>"+esc(n)+"</li>").join("")+"</ul></section>";
+ return h}
+/* Header info strip (hockey): moneyline leans, OUT summary and the
+   expected-only goalies, all from DATA.ice so the daily scout refreshes it. */
+function iceInfoStripHtml(){const ice=DATA.ice;let h="";
+ const leans=ice.games.filter(g=>g.lean);
+ if(leans.length)h+='<section aria-label="Moneyline leans"><h2>Moneyline leans</h2><div class="labChips">'+
+  leans.map(g=>'<span class="labChip">'+(g.lean.light==="GREEN"?"🟢":"🟡")+" "+esc(g.lean.team)+' <span>'+esc(g.g)+"</span></span>").join("")+"</div></section>";
+ if(ice.outs.length)h+='<section aria-label="Out"><h2>OUT</h2><ul><li>'+
+  ice.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+"</li></ul></section>";
+ const exp=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="expected").map(x=>x.name+" ("+x.team+")"));
+ if(exp.length)h+='<section aria-label="Goalie watch"><h2>Goalie watch — expected only</h2><ul><li>'+exp.map(esc).join(" · ")+"</li></ul></section>";
+ return h}
+function head(){$("#pageTitle").textContent="Smackers Dashboard";
+ const strip=$("#infoStrip");
+ if(S.sport==="football"){strip.innerHTML=infoStripHtml();strip.hidden=!strip.innerHTML}
+ else if(S.sport==="hockey"&&DATA.ice){strip.innerHTML=iceInfoStripHtml();strip.hidden=!strip.innerHTML}
+ else{strip.innerHTML="";strip.hidden=true}
+ $("#footNote").textContent=S.sport==="hockey"&&DATA.ice
+  ?"Analysis only — no bets placed. Ice thresholds are uncalibrated priors; price-needed only (the pipeline scout attaches no book prices), never a +EV claim. OUT flags have missed before — verify at lock."
+  :"Analysis only — no bets placed. Thresholds are uncalibrated priors. Football book prices in this snapshot are the Dec 7, 4:00 PM ET Hard Rock pull and will have moved; re-price before using any leg.";
+ const sp=SPORTS.find(x=>x.id===S.sport);
+ $("#crumb").innerHTML=S.sport?'<button class="backBtn" data-home="1">← All sports</button>':"";
+ if(!S.sport){$("#metaLine").textContent="Pick a sport to open its sections.";
+  $("#kpis").innerHTML="";$("#kpis").style.display="none";
+  $("#dataStatus").textContent="Football and hockey are loaded from the snapshots baked into this file (a data.json beside the page on Netlify replaces them). NBA and soccer open here once their scout data is published.";return}
+ if(S.sport==="hockey"&&DATA.ice){const ice=DATA.ice;
+  $("#metaLine").textContent="Hockey · Smackers Ice · "+ice.meta.title+" · "+ice.meta.sub;
+  $("#kpis").style.display="";
+  $("#dataStatus").textContent="Using the Ice snapshot baked into this file. On Netlify, a data.json with an \"ice\" key beside this page refreshes it with the daily scout — no HTML rebuild.";
+  const gl=ice.games.filter(g=>g.lean&&g.lean.light==="GREEN").length,
+        yl=ice.games.filter(g=>g.lean&&g.lean.light==="YELLOW").length,
+        en=ice.topProps.filter(r=>r.light!=="RED").length;
+  $("#kpis").innerHTML=[[ice.games.length+" games","on today's slate"],
+   [gl+" GREEN · "+yl+" YELLOW","moneyline leans (High Conviction)"],
+   [en+" YELLOW","endorsed Top props — no GREEN row"],
+   [ice.outs.length+" OUT","excluded everywhere"]]
+   .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
+ if(S.sport!=="football"){$("#metaLine").textContent=sp.name+" · "+sp.section;
+  $("#kpis").innerHTML="";$("#kpis").style.display="none";$("#dataStatus").textContent="";return}
+ $("#metaLine").textContent="Gridiron Sunday · "+DATA.meta.title+" · "+DATA.meta.sub;
+ $("#kpis").style.display="";
+ $("#dataStatus").textContent="Using the data baked into this file. On Netlify, drop a data.json next to this page and it loads that instead — no HTML rebuild.";
+ $("#kpis").innerHTML=[[DATA.meta.qualifying,"games qualify for the Lab"],[DATA.meta.labRows,"Lab players (RB 2 · QB 5 · Rec 8)"],[DATA.meta.top10Pool,"Top 10 pool"],[S.slip.size+" legs","in your Lock Party builder"]].map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("")}
+function controls(html){return '<div class="controls">'+html+"</div>"}
+function sel(id,label,opts,val){return "<label>"+label+'<select id="'+id+'">'+opts.map(o=>'<option '+(o===val?"selected":"")+">"+o+"</option>").join("")+"</select></label>"}
+function slider(id,label,min,max,step,val,fmt){return "<label>"+label+' <output id="'+id+'Out">'+fmt(val)+'</output><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+val+'"></label>'}
+function bind(id,key,fmt,num){const el=$("#"+id);if(!el)return;el.oninput=()=>{S[key]=num?+el.value:el.value;const o=$("#"+id+"Out");if(o)o.textContent=fmt(S[key]);renderBody()}}
+/* ===== sections ===== */
+function vOverview(){
+ const fires=DATA.lab.filter(r=>r[9]).sort((a,b)=>b[7]-a[7]);
+ return '<section class="panel"><h2>🔥 Fire legs across the Lab</h2><p class="note">Every 🔥 row from the RB / QB / Receiver Lab, sorted by fair_p. Price-needed uses your edge slider in the Lab tab (currently +'+S.edge+'%).</p>'+
+ tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",r[3])+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
+ '<section class="panel"><h2>How to use this page</h2><div class="grid">'+
+ [["🧪 Conviction Lab","Filter RB / QB / Receiver, drag the fair_p floor and edge — lights and price-needed recompute live."],
+  ["⭐ All-Star Picks","Top-10 season TD scorers. Drag the defense-rank and implied-total gates, flip AND/OR, watch who greens."],
+  ["🔟 Top 10 Data Driven Props + 🎉 Lock Party","Book-grounded Top 10 Data Driven Props; tap legs to build a slip — combined price and joint probability update instantly."],
+  ["1️⃣ Q1 Props","Real Q1 team lines + neutral-prior player reads. Drag the Q1 share of full-game mean."]]
+ .map(c=>'<div class="card"><b>'+c[0]+"</b><p class=note>"+c[1]+"</p></div>").join("")+"</div></section>"}
+function vLab(){
+ let rows=DATA.lab.map((r,i)=>({r,i})).filter(x=>(S.labSec==="All"||x.r[0]===S.labSec)&&(S.window==="All"||x.r[4]===S.window)&&x.r[7]>=S.minFair&&
+   (x.r[1]+" "+x.r[2]+" "+x.r[3]+" "+x.r[5]).toLowerCase().includes(S.search.toLowerCase()));
+ rows.sort((a,b)=>S.sort==="fair"?b.r[7]-a.r[7]:S.sort==="mean"?b.r[8]-a.r[8]:a.r[1].localeCompare(b.r[1]));
+ return '<section class="panel"><h2>🧪 Smackers High Conviction Lab</h2><p class="note">Favorite in a qualifying blowout script. Step 1: favorite by &gt;3.5. Step 2: implied favorite points ≥26.0 OR opponent defense bottom-10, role-matched. Receiver rows are de-shifted on matchup: \u2795 Smackers Bump (green) raised the mean, \u2796 Smackers Subtraction (red) lowered it \u2014 each badge shows the shifted mean and the fair_p move. Drag the thresholds — lights are recomputed, not stored.</p>'+
+ controls(sel("labSec","Section",["All","RB","QB","Receiver"],S.labSec)+sel("window","Window",["All","Early","Late","SNF"],S.window)+
+ slider("minFair","Min fair_p",0,.95,.01,S.minFair,v=>v.toFixed(2))+slider("edge","Price-needed edge",0,50,1,S.edge,v=>"+"+v+"%")+
+ slider("tdGreen","TD GREEN ≥",.3,.8,.01,S.tdGreen,v=>v.toFixed(2))+slider("ydGreen","Yards GREEN ≥",.4,.9,.01,S.ydGreen,v=>v.toFixed(2))+
+ sel("sort","Sort by",["fair","mean","name"],S.sort)+'<label>Search<input type="search" id="search" value="'+esc(S.search)+'" placeholder="player, team, prop…"></label>')+
+ "<p class=note>"+rows.length+" rows shown · tap a row to select it for Gambly (copies at price-needed, +"+S.edge+"% edge)</p>"+
+ gamblyBarHtml("copyGamblyLab","gamblyLabMsg",S.labSel.size)+
+ tbl(["Player","Game","Prop","Line","Fair P","Light","Proj mean","Price-needed","Profile / flags"],rows.map(x=>{const r=x.r,sel=S.labSel.has(x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-lab-sel="'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0]+(r[9]?" 🔥":""))+td("Game",r[3]+" · "+r[4])+td("Prop",r[5])+td("Line",r[6])+
+  td("Fair P",r[7].toFixed(3))+td("Light",pill(light(r[5],r[7])))+td("Mean",r[8])+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>"}).join(""))+"</section>"}
+function vAllStar(){
+ const rows=DATA.allstar.map((r,i)=>{const a=r[5]!=null&&r[5]>=S.asDef,b=r[6]!=null&&r[6]>=S.asTotal;
+  const pass=S.asMode==="AND"?(a&&b):(a||b);return{r,i,a,b,pass}});
+ /* Inactive scorers (no game this week / on bye) and scorers who do not
+    pass under the current AND/OR combine setting are not listed at all —
+    filtered here at render time so future weeks hide them automatically,
+    and flipping to AND also hides one-modifier players. Hidden players
+    are named in the section note instead, split by reason. */
+ const shown=rows.filter(x=>x.r[5]!=null&&x.pass);
+ const onBye=rows.filter(x=>x.r[5]==null);
+ const nonPassing=rows.filter(x=>x.r[5]!=null&&!x.pass);
+ const nameList=list=>list.map(x=>esc(x.r[0])+" ("+esc(x.r[2])+")").join(", ");
+ const hiddenParts=[];
+ if(onBye.length)hiddenParts.push("on bye / no game: "+nameList(onBye));
+ if(nonPassing.length)hiddenParts.push((S.asMode==="AND"
+  ?"do not pass both modifiers under AND":"pass neither modifier under OR")+": "+nameList(nonPassing));
+ const hiddenNote=hiddenParts.length?" Hidden this week (not listed) — "+hiddenParts.join("; ")+".":"";
+ return '<section class="panel"><h2>⭐ All-Star Picks</h2><p class="note">Week 14 pre-game verdicts — no results yet. Gate 1 is pure stat form: top 10 season TD scorers (RB/WR/TE). Modifier A: bottom-10 defense matched to position (RB vs rush D, receiver vs pass D) → automatic GREEN. Modifier B: implied team total ≥ threshold. <b>There is no price test here — no book line, no fair_p, no edge gate.</b> Gate 1 and the two modifiers are the only gates; cost does not matter for an All-Star. Passing at least one modifier (≥1, the OR rule) lights a player GREEN. The basis for that rule is the Week 13 backtest (Sunday Dec 6): <b>4/4 passing ≥1 modifier scored, 0/2 passing neither</b> — one Sunday, six players, a demo not proof. AND vs OR is still an open call — flip it and see.'+hiddenNote+'</p>'+
+ controls(slider("asDef","Modifier A: opp def rank ≥ (bottom-N)",16,32,1,S.asDef,v=>"#"+v+" (bottom "+(33-v)+")")+
+ slider("asTotal","Modifier B: implied total ≥",18,32,.5,S.asTotal,v=>v.toFixed(1))+sel("asMode","Combine modifiers",["OR","AND"],S.asMode))+
+ '<div class="kpis"><div class="kpi"><b>'+shown.length+'</b><span>GREEN-lit for Week 14 (pre-game)</span></div></div>'+
+ '<p class="note">Tap a row to select it for Gambly (copies as an anytime-touchdown leg — All-Star rows have no book line or price).</p>'+
+ gamblyBarHtml("copyGamblyAllStar","gamblyAllStarMsg",S.asSel.size)+
+ tbl(["#","Player","Season TDs","Game","Opp def rank","A","Implied","B","Verdict","Week 14 note"],shown.map(x=>{const sel=S.asSel.has(x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-as-sel="'+x.i+'">'+td("#",x.i+1)+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r[0])+"</b> "+x.r[1]+" · "+x.r[2])+td("TDs",x.r[3])+td("Game",x.r[4])+td("Def rank",x.r[5]?"#"+x.r[5]:"—")+
+  td("A",x.a?"✓":"—")+td("Implied",x.r[6]!=null?x.r[6]:"—")+td("B",x.b?"✓":"—")+
+  td("Verdict",x.pass?pill("GREEN"):'<span class="pill YELLOW">NEITHER</span>')+
+  td("Note",esc(x.r[8]))+"</tr>"}).join(""))+
+ '<p class="warn">Week 13 counterweights behind the ≥1-modifier rule: Smith-Njigba passed <b>both</b> modifiers Monday (DAL pass D #32, implied ~29) and did not score; Walker passed neither Thursday (LA rush D #1) and scored. Do not lock the gates on one Sunday — Week 14 verdicts above are pre-game only.</p></section>'}
+function vTop10(){
+ let rows=DATA.top10.filter(r=>(S.t10Market==="All"||r[3]===S.t10Market)&&r[7]>=S.t10L5);
+ return '<section class="panel"><h2>🔟 Top 10 Data Driven Props</h2><p class="note"><b>TNF-only this week:</b> the Dec 7 pull carries player props only for MIN @ NE, so these 4 rows are the whole board — the Sunday/Monday Top 10 awaits the Wednesday scout. Book-grounded: real Hard Rock line, price beats price-needed at +20% edge, L5 test passed (line ≤ L5 median; TD legs need a TD in ≥2 of L5). Ranked by L5 hit rate. The one TD leg (A. Jones) passes only on the L5 streak — on model fair_p it fails the book bar. Last-five values are bold with their median shown — green when the median is at/above the book line, red when below; TD legs stay bold with no color. ⚠️ marks a concentration caution — a heavy projected share of team workload; the leg stays ranked, and you decide whether to anchor on it.</p>'+
+ controls(sel("t10Market","Market",["All","anytime TD","receptions","rec yards","rush yards"],S.t10Market)+
+ slider("t10L5","Min L5 hit rate",0,1,.2,S.t10L5,v=>Math.round(v*100)+"%"))+
+ '<p class="note">Tap a row to select it for Gambly (copies at the book price).</p>'+
+ gamblyBarHtml("copyGamblyTop10","gamblyTop10Msg",S.t10Sel.size)+
+ tbl(["#","Player","Market","Book line","Price","Model fair_p","L5 hit","Faces def","Note"],rows.map(r=>{const sel=S.t10Sel.has(r[0]-1);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-t10-sel="'+(r[0]-1)+'">'+td("#",r[0])+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+")"+(r[9]?" ⚠️ caution":""))+td("Market",r[3])+td("Line",r[4])+td("Price",r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+
+  td("Fair P",r[6].toFixed(3))+td("L5 hit",l5HitHtml(r))+td("Def","#"+r[8]+(r[8]>=23?" 🎯":r[8]<=10?" 🛡️":""))+td("Note",noteHtml(r[10],r[3]==="anytime TD"?null:r[4],top10Ctx(r)))+"</tr>"}).join(""))+"</section>"}
+function vLock(){
+ const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
+ const d=legs.reduce((a,r)=>a*dec(r[5]),1), jm=legs.reduce((a,r)=>a*r[6],1), jl=legs.reduce((a,r)=>a*r[7],1);
+ const ok=legs.length>=1&&legs.length<=8&&d>=dec(S.target);
+ return '<section class="panel"><h2>🎉 Lock Party builder</h2><p class="note">Framework: <b>+' + "400 minimum, max 8 legs (fewer preferred), every leg passes the L5 test.</b> Probability pass, NOT a value screen. Each leg's last-five values are bold with their median — green when the median is at/above the book line, red when below; TD legs stay bold with no color. Legs marked ⚠️ carry a concentration caution — a heavy projected share of their team's workload — but stay selectable, so you decide whether to anchor on one. Tap legs to add/remove.</p>"+
+ controls(slider("target","Target price ≥",100,1500,50,S.target,v=>"+"+v))+
+ '<div class="kpis"><div class="kpi"><b>'+(legs.length?toAm(d):"—")+'</b><span>combined price ('+legs.length+' legs)</span></div>'+
+ '<div class="kpi"><b>'+(legs.length?jm.toFixed(3):"—")+'</b><span>joint prob. (model fair_p)</span></div>'+
+ '<div class="kpi"><b>'+(legs.length?jl.toFixed(3):"—")+'</b><span>joint prob. (L5 hit rates)</span></div>'+
+ '<div class="kpi"><b>'+(ok?"✓ PASS":"✗")+'</b><span>vs +'+S.target+' / ≤8 legs</span></div></div>'+
+ '<div class="gamblyBar"><button class="btn" id="copyGambly" type="button">Copy for Gambly</button>'+
+ '<a class="btn2" href="https://gambly.com" target="_blank" rel="noopener noreferrer">Open Gambly</a>'+
+ '<span class="gamblyMsg" id="gamblyMsg" role="status" aria-live="polite">'+
+ (legs.length?legs.length+" selected leg"+(legs.length===1?"":"s")+" will copy, one per line.":"Select at least one leg to copy.")+"</span></div>"+
+ DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
+ '<p class="note">Standing primary from the report: Hollins rec yds o24.5 + Stevenson receptions o2.5 + Addison receptions o2.5 = <b>+462</b>, joint 0.501 model / 0.480 L5 — all volume legs, no TD leg. Stretch (add A. Jones TD) = +1220 at joint 0.165 model / 0.384 L5. TD-swap alternative = +681 — not recommended as primary. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.</p></section>'}
+function vQ1(){
+ const rows=q1Parsed().filter(x=>S.q1Game==="All"||x.g[0]===S.q1Game);
+ return '<section class="panel"><h2>1️⃣ First-Quarter Props</h2><p class="note">Q1 team lines are real Hard Rock lines (Dec 7 pull). Q1 player rows carry <b>no fair_p</b> — the model has no Q1 formula; thresholds are read against a neutral prior (25% of full-game mean by default). No Q1 TD prices exist in this pull for any Week 14 fixture — untested, not absent. App-only Q1 specials were not verified.</p>'+
+ controls(sel("q1Game","Game",["All"].concat(DATA.q1.map(g=>g[0])),S.q1Game)+
+ slider("q1Prior","Q1 prior = share of full-game mean",10,40,1,S.q1Prior,v=>v+"%"))+
+ '<p class="note">Tap a Q1 team-market or early-script player row to select it for Gambly (copies the exact line and price where the row has one; rows without a price copy as plain text).</p>'+
+ gamblyBarHtml("copyGamblyQ1","gamblyQ1Msg",S.q1Sel.size)+
+ rows.map(x=>{const g=x.g;
+  return '<div class="card" style="margin:10px 0"><b>'+esc(g[0])+"</b> · "+esc(g[1])+
+  tbl(["Q1 team market","Line","Price"],x.team.map(l=>{const sel=S.q1Sel.has(l.idx);
+   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-q1-sel="'+l.idx+'">'+
+   td("Market",(sel?'<span class="selMark">✓ </span>':"")+esc(l.market))+td("Line",esc(l.line))+td("Price",esc(l.price))+"</tr>"}).join(""))+
+  '<p class=note>'+x.notes.map(esc).concat("Q1 TD: "+esc(g[3])).join("<br>")+"</p>"+
+  (x.players.length?tbl(["Early-script player","Full-game mean","Q1 prior @ "+S.q1Prior+"%"],x.players.map(p=>{const sel=S.q1Sel.has(p.idx);
+   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-q1-sel="'+p.idx+'">'+
+   td("Player",(sel?'<span class="selMark">✓ </span>':"")+esc(p.label))+td("Mean",p.mean)+td("Q1 prior","~"+(p.mean*S.q1Prior/100).toFixed(1))+"</tr>"}).join("")):'<p class=note>No Lab early-script players in this game.</p>')+"</div>"}).join("")+"</section>"}
+function vGates(){
+ return '<section class="panel"><h2>Gate table — all 15 Week 14 games</h2><p class="note">Step 1 (locked): favorite by strictly more than 3.5. Step 2 (draft): implied favorite points ≥26.0 OR opponent defense bottom-10 (🎯), shown role-matched. Market spreads/totals, Hard Rock first, Dec 7 pull.</p>'+
+ tbl(["Game","Favorite","Spread","Total","Implied fav pts","Opp rush def","Opp pass def","Qualifies"],DATA.gates.map(g=>"<tr>"+
+  td("Game","<b>"+g[0]+"</b>")+td("Fav",g[1])+td("Spread",g[2])+td("Total",g[3])+td("Implied",g[4].toFixed(2))+td("Rush def",g[5])+td("Pass def",g[6])+td("Qualifies",g[7])+"</tr>").join(""))+"</section>"+
+ '<section class="panel"><h2>🚩 Model input flags &amp; watch items</h2><ul>'+DATA.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul></section>"}
+function vUpdate(){
+ return '<section class="panel"><h2>Keeping this updated on Netlify</h2>'+
+ '<p>This page is one self-contained HTML file — upload it to Netlify as-is. It renders from a <code>DATA</code> object. Two ways to refresh it each week without rebuilding the page:</p>'+
+ '<div class="grid"><div class="card"><b>Option A — data.json (recommended)</b><p class=note>Put a <code>data.json</code> file next to <code>index.html</code> on Netlify. On load, the page fetches it and renders that week; if it is missing, the baked-in snapshot shows. Weekly update = replace one small JSON file (drag-and-drop deploy, or a Git commit). The scout pipeline can write this file directly.</p></div>'+
+ '<div class="card"><b>Option B — paste-in / load a file</b><p class=note>Load a <code>data.json</code> from your device below to preview a week before deploying it. Nothing is uploaded anywhere.</p></div></div>'+
+ '<p><button class="btn" id="dl">Download current data.json</button> <button class="btn2" id="dlHtml">Download this page (index.html)</button></p>'+
+ '<label>Load a data.json to preview<input type="file" id="up" accept=".json,application/json"></label><p class=note id="upMsg"></p>'+
+ '<h3>data.json shape</h3><pre>{ "meta": {"title": "...", "sub": "...", "qualifying": "5 of 15", "labRows": 30, "top10Pool": "660 → 8 alive → 4 (TNF-only)"},\n  "flags": ["..."], "gates": [[game, fav, spread, total, implied, rushDef, passDef, verdict]],\n  "lab": [[section, player, team, game, window, prop, line, fairP, mean, fire, note]],\n  "allstar": [[player, pos, team, seasonTDs, game, oppDefRank, implied, scoredOrNull, note]],\n  "top10": [[rank, player, team, market, line, price, fairP, l5Hit, defRank, cautionFlag, note]],\n  "q1": [[game, window, teamLines, q1TdPrices, [[player, fullGameMean]]]],\n  "ice": {meta, games, allstar, topProps, assists, goals, outs, dtd, lockNotes} }</pre>'+
+ '<p class=note>For a hands-off refresh, the weekly scout job can publish the new <code>data.json</code> to the Netlify site (Git push or Netlify API deploy) on the same cadence as the report — the page itself never changes.</p></section>'}
+
+/* ===== Smackers Ice sections =====
+   Every number comes from DATA.ice (today's deep scout + cheat-sheet
+   boards). Lights are carried verbatim from the scout — never relit.
+   Price-needed only: the pipeline scout attaches no book prices, so
+   nothing here is a +EV claim. Confirmed outs are excluded everywhere;
+   day-to-day / game-time players are flagged, not dropped. */
+const icePrice=s=>String(s).replace("-","−");
+const iceFlag=r=>r.flag?' <span class="toughFlag">'+esc(r.flag)+"</span>":"";
+function iceGoalieLine(g){return g.goalies.map(x=>esc(x.name)+" ("+x.team+", "+x.status+")").join(" · ")}
+function vIceOverview(){const ice=DATA.ice;
+ const exp=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="expected"));
+ const conf=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="confirmed"));
+ return '<section class="panel"><h2>🏒 Today\'s slate — '+esc(ice.meta.title)+'</h2><p class="note">'+esc(ice.meta.records)+'</p>'+
+ tbl(["Game","Goal expectancy","Combined","Script","Moneyline lean","Goalies (status)"],
+  ice.games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+
+   td("Expectancy",g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1))+
+   td("Combined",(g.ge[0]+g.ge[1]).toFixed(1))+td("Script",esc(g.script))+
+   td("Lean",g.lean?pill(g.lean.light)+" <b>"+esc(g.lean.team)+"</b>":"—")+
+   td("Goalies",iceGoalieLine(g))+"</tr>").join(""))+
+ '<p class="note">Goal expectancy is the model\'s expected goals per team; script is the expected shot-volume pace. Moneyline tiers are uncalibrated priors, not +EV claims.</p></section>'+
+ '<section class="panel"><h2>Availability &amp; goalies</h2><div class="grid">'+
+ '<div class="card"><b>OUT — excluded everywhere ('+ice.outs.length+')</b><p class=note>'+
+  ice.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+
+  '</p><p class=note>⚠️ OUT flags have missed before — verify at lock.</p></div>'+
+ '<div class="card"><b>Day-to-day / returning — flagged, not dropped</b><p class=note>'+
+  ice.dtd.map(o=>esc(o.player)+" ("+esc(o.team)+") — "+esc(o.note)).join("<br>")+"</p></div>"+
+ '<div class="card"><b>Goalies</b><p class=note>'+conf.length+' confirmed · '+exp.length+' expected-only.<br>Expected only: '+
+  exp.map(x=>esc(x.name)+" ("+esc(x.team)+")").join(" · ")+
+  '.<br>Kochetkov (CAR) and Dostal (ANA) were still expected-only at the 4:31 PM ET lock.</p></div>'+
+ "</div></section>"}
+function vIceHC(){const ice=DATA.ice;
+ const leans=ice.games.map((g,i)=>({g,i})).filter(x=>x.g.lean).sort((a,b)=>
+  (a.g.lean.light===b.g.lean.light?0:a.g.lean.light==="GREEN"?-1:1)||
+  Math.abs(b.g.ge[0]-b.g.ge[1])-Math.abs(a.g.ge[0]-a.g.ge[1]));
+ const scoring=ice.games.slice().sort((a,b)=>(b.ge[0]+b.ge[1])-(a.ge[0]+a.ge[1])).slice(0,4);
+ return '<section class="panel"><h2>🧊 High Conviction — strong win / blowout teams</h2>'+
+ '<p class="note">The hockey version of the Lab script: a team the model expects to win clearly — goal-expectancy gap, goalie edge and special-teams edge stacked the same way. These are the scout\'s moneyline leans, carried verbatim: <b>1 GREEN, 4 YELLOW</b> today. Tiers are uncalibrated priors, not +EV claims, and no book price is attached.</p>'+
+ '<p class="note">Tap a lean card to select it for Gambly (copies as a moneyline leg — no book price is attached).</p>'+
+ gamblyBarHtml("copyGamblyIceHC","gamblyIceHCMsg",S.iceHcSel.size)+
+ '<div class="grid">'+leans.map(x=>{const g=x.g,diff=Math.abs(g.ge[0]-g.ge[1]).toFixed(1),sel=S.iceHcSel.has(x.i);
+  return '<div class="card selCard" role="button" tabindex="0" aria-pressed="'+sel+'" data-ice-hc-sel="'+x.i+'"><b style="font-size:20px">'+(sel?'<span class="selMark">✓ </span>':"")+esc(g.lean.team)+"</b> "+pill(g.lean.light)+
+  '<p class=note><b>'+esc(g.g)+"</b> · expectancy "+g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1)+
+  " (diff "+diff+") · "+esc(g.script)+" pace</p><ul>"+
+  g.lean.reasons.map(r=>"<li>"+esc(r)+"</li>").join("")+"</ul>"+
+  '<p class=note>Goalies: '+iceGoalieLine(g)+"</p>"+
+  (g.lean.team==="COL"?'<p class=note>GREEN even with Nathan MacKinnon OUT — he is excluded from every prop board.</p>':"")+
+  "</div>"}).join("")+"</div></section>"+
+ '<section class="panel"><h2>Strong-over environment (expectancy only)</h2>'+
+ '<p class="note">Highest combined goal expectancy on the slate — the scoring environment, not an over lean and not a price claim.</p>'+
+ tbl(["Game","Expectancy","Combined","Script","Note"],scoring.map(g=>"<tr>"+
+  td("Game","<b>"+esc(g.g)+"</b>")+td("Expectancy",g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1))+
+  td("Combined",(g.ge[0]+g.ge[1]).toFixed(1))+td("Script",esc(g.script))+
+  td("Note",g.note?esc(g.note):"—")+"</tr>").join(""))+"</section>"}
+function iceFilter(rows){return rows.filter(r=>
+ (S.iceGame==="All"||r.g===S.iceGame)&&(S.iceLight==="All"||r.light===S.iceLight)&&
+ (r.player+" "+r.team+" "+r.g).toLowerCase().includes(S.iceSearch.toLowerCase()))}
+function iceControls(markets){const ice=DATA.ice;
+ return controls(sel("iceGame","Game",["All"].concat(ice.games.map(g=>g.g)),S.iceGame)+
+ (markets?sel("iceMarket","Market",["All","SOG","Assists"],S.iceMarket):"")+
+ sel("iceLight","Light",["All","GREEN","YELLOW","RED"],S.iceLight)+
+ '<label>Search<input type="search" id="iceSearch" value="'+esc(S.iceSearch)+'" placeholder="player or team…"></label>')}
+function vIceAllStar(){const ice=DATA.ice;
+ const rows=(ice.allstar||[]).map((r,i)=>{const a=r.oppDefWorst!=null&&r.oppDefWorst<=10,
+  b=r.teamTotal!=null&&r.teamTotal>=3.0;
+  return{r,i,a,b,pass:!!r.g&&r.status!=="OUT"&&a&&b}});
+ /* Same shape as football: scorers who do not pass both modifiers, have
+    no game tonight, or are OUT are not listed at all — they are named in
+    the section note instead, split by reason. */
+ const shown=rows.filter(x=>x.pass);
+ const noGame=rows.filter(x=>!x.r.g);
+ const out=rows.filter(x=>x.r.g&&x.r.status==="OUT");
+ const nonPassing=rows.filter(x=>x.r.g&&x.r.status!=="OUT"&&!x.pass);
+ const nameList=list=>list.map(x=>esc(x.r.player)+" ("+esc(x.r.team)+")").join(", ");
+ const hiddenParts=[];
+ if(noGame.length)hiddenParts.push("no game tonight: "+nameList(noGame));
+ if(out.length)hiddenParts.push("OUT: "+nameList(out));
+ if(nonPassing.length)hiddenParts.push("do not pass both modifiers: "+nameList(nonPassing));
+ const hiddenNote=hiddenParts.length?" Hidden tonight (not listed) — "+hiddenParts.join("; ")+".":"";
+ const ord=n=>n+(n===1?"st":n===2?"nd":n===3?"rd":"th");
+ return '<section class="panel"><h2>⭐ All-Star Picks</h2><p class="note">Gate 1 is pure stat form: top 10 season goal scorers. Modifier A: facing a bottom-10 goals-against defense. Modifier B: team implied total ≥ 3.0. Passing <b>both</b> modifiers lights a player GREEN. <b>There is no price test here — no book line, no fair_p, no edge gate.</b> Gate 1 and the two modifiers are the only gates; cost does not matter for an All-Star. At a 3.5 team-total bar all three of tonight\'s qualifiers would miss (team totals ~3.2 and ~3.4), which is why the bar is 3.0.'+hiddenNote+'</p>'+
+ '<div class="kpis"><div class="kpi"><b>'+shown.length+'</b><span>GREEN-lit tonight</span></div></div>'+
+ '<p class="note">Tap a row to select it for Gambly (copies as an anytime-goalscorer leg — All-Star rows have no book line or price).</p>'+
+ gamblyBarHtml("copyGamblyIceAllStar","gamblyIceAllStarMsg",S.iceAsSel.size)+
+ tbl(["Player","Game","Opp GA defense","A","Team total","B","Verdict","Tonight note"],shown.map(x=>{const sel=S.iceAsSel.has(x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-as-sel="'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")")+
+  td("Game",esc(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst")+
+  td("A",x.a?"✓":"—")+td("Team total","~"+x.r.teamTotal.toFixed(1))+td("B",x.b?"✓":"—")+
+  td("Verdict",pill("GREEN"))+td("Note",esc(x.r.note))+"</tr>"}).join(""))+"</section>"}
+function vIceTopProps(){const ice=DATA.ice;
+ let rows=ice.topProps.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length&&
+  (S.iceMarket==="All"||x.r.market===S.iceMarket));
+ return '<section class="panel"><h2>🎯 Top Props — per-game cards</h2>'+
+ '<p class="warn"><b>Only two endorsed rows today, both 🟡 YELLOW SOG:</b> Brad Marchand (FLA) o1.5, fair_p 0.760, price-needed −173 · Connor McDavid (EDM) o2.5, fair_p 0.737, price-needed −159. <b>36 straight scouts with no GREEN Top-prop row</b> — the standard light bars are near-unreachable for these markets, so lights are carried verbatim from the scout and never relit here.</p>'+
+ '<p class="note">All 80 carded rows (8 per game) are below for reference; filter to GREEN/YELLOW for the endorsed set. Price-needed only — no book prices are attached, so nothing here claims +EV. Confirmed outs are excluded; day-to-day players are flagged, not dropped.</p>'+
+ iceControls(1)+"<p class=note>"+rows.length+" rows shown · tap a row to select it for Gambly (copies at price-needed — no book price is attached)</p>"+
+ gamblyBarHtml("copyGamblyIceTop","gamblyIceTopMsg",S.iceTopSel.size)+
+ tbl(["Player","Game","Prop","Line","Fair P","Light","Price-needed","Opp Def","Note"],rows.map(x=>{const r=x.r,sel=S.iceTopSel.has(x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-top-sel="'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("Prop",r.market)+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
+  td("Price-needed",icePrice(r.price))+td("Opp Def",esc(r.oppDef))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
+function vIceBoards(){const ice=DATA.ice;
+ const ast=ice.assists.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length),
+       goal=ice.goals.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length);
+ return '<section class="panel"><h2>🅰️ Assists board — cheat sheet</h2>'+
+ '<p class="note">Every YELLOW/GREEN assist (o0.5) from the full candidate pool — not just the top-8 cards. Market lights: <b>GREEN ≥ 0.65 · YELLOW ≥ 0.55</b>. 🔥 = top 10 slate-wide. Price-needed only, never +EV.</p>'+
+ iceControls(0)+"<p class=note>"+ast.length+" assist rows · "+goal.length+" goal rows shown · tap rows on either board to select them for Gambly (copies at price-needed — no book price is attached)</p>"+
+ gamblyBarHtml("copyGamblyIceBoards","gamblyIceBoardsMsg",S.iceBoardSel.size)+
+ tbl(["Player","Game","Line","Fair P","Light","Price-needed","Adj ast/gm (team GE)","Opp Def"],ast.map(x=>{const r=x.r,sel=S.iceBoardSel.has("a:"+x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="a:'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("Line","o0.5")+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
+  td("Price-needed",icePrice(r.price))+td("Adj",r.adj.toFixed(2)+" ("+r.teamGE.toFixed(1)+")")+
+  td("Opp Def",esc(r.oppDef))+"</tr>"}).join(""))+"</section>"+
+ '<section class="panel"><h2>🥅 Anytime-goal board — cheat sheet</h2>'+
+ '<p class="note">Every YELLOW/GREEN anytime-goal scorer from the full candidate pool. Market lights: <b>GREEN ≥ 0.35 · YELLOW ≥ 0.28</b>; P(goal) is an uncalibrated Poisson prior. 🔥 = top 10 slate-wide. Confirmed outs excluded; day-to-day scorers flagged ⚠️, not dropped.</p>'+
+ gamblyBarHtml("copyGamblyIceBoards2","gamblyIceBoards2Msg",S.iceBoardSel.size)+
+ tbl(["Player","Game","P(goal)","Light","Price-needed","Opp Def"],goal.map(x=>{const r=x.r,sel=S.iceBoardSel.has("g:"+x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="g:'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("P(goal)",r.fair.toFixed(3))+td("Light",pill(r.light))+
+  td("Price-needed",icePrice(r.price))+td("Opp Def",esc(r.oppDef))+"</tr>"}).join(""))+
+ '<p class="note">Opp Def is annotation only (🛡️ top-10 defense, 🎯 bottom-10, #1 = fewest goals allowed) — it never changes fair_p, lights or 🔥.</p></section>'}
+function vIceGates(){const ice=DATA.ice;
+ return '<section class="panel"><h2>🔒 Latest lock notes</h2><ul>'+
+  ice.lockNotes.map(n=>"<li>"+esc(n)+"</li>").join("")+"</ul></section>"+
+ '<section class="panel"><h2>🚩 OUT / day-to-day</h2>'+
+ '<p class="warn">⚠️ OUT flags have missed before (flagged-out players have played) — treat them as strong signals, not certainties, and verify at lock. Confirmed outs are excluded from every board; day-to-day / game-time players stay in, flagged.</p>'+
+ tbl(["Player","Team","Status"],ice.outs.concat(ice.dtd).map(o=>"<tr>"+
+  td("Player","<b>"+esc(o.player)+"</b>")+td("Team",esc(o.team))+td("Status",esc(o.note))+"</tr>").join(""))+"</section>"+
+ '<section class="panel"><h2>🥅 Goalies — confirmed vs expected</h2>'+
+ tbl(["Game","Team","Goalie","Status"],ice.games.flatMap(g=>g.goalies.map(x=>"<tr>"+
+  td("Game",esc(g.g))+td("Team",esc(x.team))+td("Goalie","<b>"+esc(x.name)+"</b>")+
+  td("Status",x.status==="confirmed"?pill("GREEN")+" confirmed":pill("YELLOW")+" expected only")+
+  "</tr>")).join(""))+
+ '<p class="note">Expected-only means the starter was not confirmed at scout/lock time — the goalie edge follows the verified starter, so re-check before using a lean that rides on one.</p></section>'+
+ '<section class="panel"><h2>🚩 Roster flags (scout pass)</h2><ul>'+
+  ice.games.filter(g=>g.flags.length).map(g=>"<li><b>"+esc(g.g)+":</b> "+g.flags.map(esc).join("; ")+"</li>").join("")+
+  '</ul><p class="note">Lock notes above supersede these where they differ (Stone returning, Zibanejad out).</p></section>'+
+ '<section class="panel"><h2>How the Ice gates work</h2><ul>'+
+ '<li><b>Price-needed only.</b> The pipeline scout attaches no book prices, so no row here claims +EV — compare price-needed to a real book line yourself.</li>'+
+ '<li><b>Lights verbatim.</b> Top-prop lights use the standard bars (36 straight scouts, no GREEN row); assist/goal boards use their market-scaled lights. Nothing is relit for display.</li>'+
+ '<li><b>Thresholds are uncalibrated priors</b> until backtested; P(goal) is a Poisson prior.</li>'+
+ '<li><b>Form tracker not used:</b> its hot/cold flags read last-5 backwards and are unreliable, so they never appear here.</li>'+
+ '<li><b>All-Star Picks:</b> top 10 season goal scorers who pass both modifiers — bottom-10 goals-against defense and team implied total ≥ 3.0. No price test: no book line, no fair_p, no edge gate.</li>'+
+ '<li><b>No Lock Party for hockey</b> in this build.</li></ul></section>'}
+const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
+const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Update / Netlify":vUpdate};
+function bindChrome(){
+ document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";render()});
+ document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()})}
+function renderBody(){
+ if(S.sport==="hockey"&&DATA.ice){$("#main").innerHTML=ICE_VIEWS[S.iceTab]();head();bindChrome();
+  bind("iceGame","iceGame");bind("iceMarket","iceMarket");bind("iceLight","iceLight");
+  const sr=$("#iceSearch");if(sr)sr.oninput=()=>{S.iceSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#iceSearch");n.focus();n.setSelectionRange(pos,pos)};
+  bindSelRows("data-ice-hc-sel",S.iceHcSel);bindSelRows("data-ice-as-sel",S.iceAsSel);
+  bindSelRows("data-ice-top-sel",S.iceTopSel);bindSelRows("data-ice-board-sel",S.iceBoardSel);
+  const ice=DATA.ice;
+  const ch=$("#copyGamblyIceHC");if(ch)ch.onclick=()=>copyGamblyLines(
+   ice.games.filter((g,i)=>S.iceHcSel.has(i)&&g.lean).map(g=>g.lean.team+" moneyline"),"gamblyIceHCMsg");
+  const ca=$("#copyGamblyIceAllStar");if(ca)ca.onclick=()=>copyGamblyLines(
+   (ice.allstar||[]).filter((r,i)=>S.iceAsSel.has(i)).map(r=>r.player+" anytime goalscorer"),"gamblyIceAllStarMsg");
+  const ct=$("#copyGamblyIceTop");if(ct)ct.onclick=()=>copyGamblyLines(
+   ice.topProps.filter((r,i)=>S.iceTopSel.has(i)).map(r=>iceGamblyLine(r)),"gamblyIceTopMsg");
+  const boardLines=()=>Array.from(S.iceBoardSel).sort().map(k=>{const t=k.split(":"),i=+t[1];
+   return t[0]==="a"?iceGamblyLine(Object.assign({},ice.assists[i],{market:"Assists",line:"o0.5"}))
+                    :iceGamblyLine(ice.goals[i],"Goals")});
+  const cb=$("#copyGamblyIceBoards");if(cb)cb.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoardsMsg");
+  const cb2=$("#copyGamblyIceBoards2");if(cb2)cb2.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoards2Msg");
+  return}
+ if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();return}
+ $("#main").innerHTML=VIEWS[S.tab]();head();bindChrome();
+ bind("labSec","labSec");bind("window","window");bind("sort","sort");bind("asMode","asMode");bind("t10Market","t10Market");bind("q1Game","q1Game");
+ bind("minFair","minFair",v=>v.toFixed(2),1);bind("edge","edge",v=>"+"+v+"%",1);bind("tdGreen","tdGreen",v=>v.toFixed(2),1);
+ bind("ydGreen","ydGreen",v=>v.toFixed(2),1);bind("asDef","asDef",v=>"#"+v+" (bottom "+(33-v)+")",1);
+ bind("asTotal","asTotal",v=>v.toFixed(1),1);bind("t10L5","t10L5",v=>Math.round(v*100)+"%",1);
+ bind("q1Prior","q1Prior",v=>v+"%",1);bind("target","target",v=>"+"+v,1);
+ const sr=$("#search");if(sr)sr.oninput=()=>{S.search=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#search");n.focus();n.setSelectionRange(pos,pos)};
+ document.querySelectorAll("[data-leg]").forEach(b=>b.onclick=()=>{const i=+b.dataset.leg;S.slip.has(i)?S.slip.delete(i):S.slip.add(i);renderBody()});
+ bindSelRows("data-lab-sel",S.labSel);bindSelRows("data-t10-sel",S.t10Sel);
+ bindSelRows("data-as-sel",S.asSel);bindSelRows("data-q1-sel",S.q1Sel);
+ const cgl=$("#copyGamblyLab");if(cgl)cgl.onclick=()=>copyGamblyLines(
+  DATA.lab.filter((r,i)=>S.labSel.has(i)).map(r=>gamblyText(r[1],r[5],r[6],
+   am(r[7]/(1+S.edge/100)).replace("−","-"))),"gamblyLabMsg");
+ const cgt=$("#copyGamblyTop10");if(cgt)cgt.onclick=()=>copyGamblyLines(
+  DATA.top10.filter(r=>S.t10Sel.has(r[0]-1)).map(gamblyLine),"gamblyTop10Msg");
+ const cga=$("#copyGamblyAllStar");if(cga)cga.onclick=()=>copyGamblyLines(
+  DATA.allstar.filter((r,i)=>S.asSel.has(i)).map(r=>r[0]+" anytime touchdown"),"gamblyAllStarMsg");
+ const cgq=$("#copyGamblyQ1");if(cgq)cgq.onclick=()=>copyGamblyLines(
+  q1Parsed().flatMap(x=>x.team.concat(x.players)).filter(l=>S.q1Sel.has(l.idx)).map(l=>l.text),"gamblyQ1Msg");
+ const cg=$("#copyGambly");if(cg)cg.onclick=()=>{
+  const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
+  const msg=$("#gamblyMsg");
+  if(!legs.length){if(msg)msg.textContent="Select at least one leg to copy.";return}
+  const text=legs.map(gamblyLine).join("\n");
+  const done=()=>{if(msg)msg.textContent="Copied "+legs.length+" leg"+(legs.length===1?"":"s")+" for Gambly — paste it there to match the exact lines."};
+  const fallback=()=>{const ta=document.createElement("textarea");ta.value=text;
+   ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);
+   ta.select();try{document.execCommand("copy");done()}
+   catch(e){if(msg)msg.textContent="Copy failed — select the legs and copy them manually."}
+   ta.remove()};
+  if(navigator.clipboard&&navigator.clipboard.writeText)
+   navigator.clipboard.writeText(text).then(done).catch(fallback);
+  else fallback()};
+ const dl=$("#dl");if(dl)dl.onclick=()=>save(new Blob([JSON.stringify(DATA,null,2)],{type:"application/json"}),"data.json");
+ const dh=$("#dlHtml");if(dh)dh.onclick=()=>save(new Blob(["<!doctype html>\n"+document.documentElement.outerHTML],{type:"text/html"}),"index.html");
+ const up=$("#up");if(up)up.onchange=function(){const f=up.files[0];if(!f)return;
+   f.text().then(function(t){try{const d=JSON.parse(t);
+     if(!d.meta||!d.lab)throw new Error("missing meta/lab");
+     if(!d.ice&&DATA.ice)d.ice=DATA.ice;
+     DATA=d;S.slip=new Set([0,1,3]);
+     $("#dataStatus").textContent="Previewing loaded file: "+f.name+" — "+DATA.meta.title;render();
+   }catch(e){$("#upMsg").textContent="Could not load that file: "+e.message}})}}
+function save(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function render(){renderTabs();renderBody()}
+render();
+/* Netlify refresh path: a data.json beside this page wins over the baked snapshot. */
+if(location.protocol.startsWith("http")){fetch("data.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+ if(d&&d.meta&&d.lab){if(!d.ice&&DATA.ice)d.ice=DATA.ice;DATA=d;$("#dataStatus").textContent="Live data.json loaded — "+DATA.meta.title;render()}}).catch(()=>{})}
+</script></body></html>

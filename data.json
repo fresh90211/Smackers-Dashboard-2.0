@@ -1,0 +1,918 @@
+{
+  "allstar": [
+    [
+      "J. Gibbs",
+      "RB",
+      "DET",
+      19,
+      "vs TEN, Sun 1:00 PM",
+      32,
+      32.25,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 both modifiers (TEN rush #32, DET implied 32.25)"
+    ],
+    [
+      "C. McCaffrey",
+      "RB",
+      "SF",
+      16,
+      "vs LA, Sun 4:25 PM",
+      1,
+      26.0,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 Modifier B (SF implied 26.00, exactly at the line; LA rush #1)"
+    ],
+    [
+      "J. Williams",
+      "RB",
+      "DAL",
+      15,
+      "BYE \u2014 no Week 14 game",
+      null,
+      null,
+      null,
+      "No game \u2014 bye week"
+    ],
+    [
+      "C. Hubbard",
+      "RB",
+      "CAR",
+      14,
+      "vs NO, Sun 1:00 PM",
+      14,
+      25.75,
+      null,
+      "\u26aa Passes NEITHER (NO rush #14; CAR implied 25.75, misses by 0.25)"
+    ],
+    [
+      "D. Henry",
+      "RB",
+      "BAL",
+      12,
+      "vs TB, Sun 1:00 PM",
+      11,
+      22.5,
+      null,
+      "\u26aa Passes NEITHER (TB rush #11; BAL implied 22.50)"
+    ],
+    [
+      "B. Irving",
+      "RB",
+      "TB",
+      12,
+      "@ BAL, Sun 1:00 PM",
+      27,
+      20.5,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 Modifier A (BAL rush #27; TB implied 20.50 as the dog)"
+    ],
+    [
+      "J. Cook",
+      "RB",
+      "BUF",
+      12,
+      "@ GB, Sun 8:20 PM (SNF)",
+      21,
+      26.0,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 Modifier B (BUF implied 26.00, exactly at the line; GB rush #21)"
+    ],
+    [
+      "D. Swift",
+      "RB",
+      "CHI",
+      12,
+      "@ MIA, Sun 1:00 PM",
+      18,
+      30.25,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 Modifier B (CHI implied 30.25; MIA rush #18)"
+    ],
+    [
+      "K. Walker",
+      "RB",
+      "KC",
+      12,
+      "@ CIN, Sun 1:00 PM",
+      12,
+      25.0,
+      null,
+      "\u26aa Passes NEITHER (CIN rush #12; KC implied 25.00)"
+    ],
+    [
+      "J. Smith-Njigba",
+      "WR",
+      "SEA",
+      11,
+      "vs NYG, Sun 4:25 PM",
+      29,
+      23.75,
+      null,
+      "\ud83d\udfe2 GREEN \u2014 Modifier A (NYG pass #29; SEA implied 23.75)"
+    ]
+  ],
+  "flags": [
+    "ATL: pipeline A. Dalton \u2192 verified starter Andy Dalton (Penix OUT Week 14, left shoulder \u2014 fixed via pipeline re-run; report prices Dalton).",
+    "NO: pipeline QB T. Shough \u2192 verified starter Spencer Rattler.",
+    "CLE: pipeline QB D. Watson \u2192 verified starter Shedeur Sanders.",
+    "IND: pipeline QB D. Jones \u2192 verified starter Anthony Richardson.",
+    "LAC: pipeline QB D. Uiagalelei \u2192 verified starter Justin Herbert.",
+    "PIT: pipeline QB A. Rodgers \u2192 verified starter Mason Rudolph.",
+    "MIN QB pass props SUPPRESSED \u2014 pipeline C. Wentz \u2260 verified starter Kirk Cousins.",
+    "\u26a0\ufe0f K. Gainwell (TB RB) ON IR (shoulder) \u2014 his receptions o4.5 row (fair_p 0.781) is DEAD. B. Tuten / P. Washington / B. Strange (JAX) OUT Week 13, Week 14 status unverified.",
+    "Game lines withheld: the game model (engine/games.py) is broken \u2014 no model spread/total/margin anywhere. Props come from the player engine only.",
+    "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
+    "\u26a0\ufe0f Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE \u2014 the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+  ],
+  "gates": [
+    [
+      "MIN @ NE",
+      "MIN",
+      -4.5,
+      39.5,
+      22.0,
+      "NE #20",
+      "NE #22",
+      "No \u2014 Step 2 fail"
+    ],
+    [
+      "TB @ BAL",
+      "BAL",
+      -2.0,
+      43.0,
+      22.5,
+      "TB #11",
+      "TB #11",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "NO @ CAR",
+      "CAR",
+      -6.0,
+      45.5,
+      25.75,
+      "NO #14",
+      "NO #16",
+      "No \u2014 Step 2 fail"
+    ],
+    [
+      "ATL @ CLE",
+      "CLE",
+      -4.0,
+      36.5,
+      20.25,
+      "ATL #24 \ud83c\udfaf",
+      "ATL #23 \ud83c\udfaf",
+      "YES \u2014 all sections"
+    ],
+    [
+      "TEN @ DET",
+      "DET",
+      -10.0,
+      54.5,
+      32.25,
+      "TEN #32 \ud83c\udfaf",
+      "TEN #20",
+      "YES \u2014 all sections"
+    ],
+    [
+      "CHI @ MIA",
+      "CHI",
+      -17.5,
+      43.0,
+      30.25,
+      "MIA #18",
+      "MIA #24 \ud83c\udfaf",
+      "YES \u2014 all sections"
+    ],
+    [
+      "DEN @ NYJ",
+      "DEN",
+      -3.0,
+      41.5,
+      22.25,
+      "NYJ #25 \ud83c\udfaf",
+      "NYJ #27 \ud83c\udfaf",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "IND @ PHI",
+      "PHI",
+      -3.5,
+      43.5,
+      23.5,
+      "IND #16",
+      "IND #26 \ud83c\udfaf",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "HOU @ WAS",
+      "HOU",
+      -3.5,
+      44.0,
+      23.75,
+      "WAS #15",
+      "WAS #17",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "KC @ CIN",
+      "KC",
+      -2.0,
+      48.0,
+      25.0,
+      "CIN #12",
+      "CIN #9 \ud83d\udee1\ufe0f",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "LAC @ LV",
+      "LV",
+      -3.5,
+      44.5,
+      24.0,
+      "LAC #29 \ud83c\udfaf",
+      "LAC #19",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "NYG @ SEA",
+      "SEA",
+      -7.0,
+      40.5,
+      23.75,
+      "NYG #13",
+      "NYG #29 \ud83c\udfaf",
+      "YES \u2014 QB/Receiver only"
+    ],
+    [
+      "LA @ SF",
+      "SF",
+      -5.0,
+      47.0,
+      26.0,
+      "LA #1 \ud83d\udee1\ufe0f",
+      "LA #2 \ud83d\udee1\ufe0f",
+      "YES \u2014 all sections"
+    ],
+    [
+      "BUF @ GB",
+      "BUF",
+      -2.5,
+      49.5,
+      26.0,
+      "GB #21",
+      "GB #13",
+      "No \u2014 Gate-1 fail"
+    ],
+    [
+      "PIT @ JAX",
+      "JAX",
+      -6.5,
+      40.5,
+      23.5,
+      "PIT #3 \ud83d\udee1\ufe0f",
+      "PIT #5 \ud83d\udee1\ufe0f",
+      "No \u2014 Step 2 fail"
+    ]
+  ],
+  "lab": [
+    [
+      "RB",
+      "J. Gibbs",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.701,
+      1.2,
+      1,
+      "Opp rush \ud83c\udfaf#32 \u00b7 game Top-TD pick \u00b7 17 rush TDs/261 att \u00b7 \u26a0\ufe0f Caution: projected for 62.8% of team carries \u2014 heavy workload concentration"
+    ],
+    [
+      "RB",
+      "J. Gibbs",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "rush yards",
+      64.5,
+      0.685,
+      108.7,
+      0,
+      "Opp rush \ud83c\udfaf#32 \u00b7 \u26a0\ufe0f Caution: projected for 62.8% of team carries \u2014 heavy workload concentration"
+    ],
+    [
+      "RB",
+      "K. Monangai",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.346,
+      0.4,
+      0,
+      "Opp rush #18 \u00b7 5 rush TDs/88 att \u00b7 7 logged games \u00b7 \u26a0\ufe0f Caution: projected for 35.3% of team carries \u2014 heavy workload concentration"
+    ],
+    [
+      "RB",
+      "K. Monangai",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "rush yards",
+      64.5,
+      0.134,
+      34.6,
+      0,
+      "RED \u00b7 \u26a0\ufe0f Caution: projected for 35.3% of team carries \u2014 heavy workload concentration"
+    ],
+    [
+      "QB",
+      "S. Sanders",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "pass yards",
+      249.5,
+      0.828,
+      424.3,
+      0,
+      "Opp pass \ud83c\udfaf#23 \u00b7 \u26a0\ufe0f Inflated +68% vs his two real starts \u00b7 \u26d4 indicator dark: profile-unknown"
+    ],
+    [
+      "QB",
+      "S. Sanders",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "pass TDs",
+      1.5,
+      0.753,
+      2.7,
+      0,
+      "\u26d4 indicator dark \u00b7 Opp pass \ud83c\udfaf#23"
+    ],
+    [
+      "QB",
+      "J. Goff",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "pass yards",
+      249.5,
+      0.871,
+      311.6,
+      1,
+      "Opp pass #20 \u00b7 \u2705 TD indicator LIT"
+    ],
+    [
+      "QB",
+      "J. Goff",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "pass TDs",
+      1.5,
+      0.456,
+      1.5,
+      0,
+      "\u2705 TD indicator LIT"
+    ],
+    [
+      "QB",
+      "C. Williams",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "pass yards",
+      249.5,
+      0.81,
+      322.7,
+      1,
+      "Opp pass \ud83c\udfaf#24 \u00b7 \u26a0\ufe0f +27% elevated vs L3 \u00b7 \u26d4 indicator dark: profile-unknown"
+    ],
+    [
+      "QB",
+      "C. Williams",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "pass TDs",
+      1.5,
+      0.584,
+      2.0,
+      0,
+      "\u26d4 indicator dark \u00b7 Opp pass \ud83c\udfaf#24"
+    ],
+    [
+      "QB",
+      "S. Darnold",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "pass yards",
+      249.5,
+      0.354,
+      224.4,
+      0,
+      "RED \u00b7 Opp pass \ud83c\udfaf#29 \u00b7 \u2705 TD indicator LIT"
+    ],
+    [
+      "QB",
+      "S. Darnold",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "pass TDs",
+      1.5,
+      0.288,
+      1.1,
+      0,
+      "RED \u00b7 \u2705 TD indicator LIT"
+    ],
+    [
+      "QB",
+      "B. Purdy",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "pass yards",
+      249.5,
+      0.921,
+      345.8,
+      1,
+      "Opp pass \ud83d\udee1\ufe0f#2 hardest \u00b7 \u26d4 indicator dark: profile-unknown"
+    ],
+    [
+      "QB",
+      "B. Purdy",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "pass TDs",
+      1.5,
+      0.712,
+      2.5,
+      0,
+      "\u26d4 indicator dark \u00b7 Opp pass \ud83d\udee1\ufe0f#2"
+    ],
+    [
+      "Receiver",
+      "K. Concepcion",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "rec yards",
+      54.5,
+      0.584,
+      58.3,
+      0,
+      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.480)"
+    ],
+    [
+      "Receiver",
+      "K. Concepcion",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.34,
+      0.4,
+      0,
+      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.323) \u00b7 Not Top-TD pick (B. Robinson is)"
+    ],
+    [
+      "Receiver",
+      "J. Jeudy",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "rec yards",
+      54.5,
+      0.343,
+      43.6,
+      0,
+      "RED \u00b7 Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.286)"
+    ],
+    [
+      "Receiver",
+      "J. Jeudy",
+      "CLE",
+      "ATL @ CLE",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.419,
+      0.5,
+      0,
+      "Opp pass \ud83c\udfaf#23 \u00b7 de-shifted (scout 0.399)"
+    ],
+    [
+      "Receiver",
+      "A. St. Brown",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "rec yards",
+      54.5,
+      0.728,
+      76.8,
+      0,
+      "Opp pass #20 \u00b7 de-shifted (scout 0.637)"
+    ],
+    [
+      "Receiver",
+      "A. St. Brown",
+      "DET",
+      "TEN @ DET",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.347,
+      0.4,
+      0,
+      "Opp pass #20 \u00b7 de-shifted (scout 0.329) \u00b7 Not Top-TD pick (Gibbs is)"
+    ],
+    [
+      "Receiver",
+      "R. Odunze",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "rec yards",
+      54.5,
+      0.726,
+      72.8,
+      0,
+      "Opp pass \ud83c\udfaf#24 \u00b7 de-shifted (scout 0.629) \u00b7 hottest form on sheet"
+    ],
+    [
+      "Receiver",
+      "R. Odunze",
+      "CHI",
+      "CHI @ MIA",
+      "Early",
+      "anytime TD",
+      0.5,
+      0.607,
+      0.8,
+      1,
+      "Opp pass \ud83c\udfaf#24 \u00b7 de-shifted (scout 0.571) \u00b7 game Top-TD pick"
+    ],
+    [
+      "Receiver",
+      "J. Smith-Njigba",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "rec yards",
+      54.5,
+      0.59,
+      74.5,
+      0,
+      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.514) \u00b7 \u26a0\ufe0f Caution: projected for 29.7% of team targets \u2014 heavy workload concentration"
+    ],
+    [
+      "Receiver",
+      "J. Smith-Njigba",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "anytime TD",
+      0.5,
+      0.382,
+      0.4,
+      0,
+      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.363) \u00b7 Not Top-TD pick (Charbonnet is)"
+    ],
+    [
+      "Receiver",
+      "C. Kupp",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "rec yards",
+      54.5,
+      0.16,
+      27.9,
+      0,
+      "RED \u00b7 Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.142)"
+    ],
+    [
+      "Receiver",
+      "C. Kupp",
+      "SEA",
+      "NYG @ SEA",
+      "Late",
+      "anytime TD",
+      0.5,
+      0.333,
+      0.4,
+      0,
+      "Opp pass \ud83c\udfaf#29 \u00b7 de-shifted (scout 0.316) \u00b7 clears YELLOW by 0.033"
+    ],
+    [
+      "Receiver",
+      "G. Kittle",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "rec yards",
+      54.5,
+      0.326,
+      63.3,
+      0,
+      "RED after de-shift (scout 0.570 was inflated) \u00b7 Opp pass \ud83d\udee1\ufe0f#2 \u00b7 \u26a0\ufe0f Caution: projected for 25.2% of team targets \u2014 heavy workload concentration"
+    ],
+    [
+      "Receiver",
+      "G. Kittle",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "anytime TD",
+      0.5,
+      0.548,
+      1.1,
+      1,
+      "Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.663) \u00b7 game Top-TD pick \u00b7 best converter"
+    ],
+    [
+      "Receiver",
+      "K. Allen",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "rec yards",
+      54.5,
+      0.354,
+      44.5,
+      0,
+      "RED \u00b7 Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.297)"
+    ],
+    [
+      "Receiver",
+      "K. Allen",
+      "SF",
+      "LA @ SF",
+      "Late",
+      "anytime TD",
+      0.5,
+      0.305,
+      0.3,
+      0,
+      "Opp pass \ud83d\udee1\ufe0f#2 \u00b7 de-shifted (scout 0.286) \u00b7 thinnest Lab row \u2014 clears YELLOW by 0.005"
+    ]
+  ],
+  "meta": {
+    "labRows": 30,
+    "qualifying": "5 of 15",
+    "sub": "15 games \u00b7 TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 \u00b7 Hard Rock lines Dec 7, 4:00 PM ET pull",
+    "title": "Week 14 \u2014 December 10\u201314, 2026",
+    "top10Pool": "660 \u2192 8 alive \u2192 4 (TNF-only)"
+  },
+  "q1": [
+    [
+      "MIN @ NE",
+      "Thu",
+      "Q1 winner MIN \u2212190 / NE +140 \u00b7 spread MIN \u22120.5 \u00b7 total 8.5 \u00b7 team totals NE 0.5 / MIN 3.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "TB @ BAL",
+      "Early",
+      "Q1 winner BAL \u2212125 / TB \u2212105 \u00b7 spread BAL \u22120.5 \u00b7 total 7.5 \u00b7 team totals BAL 4.5 / TB 4.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "NO @ CAR",
+      "Early",
+      "Q1 winner CAR \u2212180 / NO +135 \u00b7 spread CAR \u22120.5 \u00b7 total 9.5 \u00b7 team totals CAR 6.5 (NO: no line in cache)",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "ATL @ CLE",
+      "Early",
+      "Q1 winner CLE \u2212160 / ATL +120 \u00b7 spread CLE \u22120.5 \u00b7 total 6.5 \u00b7 team totals CLE 3.5 / ATL 2.5",
+      "No Q1 TD prices in cache for this slate",
+      [
+        [
+          "S. Sanders pass yds",
+          424.3
+        ],
+        [
+          "K. Concepcion rec yds",
+          58.3
+        ],
+        [
+          "J. Jeudy rec yds",
+          43.6
+        ]
+      ]
+    ],
+    [
+      "TEN @ DET",
+      "Early",
+      "Q1 winner DET \u2212250 / TEN +175 \u00b7 spread DET \u22121.5 \u00b7 total 10.5 \u00b7 team totals DET 6.5 / TEN 4.5",
+      "No Q1 TD prices in cache for this slate",
+      [
+        [
+          "J. Gibbs rush yds",
+          108.7
+        ],
+        [
+          "J. Goff pass yds",
+          311.6
+        ],
+        [
+          "A. St. Brown rec yds",
+          76.8
+        ]
+      ]
+    ],
+    [
+      "CHI @ MIA",
+      "Early",
+      "Q1 winner CHI \u2212426 / MIA +275 \u00b7 spread CHI \u22123.5 \u00b7 total 7.5 \u00b7 team totals MIA 1.5 (CHI: no line in cache)",
+      "No Q1 TD prices in cache for this slate",
+      [
+        [
+          "C. Williams pass yds",
+          322.7
+        ],
+        [
+          "R. Odunze rec yds",
+          72.8
+        ],
+        [
+          "K. Monangai rush yds",
+          34.6
+        ]
+      ]
+    ],
+    [
+      "DEN @ NYJ",
+      "Early",
+      "Q1 winner DEN \u2212150 / NYJ +115 \u00b7 spread DEN \u22120.5 \u00b7 total 7.5 \u00b7 team totals NYJ 0.5 / DEN 3.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "IND @ PHI",
+      "Early",
+      "Q1 winner PHI \u2212140 / IND +110 \u00b7 spread PHI \u22120.5 \u00b7 total 7.5 \u00b7 team totals PHI 3.5 (IND: no line in cache)",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "HOU @ WAS",
+      "Early",
+      "Q1 winner HOU \u2212150 / WAS +115 \u00b7 spread HOU \u22120.5 \u00b7 total 8.5 \u00b7 team totals WAS 2.5 / HOU 3.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "KC @ CIN",
+      "Early",
+      "Q1 winner KC \u2212115 / CIN \u2212115 \u00b7 spread KC \u22120.5 \u00b7 total 9.5 \u00b7 team totals CIN 3.5 (KC: no line in cache)",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "LAC @ LV",
+      "Late",
+      "Q1 winner LV \u2212155 / LAC +120 \u00b7 spread LV \u22120.5 \u00b7 total 7.5 \u00b7 team totals LV 4.5 / LAC 4.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "NYG @ SEA",
+      "Late",
+      "Q1 winner SEA \u2212200 / NYG +145 \u00b7 spread SEA \u22120.5 \u00b7 total 7.5 \u00b7 team totals SEA 3.5 / NYG 2.5",
+      "No Q1 TD prices in cache for this slate",
+      [
+        [
+          "S. Darnold pass yds",
+          224.4
+        ],
+        [
+          "J. Smith-Njigba rec yds",
+          74.5
+        ],
+        [
+          "C. Kupp rec yds",
+          27.9
+        ]
+      ]
+    ],
+    [
+      "LA @ SF",
+      "Late",
+      "Q1 winner SF \u2212165 / LA +125 \u00b7 spread SF \u22120.5 \u00b7 total 9.5 \u00b7 team totals SF 6.5 / LA 4.5",
+      "No Q1 TD prices in cache for this slate",
+      [
+        [
+          "B. Purdy pass yds",
+          345.8
+        ],
+        [
+          "G. Kittle rec yds",
+          63.3
+        ],
+        [
+          "K. Allen rec yds",
+          44.5
+        ]
+      ]
+    ],
+    [
+      "BUF @ GB",
+      "SNF",
+      "Q1 winner BUF \u2212140 / GB +110 \u00b7 spread BUF \u22120.5 \u00b7 total 9.5 \u00b7 team totals GB 3.5 / BUF 6.5",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ],
+    [
+      "PIT @ JAX",
+      "Mon",
+      "Q1 winner JAX \u2212190 / PIT +140 \u00b7 spread JAX \u22120.5 \u00b7 total 7.5 \u00b7 team totals PIT 1.5 (JAX: no line in cache)",
+      "No Q1 TD prices in cache for this slate",
+      []
+    ]
+  ],
+  "top10": [
+    [
+      1,
+      "M. Hollins",
+      "NE",
+      "rec yards",
+      "o24.5",
+      -110,
+      0.692,
+      1,
+      6,
+      false,
+      "L5 53/36/48/32/42 \u00b7 med 42 \u00b7 faces \ud83d\udee1\ufe0f#6 pass D \u00b7 ALT UP to 25.5 @ \u2212105 still 100% L5"
+    ],
+    [
+      2,
+      "R. Stevenson",
+      "NE",
+      "receptions",
+      "o2.5",
+      -135,
+      0.934,
+      0.8,
+      6,
+      false,
+      "L5 3/3/1/4/4 \u00b7 med 3.0 \u00b7 faces \ud83d\udee1\ufe0f#6 pass D \u00b7 one floor game (1 catch, W10)"
+    ],
+    [
+      3,
+      "A. Jones",
+      "MIN",
+      "anytime TD",
+      "Yes",
+      135,
+      0.33,
+      0.8,
+      20,
+      false,
+      "TD in 4/5 (0/1/1/1/1) \u00b7 model fair_p 0.33 fails book bar \u2014 streak leg only"
+    ],
+    [
+      4,
+      "J. Addison",
+      "MIN",
+      "receptions",
+      "o2.5",
+      -145,
+      0.775,
+      0.6,
+      22,
+      false,
+      "L5 4/2/3/2/4 \u00b7 med 3.0 \u00b7 ALT DOWN to 1.5 @ \u2212450 (100% L5)"
+    ]
+  ],
+  "header": {
+    "weather": [
+      "KC @ CIN \u2014 rain likely 78% \u00b7 run-lean shift, catch-rate dip",
+      "CHI @ MIA \u2014 wind 17 mph",
+      "ATL @ CLE \u2014 wind 13 mph",
+      "Indoor: TEN @ DET, LAC @ LV",
+      "All other games: wind 3\u201312 mph, neutral"
+    ],
+    "keyNotes": [
+      "Penix OUT Week 14 \u2014 Andy Dalton starting for ATL",
+      "K. Gainwell (TB) on IR \u2014 his receptions row is dead",
+      "MIN QB pass props suppressed \u2014 verified starter Kirk Cousins, not the pipeline QB"
+    ]
+  }
+}
