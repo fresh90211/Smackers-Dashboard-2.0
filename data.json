@@ -116,7 +116,7 @@
    {
     "entries": [
      {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "games": null,
       "label": "Week 14 — Full week",
       "path": "reports/football/scout_2026_w14.md",
@@ -226,35 +226,13 @@
   "totalRows": 3
  },
  "flags": [
-  "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
-  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
-  "MIN QB pass props SUPPRESSED — pipeline C. Wentz ≠ verified starter Kirk Cousins.",
-  "⚠️ K. Gainwell (TB RB) ON IR (shoulder) — his receptions o4.5 row (fair_p 0.781) is DEAD. B. Tuten / P. Washington / B. Strange (JAX) OUT Week 13, Week 14 status unverified.",
-  "Game lines withheld: the game model (engine/games.py) is broken — no model spread/total/margin anywhere. Props come from the player engine only.",
-  "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
-  "⚠️ Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE — the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph."
  ],
- "gameDates": {
-  "ATL @ CLE": "2026-12-13",
-  "BUF @ GB": "2026-12-13",
-  "CHI @ MIA": "2026-12-13",
-  "DEN @ NYJ": "2026-12-13",
-  "HOU @ WAS": "2026-12-13",
-  "IND @ PHI": "2026-12-13",
-  "KC @ CIN": "2026-12-13",
-  "LA @ SF": "2026-12-13",
-  "LAC @ LV": "2026-12-13",
-  "MIN @ NE": "2026-12-10",
-  "NO @ CAR": "2026-12-13",
-  "NYG @ SEA": "2026-12-13",
-  "PIT @ JAX": "2026-12-14",
-  "TB @ BAL": "2026-12-13",
-  "TEN @ DET": "2026-12-13"
- },
+ "gameDates": {},
  "gates": [
   [
    "MIN @ NE",
@@ -408,17 +386,15 @@
   ]
  ],
  "header": {
-  "keyNotes": [
-   "Penix OUT Week 14 — Andy Dalton starting for ATL",
-   "K. Gainwell (TB) on IR — his receptions row is dead",
-   "MIN QB pass props suppressed — verified starter Kirk Cousins, not the pipeline QB"
-  ],
+  "keyNotes": [],
   "weather": [
-   "KC @ CIN — rain likely 78% · run-lean shift, catch-rate dip",
-   "CHI @ MIA — wind 17 mph",
-   "ATL @ CLE — wind 13 mph",
+   "ATL @ CLE — rain likely 48% · run-lean shift, catch-rate dip",
+   "KC @ CIN — rain likely 75% · run-lean shift, catch-rate dip",
+   "PIT @ JAX — rain likely 43% · run-lean shift, catch-rate dip",
+   "CHI @ MIA — wind 16 mph",
+   "ATL @ CLE — wind 15 mph",
    "Indoor: TEN @ DET, LAC @ LV",
-   "All other games: wind 3–12 mph, neutral"
+   "All other games: wind 3–11 mph, neutral"
   ]
  },
  "ice": {
@@ -3052,11 +3028,11 @@
   ]
  ],
  "meta": {
-  "labRows": 30,
-  "qualifying": "5 of 15",
-  "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 7, 4:00 PM ET pull",
-  "title": "Week 14 — December 10–14, 2026",
-  "top10Pool": "660 → 8 alive → 4 (TNF-only)"
+  "labRows": null,
+  "qualifying": null,
+  "sub": null,
+  "title": "Week 14",
+  "top10Pool": null
  },
  "nba": {
   "date": "2026-12-07",
@@ -7224,5 +7200,5 @@
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
  ],
- "updatedAt": "2026-12-09T11:20:11.840576-05:00"
+ "updatedAt": "2026-12-09T12:05:07.122324-05:00"
 }
