@@ -1215,7 +1215,11 @@ const SHOW_UPDATE=new URLSearchParams(location.search).has("update");
 const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"Overview",window:"All",search:"",labSec:"All",minFair:0,edge:20,tdGreen:.50,ydGreen:.66,sort:"fair",
  asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,3]),target:400,
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),
- iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set()};
+ iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),
+ nbaTab:"Overview",socTab:"Overview",
+ nbaLabSel:new Set(),nbaTopSel:new Set(),nbaSoftSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
+ socHcSel:new Set(),socBttsSel:new Set(),socScSel:new Set(),socAsSel:new Set(),socGkSel:new Set(),
+ socTotSel:new Set(),socWbSel:new Set(),socDrSel:new Set(),socSc2Sel:new Set(),dailySel:new Set()};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
 const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
@@ -1445,19 +1449,19 @@ const SPORTS=[
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"Matchup engine, PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Soccer",desc:"Match and prop sections will land here.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 function vHome(){
- return '<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"}
+ return vDaily()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?esc(DATA.nba.meta.cardStatus):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"}
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
 const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags"];
 function renderTabs(){const nav=$("#tabs");
- const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:null;
+ const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:S.sport==="nba"&&DATA.nba?NBA_TABS:S.sport==="soccer"&&DATA.soccer?SOC_TABS:null;
  nav.style.display=tabs?"":"none";
  if(!tabs){nav.innerHTML="";return}
- const cur=S.sport==="football"?S.tab:S.iceTab;
+ const cur=S.sport==="football"?S.tab:S.sport==="hockey"?S.iceTab:S.sport==="nba"?S.nbaTab:S.socTab;
  nav.innerHTML=tabs.map(t=>'<button role="tab" aria-selected="'+(cur===t)+'" data-tab="'+t+'">'+t+"</button>").join("");
  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
-  if(S.sport==="football")S.tab=b.dataset.tab;else S.iceTab=b.dataset.tab;render()})}
+  if(S.sport==="football")S.tab=b.dataset.tab;else if(S.sport==="hockey")S.iceTab=b.dataset.tab;else if(S.sport==="nba")S.nbaTab=b.dataset.tab;else S.socTab=b.dataset.tab;render()})}
 /* Header info strip (football only): Lab games come from the gate verdicts,
    weather and key notes from DATA.header — all refresh with the weekly data. */
 function infoStripHtml(){
@@ -1484,19 +1488,41 @@ function iceInfoStripHtml(){const ice=DATA.ice;let h="";
  const exp=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="expected").map(x=>x.name+" ("+x.team+")"));
  if(exp.length)h+='<section aria-label="Goalie watch"><h2>Goalie watch — expected only</h2><ul><li>'+exp.map(esc).join(" · ")+"</li></ul></section>";
  return h}
+/* Header info strip (NBA): high-conviction leans + OUT summary. */
+function nbaInfoStripHtml(){const n=DATA.nba;let h="";
+ if(n.highConviction.length)h+='<section aria-label="High Conviction"><h2>High Conviction — model leans</h2><div class="labChips">'+
+  n.highConviction.map(x=>'<span class="labChip">🔥 '+esc(x.fav)+' <span>'+esc(x.g)+' · by '+x.margin+'</span></span>').join("")+"</div></section>";
+ if(n.outs.length)h+='<section aria-label="Out"><h2>OUT</h2><ul><li>'+
+  n.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+"</li></ul></section>";
+ return h}
+/* Header info strip (soccer): 🔥 tier + in-play games. */
+function socInfoStripHtml(){const s=DATA.soccer;let h="";
+ const fire=s.highConviction.filter(r=>r.tier==="🔥");
+ if(fire.length)h+='<section aria-label="Highest conviction"><h2>🔥 Highest conviction</h2><div class="labChips">'+
+  fire.map(r=>'<span class="labChip">🔥 '+esc(r.player?r.player+" anytime":r.game)+'</span>').join("")+"</div></section>";
+ const ip=s.games.filter(g=>g.inPlay);
+ if(ip.length)h+='<section aria-label="In play"><h2>In play</h2><ul><li>'+
+  ip.map(g=>esc(g.g)+" — "+esc(g.blocks["Live state"]||"in play")).join("<br>")+"</li></ul></section>";
+ return h}
 function head(){$("#pageTitle").textContent="Smackers Dashboard";
  const strip=$("#infoStrip");
  if(S.sport==="football"){strip.innerHTML=infoStripHtml();strip.hidden=!strip.innerHTML}
  else if(S.sport==="hockey"&&DATA.ice){strip.innerHTML=iceInfoStripHtml();strip.hidden=!strip.innerHTML}
+ else if(S.sport==="nba"&&DATA.nba){strip.innerHTML=nbaInfoStripHtml();strip.hidden=!strip.innerHTML}
+ else if(S.sport==="soccer"&&DATA.soccer){strip.innerHTML=socInfoStripHtml();strip.hidden=!strip.innerHTML}
  else{strip.innerHTML="";strip.hidden=true}
  $("#footNote").textContent=S.sport==="hockey"&&DATA.ice
   ?"Analysis only — no bets placed. Ice thresholds are uncalibrated priors; price-needed only (the pipeline scout attaches no book prices), never a +EV claim. OUT flags have missed before — verify at lock."
+  :S.sport==="nba"&&DATA.nba
+  ?"Analysis only — no bets placed. Hoops thresholds are uncalibrated priors; reference lines with price-needed only — no book prices attached, never a +EV claim. OUT flags have missed before — verify at lock."
+  :S.sport==="soccer"&&DATA.soccer
+  ?"Analysis only — no bets placed. Soccer is analyst-led — tiers only; no fair_p, price-needed, or +EV. Lines are Dec 8 publication prices, not a live board."
   :"Analysis only — no bets placed. Thresholds are uncalibrated priors. Football book prices in this snapshot are the Dec 7, 4:00 PM ET Hard Rock pull and will have moved; re-price before using any leg.";
  const sp=SPORTS.find(x=>x.id===S.sport);
  $("#crumb").innerHTML=S.sport?'<button class="backBtn" data-home="1">← All sports</button>':"";
  if(!S.sport){$("#metaLine").textContent="Pick a sport to open its sections.";
   $("#kpis").innerHTML="";$("#kpis").style.display="none";
-  $("#dataStatus").textContent="Football and hockey are loaded from the snapshots baked into this file (a data.json beside the page on Netlify replaces them). NBA and soccer open here once their scout data is published.";return}
+  $("#dataStatus").textContent=(DATA.nba&&DATA.soccer?"Football, hockey, NBA and soccer are loaded from data.json — refreshes with each scout/lock push.":"Football and hockey are loaded from the snapshots baked into this file (a data.json beside the page on Netlify replaces them). NBA and soccer open here once their scout data is published.");return}
  if(S.sport==="hockey"&&DATA.ice){const ice=DATA.ice;
   $("#metaLine").textContent="Hockey · Smackers Ice · "+ice.meta.title+" · "+ice.meta.sub;
   $("#kpis").style.display="";
@@ -1508,6 +1534,28 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";
    [gl+" GREEN · "+yl+" YELLOW","moneyline leans (High Conviction)"],
    [en+" YELLOW","endorsed Top props — no GREEN row"],
    [ice.outs.length+" OUT","excluded everywhere"]]
+   .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
+ if(S.sport==="nba"&&DATA.nba){const n=DATA.nba;
+  $("#metaLine").textContent="NBA · Smackers Hoops · "+n.meta.title+" · "+n.meta.sub;
+  $("#kpis").style.display="";
+  $("#dataStatus").textContent="Using the Hoops snapshot in data.json — refreshes with each deep scout, no HTML rebuild.";
+  const gy=n.topProps.filter(r=>r.light==="GREEN").length,
+        yy=n.topProps.filter(r=>r.light==="YELLOW").length;
+  $("#kpis").innerHTML=[[n.games.length+" games","on today's slate"],
+   [gy+" GREEN · "+yy+" YELLOW","carded Top props"],
+   [n.outs.length+" OUT","excluded everywhere"],
+   [n.lab.length+" Lab row","Smackers Lab"]]
+   .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
+ if(S.sport==="soccer"&&DATA.soccer){const s=DATA.soccer;
+  $("#metaLine").textContent="Soccer · "+s.meta.title;
+  $("#kpis").style.display="";
+  $("#dataStatus").textContent="Using the soccer snapshot in data.json — refreshes with each deep scout, no HTML rebuild.";
+  const fire=s.highConviction.filter(r=>r.tier==="🔥").length,
+        ip=s.games.filter(g=>g.inPlay).length;
+  $("#kpis").innerHTML=[[s.games.length+" matches","on today's slate"],
+   [fire+" 🔥","highest-conviction reads"],
+   [s.bttsBoard.length+" STRONG","BTTS board"],
+   [ip+" in play","early games underway"]]
    .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
  if(S.sport!=="football"){$("#metaLine").textContent=sp.name+" · "+sp.section;
   $("#kpis").innerHTML="";$("#kpis").style.display="none";$("#dataStatus").textContent="";return}
@@ -1780,10 +1828,148 @@ function vIceGates(){const ice=DATA.ice;
  '<li><b>Form tracker not used:</b> its hot/cold flags read last-5 backwards and are unreliable, so they never appear here.</li>'+
  '<li><b>All-Star Picks:</b> top 10 season goal scorers who pass both modifiers — bottom-10 goals-against defense and team implied total ≥ 3.0. No price test: no book line, no fair_p, no edge gate.</li>'+
  '<li><b>No Lock Party for hockey</b> in this build.</li></ul></section>'}
+/* ===== NBA (Smackers Hoops) views — data from DATA.nba (data.json) ===== */
+const NBA_TABS=["Overview","Lab","Top Props","Fantasy Lab","Soft Matchups","Top 10","Lock Party","Gates & Flags"];
+function nbaPropName(s){return {PTS:"points",REB:"rebounds",AST:"assists",PRA:"points + rebounds + assists"}[s]||s}
+function nbaGamblyLine(r){const price=String(r.price||"").replace("−","-");
+ const m=String(r.line||"").match(/^([ou])\s*(\d+(?:\.\d+)?)$/i);
+ const side=m?(m[1].toLowerCase()==="u"?"under ":"over ")+m[2]+" ":"";
+ return r.player+" "+side+nbaPropName(r.stat)+(price?" ("+price+")":"")}
+function vNbaOverview(){const n=DATA.nba;
+ return '<section class="panel"><h2>🏀 Today\'s slate — '+esc(n.meta.title)+'</h2><p class="note">'+esc(n.meta.sub)+'</p>'+
+ tbl(["Game","Model","Total","Pace","Top props","Status flags"],n.games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b> · "+esc(g.time))+td("Model",g.fav?esc(g.fav)+" by "+g.margin+" (proj "+g.proj[0]+"–"+g.proj[1]+")":"—")+td("Total",g.total!=null?g.total:"—")+td("Pace",g.pace!=null?g.pace:"—")+td("Top props",g.topProps.length+" carded")+td("Flags",g.flags.length?g.flags.map(f=>esc(f.player)).join(", "):"—")+"</tr>").join(""))+"</section>"+
+ '<section class="panel"><h2>🔥 High Conviction — model leans</h2><p class="note">Derived from the scout\'s own per-game model projections — largest projected margins, then highest totals. These are <b>model leans, not a gated Lab verdict</b> — Hoops has no Gate-1 market-favorite system like football. Uncalibrated priors, not +EV claims.</p><div class="grid">'+
+ n.highConviction.map(h=>'<div class="card"><b style="font-size:20px">'+esc(h.fav)+'</b> <span class="note">MODEL LEAN</span><p class="note"><b>'+esc(h.g)+'</b> · favored by '+h.margin+' · total '+h.total+'</p></div>').join("")+"</div></section>"+
+ '<section class="panel"><h2>Availability</h2><div class="grid"><div class="card"><b>OUT — excluded everywhere ('+n.outs.length+')</b><p class="note">'+n.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+'</p><p class="note">⚠️ OUT flags have missed before — verify at lock.</p></div><div class="card"><b>Held — repeat-DNP ('+n.held.length+')</b><p class="note">'+(n.held.length?n.held.map(o=>esc(o.player)+" ("+esc(o.team)+") — "+esc(o.note)).join("<br>"):"None tonight.")+'</p></div></div></section>'}
+function vNbaLab(){const n=DATA.nba;
+ return '<section class="panel"><h2>🧪 Smackers Lab</h2><p class="note">Leaders and streaking players on tonight\'s slate, with their model props — annotation only, never a re-rating. ⭐ = prop faces a bottom-10 defense. Price-needed is NOT a +EV claim; thresholds are uncalibrated priors.</p>'+
+ (n.lab.length?'<p class="note">Tap a row to select it for Gambly (copies at price-needed — reference lines, no book price is attached).</p>'+gamblyBarHtml("copyGamblyNbaLab","gamblyNbaLabMsg",S.nbaLabSel.size)+
+ tbl(["Player","Game","Streak","Prop","Line","Fair P","Price-needed","Light","Opp Def"],n.lab.map((r,i)=>{const sel=S.nbaLabSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-lab-sel=\""+i+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+r.team+")"+(r.star?" ⭐":""))+td("Game",r.game)+td("Streak",esc(r.streak))+td("Prop",r.stat)+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Price",r.price)+td("Light",pill(r.light))+td("Opp Def",esc(r.oppDef||"—"))+"</tr>"}).join(""))
+ :'<p class="note">No Lab rows on tonight\'s slate.</p>')+"</section>"}
+function vNbaTopProps(){const n=DATA.nba;
+ return '<section class="panel"><h2>🔝 Top props — per-game cards</h2><p class="note">Endorsed GREEN / YELLOW rows from the per-game cards (reference lines, price-needed for +20% edge). 🏛 Core producers are minutes-secure; 💎 Value gems carry thinner margins — ⚠️ flags a thin cushion vs the line. Tap a row to select it for Gambly (copies at price-needed).</p>'+
+ gamblyBarHtml("copyGamblyNbaTop","gamblyNbaTopMsg",S.nbaTopSel.size)+
+ tbl(["Player","Game","Tier","Prop","Line","Mean","Fair P","Price-needed","Light","Minutes"],n.topProps.map((r,i)=>{const sel=S.nbaTopSel.has("t:"+i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-top-sel=\"t:"+i+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+r.team+")")+td("Game",r.game)+td("Tier",r.tier==="Core"?"🏛 Core":"💎 Gem")+td("Prop",r.stat+(r.oppDef?" "+esc(r.oppDef):""))+td("Line",r.line)+td("Mean",r.mean)+td("Fair P",r.fair.toFixed(3))+td("Price",r.price)+td("Light",pill(r.light))+td("Minutes","proj "+(r.minProj!=null?r.minProj:"—")+" / opener "+esc(r.minOpener||"—")+(r.note?"<br><span class=\"note\">"+esc(r.note)+"</span>":""))+"</tr>"}).join(""))+"</section>"+
+ '<section class="panel"><h2>💰 Value boards — plus-money price-needed (fair_p ≥ 0.52)</h2><p class="note">Higher lines with a real chance. Same selection set as the Top props above — tap a row to add it to the Gambly copy.</p>'+
+ n.valueBoards.map(b=>'<div class="card" style="margin:10px 0"><b>'+esc(b.g)+'</b>'+
+  tbl(["Player","Tier","Prop","Line","Fair P","Price-needed","Light"],b.rows.map((r,j)=>{const k="v:"+b.g+":"+j,sel=S.nbaTopSel.has(k);
+   return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-top-sel=\""+k+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+r.team+")")+td("Tier",r.tier==="Core"?"🏛 Core":"💎 Gem")+td("Prop",r.stat+(r.oppDef?" "+esc(r.oppDef):""))+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Price",r.price)+td("Light",pill(r.light))+"</tr>"}).join(""))+"</div>").join("")+"</section>"}
+function vNbaFantasy(){const n=DATA.nba;
+ return '<section class="panel"><h2>🏀 Fantasy Lab — top 10 projected fantasy scores</h2><p class="note">Scoring: PTS 1.0, REB 1.2, AST 1.5, STL/BLK 3.0, TOV −1.0. A projected-score ranking, not a prop card — no Gambly copy here.</p>'+
+ tbl(["#","Player","Game","Fantasy","PTS","REB","AST","Note"],n.fantasy.map(f=>"<tr>"+td("#",f.rank)+td("Player","<b>"+esc(f.player)+"</b> ("+f.team+")")+td("Game",f.game)+td("Fantasy","<b>"+f.score.toFixed(1)+"</b>")+td("PTS",f.pts)+td("REB",f.reb)+td("AST",f.ast)+td("Note",esc(f.note||""))+"</tr>").join(""))+"</section>"}
+function vNbaSoft(){const n=DATA.nba;
+ return '<section class="panel"><h2>🎯 Soft-matchup rows — opponent defense bottom-10</h2><p class="note">Annotation only — the soft matchup never changes fair_p, lights, or 🔥. Rank #1 = fewest points allowed. Tap a row to select it for Gambly (copies at price-needed).</p>'+
+ gamblyBarHtml("copyGamblyNbaSoft","gamblyNbaSoftMsg",S.nbaSoftSel.size)+
+ tbl(["Player","Game","Prop","Line","Fair P","Light","Opp def"],n.soft.map((r,i)=>{const sel=S.nbaSoftSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-soft-sel=\""+i+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+r.team+")")+td("Game",r.game)+td("Prop",r.stat)+td("Line",r.line)+td("Fair P",r.fair!=null?r.fair.toFixed(3):"—")+td("Light",pill(r.light))+td("Opp Def",esc(r.defSym)+"#"+r.defRank)+"</tr>"}).join(""))+"</section>"}
+function vNbaTop10(){const n=DATA.nba;
+ if(n.top10&&n.top10.length)
+  return '<section class="panel"><h2>🔟 Top 10 Highest Conviction</h2><p class="note">Book-grounded: real book line, price beats price-needed at +20% edge. Ranked by fair_p. Tap a row to select it for Gambly (copies at the book price).</p>'+
+  gamblyBarHtml("copyGamblyNbaT10","gamblyNbaT10Msg",S.nbaT10Sel.size)+
+  tbl(["#","Player","Game","Prop","Line","Fair P","Price","Light"],n.top10.map((r,i)=>{const sel=S.nbaT10Sel.has(i);
+   return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-t10-sel=\""+i+"\">"+td("#",i+1)+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team||"")+")")+td("Game",esc(r.game||""))+td("Prop",r.stat)+td("Line",r.line)+td("Fair P",r.fair!=null?r.fair.toFixed(3):"—")+td("Price",esc(r.price||""))+td("Light",pill(r.light||"YELLOW"))+"</tr>"}).join(""))+"</section>";
+ return '<section class="panel"><h2>🔟 Top 10 Highest Conviction</h2><p class="note">'+esc(n.meta.top10Note)+'</p><p class="note"><b>0 rows.</b> The latest scout printed no Top 10 list — the tab stays empty until a scout builds one with real book lines. Rows are never invented or padded.</p></section>'}
+function vNbaLock(){const n=DATA.nba;
+ if(n.lockParty&&n.lockParty.length)
+  return '<section class="panel"><h2>🎉 Lock Party</h2><p class="note">Framework: <b>+400 minimum, max 8 legs (fewer preferred), every leg passes the last-15 test.</b> Probability pass, NOT a value screen.</p>'+
+  gamblyBarHtml("copyGamblyNbaLock","gamblyNbaLockMsg",S.nbaLockSel.size)+
+  tbl(["#","Player","Prop","Line","Price"],n.lockParty.map((r,i)=>{const sel=S.nbaLockSel.has(i);
+   return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-nba-lock-sel=\""+i+"\">"+td("#",i+1)+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b>")+td("Prop",r.stat)+td("Line",r.line)+td("Price",esc(r.price||""))+"</tr>"}).join(""))+"</section>";
+ return '<section class="panel"><h2>🎉 Lock Party</h2><p class="note">'+esc(n.meta.lockNote)+'</p><p class="note"><b>No slip.</b> The latest scout printed no Lock Party — the tab stays empty until a scout builds one. A Lock Party slip hits ~12% (1 in 8) at +400 — probability-maximizing, not +EV.</p></section>'}
+function vNbaGates(){const n=DATA.nba;
+ return '<section class="panel"><h2>🔒 Availability gate — excluded &amp; held</h2><p class="note">Hard pre-carding gate: live ESPN roster + injury list, fail-open to VERIFIED_OUT + overrides. Excluded players are footer-only in the scout, same as ❌ OUT.</p>'+
+ tbl(["Player","Team","Game","Decision","Reason"],n.outs.map(o=>"<tr>"+td("Player","<b>"+esc(o.player)+"</b>")+td("Team",o.team)+td("Game",o.game)+td("Decision",esc(o.reason))+td("Reason",esc(o.note))+"</tr>").join(""))+
+ (n.held.length?'<h2 style="margin-top:14px">Held — repeat-DNP</h2>'+tbl(["Player","Team","Game","Note"],n.held.map(o=>"<tr>"+td("Player","<b>"+esc(o.player)+"</b>")+td("Team",o.team)+td("Game",o.game)+td("Note",esc(o.note))+"</tr>").join("")):"")+"</section>"+
+ '<section class="panel"><h2>🚩 Status flags (verified, per game)</h2><ul>'+
+ n.games.filter(g=>g.flags.length).map(g=>"<li><b>"+esc(g.g)+":</b> "+g.flags.map(f=>esc(f.player)+" — "+esc(f.note)).join("; ")+"</li>").join("")+"</ul></section>"+
+ '<section class="panel"><h2>How the Hoops gates work</h2><ul><li><b>Price-needed only.</b> The scout\'s lines are reference lines — no book prices are attached, so no row here claims +EV.</li><li><b>Lights verbatim.</b> 🟢 ≥ 0.75, 🟡 ≥ 0.65; 🔥 = green/yellow + fair_p ≥ 0.7 + high-total game. Nothing is relit for display.</li><li><b>Gem carding rule:</b> Core + gems with opener MIN ≥ 20 only — dropped gems are footer-only, never silently removed.</li><li><b>Thresholds are uncalibrated priors.</b> Foundation is 2025-26 + curated offseason moves.</li><li><b>Top 10 / Lock Party stay empty</b> until a scout prints them with real book lines.</li></ul></section>'}
+const NBA_VIEWS={"Overview":vNbaOverview,"Lab":vNbaLab,"Top Props":vNbaTopProps,"Fantasy Lab":vNbaFantasy,"Soft Matchups":vNbaSoft,"Top 10":vNbaTop10,"Lock Party":vNbaLock,"Gates & Flags":vNbaGates};
+
+/* ===== Soccer views — analyst tiers only, no fair_p anywhere ===== */
+const SOC_TABS=["Overview","BTTS","Scorers","Assists","GK Saves","Totals","Win by 2+","Draw Watch","Scores","Per-Game Tables"];
+function socTier(t){return "<b>"+esc(t||"—")+"</b>"}
+function socScorerCopy(r){return r.player+" anytime goalscorer ("+r.game+") — "+(r.tier||"")+" tier"}
+function socBttsCopy(r){return r.game+" BTTS "+(/NO/.test(r.tier)?"No":"Yes")+" ("+r.tier+")"}
+function vSocOverview(){const s=DATA.soccer;
+ const scoreByGame={};s.draws.forEach(d=>{scoreByGame[d.game]=d.score});
+ return '<section class="panel"><h2>⚽ Today\'s slate — '+esc(s.meta.title)+'</h2><p class="note">'+esc(s.meta.sub)+'</p>'+
+ tbl(["Game","Kickoff","Venue","Status","Most likely score"],s.games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+td("Kickoff",g.time)+td("Venue",esc(g.venue))+td("Status",g.inPlay?"⚠️ IN PLAY":"pre-match")+td("Score",esc(scoreByGame[g.g]||"—"))+"</tr>").join(""))+"</section>"+
+ '<section class="panel"><h2>🔥 High Conviction</h2><p class="note">The football-desk shape, in soccer tiers: Gate 1 the market favourite, Gate 2 the game script (especially the win-by-2+ blowout watch), Gate 3 role-matched props from the favourite\'s attack. Tiers are the soccer desk\'s own 🔥 / STRONG / LEAN, with analyst estimates — <b>never fair_p, price-needed, or +EV</b>. Tap a row to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocHc","gamblySocHcMsg",S.socHcSel.size)+
+ tbl(["Tier","Read","Note"],s.highConviction.map((r,i)=>{const sel=S.socHcSel.has(i);
+  const read=r.kind==="scorer"?esc(r.player)+" anytime ("+esc(r.team)+")":r.kind==="goals"?"Over 2.5 + BTTS — "+esc(r.game):esc(r.note);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-hc-sel=\""+i+"\">"+td("Tier",(sel?'<span class="selMark">✓ </span>':"")+socTier(r.tier))+td("Read","<b>"+read+"</b>"+(r.game&&r.kind==="scorer"?" · "+esc(r.game):""))+td("Note",esc(r.kind==="scorer"||r.kind==="goals"?r.note:r.note))+"</tr>"}).join(""))+"</section>"+
+ '<section class="panel"><h2>Lineup-refresh triggers</h2><p class="note">Check at official XIs, ~1 hour before kickoff.</p><ul>'+s.triggers.map(t=>"<li>"+esc(t)+"</li>").join("")+"</ul></section>'}
+function vSocBtts(){const s=DATA.soccer;
+ return '<section class="panel"><h2>⚽ STRONG BTTS board</h2><p class="note">Tap a row to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocBtts","gamblySocBttsMsg",S.socBttsSel.size)+
+ tbl(["Game","Tier","Why"],s.bttsBoard.map((r,i)=>{const sel=S.socBttsSel.has("b:"+i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-btts-sel=\"b:"+i+"\">"+td("Game",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.game)+"</b>")+td("Tier",socTier(r.tier))+td("Why",esc(r.note))+"</tr>"}).join(""))+"</section>"+
+ '<section class="panel"><h2>All games — BTTS indicator</h2>'+
+ tbl(["Game","Tier","Indicator"],s.bttsAll.map((r,i)=>{const sel=S.socBttsSel.has("a:"+i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-btts-sel=\"a:"+i+"\">"+td("Game",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.game)+"</b>"+(r.inPlay?" ⚠️ IN PLAY":""))+td("Tier",socTier(r.tier))+td("Indicator",esc(r.note))+"</tr>"}).join(""))+"</section>"}
+function vSocScorers(){const s=DATA.soccer;
+ return '<section class="panel"><h2>🥅 Top scorer candidates</h2><p class="note">Analyst estimates, uncalibrated. 🔥 = ≥50% analyst estimate. Tap a row to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocSc","gamblySocScMsg",S.socScSel.size)+
+ tbl(["Player","Team","Game","Analyst est.","Tier"],s.scorers.map((r,i)=>{const sel=S.socScSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-sc-sel=\""+i+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b>")+td("Team",r.team)+td("Game",esc(r.game||"—"))+td("Est.",esc(r.est))+td("Tier",socTier(r.tier||"—"))+"</tr>"}).join(""))+"</section>"}
+function vSocAssists(){const s=DATA.soccer;
+ return '<section class="panel"><h2>🎯 Top assist candidates</h2><p class="note">Tap a row to select it for Gambly (copies as a to-assist read).</p>'+
+ gamblyBarHtml("copyGamblySocAs","gamblySocAsMsg",S.socAsSel.size)+
+ tbl(["Players","Team","Game","Note"],s.assists.map((r,i)=>{const sel=S.socAsSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-as-sel=\""+i+"\">"+td("Players",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.players)+"</b>")+td("Team",r.team)+td("Game",esc(r.game||"—"))+td("Note",esc(r.note||""))+"</tr>"}).join(""))+"</section>"}
+function vSocGk(){const s=DATA.soccer;
+ return '<section class="panel"><h2>🧤 Goalkeeper saves</h2><p class="note">HIGH / MID / LOW bands from the analyst read — the strongest HIGH bands sit in the 🔥 tier. Tap a row to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocGk","gamblySocGkMsg",S.socGkSel.size)+
+ tbl(["Goalkeeper","Team","Game","Saves band","Why"],s.gkSaves.map((r,i)=>{const sel=S.socGkSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-gk-sel=\""+i+"\">"+td("GK",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b>")+td("Team",r.team)+td("Game",esc(r.game||"—"))+td("Band","<b>"+esc(r.level)+"</b>")+td("Why",esc(r.note||""))+"</tr>"}).join(""))+"</section>"}
+function vSocTotals(){const s=DATA.soccer;
+ return '<section class="panel"><h2>📊 Totals leans</h2><p class="note">Expected totals are analyst estimates, uncalibrated. Tap a row to select its Over 2.5 rung for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocTot","gamblySocTotMsg",S.socTotSel.size)+
+ tbl(["Game","Expected","Over 1.5","Over 2.5","Over 3.5"],s.games.map((g,i)=>{const l=g.ladder||{},sel=S.socTotSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-tot-sel=\""+i+"\">"+td("Game",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(g.g)+"</b>"+(g.inPlay?" ⚠️ IN PLAY — already Over 2.5":""))+td("Expected",l.expected!=null?"~"+l.expected:"—")+td("Over 1.5",esc(l.over15||"—"))+td("Over 2.5",esc(l.over25||"—"))+td("Over 3.5",esc(l.over35||"—"))+"</tr>"}).join(""))+"</section>"}
+function vSocWinBy2(){const s=DATA.soccer;
+ return '<section class="panel"><h2>💥 Win by 2+ / blowout watch</h2><p class="note">No STRONG win-by-2 on this slate. Tap a row to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocWb","gamblySocWbMsg",S.socWbSel.size)+
+ tbl(["Team","Game","Tier","Why"],s.winBy2.map((r,i)=>{const sel=S.socWbSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-wb-sel=\""+i+"\">"+td("Team",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.team)+"</b>")+td("Game",esc(r.game))+td("Tier",socTier(r.tier))+td("Why",esc(r.note))+"</tr>"}).join(""))+"</section>"}
+function vSocDraws(){const s=DATA.soccer;
+ return '<section class="panel"><h2>🤝 Draw watch</h2><p class="note">Tap a row to select the draw read for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocDr","gamblySocDrMsg",S.socDrSel.size)+
+ tbl(["Game","Status","Most likely score","Note"],s.draws.map((r,i)=>{const sel=S.socDrSel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-dr-sel=\""+i+"\">"+td("Game",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.game)+"</b>")+td("Status",esc(r.status))+td("Score",esc(r.score||"—"))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
+function vSocScores(){const s=DATA.soccer;
+ return '<section class="panel"><h2>🔢 Most likely scores</h2><p class="note">Poisson-shaped estimates off the expected totals, labeled uncalibrated. Tap a row to select the exact-score read for Gambly.</p>'+
+ gamblyBarHtml("copyGamblySocSc2","gamblySocSc2Msg",S.socSc2Sel.size)+
+ tbl(["Game","Most likely score","~%"],s.scores.map((r,i)=>{const sel=S.socSc2Sel.has(i);
+  return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-sc2-sel=\""+i+"\">"+td("Game",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.game)+"</b>")+td("Score","<b>"+esc(r.score)+"</b>")+td("~%","~"+r.pct+"%")+"</tr>"}).join(""))+"</section>"}
+function vSocGames(){const s=DATA.soccer;
+ const order=["Live state","Script","Style clash","Form","UCL so far","Injuries / absences","Confirmed lineups (UEFA)","Top scorer candidates","Top assist candidates","Goalkeeper saves","Totals ladder","BTTS indicator","First-half goal","Win by 2+","Draw watch","Sentiment check"];
+ return s.games.map(g=>'<section class="panel"><h2>'+esc(g.g)+' — '+esc(g.time)+'</h2><p class="note">'+esc(g.venue)+(g.inPlay?' · <b>⚠️ IN PLAY</b>':"")+'</p>'+
+  tbl(["Block","Contents"],order.filter(k=>g.blocks[k]).map(k=>"<tr>"+td("Block","<b>"+esc(k)+"</b>")+td("Contents",esc(g.blocks[k]))+"</tr>").join(""))+"</section>").join("")}
+const SOC_VIEWS={"Overview":vSocOverview,"BTTS":vSocBtts,"Scorers":vSocScorers,"Assists":vSocAssists,"GK Saves":vSocGk,"Totals":vSocTotals,"Win by 2+":vSocWinBy2,"Draw Watch":vSocDraws,"Scores":vSocScores,"Per-Game Tables":vSocGames};
+
+/* ===== Smackers Daily — master multi-sport slip (homepage) ===== */
+function vDaily(){
+ const d=DATA.daily;if(!d||!d.groups)return"";
+ const any=d.groups.some(g=>g.rows.length);
+ let h='<section class="panel" aria-label="Smackers Daily"><h2>☀️ Smackers Daily</h2><p class="note">The day\'s highest-conviction picks across all four sports — one master slip, best-of board. No joint probability, no +400 promise, no Lock Party framing — just the top qualifying rows from each sport.</p>';
+ if(!any)h+='<p class="note"><b>Nothing qualifies today.</b> No sport has a qualifying row — the section stays empty rather than padding with weaker legs.</p>';
+ else{
+  h+=gamblyBarHtml("copyGamblyDaily","gamblyDailyMsg",S.dailySel.size);
+  h+=d.groups.map((g,gi)=>'<div class="card" style="margin:10px 0"><b>'+esc(g.label)+'</b>'+(g.rows.length?
+   tbl(["Player","Market","Line","Light / tier","Fair P","Price","Note"],g.rows.map((r,ri)=>{const k=gi+":"+ri,sel=S.dailySel.has(k);
+    return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-daily-sel=\""+k+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player||"—")+"</b>"+(r.team?" ("+esc(r.team)+")":""))+td("Market",esc(r.market))+td("Line",esc(r.line||"—"))+td("Light",r.light?pill(r.light):"<b>"+esc(r.tier||"—")+"</b>")+td("Fair P",r.fair!=null?r.fair.toFixed(3):"—")+td("Price",esc(r.price||"—"))+td("Note",esc(r.note||""))+"</tr>"}).join("")))
+   :'<p class="note">'+esc(g.emptyNote)+'</p>')+"</div>").join("");
+ }
+ return h+"</section>"}
+
 const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Update / Netlify":vUpdate};
 function bindChrome(){
- document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";render()});
+ document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.socTab="Overview";render()});
  document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()})}
 function renderBody(){
  if(S.sport==="hockey"&&DATA.ice){$("#main").innerHTML=ICE_VIEWS[S.iceTab]();head();bindChrome();
@@ -1804,7 +1990,63 @@ function renderBody(){
   const cb=$("#copyGamblyIceBoards");if(cb)cb.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoardsMsg");
   const cb2=$("#copyGamblyIceBoards2");if(cb2)cb2.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoards2Msg");
   return}
- if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();return}
+ if(S.sport==="nba"&&DATA.nba){$("#main").innerHTML=NBA_VIEWS[S.nbaTab]();head();bindChrome();
+  bindSelRows("data-nba-lab-sel",S.nbaLabSel);bindSelRows("data-nba-top-sel",S.nbaTopSel);
+  bindSelRows("data-nba-soft-sel",S.nbaSoftSel);bindSelRows("data-nba-t10-sel",S.nbaT10Sel);
+  bindSelRows("data-nba-lock-sel",S.nbaLockSel);
+  const n=DATA.nba;
+  const cl=$("#copyGamblyNbaLab");if(cl)cl.onclick=()=>copyGamblyLines(
+   n.lab.filter((r,i)=>S.nbaLabSel.has(i)).map(nbaGamblyLine),"gamblyNbaLabMsg");
+  const ct=$("#copyGamblyNbaTop");if(ct)ct.onclick=()=>copyGamblyLines(
+   Array.from(S.nbaTopSel).map(k=>{const t=String(k).split(":");
+    if(t[0]==="t")return nbaGamblyLine(n.topProps[+t[1]]);
+    const b=n.valueBoards.find(x=>x.g===t[1]);
+    return b?nbaGamblyLine(b.rows[+t[2]]):""}).filter(Boolean),"gamblyNbaTopMsg");
+  const cs=$("#copyGamblyNbaSoft");if(cs)cs.onclick=()=>copyGamblyLines(
+   n.soft.filter((r,i)=>S.nbaSoftSel.has(i)).map(nbaGamblyLine),"gamblyNbaSoftMsg");
+  const c10=$("#copyGamblyNbaT10");if(c10)c10.onclick=()=>copyGamblyLines(
+   (n.top10||[]).filter((r,i)=>S.nbaT10Sel.has(i)).map(nbaGamblyLine),"gamblyNbaT10Msg");
+  const ck=$("#copyGamblyNbaLock");if(ck)ck.onclick=()=>copyGamblyLines(
+   (n.lockParty||[]).filter((r,i)=>S.nbaLockSel.has(i)).map(nbaGamblyLine),"gamblyNbaLockMsg");
+  return}
+ if(S.sport==="soccer"&&DATA.soccer){$("#main").innerHTML=SOC_VIEWS[S.socTab]();head();bindChrome();
+  bindSelRows("data-soc-hc-sel",S.socHcSel);bindSelRows("data-soc-btts-sel",S.socBttsSel);
+  bindSelRows("data-soc-sc-sel",S.socScSel);bindSelRows("data-soc-as-sel",S.socAsSel);
+  bindSelRows("data-soc-gk-sel",S.socGkSel);bindSelRows("data-soc-tot-sel",S.socTotSel);
+  bindSelRows("data-soc-wb-sel",S.socWbSel);bindSelRows("data-soc-dr-sel",S.socDrSel);
+  bindSelRows("data-soc-sc2-sel",S.socSc2Sel);
+  const s=DATA.soccer;
+  const ch=$("#copyGamblySocHc");if(ch)ch.onclick=()=>copyGamblyLines(
+   s.highConviction.filter((r,i)=>S.socHcSel.has(i)).map(r=>r.kind==="scorer"
+    ?r.player+" anytime goalscorer ("+r.game+") — "+r.tier+" tier"
+    :r.kind==="goals"?r.game+" Over 2.5 + BTTS Yes ("+r.tier+")":r.note),"gamblySocHcMsg");
+  const cb=$("#copyGamblySocBtts");if(cb)cb.onclick=()=>copyGamblyLines(
+   Array.from(S.socBttsSel).map(k=>{const t=String(k).split(":");
+    const r=t[0]==="b"?s.bttsBoard[+t[1]]:s.bttsAll[+t[1]];
+    return r?socBttsCopy(r):""}).filter(Boolean),"gamblySocBttsMsg");
+  const csc=$("#copyGamblySocSc");if(csc)csc.onclick=()=>copyGamblyLines(
+   s.scorers.filter((r,i)=>S.socScSel.has(i)).map(socScorerCopy),"gamblySocScMsg");
+  const ca=$("#copyGamblySocAs");if(ca)ca.onclick=()=>copyGamblyLines(
+   s.assists.filter((r,i)=>S.socAsSel.has(i)).map(r=>r.players+" to assist ("+r.game+")"),"gamblySocAsMsg");
+  const cg=$("#copyGamblySocGk");if(cg)cg.onclick=()=>copyGamblyLines(
+   s.gkSaves.filter((r,i)=>S.socGkSel.has(i)).map(r=>r.player+" GK saves "+r.level+" ("+r.game+")"),"gamblySocGkMsg");
+  const cto=$("#copyGamblySocTot");if(cto)cto.onclick=()=>copyGamblyLines(
+   s.games.filter((g,i)=>S.socTotSel.has(i)).map(g=>g.g+" Over 2.5 ("+((g.ladder||{}).over25||"—")+")"),"gamblySocTotMsg");
+  const cw=$("#copyGamblySocWb");if(cw)cw.onclick=()=>copyGamblyLines(
+   s.winBy2.filter((r,i)=>S.socWbSel.has(i)).map(r=>r.team+" by 2+ ("+r.game+") — "+r.tier),"gamblySocWbMsg");
+  const cdr=$("#copyGamblySocDr");if(cdr)cdr.onclick=()=>copyGamblyLines(
+   s.draws.filter((r,i)=>S.socDrSel.has(i)).map(r=>"Draw — "+r.game+(r.score?" (most likely "+r.score+")":"")),"gamblySocDrMsg");
+  const csc2=$("#copyGamblySocSc2");if(csc2)csc2.onclick=()=>copyGamblyLines(
+   s.scores.filter((r,i)=>S.socSc2Sel.has(i)).map(r=>r.score+" (~"+r.pct+"%)"),"gamblySocSc2Msg");
+  return}
+ if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();
+  bindSelRows("data-daily-sel",S.dailySel);
+  const cd=$("#copyGamblyDaily");if(cd&&DATA.daily)cd.onclick=()=>{
+   const all=DATA.daily.groups.flatMap(g=>g.rows);
+   const lines=S.dailySel.size?Array.from(S.dailySel).map(k=>{const t=String(k).split(":");
+    return DATA.daily.groups[+t[0]].rows[+t[1]].copy}).filter(Boolean):all.map(r=>r.copy);
+   copyGamblyLines(lines,"gamblyDailyMsg")};
+  return}
  $("#main").innerHTML=VIEWS[S.tab]();head();bindChrome();
  bind("labSec","labSec");bind("window","window");bind("sort","sort");bind("asMode","asMode");bind("t10Market","t10Market");bind("q1Game","q1Game");
  bind("minFair","minFair",v=>v.toFixed(2),1);bind("edge","edge",v=>"+"+v+"%",1);bind("tdGreen","tdGreen",v=>v.toFixed(2),1);
