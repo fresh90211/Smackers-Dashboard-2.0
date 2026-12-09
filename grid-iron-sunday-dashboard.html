@@ -9,7 +9,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button,select,input{min-height:40px;font:inherit}button{cursor:pointer}
 .wrap{max-width:1180px;margin:auto;padding:18px 16px 48px}
-.hero{border:1px solid var(--line);background:linear-gradient(135deg,var(--panel2),var(--panel));border-radius:18px;padding:22px}
+.hero{border:1px solid var(--line);background:linear-gradient(135deg,var(--panel2),var(--panel));border-radius:18px;padding:22px;position:relative}.latestBadge{position:absolute;top:14px;right:16px;font-size:12px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--panel);white-space:nowrap}@media(max-width:760px){.latestBadge{position:static;display:inline-block;margin-top:10px}}
 .hero h1{margin:0;font-size:clamp(28px,5vw,46px);letter-spacing:-.02em}.hero p{color:var(--mut);max-width:75ch}
 .infoStrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
 .infoStrip section{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
@@ -78,7 +78,7 @@ code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;
 [hidden]{display:none!important}
 @media(max-width:760px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:8px}td{border:0;padding:5px 6px}td::before{content:attr(data-l)": ";color:var(--mut);font-size:12px;text-transform:uppercase}}
 </style></head><body><div class="wrap">
-<header class="hero"><div id="crumb"></div><h1 id="pageTitle">Smackers Dashboard</h1>
+<header class="hero"><div id="crumb"></div><h1 id="pageTitle">Smackers Dashboard</h1><span id="latestUpdate" class="latestBadge"></span>
 <p id="metaLine"></p>
 <div class="infoStrip" id="infoStrip" hidden></div>
 <div class="kpis" id="kpis"></div>
@@ -2090,7 +2090,15 @@ function renderBody(){
      $("#dataStatus").textContent="Previewing loaded file: "+f.name+" — "+DATA.meta.title;render();
    }catch(e){$("#upMsg").textContent="Could not load that file: "+e.message}})}}
 function save(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-function render(){renderTabs();renderBody()}
+/* Latest-update badge: the data.json stamp (ET) once live data loads,
+   else the page file's Last-Modified. */
+function setLatest(){const el=$("#latestUpdate");if(!el)return;let d=null;
+ if(DATA&&DATA.updatedAt){d=new Date(DATA.updatedAt)}
+ if((!d||isNaN(d))&&document.lastModified){d=new Date(document.lastModified)}
+ let t="Latest update \u00b7 \u2014";
+ if(d&&!isNaN(d)){t="Latest update \u00b7 "+d.toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit",hour12:true})+" ET"}
+ el.textContent=t}
+function render(){renderTabs();renderBody();setLatest()}
 render();
 /* Netlify refresh path: a data.json beside this page wins over the baked snapshot. */
 if(location.protocol.startsWith("http")){fetch("data.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{

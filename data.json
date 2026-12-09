@@ -115,52 +115,9 @@
   "date": "Dec 8, 2026",
   "groups": [
    {
-    "emptyNote": "No Top 10 rows qualify today.",
+    "emptyNote": "No football games today.",
     "label": "Football",
-    "rows": [
-     {
-      "copy": "R. Stevenson over 2.5 receptions (-135)",
-      "fair": 0.934,
-      "game": "",
-      "light": "GREEN",
-      "line": "o2.5",
-      "market": "receptions",
-      "note": "L5 3/3/1/4/4 · med 3.0 · faces 🛡️#6 pass D · one floor game (1 catch, W10)",
-      "player": "R. Stevenson",
-      "price": "-135",
-      "sport": "football",
-      "team": "NE",
-      "tier": ""
-     },
-     {
-      "copy": "J. Addison over 2.5 receptions (-145)",
-      "fair": 0.775,
-      "game": "",
-      "light": "GREEN",
-      "line": "o2.5",
-      "market": "receptions",
-      "note": "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)",
-      "player": "J. Addison",
-      "price": "-145",
-      "sport": "football",
-      "team": "MIN",
-      "tier": ""
-     },
-     {
-      "copy": "M. Hollins over 24.5 receiving yards (-110)",
-      "fair": 0.692,
-      "game": "",
-      "light": "GREEN",
-      "line": "o24.5",
-      "market": "rec yards",
-      "note": "L5 53/36/48/32/42 · med 42 · faces 🛡️#6 pass D · ALT UP to 25.5 @ −105 still 100% L5",
-      "player": "M. Hollins",
-      "price": "-110",
-      "sport": "football",
-      "team": "NE",
-      "tier": ""
-     }
-    ],
+    "rows": [],
     "sport": "football"
    },
    {
@@ -213,7 +170,7 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No Top 10 Highest Conviction list printed in this scout — the tab stays empty until a scout builds one with real book lines.",
+    "emptyNote": "No NBA games scouted for today.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -268,7 +225,7 @@
     "sport": "soccer"
    }
   ],
-  "totalRows": 9
+  "totalRows": 6
  },
  "flags": [
   "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
@@ -283,6 +240,23 @@
   "Run UNPATCHED: the four staged Grid Iron fixes were not applied; the check-down shift still fires on every receiving row (de-shifted by hand in the Lab/Top 10).",
   "⚠️ Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE — the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
  ],
+ "gameDates": {
+  "ATL @ CLE": "2026-12-13",
+  "BUF @ GB": "2026-12-13",
+  "CHI @ MIA": "2026-12-13",
+  "DEN @ NYJ": "2026-12-13",
+  "HOU @ WAS": "2026-12-13",
+  "IND @ PHI": "2026-12-13",
+  "KC @ CIN": "2026-12-13",
+  "LA @ SF": "2026-12-13",
+  "LAC @ LV": "2026-12-13",
+  "MIN @ NE": "2026-12-10",
+  "NO @ CAR": "2026-12-13",
+  "NYG @ SEA": "2026-12-13",
+  "PIT @ JAX": "2026-12-14",
+  "TB @ BAL": "2026-12-13",
+  "TEN @ DET": "2026-12-13"
+ },
  "gates": [
   [
    "MIN @ NE",
@@ -765,6 +739,7 @@
     "teamGE": 3.6
    }
   ],
+  "date": "2026-12-08",
   "dtd": [
    {
     "note": "day-to-day — gametime call",
@@ -3086,6 +3061,7 @@
   "top10Pool": "660 → 8 alive → 4 (TNF-only)"
  },
  "nba": {
+  "date": "2026-12-07",
   "fantasy": [
    {
     "ast": 3.1,
@@ -4601,6 +4577,7 @@
     "tier": "STRONG"
    }
   ],
+  "date": "2026-12-08",
   "draws": [
    {
     "game": "Viking FK vs Feyenoord",
@@ -5450,5 +5427,6 @@
    false,
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
- ]
+ ],
+ "updatedAt": "2026-12-08T19:25:05.810284-05:00"
 }
