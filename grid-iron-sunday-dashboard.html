@@ -1961,7 +1961,7 @@ function vDaily(){
   h+=gamblyBarHtml("copyGamblyDaily","gamblyDailyMsg",S.dailySel.size);
   h+=d.groups.map((g,gi)=>'<div class="card" style="margin:10px 0"><b>'+esc(g.label)+'</b>'+(g.rows.length?
    tbl(["Player","Market","Line","Light / tier","Fair P","Price","Note"],g.rows.map((r,ri)=>{const k=gi+":"+ri,sel=S.dailySel.has(k);
-    return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-daily-sel=\""+k+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player||"—")+"</b>"+(r.team?" ("+esc(r.team)+")":""))+td("Market",esc(r.market))+td("Line",esc(r.line||"—"))+td("Light",r.light?pill(r.light):"<b>"+esc(r.tier||"—")+"</b>")+td("Fair P",r.fair!=null?r.fair.toFixed(3):"—")+td("Price",esc(r.price||"—"))+td("Note",esc(r.note||""))+"</tr>"}).join("")))
+    return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-daily-sel=\""+k+"\">"+td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player||"—")+"</b>"+(r.team?" ("+esc(r.team)+")":""))+td("Market",esc(r.market))+td("Line",esc(r.line||"—"))+td("Light",r.light?pill(r.light):"<b>"+esc(r.tier||"—")+"</b>")+td("Fair P",r.fair!=null?r.fair.toFixed(3):"—")+td("Price",esc(r.price||"—"))+td("Note",esc(r.note||""))+"</tr>"}).join(""))
    :'<p class="note">'+esc(g.emptyNote)+'</p>')+"</div>").join("");
  }
  return h+"</section>"}
