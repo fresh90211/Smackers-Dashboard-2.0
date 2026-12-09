@@ -9,7 +9,7 @@
    32,
    32.25,
    null,
-   "🟢 GREEN — both modifiers (TEN rush #32, DET implied 32.25)"
+   "🟢 GREEN — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day"
   ],
   [
    "C. McCaffrey",
@@ -241,13 +241,83 @@
   ],
   "totalRows": 3
  },
+ "edge": [
+  [
+   "P.Bryant",
+   "DEN",
+   "WR",
+   "rec yards",
+   31.5,
+   "book",
+   0.362,
+   6,
+   "✗✓✓✓✓✓✓",
+   "0, 46, 47, 56, 32, 42, 115",
+   47.0,
+   "tgt 5.4/g",
+   "NYJ",
+   27,
+   22,
+   23,
+   "GREEN",
+   1,
+   "L7 6/7 (✗✓✓✓✓✓✓) · L5 med 47.0 vs line 31.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 9 pull)",
+   "DEN @ NYJ",
+   "Early"
+  ],
+  [
+   "H.Fannin",
+   "CLE",
+   "TE",
+   "receptions",
+   4.5,
+   "book",
+   0.75,
+   5,
+   "✗✓✓✗✓✓✓",
+   "1, 6, 10, 2, 7, 6, 5",
+   6.0,
+   "tgt 7.8/g",
+   "ATL",
+   23,
+   24,
+   28,
+   "YELLOW",
+   1,
+   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 6.0 vs line 4.5 · tgt 7.8/g · opp ATL pass #23 (season #24 → L5 #28, softening) · line: Hard Rock book line (Dec 9 pull)",
+   "ATL @ CLE",
+   "Early"
+  ],
+  [
+   "B.Nix",
+   "DEN",
+   "QB",
+   "pass yards",
+   206.5,
+   "book",
+   0.299,
+   5,
+   "✗✓✓✓✓✗✓",
+   "107, 222, 224, 237, 225, 169, 258",
+   225.0,
+   "starter",
+   "NYJ",
+   27,
+   22,
+   23,
+   "RED",
+   0,
+   "L7 5/7 (✗✓✓✓✓✗✓) · L5 med 225.0 vs line 206.5 · starter · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 9 pull)",
+   "DEN @ NYJ",
+   "Early"
+  ]
+ ],
  "flags": [
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
-  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
-  "⚠️ Top 10 is TNF-only: the Dec 7 pull carries player props only for MIN @ NE — the 14 Sun/Mon fixtures have game lines only. Sunday Top 10 awaits the Wednesday scout."
+  "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph."
  ],
  "gameDates": {
   "ATL @ CLE": "2026-12-13",
@@ -2025,9 +2095,9 @@
  "meta": {
   "labRows": 30,
   "qualifying": "5 of 15",
-  "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 7, 4:00 PM ET pull",
+  "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull",
   "title": "Week 14 — December 10–14, 2026",
-  "top10Pool": "660 → 8 alive → 4 (TNF-only)"
+  "top10Pool": "660 → 95 alive → 10"
  },
  "nba": {
   "date": "2026-12-07",
@@ -3285,15 +3355,18 @@
    [
     [
      "S. Sanders pass yds",
-     411.1
+     411.1,
+     ""
     ],
     [
      "K. Concepcion rec yds",
-     56.5
+     56.5,
+     ""
     ],
     [
      "J. Jeudy rec yds",
-     42.2
+     42.2,
+     ""
     ]
    ]
   ],
@@ -3305,15 +3378,18 @@
    [
     [
      "J. Gibbs rush yds",
-     108.7
+     108.7,
+     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day"
     ],
     [
      "J. Goff pass yds",
-     311.6
+     311.6,
+     ""
     ],
     [
      "A. St. Brown rec yds",
-     76.8
+     76.8,
+     ""
     ]
    ]
   ],
@@ -3325,15 +3401,18 @@
    [
     [
      "C. Williams pass yds",
-     322.7
+     322.7,
+     ""
     ],
     [
      "R. Odunze rec yds",
-     72.8
+     72.8,
+     ""
     ],
     [
      "K. Monangai rush yds",
-     34.6
+     34.6,
+     ""
     ]
    ]
   ],
@@ -3380,15 +3459,18 @@
    [
     [
      "S. Darnold pass yds",
-     224.4
+     224.4,
+     ""
     ],
     [
      "J. Smith-Njigba rec yds",
-     74.5
+     74.5,
+     ""
     ],
     [
      "C. Kupp rec yds",
-     27.9
+     27.9,
+     ""
     ]
    ]
   ],
@@ -3400,15 +3482,18 @@
    [
     [
      "B. Purdy pass yds",
-     345.8
+     345.8,
+     ""
     ],
     [
      "G. Kittle rec yds",
-     63.3
+     63.3,
+     ""
     ],
     [
      "K. Allen rec yds",
-     44.5
+     44.5,
+     ""
     ]
    ]
   ],
@@ -6144,56 +6229,134 @@
  "top10": [
   [
    1,
-   "M. Hollins",
-   "NE",
-   "rec yards",
-   "o24.5",
-   -110,
-   0.692,
-   1.0,
-   6,
-   false,
-   "L5 53/36/48/32/42 · med 42 · faces 🛡️#6 pass D · ALT UP to 25.5 @ −105 still 100% L5"
-  ],
-  [
-   2,
-   "R. Stevenson",
-   "NE",
-   "receptions",
-   "o2.5",
-   -135,
-   0.934,
-   0.8,
-   6,
-   false,
-   "L5 3/3/1/4/4 · med 3.0 · faces 🛡️#6 pass D · one floor game (1 catch, W10)"
-  ],
-  [
-   3,
-   "A. Jones",
-   "MIN",
-   "anytime TD",
-   "Yes",
-   135,
-   0.33,
-   0.8,
-   20,
-   false,
-   "TD in 4/5 (0/1/1/1/1) · model fair_p 0.33 fails book bar — streak leg only"
-  ],
-  [
-   4,
-   "J. Addison",
-   "MIN",
+   "P. Bryant",
+   "DEN",
    "receptions",
    "o2.5",
    -145,
-   0.775,
-   0.6,
-   22,
+   0.932,
+   1.0,
+   27,
    false,
-   "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
+   "L5 3/4/3/4/8 · med 4.0"
+  ],
+  [
+   2,
+   "M. Hollins",
+   "NE",
+   "receptions",
+   "o2.5",
+   -170,
+   0.965,
+   1.0,
+   6,
+   false,
+   "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D"
+  ],
+  [
+   3,
+   "R. Odunze",
+   "CHI",
+   "receptions",
+   "o3.5",
+   -125,
+   0.834,
+   1.0,
+   24,
+   false,
+   "L5 4/4/4/6/5 · med 4.0"
+  ],
+  [
+   4,
+   "B. Irving",
+   "TB",
+   "anytime TD",
+   "Yes",
+   -175,
+   0.484,
+   1.0,
+   27,
+   false,
+   "TD in 5/5 (1/2/1/2/1) · model fair_p 0.484 fails book bar — streak leg only"
+  ],
+  [
+   5,
+   "C. McCaffrey",
+   "SF",
+   "anytime TD",
+   "Yes",
+   -195,
+   0.299,
+   1.0,
+   1,
+   false,
+   "TD in 5/5 (2/3/1/1/1) · model fair_p 0.299 fails book bar — streak leg only"
+  ],
+  [
+   6,
+   "J. Cook",
+   "BUF",
+   "anytime TD",
+   "Yes",
+   -150,
+   0.528,
+   1.0,
+   21,
+   false,
+   "TD in 5/5 (1/1/1/1/1) · model fair_p 0.528 fails book bar — streak leg only"
+  ],
+  [
+   7,
+   "D. Waller",
+   "CAR",
+   "receptions",
+   "o1.5",
+   -200,
+   0.896,
+   0.8,
+   16,
+   false,
+   "L5 8/2/3/1/3 · med 3.0"
+  ],
+  [
+   8,
+   "J. Hill",
+   "BAL",
+   "receptions",
+   "o2.5",
+   -160,
+   0.907,
+   0.8,
+   11,
+   false,
+   "L5 4/3/5/4/2 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)"
+  ],
+  [
+   9,
+   "J. Taylor",
+   "IND",
+   "receptions",
+   "o2.5",
+   -160,
+   0.81,
+   0.8,
+   21,
+   false,
+   "L5 4/5/2/4/3 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)"
+  ],
+  [
+   10,
+   "H. Fannin",
+   "CLE",
+   "rec yards",
+   "o44.5",
+   -110,
+   0.887,
+   0.8,
+   23,
+   true,
+   "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-09T13:22:45.842155-05:00"
+ "updatedAt": "2026-12-09T15:53:24.872135-05:00"
 }

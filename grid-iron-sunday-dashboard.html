@@ -3133,8 +3133,8 @@ let DATA={
    weekly refresh only via a query parameter (e.g. ?update=1). */
 const SHOW_UPDATE=new URLSearchParams(location.search).has("update");
 const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"Overview",window:"All",search:"",labSec:"All",minFair:0,edge:20,tdGreen:.50,ydGreen:.66,sort:"fair",
- asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,3]),target:400,
- iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),
+ asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,2,7]),target:400,
+ iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
@@ -3355,15 +3355,15 @@ function q1Parsed(){let idx=0;
    team.push({market:"Q1 TD: "+q1Ascii(g[3]),line:"—",price:"—",
     text:g[0]+" Q1 TD: "+q1Ascii(g[3])});
   team.forEach(l=>l.idx=idx++);
-  const players=(g[4]||[]).map(p=>({label:p[0],mean:p[1],text:q1PlayerText(p[0]),idx:idx++}));
+  const players=(g[4]||[]).map(p=>({label:p[0],mean:p[1],note:p[2]||"",text:q1PlayerText(p[0]),idx:idx++}));
   return{g,team,notes,players}})}
 function cautionText(r){const m=String(r[10]||"").match(/projected for ([\d.]+% of team (?:carries|targets))/);
  return "⚠️ Caution: "+(m?"projected for "+m[1]+" — heavy workload concentration":"heavy projected share of team workload (concentration guard)")+", so decide whether to anchor on it"}
 function tbl(head,rows){return "<table><thead><tr>"+head.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows+"</tbody></table>"}
 function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
-const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
+const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags","Smackers Edge"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
 const SPORTS=[
-{id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder and Q1 props.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
+{id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props and Smackers Edge.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
 {id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, and the assists & anytime-goals cheat-sheet boards.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Smackers Soccer",desc:"High Conviction tiers, BTTS & totals, top scorers & assists, GK saves and per-game tables.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
@@ -3790,7 +3790,8 @@ function vOverview(){
  [["🧪 Conviction Lab","Filter RB / QB / Receiver, drag the fair_p floor and edge — lights and price-needed recompute live."],
   ["⭐ All-Star Picks","Top-10 season TD scorers. Drag the defense-rank and implied-total gates, flip AND/OR, watch who greens."],
   ["🔟 Top 10 Data Driven Props + 🎉 Lock Party","Book-grounded Top 10 Data Driven Props; tap legs to build a slip — combined price and joint probability update instantly."],
-  ["1️⃣ Q1 Props","Real Q1 team lines + neutral-prior player reads. Drag the Q1 share of full-game mean."]]
+  ["1️⃣ Q1 Props","Real Q1 team lines + neutral-prior player reads. Drag the Q1 share of full-game mean."],
+  ["⚡ Smackers Edge","Softer-qualifier legs outside the strict sections — 5/7 + L5 median + volume role + bottom-12 defense trending softer."]]
  .map(c=>'<div class="card"><b>'+c[0]+"</b><p class=note>"+c[1]+"</p></div>").join("")+"</div></section>"}
 function vLab(){
  let rows=DATA.lab.map((r,i)=>({r,i})).filter(x=>(S.labSec==="All"||x.r[0]===S.labSec)&&(S.window==="All"||x.r[4]===S.window)&&x.r[7]>=S.minFair&&
@@ -3839,7 +3840,7 @@ function vAllStar(){
  '<p class="warn">Week 13 counterweights behind the ≥1-modifier rule: Smith-Njigba passed <b>both</b> modifiers Monday (DAL pass D #32, implied ~29) and did not score; Walker passed neither Thursday (LA rush D #1) and scored. Do not lock the gates on one Sunday — Week 14 verdicts above are pre-game only.</p></section>'}
 function vTop10(){
  let rows=DATA.top10.filter(r=>(S.t10Market==="All"||r[3]===S.t10Market)&&r[7]>=S.t10L5);
- return '<section class="panel"><h2>🔟 Top 10 Data Driven Props</h2><p class="note"><b>TNF-only this week:</b> the Dec 7 pull carries player props only for MIN @ NE, so these 4 rows are the whole board — the Sunday/Monday Top 10 awaits the Wednesday scout. Book-grounded: real Hard Rock line, price beats price-needed at +20% edge, L5 test passed (line ≤ L5 median; TD legs need a TD in ≥2 of L5). Ranked by L5 hit rate. The one TD leg (A. Jones) passes only on the L5 streak — on model fair_p it fails the book bar. Last-five values are bold with their median shown — green when the median is at/above the book line, red when below; TD legs stay bold with no color. ⚠️ marks a concentration caution — a heavy projected share of team workload; the leg stays ranked, and you decide whether to anchor on it.</p>'+
+ return '<section class="panel"><h2>🔟 Top 10 Data Driven Props</h2><p class="note"><b>Full slate:</b> the Dec 9, 3:42 PM ET pull carries player props for all 15 fixtures — 9 Sunday rows + 1 TNF row. Book-grounded: real Hard Rock line, price beats price-needed at +20% edge, L5 test passed (line ≤ L5 median; TD legs need a TD in ≥2 of L5). Ranked by L5 hit rate. The three TD legs (Irving, McCaffrey, Cook) pass only on the L5 streak — on model fair_p they fail the book bar. Last-five values are bold with their median shown — green when the median is at/above the book line, red when below; TD legs stay bold with no color. ⚠️ marks a concentration caution — a heavy projected share of team workload; the leg stays ranked, and you decide whether to anchor on it.</p>'+
  controls(sel("t10Market","Market",["All","anytime TD","receptions","rec yards","rush yards"],S.t10Market)+
  slider("t10L5","Min L5 hit rate",0,1,.2,S.t10L5,v=>Math.round(v*100)+"%"))+
  '<p class="note">Tap a row to select it for Gambly (copies at the book price).</p>'+
@@ -3863,7 +3864,7 @@ function vLock(){
  '<span class="gamblyMsg" id="gamblyMsg" role="status" aria-live="polite">'+
  (legs.length?legs.length+" selected leg"+(legs.length===1?"":"s")+" will copy, one per line.":"Select at least one leg to copy.")+"</span></div>"+
  DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
- '<p class="note">Standing primary from the report: Hollins rec yds o24.5 + Stevenson receptions o2.5 + Addison receptions o2.5 = <b>+462</b>, joint 0.501 model / 0.480 L5 — all volume legs, no TD leg. Stretch (add A. Jones TD) = +1220 at joint 0.165 model / 0.384 L5. TD-swap alternative = +681 — not recommended as primary. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.</p></section>'}
+ '<p class="note">Standing primary from the report: Bryant receptions o2.5 + Hollins receptions o2.5 + Odunze receptions o3.5 + Hill receptions o2.5 = <b>+685</b>, joint 0.680 model / 0.800 L5 — all volume legs, no TD leg. Stretch (add J. Cook TD) = +1209 at joint 0.359 model / 0.800 L5. Alternate 4th leg: Waller receptions o1.5 instead of Hill = +625. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.</p></section>'}
 function vQ1(){
  const rows=q1Parsed().filter(x=>S.q1Game==="All"||x.g[0]===S.q1Game);
  return '<section class="panel"><h2>1️⃣ First-Quarter Props</h2><p class="note">Q1 team lines are real Hard Rock lines (Dec 7 pull). Q1 player rows carry <b>no fair_p</b> — the model has no Q1 formula; thresholds are read against a neutral prior (25% of full-game mean by default). No Q1 TD prices exist in this pull for any Week 14 fixture — untested, not absent. App-only Q1 specials were not verified.</p>'+
@@ -3879,12 +3880,25 @@ function vQ1(){
   '<p class=note>'+x.notes.map(esc).concat("Q1 TD: "+esc(g[3])).join("<br>")+"</p>"+
   (x.players.length?tbl(["Early-script player","Full-game mean","Q1 prior @ "+S.q1Prior+"%"],x.players.map(p=>{const sel=S.q1Sel.has(p.idx);
    return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-q1-sel="'+p.idx+'">'+
-   td("Player",(sel?'<span class="selMark">✓ </span>':"")+esc(p.label))+td("Mean",p.mean)+td("Q1 prior","~"+(p.mean*S.q1Prior/100).toFixed(1))+"</tr>"}).join("")):'<p class=note>No Lab early-script players in this game.</p>')+"</div>"}).join("")+"</section>"}
+   td("Player",(sel?'<span class="selMark">✓ </span>':"")+esc(p.label)+(p.note?"<br>"+esc(p.note):""))+td("Mean",p.mean)+td("Q1 prior","~"+(p.mean*S.q1Prior/100).toFixed(1))+"</tr>"}).join("")):'<p class=note>No Lab early-script players in this game.</p>')+"</div>"}).join("")+"</section>"}
 function vGates(){
  return '<section class="panel"><h2>Gate table — all 15 Week 14 games</h2><p class="note">Step 1 (locked): favorite by strictly more than 3.5. Step 2 (draft): implied favorite points ≥26.0 OR opponent defense bottom-10 (🎯), shown role-matched. Market spreads/totals, Hard Rock first, Dec 7 pull.</p>'+
  tbl(["Game","Favorite","Spread","Total","Implied fav pts","Opp rush def","Opp pass def","Qualifies"],DATA.gates.map(g=>"<tr>"+
   td("Game","<b>"+g[0]+"</b>")+td("Fav",g[1])+td("Spread",g[2])+td("Total",g[3])+td("Implied",g[4].toFixed(2))+td("Rush def",g[5])+td("Pass def",g[6])+td("Qualifies",g[7])+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>🚩 Model input flags &amp; watch items</h2><ul>'+DATA.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul></section>"}
+function vEdge(){
+ const rows=DATA.edge||[];
+ return '<section class="panel"><h2>⚡ Smackers Edge</h2><p class="note">The softer-qualifier catch-all — legs that miss the strict Lab / All-Star / Top 10 / Lock Party gates but still clear every Edge bar: <b>hit the line in 5 of the last 7 games</b>, <b>line at or under the L5 median</b> (the Top 10 L5 test), a <b>real volume role</b> (RB 10+ carries/game or ≥20% of team carries; WR/TE 5+ targets/game; QB automatic as starter), and a <b>bottom-12 defense (rank ≥21, position-matched) trending softer or flat vs its season rank</b>. Team record is deliberately NOT a filter — the Nov 29 test showed receiving props are record-flat and rushing props hit more on bad teams. Lights: <b>GREEN</b> clears every bar with margin (6/7 or 7/7 and line ≤90% of the L5 median); <b>YELLOW</b> clears the base bars; <b>RED</b> passes but is thin (exactly 5/7 with the line right at the median, or a flat defense trend) — RED here means thin, not disqualified. 🔥 marks a role trending up: L3 volume ≥110% of L7 volume with L3 production at or above L7 (volume = carries for RBs, targets for WR/TEs, attempts for QBs; no snap counts in the log). Lines are the scout reference line unless a real Hard Rock book line existed in the Dec 9 pull; fair_p is the scout model value — receiving rows carry the known check-down-shift inflation on this unpatched run.</p>'+
+ '<p class="note">'+rows.length+' rows · tap a row to select it for Gambly (copies at price-needed, +'+S.edge+'% edge)</p>'+
+ gamblyBarHtml("copyGamblyEdge","gamblyEdgeMsg",S.edgeSel.size)+
+ (rows.length?tbl(["Player","Game","Prop","Line","Fair P","Light","L7","L5 median","Volume","Opp def","Note"],rows.map((r,i)=>{const sel=S.edgeSel.has(i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-edge-sel="'+i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[0])+"</b> ("+r[1]+") · "+r[2]+(r[17]?" 🔥":""))+
+  td("Game",r[19]+" · "+r[20])+td("Prop",r[3])+td("Line","o"+r[4]+(r[5]==="book"?" (book)":""))+
+  td("Fair P",r[6].toFixed(3))+td("Light",pill(r[16]))+
+  td("L7",r[7]+"/7 "+esc(r[8]))+td("L5 med",r[10])+td("Volume",esc(r[11]))+
+  td("Opp def","#"+r[13]+(r[13]>=23?" 🎯":"")+" · season #"+r[14]+" → L5 #"+r[15])+
+  td("Note",esc(r[18]))+"</tr>"}).join("")):'<p class="warn"><b>Empty this week.</b> No leg outside the strict sections cleared every Edge bar.</p>')+"</section>"}
 function vUpdate(){
  return '<section class="panel"><h2>Keeping this updated on Netlify</h2>'+
  '<p>This page is one self-contained HTML file — upload it to Netlify as-is. It renders from a <code>DATA</code> object. Two ways to refresh it each week without rebuilding the page:</p>'+
@@ -3892,7 +3906,7 @@ function vUpdate(){
  '<div class="card"><b>Option B — paste-in / load a file</b><p class=note>Load a <code>data.json</code> from your device below to preview a week before deploying it. Nothing is uploaded anywhere.</p></div></div>'+
  '<p><button class="btn" id="dl">Download current data.json</button> <button class="btn2" id="dlHtml">Download this page (index.html)</button></p>'+
  '<label>Load a data.json to preview<input type="file" id="up" accept=".json,application/json"></label><p class=note id="upMsg"></p>'+
- '<h3>data.json shape</h3><pre>{ "updatedAt": "2026-12-08T16:31:00-05:00",\n  "meta": {"title": "...", "sub": "...", "qualifying": "5 of 15", "labRows": 30, "top10Pool": "660 → 8 alive → 4 (TNF-only)"},\n  "flags": ["..."], "gates": [[game, fav, spread, total, implied, rushDef, passDef, verdict]],\n  "lab": [[section, player, team, game, window, prop, line, fairP, mean, fire, note]],\n  "allstar": [[player, pos, team, seasonTDs, game, oppDefRank, implied, scoredOrNull, note]],\n  "top10": [[rank, player, team, market, line, price, fairP, l5Hit, defRank, cautionFlag, note]],\n  "q1": [[game, window, teamLines, q1TdPrices, [[player, fullGameMean]]]],\n  "ice": {meta, games, allstar, topProps, assists, goals, outs, dtd, lockNotes},\n  "nba": {meta, games, topProps, valueBoards, soft, lab, fantasy, outs, held, date},\n  "soccer": {meta, highConviction, bttsAll, bttsBoard, gkSaves, fireGk, fireScorers, moneylines, totals, scorers, assists, scores, games, winBy2, draws, triggers, date},\n  "archive": {"start": "2026-12-09", "sports": [{sport, label, entries: [{date, label, games, path, url}]}],\n  "reports": {"today": "2026-12-09", "dates": [...], "days": {"2026-12-08": {hit, miss, pending, total, hitRate, verdict, sports: {...}}}} }</pre>'+
+ '<h3>data.json shape</h3><pre>{ "updatedAt": "2026-12-08T16:31:00-05:00",\n  "meta": {"title": "...", "sub": "...", "qualifying": "5 of 15", "labRows": 30, "top10Pool": "660 → 8 alive → 4 (TNF-only)"},\n  "flags": ["..."], "gates": [[game, fav, spread, total, implied, rushDef, passDef, verdict]],\n  "lab": [[section, player, team, game, window, prop, line, fairP, mean, fire, note]],\n  "allstar": [[player, pos, team, seasonTDs, game, oppDefRank, implied, scoredOrNull, note]],\n  "top10": [[rank, player, team, market, line, price, fairP, l5Hit, defRank, cautionFlag, note]],\n  "q1": [[game, window, teamLines, q1TdPrices, [[player, fullGameMean, injuryNote]]]],\\n  "edge": [[player, team, pos, market, line, basis, fairP, hits, l7marks, l7vals, l5median, volumeNote, opp, defRank, defSeasonRank, defLast5Rank, light, fire, note, game, window]],\n  "ice": {meta, games, allstar, topProps, assists, goals, outs, dtd, lockNotes},\n  "nba": {meta, games, topProps, valueBoards, soft, lab, fantasy, outs, held, date},\n  "soccer": {meta, highConviction, bttsAll, bttsBoard, gkSaves, fireGk, fireScorers, moneylines, totals, scorers, assists, scores, games, winBy2, draws, triggers, date},\n  "archive": {"start": "2026-12-09", "sports": [{sport, label, entries: [{date, label, games, path, url}]}],\n  "reports": {"today": "2026-12-09", "dates": [...], "days": {"2026-12-08": {hit, miss, pending, total, hitRate, verdict, sports: {...}}}} }</pre>'+
  '<p class=note>For a hands-off refresh, the weekly scout job can publish the new <code>data.json</code> to the Netlify site (Git push or Netlify API deploy) on the same cadence as the report — the page itself never changes. Stamp <code>updatedAt</code> (ISO time) in each pushed <code>data.json</code> and the Latest update badge in the header corner shows it in Eastern Time; without a stamp it falls back to the Last-Modified time of the file.</p></section>'}
 
 /* ===== Smackers Ice sections =====
@@ -4229,7 +4243,7 @@ const SOCCER_VIEWS={"Overview":vSoccerOverview,"High Conviction":vSoccerHC,
  "BTTS & Totals":vSoccerBtts,"Scorers & Assists":vSoccerScorers,"GK Saves":vSoccerGk,
  "Per-Game Tables":vSoccerGames};
 const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
-const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Update / Netlify":vUpdate};
+const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"Update / Netlify":vUpdate};
 function bindChrome(){
  document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.soccerTab="Overview";render()});
  document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()})}
@@ -4291,6 +4305,7 @@ function renderBody(){
  document.querySelectorAll("[data-leg]").forEach(b=>b.onclick=()=>{const i=+b.dataset.leg;S.slip.has(i)?S.slip.delete(i):S.slip.add(i);renderBody()});
  bindSelRows("data-lab-sel",S.labSel);bindSelRows("data-t10-sel",S.t10Sel);
  bindSelRows("data-as-sel",S.asSel);bindSelRows("data-q1-sel",S.q1Sel);
+ bindSelRows("data-edge-sel",S.edgeSel);
  const cgl=$("#copyGamblyLab");if(cgl)cgl.onclick=()=>copyGamblyLines(
   DATA.lab.filter((r,i)=>S.labSel.has(i)).map(r=>gamblyText(r[1],r[5],r[6],
    am(r[7]/(1+S.edge/100)).replace("−","-"))),"gamblyLabMsg");
@@ -4300,6 +4315,9 @@ function renderBody(){
   DATA.allstar.filter((r,i)=>S.asSel.has(i)).map(r=>r[0]+" anytime touchdown"),"gamblyAllStarMsg");
  const cgq=$("#copyGamblyQ1");if(cgq)cgq.onclick=()=>copyGamblyLines(
   q1Parsed().flatMap(x=>x.team.concat(x.players)).filter(l=>S.q1Sel.has(l.idx)).map(l=>l.text),"gamblyQ1Msg");
+ const cge=$("#copyGamblyEdge");if(cge)cge.onclick=()=>copyGamblyLines(
+  DATA.edge.filter((r,i)=>S.edgeSel.has(i)).map(r=>gamblyText(r[0],r[3],r[4],
+   am(r[6]/(1+S.edge/100)).replace("−","-"))),"gamblyEdgeMsg");
  const cg=$("#copyGambly");if(cg)cg.onclick=()=>{
   const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
   const msg=$("#gamblyMsg");
@@ -4319,7 +4337,7 @@ function renderBody(){
  const up=$("#up");if(up)up.onchange=function(){const f=up.files[0];if(!f)return;
    f.text().then(function(t){try{const d=JSON.parse(t);
      if(!adoptData(d))throw new Error("missing meta/lab");
-     DATA_UPDATED_FALLBACK=f.lastModified||null;S.slip=new Set([0,1,3]);
+     DATA_UPDATED_FALLBACK=f.lastModified||null;S.slip=new Set([0,1,2,7]);
      $("#dataStatus").textContent="Previewing loaded file: "+f.name+" — "+DATA.meta.title;render();
    }catch(e){$("#upMsg").textContent="Could not load that file: "+e.message}})}}
 function save(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
