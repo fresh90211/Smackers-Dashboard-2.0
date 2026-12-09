@@ -1219,7 +1219,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  nbaTab:"Overview",socTab:"Overview",
  nbaLabSel:new Set(),nbaTopSel:new Set(),nbaSoftSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
  socHcSel:new Set(),socBttsSel:new Set(),socScSel:new Set(),socAsSel:new Set(),socGkSel:new Set(),
- socTotSel:new Set(),socWbSel:new Set(),socDrSel:new Set(),socSc2Sel:new Set(),dailySel:new Set()};
+ socTotSel:new Set(),socWbSel:new Set(),socDrSel:new Set(),socSc2Sel:new Set(),dailySel:new Set(),repDate:null};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
 const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
@@ -1449,7 +1449,7 @@ const SPORTS=[
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"Matchup engine, PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Soccer",desc:"Match and prop sections will land here.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 function vHome(){
- return vDaily()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?esc(DATA.nba.meta.cardStatus):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"}
+ return vDaily()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?esc(DATA.nba.meta.cardStatus):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+vReports()}
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
@@ -1966,6 +1966,37 @@ function vDaily(){
  }
  return h+"</section>"}
 
+/* ===== Reports — graded hit/miss history (homepage, below the sport cards) ===== */
+function repFmtDate(iso){const p=String(iso||"").split("-");if(p.length!==3)return String(iso||"");
+ const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+ return M[+p[1]-1]+" "+(+p[2])+", "+p[0]}
+function repOutcome(o){return o==="hit"?'<span class="pill GREEN">✓ Hit</span>':o==="miss"?'<span class="pill RED">✗ Miss</span>':'<span class="pill YELLOW">⏳ Pending</span>'}
+function repRate(b){return b.hitRate!=null?Math.round(b.hitRate*100)+"%":"—"}
+function repCatRows(b){const cats=Object.keys(b.categories||{});if(!cats.length)return"";
+ return tbl(["Category","Hit","Miss","Pending","Hit rate"],cats.map(k=>{const c=b.categories[k];
+  return "<tr>"+td("Category",esc(c.label))+td("Hit",c.hit)+td("Miss",c.miss)+td("Pending",c.pending)+td("Hit rate",c.hit+c.miss?Math.round(100*c.hit/(c.hit+c.miss))+"%":"—")+"</tr>"}).join(""))}
+function repSportCard(b){
+ if(b.status==="none")return '<div class="card"><b>'+esc(b.label)+'</b><p class="note">'+esc(b.note)+'</p></div>';
+ let h='<div class="card"><b>'+esc(b.label)+'</b><p><span class="big">'+repRate(b)+'</span> <span class="note">hit rate on graded rows</span></p><p class="note"><b>'+b.hit+' hit · '+b.miss+' miss · '+b.pending+' pending</b> ('+b.total+' rows)</p>';
+ if(b.note)h+='<p class="note">'+esc(b.note)+'</p>';
+ h+=repCatRows(b);
+ if(b.props&&b.props.total)h+='<p class="note">Moneyline '+(b.categories.moneyline?b.categories.moneyline.hit+"–"+b.categories.moneyline.miss:"—")+' · Props '+b.props.hit+"–"+b.props.miss+" ("+b.props.pending+" pending)</p>";
+ if(b.rows&&b.rows.length)h+='<details><summary>All '+b.rows.length+' rows</summary>'+tbl(["Play","Category","Game","Outcome","Result"],b.rows.map(r=>"<tr>"+td("Play","<b>"+esc(r.label)+"</b>")+td("Category",esc(((b.categories||{})[r.category]||{}).label||r.category))+td("Game",esc(r.game||"—"))+td("Outcome",repOutcome(r.outcome))+td("Result",esc(r.detail||""))+"</tr>").join(""))+"</details>";
+ return h+"</div>"}
+function vReports(){
+ const r=DATA.reports;
+ if(!r||!r.dates||!r.dates.length)return '<section class="panel" aria-label="Reports"><h2>📊 Reports</h2><p class="note">Hit-rate history starts Dec 8, 2026. The first graded day lands once that day\u2019s finals are in — nothing before Dec 8 is tracked.</p></section>';
+ const dates=r.dates.slice().sort().reverse();
+ const sel=(S.repDate&&r.days[S.repDate])?S.repDate:dates[0];
+ const d=r.days[sel];
+ const order=["football","hockey","nba","soccer"];
+ let h='<section class="panel" aria-label="Reports"><h2>📊 Reports</h2><p class="note">Every play the dashboard suggested — moneyline leans and props — graded against real finals. A row counts as hit or miss only once its game is final; anything still playing stays pending and out of the hit-rate math. History starts Dec 8, 2026.</p>';
+ h+='<div class="gamblyBar" role="group" aria-label="Report date">'+dates.map(dt=>'<button class="btn2" data-rep-date="'+dt+'" aria-pressed="'+(dt===sel)+'">'+(dt===r.today?"Today · ":"")+repFmtDate(dt)+'</button>').join("")+"</div>";
+ h+='<p><b>'+repFmtDate(sel)+(sel===r.today?" (today)":"")+'</b> — <b>'+d.hit+' hit · '+d.miss+' miss · '+d.pending+' pending</b> · hit rate '+(d.hitRate!=null?Math.round(d.hitRate*100)+"% on "+(d.hit+d.miss)+" graded rows":"—")+'</p>';
+ h+='<p><b>'+esc(d.verdict||"")+'</b></p>';
+ h+='<div class="grid">'+order.map(k=>repSportCard(d.sports[k]||{label:k,status:"none",note:"No data.",total:0,hit:0,miss:0,pending:0,hitRate:null,categories:{},props:{total:0,hit:0,miss:0,pending:0},rows:[]})).join("")+"</div>";
+ return h+"</section>"}
+
 const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Update / Netlify":vUpdate};
 function bindChrome(){
@@ -2041,6 +2072,7 @@ function renderBody(){
   return}
  if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();
   bindSelRows("data-daily-sel",S.dailySel);
+  document.querySelectorAll("[data-rep-date]").forEach(b=>b.onclick=()=>{S.repDate=b.dataset.repDate;renderBody()});
   const cd=$("#copyGamblyDaily");if(cd&&DATA.daily)cd.onclick=()=>{
    const all=DATA.daily.groups.flatMap(g=>g.rows);
    const lines=S.dailySel.size?Array.from(S.dailySel).map(k=>{const t=String(k).split(":");

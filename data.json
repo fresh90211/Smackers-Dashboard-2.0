@@ -4458,6 +4458,1563 @@
    []
   ]
  ],
+ "reports": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "days": {
+   "2026-12-08": {
+    "date": "2026-12-08",
+    "hit": 28,
+    "hitRate": 0.4375,
+    "miss": 36,
+    "pending": 69,
+    "sports": {
+     "football": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Football",
+      "miss": 0,
+      "note": "No football games today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "football",
+      "status": "none",
+      "total": 0
+     },
+     "hockey": {
+      "categories": {
+       "allstar": {
+        "hit": 0,
+        "label": "All-Star Picks",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       },
+       "assists_board": {
+        "hit": 0,
+        "label": "Assists board",
+        "miss": 0,
+        "pending": 17,
+        "total": 17
+       },
+       "goals_board": {
+        "hit": 0,
+        "label": "Goals board",
+        "miss": 0,
+        "pending": 39,
+        "total": 39
+       },
+       "moneyline": {
+        "hit": 0,
+        "label": "Moneyline leans",
+        "miss": 0,
+        "pending": 5,
+        "total": 5
+       },
+       "top_props": {
+        "hit": 0,
+        "label": "Top props (endorsed)",
+        "miss": 0,
+        "pending": 2,
+        "total": 2
+       }
+      },
+      "hit": 0,
+      "hitRate": null,
+      "label": "Hockey",
+      "miss": 0,
+      "note": "",
+      "pending": 66,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 61,
+       "total": 61
+      },
+      "rows": [
+       {
+        "category": "moneyline",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-ml-ott",
+        "label": "OTT moneyline lean (YELLOW)",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-ml-bos",
+        "label": "BOS moneyline lean (YELLOW)",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "game": "NYR @ CAR",
+        "id": "ice-ml-car",
+        "label": "CAR moneyline lean (YELLOW)",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-ml-pit",
+        "label": "PIT moneyline lean (YELLOW)",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-ml-col",
+        "label": "COL moneyline lean (GREEN)",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "top_props",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-tp-brad-marchand-sog",
+        "label": "Brad Marchand (FLA) SOG o1.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "top_props",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-tp-connor-mcdavid-sog",
+        "label": "Connor McDavid (EDM) SOG o2.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "game": "SEA @ SJS",
+        "id": "ice-as-macklin-celebrini",
+        "label": "Macklin Celebrini (SJS) anytime goal — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-as-kirill-kaprizov",
+        "label": "Kirill Kaprizov (MIN) anytime goal — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-as-matt-boldy",
+        "label": "Matt Boldy (MIN) anytime goal — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-ast-quinn-hughes",
+        "label": "Quinn Hughes (MIN) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-ast-david-pastrnak",
+        "label": "David Pastrnak (BOS) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-ast-connor-mcdavid",
+        "label": "Connor McDavid (EDM) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-ast-leon-draisaitl",
+        "label": "Leon Draisaitl (EDM) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-ast-evgeni-malkin",
+        "label": "Evgeni Malkin (PIT) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-ast-martin-necas",
+        "label": "Martin Necas (COL) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-ast-cale-makar",
+        "label": "Cale Makar (COL) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-ast-nick-suzuki",
+        "label": "Nick Suzuki (MTL) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-ast-evan-bouchard",
+        "label": "Evan Bouchard (EDM) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-ast-mitch-marner",
+        "label": "Mitch Marner (VGK) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "game": "NYR @ CAR",
+        "id": "ice-ast-sebastian-aho",
+        "label": "Sebastian Aho (CAR) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score. Scout flag: returning (day-to-day in the scout)",
+        "game": "VGK @ MTL",
+        "id": "ice-ast-mark-stone",
+        "label": "Mark Stone (VGK) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-ast-jake-sanderson",
+        "label": "Jake Sanderson (OTT) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-ast-jack-eichel",
+        "label": "Jack Eichel (VGK) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-ast-tim-st-tzle",
+        "label": "Tim Stützle (OTT) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-ast-lane-hutson",
+        "label": "Lane Hutson (MTL) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "assists_board",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-ast-sidney-crosby",
+        "label": "Sidney Crosby (PIT) assists o0.5",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-goal-connor-mcdavid",
+        "label": "Connor McDavid (EDM) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "game": "SEA @ SJS",
+        "id": "ice-goal-macklin-celebrini",
+        "label": "Macklin Celebrini (SJS) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-goal-kirill-kaprizov",
+        "label": "Kirill Kaprizov (MIN) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "game": "NYR @ CAR",
+        "id": "ice-goal-seth-jarvis",
+        "label": "Seth Jarvis (CAR) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-goal-matt-boldy",
+        "label": "Matt Boldy (MIN) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-goal-cutter-gauthier",
+        "label": "Cutter Gauthier (ANA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "GREEN"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:56 remaining, live score NSH 1–0 CGY at verification; not graded from a live score",
+        "game": "NSH @ CGY",
+        "id": "ice-goal-filip-forsberg",
+        "label": "Filip Forsberg (NSH) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-goal-brady-tkachuk",
+        "label": "Brady Tkachuk (FLA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-goal-evgeni-malkin",
+        "label": "Evgeni Malkin (PIT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "game": "SEA @ SJS",
+        "id": "ice-goal-will-smith",
+        "label": "Will Smith (SJS) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-goal-nazem-kadri",
+        "label": "Nazem Kadri (COL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:56 remaining, live score NSH 1–0 CGY at verification; not graded from a live score",
+        "game": "NSH @ CGY",
+        "id": "ice-goal-steven-stamkos",
+        "label": "Steven Stamkos (NSH) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "game": "NYR @ CAR",
+        "id": "ice-goal-sebastian-aho",
+        "label": "Sebastian Aho (CAR) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-goal-tim-st-tzle",
+        "label": "Tim Stützle (OTT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-goal-leon-draisaitl",
+        "label": "Leon Draisaitl (EDM) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-goal-sam-bennett",
+        "label": "Sam Bennett (FLA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-goal-brad-marchand",
+        "label": "Brad Marchand (FLA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-goal-dylan-larkin",
+        "label": "Dylan Larkin (MTL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-goal-brock-nelson",
+        "label": "Brock Nelson (COL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score. Scout flag: ⚠️ day-to-day — gametime call",
+        "game": "NYR @ CAR",
+        "id": "ice-goal-nikolaj-ehlers",
+        "label": "Nikolaj Ehlers (CAR) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-goal-dylan-cozens",
+        "label": "Dylan Cozens (OTT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-goal-sidney-crosby",
+        "label": "Sidney Crosby (PIT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score. Scout flag: ⚠️ day-to-day — gametime call",
+        "game": "NYR @ CAR",
+        "id": "ice-goal-andrei-svechnikov",
+        "label": "Andrei Svechnikov (CAR) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-goal-cole-caufield",
+        "label": "Cole Caufield (MTL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-goal-martin-necas",
+        "label": "Martin Necas (COL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "game": "PHI @ WPG",
+        "id": "ice-goal-kyle-connor",
+        "label": "Kyle Connor (WPG) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-goal-david-pastrnak",
+        "label": "David Pastrnak (BOS) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "game": "VGK @ MTL",
+        "id": "ice-goal-jack-eichel",
+        "label": "Jack Eichel (VGK) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-goal-leo-carlsson",
+        "label": "Leo Carlsson (ANA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "game": "CHI @ PIT",
+        "id": "ice-goal-bryan-rust",
+        "label": "Bryan Rust (PIT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "game": "ANA @ OTT",
+        "id": "ice-goal-drake-batherson",
+        "label": "Drake Batherson (OTT) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "game": "NYR @ CAR",
+        "id": "ice-goal-jackson-blake",
+        "label": "Jackson Blake (CAR) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "game": "BOS @ FLA",
+        "id": "ice-goal-sam-reinhart",
+        "label": "Sam Reinhart (FLA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "game": "EDM @ MIN",
+        "id": "ice-goal-joel-eriksson-ek",
+        "label": "Joel Eriksson Ek (MIN) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "game": "SEA @ SJS",
+        "id": "ice-goal-jordan-eberle",
+        "label": "Jordan Eberle (SEA) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "game": "PHI @ WPG",
+        "id": "ice-goal-owen-tippett",
+        "label": "Owen Tippett (PHI) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "game": "COL @ STL",
+        "id": "ice-goal-dylan-holloway",
+        "label": "Dylan Holloway (STL) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score. Scout flag: returning (day-to-day in the scout)",
+        "game": "VGK @ MTL",
+        "id": "ice-goal-mark-stone",
+        "label": "Mark Stone (VGK) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       },
+       {
+        "category": "goals_board",
+        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "game": "PHI @ WPG",
+        "id": "ice-goal-travis-konecny",
+        "label": "Travis Konecny (PHI) anytime goal",
+        "outcome": "pending",
+        "source": "https://api-web.nhle.com/v1/score/2026-12-08",
+        "tier": "YELLOW"
+       }
+      ],
+      "sources": [
+       "https://api-web.nhle.com/v1/score/2026-12-08",
+       "workspace/smackers-ice/reports/scout_2026-12-08.md",
+       "workspace/smackers-ice/reports/assist_board_2026-12-08.md",
+       "workspace/smackers-ice/reports/goal_board_2026-12-08.md",
+       "workspace/your_files/grid-iron-sunday-dashboard/data.json (ice section, as presented)",
+       "workspace/goals/smackers-ice-daily-runs/hidden_files/lineup_verify.json (2026-12-08 lock entries)"
+      ],
+      "sport": "hockey",
+      "status": "graded",
+      "total": 66
+     },
+     "nba": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "NBA",
+      "miss": 0,
+      "note": "No NBA scout ran for today — nothing graded.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "nba",
+      "status": "none",
+      "total": 0
+     },
+     "soccer": {
+      "categories": {
+       "assists": {
+        "hit": 5,
+        "label": "Assists",
+        "miss": 10,
+        "pending": 0,
+        "total": 15
+       },
+       "btts": {
+        "hit": 7,
+        "label": "BTTS",
+        "miss": 2,
+        "pending": 0,
+        "total": 9
+       },
+       "draw_watch": {
+        "hit": 5,
+        "label": "Draw watch",
+        "miss": 4,
+        "pending": 0,
+        "total": 9
+       },
+       "exact_score": {
+        "hit": 2,
+        "label": "Exact score",
+        "miss": 5,
+        "pending": 0,
+        "total": 7
+       },
+       "gk_saves": {
+        "hit": 0,
+        "label": "GK saves",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       },
+       "moneyline": {
+        "hit": 1,
+        "label": "Moneyline leans",
+        "miss": 3,
+        "pending": 0,
+        "total": 4
+       },
+       "scorers": {
+        "hit": 4,
+        "label": "Anytime scorers",
+        "miss": 6,
+        "pending": 0,
+        "total": 10
+       },
+       "totals": {
+        "hit": 4,
+        "label": "Totals (Over 2.5)",
+        "miss": 3,
+        "pending": 0,
+        "total": 7
+       },
+       "win_by_2": {
+        "hit": 0,
+        "label": "Win by 2+",
+        "miss": 3,
+        "pending": 0,
+        "total": 3
+       }
+      },
+      "hit": 28,
+      "hitRate": 0.4375,
+      "label": "Soccer",
+      "miss": 36,
+      "note": "",
+      "pending": 3,
+      "props": {
+       "hit": 27,
+       "label": "Props (all)",
+       "miss": 33,
+       "pending": 3,
+       "total": 63
+      },
+      "rows": [
+       {
+        "category": "moneyline",
+        "detail": "Slavia won 5-3 at the Allianz Arena",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-ml-bayern",
+        "label": "Bayern over Slavia (STRONG)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "STRONG"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Roma 0-0 Sporting, draw",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-ml-roma",
+        "label": "Roma over Sporting (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Barcelona won 2-1 (Fermin 34', Raphinha 78'; Haaland 73')",
+        "game": "Barcelona vs Man City",
+        "id": "soc-ml-barcelona",
+        "label": "Barcelona over Man City (LEAN)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "moneyline",
+        "detail": "Aston Villa 1-1 PSG, draw (Goretzka 35'; Pacho 88')",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-ml-psg",
+        "label": "PSG over Aston Villa (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "btts",
+        "detail": "Viking won 3-2, both teams scored",
+        "game": "Viking vs Feyenoord",
+        "id": "soc-btts-viking",
+        "label": "BTTS YES Viking-Feyenoord (landed pre-match)",
+        "outcome": "hit",
+        "source": "https://www.flashscore.info/news/soccer-champions-league-viking-boost-knockout-hopes-with-thriller-win-over-freefalling-feyenoord/fqVSI3jm/",
+        "tier": "YES"
+       },
+       {
+        "category": "btts",
+        "detail": "Villarreal won 4-2, both teams scored",
+        "game": "Villarreal vs Sabah",
+        "id": "soc-btts-villarreal",
+        "label": "BTTS YES Villarreal-Sabah (landed pre-match)",
+        "outcome": "hit",
+        "source": "https://www.flashscore.ca/news/soccer-champions-league-villarreal-sabah-fc-report-08-12-2026/KbStJHgo/",
+        "tier": "YES"
+       },
+       {
+        "category": "btts",
+        "detail": "AEK 3-3 Galatasaray, both teams scored",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-btts-aek",
+        "label": "BTTS YES AEK-Galatasaray (LEAN)",
+        "outcome": "hit",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "btts",
+        "detail": "Roma 0-0 Sporting, neither team scored",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-btts-roma",
+        "label": "BTTS YES Roma-Sporting (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "btts",
+        "detail": "Aston Villa 1-1 PSG, both teams scored",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-btts-villa",
+        "label": "BTTS YES Aston Villa-PSG (LEAN)",
+        "outcome": "hit",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "btts",
+        "detail": "Barcelona 2-1 Man City, both teams scored",
+        "game": "Barcelona vs Man City",
+        "id": "soc-btts-barcelona",
+        "label": "BTTS YES Barcelona-Man City (STRONG)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "STRONG"
+       },
+       {
+        "category": "btts",
+        "detail": "Bayern 3-5 Slavia, both teams scored",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-btts-bayern",
+        "label": "BTTS NO Bayern-Slavia (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "btts",
+        "detail": "Man Utd 1-1 RB Leipzig, both teams scored",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-btts-manutd",
+        "label": "BTTS YES Man Utd-Leipzig (STRONG)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "STRONG"
+       },
+       {
+        "category": "btts",
+        "detail": "Napoli 2-1 Club Brugge, both teams scored",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-btts-napoli",
+        "label": "BTTS YES Napoli-Club Brugge (LEAN)",
+        "outcome": "hit",
+        "source": "https://www.flashscore.com/news/soccer-champions-league-napoli-club-brugge-kv-report-08-12-2026/Wx0ilOAF/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "totals",
+        "detail": "Barcelona 2-1 Man City, 3 goals",
+        "game": "Barcelona vs Man City",
+        "id": "soc-tot-barcelona",
+        "label": "Over 2.5 Barcelona-Man City (STRONG)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "STRONG"
+       },
+       {
+        "category": "totals",
+        "detail": "Man Utd 1-1 RB Leipzig, 2 goals",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-tot-manutd",
+        "label": "Over 2.5 Man Utd-Leipzig (STRONG)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "STRONG"
+       },
+       {
+        "category": "totals",
+        "detail": "Roma 0-0 Sporting, 0 goals",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-tot-roma",
+        "label": "Over 2.5 Roma-Sporting (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "totals",
+        "detail": "AEK 3-3 Galatasaray, 6 goals",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-tot-aek",
+        "label": "Over 2.5 AEK-Galatasaray (LEAN)",
+        "outcome": "hit",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "totals",
+        "detail": "Aston Villa 1-1 PSG, 2 goals",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-tot-villa",
+        "label": "Over 2.5 Aston Villa-PSG (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "totals",
+        "detail": "Napoli 2-1 Club Brugge, 3 goals",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-tot-napoli",
+        "label": "Over 2.5 Napoli-Club Brugge (LEAN)",
+        "outcome": "hit",
+        "source": "https://www.flashscore.com/news/soccer-champions-league-napoli-club-brugge-kv-report-08-12-2026/Wx0ilOAF/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "totals",
+        "detail": "Bayern 3-5 Slavia, 8 goals",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-tot-bayern",
+        "label": "Over 2.5 Bayern-Slavia (LEAN, capped)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "Raphinha scored the winner 78' (assist Olmo)",
+        "game": "Barcelona vs Man City",
+        "id": "soc-sc-raphinha",
+        "label": "Raphinha anytime (Barcelona)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "HOT"
+       },
+       {
+        "category": "scorers",
+        "detail": "Roma 0-0 Sporting, Malen did not score",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-sc-malen",
+        "label": "Malen anytime (Roma)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "HOT"
+       },
+       {
+        "category": "scorers",
+        "detail": "Olise scored 76' (assist Kimmich)",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-sc-olise",
+        "label": "Olise anytime (Bayern)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "STRONG"
+       },
+       {
+        "category": "scorers",
+        "detail": "Roma 0-0 Sporting, Suarez did not score",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-sc-suarez",
+        "label": "Luis Suarez anytime (Sporting)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "Aston Villa 1-1 PSG, Dembele 0 goals 0 assists; PSG goal by Pacho 88'",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-sc-dembele",
+        "label": "Dembele anytime (PSG)",
+        "outcome": "miss",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "STRONG"
+       },
+       {
+        "category": "scorers",
+        "detail": "Haaland scored the equaliser 73'",
+        "game": "Barcelona vs Man City",
+        "id": "soc-sc-haaland",
+        "label": "Haaland anytime (Man City)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "AEK 3-3 Galatasaray, Batrakov 0 goals (2 assists); Gala goals Torreira, Yilmaz x2",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-sc-batrakov",
+        "label": "Batrakov anytime (Galatasaray)",
+        "outcome": "miss",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "Man Utd 1-1 RB Leipzig, Nusa 0 goals 0 assists; Leipzig goal by Baku 63'",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-sc-nusa",
+        "label": "Nusa anytime (RB Leipzig)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "Tresoldi scored 36' (assist Forbs)",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-sc-tresoldi",
+        "label": "Tresoldi anytime (Club Brugge)",
+        "outcome": "hit",
+        "source": "https://content.lsmedia8.com/en/news/football/serie-a/ucl-napoli-2-1-club-brugge-de-bruyne-can-rescue-allegri-with-winner-football-italia/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "scorers",
+        "detail": "Napoli 2-1 Club Brugge, McTominay 0 goals 0 assists; Napoli goals Hojlund, De Bruyne (pen)",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-sc-mctominay",
+        "label": "McTominay anytime (Napoli)",
+        "outcome": "miss",
+        "source": "https://content.lsmedia8.com/en/news/football/serie-a/ucl-napoli-2-1-club-brugge-de-bruyne-can-rescue-allegri-with-winner-football-italia/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "win_by_2",
+        "detail": "Bayern lost 3-5",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-wb2-bayern",
+        "label": "Bayern win by 2+ (LEAN)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "win_by_2",
+        "detail": "Roma 0-0 Sporting, draw",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-wb2-roma",
+        "label": "Roma win by 2+ (LEAN, weak)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "win_by_2",
+        "detail": "Barcelona won 2-1, by 1 goal only",
+        "game": "Barcelona vs Man City",
+        "id": "soc-wb2-barcelona",
+        "label": "Barcelona win by 2+ (LEAN, weak)",
+        "outcome": "miss",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Bayern 3-5 Slavia",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-es-bayern",
+        "label": "Most likely score Bayern 2-0 Slavia",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final AEK 3-3 Galatasaray",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-es-aek",
+        "label": "Most likely score AEK 1-1 Galatasaray",
+        "outcome": "miss",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Roma 0-0 Sporting",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-es-roma",
+        "label": "Most likely score Roma 2-1 Sporting",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Napoli 2-1 Club Brugge (Hojlund 10', Tresoldi 36', De Bruyne pen 81')",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-es-napoli",
+        "label": "Most likely score Napoli 2-1 Club Brugge",
+        "outcome": "hit",
+        "source": "https://www.flashscore.com/news/soccer-champions-league-napoli-club-brugge-kv-report-08-12-2026/Wx0ilOAF/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Barcelona 2-1 Man City",
+        "game": "Barcelona vs Man City",
+        "id": "soc-es-barcelona",
+        "label": "Most likely score Barcelona 2-1 Man City",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Aston Villa 1-1 PSG",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-es-villa",
+        "label": "Most likely score Aston Villa 1-2 PSG",
+        "outcome": "miss",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "exact_score",
+        "detail": "Actual final Man Utd 1-1 RB Leipzig",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-es-manutd",
+        "label": "Most likely score Man Utd 2-2 RB Leipzig",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Viking won 3-2, no draw",
+        "game": "Viking vs Feyenoord",
+        "id": "soc-dw-viking",
+        "label": "Draw live at 2-1 (Viking-Feyenoord)",
+        "outcome": "miss",
+        "source": "https://www.flashscore.info/news/soccer-champions-league-viking-boost-knockout-hopes-with-thriller-win-over-freefalling-feyenoord/fqVSI3jm/",
+        "tier": "LIVE"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Villarreal won 4-2, no draw",
+        "game": "Villarreal vs Sabah",
+        "id": "soc-dw-villarreal",
+        "label": "Draw live at 2-1 (Villarreal-Sabah)",
+        "outcome": "miss",
+        "source": "https://www.flashscore.ca/news/soccer-champions-league-villarreal-sabah-fc-report-08-12-2026/KbStJHgo/",
+        "tier": "LIVE"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "AEK 3-3 Galatasaray, draw",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-dw-aek",
+        "label": "Draw LIVE, most likely 1-1 (AEK-Galatasaray)",
+        "outcome": "hit",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LIVE"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Roma 0-0 Sporting, draw happened against the read",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-dw-roma",
+        "label": "Draw unlikely-ish (Roma-Sporting)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "UNLIKELY"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Aston Villa 1-1 PSG, draw",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-dw-villa",
+        "label": "Draw live as secondary shape (Villa-PSG)",
+        "outcome": "hit",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "LIVE"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Barcelona 2-1 Man City, no draw as read",
+        "game": "Barcelona vs Man City",
+        "id": "soc-dw-barcelona",
+        "label": "Draw unlikely-ish (Barcelona-Man City)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "UNLIKELY"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Bayern 3-5 Slavia, no draw as read",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-dw-bayern",
+        "label": "Draw unlikely (Bayern-Slavia)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "UNLIKELY"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Man Utd 1-1 RB Leipzig, draw",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-dw-manutd",
+        "label": "Draw LIVE, most likely 2-2 (Man Utd-Leipzig)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "LIVE"
+       },
+       {
+        "category": "draw_watch",
+        "detail": "Napoli 2-1 Club Brugge, no draw",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-dw-napoli",
+        "label": "Draw live as secondary shape (Napoli-Club Brugge)",
+        "outcome": "miss",
+        "source": "https://www.flashscore.com/news/soccer-champions-league-napoli-club-brugge-kv-report-08-12-2026/Wx0ilOAF/",
+        "tier": "LIVE"
+       },
+       {
+        "category": "assists",
+        "detail": "Olmo assisted Raphinha's winner 78'",
+        "game": "Barcelona vs Man City",
+        "id": "soc-as-olmo",
+        "label": "Olmo assist (Barcelona)",
+        "outcome": "hit",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Fermin scored 34' (no assist credited) and recorded 0 assists; only Olmo assisted in this game",
+        "game": "Barcelona vs Man City",
+        "id": "soc-as-fermin",
+        "label": "Fermin Lopez assist (Barcelona)",
+        "outcome": "miss",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Roma 0-0 Sporting, no goals so no assists possible",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-as-soule",
+        "label": "Soule assist (Roma)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Roma 0-0 Sporting, no goals so no assists possible",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-as-dybala",
+        "label": "Dybala assist (Roma)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Vitinha assisted Pacho's equaliser 88'",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-as-vitinha",
+        "label": "Vitinha assist (PSG)",
+        "outcome": "hit",
+        "source": "https://tactical-insights.com/match/1540/aston-villa-vs-psg",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Neves 0 goals 0 assists; PSG's only goal assisted by Vitinha",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-as-neves",
+        "label": "Neves assist (PSG)",
+        "outcome": "miss",
+        "source": "https://tactical-insights.com/match/1540/aston-villa-vs-psg",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Kimmich assisted Olise's goal 76'",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-as-kimmich",
+        "label": "Kimmich assist (Bayern)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Olise scored 76' but recorded 0 assists; Bayern goals assisted by Pavlovic x2 and Kimmich",
+        "game": "Bayern vs Slavia Prague",
+        "id": "soc-as-olise",
+        "label": "Olise assist (Bayern)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Batrakov assisted Torreira 41' and Yilmaz 69' (2 assists)",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-as-batrakov",
+        "label": "Batrakov assist (Galatasaray)",
+        "outcome": "hit",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Sara subbed on 78', 0 goals 0 assists; Gala assists by Batrakov x2 and Sanchez",
+        "game": "AEK Athens vs Galatasaray",
+        "id": "soc-as-sara",
+        "label": "Sara assist (Galatasaray)",
+        "outcome": "miss",
+        "source": "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Roma 0-0 Sporting, no goals so no assists possible",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-as-catamo",
+        "label": "Catamo assist (Sporting)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Roma 0-0 Sporting, no goals so no assists possible",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-as-luisguilherme",
+        "label": "Luis Guilherme assist (Sporting)",
+        "outcome": "miss",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "De Bruyne scored the pen 81' but recorded 0 assists; Hojlund's goal was assisted by Noa Lang",
+        "game": "Napoli vs Club Brugge",
+        "id": "soc-as-debruyne",
+        "label": "De Bruyne assist (Napoli)",
+        "outcome": "miss",
+        "source": "https://content.lsmedia8.com/en/news/football/serie-a/ucl-napoli-2-1-club-brugge-de-bruyne-can-rescue-allegri-with-winner-football-italia/",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Nusa 0 goals 0 assists; Leipzig's goal assisted by Gruda",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-as-nusa",
+        "label": "Nusa assist (RB Leipzig)",
+        "outcome": "miss",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "assists",
+        "detail": "Gruda assisted Baku's equaliser 63'",
+        "game": "Man Utd vs RB Leipzig",
+        "id": "soc-as-gruda",
+        "label": "Gruda assist (RB Leipzig)",
+        "outcome": "hit",
+        "source": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker",
+        "tier": "LEAN"
+       },
+       {
+        "category": "gk_saves",
+        "detail": "no numeric HIGH band defined in scout",
+        "game": "Roma vs Sporting CP",
+        "id": "soc-gk-kaique",
+        "label": "Kaique Pereira saves HIGH (Sporting)",
+        "outcome": "pending",
+        "source": "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+        "tier": "HIGH"
+       },
+       {
+        "category": "gk_saves",
+        "detail": "no numeric HIGH band defined in scout",
+        "game": "Barcelona vs Man City",
+        "id": "soc-gk-donnarumma",
+        "label": "Donnarumma saves HIGH (Man City)",
+        "outcome": "pending",
+        "source": "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+        "tier": "HIGH"
+       },
+       {
+        "category": "gk_saves",
+        "detail": "no numeric HIGH band defined in scout",
+        "game": "Aston Villa vs PSG",
+        "id": "soc-gk-suzuki",
+        "label": "Suzuki saves HIGH (Aston Villa)",
+        "outcome": "pending",
+        "source": "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+        "tier": "HIGH"
+       }
+      ],
+      "sources": [
+       "https://www.thetimes.com/sport/football/article/champions-league-latest-news-live-score-manchester-united-barcelona-manchester-city-aston-villa-psg-bbzstccwd",
+       "https://www.tntsports.co.uk/football/champions-league/2026-2027/okan-buruk-aek-athens-galatasaray-ugly-scenes_sto23362885/story.shtml",
+       "https://pitchlabstats.com/recap/late-zini-goal-earns-aek-athens-fc-3-3-draw-with-galatasaray-1635608",
+       "https://www.flashscore.com/news/soccer-champions-league-napoli-club-brugge-kv-report-08-12-2026/Wx0ilOAF/",
+       "https://content.lsmedia8.com/en/news/football/serie-a/ucl-napoli-2-1-club-brugge-de-bruyne-can-rescue-allegri-with-winner-football-italia/",
+       "https://www.flashscore.info/news/soccer-champions-league-viking-boost-knockout-hopes-with-thriller-win-over-freefalling-feyenoord/fqVSI3jm/",
+       "https://www.skysports.com/football/viking-vs-feyenoord/stats/7426869266385434232",
+       "https://www.flashscore.ca/news/soccer-champions-league-villarreal-sabah-fc-report-08-12-2026/KbStJHgo/",
+       "https://www.squawka.com/en/news/previews/villarreal-vs-sabah-predictions-today-08-12-2026/",
+       "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/fc-bayern-muenchen-vs-sk-slavia-prag/liveticker",
+       "https://www.fcbarcelona.com/en/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers",
+       "https://www.squawka.com/en/news/previews/aston-villa-vs-psg-predictions-tonight-08-12-2026/",
+       "https://tactical-insights.com/match/1540/aston-villa-vs-psg",
+       "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/manchester-united-fc-vs-rb-leipzig/liveticker"
+      ],
+      "sport": "soccer",
+      "status": "graded",
+      "total": 67
+     }
+    },
+    "total": 133,
+    "verdict": "Still settling — 69 rows pending. The model is off so far.",
+    "verified_at": "2026-12-09T01:18:10Z"
+   }
+  },
+  "firstDate": "2026-12-08",
+  "today": "2026-12-08"
+ },
  "soccer": {
   "assists": [
    {
@@ -5428,5 +6985,5 @@
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
  ],
- "updatedAt": "2026-12-08T19:31:44.401462-05:00"
+ "updatedAt": "2026-12-08T20:22:29.554125-05:00"
 }
