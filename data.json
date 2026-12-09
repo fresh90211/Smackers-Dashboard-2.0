@@ -112,7 +112,7 @@
   ]
  ],
  "daily": {
-  "date": "Dec 8, 2026",
+  "date": "Dec 9, 2026",
   "groups": [
    {
     "emptyNote": "No football games today.",
@@ -121,52 +121,9 @@
     "sport": "football"
    },
    {
-    "emptyNote": "No Top-prop or board rows qualify today.",
+    "emptyNote": "No hockey games today.",
     "label": "Hockey",
-    "rows": [
-     {
-      "copy": "Brad Marchand over 1.5 shots on goal (-173)",
-      "fair": 0.76,
-      "game": "BOS @ FLA",
-      "light": "YELLOW",
-      "line": "o1.5",
-      "market": "SOG",
-      "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.539]",
-      "player": "Brad Marchand",
-      "price": "-173",
-      "sport": "hockey",
-      "team": "FLA",
-      "tier": ""
-     },
-     {
-      "copy": "Connor McDavid over 2.5 shots on goal (-159)",
-      "fair": 0.737,
-      "game": "EDM @ MIN",
-      "light": "YELLOW",
-      "line": "o2.5",
-      "market": "SOG",
-      "note": "3.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.555]",
-      "player": "Connor McDavid",
-      "price": "-159",
-      "sport": "hockey",
-      "team": "EDM",
-      "tier": ""
-     },
-     {
-      "copy": "Quinn Hughes over 0.5 assists (-139)",
-      "fair": 0.697,
-      "game": "EDM @ MIN",
-      "light": "GREEN",
-      "line": "o0.5",
-      "market": "Assists",
-      "note": "Board row — ",
-      "player": "Quinn Hughes",
-      "price": "-139",
-      "sport": "hockey",
-      "team": "MIN",
-      "tier": ""
-     }
-    ],
+    "rows": [],
     "sport": "hockey"
    },
    {
@@ -176,56 +133,13 @@
     "sport": "nba"
    },
    {
-    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
+    "emptyNote": "No soccer games today.",
     "label": "Soccer",
-    "rows": [
-     {
-      "copy": "Raphinha anytime goalscorer (FC Barcelona vs Manchester City) — 🔥 tier",
-      "fair": null,
-      "game": "FC Barcelona vs Manchester City",
-      "light": "",
-      "line": "",
-      "market": "anytime goalscorer",
-      "note": "Analyst est. ~50–55% — highest-conviction tier",
-      "player": "Raphinha",
-      "price": "",
-      "sport": "soccer",
-      "team": "Barcelona",
-      "tier": "🔥"
-     },
-     {
-      "copy": "Donyell Malen anytime goalscorer (AS Roma vs Sporting CP) — 🔥 tier",
-      "fair": null,
-      "game": "AS Roma vs Sporting CP",
-      "light": "",
-      "line": "",
-      "market": "anytime goalscorer",
-      "note": "Analyst est. ~50% — highest-conviction tier",
-      "player": "Donyell Malen",
-      "price": "",
-      "sport": "soccer",
-      "team": "Roma",
-      "tier": "🔥"
-     },
-     {
-      "copy": "Barcelona–Man City BTTS Yes (STRONG)",
-      "fair": null,
-      "game": "Barcelona–Man City",
-      "light": "",
-      "line": "",
-      "market": "BTTS Yes",
-      "note": "STRONG BTTS — highest-conviction tier",
-      "player": "",
-      "price": "",
-      "sport": "soccer",
-      "team": "",
-      "tier": "STRONG"
-     }
-    ],
+    "rows": [],
     "sport": "soccer"
    }
   ],
-  "totalRows": 6
+  "totalRows": 0
  },
  "flags": [
   "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
@@ -4460,7 +4374,8 @@
  ],
  "reports": {
   "dates": [
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-09"
   ],
   "days": {
    "2026-12-08": {
@@ -6010,10 +5925,101 @@
     "total": 133,
     "verdict": "Still settling — 69 rows pending. The model is off so far.",
     "verified_at": "2026-12-09T01:18:10Z"
+   },
+   "2026-12-09": {
+    "date": "2026-12-09",
+    "hit": 0,
+    "hitRate": null,
+    "miss": 0,
+    "pending": 0,
+    "sports": {
+     "football": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Football",
+      "miss": 0,
+      "note": "No football games today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "football",
+      "status": "none",
+      "total": 0
+     },
+     "hockey": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Hockey",
+      "miss": 0,
+      "note": "No hockey games today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "hockey",
+      "status": "none",
+      "total": 0
+     },
+     "nba": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "NBA",
+      "miss": 0,
+      "note": "No NBA scout ran for today — nothing graded.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "nba",
+      "status": "none",
+      "total": 0
+     },
+     "soccer": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Soccer",
+      "miss": 0,
+      "note": "No soccer games scouted for today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "soccer",
+      "status": "none",
+      "total": 0
+     }
+    },
+    "total": 0,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
    }
   },
   "firstDate": "2026-12-08",
-  "today": "2026-12-08"
+  "today": "2026-12-09"
  },
  "soccer": {
   "assists": [
@@ -6985,5 +6991,5 @@
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
  ],
- "updatedAt": "2026-12-08T20:22:29.554125-05:00"
+ "updatedAt": "2026-12-09T00:01:41.159829-05:00"
 }
