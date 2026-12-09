@@ -133,13 +133,56 @@
     "sport": "nba"
    },
    {
-    "emptyNote": "No soccer games today.",
+    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
     "label": "Soccer",
-    "rows": [],
+    "rows": [
+     {
+      "copy": "Kylian Mbappé anytime goalscorer (Arsenal vs Real Madrid) — 🔥 tier",
+      "fair": null,
+      "game": "Arsenal vs Real Madrid",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. ~50% — highest-conviction tier",
+      "player": "Kylian Mbappé",
+      "price": "",
+      "sport": "soccer",
+      "team": "Real Madrid",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Anastasios Douvikas anytime goalscorer (Real Betis vs Como) — 🔥 tier",
+      "fair": null,
+      "game": "Real Betis vs Como",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. ~50% — highest-conviction tier",
+      "player": "Anastasios Douvikas",
+      "price": "",
+      "sport": "soccer",
+      "team": "Como",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Arsenal–Real Madrid BTTS Yes (STRONG)",
+      "fair": null,
+      "game": "Arsenal–Real Madrid",
+      "light": "",
+      "line": "",
+      "market": "BTTS Yes",
+      "note": "STRONG BTTS — highest-conviction tier",
+      "player": "",
+      "price": "",
+      "sport": "soccer",
+      "team": "",
+      "tier": "STRONG"
+     }
+    ],
     "sport": "soccer"
    }
   ],
-  "totalRows": 0
+  "totalRows": 3
  },
  "flags": [
   "ATL: pipeline A. Dalton → verified starter Andy Dalton (Penix OUT Week 14, left shoulder — fixed via pipeline re-run; report prices Dalton).",
@@ -4380,10 +4423,10 @@
   "days": {
    "2026-12-08": {
     "date": "2026-12-08",
-    "hit": 28,
-    "hitRate": 0.4375,
-    "miss": 36,
-    "pending": 69,
+    "hit": 56,
+    "hitRate": 0.4307692307692308,
+    "miss": 74,
+    "pending": 3,
     "sports": {
      "football": {
       "categories": {},
@@ -4410,710 +4453,710 @@
        "allstar": {
         "hit": 0,
         "label": "All-Star Picks",
-        "miss": 0,
-        "pending": 3,
+        "miss": 3,
+        "pending": 0,
         "total": 3
        },
        "assists_board": {
-        "hit": 0,
+        "hit": 8,
         "label": "Assists board",
-        "miss": 0,
-        "pending": 17,
+        "miss": 9,
+        "pending": 0,
         "total": 17
        },
        "goals_board": {
-        "hit": 0,
+        "hit": 16,
         "label": "Goals board",
-        "miss": 0,
-        "pending": 39,
+        "miss": 23,
+        "pending": 0,
         "total": 39
        },
        "moneyline": {
-        "hit": 0,
+        "hit": 3,
         "label": "Moneyline leans",
-        "miss": 0,
-        "pending": 5,
+        "miss": 2,
+        "pending": 0,
         "total": 5
        },
        "top_props": {
-        "hit": 0,
+        "hit": 1,
         "label": "Top props (endorsed)",
-        "miss": 0,
-        "pending": 2,
+        "miss": 1,
+        "pending": 0,
         "total": 2
        }
       },
-      "hit": 0,
-      "hitRate": null,
+      "hit": 28,
+      "hitRate": 0.42424242424242425,
       "label": "Hockey",
-      "miss": 0,
+      "miss": 38,
       "note": "",
-      "pending": 66,
+      "pending": 0,
       "props": {
-       "hit": 0,
+       "hit": 25,
        "label": "Props (all)",
-       "miss": 0,
-       "pending": 61,
+       "miss": 36,
+       "pending": 0,
        "total": 61
       },
       "rows": [
        {
         "category": "moneyline",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "OTT won ANA 1-6 OTT",
         "game": "ANA @ OTT",
         "id": "ice-ml-ott",
         "label": "OTT moneyline lean (YELLOW)",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "moneyline",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "BOS lost BOS 3-7 FLA",
         "game": "BOS @ FLA",
         "id": "ice-ml-bos",
         "label": "BOS moneyline lean (YELLOW)",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "moneyline",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "detail": "CAR won NYR 0-6 CAR",
         "game": "NYR @ CAR",
         "id": "ice-ml-car",
         "label": "CAR moneyline lean (YELLOW)",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "moneyline",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "PIT won CHI 3-5 PIT",
         "game": "CHI @ PIT",
         "id": "ice-ml-pit",
         "label": "PIT moneyline lean (YELLOW)",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "moneyline",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "COL lost COL 2-5 STL",
         "game": "COL @ STL",
         "id": "ice-ml-col",
         "label": "COL moneyline lean (GREEN)",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "top_props",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "Brad Marchand recorded 3 SOG (line o1.5) — BOS 3-7 FLA",
         "game": "BOS @ FLA",
         "id": "ice-tp-brad-marchand-sog",
         "label": "Brad Marchand (FLA) SOG o1.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "top_props",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Connor McDavid recorded 2 SOG (line o2.5) — EDM 5-1 MIN",
         "game": "EDM @ MIN",
         "id": "ice-tp-connor-mcdavid-sog",
         "label": "Connor McDavid (EDM) SOG o2.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "allstar",
-        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "detail": "Macklin Celebrini did not score (SEA 4-5 SJS)",
         "game": "SEA @ SJS",
         "id": "ice-as-macklin-celebrini",
         "label": "Macklin Celebrini (SJS) anytime goal — All-Star Pick",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "allstar",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Kirill Kaprizov did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-as-kirill-kaprizov",
         "label": "Kirill Kaprizov (MIN) anytime goal — All-Star Pick",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "allstar",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Matt Boldy did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-as-matt-boldy",
         "label": "Matt Boldy (MIN) anytime goal — All-Star Pick",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Quinn Hughes recorded 0 assists (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-ast-quinn-hughes",
         "label": "Quinn Hughes (MIN) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "David Pastrnak recorded 0 assists (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-ast-david-pastrnak",
         "label": "David Pastrnak (BOS) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Connor McDavid recorded 0 assists (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-ast-connor-mcdavid",
         "label": "Connor McDavid (EDM) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Leon Draisaitl recorded 1 assist (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-ast-leon-draisaitl",
         "label": "Leon Draisaitl (EDM) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "Evgeni Malkin recorded 0 assists (CHI 3-5 PIT)",
         "game": "CHI @ PIT",
         "id": "ice-ast-evgeni-malkin",
         "label": "Evgeni Malkin (PIT) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Martin Necas recorded 0 assists (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-ast-martin-necas",
         "label": "Martin Necas (COL) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Cale Makar recorded 1 assist (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-ast-cale-makar",
         "label": "Cale Makar (COL) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Nick Suzuki recorded 2 assists (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-ast-nick-suzuki",
         "label": "Nick Suzuki (MTL) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Evan Bouchard recorded 0 assists (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-ast-evan-bouchard",
         "label": "Evan Bouchard (EDM) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Mitch Marner recorded 1 assist (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-ast-mitch-marner",
         "label": "Mitch Marner (VGK) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "detail": "Sebastian Aho recorded 2 assists (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-ast-sebastian-aho",
         "label": "Sebastian Aho (CAR) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score. Scout flag: returning (day-to-day in the scout)",
+        "detail": "Mark Stone recorded 2 assists (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-ast-mark-stone",
         "label": "Mark Stone (VGK) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Jake Sanderson recorded 0 assists (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-ast-jake-sanderson",
         "label": "Jake Sanderson (OTT) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Jack Eichel recorded 2 assists (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-ast-jack-eichel",
         "label": "Jack Eichel (VGK) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Tim Stützle recorded 1 assist (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-ast-tim-st-tzle",
         "label": "Tim Stützle (OTT) assists o0.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Lane Hutson recorded 0 assists (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-ast-lane-hutson",
         "label": "Lane Hutson (MTL) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "assists_board",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "Sidney Crosby recorded 0 assists (CHI 3-5 PIT)",
         "game": "CHI @ PIT",
         "id": "ice-ast-sidney-crosby",
         "label": "Sidney Crosby (PIT) assists o0.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Connor McDavid scored (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-goal-connor-mcdavid",
         "label": "Connor McDavid (EDM) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "detail": "Macklin Celebrini did not score (SEA 4-5 SJS)",
         "game": "SEA @ SJS",
         "id": "ice-goal-macklin-celebrini",
         "label": "Macklin Celebrini (SJS) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Kirill Kaprizov did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-goal-kirill-kaprizov",
         "label": "Kirill Kaprizov (MIN) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "detail": "Seth Jarvis did not score (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-goal-seth-jarvis",
         "label": "Seth Jarvis (CAR) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Matt Boldy did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-goal-matt-boldy",
         "label": "Matt Boldy (MIN) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Cutter Gauthier did not score (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-goal-cutter-gauthier",
         "label": "Cutter Gauthier (ANA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "GREEN"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:56 remaining, live score NSH 1–0 CGY at verification; not graded from a live score",
+        "detail": "Filip Forsberg did not score (NSH 5-6 CGY)",
         "game": "NSH @ CGY",
         "id": "ice-goal-filip-forsberg",
         "label": "Filip Forsberg (NSH) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "Brady Tkachuk scored (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-goal-brady-tkachuk",
         "label": "Brady Tkachuk (FLA) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "Evgeni Malkin scored (CHI 3-5 PIT)",
         "game": "CHI @ PIT",
         "id": "ice-goal-evgeni-malkin",
         "label": "Evgeni Malkin (PIT) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "detail": "Will Smith scored (SEA 4-5 SJS)",
         "game": "SEA @ SJS",
         "id": "ice-goal-will-smith",
         "label": "Will Smith (SJS) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Nazem Kadri did not score (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-goal-nazem-kadri",
         "label": "Nazem Kadri (COL) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:56 remaining, live score NSH 1–0 CGY at verification; not graded from a live score",
+        "detail": "Steven Stamkos scored (NSH 5-6 CGY)",
         "game": "NSH @ CGY",
         "id": "ice-goal-steven-stamkos",
         "label": "Steven Stamkos (NSH) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "detail": "Sebastian Aho scored (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-goal-sebastian-aho",
         "label": "Sebastian Aho (CAR) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Tim Stützle scored (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-goal-tim-st-tzle",
         "label": "Tim Stützle (OTT) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Leon Draisaitl did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-goal-leon-draisaitl",
         "label": "Leon Draisaitl (EDM) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "Sam Bennett did not score (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-goal-sam-bennett",
         "label": "Sam Bennett (FLA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "Brad Marchand did not score (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-goal-brad-marchand",
         "label": "Brad Marchand (FLA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Dylan Larkin scored (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-goal-dylan-larkin",
         "label": "Dylan Larkin (MTL) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Brock Nelson scored (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-goal-brock-nelson",
         "label": "Brock Nelson (COL) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score. Scout flag: ⚠️ day-to-day — gametime call",
+        "detail": "Nikolaj Ehlers did not score (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-goal-nikolaj-ehlers",
         "label": "Nikolaj Ehlers (CAR) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Dylan Cozens scored (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-goal-dylan-cozens",
         "label": "Dylan Cozens (OTT) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "Sidney Crosby did not score (CHI 3-5 PIT)",
         "game": "CHI @ PIT",
         "id": "ice-goal-sidney-crosby",
         "label": "Sidney Crosby (PIT) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score. Scout flag: ⚠️ day-to-day — gametime call",
+        "detail": "Andrei Svechnikov scored (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-goal-andrei-svechnikov",
         "label": "Andrei Svechnikov (CAR) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Cole Caufield did not score (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-goal-cole-caufield",
         "label": "Cole Caufield (MTL) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Martin Necas scored (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-goal-martin-necas",
         "label": "Martin Necas (COL) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "detail": "Kyle Connor scored (PHI 3-4 WPG)",
         "game": "PHI @ WPG",
         "id": "ice-goal-kyle-connor",
         "label": "Kyle Connor (WPG) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "David Pastrnak did not score (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-goal-david-pastrnak",
         "label": "David Pastrnak (BOS) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score",
+        "detail": "Jack Eichel did not score (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-goal-jack-eichel",
         "label": "Jack Eichel (VGK) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Leo Carlsson did not score (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-goal-leo-carlsson",
         "label": "Leo Carlsson (ANA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st intermission, live score PIT 3–0 CHI at verification; not graded from a live score",
+        "detail": "Bryan Rust did not score (CHI 3-5 PIT)",
         "game": "CHI @ PIT",
         "id": "ice-goal-bryan-rust",
         "label": "Bryan Rust (PIT) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:40 remaining, live score tied 1–1 at verification; not graded from a live score",
+        "detail": "Drake Batherson scored (ANA 1-6 OTT)",
         "game": "ANA @ OTT",
         "id": "ice-goal-drake-batherson",
         "label": "Drake Batherson (OTT) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:50 remaining, live score CAR 2–0 NYR at verification; not graded from a live score",
+        "detail": "Jackson Blake scored (NYR 0-6 CAR)",
         "game": "NYR @ CAR",
         "id": "ice-goal-jackson-blake",
         "label": "Jackson Blake (CAR) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 14:54 remaining, live score BOS 2–1 FLA at verification; not graded from a live score",
+        "detail": "Sam Reinhart did not score (BOS 3-7 FLA)",
         "game": "BOS @ FLA",
         "id": "ice-goal-sam-reinhart",
         "label": "Sam Reinhart (FLA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 16:09 remaining, live score tied 0–0 at verification; not graded from a live score",
+        "detail": "Joel Eriksson Ek did not score (EDM 5-1 MIN)",
         "game": "EDM @ MIN",
         "id": "ice-goal-joel-eriksson-ek",
         "label": "Joel Eriksson Ek (MIN) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game not started — puck drop 10:00 PM ET at verification; not graded from a live score",
+        "detail": "Jordan Eberle did not score (SEA 4-5 SJS)",
         "game": "SEA @ SJS",
         "id": "ice-goal-jordan-eberle",
         "label": "Jordan Eberle (SEA) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "detail": "Owen Tippett did not score (PHI 3-4 WPG)",
         "game": "PHI @ WPG",
         "id": "ice-goal-owen-tippett",
         "label": "Owen Tippett (PHI) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 1st period, 13:55 remaining, live score STL 1–0 COL at verification; not graded from a live score",
+        "detail": "Dylan Holloway did not score (COL 2-5 STL)",
         "game": "COL @ STL",
         "id": "ice-goal-dylan-holloway",
         "label": "Dylan Holloway (STL) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 12:42 remaining, live score VGK 2–1 MTL at verification; not graded from a live score. Scout flag: returning (day-to-day in the scout)",
+        "detail": "Mark Stone scored (VGK 5-3 MTL)",
         "game": "VGK @ MTL",
         "id": "ice-goal-mark-stone",
         "label": "Mark Stone (VGK) anytime goal",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        },
        {
         "category": "goals_board",
-        "detail": "Pending — game in progress — 2nd period, 13:33 remaining, live score tied 2–2 at verification; not graded from a live score",
+        "detail": "Travis Konecny did not score (PHI 3-4 WPG)",
         "game": "PHI @ WPG",
         "id": "ice-goal-travis-konecny",
         "label": "Travis Konecny (PHI) anytime goal",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://api-web.nhle.com/v1/score/2026-12-08",
         "tier": "YELLOW"
        }
@@ -5923,7 +5966,7 @@
      }
     },
     "total": 133,
-    "verdict": "Still settling — 69 rows pending. The model is off so far.",
+    "verdict": "Still settling — 3 rows pending. The model is off so far.",
     "verified_at": "2026-12-09T01:18:10Z"
    },
    "2026-12-09": {
@@ -6024,738 +6067,869 @@
  "soccer": {
   "assists": [
    {
-    "game": "FC Barcelona vs Manchester City",
-    "note": "with Pedri out, the creative link",
-    "players": "Olmo / Fermín López",
-    "team": "Barcelona"
+    "game": "Real Betis vs Como",
+    "note": "5 assists in the UCL",
+    "players": "Nico Paz",
+    "team": "Como"
    },
    {
-    "game": "AS Roma vs Sporting CP",
+    "game": "Arsenal vs Real Madrid",
+    "note": "set pieces and the creative link",
+    "players": "Ødegaard / Eze",
+    "team": "Arsenal"
+   },
+   {
+    "game": "Arsenal vs Real Madrid",
     "note": "",
-    "players": "Soulé / Dybala",
-    "team": "Roma"
+    "players": "Güler / Bellingham",
+    "team": "Real Madrid"
    },
    {
-    "game": "Aston Villa vs Paris Saint-Germain",
+    "game": "Real Betis vs Como",
     "note": "",
-    "players": "Vitinha / Neves",
-    "team": "PSG"
+    "players": "Isco / Antony",
+    "team": "Real Betis"
    },
    {
-    "game": "Bayern Munich vs Slavia Prague",
+    "game": "Liverpool vs Porto",
     "note": "",
-    "players": "Kimmich / Olise",
-    "team": "Bayern"
+    "players": "Wirtz",
+    "team": "Liverpool"
    },
    {
-    "game": "AEK Athens vs Galatasaray",
+    "game": "Borussia Dortmund vs Inter",
+    "note": "top-rated Dortmund player in the UCL",
+    "players": "Veerman",
+    "team": "Borussia Dortmund"
+   },
+   {
+    "game": "Borussia Dortmund vs Inter",
     "note": "",
-    "players": "Batrakov / Sara",
-    "team": "Galatasaray"
+    "players": "Dimarco / Barella",
+    "team": "Inter"
    },
    {
-    "game": "AS Roma vs Sporting CP",
+    "game": "Lens vs Bodø/Glimt",
+    "note": "9 assists all competitions",
+    "players": "Thauvin",
+    "team": "Lens"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "note": "5 assists, a hand in 3 of their 5 UCL goals",
+    "players": "Fet",
+    "team": "Bodø/Glimt"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "note": "3 assists in the league stage",
+    "players": "Dibango",
+    "team": "LASK"
+   },
+   {
+    "game": "PSV Eindhoven vs Atlético de Madrid",
     "note": "",
-    "players": "Catamo / Luis Guilherme",
-    "team": "Sporting"
+    "players": "Perišić / Dest",
+    "team": "PSV"
    },
    {
-    "game": "SSC Napoli vs Club Brugge",
-    "note": "13 chances created in 5 UCL apps",
-    "players": "De Bruyne",
-    "team": "Napoli"
-   },
-   {
-    "game": "Manchester United vs RB Leipzig",
+    "game": "",
     "note": "",
-    "players": "Nusa / Gruda",
-    "team": "RB Leipzig"
+    "players": "Grimaldo / Koke",
+    "team": "Atlético Madrid"
+   },
+   {
+    "game": "VfB Stuttgart vs Lille",
+    "note": "",
+    "players": "Stiller / El Khannouss",
+    "team": "Stuttgart"
+   },
+   {
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "note": "5 assists in La Liga",
+    "players": "Berenguer",
+    "team": "Athletic Bilbao"
    }
   ],
   "bttsAll": [
    {
-    "game": "Viking FK vs Feyenoord",
-    "inPlay": true,
-    "note": "**BTTS YES — LANDED** (2-1 at half-time). Pre-match lean was YES on Viking's 0 clean sheets and Feyenoord's need to score.",
-    "tier": "LANDED"
-   },
-   {
-    "game": "Villarreal CF vs Sabah",
-    "inPlay": true,
-    "note": "**BTTS YES — LANDED** (2-1 at half-time). Pre-match lean was YES on Sabah's domestic scoring form against a rotated Villarreal.",
-    "tier": "LANDED"
-   },
-   {
-    "game": "AEK Athens vs Galatasaray",
+    "game": "Real Betis vs Como",
     "inPlay": false,
-    "note": "LEAN YES — both defences leak in Europe (AEK 12 conceded in 5 UCL games; Gala conceded in 5 straight away UCL games) and Gala BTTS 4/5 in their last 5. The counterweight that blocks STRONG is AEK's domestic home record (6-0-0, 22-3) — but the sample-size gate applies: that is 6 domestic games, and the larger UCL sample (1-0-4, 12 conceded, including 2-3 at home to Real Madrid) says the fortress does not travel into Europe.",
+    "note": "LEAN YES — both attacks score heavily in Europe (Betis 10 in 5, Como 20 in 5) and Betis just shipped 5. The counterweight that blocks STRONG is Como's 2 straight domestic blanks.",
     "tier": "LEAN YES"
    },
    {
-    "game": "AS Roma vs Sporting CP",
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
     "inPlay": false,
-    "note": "LEAN YES — Roma score heavily at home and Sporting have Suárez; the counterweight that blocks STRONG is Sporting's 2 away UCL clean sheets plus Roma's 2 clean sheets in their last 5.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "inPlay": false,
-    "note": "LEAN YES — Villa score at home in Europe and PSG score freely; the counterweight that blocks STRONG is PSG's 3 clean sheets in their last 5 and Villa's recent scoring cooling. Market BTTS Yes 1.40–1.51 agrees.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "FC Barcelona vs Manchester City",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Barça BTTS 5/5 in their last 5 and conceded in 11 of their last 12; City scored in 7 straight and BTTS 8/10 in their last 10. No live counterweight on either side.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Bayern Munich vs Slavia Prague",
-    "inPlay": false,
-    "note": "LEAN NO — Slavia score 1.0/game in the UCL, Chytil has 0 in 5 UCL apps, and their UCL scorers are out/doubtful; Bayern at home kept Bodø/Glimt scoreless. The counterweight: Bayern have conceded in this competition (7 in 5) and Slavia scored 2 at Fenerbahçe.",
+    "note": "LEAN NO — Slovan have scored only 1 goal in their last 5 matches and Shakhtar have kept 3 of their last 5 opponents off the scoresheet.",
     "tier": "LEAN NO"
    },
    {
-    "game": "Manchester United vs RB Leipzig",
+    "game": "Rayo Vallecano vs Athletic Bilbao",
     "inPlay": false,
-    "note": "**STRONG BTTS** — Utd 0 clean sheets in their last 5 and Leipzig BTTS 5/5 in their last 5 with 0 clean sheets; both sides score and concede freely. No live counterweight.",
+    "note": "LEAN NO — Athletic have conceded 16 in 14 in La Liga and Rayo's scoring runs through one man (Camello, 7 of 18); 66 minutes of play caps both sides.",
+    "tier": "LEAN NO"
+   },
+   {
+    "game": "Arsenal vs Real Madrid",
+    "inPlay": false,
+    "note": "**STRONG BTTS** — Real have scored and conceded in all 5 UCL games; Arsenal have conceded in each of their last 5 in all competitions. No live counterweight.",
     "tier": "STRONG"
    },
    {
-    "game": "SSC Napoli vs Club Brugge",
+    "game": "Borussia Dortmund vs Inter",
     "inPlay": false,
-    "note": "LEAN YES — Napoli concede in nearly every UCL game (13 in 5, 0 clean sheets) and Brugge score in 18 straight away matches. The counterweight that blocks STRONG is Napoli's domestic profile (BTTS 2/5, Over 2.5 1/5 in their last 5 all competitions) — the larger UCL sample says yes, the recent domestic sample says cage.",
+    "note": "LEAN YES — Dortmund's patched defence concedes and Inter's attack travels; the counterweight that blocks STRONG is Inter's away scoring being the thinner side of their profile.",
     "tier": "LEAN YES"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "inPlay": false,
+    "note": "**STRONG BTTS** — LASK 10-10 and Fenerbahçe 7-11 in the UCL; Fenerbahçe's European games average 3.6 goals and LASK conceded 5 big chances at the weekend. No live counterweight.",
+    "tier": "STRONG"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "inPlay": false,
+    "note": "LEAN YES — Lens have conceded 19 in 5 UCL games and Bodø have conceded 9 in 2 UCL away games. The counterweight that blocks STRONG is Bodø's 2 straight UCL clean sheets plus Lens's blunt finishing (0 goals from 25 shots vs Le Havre).",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "Liverpool vs Porto",
+    "inPlay": false,
+    "note": "LEAN YES — Liverpool conceded 3 at Chelsea and rotate tonight; Porto score freely domestically. The counterweight that blocks STRONG is Porto's away UCL record and Liverpool's home cage in this competition (3-0 vs Club Brugge on Matchday 5).",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "PSV Eindhoven vs Atlético de Madrid",
+    "inPlay": false,
+    "note": "LEAN YES — PSV score at home in Europe and Atlético score freely; the counterweight that blocks STRONG is Atlético's 3 straight UCL away defeats (they concede away) against PSV without Mijnans (they score less).",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "VfB Stuttgart vs Lille",
+    "inPlay": false,
+    "note": "LEAN NO — Lille have failed to score in both UCL away games and Stuttgart's home European record is strong (unbeaten in 6); the counterweight is Stuttgart's patched defence after conceding 5 at Elversberg.",
+    "tier": "LEAN NO"
    }
   ],
   "bttsBoard": [
    {
-    "game": "Barcelona–Man City",
-    "note": "Barça BTTS 5/5 in their last 5, conceded in 11 of their last 12; City scored in 7 straight, BTTS 8/10 in their last 10. Market BTTS Yes 1.26–1.38 agrees. No live counterweight — both defences leak and both attacks score.",
+    "game": "Arsenal–Real Madrid",
+    "note": "Real have scored and conceded in all 5 UCL games (18-8); Arsenal have conceded in each of their last 5 in all competitions and their UCL games average 2.6 goals. Market BTTS Yes ~1.60–1.66 agrees. No live counterweight — both defences leak and both attacks score.",
     "tier": "STRONG"
    },
    {
-    "game": "Man Utd–RB Leipzig",
-    "note": "Utd 0 clean sheets in their last 5, BTTS 3/5, Over 2.5 5/5; Leipzig BTTS 5/5 in their last 5, 0 clean sheets, 16 goals scored. Market BTTS Yes ~1.30–1.33 agrees. No live counterweight.",
+    "game": "LASK–Fenerbahçe",
+    "note": "LASK 10-10 and Fenerbahçe 7-11 in the UCL; Fenerbahçe's European games average 3.6 goals and LASK conceded 5 big chances in beating Rapid at the weekend. Market BTTS Yes ~1.44 agrees. No live counterweight.",
     "tier": "STRONG"
    }
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "draws": [
    {
-    "game": "Viking FK vs Feyenoord",
-    "note": "Draw live at 2-1 — Feyenoord need one goal; most likely live scoreline Viking 3-1.",
-    "score": "",
+    "game": "Real Betis vs Como",
+    "note": "Draw LIVE as the secondary shape — most likely scoreline Real Betis 2-1 Como, with 1-1 live behind it.",
+    "score": "Real Betis 2-1 Como, with 1-1 live behind it",
     "status": "live"
    },
    {
-    "game": "Villarreal CF vs Sabah",
-    "note": "Draw live at 2-1 — Sabah need one goal; most likely live scoreline Villarreal 3-1.",
-    "score": "",
-    "status": "live"
-   },
-   {
-    "game": "AEK Athens vs Galatasaray",
-    "note": "Draw LIVE — most likely scoreline AEK 1-1 Galatasaray. First competitive meeting (one source claims AEK won a previous meeting — disregarded as likely erroneous).",
-    "score": "AEK 1-1 Galatasaray",
-    "status": "live"
-   },
-   {
-    "game": "AS Roma vs Sporting CP",
-    "note": "Draw unlikely-ish — Roma must win and a draw suits Sporting far more; most likely scoreline Roma 2-1.",
-    "score": "Roma 2-1",
-    "status": "unlikely"
-   },
-   {
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "note": "Draw live as the secondary shape — Villa are draw specialists (7 draws in 14 league games); most likely scoreline Villa 1-2 PSG.",
-    "score": "Villa 1-2 PSG",
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
+    "note": "Draw live as the secondary shape — most likely scoreline Slovan Bratislava 0-1 Shakhtar Donetsk, with 0-0 live behind it.",
+    "score": "Slovan Bratislava 0-1 Shakhtar Donetsk, with 0-0 live behind it",
     "status": "secondary"
    },
    {
-    "game": "FC Barcelona vs Manchester City",
-    "note": "Draw unlikely-ish — Barça have not drawn in their last 10 (8-0-2) and City's draws are all 1-1/2-2; most likely scoreline Barcelona 2-1 Man City. H2H: Barça won 5 of 6 vs City, all 3 at home.",
-    "score": "Barcelona 2-1 Man City",
-    "status": "unlikely"
-   },
-   {
-    "game": "Bayern Munich vs Slavia Prague",
-    "note": "Draw unlikely — most likely scoreline Bayern 2-0 Slavia (Sports Mole) / 3-0 (BTFNews, GoalPulse).",
-    "score": "Bayern 2-0 Slavia (Sports Mole) / 3-0 (BTFNews, GoalPulse)",
-    "status": "unlikely"
-   },
-   {
-    "game": "Manchester United vs RB Leipzig",
-    "note": "Draw LIVE — most likely scoreline Man Utd 2-2 RB Leipzig (NBC predicts 2-2).",
-    "score": "Man Utd 2-2 RB Leipzig (NBC predicts 2-2)",
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "note": "Draw LIVE — most likely scoreline Rayo Vallecano 1-1 Athletic Bilbao.",
+    "score": "Rayo Vallecano 1-1 Athletic Bilbao",
     "status": "live"
    },
    {
-    "game": "SSC Napoli vs Club Brugge",
-    "note": "Draw live as the secondary shape — most likely scoreline Napoli 2-1 Club Brugge, with 1-1 live. H2H: Napoli won both 2015/16 Europa meetings.",
-    "score": "Napoli 2-1 Club Brugge, with 1-1 live",
+    "game": "Arsenal vs Real Madrid",
+    "note": "Draw LIVE — most likely scoreline Arsenal 1-1 Real Madrid.",
+    "score": "Arsenal 1-1 Real Madrid",
+    "status": "live"
+   },
+   {
+    "game": "Borussia Dortmund vs Inter",
+    "note": "Draw LIVE — most likely scoreline Borussia Dortmund 2-2 Inter.",
+    "score": "Borussia Dortmund 2-2 Inter",
+    "status": "live"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "note": "Draw LIVE — most likely scoreline LASK 2-2 Fenerbahçe.",
+    "score": "LASK 2-2 Fenerbahçe",
+    "status": "live"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "note": "Draw LIVE — most likely scoreline Lens 1-2 Bodø/Glimt, with 0-0 live behind it (Sports Mole's call).",
+    "score": "Lens 1-2 Bodø/Glimt, with 0-0 live behind it (Sports Mole's call)",
+    "status": "live"
+   },
+   {
+    "game": "Liverpool vs Porto",
+    "note": "Draw unlikely-ish — most likely scoreline Liverpool 2-1 Porto, with 2-0 the secondary shape.",
+    "score": "Liverpool 2-1 Porto, with 2-0 the secondary shape",
+    "status": "unlikely"
+   },
+   {
+    "game": "PSV Eindhoven vs Atlético de Madrid",
+    "note": "Draw live as the secondary shape — most likely scoreline PSV 1-2 Atlético Madrid, with 1-1 live behind it.",
+    "score": "PSV 1-2 Atlético Madrid, with 1-1 live behind it",
+    "status": "secondary"
+   },
+   {
+    "game": "VfB Stuttgart vs Lille",
+    "note": "Draw live as the secondary shape — most likely scoreline Stuttgart 1-0 Lille, with 1-1 live behind it (one model desk makes the draw 51.6%).",
+    "score": "Stuttgart 1-0 Lille, with 1-1 live behind it (one model desk makes the draw 51",
     "status": "secondary"
    }
   ],
   "fireBtts": [
-   "Barcelona–Man City",
-   "Man Utd–RB Leipzig"
+   "Arsenal–Real Madrid",
+   "LASK–Fenerbahçe"
   ],
   "fireGk": [
    {
-    "game": "AS Roma vs Sporting CP",
+    "game": "Arsenal vs Real Madrid",
     "level": "HIGH",
-    "player": "Kaique Pereira",
-    "team": "Sporting"
+    "player": "Thibaut Courtois",
+    "team": "Real Madrid"
    },
    {
-    "game": "FC Barcelona vs Manchester City",
+    "game": "Real Betis vs Como",
     "level": "HIGH",
-    "player": "Gianluigi Donnarumma",
-    "team": "Man City"
+    "player": "Jean Butez",
+    "team": "Como"
    },
    {
-    "game": "Aston Villa vs Paris Saint-Germain",
+    "game": "Lens vs Bodø/Glimt",
     "level": "HIGH",
-    "player": "Zion Suzuki",
-    "team": "Aston Villa"
+    "player": "Robin Risser",
+    "team": "Lens"
+   },
+   {
+    "game": "PSV Eindhoven vs Atlético de Madrid",
+    "level": "HIGH",
+    "player": "Matěj Kovář",
+    "team": "PSV"
    }
   ],
   "fireScorers": [
    {
-    "est": "~50–55%",
-    "game": "FC Barcelona vs Manchester City",
-    "player": "Raphinha",
-    "team": "Barcelona",
+    "est": "~50%",
+    "game": "Arsenal vs Real Madrid",
+    "player": "Kylian Mbappé",
+    "team": "Real Madrid",
     "tier": "🔥"
    },
    {
     "est": "~50%",
-    "game": "AS Roma vs Sporting CP",
-    "player": "Donyell Malen",
-    "team": "Roma",
+    "game": "Real Betis vs Como",
+    "player": "Anastasios Douvikas",
+    "team": "Como",
     "tier": "🔥"
    }
   ],
   "games": [
    {
     "blocks": {
-     "BTTS indicator": "**BTTS YES — LANDED** (2-1 at half-time). Pre-match lean was YES on Viking's 0 clean sheets and Feyenoord's need to score.",
-     "Confirmed lineups (UEFA)": "Viking (4-3-3): Østbø; Heggheim, Stensness, Daland, K. Haugen; Bjørdal, Moi, Askildsen; Botheim, Christiansen, Tripić. Feyenoord (4-3-3): Kastenmeier; Read, Kraaijeveld, Mármol, López; Targhalline, Vanhoutte, Valente; Schaken, Ferri, Nelson.",
-     "Draw watch": "Draw live at 2-1 — Feyenoord need one goal; most likely live scoreline Viking 3-1.",
-     "First-half goal": "Landed — 3 goals before half-time.",
-     "Form": "Viking last 5: 3-0-2, GF 19–GA 11 (W 5-3 @ Molde, W 7-2 vs Vålerenga, L 0-2 @ Atlético Madrid, L 2-3 @ Tromsø, W 5-1 vs KFUM Oslo). UCL-only: 1-1-3, GF 9–GA 12, 0 clean sheets. BTTS 4/5, Over 2.5 4/5 in last 5. Feyenoord last 5: 0-1-4, GF 6–GA 11 (L 0-1 @ Willem II, D 1-1 vs Ajax, L 0-1 vs Porto, L 2-3 vs Excelsior, L 3-5 @ Heerenveen). UCL-only: 1-0-4, GF 4–GA 12, 0 clean sheets in last 5 all competitions. BTTS 3/5, Over 2.5 2/5.",
-     "Goalkeeper saves": "Østbø (Viking) MID — Feyenoord's attack is depleted. Kastenmeier (Feyenoord) HIGH — Viking's home volume (7 shots in the first 25 minutes).",
-     "Header": "Viking FK vs Feyenoord, 12:45 PM ET, Lyse Arena, Stavanger. UEFA Champions League, league phase, Matchday 6. Coaches: Bjarte Lunde Aarsheim (Viking — in job since Sep 2025) vs Giovanni van Bronckhorst (Feyenoord — took over Oct 2026 after Robin van Persie was sacked).",
-     "Injuries / absences": "Viking OUT: Sondre Bjørshol (knee), Martin Roseth (knee); SUSPENDED: Henrik Falchener (red card). Feyenoord OUT: Thomas Beelen (broken leg), Jordan Bos (knee), Bart Nieuwkoop (knee), Jeremiah St. Juste (leg), Anis Hadj Moussa (unavailable — joint-top UCL scorer, 1 goal), Gjivai Zechiël (knee).",
-     "Live state": "**IN PLAY — Viking 2-1 Feyenoord at half-time** (verified ~2:00 PM ET, Sportradar/TNT Sports). Goals: Kristoffer Askildsen 13' (1-0), Peter Christiansen 19' (2-0), Givairo Read 25' (2-1). No second-half goal verified at the last check. **No pre-match read is actionable now** — the notes below are the pre-match context only.",
-     "Script (pre-match)": "Viking's home goals against a winless, injury-hit Feyenoord. The hosts score freely at home (5-3, 7-2 in their last two domestic home games) but concede in every game; Feyenoord's only route was a goal against a defence with 0 clean sheets in the UCL. The live 2-1 at half-time is exactly that shape.",
-     "Sentiment check": "Pre-match consensus: Viking narrow home favourites (~44% no-vig), Over 2.5 the fashionable pick. The live state matches the preview.",
-     "Style clash": "Aarsheim's front-foot Viking at home vs van Bronckhorst's Feyenoord, who have lost 4 of 5 and are missing their joint-top UCL scorer (Hadj Moussa, out) plus five more to injury. Key matchup: Tripić/Christiansen vs a Feyenoord back line that has conceded 12 in 5 UCL games.",
-     "Top assist candidates": "Tripić (Viking) — 3 UCL assists. Valente (Feyenoord) — 1 UCL assist, in midfield tonight.",
-     "Top scorer candidates": "Tripić (Viking) — 2 UCL goals + 3 assists, captain, penalty taker. Christiansen (Viking) — 2 UCL goals pre-match, scored the 19' goal today. Botheim (Viking) — 2 UCL goals. Feyenoord: no fit recognised finisher left — Ferri and Valente are the live threats (joint-top UCL scorers on 1 goal each are all out or benched).",
-     "Totals ladder": "Already Over 2.5 — 3 goals at half-time. Pre-match expected total was ~3.0; market Over 2.5 was 1.33. Live modal shape: Viking 3-1.",
-     "UCL so far": "Viking 27th, 4 pts (1-1-3, 9-12). Feyenoord 32nd, 3 pts (1-0-4, 4-12). Both effectively playing for pride/play-off arithmetic.",
-     "Win by 2+": "Live — Viking lead by 1 at half-time; a second Viking goal makes it live."
+     "BTTS indicator": "LEAN YES — both attacks score heavily in Europe (Betis 10 in 5, Como 20 in 5) and Betis just shipped 5. The counterweight that blocks STRONG is Como's 2 straight domestic blanks.",
+     "Draw watch": "Draw LIVE as the secondary shape — most likely scoreline Real Betis 2-1 Como, with 1-1 live behind it.",
+     "First-half goal": "Likely — Betis's home games open up (6-5 at Atlético) and Como score early in Europe.",
+     "Form": "Real Betis UCL form: W W W L W. Last game: W 6-5 at Atlético Madrid (Sun) — Abde's late winner in a madcap game. Won both UCL home games this season. Last-5 all-competitions W-D-L not fully consolidated in today's previews — do not quote. Como UCL form: 4-0-1 overall; recent UCL wins over AEK and Juventus. Last game: L 2-0 at Monza (Serie A) — second straight domestic game without a goal. Last-5 all-competitions W-D-L not fully consolidated — do not quote.",
+     "Goalkeeper saves": "Álvaro Valles (Betis) MID-HIGH — Como's volume (20 goals in 5 UCL games). Jean Butez (Como) HIGH 🔥 — Betis's home volume (just scored 6 at Atlético).",
+     "Header": "Real Betis vs Como, 12:45 PM ET, Estadio de la Cartuja, Seville. UEFA Champions League, league phase, Matchday 6. Coaches: Manuel Pellegrini (Betis) vs Cesc Fàbregas (Como).",
+     "Injuries / absences": "Real Betis OUT: Giovani Lo Celso (knee), Héctor Bellerín (knock/groin). Como OUT: Moise Kean (leg), Luis Milla (muscle), Jesús Rodríguez (muscle). Absorption: Betis's attack runs through Isco, Antony and Abde with Lo Celso out; Como's scoring is Douvikas-led with Paz creating (Kean's absence matters less in Europe — Douvikas has 6 UCL goals).",
+     "Projected lineups (UEFA)": "Real Betis (4-2-3-1): Álvaro Valles; Ángel Ortiz, Diego Llorente, Natan, Fran García; Dani Ceballos, Bernal; Antony, Isco, Abde Ezzalzouli; Parrott. Como (4-2-3-1): Butez; Yan Couto, Ramón, Kempf, Valle; Da Cunha, Perrone; Diao, Nico Paz, Baturina; Douvikas.",
+     "Script": "The pick-'em of the early wave — both sides on 12 points, both 4-0-1, separated only by goal difference (Como +14, Betis +4). Betis come off a 6-5 win at Atlético Madrid; Como come off a 2-0 defeat at Monza and two straight domestic games without a goal. The goals read is stronger than either side: these are the two highest-scoring UCL attacks on the slate combined (30 goals in 10 games).",
+     "Sentiment check": "Consensus: a coin flip (38/25/37 and 37/25/37 splits across models; Betis 2.50–2.64, Como 2.52–2.63). Sports Mole and FootballPredictions call Betis 3-2 / 2-1; ScoreBat's AI and two model desks lean Como 1-2. The goals play (Over 2.5 + BTTS) is the consensus angle, not the side.",
+     "Style clash": "Pellegrini's Betis, front-foot at home and running through Isco and Antony, vs Fàbregas's Como, who score through Douvikas and create through Nico Paz. Key matchup: Betis's home volume vs a Como defence that has conceded only 6 in 5 UCL games.",
+     "Top assist candidates": "Nico Paz (Como) — 5 assists in the UCL. Isco (Betis) — 2 UCL assists. Antony (Betis) — 17 goal involvements in 24 European games for Betis. Martin Baturina (Como) — 2 goals + 2 assists in Europe.",
+     "Top scorer candidates": "Anastasios Douvikas (Como) ~50% 🔥 — 6 UCL goals, joint-top scorer in the competition, scored with 60% of his shots in the UCL; 7 Serie A goals. Cucho Hernández (Betis) 35–40% if he starts — 3 goals in 2 UCL appearances. Isco (Betis) 30–35% — 2 UCL goals + 2 assists. Nico Paz (Como) 30–35% — 3 UCL goals + 5 assists. Abde Ezzalzouli (Betis) 25–35% — scored the late winner at Atlético.",
+     "Totals ladder": "Expected total ~3.3. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: aligned — Over 2.5 1.47–1.56, BTTS Yes 1.42–1.51; the model expected-goals split (1.68–1.65 to 1.8–1.9) supports the desk's ~3.3.",
+     "UCL so far": "Como 3rd, 12 pts (4-0-1, 20-6). Real Betis 6th, 12 pts (4-0-1, 10-6). Both are inside the top 8; a win all but locks a direct last-16 spot, a defeat drops the loser toward the play-off places.",
+     "Win by 2+": "Neither — a pick-'em market; the modal previews are 2-1, 3-2 and 1-2, not a rout."
     },
-    "g": "Viking FK vs Feyenoord",
-    "inPlay": true,
-    "ladder": {
-     "expected": 3.0,
-     "game": "Viking FK vs Feyenoord",
-     "over15": "",
-     "over25": "",
-     "over35": ""
-    },
-    "time": "12:45 PM ET",
-    "venue": "Lyse Arena (SR-Bank Arena), Stavanger"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**BTTS YES — LANDED** (2-1 at half-time). Pre-match lean was YES on Sabah's domestic scoring form against a rotated Villarreal.",
-     "Confirmed lineups (UEFA)": "Villarreal (4-4-2): Luiz Júnior; Freeman, Pau Navarro, Logan Costa, Sergi Cardona; Pépé, Santi Comesaña, Gueye, Buchanan; Gerard Moreno, Ayoze Pérez. Sabah (4-2-3-1): Pokatilov; Zedadka, Solvet, Erivaldo Almeida, Puchacz; Rakhmonaliev, Lepinjica; Severina, Simić, Nwachukwu; Mickels.",
-     "Draw watch": "Draw live at 2-1 — Sabah need one goal; most likely live scoreline Villarreal 3-1.",
-     "First-half goal": "Landed — 3 goals before half-time.",
-     "Form": "Villarreal last 5: 4-0-1, GF 10–GA 6 (W 3-1 vs Real Sociedad, W 2-1 @ Sestao River, W 2-1 @ Celta Vigo, W 1-0 @ Slavia Praha, L 2-3 @ Barcelona). UCL-only: 2-0-3, GF 9–GA 14, 1 clean sheet. BTTS 4/5, Over 2.5 4/5. Sabah last 5 (90-min): 3-1-1, GF 10–GA 6. Last 10: 5-1-4, GF 18–GA 17. UCL-only: 1-0-4, GF 5–GA 14. UCL away: lost last 4, conceding 12, scoring 3.",
-     "Goalkeeper saves": "Luiz Júnior (Villarreal) MID — Sabah scored in the first half. Pokatilov (Sabah) HIGH — Villarreal's home volume (5 shots to Sabah's 1 in the first 30 minutes).",
-     "Header": "Villarreal CF vs Sabah, 12:45 PM ET, Estadio de la Cerámica. UEFA Champions League, league phase, Matchday 6. Coaches: Iñigo Pérez (Villarreal) vs Valdas Dambrauskas (Sabah).",
-     "Injuries / absences": "Villarreal OUT: Alassane Diatta (hamstring), Renato Veiga (knee), Nathan-Dylan Saliba (ankle). Sabah SUSPENDED: Aden McCarthy (red card).",
-     "Live state": "**IN PLAY — Villarreal 2-1 Sabah at half-time** (verified ~2:00 PM ET, Sportradar/TNT Sports). Goals: Ayoze Pérez 10' (assist Pépé, 1-0), Ayoze Pérez 12' (assist Gerard Moreno, 2-0), Veljko Simić 27' (assist Lepinjica, 2-1). One Villarreal goal disallowed (no scorer given). **No pre-match read is actionable now** — the notes below are the pre-match context only.",
-     "Script (pre-match)": "The heaviest favourite on the slate (~80% no-vig) against the domestic leaders of Azerbaijan. Villarreal rotated heavily (Mikautadze, Moleiro, Oluwaseyi all benched) and Sabah scored anyway — the live 2-1 at half-time shows the goals angle was the right side, not the clean sheet.",
-     "Sentiment check": "Pre-match consensus: Villarreal win + Over 2.5 / Villarreal –2 AH the fashionable play; no value in the outright at ~1.19. The live state matches the preview — the goals angle, not the clean sheet.",
-     "Style clash": "Pérez's Villarreal, 4 straight wins into today and 7th in La Liga, vs a Sabah side that is 1st domestically (30 pts from 13) but has lost its last 4 UCL away games conceding 12. Key matchup: Ayoze Pérez (3 assists in the UCL pre-match, now 2 goals today) vs a Sabah defence that had conceded 14 in 5 UCL games.",
-     "Top assist candidates": "Ayoze Pérez (Villarreal) — 3 UCL assists pre-match. Pépé (Villarreal) — assisted the opener. Moleiro (Villarreal) — 7 assists all competitions (benched).",
-     "Top scorer candidates": "Ayoze Pérez (Villarreal) — 0 UCL goals pre-match, now 2 today; 4G + 6A all competitions. Mikautadze (Villarreal) — 2 UCL goals, 8G + 2A all competitions (benched tonight). Mickels (Sabah) — 2 UCL goals, top scorer. Simić (Sabah) — scored today, his first UCL goal.",
-     "Totals ladder": "Already Over 2.5 — 3 goals at half-time. Pre-match expected total was ~3.0; market Over 2.5 was ~1.20–1.24. Live modal shape: Villarreal 3-1.",
-     "UCL so far": "Villarreal 24th, 6 pts (2-0-3, 9-14) — sitting on the play-off line. Sabah 33rd, 3 pts (1-0-4, 5-14).",
-     "Win by 2+": "Live — Villarreal lead by 1 at half-time; the pre-match read was Villarreal by 2+ as the margin lean, and it needs one more goal."
-    },
-    "g": "Villarreal CF vs Sabah",
-    "inPlay": true,
-    "ladder": {
-     "expected": 3.0,
-     "game": "Villarreal CF vs Sabah",
-     "over15": "",
-     "over25": "",
-     "over35": ""
-    },
-    "time": "12:45 PM ET",
-    "venue": "Estadio de la Cerámica, Villarreal"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — both defences leak in Europe (AEK 12 conceded in 5 UCL games; Gala conceded in 5 straight away UCL games) and Gala BTTS 4/5 in their last 5. The counterweight that blocks STRONG is AEK's domestic home record (6-0-0, 22-3) — but the sample-size gate applies: that is 6 domestic games, and the larger UCL sample (1-0-4, 12 conceded, including 2-3 at home to Real Madrid) says the fortress does not travel into Europe.",
-     "Draw watch": "Draw LIVE — most likely scoreline AEK 1-1 Galatasaray. First competitive meeting (one source claims AEK won a previous meeting — disregarded as likely erroneous).",
-     "First-half goal": "Likely — Gala's last 5 all had goals at both ends in 4 of them, and AEK's home games open up.",
-     "Form": "AEK last 5: 4-0-1, GF 7–GA 4 (W 1-0 vs Asteras Tripolis, W 3-2 vs PAOK, L 0-1 @ Como, W 1-0 @ Kalamata, W 2-1 vs Levadiakos). Last 6 adds L 2-3 vs Real Madrid: 4-0-2, GF 9–GA 7. UCL-only: 1-0-4, GF 5–GA 12, 4 straight UCL defeats. Last 5 all-comp: BTTS 2/5, Over 2.5 2/5, clean sheets 2/5. Home split is the story: 6-0-0 at home in Super League 1, 22-3. Galatasaray last 5: 4-1-0, GF 11–GA 7 (W 3-2 vs Rizespor, D 1-1 @ Beşiktaş, W 1-0 vs Aston Villa, W 2-1 vs Samsunspor, W 4-3 vs Amed). Last 6 adds W 2-0 vs Stuttgart: 5-1-0, GF 13–GA 7. Unbeaten in 10 overall (9W-1D). UCL-only: 3-0-2, GF 9–GA 9, 3 straight UCL wins after opening losses @ Sporting and vs Barcelona. Last 5: BTTS 4/5, Over 2.5 3/5, clean sheets 1/5.",
-     "Goalkeeper saves": "Thomas Strakosha (AEK) MID — Gala's attack is in form but Osimhen/Leão are out. Uğurcan Çakır (Galatasaray) MID — AEK score at home domestically, but their UCL attack is thin (5 goals in 5); 17 saves in 5 UCL games already.",
-     "Header": "AEK Athens vs Galatasaray, 3:00 PM ET, Agia Sophia Stadium. UEFA Champions League, league phase, Matchday 6. Coaches: Marko Nikolić (AEK) vs Okan Buruk (Galatasaray). No coaching change reported — baseline intact.",
-     "Injuries / absences": "AEK OUT: Kervin Arriaga (collarbone), Aboubakary Koïta (suspended — 2nd match of ban). DOUBT: Barnabás Varga (knee) — **conflict flagged**: UEFA lists him doubtful, OddsChecker lists him OUT, and OddsChecker's confirmed-XI page has him on the bench. Re-verify at kickoff. Galatasaray OUT: Victor Osimhen (knee — yet to return to team training after knee surgery), Rafael Leão (hamstring). Absorption: AEK's attack runs through Jović and Marin with Varga uncertain; Gala's UCL scoring is Batrakov-led (Osimhen has only 1 UCL goal, so his absence matters less in Europe than domestically).",
-     "Script": "The pick-'em of the night. AEK's domestic home fortress (6-0-0, 22-3) meets a Galatasaray side on a 3-game UCL winning run and unbeaten in 10 overall. AEK need a win to keep any realistic play-off hope; Gala need a win to push toward the top 8. Both defences leak in Europe — the goals read is stronger than either side.",
-     "Sentiment check": "Previews split: Sports Mole + OddsChecker + Squawka call Galatasaray 2-1 (momentum + AEK's leaky UCL defence); the model/odds lean is AEK by a nose at home. Trap flagged: AEK's domestic home record flatters them — in Europe they are 1-0-4 and have lost 4 straight; Gala without Osimhen/Leão are still the form side. The goals play (Over 2.5 + BTTS) is the consensus angle, not the side.",
-     "Style clash": "Nikolić's AEK, organised at home and running through Marin and Majer, vs Buruk's Gala, who score through Batrakov arriving from midfield. Key matchup: AEK's home control vs Gala's UCL away defence, which has conceded in 5 straight away UCL games.",
-     "Top assist candidates": "Marin (AEK) — shots + penalties. Majer (AEK) — wide creator. Gabriel Sara (Galatasaray) — 6 assists across competitions (if he starts — see XI conflict). Batrakov (Galatasaray) — central, arriving from midfield.",
-     "Top scorer candidates": "Aleksey Batrakov (Galatasaray) 35–40% — 4 UCL goals, scored in 3 of the last 4 UCL apps. Luka Jović (AEK) 30–40% — 8-9 goals in 18-19 apps all competitions (sources vary 8 vs 9 — flag), 1 UCL goal + 1 assist. Barnabás Varga (AEK) 30–40% if he plays — 8 goals in 16 apps, 2 UCL goals; doubtful. Marin (AEK) 25–35% — 2 UCL goals (1 pen), most shots on the team (14). Barış Alper Yılmaz (Galatasaray) 25–35% — leads the line with Osimhen out.",
-     "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: aligned — model totals ~3.05–3.15, Over 2.5 1.62–1.75, BTTS Yes 1.46–1.57.",
-     "UCL so far": "AEK 31st, 3 pts (1-0-4, 5-12). Galatasaray 14th, 9 pts (3-0-2, 9-9). AEK: a loss effectively ends their play-off hope (6 pts below the play-off line area with 2 games left after tonight). Gala: a win (12 pts) puts them firmly in play-off position and within 1 pt of the top 8.",
-     "Win by 2+": "Neither — a pick-'em market; neither side has shown a two-goal margin in this matchup's profile."
-    },
-    "g": "AEK Athens vs Galatasaray",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.0,
-     "game": "AEK Athens vs Galatasaray",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
-    },
-    "time": "3:00 PM ET",
-    "venue": "Agia Sophia Stadium (OPAP Arena), Athens"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Roma score heavily at home and Sporting have Suárez; the counterweight that blocks STRONG is Sporting's 2 away UCL clean sheets plus Roma's 2 clean sheets in their last 5.",
-     "Draw watch": "Draw unlikely-ish — Roma must win and a draw suits Sporting far more; most likely scoreline Roma 2-1.",
-     "First-half goal": "Likely — Roma start fast at home (4-0 vs Slovan, early goals vs Parma/Monza) and Sporting's away games have opened up.",
-     "Form": "Roma last 5: 3-1-1, GF 14–GA 4 (L Bologna 0-1, W Monza 4-0, D PSG 2-2, W Parma 5-1, W Sassuolo 3-0). Clean sheets 2/5, BTTS 2/5, Over 2.5 4/5. Last 10: 6-2-2, GF 32–GA 14. Clean sheets 3/10, BTTS 6/10, Over 2.5 9/10. Domestic: 2nd in Serie A, 33 pts from 14 (GF 40–GA 12). Home: 5-0-1 in last 6 at the Olimpico. Sporting last 5: 3-1-1, GF 10–GA 4 (W Marítimo 3-2, L Porto 0-2, D Man Utd 2-2, W União da Serra 4-0, W Moreirense 1-0). Clean sheets 2/5, BTTS 2/5, Over 2.5 2/5. Last 10: 6-1-3, GF 18–GA 9. Clean sheets 5/10, BTTS 4/10, Over 2.5 5/10. Domestic: 3rd in Primeira Liga, 27 pts from 13. UCL away split diverges sharply: yet to concede in 2 UCL away games (2-0 Lens, 1-0 Shakhtar).",
-     "Goalkeeper saves": "Mile Svilar (Roma) MID — Suárez is the one Sporting threat, but Roma concede at home (3-4 vs Real Madrid in this competition). Kaique Pereira (Sporting) HIGH 🔥 — Roma's home volume (7 goals in 2 UCL home games; Malen's 47 shots in Serie A).",
-     "Header": "AS Roma vs Sporting CP, 3:00 PM ET, Stadio Olimpico. UEFA Champions League, league phase, Matchday 6. Coaches: Gian Piero Gasperini (Roma) vs Paulo Fonseca (Sporting — ex-Roma coach; Gasperini has won 4 of 5 meetings vs Fonseca).",
-     "Injuries / absences": "Roma OUT: Wesley (muscle, out until new year), Lorenzo Pellegrini (thigh), Devyne Rensch (thigh), Muhammed Bah (ACL, long-term). Returning: Manu Koné and Mario Hermoso (rested vs Bologna). DOUBT: Donyell Malen (minor heel problem, expected to lead the line). Sporting OUT: Fotis Ioannidis (injury, out a couple more weeks), Nuno Santos (long-term muscle). Otherwise healthy; Issa Doumbia in line to return to the XI. No suspension named for either side in Dec-8 previews checked. Absorption: Roma's width comes from Soulé and Mora with Wesley out; Sporting's scoring behind Suárez is thin (Doumbia 2 UCL goals, then 1s).",
-     "Script": "Roma must win — 1 pt below the play-off line with three games left, and Gasperini calls it \"almost decisive\". They score in bunches at home (7 goals in 2 UCL home games) against a Sporting side that is 9th in the table and has yet to concede in 2 UCL away games. The game is whether Roma's home volume breaks a defence that has not been broken on the road in Europe.",
-     "Sentiment check": "Consensus: Roma home win, most previews 2-1, with BTTS and Over 2.5 the fashionable angles. Trap flagged: the market prices Roma's Serie A form and home scoring over the UCL table, while Sporting are unbeaten away in Europe defensively. ScoreBat's AI model is the outlier: Sporting win 42.8%, draw 40.1%, Roma win 17.1% — the desk sides with the home win but refuses the margin.",
-     "Style clash": "Gasperini's front-foot Roma, built around Malen's movement and Soulé's width, vs Fonseca's Sporting, who defend deep away and run everything through Luis Suárez (6 UCL goals in 5 apps). Key matchup: Malen/Soulé vs a Sporting back line that kept clean sheets at Lens and Shakhtar.",
-     "Top assist candidates": "Soulé (Roma) — 3 UCL assists. Dybala (Roma) — 4 assists in Serie A (may start over Mora). Rodrigo Mora (Roma) — 2 UCL assists. Catamo / Luis Guilherme (Sporting) — wide creators.",
-     "Top scorer candidates": "Donyell Malen (Roma) ~50% 🔥 — 5 UCL goals, scored in 4 straight UCL appearances; Serie A top scorer, 13g 3a in 13 apps, 0 penalties, 47 shots. Luis Suárez (Sporting) 45–50% — 6 UCL goals in 5 apps, 18 shots; 15 goals in 18 apps all competitions. Matías Soulé (Roma) 30–40% — 5g 3a in Serie A, 1g 3a in the UCL. Rodrigo Mora (Roma) 25–35% — 5g 1a in Serie A.",
-     "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: aligned — Over 2.5 1.36–1.43, BTTS Yes 1.46–1.53; the lean sits with the market.",
-     "UCL so far": "Roma 25th, 5 pts (1-2-2, 12-10). Sporting 9th, 10 pts (3-1-1, 10-6). Roma: D Fener 1-1, L Real 3-4, W Slovan 4-0, L Man Utd 2-3, D PSG 2-2. Sporting: W Galatasaray 3-1, W Lens 2-0, L LASK 2-3, W Shakhtar 1-0, D Man Utd 2-2. Roma need at least six points from their last three games (Gasperini); remaining after tonight: AEK away (19 Jan), Lille home (27 Jan). Sporting remaining: Barcelona home (20 Jan), Man City away (27 Jan).",
-     "Win by 2+": "Roma LEAN (weak) — the home scoring run supports it, but Sporting's away UCL defence (0 conceded in 2) caps the margin read."
-    },
-    "g": "AS Roma vs Sporting CP",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.0,
-     "game": "AS Roma vs Sporting CP",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
-    },
-    "time": "3:00 PM ET",
-    "venue": "Stadio Olimpico, Rome"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Villa score at home in Europe and PSG score freely; the counterweight that blocks STRONG is PSG's 3 clean sheets in their last 5 and Villa's recent scoring cooling. Market BTTS Yes 1.40–1.51 agrees.",
-     "Draw watch": "Draw live as the secondary shape — Villa are draw specialists (7 draws in 14 league games); most likely scoreline Villa 1-2 PSG.",
-     "First-half goal": "Likely — PSG score early in this competition (4-2, 4-2, 6-0 in their away wins) and Villa's home games open up.",
-     "Form": "Villa last 5: 1-3-1, GF 7–GA 7 (D Palace 3-3, W Everton 2-1, D Ipswich 2-2, L Galatasaray 0-1, D Sunderland 0-0). Clean sheets 1/5, BTTS 3/5, Over 2.5 3/5. Last 10: 3-4-3, GF 20–GA 18. Clean sheets 2/10, BTTS 5/10, Over 2.5 8/10. Domestic: 11th in the Premier League, 19 pts from 14 (GF 21–GA 23). UCL home is the divergence: 2-0-0 at Villa Park (6-0 Fenerbahçe, 3-1 Viking); UCL away 1-0-2. PSG last 5: 4-1-0, GF 10–GA 4 (W Toulouse 2-0, W Lorient 2-0, D Roma 2-2, W Nice 3-2, W Troyes 1-0). Clean sheets 3/5, BTTS 2/5, Over 2.5 2/5. Last 10: 9-1-0, GF 30–GA 8. Clean sheets 5/10, BTTS 5/10, Over 2.5 6/10. Domestic: 1st in Ligue 1, 32 pts from 13; 10 straight Ligue 1 wins. UCL away: 2-0-0 (4-2 Man City, 6-0 Villarreal). UCL sequence: W Slovan 6-1, W Man City 4-2, W Barcelona 4-2, W Villarreal 6-0, D Roma 2-2 — Roma are the only side to take points off them.",
-     "Goalkeeper saves": "Zion Suzuki (Villa) HIGH 🔥 — PSG's volume (30 goals in 10). Matvey Safonov (PSG) MID — Villa's home volume in Europe is real, but their recent scoring has cooled (7 goals in 5).",
-     "Header": "Aston Villa vs Paris Saint-Germain, 3:00 PM ET, Villa Park. UEFA Champions League, league phase, Matchday 6. Coaches: Unai Emery (Villa) vs Luis Enrique (PSG — holders, back-to-back European champions per previews).",
-     "Injuries / absences": "Villa OUT: Amadou Onana (ACL, out until spring), Matteo Ruggeri (hamstring). DOUBT: Tyrone Mings (minor hamstring). INELIGIBLE (not injured): Brian Madjo (in-form striker, omitted from UCL squad), Taylor Harwood-Bellis, Modou Cissé. Boubacar Kamara expected back. PSG OUT: Khvicha Kvaratskhelia and Désiré Doué (both ACL, out for the season); Fabián Ruiz (thigh, left out of the travelling squad); Alessandro Longoni (GK, thigh). Matvey Safonov starts in goal. Senny Mayulu was sent off vs Toulouse on 4 Dec — Ligue 1 ban only, available tonight. No UCL suspension named for either side. Absorption: Villa's attack runs through Jackson with Madjo ineligible; PSG's forward line is Dembélé + Ferran Torres/Godts/Akliouche/Mayulu (third forward genuinely uncertain across outlets), and Vitinha/Neves become the creative hub with Ruiz out.",
-     "Script": "The holders come to Villa Park short-handed in attack and drifting in the market, against a Villa side that is unbeaten at home in Europe but draw-heavy and leaky domestically. PSG's quality still tells over 90 minutes, but the goals read is stronger than the PSG win — Villa score at home in Europe (9 goals in 2 home UCL games) and PSG have conceded in this competition.",
-     "Sentiment check": "Consensus: PSG narrow favourites away, modal score 1-2 (Sports Mole, LiveScore, Heavy). Fashionable pick is goals: Over 2.5 (65–70% model) + BTTS Yes (62–69%). Trap flagged: PSG are injury-ravaged in attack and have drifted in the market (1.87 → 2.04 at Megapari since 1 Dec; Villa 4.16 → 3.60), while Villa are unbeaten at home in Europe — the \"PSG at short odds\" side is the vulnerable one, not the goals side.",
-     "Style clash": "Emery's Villa, built around Jackson's movement and McGinn's delivery, vs Luis Enrique's PSG, still possession-dominant and wide-led but now without a recognised depth of forwards. Key matchup: Dembélé/Vitinha in the half-spaces vs a Villa defence that has conceded 23 in 14 league games.",
-     "Top assist candidates": "Vitinha / João Neves (PSG) — midfield hub, Hakimi from right-back. John McGinn (Villa) — 2g 4a in the Premier League (1 pen). Manzambi (Villa) — 2g 4a. Dembélé (PSG) — 7 assists all competitions.",
-     "Top scorer candidates": "Ousmane Dembélé (PSG) 40–45% — 4 goals in 4 UCL apps, penalty taker (scored a pen vs Roma); 6g 7a in 14 apps all competitions, decisive every 47 mins. Nicolas Jackson (Villa) 35–45% — 3 UCL goals, 6g 1a in the Premier League (30 shots, 12 on target), 9 goals all competitions. Senny Mayulu (PSG) 30–40% — 4 league goals in 6 games, goal involvement in each of his last 7 apps (5g 3a). Ferran Torres (PSG) 25–35% — leads PSG's Ligue 1 scoring with 4 goals. Ross Barkley (Villa) — 3 UCL goals, but not in any projected XI; do not card.",
-     "Totals ladder": "Expected total ~2.9. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: **flag the split** — US books post a 3.5 total (Over +115 / Under −145) while European books post 2.5 (Over 1.44–1.49). The desk sits ~0.6 goals below the US 3.5 line because PSG's attack is depleted and Villa have cooled; it is aligned with the European 2.5 line. Do not mix the two.",
-     "UCL so far": "PSG 2nd, 13 pts (4-1-0, 22-7) — only Real Madrid (15 pts) ahead. Villa 11th, 9 pts (3-0-2, 12-7). PSG: a win all but locks a top-8 direct R16 spot (remaining: Como away 20 Jan, Galatasaray home 27 Jan). Villa: 1 pt behind 8th-placed Man City (10 pts); remaining: Borussia Dortmund home (19 Jan), Slavia Prague away (27 Jan).",
-     "Win by 2+": "Neither — the modal preview is 1-2 PSG; a two-goal PSG margin needs the depleted attack to fire, and Villa are unbeaten at home in Europe."
-    },
-    "g": "Aston Villa vs Paris Saint-Germain",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.9,
-     "game": "Aston Villa vs Paris Saint-Germain",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
-    },
-    "time": "3:00 PM ET",
-    "venue": "Villa Park, Birmingham"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Barça BTTS 5/5 in their last 5 and conceded in 11 of their last 12; City scored in 7 straight and BTTS 8/10 in their last 10. No live counterweight on either side.",
-     "Draw watch": "Draw unlikely-ish — Barça have not drawn in their last 10 (8-0-2) and City's draws are all 1-1/2-2; most likely scoreline Barcelona 2-1 Man City. H2H: Barça won 5 of 6 vs City, all 3 at home.",
-     "First-half goal": "Likely — Barça score early at home and City have conceded first in this competition (4-2 down at home to PSG).",
-     "Form": "Barcelona last 5: 5-0-0, GF 18–GA 6, 0 clean sheets, BTTS 5/5, Over 2.5 5/5 (Villarreal 3-2, Sabah 4-1 UCL, Deportivo La Coruña 5-1, Atlético Madrid 2-1, Celta Vigo 4-1). Last 10: 8-0-2, GF 32–GA 14 (losses only PSG 4-2 and Real Madrid 1-2). 8 straight wins all competitions, top of La Liga (45 pts/16, 8 clear). Scored in last 23 matches; conceded in 11 of last 12. H2H: Barça won 5 of 6 competitive meetings vs City, all 3 at home (agg. 7-1). Man City last 5: 0-4-1, GF 8–GA 6, 1 clean sheet (Leeds), BTTS 4/5, Over 2.5 3/5 (Fulham 1-1, Napoli 2-2 UCL, Arsenal 2-2, Leeds 2-0, Brentford 1-1 — Haaland pen, 88' equaliser). Last 10: 3-4-3, GF 15–GA 16, BTTS 8/10, Over 2.5 6/10. Only 1 win in last 6. 2nd in the Premier League, 27 pts/14.",
-     "Goalkeeper saves": "Joan García (Barcelona) MID — City score in 7 straight, but Barça's home games are usually decided by their own volume. Gianluigi Donnarumma (Man City) HIGH 🔥 — Barça's volume (18 goals in 5, Raphinha central).",
-     "Header": "FC Barcelona vs Manchester City, 3:00 PM ET, Camp Nou. UEFA Champions League, league phase, Matchday 6. Coaches: Hansi Flick (Barcelona) vs Enzo Maresca (Man City).",
-     "Injuries / absences": "Barcelona OUT: **Lamine Yamal (right hamstring — out for the rest of 2026, expected back to training after the Christmas break / January)**, Pedri (minor right adductor/groin, ~15 days), Frenkie de Jong (calf, out until early 2027), Andreas Christensen (muscular discomfort), Roony Bardghji (ACL), Xavi Espart (ankle). DOUBT / BACK: João Cancelo (knock vs Celta, slight doubt but expected fit); Marc Bernal returned to full training Mon 8 Dec after a hip problem; Alejandro Balde — Flick said \"could start\" at LB. Rodri fit again after hamstring; Fermín López available after a 2-match suspension. Man City: Mateo Kovačić (suspected quadriceps strain, in travelling squad, doubt — unlikely to play per LiveScore); Matheus Nunes (minor knock, doubt but fit per TNT); Antoine Semenyo back from knee injury, first start in ~2 months at Brentford. Otherwise near-full squad. Absorption: Barça's attack now runs through Raphinha centrally with Olmo and Fermín as the creative link (Pedri out); Yamal's 15 goals + 11 La Liga assists are the hole. City's supply runs through Enzo Fernández, Foden, Anderson and Cherki.",
-     "Script": "The marquee tie, and the highest-total game on the slate. Barça have won 8 straight, scored 80 goals in 21 games, and have not kept a clean sheet in 5 — but they are missing Yamal for the rest of 2026, plus Pedri and de Jong. City draw everything (4 draws in 5) and have scored in 7 straight. Both teams score; the only question is whether Barça's home firepower turns it into a two-goal win or City's resilience holds it to 2-1.",
-     "Sentiment check": "Consensus: Barça favourites, narrow home win the fashionable pick (TNT 2-1; SportyTrader Barça win 55.65%). Trap flagged: Barça's injuries (Yamal + Pedri + de Jong) are the only thing keeping City live — plus Barça have not kept a clean sheet in 5 and City have scored in 7 straight, so BTTS is the consensus angle even for Barça backers. Haaland anytime is the headline tip. Note the market drift: Barça opened ~1.73 and are now ~1.95–2.02, City shortened 3.80 → 3.30 — the market has moved toward City since the weekend.",
-     "Style clash": "Flick's front-foot Barça, now built around Raphinha as a central striker, vs Maresca's City, who control possession but have won only 1 of their last 6. Key matchup: Raphinha (25 goals in 19 games, a goal every 53 mins) vs a City defence that conceded 4 at home to PSG.",
-     "Top assist candidates": "Dani Olmo / Fermín López (Barcelona) — the creative link with Pedri out. Enzo Fernández / Phil Foden / Elliot Anderson / Rayan Cherki (Man City) — corners and free kicks. Raphinha (Barcelona) — set pieces.",
-     "Top scorer candidates": "Raphinha (Barcelona) ~50–55% 🔥 — 25 goals in 19 games all competitions (21 La Liga, 4 in 4 UCL), 3 assists; now a central striker, all goals inside the box, a goal every 53 mins; penalty taker with Yamal out. Erling Haaland (Man City) 40–45% — 17 goals in 20 games all competitions (12 PL, 5 in 4 UCL), penalty taker (scored the pen vs Brentford). Fermín López (Barcelona) 30–40% — 8 La Liga goals + 6 assists. Dani Olmo (Barcelona) 25–35% — 2 goals + 4 assists in La Liga, main creative link with Pedri out.",
-     "Totals ladder": "Expected total ~3.4. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: aligned — Over 2.5 ~1.33–1.38, BTTS Yes ~1.33–1.38; the lean sits with the market, the price is already short, which is why this is a read, not a value claim.",
-     "UCL so far": "Barcelona 4th, 12 pts (4-0-1, 18-7). Man City 8th, 10 pts (3-1-1, 14-9) — holding the last automatic last-16 spot on goal difference. Barça: beat Feyenoord 5-1, Galatasaray 4-1, Aston Villa 3-0, Sabah 4-1; lost 4-2 at PSG. City: beat Porto 2-0, AEK Athens 5-1, Leipzig 3-2; drew Napoli 2-2; lost 4-2 at home to PSG. Stakes: Barça consolidate a top-8 place; City need a result to protect 8th.",
-     "Win by 2+": "Barcelona LEAN (weak) — the 8-game winning run and 18 goals in 5 support it; Yamal/Pedri out and City's draw habit cap the margin read."
-    },
-    "g": "FC Barcelona vs Manchester City",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.4,
-     "game": "FC Barcelona vs Manchester City",
-     "over15": "STRONG",
-     "over25": "STRONG",
-     "over35": "LEAN"
-    },
-    "time": "3:00 PM ET",
-    "venue": "Camp Nou (Spotify Camp Nou), Barcelona"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN NO — Slavia score 1.0/game in the UCL, Chytil has 0 in 5 UCL apps, and their UCL scorers are out/doubtful; Bayern at home kept Bodø/Glimt scoreless. The counterweight: Bayern have conceded in this competition (7 in 5) and Slavia scored 2 at Fenerbahçe.",
-     "Draw watch": "Draw unlikely — most likely scoreline Bayern 2-0 Slavia (Sports Mole) / 3-0 (BTFNews, GoalPulse).",
-     "First-half goal": "Likely — Bayern score early at home in this competition (5-0 vs Bodø/Glimt).",
-     "Form": "Bayern last 5: 2-2-1, GF 9–GA 4 (W Paderborn 1-0, W Hertha Berlin 6-1 DFB Pokal, D Hamburg 0-0, L Lille 1-2, D Köln 1-1). Clean sheets 2/5, BTTS 2/5, Over 2.5 1/5. Last 10: 6-3-1, GF 24–GA 9. Clean sheets 3/10, BTTS 6/10, Over 2.5 6/10. Domestic: 2nd in the Bundesliga, 26 pts from 12 (7-5-0, GF 31–GA 10), unbeaten in the league; Dortmund lead on 27. Recent scoring has cooled: 1, 0, 1 goals in the last three league games. UCL home: W Bodø/Glimt 5-0, D Arsenal 2-2. Slavia last 5: 4-0-1, GF 10–GA 4 (W Pardubice 1-0, W Ostrava 3-2, L Villarreal 0-1, W Olomouc 2-0, W Artis Brno 4-1). Clean sheets 2/5, BTTS 2/5, Over 2.5 2/5. Last 10: 6-2-2, GF 23–GA 9. Clean sheets 4/10, BTTS 5/10, Over 2.5 6/10. Domestic: 1st in the Czech First League, 43 pts from 17 (13-4-0, GF 42–GA 10), 9 clean sheets in 17, won last 5 league games. The split is the story: domestic juggernaut, European winless (0-1-4, GF 5–GA 10). UCL away: L Sabah 0-2, D Fenerbahçe 2-2.",
-     "Goalkeeper saves": "Sven Ulreich (Bayern, expected) LOW — Slavia score 1.0/game in the UCL with their scorers out/doubtful. Jakub Markovič (Slavia) HIGH — Bayern's home volume (5-0 vs Bodø/Glimt in this competition); 8 clean sheets in 15 league apps is the domestic counterweight.",
-     "Header": "Bayern Munich vs Slavia Prague, 3:00 PM ET, Allianz Arena. UEFA Champions League, league phase, Matchday 6. Coaches: Vincent Kompany (Bayern) vs Jindřich Trpišovský (Slavia).",
-     "Injuries / absences": "Bayern OUT: **Harry Kane (ankle — syndesmosis ligament tear, out until spring; \"will not play again in 2026\")**, Manuel Neuer (foot), Jamal Musiala (thigh, out until new year), Ismael Saibari (ankle), Konrad Laimer (ankle). DOUBTS (conflicting reports — lean to Kompany's update today): Dayot Upamecano (knee, expected available), Jonas Urbig (GK, concussion — did not train Monday, expected to miss; Sven Ulreich in line to start), Alphonso Davies (hamstring — ready to return per Kompany), Serge Gnabry (muscle — \"not quite there yet\"). Slavia OUT: Tomáš Chorý (out by coach's decision — disciplinary, effectively persona non grata), Lukáš Provod (knee, close but not ready), Igoh Ogbu (Achilles), Štěpán Chaloupek (hamstring), David Moses (hamstring). DOUBTS: Danijel Šturm (muscle — \"out\" in one feed, \"doubtful/to be assessed\" in others; do not card as confirmed out), Adonija Ouanda, Toumani Diakité. No suspension named for either side. Absorption: Bayern's UCL scoring leader is Kane (4g 3a) — also out, so Olise (7g 3a in 11 league apps, 40 shots) becomes the focal point with Luis Díaz leading the line; Slavia's goal threat is heavily depleted (Chorý 4 league goals, Provod and Sturm — their only UCL scorers of note — all out/doubtful).",
-     "Script": "The biggest mismatch on the slate — and the most mispriced-looking margin. Bayern are 1.18 favourites at home against a Slavia side winless in Europe with its goal threat depleted. But this is not normal Bayern: Kane, Neuer and Musiala are all out, and the last three league games produced 1-0, 0-0, 1-1. The win is the strong read; the rout is the trap. Expect a controlled 2-0/3-0, not a 5-0.",
-     "Sentiment check": "Consensus: comfortable Bayern win, modal scores 2-0 / 3-0. Fashionable pick is Bayern win + Over 2.5 (77% implied), with Bayern −1.5/−2.5 the value conversation. Trap flagged: the price assumes normal Bayern, but Kane + Neuer + Musiala are out, the last three league games produced 1-0, 0-0, 1-1, and Slavia are unbeaten domestically — the risk is a low-scoring Bayern win (2-0/1-0) that beats the moneyline but burns the big total/handicap, not a Slavia upset.",
-     "Style clash": "Kompany's possession Bayern, now funnelled through Olise with Kane out, vs Trpišovský's Slavia, a domestic juggernaut (1st in the Czech First League, 9 clean sheets in 17) that is winless in Europe. Key matchup: Olise/Díaz vs a Slavia defence missing its disciplinary-out striker Chorý and with its UCL scorers (Sturm, Provod) doubtful.",
-     "Top assist candidates": "Joshua Kimmich / Olise (Bayern) — tempo and width. Suleiman (Slavia) — 3g 6a in the league, top assists. Sadílek (Slavia) — 1g 5a.",
-     "Top scorer candidates": "Michael Olise (Bayern) 45–50% — 7g 3a in 11 league apps, 40 shots / 22 on target; now the focal point with Kane out; scored the winner vs Paderborn. Luis Díaz (Bayern) 35–45% — 4 league goals, leads the line in Kane's absence. Lennart Karl (Bayern) 25–35% — at No. 10, assisted the Paderborn winner. Mojmír Chytil (Slavia) 20–30% — 7 league goals, but 0 goals in 5 UCL apps. Ayaosi (Slavia) 15–25% — 6 league goals.",
-     "Totals ladder": "Expected total ~2.6. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 AGAINST. Market confrontation: **the desk is ~0.4–0.5 goals below the market total** (Over 2.5 1.20–1.21; Over 3.5 1.57–1.63) — because Kane, Neuer and Musiala are out and Bayern scored 1, 0, 1 in their last three league games. The lean is aligned on the Over 2.5 rung, not the total.",
-     "UCL so far": "Bayern 15th, 8 pts (2-2-1, 13-7). Slavia 35th, 1 pt (0-1-4, 5-10) — only Slovan Bratislava below them. Bayern: W Bodø 5-0, D Viking 3-3, D Arsenal 2-2, W Atlético 2-0, L Lille 1-2. Slavia are effectively playing for pride/a first win; play-off arithmetic is near-dead (9 pts max, likely short). Bayern unbeaten vs Czech clubs since 1976-77.",
-     "Win by 2+": "Bayern LEAN — the biggest mismatch on the slate, but capped: Kane + Musiala out, recent scoring cooled, Slavia unbeaten domestically with 9 clean sheets in 17. Handicap Bayern −2.5 is quoted at 2.05."
-    },
-    "g": "Bayern Munich vs Slavia Prague",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.6,
-     "game": "Bayern Munich vs Slavia Prague",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "AGAINST"
-    },
-    "time": "3:00 PM ET",
-    "venue": "Allianz Arena, Munich"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Utd 0 clean sheets in their last 5 and Leipzig BTTS 5/5 in their last 5 with 0 clean sheets; both sides score and concede freely. No live counterweight.",
-     "Draw watch": "Draw LIVE — most likely scoreline Man Utd 2-2 RB Leipzig (NBC predicts 2-2).",
-     "First-half goal": "Likely — both sides concede early in this competition (Utd 0-4 at Liverpool, Leipzig 4-1 at Como and Real Madrid).",
-     "Form": "Man Utd last 5: 1-1-3, GF 6–GA 13, 0 clean sheets, BTTS 3/5, Over 2.5 5/5 (Liverpool 0-4, Sporting 2-2 UCL, Brentford 0-4, Newcastle 1-2, Coventry 3-1). Last-10 exact W-D-L not fully verified from today's reporting — do not quote. Domestic: 19th in the Premier League (11 pts/14, 2W-5D-7L); Sat's Coventry win ended an 11-game Premier League winless run and was Pochettino's first Premier League win; kick-off delayed ~95 mins by fan protests blocking the team bus. Home/away split diverges sharply: UCL home 2-0-0 (7-2), UCL away 0-1-2 (3-8). Last 5 at home (all comp): 2W-1D-2L, 0 clean sheets, 5/5 Over 2.5. RB Leipzig last 5: 3-1-1, GF 16–GA 11, 0 clean sheets, BTTS 5/5, Over 2.5 5/5 (Union Berlin 5-1, Lens 3-1 UCL, Freiburg 2-2, Leverkusen 5-4 AET DFB-Pokal, Mainz 1-3 — 8 changes made). Last-10 exact line not fully itemised in today's reporting — flag; but 31 goals scored in the last 10 and the Bundesliga's top attack (34-35 goals). 4th/5th in the Bundesliga (22 pts/12). Away split diverges: UCL away 0-0-2 (2-8), but league away last 5: 3W-2D-0L, 4/5 BTTS, 4/5 Over 2.5.",
-     "Goalkeeper saves": "Senne Lammens (Man Utd) HIGH — Leipzig's attack (31 goals in the last 10) against a defence that conceded 13 in 5. Maarten Vandevoordt (RB Leipzig) HIGH — Utd's home UCL volume (7 goals in 2 home games); Nyland started the last 2 and may keep the shirt.",
-     "Header": "Manchester United vs RB Leipzig, 3:00 PM ET, Old Trafford. UEFA Champions League, league phase, Matchday 6. Coaches: Mauricio Pochettino (Man Utd — appointed 13 Nov; first Premier League win Sat 5 Dec) vs Martín Demichelis (RB Leipzig — appointed summer 2026).",
-     "Injuries / absences": "Man Utd OUT: Youri Tielemans (SUSPENDED — red card at Sporting), Leny Yoro (muscle injury, out ~6 weeks), Carlos Baleba (hamstring, out until new year), Manuel Ugarte (knee/cruciate, months away), Benjamin Šeško (shin, out until 2027 — will NOT face his former club), Marcus Rashford (hip, missed 9 games — conflicting reports on training return; TNT/Oddschecker list OUT). DOUBT: Harry Maguire (subbed vs Coventry, missed Mon training), Lisandro Martínez (knock), Luke Shaw (came off at HT vs Coventry), Kobbie Mainoo (illness, missed Coventry). AVAILABLE: Matheus Cunha (back from 1-match UCL ban), Noussair Mazraoui (stomach bug cleared). Centre-back is the crisis position — Ayden Heaven is the cover. RB Leipzig OUT: Assan Ouédraogo (shoulder), Marc Guiu (muscle, out until turn of year). DOUBT: Maxime Estève (concussion vs Mainz), Nicolas Seiwald (calf vs Mainz). Brajan Gruda available (DFB suspension does not apply in the UCL). Absorption: Utd's midfield runs through Fernandes and Mount with Tielemans suspended and Ugarte out; Leipzig's attack is spread (Nusa, Nkunku, Rômulo, Gruda) and does not depend on one absence.",
-     "Script": "The trap game of the night. Utd are 19th in the Premier League, have conceded 13 in 5, and only just ended an 11-game Premier League winless run — yet they are favourites because their UCL home form is 2-0-0 (7 scored, 2 conceded). Leipzig have the Bundesliga's best attack and score freely everywhere. Previews openly call it \"straight chaos\" — the goals read is the strong side here, not the Utd win.",
-     "Sentiment check": "Consensus: Utd narrow favourites on home UCL form (TNT 2-1; Opta supercomputer Utd 45.6%, draw 23.1%, Leipzig 31.2%), but this is the trap game of the night — previews openly call it \"straight chaos\" / \"won't be a cagey 1-0\". Fashionable angle is goals (Over 2.5 ~1.33, BTTS Yes ~1.30), not the Utd win at ~2.00.",
-     "Style clash": "Pochettino's Utd, built around Bruno Fernandes' delivery and Cunha's movement, vs Demichelis's Leipzig, who attack in waves through Nusa and Nkunku and have scored more goals via substitutes (17) than any team in Europe's top 5 leagues. Key matchup: Utd's crisis centre-back pairing (Maguire doubt, Yoro out, Baleba out) vs Nusa (10 goals all competitions).",
-     "Top assist candidates": "Bruno Fernandes (Man Utd) — captain, creator, penalty taker (pen/set-piece designation not separately verified today — flag). Nusa / Brajan Gruda (RB Leipzig) — Gruda 5 Bundesliga assists. Nkunku (RB Leipzig) — 6 assists all competitions. Bryan Mbeumo (Man Utd) — 4 goals + 1 assist.",
-     "Top scorer candidates": "Antonio Nusa (RB Leipzig) 35–40% — 10 goals all competitions (5 Bundesliga + 3 UCL), 7 Bundesliga assists + 9 all competitions — top scorer AND creator. Matheus Cunha (Man Utd) 35–40% — 3g 2a; brace in 8' + 10' vs Coventry; Sofascore's top-rated Utd player in this UCL (7.43). Christopher Nkunku (RB Leipzig) 30–40% — 7 all competitions (6 Bundesliga + 3 UCL), 6 assists. Bruno Fernandes (Man Utd) 30–40% — 5 goals + 4 assists in the Premier League (2 pens), captain/creator. Rômulo (RB Leipzig) 25–35% — 6 Bundesliga goals, leads the line.",
-     "Totals ladder": "Expected total ~3.3. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: aligned — Over 2.5 1.33, BTTS Yes ~1.30–1.33; the lean sits with the market, the price is already short.",
-     "UCL so far": "Man Utd 19th, 7 pts (2-1-2, 10-10). RB Leipzig 23rd, 6 pts (2-0-3, 8-12). 1 pt separates them; both in the play-off zone (9th–24th) but a loss risks dropping toward elimination (25th+). Utd UCL: beat Sabah and Roma at home; lost 2-0 at Atlético, 4-1 at Como; drew 2-2 at Sporting. Leipzig UCL: beat Lens 3-1 (home); lost 4-1 at Como and 4-1 at Real Madrid (0 pts away in the UCL).",
-     "Win by 2+": "Neither — the modal preview is 2-1 Utd or 2-2; neither side has shown a two-goal margin in this matchup's profile."
-    },
-    "g": "Manchester United vs RB Leipzig",
+    "g": "Real Betis vs Como",
     "inPlay": false,
     "ladder": {
      "expected": 3.3,
-     "game": "Manchester United vs RB Leipzig",
+     "game": "Real Betis vs Como",
+     "over15": "STRONG",
+     "over25": "STRONG",
+     "over35": "LEAN"
+    },
+    "time": "12:45 PM ET",
+    "venue": "Estadio de la Cartuja, Seville"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN NO — Slovan have scored only 1 goal in their last 5 matches and Shakhtar have kept 3 of their last 5 opponents off the scoresheet.",
+     "Draw watch": "Draw live as the secondary shape — most likely scoreline Slovan Bratislava 0-1 Shakhtar Donetsk, with 0-0 live behind it.",
+     "First-half goal": "Unlikely-ish — Shakhtar's last 3 matches produced 3 goals between them and Slovan's games stay tight early.",
+     "Form": "Slovan Bratislava: UCL 0-0-5, GF 1–GA 19. Scored just 1 goal across their last 5 outings; 7 straight matches conceding. Domestic form not consolidated in today's previews — do not quote. Shakhtar Donetsk: UCL 1-1-3, GF 4–GA 5. Lost their last 3 UCL matches, each by a 1-goal margin. Failed to score in 5 of their last 6 matches. Last 5 away matches: scored 9, conceded 3.",
+     "Goalkeeper saves": "Takáč (Slovan) MID — Shakhtar's scoring drought (4 goals in 5 UCL games) caps the volume, but Slovan's defence leaks. Riznyk (Shakhtar) LOW — Slovan have scored 1 goal in 5 UCL games.",
+     "Header": "Slovan Bratislava vs Shakhtar Donetsk, 12:45 PM ET, Tehelné pole, Bratislava. UEFA Champions League, league phase, Matchday 6. Coaches: Yaya Touré (Slovan) vs — (Shakhtar; not named in today's previews — flag).",
+     "Injuries / absences": "Slovan Bratislava OUT: Andraž Šporar (muscular — per UEFA and xg.football; Sports Mole has him starting — CONFLICT, lean OUT), Alen Mustafic (knee), Yirajang (unspecified). DOUBT: Kevin Wimmer (unspecified — UEFA doubtful, Sports Mole out). Suleiman Camara — Sports Mole lists him OUT with injury, Squawka says Slovan will call on him again — CONFLICT, re-verify at the XI. Shakhtar OUT: Kauã Elias (foot), Gleiker Mendoza (ankle — per Sports Mole/xg.football; not listed by UEFA), Pedrinho (muscle). Eguinaldo faces a late fitness test. Absorption: Slovan's leading scorer Camara (3 goals) is the doubt that matters; Shakhtar's attack runs through Alisson Santana (6 goals + 5 assists in 19 apps) with Traoré leading the line on 0 goals in 15 apps this season.",
+     "Projected lineups (UEFA)": "Slovan Bratislava (4-3-3): Takáč; Blackman, Bajrić, Marković, Sandro Cruz; Martínez, Pokorný, Ibrahim; Barseghyan, Čerepkai, Marcelli. Shakhtar Donetsk (4-3-3): Riznyk; Vinícius Tobías, Bondar, Matviyenko, Pedro Henrique; Ocheretko, Nazaryna, Marlon Gomes; Alisson Santana, Traoré, Newertton.",
+     "Script": "The lowest-total game on the slate, between the team that cannot score and the team that has stopped scoring. Slovan are 0-0-5 with 1 goal in 5 UCL games; Shakhtar have lost their last 3 UCL games by a single goal and failed to score in 5 of their last 6 matches. The read is the low total and the away win by one goal, not the goals.",
+     "Sentiment check": "Consensus: Shakhtar narrow away favourites (~1.63–1.73); Sports Mole calls 1-2, Squawka 0-1, Sportytrader BTTS-No. The fashionable pick is Shakhtar + Under 2.5, not the Shakhtar margin. Trap flagged: Shakhtar have failed to score in 5 of 6 and Slovan are at home with nothing to lose — the 0-0 is live if Shakhtar's drought continues.",
+     "Style clash": "Touré's Slovan, bottom of the table and playing for a first point, vs a Shakhtar side that defends in numbers and scores in single goals. Key matchup: Slovan's blunt attack (1 goal in 5 UCL games) vs a Shakhtar defence that has kept 3 of its last 5 opponents off the scoresheet.",
+     "Top assist candidates": "Alisson Santana (Shakhtar) — 5 assists in 19 apps. Barseghyan (Slovan) — wide creator. Marlon Gomes (Shakhtar) — midfield link.",
+     "Top scorer candidates": "Alisson Santana (Shakhtar) 30–35% — 6 goals + 5 assists in 19 apps this season; 11 shots from midfield in the UCL. Suleiman Camara (Slovan) 25–35% if he plays — club's leading scorer, 3 goals. Lassina Traoré (Shakhtar) 20–30% — 0 goals in 15 apps this season, but leads the line. Tigran Barseghyan (Slovan) 20–30%. Gleiker Mendoza (Shakhtar) 25–35% if fit — 2 goals in 232 minutes, but listed OUT with an ankle injury.",
+     "Totals ladder": "Expected total ~2.0. Over 1.5 LEAN · Over 2.5 AGAINST · Over 3.5 AGAINST. Market confrontation: aligned — the market prices Under 2.5 at ~40% implied against a 60% signal read; the desk sits at ~2.0 on two attacks that have scored 5 goals between them in 10 UCL games.",
+     "UCL so far": "Shakhtar 26th, 4 pts (1-1-3, 4-5). Slovan Bratislava 36th, 0 pts (0-0-5, 1-19). Shakhtar are playing for a first knockout appearance in eight campaigns; Slovan are playing for their first point.",
+     "Win by 2+": "Neither — Shakhtar's last 3 UCL games were all decided by 1 goal and Slovan lose narrow at home as often as they collapse."
+    },
+    "g": "Slovan Bratislava vs Shakhtar Donetsk",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.0,
+     "game": "Slovan Bratislava vs Shakhtar Donetsk",
+     "over15": "LEAN",
+     "over25": "AGAINST",
+     "over35": "AGAINST"
+    },
+    "time": "12:45 PM ET",
+    "venue": "Tehelné pole, Bratislava"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN NO — Athletic have conceded 16 in 14 in La Liga and Rayo's scoring runs through one man (Camello, 7 of 18); 66 minutes of play caps both sides.",
+     "Draw watch": "Draw LIVE — most likely scoreline Rayo Vallecano 1-1 Athletic Bilbao.",
+     "First-half goal": "The \"first half\" is 21 minutes of resumed play — a goal before the break is a coin flip, not a lean.",
+     "Form": "Rayo Vallecano: won back-to-back league games (W 2-1 vs Levante at home; W at Betis); won 4 of their last 6 home games; 9 points from their last 5 league games. 13th in La Liga, 18 pts from 14. Athletic Bilbao: 8th, 20 pts, 5-5-4; D 1-1 vs Real Madrid at home on Sunday (led with a man advantage, could not hold it); 4 points from Malaga away + Real Madrid at home; 8 points from their last 5. Unbeaten in the last 9 head-to-heads vs Rayo.",
+     "Goalkeeper saves": "Emil Audero (Rayo) MID — Athletic create chances but are missing their two best finishers. Unai Simón (Athletic) MID — Rayo's home volume is real, but 66 minutes caps the shot count.",
+     "Header": "Rayo Vallecano vs Athletic Bilbao, 2:00 PM ET, Estadio de Vallecas, Madrid. La Liga, Matchday 8 — RESCHEDULED fixture, originally 10 Oct, suspended in the 24th minute due to crowd trouble. Play RESUMES from the 24th minute at 0-0, behind closed doors. Coaches: Beñat San José (Rayo) vs Edin Terzić (Athletic).",
+     "Injuries / absences": "Rayo Vallecano OUT: Augusto Batalla (broken leg), Luiz Felipe (ACL). Athletic Bilbao OUT: Nico Williams (thigh — 3 goals, 2 assists in 9 league starts), Oihan Sancet (muscle — 2 goals in 8 starts), Álvaro Djaló (illness), Unai Eguiluz (knee/ACL). Further names in some feeds (Dani Vivian calf, Gorka Guruzeta ACL, Maroan Sannadi hamstring) — one feed lists 8 Athletic absentees; the four named above are consistent across feeds. Absorption: Athletic's attack runs through Berenguer (5 goals, 5 assists) with both Williams and Sancet out; Rayo's attack runs through Camello, available again after serving a 1-game suspension vs Levante.",
+     "La Liga so far": "Athletic Bilbao 8th, 20 pts (5-5-4). Rayo Vallecano 13th, 18 pts from 14. A win moves either side past the other.",
+     "Projected lineups (freakbets/ScoreBat)": "Rayo Vallecano (4-3-3): Audero; Pedrosa, Sadick, Lejeune, Balliu; López, Ciss, Díaz; García, Camello, de Frutos. Athletic Bilbao (4-2-3-1): Unai Simón; Yuri, Paredes, Yeray, Areso; de Galarreta, Gerenabarrena; Berenguer, Canales, Navarro; I. Williams. Note: ScoreBat's probable XI still lists Nico Williams — he is OUT, so the freakbets XI (Navarro in) is the one carried here.",
+     "Script": "Not a fresh kickoff — a resumed fixture with ~66 minutes to play, 0-0, behind closed doors. Rayo have won back-to-back league games and 4 of their last 6 at home; Athletic took 4 points from Malaga away and Real Madrid at home but arrive without Nico Williams and Sancet. The low-scoring read is the only strong angle; totals and BTTS apply to the remaining 66 minutes only.",
+     "Sentiment check": "Consensus: split — Squadmind gives Rayo 42% / draw 28% / Athletic 30% (xG 1.4–1.1), while another model desk gives Athletic 42% / draw 33% / Rayo 25%. Football Whispers calls 1-1. The only consensus angle is the low-scoring affair; the side is a coin flip. Flag: one data feed shows a stale \"0-0 FT\" record for the suspended October fixture — disregarded; multiple previews confirm the resume today at 19:00 UTC behind closed doors.",
+     "Style clash": "San José's Rayo, direct at home through Camello and Isi, vs Terzić's Athletic, who defend as well as anyone in La Liga (16 conceded in 14, second-fewest) but are missing their two most creative attackers. Key matchup: Camello (7 of Rayo's 18 league goals) vs an Athletic defence missing no starters at the back.",
+     "Top assist candidates": "Álex Berenguer (Athletic) — 5 assists in La Liga. Isi Palazón (Rayo) — started each of the last 3 league games behind the striker. Jorge de Frutos (Rayo) — wide supply.",
+     "Top scorer candidates": "Sergio Camello (Rayo) 35–40% — 7 of Rayo's 18 La Liga goals this season. Álex Berenguer (Athletic) 30–35% — 5 goals + 5 assists in La Liga. Iñaki Williams (Athletic) 25–35% — leads the line, match captain. Isi Palazón (Rayo) 20–30%.",
+     "Totals ladder": "Expected total ~1.9 (remaining 66 minutes only). Over 1.5 LEAN · Over 2.5 AGAINST · Over 3.5 AGAINST. Market confrontation: the desk sits below a full-game total because only ~66 minutes remain — do not price this as a 90-minute game.",
+     "Win by 2+": "Neither — a 1-goal margin either way is the modal shape in a 66-minute game; Athletic are unbeaten in 9 head-to-heads but Rayo have won 4 of 6 at home."
+    },
+    "g": "Rayo Vallecano vs Athletic Bilbao",
+    "inPlay": false,
+    "ladder": {
+     "expected": 1.9,
+     "game": "Rayo Vallecano vs Athletic Bilbao",
+     "over15": "LEAN",
+     "over25": "AGAINST",
+     "over35": "AGAINST"
+    },
+    "time": "2:00 PM ET",
+    "venue": "Estadio de Vallecas, Madrid"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "**STRONG BTTS** — Real have scored and conceded in all 5 UCL games; Arsenal have conceded in each of their last 5 in all competitions. No live counterweight.",
+     "Draw watch": "Draw LIVE — most likely scoreline Arsenal 1-1 Real Madrid.",
+     "First-half goal": "Likely — Real score early in this competition and Arsenal's last 5 have all had goals at both ends.",
+     "Form": "Arsenal: UCL form W W D W D (3-2-0). Five consecutive draws in all competitions, including 1-1 at Borussia Dortmund on Matchday 5. Conceded in each of their last 5 games in all competitions. Last-5 all-competitions results not fully itemised in today's previews — do not quote beyond the draw streak. Real Madrid: UCL 5-0-0, the only perfect record left. Last game: D 1-1 at Athletic Bilbao (Sun), Mbappé 19 minutes off the bench. 8 points behind Barcelona in La Liga.",
+     "Goalkeeper saves": "David Raya (Arsenal) MID-HIGH — Real Madrid's volume (18 goals in 5 UCL games). Thibaut Courtois (Real Madrid) HIGH 🔥 — Arsenal's home volume and set-piece threat.",
+     "Header": "Arsenal vs Real Madrid, 3:00 PM ET, Emirates Stadium, London. UEFA Champions League, league phase, Matchday 6. Coaches: Mikel Arteta (Arsenal) vs José Mourinho (Real Madrid — the Gunners' perpetual managerial nemesis, back at the Emirates).",
+     "Injuries / absences": "Arsenal OUT: Bukayo Saka (quad — out since 21 Oct), Martin Zubimendi (hamstring — back in training, Arteta: \"not fit enough to be involved\"). Martin Ødegaard was ill before the Tottenham game but is expected to face his former club. Real Madrid OUT: Rodrygo (ACL/knee — out until early January), Raúl Asencio (leg stress fracture), Endrick (muscle). DOUBT: Kylian Mbappé (left thigh — only 19 minutes at Athletic Bilbao; in the travelling squad); Ibrahima Konaté (calf — in the squad per Sports Mole, listed doubtful by TNT). Absorption: Arsenal's width comes from Madueke with Saka out; Real's attack is Mbappé-or-Vinícius at No. 9, with Vinícius starting at San Mamés if Mbappé cannot start.",
+     "Projected lineups (UEFA)": "Arsenal (4-2-3-1): Raya; Timber, Konsa, Gabriel, Calafiori; Lewis-Skelly, Rice; Madueke, Ødegaard, Eze; Havertz. Real Madrid (4-2-3-1): Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Arda Güler, Bellingham, Vinícius Júnior; Mbappé.",
+     "Script": "The marquee tie: the only two unbeaten sides left in the league phase besides PSG, and the only perfect record (Real, 5-0-0) against the draw specialists (Arsenal, five straight draws in all competitions). Both defences leak now — Real have scored and conceded in all 5 UCL games, Arsenal have conceded in each of their last 5 — so the goals read is stronger than either side, and the draw is the modal result.",
+     "Sentiment check": "Consensus: Arsenal narrow favourites at home (~2.25–2.34; Real ~2.90–3.00, draw ~2.80–2.90), but the market has moved toward Real since the open (Arsenal opened -107 at Pinnacle, now +129; Real +259 to +200). Previews split: Sports Mole 1-1, RotoWire 2-2, TNT 2-1 Arsenal, Last Word 1-2 Real. The fashionable pick is goals (Over 2.5 ~1.62, BTTS Yes ~1.53–1.66), not the Arsenal win. Trap flagged: Arsenal's five straight draws say this team does not win tight games right now, and Real are 5-0-0 with Mbappé possibly returning.",
+     "Style clash": "Arteta's Arsenal, built on set pieces and control but no longer the defensive wall of last season, vs Mourinho's Real, who score in waves through Mbappé (when fit) and Bellingham arriving late. Key matchup: Arsenal's set-piece volume vs a Real defence that has conceded 8 in 5 UCL games.",
+     "Top assist candidates": "Martin Ødegaard (Arsenal) — captain, creator, set pieces. Eberechi Eze (Arsenal) — the creative link with Saka out. Arda Güler (Real Madrid) — wide supply. Jude Bellingham (Real Madrid) — late runs. Declan Rice (Arsenal) — set pieces.",
+     "Top scorer candidates": "Kylian Mbappé (Real Madrid) ~50% 🔥 if he starts — 6 UCL goals, joint-top scorer in the competition. Vinícius Júnior (Real Madrid) 35–40% — leads the line if Mbappé cannot start. Viktor Gyökeres (Arsenal) 35–40% if he starts — benched in the UEFA/Sports Mole XIs behind Havertz. Kai Havertz (Arsenal) 30–35% if he starts — leads the line in the UEFA XI. Jude Bellingham (Real Madrid) 30–35% — arrives late, scored in this competition. Eberechi Eze (Arsenal) 25–35%.",
+     "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: **flag the split** — US books post a 3.5 total while European books post 2.5 (Over ~1.62–1.75). The desk sits at ~3.0, between the two; do not mix them.",
+     "UCL so far": "Real Madrid 1st, 15 pts (5-0-0, 18-8). Arsenal 7th, 11 pts (3-2-0, 9-4). Real can all but lock top spot with a win; Arsenal need a win to push into the top 8 (they sit 7th on goal difference).",
+     "Win by 2+": "Neither — the modal previews are 1-1, 2-2 and 2-1; neither side has shown a two-goal margin in this matchup's profile."
+    },
+    "g": "Arsenal vs Real Madrid",
+    "inPlay": false,
+    "ladder": {
+     "expected": 3.0,
+     "game": "Arsenal vs Real Madrid",
      "over15": "STRONG",
      "over25": "STRONG",
      "over35": "LEAN"
     },
     "time": "3:00 PM ET",
-    "venue": "Old Trafford, Manchester"
+    "venue": "Emirates Stadium, London"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Napoli concede in nearly every UCL game (13 in 5, 0 clean sheets) and Brugge score in 18 straight away matches. The counterweight that blocks STRONG is Napoli's domestic profile (BTTS 2/5, Over 2.5 1/5 in their last 5 all competitions) — the larger UCL sample says yes, the recent domestic sample says cage.",
-     "Draw watch": "Draw live as the secondary shape — most likely scoreline Napoli 2-1 Club Brugge, with 1-1 live. H2H: Napoli won both 2015/16 Europa meetings.",
-     "First-half goal": "Likely — Brugge's away games open up and Napoli's UCL games have goals at both ends in 4 of 5.",
-     "Form": "Napoli last 5 all competitions: 1-3-1, GF 4–GA 4, BTTS 2/5, Over 2.5 1/5 (Lazio 1-1, Torino 1-0, Man City 2-2 UCL, Sassuolo 0-0, Lecce 0-1). Last 10 all competitions: 3-4-3, xG 1.63–1.38. UCL-only last 5: 1-1-3, GF 8–GA 13, 0 clean sheets, BTTS 4/5, Over 2.5 4/5 — they leak in Europe (3.00 conceded/game) but are dour domestically. Home (Serie A, 7 games): 3W-2D-2L, 10-7. Club Brugge last 5 all competitions: 1-1-3, GF 8–GA 10, BTTS 4/5, Over 2.5 4/5 (Anderlecht 1-1, Mechelen 5-1, Liverpool 0-3 UCL, Standard Liège 1-3, Beveren 1-2 Cup — elimination). Last 10 all competitions: 7-1-2, xG 2.57–1.83 — the 3-game losing run is recent, the 10-game picture is strong. UCL-only last 5: 3-0-2, GF 11–GA 10, 1 clean sheet, BTTS 3/5, Over 2.5 5/5. Away: scored in 18 straight away matches; league away 5W-0D-2L, 19-9.",
-     "Goalkeeper saves": "Vanja Milinković-Savić (Napoli) MID-HIGH — Brugge score away freely (18 straight away matches). Yann Sommer (Club Brugge) MID — Napoli are dour domestically (4 goals in 5) but De Bruyne's return lifts the supply.",
-     "Header": "SSC Napoli vs Club Brugge, 3:00 PM ET, Stadio Diego Armando Maradona. UEFA Champions League, league phase, Matchday 6. Coaches: Massimiliano Allegri (Napoli — future in serious doubt, see below) vs Ivan Leko (Club Brugge).",
-     "Injuries / absences": "Napoli OUT (6): Alex Meret (GK, back, out until 2027), Alessandro Buongiorno (CB, meniscus surgery, back 2027), Stanislav Lobotka (DM, ankle — Allegri 7 Dec: \"close to returning\" but not in predicted XI), David Neres (RW, new muscle injury), Antonio Vergara (thigh, back 2027), Alisson Santos (muscle). Also Giovane + Luca Marianucci not in the UEFA squad. Extra names in some feeds (Jesper Lindstrøm hamstring, Cyril Ngonge) — not in the main previews; flag as unverified. BACK / IN: **Kevin De Bruyne — Allegri confirmed Mon 7 Dec he STARTS** (missed Sassuolo + Lecce). Giovanni Di Lorenzo back in training (adductor), in predicted XI. Benoît Badiashile back after 6 weeks (muscle), available — Gazzetta favour him over Rrahmani, Sky favour Rrahmani. Frank Anguissa recovered but not full fitness, likely bench. Club Brugge OUT: Joël Ordóñez (foot, out until January) — only absentee. **Allegri context:** Napoli 9th in Serie A (19 pts/14) after a 1-0 home loss to Lecce on Sat (McTominay pen saved); Italian press report a crisis meeting Wed, club denies it; La Repubblica claims a ~€8m buyout; Tudor/Benítez/Pioli linked as replacements. A win \"might not be enough\" for Allegri (Gazzetta). Absorption: Napoli's attack runs through De Bruyne and McTominay with Neres out; Brugge's scoring is spread (Tresoldi, Forbs, Vanaken, Seys).",
-     "Script": "The second trap of the night. Napoli are favourites (~1.80–1.94) on home advantage and history, but they are 28th in the UCL table, winless in 3, leaking 13 goals in 5 UCL games, and their coach may be managing his last game. Brugge are 13th, have already won 4-3 at Inter and 2-1 at PSV, and score in 18 straight away matches. The goals read is the lean; the Napoli win is the vulnerable part.",
-     "Sentiment check": "Consensus: Napoli favourites (~1.80–1.94) on home advantage and H2H, but this is the second trap of the night. Squawka outright picks **Brugge 2-1**; several previews lean Brugge-or-draw / goals at both ends. The fashionable pick is Napoli (market); the value narrative is Brugge + goals. The desk sides with the goals read and refuses the Napoli margin.",
-     "Style clash": "Allegri's Napoli, dour domestically (4 goals in their last 5 all competitions) but leaky in Europe, vs Leko's Brugge, who travel and score freely. Key matchup: De Bruyne (confirmed to start) and McTominay vs a Brugge side that concedes but always scores.",
-     "Top assist candidates": "Kevin De Bruyne (Napoli) — 4 league goals, 13 chances created in 5 UCL apps. Carlos Forbs (Club Brugge) — 2 UCL assists, 12 chances created. Hans Vanaken (Club Brugge) — tempo-setter. Leonardo Spinazzola (Napoli) — 2 UCL assists.",
-     "Top scorer candidates": "Nicolò Tresoldi (Club Brugge) 35–40% — 5 UCL goals (2 pens) from 19 shots / 9 on target in 5 apps; top scorer. Scott McTominay (Napoli) 35–40% — 6 goals all competitions (3 in 4 UCL apps), top scorer. Rasmus Højlund (Napoli) 30–40% — 4 all competitions (1 UCL). Carlos Forbs (Club Brugge) 25–35% — 2 UCL goals + 2 assists, 12 chances created in the UCL. Matteo Politano (Napoli) 25–35% — 3 all competitions (1 UCL, 1 assist UCL).",
-     "Totals ladder": "Expected total ~2.8. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: the desk sits below the market's implied total — Over 2.5 is 1.33 and BTTS Yes 1.33 (consensus model: Over 2.5 ~74%, BTTS ~74%), while the desk's ~2.8 reflects Napoli's domestic cage (Over 2.5 1/5 in their last 5 all competitions) against their UCL leak (4/5 Over 2.5). The counterweight rule moves the lean down a grade: LEAN, not STRONG.",
-     "UCL so far": "Napoli 28th, 4 pts (1-1-3, 8-13) — outside the top 24, near must-win. Club Brugge 13th, 9 pts (3-0-2, 11-10) — in the play-off zone, can afford a defeat more than Napoli. Napoli UCL: lost Arsenal 0-1 (h), Villarreal 1-3 (a), Porto 1-4 (a); beat Bodø/Glimt 4-3 (h); drew Man City 2-2 (a). Brugge UCL: lost Aston Villa 2-3 (h), Liverpool 0-3 (h); beat Inter 4-3 (a), Lens 3-0 (h), PSV 2-1 (a). Away in the UCL: 2-0-0, 6-4.",
-     "Win by 2+": "Neither — Napoli's domestic scoring (4 goals in 5) does not support a margin, and Brugge have won away at Inter and PSV."
+     "BTTS indicator": "LEAN YES — Dortmund's patched defence concedes and Inter's attack travels; the counterweight that blocks STRONG is Inter's away scoring being the thinner side of their profile.",
+     "Draw watch": "Draw LIVE — most likely scoreline Borussia Dortmund 2-2 Inter.",
+     "First-half goal": "Likely — Dortmund score early at home in this competition and Inter's makeshift defence is vulnerable before it settles.",
+     "Form": "Borussia Dortmund: UCL form W L W W D. Top of the Bundesliga on 27 points after beating Schalke 1-0 in the Revierderby on Sunday (Guirassy winner). Last-5 all-competitions W-D-L not fully itemised in today's previews — do not quote. Inter: UCL 3-0-2, 9 pts. Last-5 all-competitions form not fully consolidated in today's previews — do not quote.",
+     "Goalkeeper saves": "Gregor Kobel (Borussia Dortmund) MID-HIGH — Inter's volume against a patched Dortmund back line. Josep Martínez (Inter) MID — Dortmund's home volume through Guirassy.",
+     "Header": "Borussia Dortmund vs Inter, 3:00 PM ET, Signal Iduna Park, Dortmund. UEFA Champions League, league phase, Matchday 6. Coaches: Niko Kovac (Dortmund) vs Cristian Chivu (Inter).",
+     "Injuries / absences": "Borussia Dortmund OUT: Konstantinos Karetsas (ankle — Kovac: \"hasn't completed a single training session, will miss out\"), Daniel Svensson (hip — \"still in severe pain\"), Maximilian Beier (illness — sent home from training Tuesday), Emre Can (ACL), Giannis Konstantelias (ACL), Samuele Inacio (meniscus), Luca Reggiani (foot), Justin Lerma (muscle). DOUBT: Waldemar Anton (illness), Julian Ryerson (illness — back in training, available per Kovac). Marcel Sabitzer is back from a calf problem. Inter OUT: Alessandro Bastoni (muscular — per UEFA and Sports Mole; one video summary calls him a doubt, lean OUT), Hakan Çalhanoğlu (muscular), Carlos Augusto (calf), Ange-Yoan Bonny (muscle — single-source, flag). Yann Bisseck only just back in full training. Absorption: Dortmund's width and back line are patched (Bensebaini, Mane, Gadou in the UEFA XI); Inter's defence is makeshift (Akanji, Stones, Bisseck) and Lautaro may start or be rested with Esposito and Thuram available.",
+     "Projected lineups (UEFA)": "Borussia Dortmund (3-4-2-1): Kobel; Gadou, Mane, Schlotterbeck; Ryerson, Veerman, Nmecha, Bensebaini; Bellingham, Sabitzer; Guirassy. Inter (3-5-2): J. Martínez; Bisseck, Akanji, Stones; Sučić; Spence, Barella, Zieliński, Dimarco; L. Martínez, Esposito.",
+     "Script": "A top-8 race game between two sides separated by 1 point, played by two patched-up squads. Dortmund top the Bundesliga but arrive with an illness crisis (Beier sent home, Anton and Ryerson doubts, Karetsas and Svensson out); Inter arrive without their spine (Bastoni, Çalhanoğlu, Carlos Augusto). The goals read is stronger than either side — Dortmund's patched defence against Inter's attack, and Guirassy against a makeshift Inter back line.",
+     "Sentiment check": "Consensus: Sports Mole calls 2-2; the market has this as the tightest game of the 3:00 PM wave. Fashionable pick is goals, not the side — Dortmund's illness list (five first-team regulars out or doubtful) against Inter's missing spine makes the side a coin flip. Trap flagged: the UEFA XI has Inter in an odd shape (Sučić as a wing-back, Spence starting) and Dortmund's XI depends on who recovers from illness in the next hours — re-verify both XIs.",
+     "Style clash": "Kovac's Dortmund, vertical through Guirassy and Veerman, vs Chivu's Inter, who defend in a back three and break through Lautaro and Dimarco. Key matchup: Guirassy (scored with 4 of his 6 shots on target in this UCL) vs an Inter defence missing Bastoni.",
+     "Top assist candidates": "Joey Veerman (Borussia Dortmund) — Dortmund's hub, their top-rated player in the UCL (7.56). Federico Dimarco (Inter) — wide supply. Nicolò Barella (Inter) — midfield link. Henrikh Mkhitaryan (Inter) — if he starts.",
+     "Top scorer candidates": "Serhou Guirassy (Borussia Dortmund) 45–50% — scored with 4 of his 6 shots on target in this UCL; 0.72 goals per game career average in Europe; scored the Revierderby winner. Lautaro Martínez (Inter) 40–45% — 3 UCL goals this season, 28 UCL goals overall; may start or be rested. Francesco Pio Esposito (Inter) 30–35%. Jobe Bellingham (Borussia Dortmund) 25–35%. Marcus Thuram (Inter) 25–35% if he starts.",
+     "Totals ladder": "Expected total ~2.8. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: aligned — the lean sits with the market; the desk's ~2.8 reflects Dortmund's illness-hit attack as much as Inter's missing spine.",
+     "UCL so far": "Borussia Dortmund 10th, 10 pts (3-1-1, GD +2). Inter 12th, 9 pts (3-0-2, 10-6). Both are in the play-off zone; a win pushes the winner toward the top 8 with two games left.",
+     "Win by 2+": "Neither — the modal preview is 2-2; neither side has shown a two-goal margin in this matchup's profile."
     },
-    "g": "SSC Napoli vs Club Brugge",
+    "g": "Borussia Dortmund vs Inter",
     "inPlay": false,
     "ladder": {
      "expected": 2.8,
-     "game": "SSC Napoli vs Club Brugge",
+     "game": "Borussia Dortmund vs Inter",
      "over15": "STRONG",
      "over25": "LEAN",
      "over35": "COIN FLIP"
     },
     "time": "3:00 PM ET",
-    "venue": "Stadio Diego Armando Maradona, Naples"
+    "venue": "Signal Iduna Park, Dortmund"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "**STRONG BTTS** — LASK 10-10 and Fenerbahçe 7-11 in the UCL; Fenerbahçe's European games average 3.6 goals and LASK conceded 5 big chances at the weekend. No live counterweight.",
+     "Draw watch": "Draw LIVE — most likely scoreline LASK 2-2 Fenerbahçe.",
+     "First-half goal": "Likely — both sides concede early in this competition (LASK 3-6 vs Liverpool at home; Fenerbahçe 6-0 at Aston Villa).",
+     "Form": "LASK: UCL 2-0-3, GF 10–GA 10. Wins vs Sporting CP (3-2) and Slovan Bratislava (4-0); defeats to AEK Athens, Liverpool and Bodø/Glimt. Last game: W 1-0 vs Rapid Vienna (conceded 5 big chances). Fenerbahçe: UCL 2-2-1, GF 7–GA 11. Unbeaten in their last 5 matches under Belözoğlu (W3 D2). Last game: D 2-2 at İstanbul Başakşehir (29 shots). European matches average 3.6 goals per game.",
+     "Goalkeeper saves": "Lukas Jungwirth (LASK) MID-HIGH — Fenerbahçe's volume (29 shots in their last game). Ederson (Fenerbahçe) MID — LASK's home volume (10 goals in 5 UCL games).",
+     "Header": "LASK vs Fenerbahçe, 3:00 PM ET, Raiffeisen Arena, Linz. UEFA Champions League, league phase, Matchday 6. Coaches: Dietmar Kuhbauer (LASK) vs Emre Belözoğlu (Fenerbahçe).",
+     "Injuries / absences": "LASK OUT: Andrés Andrade (ankle). DOUBT: Ramiz Harakate (knee — one feed lists ACL), Lukas Jungwirth (rib — substituted vs Rapid Vienna, expected fit per Kuhbauer, doubtful per UEFA). Fenerbahçe OUT: Marco Asensio (knee — out until the new year). DOUBT: Amara Diouf (muscle). Kojo Oppong and Nathan Aké were reported returning from injury and illness ahead of the weekend. Jayden Oosterwolde (Achilles) appears in one feed's list — flag as feed-only. Absorption: LASK's attack runs through Ljubičić (3 goals, 7 chances created) and Adeniran (3 goals from 22 shots); Fenerbahçe's runs through Greenwood (4 goals, 2 assists, 14 chances created).",
+     "Projected lineups (UEFA)": "LASK (3-5-2): Jungwirth; Mbuyamba, Tornich, Freckleton; Jorgensen, Bogarde, Ljubičić, Horvath, Dibango; Kalajdzic, Adeniran. Fenerbahçe (4-2-3-1): Ederson; Nélson Semedo, Škriniar, Oppong, Brown; İsmail Yüksek, Kanté; Oğuz Aydın, Greenwood, Kerem Aktürkoğlu; Muriqi.",
+     "Script": "The goals game of the 3:00 PM wave — two sides who score and concede in equal measure (LASK 10-10, Fenerbahçe 7-11 in the UCL) and whose European games average 3.6 goals. The side is a genuine coin flip (the models split down the middle), so the goals read — Over 2.5 + BTTS — is the only high-conviction angle.",
+     "Sentiment check": "Consensus: split down the middle — Sports Mole calls LASK 1-2 Fenerbahçe, Squawka calls LASK 2-1, Football Whispers calls 2-2, and one model desk makes LASK 66% favourites (xG 3.0–1.6) while the market makes Fenerbahçe ~42%. The fashionable pick is goals (Over 2.5 + BTTS), not the side. Trap flagged: the market prices Fenerbahçe's name over LASK's home scoring — the desk refuses the side either way.",
+     "Style clash": "Kuhbauer's LASK, direct at home through Ljubičić and Adeniran, vs Belözoğlu's Fenerbahçe, who attack in waves through Greenwood and Muriqi. Key matchup: LASK's home volume (Dibango's 3 UCL assists from wide) vs a Fenerbahçe defence that shipped 6 at Aston Villa.",
+     "Top assist candidates": "Yvan Dibango (LASK) — 3 assists in the league stage. Mason Greenwood (Fenerbahçe) — 2 assists, 14 chances created. Kerem Aktürkoğlu (Fenerbahçe) — wide support. Kasper Jorgensen (LASK) — 2 goals + 1 assist.",
+     "Top scorer candidates": "Mason Greenwood (Fenerbahçe) 40–45% — 4 goals, 2 assists, 14 chances created in 762 minutes. Samuel Adeniran (LASK) 35–40% — 3 goals from 22 shots (7 on target); 9 goals + 3 assists across competitions. Vedat Muriqi (Fenerbahçe) 35–40% — 2 UCL goals, leads the line. Robert Ljubičić (LASK) 30–35% — 3 goals from midfield. Sasa Kalajdzic (LASK) 30–35%.",
+     "Totals ladder": "Expected total ~3.4. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: aligned — Over 2.5 is short and BTTS Yes ~1.44; one model desk puts the total at 4.5 with Over 2.5 at 83%, the desk sits lower at ~3.4 on LASK's home cage in the Rapid game.",
+     "UCL so far": "Fenerbahçe 16th, 8 pts (2-2-1, 7-11). LASK 21st, 6 pts (2-0-3, 10-10). Both sit inside the top 24; a win lifts the winner clear of the elimination line with two games left.",
+     "Win by 2+": "Neither — the modal previews are 1-2, 2-1 and 2-2; neither side keeps a clean sheet often enough to support a margin."
+    },
+    "g": "LASK vs Fenerbahçe",
+    "inPlay": false,
+    "ladder": {
+     "expected": 3.4,
+     "game": "LASK vs Fenerbahçe",
+     "over15": "STRONG",
+     "over25": "STRONG",
+     "over35": "LEAN"
+    },
+    "time": "3:00 PM ET",
+    "venue": "Raiffeisen Arena, Linz"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN YES — Lens have conceded 19 in 5 UCL games and Bodø have conceded 9 in 2 UCL away games. The counterweight that blocks STRONG is Bodø's 2 straight UCL clean sheets plus Lens's blunt finishing (0 goals from 25 shots vs Le Havre).",
+     "Draw watch": "Draw LIVE — most likely scoreline Lens 1-2 Bodø/Glimt, with 0-0 live behind it (Sports Mole's call).",
+     "First-half goal": "Likely — Lens concede early at home in this competition (11 of their 19 conceded at Bollaert-Delelis) and Bodø score in waves.",
+     "Form": "Lens last 5: 1W-1D-3L, GF 8–GA 9 (L 0-1 vs Le Havre at home Sat, W 5-2 at Angers, D 1-1 vs Toulouse, L 1-2 vs Marseille). Last game in Europe: L 3-1 at RB Leipzig (Matchday 5). UCL: 1-0-4, GF 5–GA 19 — 11 of the 19 conceded at home. Bodø/Glimt last 5: 5W-0D-0L, GF 17–GA 3 (W 4-1 at Aalesund Sat, W 6-0 vs KFUM). Last game in Europe: W 1-0 vs LASK (Matchday 5) — Haikin's second successive UCL clean sheet. UCL: 2-1-2, GF 5–GA 9 — 3 clean sheets at home, 9 conceded in 2 away games. Bodø are also in a domestic title race with Viking.",
+     "Goalkeeper saves": "Robin Risser (Lens) HIGH 🔥 — Bodø/Glimt's volume (17 goals in 5 games); Risser has conceded 15 goals in his last 3 UCL appearances. Nikita Haikin (Bodø/Glimt) MID — Lens's volume (25 shots vs Le Havre) but blunt finishing.",
+     "Header": "Lens vs Bodø/Glimt, 3:00 PM ET, Stade Bollaert-Delelis, Lens. UEFA Champions League, league phase, Matchday 6. Coaches: Didier Digard (Lens) vs Kjetil Knutsen (Bodø/Glimt).",
+     "Injuries / absences": "Lens OUT: Odsonne Édouard (adductor — OUT per UEFA, doubtful per Sports Mole), Maik Nawrocki (cruciate ligament). Likely OUT: Ruben Aguilar (muscle strain). Bodø/Glimt OUT: Hakon Evjen (knee), August Mikkelsen (groin). DOUBT: Joshua Kitolano (knee). Absorption: Lens's attack runs through Thauvin (7 goals, 9 assists all competitions) and Sima (5 goals); Bodø's captain Patrick Berg returns to Lens, where he played 19 matches in 2022.",
+     "Projected lineups (UEFA)": "Lens (3-4-2-1): Risser; Ganiou, Baidoo, Todibo; Abdulhamid, Haidara, Cuisance, Udol; Mesloub Soares, Sima; Thauvin. Bodø/Glimt (4-3-3): Haikin; Sjøvold, Gundersen, Bjørtuft, Bjørkan; Auklend, Berg, Brunstad Fet; Blomberg, Helmersen, Hauge.",
+     "Script": "The form mismatch of the night against the home side that cannot defend: Bodø/Glimt have won 5 straight (17-3) and sit 20th, while Lens have conceded 19 in 5 UCL games — the joint-most in the competition — and lost 3 of their last 5. But Bodø have conceded 9 in 2 UCL away games and Lens took 25 shots without scoring on Saturday, so the goals read is stronger than the Bodø side, and the draw is live.",
+     "Sentiment check": "Consensus: a pick-'em (Lens ~2.52, Bodø ~2.76; one model desk makes Bodø 48% / draw 23% / Lens 29%). Sports Mole calls a passive 0-0; Novibet calls 1-2 Bodø; ScoreBat's AI favours Bodø at 56%. The fashionable pick is goals (Over 2.5 in 69–72% of both sides' matches), not the side. Trap flagged: the market prices Lens's home advantage over Bodø's five straight wins — the desk refuses the Lens side and will not chase the Bodø margin either.",
+     "Style clash": "Digard's Lens, front-foot at home through Thauvin and Sima, vs Knutsen's Bodø/Glimt, who press in waves and score through Blomberg, Helmersen and Hauge. Key matchup: Lens's blunt finishing (0 goals from 25 shots vs Le Havre) vs a Bodø defence that has kept 2 straight UCL clean sheets at home but leaks away.",
+     "Top assist candidates": "Florian Thauvin (Lens) — 9 assists across competitions. Sondre Brunstad Fet (Bodø/Glimt) — 5 assists, a hand in 3 of Bodø's 5 UCL goals. Patrick Berg (Bodø/Glimt) — midfield tempo on his return to Lens. Matthieu Udol (Lens) — scored at Leipzig on Matchday 5.",
+     "Top scorer candidates": "Ole Blomberg (Bodø/Glimt) 35–40% — 6 goals, the team's top scorer. Florian Thauvin (Lens) 35–40% — 7 goals + 9 assists across competitions. Abdallah Sima (Lens) 30–35% — 5 goals, leads Lens's scoring. Andreas Helmersen (Bodø/Glimt) 30–35% — 4 goals; started 4 of 5 UCL games. Jens Petter Hauge (Bodø/Glimt) 25–35% — 4 goals.",
+     "Totals ladder": "Expected total ~3.3. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: aligned — the total line sits at 3.5 and Over 2.5 landed in 69% of Lens matches and 72% of Bodø's; the desk's ~3.3 sits with the market, not against it.",
+     "UCL so far": "Bodø/Glimt 20th, 7 pts (2-1-2, 5-9). Lens 34th, 3 pts (1-0-4, 5-19). Bodø need points to hold a play-off place; Lens need at least two wins from their final three to have any hope of the knockouts.",
+     "Win by 2+": "Bodø/Glimt LEAN (weak) — the form mismatch supports it, but Bodø's UCL away defence (9 conceded in 2) and Lens at home cap the margin read."
+    },
+    "g": "Lens vs Bodø/Glimt",
+    "inPlay": false,
+    "ladder": {
+     "expected": 3.3,
+     "game": "Lens vs Bodø/Glimt",
+     "over15": "STRONG",
+     "over25": "STRONG",
+     "over35": "LEAN"
+    },
+    "time": "3:00 PM ET",
+    "venue": "Stade Bollaert-Delelis, Lens"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN YES — Liverpool conceded 3 at Chelsea and rotate tonight; Porto score freely domestically. The counterweight that blocks STRONG is Porto's away UCL record and Liverpool's home cage in this competition (3-0 vs Club Brugge on Matchday 5).",
+     "Draw watch": "Draw unlikely-ish — most likely scoreline Liverpool 2-1 Porto, with 2-0 the secondary shape.",
+     "First-half goal": "Likely — Liverpool score early at Anfield in this competition and Porto's away games open up.",
+     "Form": "Liverpool: UCL 4-0-1, GF 17–GA 10. Last game: L 3-0 at Chelsea (Sat) — Barcola sent off, 11-vs-11 Liverpool struggled to lay a finger on Chelsea. Matchday 5: W 3-0 vs Club Brugge, described as their finest work under Iraola. Porto: UCL 2-0-3, 6 pts. Last game: D 2-2 at Santa Clara — their perfect Primeira Liga start ended. Last-5 all-competitions W-D-L not fully consolidated for either side — do not quote.",
+     "Goalkeeper saves": "Alisson Becker (Liverpool) MID — Porto's attack (Samu + Pepê) is live, but Liverpool concede at home in this competition (10 in 5). Diogo Costa (Porto) HIGH — Liverpool's home volume (17 goals in 5 UCL games).",
+     "Header": "Liverpool vs Porto, 3:00 PM ET, Anfield, Liverpool. UEFA Champions League, league phase, Matchday 6. Coaches: Andoni Iraola (Liverpool) vs Francesco Farioli (Porto).",
+     "Injuries / absences": "Liverpool OUT: Ryan Gravenberch (heel), Hugo Ekitike (Achilles), Giovanni Leoni (knee), Conor Bradley (knee). DOUBT: Jeremie Frimpong (illness), Cody Gakpo (calf — Sports Mole lists him OUT, UEFA and TNT list him doubtful; lean doubtful). Bradley Barcola and Alexis Mac Allister are suspended for Saturday's Premier League game vs Leeds, so both are likely to start tonight. Porto OUT: Vasco Sousa (leg), Santiago Giménez (ankle — TNT: OUT, not in the 24-man squad; UEFA: doubtful; one outlet: set to be fit — CONFLICT, lean OUT on the squad report). Chris Smalling (knee — not in Porto's UCL squad). Gabri Veiga and William Gomes picked up knocks at Santa Clara but are expected to recover. Absorption: Liverpool's midfield runs through Mac Allister with Gravenberch out; Porto's attack runs through Samu with Giménez out.",
+     "Projected lineups (UEFA)": "Liverpool (4-2-3-1): Alisson Becker; Araújo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Muñoz, Wirtz, Ngumoha; Isak. Porto (4-3-3): Diogo Costa; Alberto Costa, Kiwior, Bednarek, Sanusi; Froholdt, Rosario, Gabriel Veiga; Pepê, André Silva, Sainz.",
+     "Script": "The response game: Liverpool lost 3-0 at Chelsea on Saturday and Iraola is expected to rotate heavily, with Barcola and Mac Allister starting tonight because both are suspended for Saturday's Leeds game. Porto arrive with a perfect Primeira Liga start only just ended (2-2 at Santa Clara) and a striker in Samu who has scored off the bench in 2 UCL games. The Liverpool win is the lean; the margin is not, and the goals read is nearly as strong.",
+     "Sentiment check": "Consensus: Liverpool clear favourites (~1.44–1.54; Porto 6.00–6.50, draw 4.50–4.93). Sports Mole calls 3-2, RotoWire 2-1, TNT 2-1. The market's own xG is 2.27–1.02 (total 3.29), Over 2.5 at 63%. The fashionable pick is Liverpool + goals, not the Liverpool margin. Trap flagged: the price assumes normal Liverpool, but Iraola is rotating after a 3-0 defeat and the XI is genuinely uncertain (Isak vs Koumas, Nyoni vs Szoboszlai, Muñoz vs Barcola) — re-verify the XI before trusting any margin.",
+     "Style clash": "Iraola's Liverpool, high-tempo at Anfield through Wirtz and the wide men, vs Farioli's Porto, who build through Veiga and Froholdt and finish through Samu. Key matchup: Liverpool's rotated midfield (Nyoni or Szoboszlai beside Mac Allister) vs Porto's settled three.",
+     "Top assist candidates": "Florian Wirtz (Liverpool) — the creative link. Alexis Mac Allister (Liverpool) — set pieces and tempo. Pepê (Porto) — wide supply. Gabriel Veiga (Porto) — midfield creator.",
+     "Top scorer candidates": "Alexander Isak (Liverpool) 40–45% — 3 UCL goals, joint-top Liverpool scorer in the competition. Samu Aghehowa (Porto) 35–40% — scored off the bench in 2 UCL games; leads the line if Giménez is out. Florian Wirtz (Liverpool) 30–35%. Bradley Barcola (Liverpool) 30–35% if he starts. Pepê (Porto) 25–35%.",
+     "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market confrontation: **flag the split** — US books post a 3.5 total (Over +120 to +148) while European books post 2.5–3.0 (Over 2.5 1.50–1.58). The desk sits at ~3.0, between the two; do not mix them.",
+     "UCL so far": "Liverpool 5th, 12 pts (4-0-1, 17-10). Porto 22nd, 6 pts (2-0-3). Liverpool are pushing for a top-8 finish for a third straight season; Porto need points to hold a play-off place.",
+     "Win by 2+": "Liverpool LEAN (weak) — the biggest market mismatch on the slate, but rotation after the Chelsea defeat and Porto's domestic form cap the margin read."
+    },
+    "g": "Liverpool vs Porto",
+    "inPlay": false,
+    "ladder": {
+     "expected": 3.0,
+     "game": "Liverpool vs Porto",
+     "over15": "STRONG",
+     "over25": "STRONG",
+     "over35": "LEAN"
+    },
+    "time": "3:00 PM ET",
+    "venue": "Anfield, Liverpool"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN YES — PSV score at home in Europe and Atlético score freely; the counterweight that blocks STRONG is Atlético's 3 straight UCL away defeats (they concede away) against PSV without Mijnans (they score less).",
+     "Draw watch": "Draw live as the secondary shape — most likely scoreline PSV 1-2 Atlético Madrid, with 1-1 live behind it.",
+     "First-half goal": "Likely — PSV's home games open up and Atlético score early away in this competition when they do score.",
+     "Form": "PSV: UCL form D L W L L (1-1-3, GF 4–GA 9). Last game: W 2-1 at AZ Alkmaar (Sat) — second straight Eredivisie win. 28th in last season's league phase. Atlético: UCL 2-1-2, GF 6–GA 5. Last game: L 6-5 vs Real Betis at home (Sun) — one of the most extraordinary La Liga matches in recent memory. Won their last 6 UCL home games; lost their last 3 UCL away games. Last-5 all-competitions W-D-L not fully consolidated for either side — do not quote.",
+     "Goalkeeper saves": "Matěj Kovář (PSV) HIGH 🔥 — Atlético's volume (Álvarez + Grimaldo + wide supply). Jan Oblak (Atlético Madrid) MID — PSV score at home in Europe, but without Mijnans their finishing is thinner.",
+     "Header": "PSV Eindhoven vs Atlético de Madrid, 3:00 PM ET, Philips Stadion, Eindhoven. UEFA Champions League, league phase, Matchday 6. Coaches: Peter Bosz (PSV) vs Diego Simeone (Atlético).",
+     "Injuries / absences": "PSV OUT: Sven Mijnans (calf — club confirmed he will miss the rest of 2026; UEFA lists him OUT. Sports Mole's preview says he will play — STALE, disregard), Mauro Júnior (groin), Sami Ouaissa (knee), Alassane Pléa (per Sports Mole/soccernews; not on UEFA's list), Jerdy Schouten (per Sports Mole), Adamo Nagalo (per Sports Mole). DOUBT: none listed by UEFA. Atlético OUT: Ademola Lookman (knee), Alexander Sørloth (muscular), Cristian Romero (personal). Marc Pubill is available after serving a domestic suspension and scored vs Betis. Absorption: PSV's attack loses its leading scorer (Mijnans, 10 goals + 6 assists in 19 apps) and runs through Til (8 goals) and Pepi; Atlético's runs through Álvarez, pushing to start after a substitute appearance vs Betis. Note: one odds feed lists \"Morten Hjulmand suspended\" for Atlético — Hjulmand plays for Sporting, not Atlético; disregarded as an error.",
+     "Projected lineups (UEFA)": "PSV (4-4-2): Kovář; Dest, Geertruida, Obispo, Kostić; Sano, Til, Wanner; Perišić, Pepi, Van Bommel. Atlético (4-4-2): Oblak; Llorente, Le Normand, Háncko, Grimaldo; Simeone, Barrios, Koke, Cardoso, Álex Baena; Alvarez.",
+     "Script": "The H2H hoodoo game: PSV have never beaten Atlético in 7 meetings (5 Atlético wins, 2 draws) and sit 30th with 4 points, without their leading scorer Mijnans. Atlético just lost 6-5 at home to Betis and have lost their last 3 UCL away games — but they have won their last 6 UCL home games and their attack travels better than their away record suggests. The Atlético win is the lean; the goals read is nearly as strong.",
+     "Sentiment check": "Consensus: Atlético favourites (~1.95; PSV ~3.40–3.80, draw ~4.00). Sports Mole, SoccerNews and Toffeeweb all call 1-2. The fashionable pick is the Atlético win + BTTS. Trap flagged: Atlético's away UCL record (lost last 3) against PSV's home European record (1 defeat in their last 13) — the price assumes the H2H hoodoo holds, and PSV's home scoring is the live counterweight.",
+     "Style clash": "Bosz's PSV, high-energy at home through Dest and Perišić, vs Simeone's Atlético, who defend deep away and break through Álvarez and Grimaldo. Key matchup: PSV's home scoring (goals in 17 of their last 18 home European games) vs an Atlético defence that has conceded in 3 straight UCL away defeats.",
+     "Top assist candidates": "Ivan Perišić (PSV) — wide supply. Sergiño Dest (PSV) — ball progression from right-back. Alejandro Grimaldo (Atlético Madrid) — set pieces and delivery. Koke (Atlético Madrid) — tempo. Álex Baena (Atlético Madrid) — if he starts.",
+     "Top scorer candidates": "Julián Álvarez (Atlético Madrid) 40–45% — in exceptional UCL form, leading Atlético's attack. Ricardo Pepi (PSV) 30–35%. Guus Til (PSV) 30–35% — 8 goals + 3 assists this season. Ivan Perišić (PSV) 25–35%. Alejandro Grimaldo (Atlético Madrid) 25–35% — set pieces.",
+     "Totals ladder": "Expected total ~2.7. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market confrontation: aligned — Over 2.5 is the lean and the desk's ~2.7 sits with the market; the H2H (PSV 1 goal in 6 meetings per one feed) is the counterweight on the total, not a reason to take the under.",
+     "UCL so far": "Atlético de Madrid 18th, 7 pts (2-1-2, 6-5). PSV Eindhoven 30th, 4 pts (1-1-3, 4-9). Atlético need a win to hold a play-off place; PSV are 2 points behind 24th-placed Villarreal and need a result to stay alive.",
+     "Win by 2+": "Neither — the modal previews are 1-2; Atlético's away record does not support a margin."
+    },
+    "g": "PSV Eindhoven vs Atlético de Madrid",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.7,
+     "game": "PSV Eindhoven vs Atlético de Madrid",
+     "over15": "STRONG",
+     "over25": "LEAN",
+     "over35": "COIN FLIP"
+    },
+    "time": "3:00 PM ET",
+    "venue": "Philips Stadion, Eindhoven"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN NO — Lille have failed to score in both UCL away games and Stuttgart's home European record is strong (unbeaten in 6); the counterweight is Stuttgart's patched defence after conceding 5 at Elversberg.",
+     "Draw watch": "Draw live as the secondary shape — most likely scoreline Stuttgart 1-0 Lille, with 1-1 live behind it (one model desk makes the draw 51.6%).",
+     "First-half goal": "Unlikely-ish — both sides average under 1.5 goals per game in this competition and Lille's away games stay tight early.",
+     "Form": "Stuttgart: UCL form W W D L L (2-1-2, GF 7–GA 6). 1 win in their last 5 games; last game L 5-2 at Elversberg (Sat) with 65% of the ball. Back-to-back 2-0 UCL losses to Galatasaray and Inter. Unbeaten in their last 6 European home group-stage games (W5 D1). Lille: UCL form L L L D W (1-1-3, GF 6–GA 11). Matchday 5: beat Bayern Munich — arguably the biggest upset of the round. Last game: D vs Auxerre (32 shots, scored once). Failed to score in both UCL away games; won 1 of their last 6 away matches in all competitions (D2 L3).",
+     "Goalkeeper saves": "Dennis Seimen (Stuttgart) LOW-MID — Lille's blunt away attack (scoreless in both UCL away games). Berke Özer (Lille) HIGH — Demirović's volume (4 goals in 253 minutes) and Stuttgart's home scoring.",
+     "Header": "VfB Stuttgart vs Lille, 3:00 PM ET, MHPArena, Stuttgart. UEFA Champions League, league phase, Matchday 6. Coaches: Sebastian Hoeneß (Stuttgart) vs Davide Ancelotti (Lille).",
+     "Injuries / absences": "Stuttgart OUT: Jeff Chabot (thigh), Janik Spalt (hip). DOUBT: Finn Jeltsch (muscular), Maximilian Mittelstädt (muscular), Ramon Hendriks (foot). Lille OUT: Hamza Igamane (knee/ACL), Tiago Santos (knee/ACL), Tanguy Nianzou (leg). Absorption: Stuttgart's defence is patched (Jeltsch/Mittelstädt/Hendriks all doubts); Lille's attack runs through Ueda (2 UCL goals) and Diaoune (2 UCL goals) with Giroud reduced to a bit-part role (80 minutes in 5 apps).",
+     "Projected lineups (UEFA)": "Stuttgart (3-4-1-2): Seimen; Vagnoman, Jaquez, Al-Dakhil, Assignon; Prömel, Stiller; Leweling, El Khannouss, Führich; Demirović. Lille (4-3-3): Berke Özer; Goffi, Ngoy, Alexsandro, Verdonk; Mukau, Bentaleb, André; Mbappé, Ueda, Haraldsson.",
+     "Script": "The low-total game of the 3:00 PM wave: both sides average under 1.5 goals per game in this competition (Stuttgart 7 in 5, Lille 6 in 5), Lille have failed to score in both UCL away games, and Stuttgart have 1 win in 5 after a 5-2 defeat at Elversberg. The Stuttgart win is the lean on home advantage and Demirović's form; the Under 2.5 is the stronger read.",
+     "Sentiment check": "Consensus: Stuttgart favourites (~2.01; Lille ~3.70, draw ~4.03). Sports Mole calls 2-1, Squawka 1-0, one model desk makes the draw 51.6% (Stuttgart 30%, Lille 18.4%). The fashionable pick is Stuttgart + Under 2.5. Trap flagged: Stuttgart just lost 5-2 at Elversberg and Lille just beat Bayern — the price assumes the home favourite holds, and Lille's volume (32 shots vs Auxerre) is the live counterweight if their finishing turns.",
+     "Style clash": "Hoeneß's Stuttgart, built around Demirović's finishing and Stiller's tempo, vs Ancelotti's Lille, who create volume (32 shots vs Auxerre) but convert once. Key matchup: Demirović (4 UCL goals in 253 minutes) vs a Lille defence that has conceded 11 in 5 UCL games.",
+     "Top assist candidates": "Angelo Stiller (Stuttgart) — 2 assists from deep. Bilal El Khannouss (Stuttgart) — the link behind Demirović. Hákon Arnar Haraldsson (Lille) — 7 chances created, the standout creative number. Deniz Undav (Stuttgart) — 2 assists in the league stage.",
+     "Top scorer candidates": "Ermedin Demirović (Stuttgart) 45–50% — 4 UCL goals in 253 minutes, a club record; 4 of Stuttgart's 7 UCL goals. Deniz Undav (Stuttgart) 30–35% — 1 goal + 2 assists in the league stage; benched in the UEFA XI, started in ScoreBat's. Ayase Ueda (Lille) 30–35% — 2 UCL goals. Bilal El Khannouss (Stuttgart) 25–35%. Soriba Diaoune (Lille) 20–30% — 2 UCL goals.",
+     "Totals ladder": "Expected total ~2.3. Over 1.5 STRONG · Over 2.5 AGAINST · Over 3.5 AGAINST. Market confrontation: aligned — both sides average under 1.5 goals per game in this competition; the desk sits at ~2.3, below the market's implied total, on Lille's away scoring record.",
+     "UCL so far": "Stuttgart 17th, 7 pts (2-1-2, 7-6). Lille 29th, 4 pts (1-1-3, 6-11). Stuttgart sit 3 points behind 8th-placed Manchester City with a game in hand on the top 8; Lille need points to stay in the play-off race.",
+     "Win by 2+": "Neither — the modal previews are 1-0 and 2-1; Stuttgart's recent form (1 win in 5) does not support a margin."
+    },
+    "g": "VfB Stuttgart vs Lille",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.3,
+     "game": "VfB Stuttgart vs Lille",
+     "over15": "STRONG",
+     "over25": "AGAINST",
+     "over35": "AGAINST"
+    },
+    "time": "3:00 PM ET",
+    "venue": "MHPArena, Stuttgart"
    }
   ],
   "gkSaves": [
    {
-    "game": "Viking FK vs Feyenoord",
-    "level": "MID",
-    "note": "Feyenoord's attack is depleted",
-    "player": "Østbø",
-    "team": "Viking"
-   },
-   {
-    "game": "Viking FK vs Feyenoord",
-    "level": "HIGH",
-    "note": "Viking's home volume (7 shots in the first 25 minutes)",
-    "player": "Kastenmeier",
-    "team": "Feyenoord"
-   },
-   {
-    "game": "Villarreal CF vs Sabah",
-    "level": "MID",
-    "note": "Sabah scored in the first half",
-    "player": "Luiz Júnior",
-    "team": "Villarreal"
-   },
-   {
-    "game": "Villarreal CF vs Sabah",
-    "level": "HIGH",
-    "note": "Villarreal's home volume (5 shots to Sabah's 1 in the first 30 minutes)",
-    "player": "Pokatilov",
-    "team": "Sabah"
-   },
-   {
-    "game": "AEK Athens vs Galatasaray",
-    "level": "MID",
-    "note": "Gala's attack is in form but Osimhen/Leão are out",
-    "player": "Thomas Strakosha",
-    "team": "AEK"
-   },
-   {
-    "game": "AEK Athens vs Galatasaray",
-    "level": "MID",
-    "note": "AEK score at home domestically, but their UCL attack is thin (5 goals in 5); 17 saves in 5 UCL games already",
-    "player": "Uğurcan Çakır",
-    "team": "Galatasaray"
-   },
-   {
-    "game": "AS Roma vs Sporting CP",
-    "level": "MID",
-    "note": "Suárez is the one Sporting threat, but Roma concede at home (3-4 vs Real Madrid in this competition)",
-    "player": "Mile Svilar",
-    "team": "Roma"
-   },
-   {
-    "game": "AS Roma vs Sporting CP",
-    "level": "HIGH",
-    "note": "Roma's home volume (7 goals in 2 UCL home games; Malen's 47 shots in Serie A)",
-    "player": "Kaique Pereira",
-    "team": "Sporting"
-   },
-   {
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "level": "HIGH",
-    "note": "PSG's volume (30 goals in 10)",
-    "player": "Zion Suzuki",
-    "team": "Villa"
-   },
-   {
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "level": "MID",
-    "note": "Villa's home volume in Europe is real, but their recent scoring has cooled (7 goals in 5)",
-    "player": "Matvey Safonov",
-    "team": "PSG"
-   },
-   {
-    "game": "FC Barcelona vs Manchester City",
-    "level": "MID",
-    "note": "City score in 7 straight, but Barça's home games are usually decided by their own volume",
-    "player": "Joan García",
-    "team": "Barcelona"
-   },
-   {
-    "game": "FC Barcelona vs Manchester City",
-    "level": "HIGH",
-    "note": "Barça's volume (18 goals in 5, Raphinha central)",
-    "player": "Gianluigi Donnarumma",
-    "team": "Man City"
-   },
-   {
-    "game": "Bayern Munich vs Slavia Prague",
-    "level": "LOW",
-    "note": "Slavia score 1.0/game in the UCL with their scorers out/doubtful",
-    "player": "Sven Ulreich",
-    "team": "Bayern"
-   },
-   {
-    "game": "Bayern Munich vs Slavia Prague",
-    "level": "HIGH",
-    "note": "Bayern's home volume (5-0 vs Bodø/Glimt in this competition); 8 clean sheets in 15 league apps is the domestic counterweight",
-    "player": "Jakub Markovič",
-    "team": "Slavia"
-   },
-   {
-    "game": "Manchester United vs RB Leipzig",
-    "level": "HIGH",
-    "note": "Leipzig's attack (31 goals in the last 10) against a defence that conceded 13 in 5",
-    "player": "Senne Lammens",
-    "team": "Man Utd"
-   },
-   {
-    "game": "Manchester United vs RB Leipzig",
-    "level": "HIGH",
-    "note": "Utd's home UCL volume (7 goals in 2 home games); Nyland started the last 2 and may keep the shirt",
-    "player": "Maarten Vandevoordt",
-    "team": "RB Leipzig"
-   },
-   {
-    "game": "SSC Napoli vs Club Brugge",
+    "game": "Real Betis vs Como",
     "level": "MID-HIGH",
-    "note": "Brugge score away freely (18 straight away matches)",
-    "player": "Vanja Milinković-Savić",
-    "team": "Napoli"
+    "note": "Como's volume (20 goals in 5 UCL games)",
+    "player": "Álvaro Valles",
+    "team": "Betis"
    },
    {
-    "game": "SSC Napoli vs Club Brugge",
+    "game": "Real Betis vs Como",
+    "level": "HIGH",
+    "note": "Betis's home volume (just scored 6 at Atlético)",
+    "player": "Jean Butez",
+    "team": "Como"
+   },
+   {
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
     "level": "MID",
-    "note": "Napoli are dour domestically (4 goals in 5) but De Bruyne's return lifts the supply",
-    "player": "Yann Sommer",
-    "team": "Club Brugge"
+    "note": "Shakhtar's scoring drought (4 goals in 5 UCL games) caps the volume, but Slovan's defence leaks",
+    "player": "Takáč",
+    "team": "Slovan"
+   },
+   {
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
+    "level": "LOW",
+    "note": "Slovan have scored 1 goal in 5 UCL games",
+    "player": "Riznyk",
+    "team": "Shakhtar"
+   },
+   {
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "level": "MID",
+    "note": "Athletic create chances but are missing their two best finishers",
+    "player": "Emil Audero",
+    "team": "Rayo"
+   },
+   {
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "level": "MID",
+    "note": "Rayo's home volume is real, but 66 minutes caps the shot count",
+    "player": "Unai Simón",
+    "team": "Athletic"
+   },
+   {
+    "game": "Arsenal vs Real Madrid",
+    "level": "MID-HIGH",
+    "note": "Real Madrid's volume (18 goals in 5 UCL games)",
+    "player": "David Raya",
+    "team": "Arsenal"
+   },
+   {
+    "game": "Arsenal vs Real Madrid",
+    "level": "HIGH",
+    "note": "Arsenal's home volume and set-piece threat",
+    "player": "Thibaut Courtois",
+    "team": "Real Madrid"
+   },
+   {
+    "game": "Borussia Dortmund vs Inter",
+    "level": "MID-HIGH",
+    "note": "Inter's volume against a patched Dortmund back line",
+    "player": "Gregor Kobel",
+    "team": "Borussia Dortmund"
+   },
+   {
+    "game": "Borussia Dortmund vs Inter",
+    "level": "MID",
+    "note": "Dortmund's home volume through Guirassy",
+    "player": "Josep Martínez",
+    "team": "Inter"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "level": "MID-HIGH",
+    "note": "Fenerbahçe's volume (29 shots in their last game)",
+    "player": "Lukas Jungwirth",
+    "team": "LASK"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "level": "MID",
+    "note": "LASK's home volume (10 goals in 5 UCL games)",
+    "player": "Ederson",
+    "team": "Fenerbahçe"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "level": "HIGH",
+    "note": "Bodø/Glimt's volume (17 goals in 5 games); Risser has conceded 15 goals in his last 3 UCL appearances",
+    "player": "Robin Risser",
+    "team": "Lens"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "level": "MID",
+    "note": "Lens's volume (25 shots vs Le Havre) but blunt finishing",
+    "player": "Nikita Haikin",
+    "team": "Bodø/Glimt"
+   },
+   {
+    "game": "Liverpool vs Porto",
+    "level": "MID",
+    "note": "Porto's attack (Samu + Pepê) is live, but Liverpool concede at home in this competition (10 in 5)",
+    "player": "Alisson Becker",
+    "team": "Liverpool"
+   },
+   {
+    "game": "Liverpool vs Porto",
+    "level": "HIGH",
+    "note": "Liverpool's home volume (17 goals in 5 UCL games)",
+    "player": "Diogo Costa",
+    "team": "Porto"
+   },
+   {
+    "game": "PSV Eindhoven vs Atlético de Madrid",
+    "level": "HIGH",
+    "note": "Atlético's volume (Álvarez + Grimaldo + wide supply)",
+    "player": "Matěj Kovář",
+    "team": "PSV"
+   },
+   {
+    "game": "",
+    "level": "MID",
+    "note": "PSV score at home in Europe, but without Mijnans their finishing is thinner",
+    "player": "Jan Oblak",
+    "team": "Atlético Madrid"
+   },
+   {
+    "game": "VfB Stuttgart vs Lille",
+    "level": "LOW",
+    "note": "MID — Lille's blunt away attack (scoreless in both UCL away games)",
+    "player": "Dennis Seimen",
+    "team": "Stuttgart"
+   },
+   {
+    "game": "VfB Stuttgart vs Lille",
+    "level": "HIGH",
+    "note": "Demirović's volume (4 goals in 253 minutes) and Stuttgart's home scoring",
+    "player": "Berke Özer",
+    "team": "Lille"
    }
   ],
   "highConviction": [
    {
+    "game": "",
+    "kind": "note",
+    "note": "Mbappé anytime (Real Madrid, ~2.90) — 6 UCL goals, the competition's joint-top scorer, and Real have scored in every UCL game (18 in 5). The price is the underdog's, not the favourite's — Real are ~2.90 away at an unbeaten Arsenal — and the leg is conditional on Mbappé starting after his thigh problem. If he is benched, the leg dies and Vinícius becomes the Real scorer read.",
+    "player": "",
+    "team": "",
+    "tier": "🔥"
+   },
+   {
+    "game": "",
+    "kind": "note",
+    "note": "Douvikas anytime (Como, ~2.60) — 6 UCL goals at a 60% shot conversion, leading a Como attack that has scored 20 in 5 UCL games, against a Betis side that has conceded 6 in 5 in Europe and just shipped 5 at home to Atlético. The game is a pick-'em (both ~2.50–2.64), so the scorer read is stronger than either side.",
+    "player": "",
+    "team": "",
+    "tier": "🔥"
+   },
+   {
     "fav": "~1.95",
-    "game": "FC Barcelona vs Manchester City",
+    "game": "",
     "kind": "scorer",
-    "note": "25 in 19, central striker, pens; City's defence concedes and Barça's attack is the hottest on the slate.",
-    "player": "Raphinha",
-    "team": "Barcelona",
-    "tier": "🔥"
-   },
-   {
-    "fav": "~1.53",
-    "game": "AS Roma vs Sporting CP",
-    "kind": "scorer",
-    "note": "5 UCL goals in 4 straight apps; Roma must win, at home, against a Sporting side whose scoring behind Suárez is thin.",
-    "player": "Malen",
-    "team": "Roma",
-    "tier": "🔥"
-   },
-   {
-    "fav": "~1.18",
-    "game": "Bayern Munich vs Slavia Prague",
-    "kind": "scorer",
-    "note": "with Kane out (ankle, out until spring), Olise is the focal point (7g 3a in 11 league apps, 40 shots); Slavia's UCL attack is depleted. The win is STRONG; the margin is not (Bayern cooled: 1-0, 0-0, 1-1 in their last three league games).",
-    "player": "Olise",
-    "team": "Bayern",
+    "note": "in exceptional UCL form leading Atlético's attack, against a PSV side 30th in the table, without their leading scorer Mijnans (calf, out for the rest of 2026), and with a defence that has conceded 9 in 5 UCL games. The counterweight: Atlético have lost their last 3 UCL away games.",
+    "player": "Álvarez",
+    "team": "Atlético Madrid",
     "tier": "STRONG"
    },
    {
-    "fav": "~1.85–2.04",
-    "game": "Aston Villa vs Paris Saint-Germain",
+    "fav": "~1.50",
+    "game": "Liverpool vs Porto",
     "kind": "scorer",
-    "note": "4 goals in 4 UCL apps, penalty taker; Villa are draw-heavy and leaky (23 conceded in 14 league games). The counterweight: PSG's attack is injury-ravaged (Kvaratskhelia + Doué ACL, out for the season; Fabián Ruiz out) and the price has drifted toward Villa.",
-    "player": "Dembélé",
-    "team": "PSG",
+    "note": "Liverpool's joint-top UCL scorer (3 goals) at home against a Porto side that has conceded freely on the road in Europe, with Liverpool expected to score ~2.3 by the market's own xG. The counterweight: rotation — Koumas may start ahead of him, so re-verify the XI.",
+    "player": "Isak",
+    "team": "Liverpool",
     "tier": "STRONG"
    },
    {
-    "game": "Aston Villa vs Paris Saint-Germain",
+    "game": "LASK vs Fenerbahçe",
     "kind": "goals",
-    "note": "both sides score and concede in this matchup; the PSG win at ~1.85 is the vulnerable part, the goals are the read.",
+    "note": "LASK are 10-10 and Fenerbahçe 7-11 in the UCL, Fenerbahçe's European games average 3.6 goals, and BTTS is ~1.44. The side is a coin flip (models split), the goals are the read.",
     "player": "",
     "team": "",
     "tier": "STRONG"
    },
    {
-    "fav": "~1.80–1.94",
-    "game": "SSC Napoli vs Club Brugge",
+    "game": "Lens vs Bodø/Glimt",
+    "kind": "goals",
+    "note": "Lens have conceded 19 in 5 UCL games (joint-most) and Bodø/Glimt have conceded 9 in 2 UCL away games; the total line sits at 3.5. The side is a pick-'em; the goals are the read.",
+    "player": "",
+    "team": "",
+    "tier": "STRONG"
+   },
+   {
+    "fav": "~2.01",
+    "game": "VfB Stuttgart vs Lille",
     "kind": "scorer",
-    "note": "6 goals all competitions, 3 in 4 UCL apps, with De Bruyne back to supply him. Trap flagged: Napoli are 28th in the UCL table, winless in 3, and Brugge have already won 4-3 at Inter and 2-1 at PSV — this is the weakest favourite-side leg on the slate.",
-    "player": "McTominay",
-    "team": "Napoli",
+    "note": "4 UCL goals in 253 minutes, a club record, against a Lille side that has failed to score in both UCL away games and sits on -5 goal difference. The counterweight: Stuttgart have 1 win in 5 and just lost 5-2 at Elversberg.",
+    "player": "Demirović",
+    "team": "Stuttgart",
     "tier": "LEAN"
    },
    {
-    "fav": "~2.00–2.08",
-    "game": "Manchester United vs RB Leipzig",
+    "fav": "~2.38",
+    "game": "LASK vs Fenerbahçe",
     "kind": "scorer",
-    "note": "brace in 8' + 10' vs Coventry, 3g 2a; the trap is the side itself (Utd 19th in the Premier League, conceded 13 in 5) — the goals read (Over 2.5 / BTTS) is stronger than the Utd win.",
-    "player": "Cunha",
-    "team": "Man Utd",
+    "note": "4 UCL goals, 2 assists and 14 chances created in 762 minutes, the clear focal point against a LASK side that concedes 2.0 goals per game in the UCL. The counterweight: the side itself is a coin flip and Greenwood's support (Muriqi, Aktürkoğlu) shares the volume.",
+    "player": "Greenwood",
+    "team": "Fenerbahçe",
     "tier": "LEAN"
    }
   ],
   "meta": {
-   "cardStatus": "Dec 8, 2026 deep scout loaded · UEFA Champions League, Matchday 6 · 9 matches",
-   "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV. 2 early games in play at scout time.",
-   "title": "Dec 8, 2026 — UEFA Champions League, Matchday 6 · 9 matches"
+   "cardStatus": "Dec 9, 2026 deep scout loaded · UEFA Champions League, Matchday 6 · 10 matches",
+   "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV.",
+   "title": "Dec 9, 2026 — UEFA Champions League, Matchday 6 · 10 matches"
   },
   "moneylines": [
    {
-    "game": "Bayern Munich vs Slavia Prague",
-    "note": "Slavia winless in Europe, depleted attack with Chorý out and Sturm/Provod doubtful; the counterweight is Bayern's own absences — Kane, Neuer, Musiala — and the cooled scoring, which caps the margin read, not the win",
-    "odds": "1.18–1.21",
-    "pick": "Bayern",
-    "tier": "STRONG"
-   },
-   {
-    "game": "AS Roma vs Sporting CP",
-    "note": "home scoring + must-win; Sporting 9th and unbeaten away in Europe defensively block STRONG, and one model outright favours Sporting",
-    "odds": "1.53",
-    "pick": "Roma",
+    "game": "Liverpool vs Porto",
+    "note": "home, 12 pts vs 6, expected ~2.3 goals by the market's xG; rotation after the Chelsea 3-0 is the cap",
+    "odds": "1.44–1.54",
+    "pick": "Liverpool",
     "tier": "LEAN"
    },
    {
-    "game": "FC Barcelona vs Manchester City",
-    "note": "8 straight wins, 3-0 at home vs City in H2H; Yamal + Pedri + de Jong out and City's 7-game scoring run block STRONG, and the price has drifted from 1.73 to ~1.95",
-    "odds": "1.95–2.02",
-    "pick": "Barcelona",
+    "game": "Atlético Madrid vs PSV",
+    "note": "PSV 30th and without Mijnans; Atlético have lost their last 3 UCL away games",
+    "odds": "1.95",
+    "pick": "Atlético Madrid",
     "tier": "LEAN"
    },
    {
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "note": "9-1-0 in their last 10, 10 straight Ligue 1 wins; Kvaratskhelia + Doué ACLs, Fabián Ruiz out, and Villa unbeaten at home in Europe block STRONG",
-    "odds": "1.85–2.04",
-    "pick": "PSG",
+    "game": "VfB Stuttgart vs Lille",
+    "note": "home and Lille scoreless in both UCL away games; Stuttgart have 1 win in 5",
+    "odds": "2.01",
+    "pick": "Stuttgart",
     "tier": "LEAN"
    },
    {
-    "game": "SSC Napoli vs Club Brugge",
-    "note": "Napoli ~1.80 on home + De Bruyne returning, but 28th in the table and winless in 3 vs a Brugge side that won at Inter and PSV — the goals read is the lean, not the side",
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
+    "note": "Slovan 0 pts and 1-19; Shakhtar have failed to score in 5 of their last 6 matches, the weakest LEAN on the board",
+    "odds": "1.63–1.73",
+    "pick": "Shakhtar Donetsk",
+    "tier": "LEAN"
+   },
+   {
+    "game": "Arsenal vs Real Madrid",
+    "note": "both unbeaten; draw the modal",
     "odds": "",
     "pick": "",
     "tier": "COIN FLIP"
    },
    {
-    "game": "Manchester United vs RB Leipzig",
-    "note": "Utd ~2.00 on home UCL form 2-0-0, but 19th in the Premier League and conceding 13 in 5 vs the Bundesliga's best attack",
+    "game": "Real Betis vs Como",
+    "note": "pick-'em; both on 12 pts",
     "odds": "",
     "pick": "",
     "tier": "COIN FLIP"
    },
    {
-    "game": "AEK Athens vs Galatasaray",
-    "note": "pick-'em; AEK's home fortress vs Gala's 3 straight UCL wins",
+    "game": "Borussia Dortmund vs Inter",
+    "note": "both 9–10 pts; Dortmund's illness crisis against Inter's missing spine",
+    "odds": "",
+    "pick": "",
+    "tier": "COIN FLIP"
+   },
+   {
+    "game": "Lens vs Bodø/Glimt",
+    "note": "pick-'em; form says Bodø, home says Lens",
+    "odds": "",
+    "pick": "",
+    "tier": "COIN FLIP"
+   },
+   {
+    "game": "LASK vs Fenerbahçe",
+    "note": "models split; Squawka and NNU like LASK, ScoreBat and the market like Fenerbahçe",
+    "odds": "",
+    "pick": "",
+    "tier": "COIN FLIP"
+   },
+   {
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "note": "resumed fixture; models split",
     "odds": "",
     "pick": "",
     "tier": "COIN FLIP"
@@ -6763,176 +6937,194 @@
   ],
   "scorers": [
    {
-    "est": "~50–55%",
-    "game": "FC Barcelona vs Manchester City",
-    "player": "Raphinha",
-    "team": "Barcelona",
+    "est": "~50%",
+    "game": "Arsenal vs Real Madrid",
+    "player": "Kylian Mbappé",
+    "team": "Real Madrid",
     "tier": "🔥"
    },
    {
     "est": "~50%",
-    "game": "AS Roma vs Sporting CP",
-    "player": "Malen",
-    "team": "Roma",
+    "game": "Real Betis vs Como",
+    "player": "Anastasios Douvikas",
+    "team": "Como",
     "tier": "🔥"
    },
    {
     "est": "45–50%",
-    "game": "Bayern Munich vs Slavia Prague",
-    "player": "Olise",
-    "team": "Bayern",
+    "game": "Borussia Dortmund vs Inter",
+    "player": "Serhou Guirassy",
+    "team": "Borussia Dortmund",
     "tier": ""
    },
    {
     "est": "45–50%",
-    "game": "AS Roma vs Sporting CP",
-    "player": "Luis Suárez",
-    "team": "Sporting",
+    "game": "VfB Stuttgart vs Lille",
+    "player": "Ermedin Demirović",
+    "team": "Stuttgart",
     "tier": ""
    },
    {
     "est": "40–45%",
-    "game": "Aston Villa vs Paris Saint-Germain",
-    "player": "Dembélé",
-    "team": "PSG",
+    "game": "Liverpool vs Porto",
+    "player": "Alexander Isak",
+    "team": "Liverpool",
     "tier": ""
    },
    {
     "est": "40–45%",
-    "game": "FC Barcelona vs Manchester City",
-    "player": "Haaland",
-    "team": "Man City",
+    "game": "",
+    "player": "Julián Álvarez",
+    "team": "Atlético Madrid",
+    "tier": ""
+   },
+   {
+    "est": "40–45%",
+    "game": "LASK vs Fenerbahçe",
+    "player": "Mason Greenwood",
+    "team": "Fenerbahçe",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "AEK Athens vs Galatasaray",
-    "player": "Batrakov",
-    "team": "Galatasaray",
+    "game": "Lens vs Bodø/Glimt",
+    "player": "Florian Thauvin",
+    "team": "Lens",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "Manchester United vs RB Leipzig",
-    "player": "Nusa",
-    "team": "RB Leipzig",
+    "game": "Lens vs Bodø/Glimt",
+    "player": "Ole Blomberg",
+    "team": "Bodø/Glimt",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "SSC Napoli vs Club Brugge",
-    "player": "Tresoldi",
-    "team": "Club Brugge",
-    "tier": ""
-   },
-   {
-    "est": "35–40%",
-    "game": "SSC Napoli vs Club Brugge",
-    "player": "McTominay",
-    "team": "Napoli",
+    "game": "LASK vs Fenerbahçe",
+    "player": "Samuel Adeniran",
+    "team": "LASK",
     "tier": ""
    }
   ],
   "scores": [
    {
-    "game": "Bayern vs Slavia",
+    "game": "Stuttgart vs Lille",
     "pct": 11,
-    "score": "Bayern 2-0 Slavia"
+    "score": "Stuttgart 1-0 Lille"
    },
    {
-    "game": "AEK vs Galatasaray",
+    "game": "Arsenal vs Real Madrid",
     "pct": 10,
-    "score": "AEK 1-1 Galatasaray"
+    "score": "Arsenal 1-1 Real Madrid"
    },
    {
-    "game": "Roma vs Sporting",
+    "game": "Slovan Bratislava vs Shakhtar Donetsk",
+    "pct": 10,
+    "score": "Slovan Bratislava 0-1 Shakhtar Donetsk"
+   },
+   {
+    "game": "Rayo Vallecano vs Athletic Bilbao",
+    "pct": 10,
+    "score": "Rayo Vallecano 1-1 Athletic Bilbao"
+   },
+   {
+    "game": "Real Betis vs Como",
     "pct": 9,
-    "score": "Roma 2-1 Sporting"
+    "score": "Real Betis 2-1 Como"
    },
    {
-    "game": "Napoli vs Club Brugge",
+    "game": "Liverpool vs Porto",
     "pct": 9,
-    "score": "Napoli 2-1 Club Brugge"
+    "score": "Liverpool 2-1 Porto"
    },
    {
-    "game": "Barcelona vs Man City",
+    "game": "PSV vs Atlético Madrid",
+    "pct": 9,
+    "score": "PSV 1-2 Atlético Madrid"
+   },
+   {
+    "game": "Borussia Dortmund vs Inter",
     "pct": 8,
-    "score": "Barcelona 2-1 Man City"
+    "score": "Borussia Dortmund 2-2 Inter"
    },
    {
-    "game": "Aston Villa vs PSG",
+    "game": "Lens vs Bodø/Glimt",
     "pct": 8,
-    "score": "Aston Villa 1-2 PSG"
+    "score": "Lens 1-2 Bodø/Glimt"
    },
    {
-    "game": "Man Utd vs RB Leipzig",
+    "game": "LASK vs Fenerbahçe",
     "pct": 7,
-    "score": "Man Utd 2-2 RB Leipzig"
+    "score": "LASK 2-2 Fenerbahçe"
    }
   ],
   "totals": [
    {
-    "expected": 3.4,
-    "game": "Barcelona–Man City",
+    "expected": 3.0,
+    "game": "Arsenal–Real Madrid",
     "over25": "STRONG"
    },
    {
     "expected": 3.3,
-    "game": "Man Utd–RB Leipzig",
+    "game": "Real Betis–Como",
     "over25": "STRONG"
    },
    {
     "expected": 3.0,
-    "game": "Roma–Sporting",
-    "over25": "LEAN"
+    "game": "Liverpool–Porto",
+    "over25": "STRONG"
    },
    {
-    "expected": 3.0,
-    "game": "AEK–Galatasaray",
-    "over25": "LEAN"
+    "expected": 3.4,
+    "game": "LASK–Fenerbahçe",
+    "over25": "STRONG"
    },
    {
-    "expected": 2.9,
-    "game": "Aston Villa–PSG",
-    "over25": "LEAN"
+    "expected": 3.3,
+    "game": "Lens–Bodø/Glimt",
+    "over25": "STRONG"
    },
    {
     "expected": 2.8,
-    "game": "Napoli–Brugge",
+    "game": "Borussia Dortmund–Inter",
     "over25": "LEAN"
    },
    {
-    "expected": 2.6,
-    "game": "Bayern–Slavia",
-    "over25": "LEAN (capped)"
+    "expected": 2.7,
+    "game": "PSV–Atlético Madrid",
+    "over25": "LEAN"
    }
   ],
   "triggers": [
-   "AEK Varga (doubtful vs out vs bench — sources conflict) + Galatasaray shape (4-2-3-1 with Gül/Sara vs 3-4-2-1 with Sallai/Lemina)",
-   "Barcelona LB (Balde vs Cancelo) + Cancelo fitness",
-   "Man Utd centre-back (Maguire doubt, Heaven the cover)",
-   "Bayern GK (Ulreich expected; Urbig concussion) + Davies/Gnabry availability",
-   "Napoli CB (Rrahmani vs Badiashile)",
-   "Roma XI details (Balerdi vs Mancini; Dybala vs Mora)",
-   "PSG third forward (Ferran Torres vs Akliouche vs Godts vs Mayulu)"
+   "Mbappé start-or-bench at Real Madrid",
+   "Arsenal CB (Konsa vs Saliba) + striker (Havertz vs Gyökeres)",
+   "Liverpool front line (Isak vs Koumas) + midfield (Nyoni vs Szoboszlai) + wide (Muñoz vs Barcola)",
+   "Porto striker (Samu vs André Silva) + Giménez fitness",
+   "Dortmund illness returns (Anton, Ryerson, Beier)",
+   "Inter back line (Bisseck vs Pavard, Bisseck's fitness)",
+   "Betis striker (Hernández vs Parrott)",
+   "Como wide (Diao vs Baturina)",
+   "Slovan Šporar (OUT per UEFA vs starting per Sports Mole) + Camara fitness",
+   "Shakhtar Mendoza / Pedrinho availability",
+   "PSV Mijnans (confirmed OUT per UEFA — re-verify, one preview has him playing) + van Bommel",
+   "LASK GK Jungwirth (rib)",
+   "Fenerbahçe CB (Oppong vs Aké)",
+   "Lens Édouard (OUT per UEFA vs doubtful per Sports Mole)",
+   "Stuttgart defence (Jeltsch / Mittelstädt / Hendriks) + Undav bench vs start",
+   "Rayo Camello start"
   ],
   "winBy2": [
    {
-    "game": "Bayern Munich vs Slavia Prague",
-    "note": "the biggest mismatch on the slate, but capped: Kane + Musiala out, recent scoring cooled, Slavia unbeaten domestically with 9 clean sheets in 17. Handicap Bayern −2.5 is quoted at 2.05.",
-    "team": "Bayern",
+    "game": "Lens vs Bodø/Glimt",
+    "note": "the form mismatch on the slate (Bodø won 5 straight, 17-3; Lens conceded 19 in 5 UCL games), but Bodø have conceded 9 in 2 UCL away games and Lens are at home, which caps the margin read.",
+    "team": "Bodø/Glimt",
     "tier": "LEAN"
    },
    {
-    "game": "AS Roma vs Sporting CP",
-    "note": "Roma score in bunches at home (4-0, 5-1, 3-0 in recent home games); Sporting's 2 away UCL clean sheets are the counterweight.",
-    "team": "Roma",
-    "tier": "LEAN"
-   },
-   {
-    "game": "FC Barcelona vs Manchester City",
-    "note": "8 straight wins, 18 goals in their last 5; Yamal/Pedri out and City's scoring run keep it from stronger, and the modal preview is 2-1, not a rout.",
-    "team": "Barcelona",
+    "game": "Liverpool vs Porto",
+    "note": "the biggest market mismatch on the slate (Liverpool ~1.50), but rotation after the Chelsea defeat and Porto's domestic form (perfect league start until the weekend) cap the margin read.",
+    "team": "Liverpool",
     "tier": "LEAN"
    }
   ]
@@ -6991,5 +7183,5 @@
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
  ],
- "updatedAt": "2026-12-09T00:01:41.159829-05:00"
+ "updatedAt": "2026-12-09T05:10:29.589555-05:00"
 }
