@@ -127,12 +127,28 @@
     "sport": "football"
    },
    {
-    "entries": [],
+    "entries": [
+     {
+      "date": "2026-12-09",
+      "games": 3,
+      "label": "Dec 9, 2026",
+      "path": "reports/hockey/scout_2026-12-09.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-09.md"
+     }
+    ],
     "label": "Hockey",
     "sport": "hockey"
    },
    {
-    "entries": [],
+    "entries": [
+     {
+      "date": "2026-12-09",
+      "games": 0,
+      "label": "Dec 9, 2026",
+      "path": "reports/nba/scout_2026-12-09.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/nba/scout_2026-12-09.md"
+     }
+    ],
     "label": "NBA",
     "sport": "nba"
    },
@@ -162,13 +178,13 @@
     "sport": "football"
    },
    {
-    "emptyNote": "No hockey games today.",
+    "emptyNote": "No Top-prop or board rows qualify today.",
     "label": "Hockey",
     "rows": [],
     "sport": "hockey"
    },
    {
-    "emptyNote": "No NBA games scouted for today.",
+    "emptyNote": "No Top 10 Highest Conviction list printed in this scout — the tab stays empty until a scout builds one with real book lines.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -417,67 +433,67 @@
  "ice": {
   "allstar": [
    {
-    "g": "COL @ STL",
-    "note": "OUT (scout pass) — excluded everywhere",
-    "oppDefWorst": 13,
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
     "player": "Nathan MacKinnon",
-    "status": "OUT",
+    "status": "",
     "team": "COL",
-    "teamTotal": 3.5
+    "teamTotal": null
    },
    {
-    "g": "VGK @ MTL",
-    "note": "",
-    "oppDefWorst": 21,
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
     "player": "Cole Caufield",
     "status": "",
     "team": "MTL",
-    "teamTotal": 3.2
+    "teamTotal": null
    },
    {
-    "g": "EDM @ MIN",
-    "note": "",
-    "oppDefWorst": 29,
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
     "player": "Connor McDavid",
     "status": "",
     "team": "EDM",
-    "teamTotal": 3.1
+    "teamTotal": null
    },
    {
-    "g": "SEA @ SJS",
-    "note": "🟢 GREEN — both modifiers (Seattle 10th-worst goals-against defense; San Jose team total ~3.1)",
-    "oppDefWorst": 10,
+    "g": "SJS @ LAK",
+    "note": "",
+    "oppDefWorst": 26,
     "player": "Macklin Celebrini",
     "status": "",
     "team": "SJS",
-    "teamTotal": 3.1
+    "teamTotal": 2.9
    },
    {
-    "g": null,
-    "note": "No game tonight",
-    "oppDefWorst": null,
+    "g": "TOR @ DAL",
+    "note": "🟢 GREEN — both modifiers (Toronto 2nd-worst goals-against defense; Dallas team total ~3.6)",
+    "oppDefWorst": 2,
     "player": "Jason Robertson",
     "status": "",
     "team": "DAL",
-    "teamTotal": null
-   },
-   {
-    "g": "EDM @ MIN",
-    "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.3)",
-    "oppDefWorst": 8,
-    "player": "Kirill Kaprizov",
-    "status": "",
-    "team": "MIN",
-    "teamTotal": 3.3
+    "teamTotal": 3.6
    },
    {
     "g": null,
     "note": "No game tonight",
     "oppDefWorst": null,
+    "player": "Kirill Kaprizov",
+    "status": "",
+    "team": "MIN",
+    "teamTotal": null
+   },
+   {
+    "g": "TOR @ DAL",
+    "note": "🟢 GREEN — both modifiers (Toronto 2nd-worst goals-against defense; Dallas team total ~3.6)",
+    "oppDefWorst": 2,
     "player": "Wyatt Johnston",
     "status": "",
     "team": "DAL",
-    "teamTotal": null
+    "teamTotal": 3.6
    },
    {
     "g": null,
@@ -489,22 +505,22 @@
     "teamTotal": null
    },
    {
-    "g": "EDM @ MIN",
-    "note": "🟢 GREEN — both modifiers (Edmonton 8th-worst goals-against defense; Minnesota team total ~3.3)",
-    "oppDefWorst": 8,
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
     "player": "Matt Boldy",
     "status": "",
     "team": "MIN",
-    "teamTotal": 3.3
+    "teamTotal": null
    },
    {
-    "g": "NSH @ CGY",
-    "note": "",
-    "oppDefWorst": 12,
+    "g": null,
+    "note": "No game tonight",
+    "oppDefWorst": null,
     "player": "Steven Stamkos",
     "status": "",
     "team": "NSH",
-    "teamTotal": 3.0
+    "teamTotal": null
    }
   ],
   "assists": [
@@ -730,396 +746,121 @@
     "teamGE": 3.6
    }
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "dtd": [
    {
-    "note": "day-to-day — gametime call",
-    "player": "Ivan Demidov",
-    "team": "MTL"
-   },
-   {
-    "note": "day-to-day — gametime call",
-    "player": "Nikolaj Ehlers",
-    "team": "CAR"
-   },
-   {
-    "note": "day-to-day — gametime call",
-    "player": "Andrei Svechnikov",
-    "team": "CAR"
-   },
-   {
     "note": "returning (day-to-day in the scout)",
-    "player": "Mark Stone",
-    "team": "VGK"
+    "player": "Oliver Ekman-Larsson",
+    "team": "TOR"
    }
   ],
   "games": [
    {
-    "away": "VGK",
+    "away": "DET",
     "flags": [
-     "VGK: key skater Mark Stone is day-to-day — gametime call",
-     "MTL: key skater Ivan Demidov is day-to-day — gametime call",
-     "MTL: starting goalie Jacob Fowler (confirmed) differs from projected Jakub Dobes"
+     "DET: starting goalie Daniil Tarasov (confirmed) differs from projected John Gibson",
+     "NJD: key skater Jesper Bratt is OUT (scout pass)",
+     "NJD: starting goalie C. Hellebuyck (confirmed) differs from projected Jake Allen"
     ],
-    "g": "VGK @ MTL",
+    "g": "DET @ NJD",
     "ge": [
-     3.1,
-     3.2
-    ],
-    "goalies": [
-     {
-      "name": "Adin Hill",
-      "status": "confirmed",
-      "team": "VGK"
-     },
-     {
-      "name": "Jacob Fowler",
-      "status": "confirmed",
-      "team": "MTL"
-     }
-    ],
-    "home": "MTL",
-    "lean": null,
-    "note": "",
-    "script": "grind",
-    "sog": [
-     29,
-     23
-    ],
-    "special": "VGK converts 24.6% of power plays vs MTL's 78.2% kill; MTL converts 23.1% vs VGK's 81.4% kill"
-   },
-   {
-    "away": "ANA",
-    "flags": [
-     "OTT: key skater William Eklund is OUT (scout pass)"
-    ],
-    "g": "ANA @ OTT",
-    "ge": [
-     3.1,
-     3.6
-    ],
-    "goalies": [
-     {
-      "name": "Lukas Dostal",
-      "status": "expected",
-      "team": "ANA"
-     },
-     {
-      "name": "Linus Ullmark",
-      "status": "confirmed",
-      "team": "OTT"
-     }
-    ],
-    "home": "OTT",
-    "lean": {
-     "light": "YELLOW",
-     "reasons": [
-      "goal expectancy diff 0.5",
-      "special-teams edge favors OTT"
-     ],
-     "team": "OTT"
-    },
-    "note": "",
-    "script": "coin-flip",
-    "sog": [
-     27,
-     30
-    ],
-    "special": "ANA converts 18.6% of power plays vs OTT's 75.7% kill; OTT converts 24.0% vs ANA's 76.4% kill"
-   },
-   {
-    "away": "BOS",
-    "flags": [],
-    "g": "BOS @ FLA",
-    "ge": [
-     3.4,
-     2.9
-    ],
-    "goalies": [
-     {
-      "name": "Jeremy Swayman",
-      "status": "confirmed",
-      "team": "BOS"
-     },
-     {
-      "name": "Jacob Markstrom",
-      "status": "confirmed",
-      "team": "FLA"
-     }
-    ],
-    "home": "FLA",
-    "lean": {
-     "light": "YELLOW",
-     "reasons": [
-      "goal expectancy diff 0.5",
-      "goalie edge favors BOS (Jeremy Swayman 0.908 sv%, +0.34 saved)",
-      "no roster flags on the pick"
-     ],
-     "team": "BOS"
-    },
-    "note": "",
-    "script": "coin-flip",
-    "sog": [
-     26,
-     30
-    ],
-    "special": "BOS converts 23.4% of power plays vs FLA's 81.0% kill; FLA converts 19.5% vs BOS's 77.0% kill"
-   },
-   {
-    "away": "NYR",
-    "flags": [
-     "NYR: key skater Pavel Dorofeyev is OUT (scout pass)",
-     "NYR: starting goalie Dylan Garand (confirmed) differs from projected Igor Shesterkin",
-     "CAR: key skater Nikolaj Ehlers is day-to-day — gametime call",
-     "CAR: key skater Andrei Svechnikov is day-to-day — gametime call",
-     "CAR: starting goalie Pyotr Kochetkov (expected) differs from projected Brandon Bussi"
-    ],
-    "g": "NYR @ CAR",
-    "ge": [
-     2.8,
-     3.4
-    ],
-    "goalies": [
-     {
-      "name": "Dylan Garand",
-      "status": "confirmed",
-      "team": "NYR"
-     },
-     {
-      "name": "Pyotr Kochetkov",
-      "status": "expected",
-      "team": "CAR"
-     }
-    ],
-    "home": "CAR",
-    "lean": {
-     "light": "YELLOW",
-     "reasons": [
-      "goal expectancy diff 0.6",
-      "special-teams edge favors CAR"
-     ],
-     "team": "CAR"
-    },
-    "note": "",
-    "script": "coin-flip",
-    "sog": [
-     22,
-     33
-    ],
-    "special": "NYR converts 24.7% of power plays vs CAR's 80.5% kill; CAR converts 24.9% vs NYR's 79.9% kill"
-   },
-   {
-    "away": "PHI",
-    "flags": [
-     "PHI: starting goalie Joseph Woll (confirmed) differs from projected Dan Vladar",
-     "WPG: starting goalie Nico Daws (confirmed) differs from projected Eric Comrie"
-    ],
-    "g": "PHI @ WPG",
-    "ge": [
-     3.0,
-     2.7
-    ],
-    "goalies": [
-     {
-      "name": "Joseph Woll",
-      "status": "confirmed",
-      "team": "PHI"
-     },
-     {
-      "name": "Nico Daws",
-      "status": "confirmed",
-      "team": "WPG"
-     }
-    ],
-    "home": "WPG",
-    "lean": null,
-    "note": "",
-    "script": "grind",
-    "sog": [
-     25,
-     24
-    ],
-    "special": "PHI converts 15.7% of power plays vs WPG's 77.6% kill; WPG converts 18.5% vs PHI's 77.6% kill"
-   },
-   {
-    "away": "CHI",
-    "flags": [
-     "CHI: key skater Connor Bedard is OUT (scout pass)",
-     "CHI: key skater Patrick Kane is OUT (scout pass)",
-     "PIT: starting goalie Sergei Murashov (confirmed) differs from projected Arturs Silovs"
-    ],
-    "g": "CHI @ PIT",
-    "ge": [
-     2.7,
-     3.6
-    ],
-    "goalies": [
-     {
-      "name": "Spencer Knight",
-      "status": "expected",
-      "team": "CHI"
-     },
-     {
-      "name": "Sergei Murashov",
-      "status": "confirmed",
-      "team": "PIT"
-     }
-    ],
-    "home": "PIT",
-    "lean": {
-     "light": "YELLOW",
-     "reasons": [
-      "goal expectancy diff 0.9",
-      "special-teams edge favors PIT"
-     ],
-     "team": "PIT"
-    },
-    "note": "",
-    "script": "coin-flip",
-    "sog": [
-     24,
-     31
-    ],
-    "special": "CHI converts 16.9% of power plays vs PIT's 81.4% kill; PIT converts 24.1% vs CHI's 83.6% kill"
-   },
-   {
-    "away": "COL",
-    "flags": [
-     "COL: key skater Nathan MacKinnon is OUT (scout pass)"
-    ],
-    "g": "COL @ STL",
-    "ge": [
-     3.5,
-     2.4
-    ],
-    "goalies": [
-     {
-      "name": "Scott Wedgewood",
-      "status": "confirmed",
-      "team": "COL"
-     },
-     {
-      "name": "Joel Hofer",
-      "status": "confirmed",
-      "team": "STL"
-     }
-    ],
-    "home": "STL",
-    "lean": {
-     "light": "GREEN",
-     "reasons": [
-      "goal expectancy diff 1.1",
-      "goalie edge favors COL (Scott Wedgewood 0.921 sv%, +0.60 saved)",
-      "special-teams edge favors COL"
-     ],
-     "team": "COL"
-    },
-    "note": "",
-    "script": "track-meet",
-    "sog": [
-     34,
-     24
-    ],
-    "special": "COL converts 17.1% of power plays vs STL's 76.7% kill; STL converts 17.6% vs COL's 84.6% kill"
-   },
-   {
-    "away": "NSH",
-    "flags": [
-     "CGY: starting goalie Devin Cooley (confirmed) differs from projected Dustin Wolf"
-    ],
-    "g": "NSH @ CGY",
-    "ge": [
-     3.0,
+     2.9,
      2.8
     ],
     "goalies": [
      {
-      "name": "Juuse Saros",
+      "name": "Daniil Tarasov",
       "status": "confirmed",
-      "team": "NSH"
+      "team": "DET"
      },
      {
-      "name": "Devin Cooley",
+      "name": "C. Hellebuyck",
       "status": "confirmed",
-      "team": "CGY"
+      "team": "NJD"
      }
     ],
-    "home": "CGY",
+    "home": "NJD",
     "lean": null,
     "note": "",
     "script": "track-meet",
     "sog": [
-     30,
+     28,
      30
     ],
-    "special": "NSH converts 23.1% of power plays vs CGY's 80.4% kill; CGY converts 16.2% vs NSH's 81.7% kill"
+    "special": "DET converts 22.6% of power plays vs NJD's 79.3% kill; NJD converts 22.0% vs DET's 77.1% kill"
    },
    {
-    "away": "EDM",
+    "away": "TOR",
     "flags": [
-     "EDM: key skater Zach Hyman is OUT (scout pass)",
-     "EDM: starting goalie Devon Levi (expected) differs from projected Connor Ingram",
-     "MIN: starting goalie Jesper Wallstedt (confirmed) differs from projected Filip Gustavsson"
+     "TOR: key skater Oliver Ekman-Larsson is day-to-day — gametime call",
+     "TOR: starting goalie Sergei Bobrovsky (confirmed) differs from projected Anthony Stolarz",
+     "DAL: key skater Matt Duchene is OUT (scout pass)"
     ],
-    "g": "EDM @ MIN",
+    "g": "TOR @ DAL",
     "ge": [
-     3.1,
-     3.3
+     2.8,
+     3.6
     ],
     "goalies": [
      {
-      "name": "Devon Levi",
+      "name": "Sergei Bobrovsky",
       "status": "confirmed",
-      "team": "EDM"
+      "team": "TOR"
      },
      {
-      "name": "Jesper Wallstedt",
+      "name": "Jake Oettinger",
       "status": "confirmed",
-      "team": "MIN"
+      "team": "DAL"
      }
     ],
-    "home": "MIN",
-    "lean": null,
-    "note": "explosion watch: elite PP edge (0.062) vs weak kill + EDM goalie at 0.874 sv% on 6.5 combined expectancy -- track-meet ceiling far above the median",
-    "script": "track-meet",
+    "home": "DAL",
+    "lean": {
+     "light": "YELLOW",
+     "reasons": [
+      "goal expectancy diff 0.9",
+      "special-teams edge favors DAL"
+     ],
+     "team": "DAL"
+    },
+    "note": "",
+    "script": "coin-flip",
     "sog": [
-     31,
-     28
+     25,
+     30
     ],
-    "special": "EDM converts 30.6% of power plays vs MIN's 79.8% kill; MIN converts 25.2% vs EDM's 77.8% kill"
+    "special": "TOR converts 21.3% of power plays vs DAL's 80.3% kill; DAL converts 28.6% vs TOR's 81.2% kill"
    },
    {
-    "away": "SEA",
+    "away": "SJS",
     "flags": [
-     "SEA: key skater Jared McCann is OUT (scout pass)",
-     "SEA: starting goalie Nikke Kokko (expected) differs from projected Joey Daccord"
+     "SJS: starting goalie Alex Nedeljkovic (expected) differs from projected Yaroslav Askarov"
     ],
-    "g": "SEA @ SJS",
+    "g": "SJS @ LAK",
     "ge": [
-     3.1,
-     3.1
+     2.9,
+     3.0
     ],
     "goalies": [
      {
-      "name": "Nikke Kokko",
-      "status": "expected",
-      "team": "SEA"
-     },
-     {
-      "name": "Yaroslav Askarov",
+      "name": "Alex Nedeljkovic",
       "status": "expected",
       "team": "SJS"
+     },
+     {
+      "name": "Darcy Kuemper",
+      "status": "expected",
+      "team": "LAK"
      }
     ],
-    "home": "SJS",
+    "home": "LAK",
     "lean": null,
     "note": "",
     "script": "coin-flip",
     "sog": [
-     27,
-     27
+     25,
+     30
     ],
-    "special": "SEA converts 19.5% of power plays vs SJS's 76.4% kill; SJS converts 21.2% vs SEA's 72.2% kill"
+    "special": "SJS converts 21.2% of power plays vs LAK's 74.6% kill; LAK converts 17.0% vs SJS's 76.4% kill"
    }
   ],
   "goals": [
@@ -1554,1101 +1295,338 @@
    }
   ],
   "lockNotes": [
-   "9:31 PM ET lock: Mika Zibanejad (NYR) newly OUT — excluded everywhere.",
-   "Mark Stone (VGK) returning after the scout had him day-to-day.",
-   "Ivan Demidov (MTL) is a game-time decision.",
-   "Nikolaj Ehlers (CAR) is a game-time decision.",
-   "Andrei Svechnikov (CAR) is a game-time decision.",
-   "Lukas Dostal (ANA), Pyotr Kochetkov (CAR) and Nikke Kokko (SEA) still expected-only in net — not confirmed."
+   "Oliver Ekman-Larsson (TOR) returning after the scout had him day-to-day."
   ],
   "meta": {
-   "cardStatus": "Dec 8 deep scout loaded · 10 games",
+   "cardStatus": "Dec 9 deep scout loaded · 3 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 12:31 AM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
-   "title": "Dec 8, 2026 — 10-game slate"
+   "sub": "Deep scout · price-needed only — the pipeline scout attaches no book prices",
+   "title": "Dec 9, 2026 — 3-game slate"
   },
   "outs": [
    {
     "note": "OUT (scout pass)",
-    "player": "William Eklund",
-    "team": "OTT"
+    "player": "Jesper Bratt",
+    "team": "NJD"
    },
    {
     "note": "OUT (scout pass)",
-    "player": "Pavel Dorofeyev",
-    "team": "NYR"
-   },
-   {
-    "note": "OUT (scout pass)",
-    "player": "Connor Bedard",
-    "team": "CHI"
-   },
-   {
-    "note": "OUT (scout pass)",
-    "player": "Patrick Kane",
-    "team": "CHI"
-   },
-   {
-    "note": "OUT (scout pass)",
-    "player": "Nathan MacKinnon",
-    "team": "COL"
-   },
-   {
-    "note": "OUT (scout pass)",
-    "player": "Zach Hyman",
-    "team": "EDM"
-   },
-   {
-    "note": "OUT (scout pass)",
-    "player": "Jared McCann",
-    "team": "SEA"
-   },
-   {
-    "note": "OUT — newly out at the 9:31 PM ET lock",
-    "player": "Mika Zibanejad",
-    "team": "NYR"
+    "player": "Matt Duchene",
+    "team": "DAL"
    }
   ],
   "topProps": [
    {
-    "fair": 0.572,
+    "fair": 0.559,
     "flag": "",
-    "g": "VGK @ MTL",
+    "g": "DET @ NJD",
     "light": "RED",
     "line": "o0.5",
     "market": "Assists",
-    "note": "0.94 adj. assists/game on PP/unit role (team GE 3.2)",
+    "note": "0.77 adj. assists/game on PP/unit role (team GE 2.8)",
     "oppDef": "—",
-    "player": "Nick Suzuki",
-    "price": "+110",
-    "team": "MTL"
+    "player": "Jack Hughes",
+    "price": "+115",
+    "team": "NJD"
    },
    {
-    "fair": 0.555,
+    "fair": 0.479,
     "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.91 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#5",
-    "player": "Jack Eichel",
-    "price": "+116",
-    "team": "VGK"
-   },
-   {
-    "fair": 0.301,
-    "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.0 adj. SOG vs 2.5 line on grind pace [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Nick Suzuki",
-    "price": "+299",
-    "team": "MTL"
-   },
-   {
-    "fair": 0.552,
-    "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.86 adj. assists/game on PP/unit role (team GE 3.2)",
-    "oppDef": "—",
-    "player": "Lane Hutson",
-    "price": "+117",
-    "team": "MTL"
-   },
-   {
-    "fair": 0.293,
-    "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "1.9 adj. SOG vs 2.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.572] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Juraj Slafkovský",
-    "price": "+310",
-    "team": "MTL"
-   },
-   {
-    "fair": 0.556,
-    "flag": "returning (day-to-day in the scout)",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.80 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#5",
-    "player": "Mark Stone",
-    "price": "+116",
-    "team": "VGK"
-   },
-   {
-    "fair": 0.502,
-    "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.8 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.527] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Cole Caufield",
-    "price": "+139",
-    "team": "MTL"
-   },
-   {
-    "fair": 0.561,
-    "flag": "",
-    "g": "VGK @ MTL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.74 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#5",
-    "player": "Mitch Marner",
-    "price": "+114",
-    "team": "VGK"
-   },
-   {
-    "fair": 0.553,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.84 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#31",
-    "player": "Tim Stützle",
-    "price": "+117",
-    "team": "OTT"
-   },
-   {
-    "fair": 0.555,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.82 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#31",
-    "player": "Jake Sanderson",
-    "price": "+116",
-    "team": "OTT"
-   },
-   {
-    "fair": 0.466,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.7 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.500] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Jackson LaCombe",
-    "price": "+158",
-    "team": "ANA"
-   },
-   {
-    "fair": 0.499,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#31",
-    "player": "Drake Batherson",
-    "price": "+141",
-    "team": "OTT"
-   },
-   {
-    "fair": 0.488,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.65 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "—",
-    "player": "Troy Terry",
-    "price": "+146",
-    "team": "ANA"
-   },
-   {
-    "fair": 0.445,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Dylan Cozens",
-    "price": "+169",
-    "team": "OTT"
-   },
-   {
-    "fair": 0.455,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.61 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "—",
-    "player": "Jackson LaCombe",
-    "price": "+164",
-    "team": "ANA"
-   },
-   {
-    "fair": 0.687,
-    "flag": "",
-    "g": "ANA @ OTT",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "2.5 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.450]",
-    "oppDef": "—",
-    "player": "Tim Stützle",
-    "price": "-134",
-    "team": "OTT"
-   },
-   {
-    "fair": 0.679,
-    "flag": "",
-    "g": "BOS @ FLA",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "1.14 adj. assists/game on PP/unit role (team GE 3.4)",
-    "oppDef": "🛡️#7",
-    "player": "David Pastrnak",
-    "price": "-130",
-    "team": "BOS"
-   },
-   {
-    "fair": 0.549,
-    "flag": "",
-    "g": "BOS @ FLA",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.90 adj. assists/game on PP/unit role (team GE 3.4)",
-    "oppDef": "🛡️#7",
-    "player": "Charlie McAvoy",
-    "price": "+118",
-    "team": "BOS"
-   },
-   {
-    "fair": 0.543,
-    "flag": "",
-    "g": "BOS @ FLA",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.556] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "JJ Peterka",
-    "price": "+121",
-    "team": "BOS"
-   },
-   {
-    "fair": 0.536,
-    "flag": "",
-    "g": "BOS @ FLA",
+    "g": "DET @ NJD",
     "light": "RED",
     "line": "o3.5",
     "market": "SOG",
-    "note": "3.9 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.554] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
+    "note": "3.7 adj. SOG vs 3.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.511] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Brady Tkachuk",
-    "price": "+124",
-    "team": "FLA"
+    "player": "Jack Hughes",
+    "price": "+150",
+    "team": "NJD"
    },
    {
-    "fair": 0.76,
+    "fair": 0.449,
     "flag": "",
-    "g": "BOS @ FLA",
-    "light": "YELLOW",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.539]",
-    "oppDef": "—",
-    "player": "Brad Marchand",
-    "price": "-173",
-    "team": "FLA"
-   },
-   {
-    "fair": 0.515,
-    "flag": "",
-    "g": "BOS @ FLA",
+    "g": "DET @ NJD",
     "light": "RED",
     "line": "o2.5",
     "market": "SOG",
-    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.537] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.473] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Sam Bennett",
-    "price": "+133",
-    "team": "FLA"
+    "player": "Nico Hischier",
+    "price": "+167",
+    "team": "NJD"
    },
    {
-    "fair": 0.495,
+    "fair": 0.472,
     "flag": "",
-    "g": "BOS @ FLA",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.524] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Sam Reinhart",
-    "price": "+142",
-    "team": "FLA"
-   },
-   {
-    "fair": 0.452,
-    "flag": "",
-    "g": "BOS @ FLA",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.480] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Carter Verhaeghe",
-    "price": "+166",
-    "team": "FLA"
-   },
-   {
-    "fair": 0.522,
-    "flag": "",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.544] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "J.T. Miller",
-    "price": "+130",
-    "team": "NYR"
-   },
-   {
-    "fair": 0.558,
-    "flag": "",
-    "g": "NYR @ CAR",
+    "g": "DET @ NJD",
     "light": "RED",
     "line": "o0.5",
     "market": "Assists",
-    "note": "0.78 adj. assists/game on PP/unit role (team GE 3.4)",
-    "oppDef": "🎯#25",
-    "player": "Sebastian Aho",
-    "price": "+115",
-    "team": "CAR"
+    "note": "0.63 adj. assists/game on PP/unit role (team GE 2.9)",
+    "oppDef": "🛡️#6",
+    "player": "Lucas Raymond",
+    "price": "+154",
+    "team": "DET"
    },
    {
-    "fair": 0.239,
+    "fair": 0.439,
     "flag": "",
-    "g": "NYR @ CAR",
+    "g": "DET @ NJD",
     "light": "RED",
-    "line": "o2.5",
+    "line": "o3.5",
     "market": "SOG",
-    "note": "1.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.514] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
+    "note": "3.5 adj. SOG vs 3.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.460] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Alexis Lafrenière",
-    "price": "+402",
-    "team": "NYR"
+    "player": "Timo Meier",
+    "price": "+173",
+    "team": "NJD"
    },
    {
-    "fair": 0.463,
-    "flag": "⚠️ day-to-day — gametime call",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.497] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Andrei Svechnikov",
-    "price": "+159",
-    "team": "CAR"
-   },
-   {
-    "fair": 0.455,
-    "flag": "⚠️ day-to-day — gametime call",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.485] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Nikolaj Ehlers",
-    "price": "+164",
-    "team": "CAR"
-   },
-   {
-    "fair": 0.482,
-    "flag": "⚠️ day-to-day — gametime call",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.64 adj. assists/game on PP/unit role (team GE 3.4)",
-    "oppDef": "🎯#25",
-    "player": "Nikolaj Ehlers",
-    "price": "+149",
-    "team": "CAR"
-   },
-   {
-    "fair": 0.447,
+    "fair": 0.437,
     "flag": "",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.470] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Sebastian Aho",
-    "price": "+168",
-    "team": "CAR"
-   },
-   {
-    "fair": 0.441,
-    "flag": "⚠️ day-to-day — gametime call",
-    "g": "NYR @ CAR",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.58 adj. assists/game on PP/unit role (team GE 3.4)",
-    "oppDef": "🎯#25",
-    "player": "Andrei Svechnikov",
-    "price": "+172",
-    "team": "CAR"
-   },
-   {
-    "fair": 0.574,
-    "flag": "",
-    "g": "PHI @ WPG",
+    "g": "DET @ NJD",
     "light": "RED",
     "line": "o1.5",
     "market": "SOG",
-    "note": "2.0 adj. SOG vs 1.5 line on grind pace",
+    "note": "1.5 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.456] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Mark Scheifele",
-    "price": "+109",
-    "team": "WPG"
-   },
-   {
-    "fair": 0.547,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.9 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.561] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Christian Dvorak",
-    "price": "+119",
-    "team": "PHI"
-   },
-   {
-    "fair": 0.527,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.8 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.545] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Cole Perfetti",
-    "price": "+128",
-    "team": "WPG"
-   },
-   {
-    "fair": 0.485,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.517] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Josh Morrissey",
-    "price": "+148",
-    "team": "WPG"
-   },
-   {
-    "fair": 0.475,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.509] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Owen Tippett",
-    "price": "+153",
-    "team": "PHI"
-   },
-   {
-    "fair": 0.538,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.71 adj. assists/game on PP/unit role (team GE 2.7)",
-    "oppDef": "—",
-    "player": "Mark Scheifele",
-    "price": "+123",
-    "team": "WPG"
-   },
-   {
-    "fair": 0.464,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.7 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.498] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Gabriel Vilardi",
-    "price": "+159",
-    "team": "WPG"
-   },
-   {
-    "fair": 0.436,
-    "flag": "",
-    "g": "PHI @ WPG",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.56 adj. assists/game on PP/unit role (team GE 2.7)",
-    "oppDef": "—",
-    "player": "Kyle Connor",
+    "player": "Connor Brown",
     "price": "+175",
-    "team": "WPG"
+    "team": "NJD"
    },
    {
-    "fair": 0.598,
+    "fair": 0.437,
     "flag": "",
-    "g": "CHI @ PIT",
+    "g": "DET @ NJD",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.5 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.455] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Viktor Arvidsson",
+    "price": "+174",
+    "team": "DET"
+   },
+   {
+    "fair": 0.433,
+    "flag": "",
+    "g": "DET @ NJD",
+    "light": "RED",
+    "line": "o3.5",
+    "market": "SOG",
+    "note": "3.4 adj. SOG vs 3.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.452] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Alex DeBrincat",
+    "price": "+177",
+    "team": "DET"
+   },
+   {
+    "fair": 0.711,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "1.21 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "—",
+    "player": "Mikko Rantanen",
+    "price": "-146",
+    "team": "DAL"
+   },
+   {
+    "fair": 0.601,
+    "flag": "",
+    "g": "TOR @ DAL",
     "light": "RED",
     "line": "o0.5",
     "market": "Assists",
     "note": "0.99 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#28",
-    "player": "Evgeni Malkin",
-    "price": "+101",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.549,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.89 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#28",
-    "player": "Erik Karlsson",
-    "price": "+118",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.551,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.87 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#28",
-    "player": "Sidney Crosby",
-    "price": "+118",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.522,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.542] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Evgeni Malkin",
-    "price": "+130",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.485,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.516] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Bryan Rust",
-    "price": "+148",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.496,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.66 adj. assists/game on PP/unit role (team GE 3.6)",
-    "oppDef": "🎯#28",
-    "player": "Bryan Rust",
-    "price": "+142",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.444,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.466] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Sidney Crosby",
-    "price": "+170",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.442,
-    "flag": "",
-    "g": "CHI @ PIT",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.5 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.464] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Erik Karlsson",
-    "price": "+171",
-    "team": "PIT"
-   },
-   {
-    "fair": 0.593,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.98 adj. assists/game on PP/unit role (team GE 3.5)",
-    "oppDef": "🛡️#8",
-    "player": "Martin Necas",
-    "price": "+102",
-    "team": "COL"
-   },
-   {
-    "fair": 0.587,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.97 adj. assists/game on PP/unit role (team GE 3.5)",
-    "oppDef": "🛡️#8",
-    "player": "Cale Makar",
-    "price": "+104",
-    "team": "COL"
-   },
-   {
-    "fair": 0.525,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.544] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Nazem Kadri",
-    "price": "+129",
-    "team": "COL"
-   },
-   {
-    "fair": 0.46,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.492] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Cale Makar",
-    "price": "+161",
-    "team": "COL"
-   },
-   {
-    "fair": 0.46,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.6 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.490] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Pavel Buchnevich",
-    "price": "+161",
-    "team": "STL"
-   },
-   {
-    "fair": 0.458,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.489] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Martin Necas",
-    "price": "+162",
-    "team": "COL"
-   },
-   {
-    "fair": 0.45,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.477] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Dylan Holloway",
-    "price": "+166",
-    "team": "STL"
-   },
-   {
-    "fair": 0.444,
-    "flag": "",
-    "g": "COL @ STL",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.58 adj. assists/game on PP/unit role (team GE 3.5)",
-    "oppDef": "🛡️#8",
-    "player": "Nazem Kadri",
-    "price": "+170",
-    "team": "COL"
-   },
-   {
-    "fair": 0.271,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "1.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.550] [book-line floor: lead moved from o0.5 to o2.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Joel Farabee",
-    "price": "+342",
-    "team": "CGY"
-   },
-   {
-    "fair": 0.528,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.546] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Roman Josi",
-    "price": "+127",
-    "team": "NSH"
-   },
-   {
-    "fair": 0.522,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.542] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Morgan Frost",
-    "price": "+130",
-    "team": "CGY"
-   },
-   {
-    "fair": 0.471,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.507] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Steven Stamkos",
-    "price": "+155",
-    "team": "NSH"
-   },
-   {
-    "fair": 0.457,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.486] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Matt Coronato",
-    "price": "+163",
-    "team": "CGY"
-   },
-   {
-    "fair": 0.47,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.62 adj. assists/game on PP/unit role (team GE 3.0)",
-    "oppDef": "—",
-    "player": "Roman Josi",
-    "price": "+156",
-    "team": "NSH"
-   },
-   {
-    "fair": 0.459,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.61 adj. assists/game on PP/unit role (team GE 3.0)",
-    "oppDef": "—",
-    "player": "Ryan O'Reilly",
-    "price": "+162",
-    "team": "NSH"
-   },
-   {
-    "fair": 0.422,
-    "flag": "",
-    "g": "NSH @ CGY",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.4 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.433] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Mikael Backlund",
-    "price": "+184",
-    "team": "CGY"
-   },
-   {
-    "fair": 0.697,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "1.18 adj. assists/game on PP/unit role (team GE 3.3)",
-    "oppDef": "—",
-    "player": "Quinn Hughes",
-    "price": "-139",
-    "team": "MIN"
-   },
-   {
-    "fair": 0.678,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "1.14 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#1",
-    "player": "Connor McDavid",
-    "price": "-130",
-    "team": "EDM"
-   },
-   {
-    "fair": 0.6,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.99 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#1",
-    "player": "Leon Draisaitl",
+    "player": "Miro Heiskanen",
     "price": "-100",
-    "team": "EDM"
+    "team": "DAL"
    },
    {
-    "fair": 0.57,
+    "fair": 0.55,
     "flag": "",
-    "g": "EDM @ MIN",
+    "g": "TOR @ DAL",
     "light": "RED",
     "line": "o0.5",
     "market": "Assists",
-    "note": "0.94 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🛡️#1",
-    "player": "Evan Bouchard",
-    "price": "+111",
-    "team": "EDM"
-   },
-   {
-    "fair": 0.573,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "1.9 adj. SOG vs 1.5 line on track-meet pace",
+    "note": "0.88 adj. assists/game on PP/unit role (team GE 3.6)",
     "oppDef": "—",
-    "player": "Ryan Nugent-Hopkins",
-    "price": "+109",
-    "team": "EDM"
-   },
-   {
-    "fair": 0.737,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "YELLOW",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "3.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.555]",
-    "oppDef": "—",
-    "player": "Connor McDavid",
-    "price": "-159",
-    "team": "EDM"
-   },
-   {
-    "fair": 0.522,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.541] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Evan Bouchard",
-    "price": "+130",
-    "team": "EDM"
-   },
-   {
-    "fair": 0.463,
-    "flag": "",
-    "g": "EDM @ MIN",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.496] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Joel Eriksson Ek",
-    "price": "+159",
-    "team": "MIN"
-   },
-   {
-    "fair": 0.549,
-    "flag": "",
-    "g": "SEA @ SJS",
-    "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.90 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🎯#30",
-    "player": "Macklin Celebrini",
+    "player": "Jason Robertson",
     "price": "+118",
+    "team": "DAL"
+   },
+   {
+    "fair": 0.547,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.9 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.561] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Wyatt Johnston",
+    "price": "+119",
+    "team": "DAL"
+   },
+   {
+    "fair": 0.478,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.512] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Darren Raddysh",
+    "price": "+151",
+    "team": "TOR"
+   },
+   {
+    "fair": 0.536,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.71 adj. assists/game on PP/unit role (team GE 3.6)",
+    "oppDef": "—",
+    "player": "Wyatt Johnston",
+    "price": "+124",
+    "team": "DAL"
+   },
+   {
+    "fair": 0.468,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.7 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.504] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Kirill Marchenko",
+    "price": "+157",
+    "team": "TOR"
+   },
+   {
+    "fair": 0.487,
+    "flag": "",
+    "g": "TOR @ DAL",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.65 adj. assists/game on PP/unit role (team GE 2.8)",
+    "oppDef": "🛡️#2",
+    "player": "William Nylander",
+    "price": "+146",
+    "team": "TOR"
+   },
+   {
+    "fair": 0.56,
+    "flag": "",
+    "g": "SJS @ LAK",
+    "light": "RED",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "3.0 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.570] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Adrian Kempe",
+    "price": "+114",
+    "team": "LAK"
+   },
+   {
+    "fair": 0.556,
+    "flag": "",
+    "g": "SJS @ LAK",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.81 adj. assists/game on PP/unit role (team GE 3.0)",
+    "oppDef": "—",
+    "player": "Artemi Panarin",
+    "price": "+116",
+    "team": "LAK"
+   },
+   {
+    "fair": 0.556,
+    "flag": "",
+    "g": "SJS @ LAK",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.80 adj. assists/game on PP/unit role (team GE 2.9)",
+    "oppDef": "—",
+    "player": "Macklin Celebrini",
+    "price": "+116",
     "team": "SJS"
    },
    {
-    "fair": 0.571,
+    "fair": 0.502,
     "flag": "",
-    "g": "SEA @ SJS",
+    "g": "SJS @ LAK",
     "light": "RED",
-    "line": "o1.5",
+    "line": "o2.5",
     "market": "SOG",
-    "note": "1.9 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.577] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.529] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
-    "player": "Matty Beniers",
-    "price": "+110",
-    "team": "SEA"
+    "player": "Kevin Fiala",
+    "price": "+139",
+    "team": "LAK"
    },
    {
-    "fair": 0.473,
+    "fair": 0.557,
     "flag": "",
-    "g": "SEA @ SJS",
+    "g": "SJS @ LAK",
+    "light": "RED",
+    "line": "o0.5",
+    "market": "Assists",
+    "note": "0.73 adj. assists/game on PP/unit role (team GE 3.0)",
+    "oppDef": "—",
+    "player": "Mats Zuccarello",
+    "price": "+116",
+    "team": "LAK"
+   },
+   {
+    "fair": 0.279,
+    "flag": "",
+    "g": "SJS @ LAK",
     "light": "RED",
     "line": "o3.5",
     "market": "SOG",
-    "note": "3.7 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.508] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
+    "note": "2.7 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.509] [book-line floor: lead moved from o1.5 to o3.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Alex Laferriere",
+    "price": "+330",
+    "team": "LAK"
+   },
+   {
+    "fair": 0.429,
+    "flag": "",
+    "g": "SJS @ LAK",
+    "light": "RED",
+    "line": "o3.5",
+    "market": "SOG",
+    "note": "3.4 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.444] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "player": "Macklin Celebrini",
-    "price": "+153",
+    "price": "+180",
     "team": "SJS"
-   },
-   {
-    "fair": 0.445,
-    "flag": "",
-    "g": "SEA @ SJS",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.6 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.469] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Will Smith",
-    "price": "+169",
-    "team": "SJS"
-   },
-   {
-    "fair": 0.665,
-    "flag": "",
-    "g": "SEA @ SJS",
-    "light": "RED",
-    "line": "o1.5",
-    "market": "SOG",
-    "note": "2.4 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.419]",
-    "oppDef": "—",
-    "player": "Vince Dunn",
-    "price": "-124",
-    "team": "SEA"
    },
    {
     "fair": 0.424,
     "flag": "",
-    "g": "SEA @ SJS",
+    "g": "SJS @ LAK",
     "light": "RED",
-    "line": "o0.5",
-    "market": "Assists",
-    "note": "0.53 adj. assists/game on PP/unit role (team GE 3.1)",
-    "oppDef": "🎯#30",
-    "player": "Will Smith",
+    "line": "o2.5",
+    "market": "SOG",
+    "note": "2.4 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.436] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "oppDef": "—",
+    "player": "Quinton Byfield",
     "price": "+183",
-    "team": "SJS"
-   },
-   {
-    "fair": 0.398,
-    "flag": "",
-    "g": "SEA @ SJS",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.3 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.406] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Tyler Toffoli",
-    "price": "+202",
-    "team": "SJS"
-   },
-   {
-    "fair": 0.379,
-    "flag": "",
-    "g": "SEA @ SJS",
-    "light": "RED",
-    "line": "o2.5",
-    "market": "SOG",
-    "note": "2.2 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.388] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
-    "oppDef": "—",
-    "player": "Jordan Eberle",
-    "price": "+217",
-    "team": "SEA"
+    "team": "LAK"
    }
   ]
  },
@@ -7217,5 +6195,5 @@
    "L5 4/2/3/2/4 · med 3.0 · ALT DOWN to 1.5 @ −450 (100% L5)"
   ]
  ],
- "updatedAt": "2026-12-09T12:42:06.037623-05:00"
+ "updatedAt": "2026-12-09T13:22:45.842155-05:00"
 }
