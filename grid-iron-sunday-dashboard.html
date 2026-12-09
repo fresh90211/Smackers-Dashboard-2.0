@@ -1219,7 +1219,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  nbaTab:"Overview",socTab:"Overview",
  nbaLabSel:new Set(),nbaTopSel:new Set(),nbaSoftSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
  socHcSel:new Set(),socBttsSel:new Set(),socScSel:new Set(),socAsSel:new Set(),socGkSel:new Set(),
- socTotSel:new Set(),socWbSel:new Set(),socDrSel:new Set(),socSc2Sel:new Set(),dailySel:new Set(),repDate:null};
+ socTotSel:new Set(),socWbSel:new Set(),socDrSel:new Set(),socSc2Sel:new Set(),dailySel:new Set(),repDate:null,archTab:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
 const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
@@ -1449,7 +1449,7 @@ const SPORTS=[
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"Matchup engine, PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Soccer",desc:"Match and prop sections will land here.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 function vHome(){
- return '<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?esc(DATA.nba.meta.cardStatus):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+vDaily()+vReports()}
+ return '<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?esc(DATA.nba.meta.cardStatus):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+vDaily()+vReports()+vArchive()}
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
@@ -1997,6 +1997,26 @@ function vReports(){
  h+='<div class="grid">'+order.map(k=>repSportCard(d.sports[k]||{label:k,status:"none",note:"No data.",total:0,hit:0,miss:0,pending:0,hitRate:null,categories:{},props:{total:0,hit:0,miss:0,pending:0},rows:[]})).join("")+"</div>";
  return h+"</section>"}
 
+/* ===== Deep Scout Report Archive (homepage, under Reports) ===== */
+function archTodayET(){try{return new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"})}catch(e){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}}
+function archRows(entries){return entries.map(e=>"<tr>"+td("Report","<b>"+esc(e.label)+"</b>")+td("Games",e.games!=null?e.games:"—")+td("Report",'<a href="'+esc(e.url)+'" target="_blank" rel="noopener">View report ↗</a>')+"</tr>").join("")}
+function archTabBlock(a,tab,today){
+ const groups=a.sports.map(sp=>{
+  const list=sp.entries.filter(e=>tab==="today"?e.date===today:e.date!==today);
+  if(!list.length)return "";
+  return "<h3>"+esc(sp.label)+"</h3>"+tbl(["Report","Games",""],archRows(list))}).join("");
+ if(!groups)return '<p class="note">'+(tab==="today"?"No deep scout reports built yet today — check back after the day\u2019s scouts run.":"No earlier reports yet — the archive starts Dec 9, 2026.")+"</p>";
+ return groups}
+function vArchive(){
+ const a=DATA.archive;
+ if(!a||!a.sports||!a.sports.length)return '<section class="panel" aria-label="Deep Scout Report Archive"><h2>Deep Scout Report Archive</h2><p class="note">The archive starts Dec 9, 2026. Reports land here as each day\u2019s deep scouts run.</p></section>';
+ const today=archTodayET();
+ const tab=S.archTab==="history"?"history":"today";
+ let h='<section class="panel" aria-label="Deep Scout Report Archive"><h2>Deep Scout Report Archive</h2><p class="note">Every deep scout report, newest first. Open a row to read what the report itself said that day — the numbers on this page come from these reports. The archive starts Dec 9, 2026; earlier reports stay as backup off the dashboard.</p>';
+ h+='<div class="gamblyBar" role="group" aria-label="Archive view"><button class="btn2" data-arch-tab="today" aria-pressed="'+(tab==="today")+'">Today\u2019s Deep Scout Reports</button><button class="btn2" data-arch-tab="history" aria-pressed="'+(tab==="history")+'">History</button></div>';
+ h+=archTabBlock(a,tab,today);
+ return h+"</section>"}
+
 const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Update / Netlify":vUpdate};
 function bindChrome(){
@@ -2073,6 +2093,7 @@ function renderBody(){
  if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();
   bindSelRows("data-daily-sel",S.dailySel);
   document.querySelectorAll("[data-rep-date]").forEach(b=>b.onclick=()=>{S.repDate=b.dataset.repDate;renderBody()});
+  document.querySelectorAll("[data-arch-tab]").forEach(b=>b.onclick=()=>{S.archTab=b.dataset.archTab;renderBody()});
   const cd=$("#copyGamblyDaily");if(cd&&DATA.daily)cd.onclick=()=>{
    const all=DATA.daily.groups.flatMap(g=>g.rows);
    const lines=S.dailySel.size?Array.from(S.dailySel).map(k=>{const t=String(k).split(":");
