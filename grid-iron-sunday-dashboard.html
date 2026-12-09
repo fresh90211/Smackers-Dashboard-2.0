@@ -1901,7 +1901,7 @@ function vSocOverview(){const s=DATA.soccer;
  tbl(["Tier","Read","Note"],s.highConviction.map((r,i)=>{const sel=S.socHcSel.has(i);
   const read=r.kind==="scorer"?esc(r.player)+" anytime ("+esc(r.team)+")":r.kind==="goals"?"Over 2.5 + BTTS — "+esc(r.game):esc(r.note);
   return "<tr class=\"selRow\" tabindex=\"0\" aria-selected=\""+sel+"\" data-soc-hc-sel=\""+i+"\">"+td("Tier",(sel?'<span class="selMark">✓ </span>':"")+socTier(r.tier))+td("Read","<b>"+read+"</b>"+(r.game&&r.kind==="scorer"?" · "+esc(r.game):""))+td("Note",esc(r.kind==="scorer"||r.kind==="goals"?r.note:r.note))+"</tr>"}).join(""))+"</section>"+
- '<section class="panel"><h2>Lineup-refresh triggers</h2><p class="note">Check at official XIs, ~1 hour before kickoff.</p><ul>'+s.triggers.map(t=>"<li>"+esc(t)+"</li>").join("")+"</ul></section>'}
+ '<section class="panel"><h2>Lineup-refresh triggers</h2><p class="note">Check at official XIs, ~1 hour before kickoff.</p><ul>'+s.triggers.map(t=>"<li>"+esc(t)+"</li>").join("")+"</ul></section>"}
 function vSocBtts(){const s=DATA.soccer;
  return '<section class="panel"><h2>⚽ STRONG BTTS board</h2><p class="note">Tap a row to select it for Gambly.</p>'+
  gamblyBarHtml("copyGamblySocBtts","gamblySocBttsMsg",S.socBttsSel.size)+
