@@ -3263,9 +3263,10 @@ function gamblyLine(r){const price=r[5]>0?"+"+r[5]:"-"+Math.abs(r[5]);
  const side=m?(m[1].toLowerCase()==="u"?"under ":"over ")+m[2]+" ":String(r[4])+" ";
  return r[1]+" "+side+gamblyProp(r[3])+" ("+price+")"}
 /* Gambly copy for the Lab / Top 10 tabs: same one-leg-per-line text and
-   feedback as the Lock Party. Lab rows carry their price-needed at the
-   current edge slider (the Lab has no book price); Top 10 rows carry
-   their real book price via gamblyLine. */
+   feedback as the Lock Party. Lab rows copy at price-needed at the
+   current edge slider (the Lab table also shows the real book price at
+   the scout line in its own column, where the book offers one); Top 10
+   rows carry their real book price via gamblyLine. */
 function gamblyText(player,prop,line,price){
  if(prop==="anytime TD")return player+" "+gamblyProp(prop)+" ("+price+")";
  return player+" over "+line+" "+gamblyProp(prop)+" ("+price+")"}
@@ -3785,7 +3786,7 @@ function bind(id,key,fmt,num){const el=$("#"+id);if(!el)return;el.oninput=()=>{S
 function vOverview(){
  const fires=DATA.lab.filter(r=>r[9]).sort((a,b)=>b[7]-a[7]);
  return '<section class="panel"><h2>🔥 Fire legs across the Lab</h2><p class="note">Every 🔥 row from the RB / QB / Receiver Lab, sorted by fair_p. Price-needed uses your edge slider in the Lab tab (currently +'+S.edge+'%).</p>'+
- tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",r[3])+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
+ tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Book price","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",r[3])+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>How to use this page</h2><div class="grid">'+
  [["🧪 Conviction Lab","Filter RB / QB / Receiver, drag the fair_p floor and edge — lights and price-needed recompute live."],
   ["⭐ All-Star Picks","Top-10 season TD scorers. Drag the defense-rank and implied-total gates, flip AND/OR, watch who greens."],
@@ -3794,20 +3795,22 @@ function vOverview(){
   ["⚡ Smackers Edge","Softer-qualifier legs outside the strict sections — 5/7 + L5 median + volume role + bottom-12 defense trending softer."]]
  .map(c=>'<div class="card"><b>'+c[0]+"</b><p class=note>"+c[1]+"</p></div>").join("")+"</div></section>"}
 function vLab(){
+ const pull=(DATA.meta&&DATA.meta.sub||"").match(/Hard Rock lines (.+?) pull/);
+ const pullTxt=pull?pull[1]+" pull":"latest Hard Rock pull";
  let rows=DATA.lab.map((r,i)=>({r,i})).filter(x=>(S.labSec==="All"||x.r[0]===S.labSec)&&(S.window==="All"||x.r[4]===S.window)&&x.r[7]>=S.minFair&&
    (x.r[1]+" "+x.r[2]+" "+x.r[3]+" "+x.r[5]).toLowerCase().includes(S.search.toLowerCase()));
  rows.sort((a,b)=>S.sort==="fair"?b.r[7]-a.r[7]:S.sort==="mean"?b.r[8]-a.r[8]:a.r[1].localeCompare(b.r[1]));
- return '<section class="panel"><h2>🧪 Smackers High Conviction Lab</h2><p class="note">Favorite in a qualifying blowout script. Step 1: favorite by &gt;3.5. Step 2: implied favorite points ≥26.0 OR opponent defense bottom-10, role-matched. Receiver rows are de-shifted on matchup: \u2795 Smackers Bump (green) raised the mean, \u2796 Smackers Subtraction (red) lowered it \u2014 each badge shows the shifted mean and the fair_p move. Drag the thresholds — lights are recomputed, not stored.</p>'+
+ return '<section class="panel"><h2>🧪 Smackers High Conviction Lab</h2><p class="note">Favorite in a qualifying blowout script. Step 1: favorite by &gt;3.5. Step 2: implied favorite points ≥26.0 OR opponent defense bottom-10, role-matched. Receiver rows are de-shifted on matchup: \u2795 Smackers Bump (green) raised the mean, \u2796 Smackers Subtraction (red) lowered it \u2014 each badge shows the shifted mean and the fair_p move. Drag the thresholds — lights are recomputed, not stored. <b>Book price</b> is the Hard Rock price at the scout line ('+pullTxt+'); — where the book offers no line at that rung. The price is display only — it never changes a light, fair_p, or price-needed.</p>'+
  controls(sel("labSec","Section",["All","RB","QB","Receiver"],S.labSec)+sel("window","Window",["All","Early","Late","SNF"],S.window)+
  slider("minFair","Min fair_p",0,.95,.01,S.minFair,v=>v.toFixed(2))+slider("edge","Price-needed edge",0,50,1,S.edge,v=>"+"+v+"%")+
  slider("tdGreen","TD GREEN ≥",.3,.8,.01,S.tdGreen,v=>v.toFixed(2))+slider("ydGreen","Yards GREEN ≥",.4,.9,.01,S.ydGreen,v=>v.toFixed(2))+
  sel("sort","Sort by",["fair","mean","name"],S.sort)+'<label>Search<input type="search" id="search" value="'+esc(S.search)+'" placeholder="player, team, prop…"></label>')+
  "<p class=note>"+rows.length+" rows shown · tap a row to select it for Gambly (copies at price-needed, +"+S.edge+"% edge)</p>"+
  gamblyBarHtml("copyGamblyLab","gamblyLabMsg",S.labSel.size)+
- tbl(["Player","Game","Prop","Line","Fair P","Light","Proj mean","Price-needed","Profile / flags"],rows.map(x=>{const r=x.r,sel=S.labSel.has(x.i);
+ tbl(["Player","Game","Prop","Line","Fair P","Light","Proj mean","Price-needed","Book price","Profile / flags"],rows.map(x=>{const r=x.r,sel=S.labSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-lab-sel="'+x.i+'">'+
   td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0]+(r[9]?" 🔥":""))+td("Game",r[3]+" · "+r[4])+td("Prop",r[5])+td("Line",r[6])+
-  td("Fair P",r[7].toFixed(3))+td("Light",pill(light(r[5],r[7])))+td("Mean",r[8])+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>"}).join(""))+"</section>"}
+  td("Fair P",r[7].toFixed(3))+td("Light",pill(light(r[5],r[7])))+td("Mean",r[8])+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>"}).join(""))+"</section>"}
 function vAllStar(){
  const rows=DATA.allstar.map((r,i)=>{const a=r[5]!=null&&r[5]>=S.asDef,b=r[6]!=null&&r[6]>=S.asTotal;
   const pass=S.asMode==="AND"?(a&&b):(a||b);return{r,i,a,b,pass}});
