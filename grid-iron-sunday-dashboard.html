@@ -63,6 +63,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .legPrice{font-weight:800}
 .matchupLine{display:block;margin-top:5px;color:var(--mut);font-size:14px;font-weight:600}
 .toughFlag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#3d2410;color:#ffb26b}
+.volTag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800;white-space:nowrap;background:#1c2f45;color:#a8c8e8;margin-left:6px;vertical-align:1px}
 
 .gamblyBar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 6px}
 .gamblyBar .btn2{text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
@@ -3135,7 +3136,7 @@ const SHOW_UPDATE=new URLSearchParams(location.search).has("update");
 const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"Overview",window:"All",search:"",labSec:"All",minFair:0,edge:20,tdGreen:.50,ydGreen:.66,sort:"fair",
  asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,2,7]),target:400,
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
- iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),
+ iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
  archiveTab:"today",archiveOpen:null};
@@ -3365,7 +3366,7 @@ function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
 const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags","Smackers Edge"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
 const SPORTS=[
 {id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props and Smackers Edge.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
-{id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, and the assists & anytime-goals cheat-sheet boards.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
+{id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, and Smackers Long Shots.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Smackers Soccer",desc:"High Conviction tiers, BTTS & totals, top scorers & assists, GK saves and per-game tables.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 function vHome(){
@@ -3631,7 +3632,7 @@ function bindArchive(){
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
-const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags"];
+const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots"];
 const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Gates & Flags"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
@@ -3920,6 +3921,19 @@ function vUpdate(){
    day-to-day / game-time players are flagged, not dropped. */
 const icePrice=s=>String(s).replace("-","−");
 const iceFlag=r=>r.flag?' <span class="toughFlag">'+esc(r.flag)+"</span>":"";
+/* Hockey card context (Dec 9): L5 tallies from NHL game logs, opponent GA
+   rank (worst-rank, 1 = most goals allowed; bottom-16 = soft, top-16 =
+   hard), opposing goalie sv%, and the shot-volume tag — words only, never
+   a light. Volume tiers are tertiles of the season SOG/game distribution:
+   forwards HIGH >= 2.0 / MEDIUM >= 1.2, defensemen HIGH >= 1.5 /
+   MEDIUM >= 0.9, on the rolling 7-game SOG average. */
+const iceVol=r=>r.vol?` <span class="volTag">Volume: ${r.vol} (${(r.sog7??0).toFixed(1)} SOG/g, L7)</span>`:"";
+const iceOrdN=n=>n+(n===1?"st":n===2?"nd":n===3?"rd":"th");
+const iceOppGA=r=>r.oppGA==null?"—":iceOrdN(r.oppGA)+"-worst · "+(r.oppSoft?"bottom-16 soft":"top-16 hard");
+const iceOppGoalie=r=>r.oppGoalie?esc(r.oppGoalie)+(r.oppGoalieSv!=null?" (."+Math.round(r.oppGoalieSv*1000)+")":""):"—";
+const iceL5Goals=r=>r.l5g==null?"—":"<b>G "+r.l5g+" · in "+r.l5gw+" of "+r.l5n+"</b>";
+const iceL5Ast=r=>r.l5a==null?"—":"<b>A "+r.l5a+" · in "+r.l5aw+" of "+r.l5n+"</b>";
+const iceL5Sog=r=>r.l5s==null?"—":"<b>SOG "+r.l5s+" · 2+ in "+r.l5s2+" of "+r.l5n+"</b>";
 function iceGoalieLine(g){return g.goalies.map(x=>esc(x.name)+" ("+x.team+", "+x.status+")").join(" · ")}
 function vIceOverview(){const ice=DATA.ice;
  const exp=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="expected"));
@@ -3995,12 +4009,12 @@ function vIceAllStar(){const ice=DATA.ice;
  '<div class="kpis"><div class="kpi"><b>'+shown.length+'</b><span>GREEN-lit tonight</span></div></div>'+
  '<p class="note">Tap a row to select it for Gambly (copies as an anytime-goalscorer leg — All-Star rows have no book line or price).</p>'+
  gamblyBarHtml("copyGamblyIceAllStar","gamblyIceAllStarMsg",S.iceAsSel.size)+
- tbl(["Player","Game","Opp GA defense","A","Team total","B","Verdict","Tonight note"],shown.map(x=>{const sel=S.iceAsSel.has(x.i);
+ tbl(["Player","Game","Opp GA defense","A","Team total","B","Verdict","L5 goals","Opp goalie","Tonight note"],shown.map(x=>{const sel=S.iceAsSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-as-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")")+
-  td("Game",esc(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst")+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")"+iceVol(x.r))+
+  td("Game",esc(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst · "+(x.r.oppDefWorst<=16?"bottom-16 soft":"top-16 hard"))+
   td("A",x.a?"✓":"—")+td("Team total","~"+x.r.teamTotal.toFixed(1))+td("B",x.b?"✓":"—")+
-  td("Verdict",pill("GREEN"))+td("Note",esc(x.r.note))+"</tr>"}).join(""))+"</section>"}
+  td("Verdict",pill("GREEN"))+td("L5 goals",iceL5Goals(x.r))+td("Opp goalie",iceOppGoalie(x.r))+td("Note",esc(x.r.note))+"</tr>"}).join(""))+"</section>"}
 function vIceTopProps(){const ice=DATA.ice;
  let rows=ice.topProps.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length&&
   (S.iceMarket==="All"||x.r.market===S.iceMarket));
@@ -4009,11 +4023,12 @@ function vIceTopProps(){const ice=DATA.ice;
  '<p class="note">All 80 carded rows (8 per game) are below for reference; filter to GREEN/YELLOW for the endorsed set. Price-needed only — no book prices are attached, so nothing here claims +EV. Confirmed outs are excluded; day-to-day players are flagged, not dropped.</p>'+
  iceControls(1)+"<p class=note>"+rows.length+" rows shown · tap a row to select it for Gambly (copies at price-needed — no book price is attached)</p>"+
  gamblyBarHtml("copyGamblyIceTop","gamblyIceTopMsg",S.iceTopSel.size)+
- tbl(["Player","Game","Prop","Line","Fair P","Light","Price-needed","Opp Def","Note"],rows.map(x=>{const r=x.r,sel=S.iceTopSel.has(x.i);
+ tbl(["Player","Game","Prop","Line","Fair P","Light","Price-needed","Opp GA","L5","Opp goalie","Note"],rows.map(x=>{const r=x.r,sel=S.iceTopSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-top-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
   td("Prop",r.market)+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
-  td("Price-needed",icePrice(r.price))+td("Opp Def",esc(r.oppDef))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
+  td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+
+  td("L5",r.market==="Assists"?iceL5Ast(r):iceL5Sog(r))+td("Opp goalie",iceOppGoalie(r))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
 function vIceBoards(){const ice=DATA.ice;
  const ast=ice.assists.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length),
        goal=ice.goals.map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length);
@@ -4021,21 +4036,21 @@ function vIceBoards(){const ice=DATA.ice;
  '<p class="note">Every YELLOW/GREEN assist (o0.5) from the full candidate pool — not just the top-8 cards. Market lights: <b>GREEN ≥ 0.65 · YELLOW ≥ 0.55</b>. 🔥 = top 10 slate-wide. Price-needed only, never +EV.</p>'+
  iceControls(0)+"<p class=note>"+ast.length+" assist rows · "+goal.length+" goal rows shown · tap rows on either board to select them for Gambly (copies at price-needed — no book price is attached)</p>"+
  gamblyBarHtml("copyGamblyIceBoards","gamblyIceBoardsMsg",S.iceBoardSel.size)+
- tbl(["Player","Game","Line","Fair P","Light","Price-needed","Adj ast/gm (team GE)","Opp Def"],ast.map(x=>{const r=x.r,sel=S.iceBoardSel.has("a:"+x.i);
+ tbl(["Player","Game","Line","Fair P","Light","Price-needed","Adj ast/gm (team GE)","Opp GA","L5 ast","Opp goalie"],ast.map(x=>{const r=x.r,sel=S.iceBoardSel.has("a:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="a:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
   td("Line","o0.5")+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Adj",r.adj.toFixed(2)+" ("+r.teamGE.toFixed(1)+")")+
-  td("Opp Def",esc(r.oppDef))+"</tr>"}).join(""))+"</section>"+
+  td("Opp GA",iceOppGA(r))+td("L5 ast",iceL5Ast(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+"</section>"+
  '<section class="panel"><h2>🥅 Anytime-goal board — cheat sheet</h2>'+
  '<p class="note">Every YELLOW/GREEN anytime-goal scorer from the full candidate pool. Market lights: <b>GREEN ≥ 0.35 · YELLOW ≥ 0.28</b>; P(goal) is an uncalibrated Poisson prior. 🔥 = top 10 slate-wide. Confirmed outs excluded; day-to-day scorers flagged ⚠️, not dropped.</p>'+
  gamblyBarHtml("copyGamblyIceBoards2","gamblyIceBoards2Msg",S.iceBoardSel.size)+
- tbl(["Player","Game","P(goal)","Light","Price-needed","Opp Def"],goal.map(x=>{const r=x.r,sel=S.iceBoardSel.has("g:"+x.i);
+ tbl(["Player","Game","P(goal)","Light","Price-needed","Opp GA","L5 goals","Opp goalie"],goal.map(x=>{const r=x.r,sel=S.iceBoardSel.has("g:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="g:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
   td("P(goal)",r.fair.toFixed(3))+td("Light",pill(r.light))+
-  td("Price-needed",icePrice(r.price))+td("Opp Def",esc(r.oppDef))+"</tr>"}).join(""))+
- '<p class="note">Opp Def is annotation only (🛡️ top-10 defense, 🎯 bottom-10, #1 = fewest goals allowed) — it never changes fair_p, lights or 🔥.</p></section>'}
+  td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+td("L5 goals",iceL5Goals(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+
+ '<p class="note">Opp GA is annotation only — worst-rank, 1 = most goals allowed; bottom-16 = soft matchup, top-16 = hard. L5 tallies are from NHL game logs (last 5 games before today). It never changes fair_p, lights or 🔥.</p></section>'}
 function vIceGates(){const ice=DATA.ice;
  return '<section class="panel"><h2>🔒 Latest lock notes</h2><ul>'+
   ice.lockNotes.map(n=>"<li>"+esc(n)+"</li>").join("")+"</ul></section>"+
@@ -4055,10 +4070,35 @@ function vIceGates(){const ice=DATA.ice;
  '<section class="panel"><h2>How the Ice gates work</h2><ul>'+
  '<li><b>Price-needed only.</b> The pipeline scout attaches no book prices, so no row here claims +EV — compare price-needed to a real book line yourself.</li>'+
  '<li><b>Lights verbatim.</b> Top-prop lights use the standard bars (36 straight scouts, no GREEN row); assist/goal boards use their market-scaled lights. Nothing is relit for display.</li>'+
+ '<li><b>Card context (L5, Opp GA, goalie, volume).</b> Every prop row carries its last-5 tally (goals for goal rows, assists for assist rows, shots for SOG rows) from NHL game logs, the opponent\'s goals-against worst-rank (1 = most allowed; bottom-16 = soft matchup, top-16 = hard), the opposing goalie and his save %, and a shot-volume tag — <b>Volume: HIGH / MEDIUM / LOW</b> on the rolling 7-game shots average (forwards HIGH ≥ 2.0, MEDIUM ≥ 1.2; defensemen HIGH ≥ 1.5, MEDIUM ≥ 0.9 — tertiles of the season distribution). The tag is words only, never another light, and none of it changes fair_p, lights or 🔥.</li>'+
  '<li><b>Thresholds are uncalibrated priors</b> until backtested; P(goal) is a Poisson prior.</li>'+
  '<li><b>Form tracker not used:</b> its hot/cold flags read last-5 backwards and are unreliable, so they never appear here.</li>'+
  '<li><b>All-Star Picks:</b> top 10 season goal scorers who pass both modifiers — bottom-10 goals-against defense and team implied total ≥ 3.0. No price test: no book line, no fair_p, no edge gate.</li>'+
+ '<li><b>Smackers Long Shots:</b> non-chalk anytime-goal scorers — ≥3 goals and ≥10 GP, scored in ≥20% of games or ≥2 in the last 10, ≥1.0 shots/game with ≥2 shots in ≥40% of games, real book price ≥ +250 (Hard Rock primary, Pinnacle fallback), +400 and longer needs a ≥30% scoring share. No game-script filter and no chalk exclusion (the Dec 9 sweep killed both as pre-game filters). Prices are same-day only — no pull, no rows, never stale prices.</li>'+
  '<li><b>No Lock Party for hockey</b> in this build.</li></ul></section>'}
+function vIceLongShots(){const ice=DATA.ice;
+ const rows=(ice.longshots||[]).map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length);
+ const meta=ice.longshotsMeta||{};
+ const inPlay=Object.keys(meta.games||{}).filter(g=>meta.games[g]==="LIVE"||meta.games[g]==="CRIT");
+ const pull=meta.pullDate?("Prices are the "+(meta.pullBooks||["Hard Rock"]).join(" / ")+" "+meta.pullDate+" pull, Over 0.5 goals."):null;
+ const dropped=(meta.dropped||[]);
+ return '<section class="panel"><h2>🎯 Smackers Long Shots</h2>'+
+ '<p class="note">The non-chalk anytime-goal section — secondary scorers and defensemen who keep finding the puck but are not the chalk. <b>Wide version</b> from the Dec 9 modifier sweep (15,583 combos backtested, no lookahead): <b>≥3 goals and ≥10 GP</b> · <b>scored in ≥20% of games or ≥2 goals in the last 10</b> · <b>≥1.0 shots/game with ≥2 shots in ≥40% of games</b> · <b>anytime-goal price ≥ +250</b> (Hard Rock primary, Pinnacle fallback) · <b>+400 and longer needs a ≥30% scoring share</b>. No game-script filter and no chalk exclusion — the sweep killed both as pre-game filters. Shooting % is a flag only, never a cap. Defensemen share the same bar, in their own lane (D in the Pos column).</p>'+
+ '<p class="note">Backtested across the season, the Wide filters catch <b>33.9% of non-chalk goals at a 25.3% hit rate</b> (pre-price) — about 7 rows a night, so expect roughly 1 in 4 to score. This is a probability section, not a value section: at +250 the break-even is 28.6%. Lights: <b>GREEN</b> = scored in ≥35% of games or ≥5 goals in the last 10; <b>RED</b> = priced +500 or longer; else <b>YELLOW</b>. 🔥 = ≥4 goals in the last 10.</p>'+
+ (pull?'<p class="note">'+esc(pull)+'</p>':'<p class="warn"><b>No same-day odds pull.</b> This section stays empty rather than showing stale prices — a fresh pull is needed before it can card anyone.</p>')+
+ (inPlay.length?'<p class="warn"><b>In play right now: '+inPlay.map(esc).join(", ")+'.</b> Those rows were priced before puck drop and can no longer be taken at the listed price.</p>':"")+
+ iceControls(0)+"<p class=note>"+rows.length+" long-shot rows shown · tap a row to select it for Gambly (copies as an anytime-goalscorer leg at the listed book price)</p>"+
+ gamblyBarHtml("copyGamblyIceLongShots","gamblyIceLongShotsMsg",S.iceLsSel.size)+
+ (rows.length?tbl(["Player","Game","Price","Share","L10","L5","SOG/gm","Opp GA","Opp goalie","Light","Note"],rows.map(x=>{const r=x.r,sel=S.iceLsSel.has(x.i);
+  return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-ls-sel="'+x.i+'">'+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+" · "+esc(r.pos)+")"+iceVol(r)+iceFlag(r))+
+  td("Game","<b>"+esc(r.g)+"</b>"+(r.inPlay?" <b>(in play)</b>":""))+
+  td("Price","<b>+"+r.price+"</b> "+esc(r.book))+
+  td("Share",(r.share*100).toFixed(0)+"%")+td("L10",r.l10)+td("L5",iceL5Goals(r))+td("SOG/gm",r.sog_g.toFixed(2))+
+  td("Opp GA",iceOppGA(r))+td("Opp goalie",iceOppGoalie(r))+
+  td("Light",pill(r.light))+td("Note",esc(r.note))+"</tr>"}).join("")):'<p class="warn"><b>Empty tonight.</b> No skater on this slate cleared every Wide bar at +250 or better'+(meta.pullDate?"":" — and there was no same-day odds pull to price against")+'.</p>')+
+ (dropped.length?'<details><summary>Not carded tonight ('+dropped.length+')</summary><p class="note">'+dropped.map(d=>esc(d.player)+" — "+esc(d.reason)).join("<br>")+'</p></details>':"")+
+ '</section>'}
 /* ===== Smackers Hoops sections =====
    Every number comes from DATA.nba (the Dec 7 scout). Lights verbatim;
    reference lines with price-needed, never +EV. The scout printed no
@@ -4245,7 +4285,7 @@ function vSoccerGames(){const sc=DATA.soccer;
 const SOCCER_VIEWS={"Overview":vSoccerOverview,"High Conviction":vSoccerHC,
  "BTTS & Totals":vSoccerBtts,"Scorers & Assists":vSoccerScorers,"GK Saves":vSoccerGk,
  "Per-Game Tables":vSoccerGames};
-const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates};
+const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates,"Smackers Long Shots":vIceLongShots};
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"Update / Netlify":vUpdate};
 function bindChrome(){
  document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.soccerTab="Overview";render()});
@@ -4264,6 +4304,7 @@ function renderBody(){
   const sr=$("#iceSearch");if(sr)sr.oninput=()=>{S.iceSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#iceSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindSelRows("data-ice-hc-sel",S.iceHcSel);bindSelRows("data-ice-as-sel",S.iceAsSel);
   bindSelRows("data-ice-top-sel",S.iceTopSel);bindSelRows("data-ice-board-sel",S.iceBoardSel);
+  bindSelRows("data-ice-ls-sel",S.iceLsSel);
   const ice=DATA.ice;
   const ch=$("#copyGamblyIceHC");if(ch)ch.onclick=()=>copyGamblyLines(
    ice.games.filter((g,i)=>S.iceHcSel.has(i)&&g.lean).map(g=>g.lean.team+" moneyline"),"gamblyIceHCMsg");
@@ -4276,6 +4317,8 @@ function renderBody(){
                     :iceGamblyLine(ice.goals[i],"Goals")});
   const cb=$("#copyGamblyIceBoards");if(cb)cb.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoardsMsg");
   const cb2=$("#copyGamblyIceBoards2");if(cb2)cb2.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoards2Msg");
+  const cl=$("#copyGamblyIceLongShots");if(cl)cl.onclick=()=>copyGamblyLines(
+   (ice.longshots||[]).filter((r,i)=>S.iceLsSel.has(i)).map(r=>r.player+" anytime goalscorer (+"+r.price+")"),"gamblyIceLongShotsMsg");
   return}
  if(S.sport==="nba"&&DATA.nba&&nbaNoGamesToday()){$("#main").innerHTML=vNbaNoGames();head();bindChrome();return}
  if(S.sport==="nba"&&DATA.nba){$("#main").innerHTML=NBA_VIEWS[S.nbaTab]();head();bindChrome();
