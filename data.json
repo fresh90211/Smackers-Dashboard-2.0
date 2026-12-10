@@ -263,9 +263,38 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No Top 10 Highest Conviction list printed in this scout — the tab stays empty until a scout builds one with real book lines.",
+    "emptyNote": "No Top 10 rows printed in the latest Hoops scout — nothing qualifies today.",
     "label": "NBA",
-    "rows": [],
+    "rows": [
+     {
+      "copy": "Bilal Coulibaly over 3.5 rebounds (-115)",
+      "fair": 0.691,
+      "game": "IND @ WAS",
+      "light": "",
+      "line": "o3.5",
+      "market": "REB",
+      "note": "",
+      "player": "Bilal Coulibaly",
+      "price": "-115",
+      "sport": "nba",
+      "team": "WAS",
+      "tier": ""
+     },
+     {
+      "copy": "Grayson Allen over 20.5 points + rebounds + assists (+165)",
+      "fair": 0.518,
+      "game": "NYK @ CHA",
+      "light": "",
+      "line": "o20.5",
+      "market": "PRA",
+      "note": "",
+      "player": "Grayson Allen",
+      "price": "+165",
+      "sport": "nba",
+      "team": "CHA",
+      "tier": ""
+     }
+    ],
     "sport": "nba"
    },
    {
@@ -318,7 +347,7 @@
     "sport": "soccer"
    }
   ],
-  "totalRows": 7
+  "totalRows": 9
  },
  "edge": [
   [
@@ -774,8 +803,8 @@
     "note": "OUT (scout pass) — excluded everywhere",
     "oppDefWorst": 19,
     "oppGA": 19,
-    "oppGoalie": "Jeremy Swayman",
-    "oppGoalieSv": 0.908,
+    "oppGoalie": "Michael DiPietro",
+    "oppGoalieSv": null,
     "oppSoft": false,
     "player": "Nikita Kucherov",
     "sog7": 2.57,
@@ -1250,8 +1279,8 @@
     "light": "YELLOW",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Mark Scheifele",
     "price": "+117",
@@ -1308,8 +1337,8 @@
     "away": "EDM",
     "flags": [
      "EDM: key skater Zach Hyman is OUT (scout pass)",
-     "EDM: starting goalie Devon Levi (expected) differs from projected Connor Ingram",
-     "BUF: starting goalie Colten Ellis (expected) differs from projected Alex Lyon"
+     "EDM: starting goalie Tristan Jarry (confirmed) differs from projected Connor Ingram",
+     "BUF: starting goalie Colten Ellis (confirmed) differs from projected Alex Lyon"
     ],
     "g": "EDM @ BUF",
     "ge": [
@@ -1318,13 +1347,13 @@
     ],
     "goalies": [
      {
-      "name": "Devon Levi",
-      "status": "expected",
+      "name": "Tristan Jarry",
+      "status": "confirmed",
       "team": "EDM"
      },
      {
       "name": "Colten Ellis",
-      "status": "expected",
+      "status": "confirmed",
       "team": "BUF"
      }
     ],
@@ -1415,6 +1444,7 @@
     "away": "BOS",
     "flags": [
      "BOS: key skater David Pastrnak is OUT (scout pass)",
+     "BOS: starting goalie Michael DiPietro (confirmed) differs from projected Jeremy Swayman",
      "TBL: key skater Nikita Kucherov is OUT (scout pass)",
      "TBL: key skater Brandon Hagel is OUT (scout pass)",
      "TBL: key skater Anthony Cirelli is OUT (scout pass)"
@@ -1426,8 +1456,8 @@
     ],
     "goalies": [
      {
-      "name": "Jeremy Swayman",
-      "status": "expected",
+      "name": "Michael DiPietro",
+      "status": "confirmed",
       "team": "BOS"
      },
      {
@@ -1457,7 +1487,7 @@
     "goalies": [
      {
       "name": "Arturs Silovs",
-      "status": "expected",
+      "status": "confirmed",
       "team": "PIT"
      },
      {
@@ -1486,9 +1516,7 @@
    },
    {
     "away": "CGY",
-    "flags": [
-     "CGY: starting goalie Devin Cooley (expected) differs from projected Dustin Wolf"
-    ],
+    "flags": [],
     "g": "CGY @ NYI",
     "ge": [
      2.5,
@@ -1496,8 +1524,8 @@
     ],
     "goalies": [
      {
-      "name": "Devin Cooley",
-      "status": "expected",
+      "name": "Dustin Wolf",
+      "status": "confirmed",
       "team": "CGY"
      },
      {
@@ -1518,9 +1546,7 @@
    },
    {
     "away": "MIN",
-    "flags": [
-     "MIN: starting goalie Jesper Wallstedt (expected) differs from projected Filip Gustavsson"
-    ],
+    "flags": [],
     "g": "MIN @ CBJ",
     "ge": [
      3.2,
@@ -1528,8 +1554,8 @@
     ],
     "goalies": [
      {
-      "name": "Jesper Wallstedt",
-      "status": "expected",
+      "name": "Filip Gustavsson",
+      "status": "confirmed",
       "team": "MIN"
      },
      {
@@ -1553,6 +1579,7 @@
     "flags": [
      "CHI: key skater Connor Bedard is OUT (scout pass)",
      "CHI: key skater Patrick Kane is OUT (scout pass)",
+     "CHI: starting goalie Drew Commesso (confirmed) differs from projected Spencer Knight",
      "WPG: starting goalie Nico Daws (confirmed) differs from projected Eric Comrie"
     ],
     "g": "CHI @ WPG",
@@ -1562,8 +1589,8 @@
     ],
     "goalies": [
      {
-      "name": "Spencer Knight",
-      "status": "expected",
+      "name": "Drew Commesso",
+      "status": "confirmed",
       "team": "CHI"
      },
      {
@@ -1601,7 +1628,7 @@
      },
      {
       "name": "Karel Vejmelka",
-      "status": "expected",
+      "status": "confirmed",
       "team": "UTA"
      }
     ],
@@ -1627,7 +1654,7 @@
     "flags": [
      "VAN: key skater Elias Pettersson is OUT (scout pass)",
      "VAN: key skater Jake DeBrusk is day-to-day — gametime call",
-     "VAN: starting goalie Leevi Merilainen (expected) differs from projected Kevin Lankinen"
+     "VAN: starting goalie Leevi Merilainen (confirmed) differs from projected Kevin Lankinen"
     ],
     "g": "NSH @ VAN",
     "ge": [
@@ -1642,7 +1669,7 @@
      },
      {
       "name": "Leevi Merilainen",
-      "status": "expected",
+      "status": "confirmed",
       "team": "VAN"
      }
     ],
@@ -1865,8 +1892,8 @@
     "light": "GREEN",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Kyle Connor",
     "price": "+201",
@@ -1973,7 +2000,7 @@
     "light": "GREEN",
     "oppDef": "—",
     "oppGA": 8,
-    "oppGoalie": "Devon Levi",
+    "oppGoalie": "Tristan Jarry",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Tage Thompson",
@@ -2000,8 +2027,8 @@
     "light": "GREEN",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Bo Horvat",
     "price": "+212",
@@ -2486,8 +2513,8 @@
     "light": "YELLOW",
     "oppDef": "🛡️#4",
     "oppGA": 19,
-    "oppGoalie": "Jeremy Swayman",
-    "oppGoalieSv": 0.908,
+    "oppGoalie": "Michael DiPietro",
+    "oppGoalieSv": null,
     "oppSoft": false,
     "player": "Jake Guentzel",
     "price": "+266",
@@ -2567,8 +2594,8 @@
     "light": "YELLOW",
     "oppDef": "🛡️#1",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Adam Fantilli",
     "price": "+283",
@@ -2621,8 +2648,8 @@
     "light": "YELLOW",
     "oppDef": "🛡️#1",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Zach Werenski",
     "price": "+292",
@@ -2675,8 +2702,8 @@
     "light": "YELLOW",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Mark Scheifele",
     "price": "+295",
@@ -2826,7 +2853,7 @@
     "light": "YELLOW",
     "oppDef": "—",
     "oppGA": 8,
-    "oppGoalie": "Devon Levi",
+    "oppGoalie": "Tristan Jarry",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Josh Doan",
@@ -3012,7 +3039,7 @@
     "light": "GREEN",
     "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
     "oppGA": 8,
-    "oppGoalie": "Devon Levi",
+    "oppGoalie": "Tristan Jarry",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Jiri Kulich",
@@ -3123,8 +3150,8 @@
     "light": "GREEN",
     "note": "Defenseman — G 7 · GP 28 · scored in 25% of games · L10 5 · 3.32 SOG/gm (≥2 SOG in 79% of games) · sh 7.5% · +260 Hard Rock (Dec 10 pull)",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Zach Werenski",
     "pos": "D",
@@ -4273,7 +4300,7 @@
     "note": "2.0 adj. SOG vs 1.5 line on track-meet pace",
     "oppDef": "—",
     "oppGA": 8,
-    "oppGoalie": "Devon Levi",
+    "oppGoalie": "Tristan Jarry",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Josh Doan",
@@ -4302,7 +4329,7 @@
     "note": "0.89 adj. assists/game on PP/unit role (team GE 3.5)",
     "oppDef": "—",
     "oppGA": 8,
-    "oppGoalie": "Devon Levi",
+    "oppGoalie": "Tristan Jarry",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Rasmus Dahlin",
@@ -4853,8 +4880,8 @@
     "note": "2.9 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.554] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 19,
-    "oppGoalie": "Jeremy Swayman",
-    "oppGoalieSv": 0.908,
+    "oppGoalie": "Michael DiPietro",
+    "oppGoalieSv": null,
     "oppSoft": false,
     "player": "Jake Guentzel",
     "price": "+123",
@@ -4882,8 +4909,8 @@
     "note": "1.7 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 1.5 line @ fair_p 0.508] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 19,
-    "oppGoalie": "Jeremy Swayman",
-    "oppGoalieSv": 0.908,
+    "oppGoalie": "Michael DiPietro",
+    "oppGoalieSv": null,
     "oppSoft": false,
     "player": "Ilya Mikheyev",
     "price": "+154",
@@ -4911,8 +4938,8 @@
     "note": "0.70 adj. assists/game on PP/unit role (team GE 3.3)",
     "oppDef": "🛡️#4",
     "oppGA": 19,
-    "oppGoalie": "Jeremy Swayman",
-    "oppGoalieSv": 0.908,
+    "oppGoalie": "Michael DiPietro",
+    "oppGoalieSv": null,
     "oppSoft": false,
     "player": "Jake Guentzel",
     "price": "+127",
@@ -5288,8 +5315,8 @@
     "note": "2.9 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.557] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Matthew Schaefer",
     "price": "+122",
@@ -5375,8 +5402,8 @@
     "note": "3.6 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.479]",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Bo Horvat",
     "price": "-128",
@@ -5404,8 +5431,8 @@
     "note": "0.63 adj. assists/game on PP/unit role (team GE 2.9)",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Mathew Barzal",
     "price": "+154",
@@ -5462,8 +5489,8 @@
     "note": "2.4 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.442] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Mathew Barzal",
     "price": "+181",
@@ -5491,8 +5518,8 @@
     "note": "1.4 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.395] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 12,
-    "oppGoalie": "Devin Cooley",
-    "oppGoalieSv": 0.909,
+    "oppGoalie": "Dustin Wolf",
+    "oppGoalieSv": 0.899,
     "oppSoft": true,
     "player": "Simon Holmstrom",
     "price": "+211",
@@ -5549,8 +5576,8 @@
     "note": "1.9 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.557] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Matthew Knies",
     "price": "+121",
@@ -5578,8 +5605,8 @@
     "note": "1.9 adj. SOG vs 1.5 line on track-meet pace [alt-down from 1.5 line @ fair_p 0.552] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Charlie Coyle",
     "price": "+124",
@@ -5636,8 +5663,8 @@
     "note": "2.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.519] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Adam Fantilli",
     "price": "+146",
@@ -5665,8 +5692,8 @@
     "note": "0.71 adj. assists/game on PP/unit role (team GE 2.8)",
     "oppDef": "🛡️#1",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Zach Werenski",
     "price": "+122",
@@ -5694,8 +5721,8 @@
     "note": "3.7 adj. SOG vs 3.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.497] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 29,
-    "oppGoalie": "Jesper Wallstedt",
-    "oppGoalieSv": 0.916,
+    "oppGoalie": "Filip Gustavsson",
+    "oppGoalieSv": 0.904,
     "oppSoft": false,
     "player": "Zach Werenski",
     "price": "+159",
@@ -5752,8 +5779,8 @@
     "note": "2.0 adj. SOG vs 1.5 line on grind pace",
     "oppDef": "—",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Gabriel Vilardi",
     "price": "+107",
@@ -5781,8 +5808,8 @@
     "note": "0.85 adj. assists/game on PP/unit role (team GE 3.0)",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Mark Scheifele",
     "price": "+117",
@@ -5810,8 +5837,8 @@
     "note": "0.67 adj. assists/game on PP/unit role (team GE 3.0)",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Kyle Connor",
     "price": "+136",
@@ -5839,8 +5866,8 @@
     "note": "3.6 adj. SOG vs 3.5 line on grind pace [alt-down from 3.5 line @ fair_p 0.484] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Kyle Connor",
     "price": "+163",
@@ -5868,8 +5895,8 @@
     "note": "0.55 adj. assists/game on PP/unit role (team GE 3.0)",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Josh Morrissey",
     "price": "+177",
@@ -5897,8 +5924,8 @@
     "note": "2.3 adj. SOG vs 2.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.404] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Mark Scheifele",
     "price": "+204",
@@ -5926,8 +5953,8 @@
     "note": "0.49 adj. assists/game on PP/unit role (team GE 3.0)",
     "oppDef": "🎯#28",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Gabriel Vilardi",
     "price": "+193",
@@ -5955,8 +5982,8 @@
     "note": "2.2 adj. SOG vs 1.5 line on grind pace [alt-down from 2.5 line @ fair_p 0.365]",
     "oppDef": "—",
     "oppGA": 6,
-    "oppGoalie": "Spencer Knight",
-    "oppGoalieSv": 0.902,
+    "oppGoalie": "Drew Commesso",
+    "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Cole Perfetti",
     "price": "-107",
@@ -8725,13 +8752,216 @@
     "team": "TOR"
    }
   ],
-  "lockParty": [],
+  "lockParty": {
+   "candidates": 16,
+   "dec": 6.566,
+   "leftOut": [
+    {
+     "l15Avg": 15.0,
+     "l15Hits": 10,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "De'Andre Hunter",
+     "stat": "PTS"
+    },
+    {
+     "l15Avg": 13.47,
+     "l15Hits": 9,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "John Collins",
+     "stat": "PTS"
+    },
+    {
+     "l15Avg": 18.47,
+     "l15Hits": 9,
+     "l15N": 15,
+     "line": "o15.5",
+     "player": "LeBron James",
+     "stat": "PTS"
+    },
+    {
+     "l15Avg": 17.93,
+     "l15Hits": 9,
+     "l15N": 15,
+     "line": "o15.5",
+     "player": "Pelle Larsson",
+     "stat": "PRA"
+    },
+    {
+     "l15Avg": 4.13,
+     "l15Hits": 8,
+     "l15N": 15,
+     "line": "o3.5",
+     "player": "Bilal Coulibaly",
+     "stat": "REB"
+    },
+    {
+     "l15Avg": 11.27,
+     "l15Hits": 7,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Toumani Camara",
+     "stat": "PTS"
+    },
+    {
+     "l15Avg": 16.07,
+     "l15Hits": 7,
+     "l15N": 15,
+     "line": "o15.5",
+     "player": "Egor Dëmin",
+     "stat": "PRA"
+    },
+    {
+     "l15Avg": 20.73,
+     "l15Hits": 7,
+     "l15N": 15,
+     "line": "o20.5",
+     "player": "Grayson Allen",
+     "stat": "PRA"
+    }
+   ],
+   "legs": [
+    {
+     "book": "hardrockbet",
+     "edge": -0.129,
+     "fair": 0.746,
+     "game": "CLE @ MIA",
+     "inPlay": false,
+     "l15Avg": 47.33,
+     "l15Hits": 15,
+     "l15N": 15,
+     "line": "o35.5",
+     "player": "Giannis Antetokounmpo",
+     "price": -599,
+     "stat": "PRA",
+     "team": "MIA",
+     "tip": "7:30 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.072,
+     "fair": 0.835,
+     "game": "DEN @ GSW",
+     "inPlay": false,
+     "l15Avg": 46.07,
+     "l15Hits": 14,
+     "l15N": 15,
+     "line": "o35.5",
+     "player": "Nikola Jokić",
+     "price": -901,
+     "stat": "PRA",
+     "team": "DEN",
+     "tip": "10:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.212,
+     "fair": 0.683,
+     "game": "OKC @ PHX",
+     "inPlay": false,
+     "l15Avg": 17.53,
+     "l15Hits": 14,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Ajay Mitchell",
+     "price": -649,
+     "stat": "PTS",
+     "team": "OKC",
+     "tip": "9:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.193,
+     "fair": 0.683,
+     "game": "MIN @ SAC",
+     "inPlay": false,
+     "l15Avg": 15.07,
+     "l15Hits": 13,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Jonathan Kuminga",
+     "price": -549,
+     "stat": "PTS",
+     "team": "MIN",
+     "tip": "10:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.18,
+     "fair": 0.718,
+     "game": "HOU @ LAC",
+     "inPlay": false,
+     "l15Avg": 22.67,
+     "l15Hits": 12,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Brook Lopez",
+     "price": -699,
+     "stat": "PRA",
+     "team": "LAC",
+     "tip": "10:30 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.511,
+     "fair": 0.408,
+     "game": "TOR @ MIL",
+     "inPlay": false,
+     "l15Avg": 29.53,
+     "l15Hits": 12,
+     "l15N": 15,
+     "line": "o20.5",
+     "player": "Scottie Barnes",
+     "price": -500,
+     "stat": "PTS",
+     "team": "TOR",
+     "tip": "8:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.357,
+     "fair": 0.351,
+     "game": "OKC @ PHX",
+     "inPlay": false,
+     "l15Avg": 33.07,
+     "l15Hits": 11,
+     "l15N": 15,
+     "line": "o30.5",
+     "player": "Shai Gilgeous-Alexander",
+     "price": -120,
+     "stat": "PTS",
+     "team": "OKC",
+     "tip": "9:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": 0.064,
+     "fair": 0.721,
+     "game": "UTA @ LAL",
+     "inPlay": false,
+     "l15Avg": 15.27,
+     "l15Hits": 10,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Ace Bailey",
+     "price": -210,
+     "stat": "PTS",
+     "team": "UTA",
+     "tip": "10:00 PM"
+    }
+   ],
+   "note": "Lock Party: 8 legs at +557 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "picked": 16,
+   "price": 557,
+   "reaches400": true
+  },
   "meta": {
    "cardStatus": "Dec 10, 2026 deep scout loaded · 13 games",
-   "lockNote": "No Lock Party printed in this scout.",
-   "sub": "Deep scout · run 2026-12-10 11:09 ET · reference lines, price-needed only — no book prices attached",
+   "lockNote": "Lock Party: 8 legs at +557 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "sub": "Deep scout · run 2026-12-10 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 10, 2026 — 13-game slate",
-   "top10Note": "No Top 10 Highest Conviction list printed in this scout — the tab stays empty until a scout builds one with real book lines."
+   "top10Note": "Top 10 Highest Conviction built from real book lines (11 AM OddsPapi pull — Hard Rock + Pinnacle); 2 rows qualify tonight — the list is not padded. 19 pool rows died on book lines."
   },
   "outs": [
    {
@@ -9186,7 +9416,54 @@
     "team": "MIN"
    }
   ],
-  "top10": [],
+  "top10": [
+   {
+    "book": "hardrockbet",
+    "fair": 0.691,
+    "form": "L15 8/15 · L10 4/10 · L5 1/5 (L5 avg 2.8 vs L15 4.1 — falling)",
+    "game": "IND @ WAS",
+    "inPlay": false,
+    "knocks": [],
+    "lab": false,
+    "line": "o3.5",
+    "player": "Bilal Coulibaly",
+    "price": -115,
+    "priceNeeded": -136,
+    "rank": 1,
+    "scoutLine": 3.5,
+    "seasonAdjusted": false,
+    "seasonHit": "season 12/22 (55%)",
+    "seasonMean": 3.95,
+    "seasonN": 22,
+    "stat": "REB",
+    "team": "WAS",
+    "tip": "7:00 PM",
+    "why": "book line o3.5 @ -115 (Hard Rock) — fair_p 0.691, price-needed -136; season mean 3.95 (22 gms) vs model 4.4; season 12/22 (55%) at the book line; form: L15 8/15 · L10 4/10 · L5 1/5 (L5 avg 2.8 vs L15 4.1 — falling)."
+   },
+   {
+    "book": "hardrockbet",
+    "fair": 0.518,
+    "form": "L15 7/15 · L10 5/10 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat)",
+    "game": "NYK @ CHA",
+    "inPlay": false,
+    "knocks": [],
+    "lab": false,
+    "line": "o20.5",
+    "player": "Grayson Allen",
+    "price": 165,
+    "priceNeeded": 132,
+    "rank": 2,
+    "scoutLine": 20.5,
+    "seasonAdjusted": true,
+    "seasonHit": "season 8/17 (47%)",
+    "seasonMean": 20.88,
+    "seasonN": 17,
+    "stat": "PRA",
+    "team": "CHA",
+    "tip": "7:00 PM",
+    "why": "book line o20.5 @ 165 (Hard Rock) — fair_p 0.518, price-needed +132; season mean 20.88 (17 gms) vs model 22.9; season 8/17 (47%) at the book line; form: L15 7/15 · L10 5/10 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat); SEASON-ADJUSTED — fair_p re-priced at the season mean (tweak 1)."
+   }
+  ],
   "topProps": [
    {
     "fair": 0.901,
@@ -15803,5 +16080,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-10T11:12:19.862164-05:00"
+ "updatedAt": "2026-12-10T13:23:28.854395-05:00"
 }

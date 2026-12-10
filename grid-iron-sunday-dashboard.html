@@ -3137,7 +3137,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,2,7]),target:400,
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),
- nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),
+ nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
  archiveTab:"today",archiveOpen:null};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -3457,6 +3457,8 @@ function normalizeNba(nba){
    note:(o.reason?o.reason+" — ":"")+(o.note||"")})),
   held:(nba.held||[]).map(o=>({player:o.player,team:o.team,g:o.game,
    note:(o.reason?o.reason+" — ":"")+(o.note||"")})),
+  top10:(nba.top10||[]),
+  lockParty:(nba.lockParty||null),
   limitations:nba.limitations||[
    "All thresholds are uncalibrated priors; price-needed is not a +EV claim.",
    (nba.meta&&nba.meta.top10Note)||"No Top 10 printed in this scout.",
@@ -4122,7 +4124,7 @@ const NBA_PROP_HEAD=["Player","Game","Prop","Mean","Fair P","Light","Price-neede
 function vNbaOverview(){const nba=DATA.nba;
  const games=nba.games.filter(g=>S.nbaGame==="All"||g.g===S.nbaGame);
  const rows=nbaPropRows(games,S.nbaSel,"data-nba-copy");
- return '<section class="panel"><h2>🏀 Dec 7 slate — '+esc(nba.meta.title)+'</h2><p class="note">'+esc(nba.meta.note)+'</p>'+
+ return '<section class="panel"><h2>🏀 '+esc(nba.meta.title)+'</h2><p class="note">'+esc(nba.meta.note)+'</p>'+
  tbl(["Game","Tip","Model","Total","Pace","Key edges"],
   games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+td("Tip",esc(g.time))+td("Model",esc(g.model))+
    td("Total",g.total)+td("Pace",g.pace)+td("Edges",g.edges.map(esc).join("<br>"))+"</tr>").join(""))+"</section>"+
@@ -4173,10 +4175,38 @@ function vNbaLab(){const nba=DATA.nba;
  tbl(["#","Player","Game","Proj. fantasy","Projection","Note"],nba.fantasy.map((f,i)=>"<tr>"+
   td("#",i+1)+td("Player","<b>"+esc(f.player)+"</b> ("+esc(f.team)+")")+td("Game",esc(f.g))+
   td("Fantasy","<b>"+f.score.toFixed(1)+"</b>")+td("Projection",esc(f.line))+td("Note",esc(f.note))+"</tr>").join(""))+"</section>"}
-function vNbaEmpty(kind){return '<section class="panel"><h2>'+(kind==="top10"?"🔟 Top 10":"🎉 Lock Party")+'</h2>'+
- '<p class="warn"><b>Empty for this scout.</b> The Dec 7 Hoops scout printed no '+(kind==="top10"?"Top 10":"Lock Party")+
- ' — it carries reference lines only, with no real book lines to ground one. This tab stays empty until a scout builds it from real book lines; it is never filled with made-up rows.</p>'+
+function vNbaEmpty(kind){const nba=DATA.nba;const note=kind==="top10"?(nba.meta&&nba.meta.top10Note):(nba.meta&&nba.meta.lockNote);
+ return '<section class="panel"><h2>'+(kind==="top10"?"🔟 Top 10":"🎉 Lock Party")+'</h2>'+
+ '<p class="warn"><b>Empty for this scout.</b> '+esc(note||"No rows qualified tonight.")+'</p>'+
  '<p class="note">The carded leans are under High Conviction and Overview; the plus-money boards are under Value Boards.</p></section>'}
+function vNbaTop10(){const nba=DATA.nba;const rows=nba.top10||[];
+ if(!rows.length)return vNbaEmpty("top10");
+ const fmtP=p=>(p>0?"+":"")+p;
+ const body=rows.map(r=>{const text=nbaCopy({player:r.player,line:r.line,market:r.stat,price:fmtP(r.price)});
+  return "<tr "+copyAttrs(S.nbaT10Sel,text,"data-nba-t10-copy")+">"+
+  td("#",r.rank)+td("Player",selMark(S.nbaT10Sel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.inPlay?" ⚠️ IN PLAY":""))+
+  td("Game",esc(r.game)+" · "+esc(r.tip||""))+td("Book play",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
+  td("Fair P",r.fair.toFixed(3)+" · "+esc(r.seasonHit||""))+td("Price-needed",fmtP(r.priceNeeded))+
+  td("Why",esc(r.why||""))+"</tr>"}).join("");
+ return '<section class="panel"><h2>🔟 Top 10 Highest Conviction — book-grounded</h2>'+
+ '<p class="note">'+esc((nba.meta&&nba.meta.top10Note)||"")+' Only rows with a real book line AND a price that beats price-needed (+20% model edge) make this list. Fair_p is re-priced at the book line; the season hit rate at the book line is shown next to it. The list is never padded. Tap a row to select it for Gambly (copies at the real book line and price).</p>'+
+ gamblyBarHtml("copyGamblyNbaT10","gamblyNbaT10Msg",S.nbaT10Sel.size)+
+ tbl(["#","Player","Game","Book play","Fair P","Price-needed","Why"],body)+"</section>"}
+function vNbaLockParty(){const nba=DATA.nba;const lp=nba.lockParty;const legs=(lp&&lp.legs)||[];
+ if(!legs.length)return vNbaEmpty("lock");
+ const fmtP=p=>(p>0?"+":"")+p;
+ const body=legs.map((r,i)=>{const text=nbaCopy({player:r.player,line:r.line,market:r.stat,price:fmtP(r.price)});
+  const edge=r.edge>=0.20?"clears the bar":r.edge>=0?"under the bar":"negative edge";
+  return "<tr "+copyAttrs(S.nbaLockSel,text,"data-nba-lock-copy")+">"+
+  td("#",i+1)+td("Player",selMark(S.nbaLockSel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.inPlay?" ⚠️ IN PLAY":""))+
+  td("Game",esc(r.game)+" · "+esc(r.tip||""))+td("Leg",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
+  td("L15 avg vs line",r.l15Avg.toFixed(2)+" vs "+r.line)+td("L15 hit rate",r.l15Hits+"/"+r.l15N)+
+  td("Book-bar edge",(r.edge*100).toFixed(1)+"% — "+edge)+"</tr>"}).join("");
+ return '<section class="panel"><h2>🎉 Lock Party — tonight (probability pass, NOT a value screen)</h2>'+
+ '<p class="note">'+esc((nba.meta&&nba.meta.lockNote)||"")+' Every leg\'s book line sits at or under the player\'s last-15 average for that stat. Legs are chosen on the L15 test, not on the book bar — most legs do NOT clear the +20% price bar. Base rate (Nov 28 backtest, 28 nights): a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. Tap a leg to select it for Gambly.</p>'+
+ gamblyBarHtml("copyGamblyNbaLock","gamblyNbaLockMsg",S.nbaLockSel.size)+
+ tbl(["#","Player","Game","Leg","L15 avg vs line","L15 hit rate","Book-bar edge"],body)+
+ '<p><b>Slip price: '+fmtP(lp.price)+'</b>'+(lp.reaches400?" — clears the +400 floor.":" — BELOW the +400 floor.")+' ('+legs.length+' legs.)</p></section>'}
 function vNbaValue(){const nba=DATA.nba;
  return '<section class="panel"><h2>💰 Value boards</h2>'+
  '<p class="note">Plus-money price-needed, fair_p ≥ 0.52 — higher lines, real chance. All 🔴 RED by the standard lights; price-needed only, never +EV. Tap a row to select it for Gambly.</p>'+
@@ -4203,7 +4233,7 @@ function vNbaNoGames(){const nba=DATA.nba;
  +(nba.date?'<p class="note">The latest Hoops scout was '+esc(fmtDateLabel(nba.date))+' — that slate is over, so it is not shown as today’s.</p>':"")
  +"</section>"}
 const NBA_VIEWS={"Overview":vNbaOverview,"High Conviction":vNbaHC,"Lab":vNbaLab,
- "Top 10":()=>vNbaEmpty("top10"),"Lock Party":()=>vNbaEmpty("lock"),
+ "Top 10":vNbaTop10,"Lock Party":vNbaLockParty,
  "Value Boards":vNbaValue,"Gates & Flags":vNbaGates};
 
 /* ===== Smackers Soccer sections =====
@@ -4326,10 +4356,13 @@ function renderBody(){
   const sr=$("#nbaSearch");if(sr)sr.oninput=()=>{S.nbaSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#nbaSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindCopyRows("data-nba-copy",S.nbaSel);bindCopyRows("data-nba-value-copy",S.nbaValueSel);
   bindCopyRows("data-nba-lab-copy",S.nbaLabSel);
+  bindCopyRows("data-nba-t10-copy",S.nbaT10Sel);bindCopyRows("data-nba-lock-copy",S.nbaLockSel);
   const cn=$("#copyGamblyNba");if(cn)cn.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaMsg");
   const ch=$("#copyGamblyNbaHC");if(ch)ch.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaHCMsg");
   const cv=$("#copyGamblyNbaValue");if(cv)cv.onclick=()=>copyGamblyLines(Array.from(S.nbaValueSel),"gamblyNbaValueMsg");
   const cl=$("#copyGamblyNbaLab");if(cl)cl.onclick=()=>copyGamblyLines(Array.from(S.nbaLabSel),"gamblyNbaLabMsg");
+  const ct=$("#copyGamblyNbaT10");if(ct)ct.onclick=()=>copyGamblyLines(Array.from(S.nbaT10Sel),"gamblyNbaT10Msg");
+  const ck=$("#copyGamblyNbaLock");if(ck)ck.onclick=()=>copyGamblyLines(Array.from(S.nbaLockSel),"gamblyNbaLockMsg");
   return}
  if(S.sport==="soccer"&&DATA.soccer){$("#main").innerHTML=SOCCER_VIEWS[S.soccerTab]();head();bindChrome();
   bindCopyRows("data-soccer-hc-copy",S.soccerHcSel);bindCopyRows("data-soccer-btts-copy",S.soccerBttsSel);
