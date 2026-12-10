@@ -2329,7 +2329,7 @@
     "team": "MTL"
    },
    {
-    "note": "returning (day-to-day in the scout)",
+    "note": "day-to-day — gametime call",
     "player": "Jake DeBrusk",
     "team": "VAN"
    }
@@ -3705,7 +3705,7 @@
    {
     "fair": 0.302,
     "fire": false,
-    "flag": "returning (day-to-day in the scout)",
+    "flag": "⚠️ day-to-day — gametime call",
     "g": "NSH @ VAN",
     "ha": "H",
     "l10a": 3,
@@ -3840,9 +3840,9 @@
   ],
   "lockNotes": [
    "9:31 PM ET lock: Troy Terry (ANA) newly OUT — excluded everywhere.",
-   "Jake DeBrusk (VAN) returning after the scout had him day-to-day.",
    "Ivan Demidov (MTL) is a game-time decision.",
-   "A. Vasilevskiy (TBL) still expected-only in net — not confirmed."
+   "Jake DeBrusk (VAN) is a game-time decision.",
+   "A. Vasilevskiy (TBL) and Juuse Saros (NSH) still expected-only in net — not confirmed."
   ],
   "longshots": [
    {
@@ -5067,16 +5067,16 @@
     }
    ],
    "games": {
-    "ANA@MTL": "FUT",
-    "BOS@TBL": "FUT",
-    "CGY@NYI": "FUT",
-    "CHI@WPG": "FUT",
-    "EDM@BUF": "FUT",
-    "MIN@CBJ": "FUT",
+    "ANA@MTL": "PRE",
+    "BOS@TBL": "PRE",
+    "CGY@NYI": "PRE",
+    "CHI@WPG": "PRE",
+    "EDM@BUF": "PRE",
+    "MIN@CBJ": "PRE",
     "NSH@VAN": "FUT",
-    "PIT@FLA": "FUT",
+    "PIT@FLA": "PRE",
     "STL@UTA": "FUT",
-    "VGK@OTT": "FUT",
+    "VGK@OTT": "PRE",
     "WSH@SEA": "FUT"
    },
    "pullBooks": [
@@ -5099,7 +5099,7 @@
   "meta": {
    "cardStatus": "Dec 10 deep scout loaded · 11 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 9:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 11:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Dec 10, 2026 — 11-game slate"
   },
   "outs": [
@@ -7236,7 +7236,7 @@
    },
    {
     "fair": 0.765,
-    "flag": "returning (day-to-day in the scout)",
+    "flag": "⚠️ day-to-day — gametime call",
     "g": "NSH @ VAN",
     "ha": "H",
     "l10a": 3,
@@ -8065,7 +8065,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 59,
+  "buildNumber": 61,
   "labRows": 30,
   "qualifying": "5 of 15",
   "releaseNotes": "Smackers DNA updated — 2 Value slips, 3 Bando groups, 14 Risk legs.",
@@ -17055,5 +17055,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-10T18:28:39.833096-05:00"
+ "updatedAt": "2026-12-10T18:37:10.270101-05:00"
 }

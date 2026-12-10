@@ -1,6 +1,6 @@
 # Smackers Grid Iron — TNF lock
 
-Season 2026, Week 14 | run 2026-12-10T23:25:34 | scope `tnf`
+Season 2026, Week 14 | run 2026-12-10T23:30:24 | scope `tnf`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 1 games)
@@ -71,10 +71,10 @@ _DNA reported separately; projections use MIE/EPF only (dna.blend_into_projectio
 Prop DNA — top set (QB x coach x team-DNA x defense-DNA x script):
 - **NE QB: Tommy DeVito** [balanced] (REPLACEMENT PRIOR)
   why: Tommy DeVito QB (balanced) vs MIN coverage (-0.042 EPA/db, pressure 23%)
-  WR1 **M.Hollins** (tgt share 16%): rec mean 4.2 vs 4.5 (fair_p 0.440); yds mean 46.0 vs 54.5 (fair_p 0.313)
-    why: M.Hollins target share 16%; MIN coverage allows -0.042 EPA/db
-  WR2 **D.Douglas** (tgt share 15%): rec mean 3.5 vs 4.5 (fair_p 0.213); yds mean 48.4 vs 54.5 (fair_p 0.326)
+  WR1 **D.Douglas** (tgt share 15%): rec mean 5.3 vs 4.5 (fair_p 0.703); yds mean 73.5 vs 54.5 (fair_p 0.581)
     why: D.Douglas target share 15%; MIN coverage allows -0.042 EPA/db
+  WR2 **M.Hollins** (tgt share 16%): rec mean 4.2 vs 4.5 (fair_p 0.440); yds mean 46.0 vs 54.5 (fair_p 0.313)
+    why: M.Hollins target share 16%; MIN coverage allows -0.042 EPA/db
   TE **H.Henry** [RED]: rec mean 4.4 vs 4.5 (fair_p 0.512); yds mean 47.6 vs 54.5 (fair_p 0.329)
     why: Tommy DeVito targets TEs 20%; scheme dials 19%; MIN allows +0.203 EPA on TE targets
   RB **R.Stevenson** [RED]: att mean 14.1 vs 13.5 (fair_p 0.539); yds mean 71.9 vs 64.5 (fair_p 0.445)
@@ -94,11 +94,11 @@ Prop DNA — top set (QB x coach x team-DNA x defense-DNA x script):
 Top anytime-TD candidates:
 - **R.Stevenson** (NE rush_tds, fair_p 0.490) [🛡️#9]: goal-line back; script coin-flip
 - **H.Henry** (NE rec_tds, fair_p 0.426) [🛡️#6]: script coin-flip
-- **J.Mason** (MIN rush_tds, fair_p 0.387): script coin-flip
+- **E.Raridon** (NE rec_tds, fair_p 0.404) [🛡️#6]: script coin-flip
 _Prop DNA reported separately; projections use MIE/EPF only (prop_dna.blend_into_projections=false)_
 
-Inactives [MIN]: out: Andrew Van Ginkel, Isaiah Rodgers, Myles Price; questionable: Blake Cashman. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
-Inactives [NE]: out: Drake Maye; questionable: —. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
+Inactives [MIN]: out: Andrew Van Ginkel, Isaiah Rodgers, Myles Price, Jamal Adams, Josh Oliver, Nick Samac, Bo Richter, Tyler Batty, Donovan Jackson, Demond Claiborne; questionable: Blake Cashman. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
+Inactives [NE]: out: Drake Maye, Harold Landry III, A.J. Brown, Mike Onwenu, Julian Hill, Dell Pettus, TreVeyon Henderson, Khalil Jacobs, Myles Montgomery, Quintayvious Hutchins; questionable: —. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
 
 Props (lines are **reference lines**, not market lines):
 
@@ -108,8 +108,10 @@ Props (lines are **reference lines**, not market lines):
 | R.Stevenson | RB | receptions | 4.5 | 0.730 | 5.2 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | J.Jefferson | WR | rec_yds | 54.5 | 0.705 | 94.9 | model-only (price-needed mode) | PROJECTED next-man-up: +4% targets share (inactive: M.Price); replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 41.0% >= 28%, rec/rec_yds x0.95; concentration guard: proj 30.7% of team targets >= 25% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | T.Hockenson | TE | receptions | 4.5 | 0.705 | 5.1 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
+| D.Douglas | WR | receptions | 4.5 | 0.703 | 5.3 | model-only (price-needed mode) | PROJECTED next-man-up: +15% targets share (inactive: A.Brown); replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration guard: proj 27.7% of team targets >= 25% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | K.Cousins | QB | pass_yds | 249.5 | 0.642 | 281.1 | model-only (price-needed mode) |  | — |
 | T.Hockenson | TE | rec_yds | 54.5 | 0.598 | 64.9 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
+| D.Douglas | WR | rec_yds | 54.5 | 0.581 | 73.5 | model-only (price-needed mode) | PROJECTED next-man-up: +15% targets share (inactive: A.Brown); replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration guard: proj 27.7% of team targets >= 25% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | T.DeVito | QB | pass_tds | 1.5 | 0.544 | 1.8 | model-only (price-needed mode) | PROJECTED next-man-up: +10% attempts share (inactive: D.Maye); explosive-variance x1.35 on pass_yds (EPA mute, neutral explosives) | — |
 | R.Stevenson | RB | rush_att | 13.5 | 0.539 | 14.1 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration guard: proj 51.7% of team carries >= 20% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | H.Henry | TE | receptions | 4.5 | 0.512 | 4.4 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
@@ -118,25 +120,23 @@ Props (lines are **reference lines**, not market lines):
 | R.Stevenson | RB | rush_yds | 64.5 | 0.445 | 71.9 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration guard: proj 51.7% of team carries >= 20% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | M.Hollins | WR | receptions | 4.5 | 0.440 | 4.2 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | H.Henry | TE | rec_tds | 0.5 | 0.426 | 0.5 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
+| E.Raridon | TE | rec_yds | 54.5 | 0.420 | 57.2 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | K.Cousins | QB | pass_tds | 1.5 | 0.418 | 1.4 | model-only (price-needed mode) |  | — |
-| A.Brown | WR | rec_yds | 54.5 | 0.398 | 53.8 | model-only (price-needed mode) | short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
+| E.Raridon | TE | rec_tds | 0.5 | 0.404 | 0.5 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
 | J.Mason | RB | rush_tds | 0.5 | 0.387 | 0.5 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | J.Jefferson | WR | rec_tds | 0.5 | 0.375 | 0.5 | model-only (price-needed mode) | PROJECTED next-man-up: +4% targets share (inactive: M.Price); replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 41.0% >= 28%, rec/rec_yds x0.95 | — |
 | T.Hockenson | TE | rec_tds | 0.5 | 0.351 | 0.4 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | A.Jones | RB | rush_tds | 0.5 | 0.330 | 0.4 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | H.Henry | TE | rec_yds | 54.5 | 0.329 | 47.6 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
-| D.Douglas | WR | rec_yds | 54.5 | 0.326 | 48.4 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | M.Hollins | WR | rec_yds | 54.5 | 0.313 | 46.0 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | R.Stevenson | RB | rec_yds | 54.5 | 0.296 | 44.4 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | M.Hollins | WR | rec_tds | 0.5 | 0.289 | 0.3 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
-| A.Brown | WR | receptions | 4.5 | 0.255 | 3.6 | model-only (price-needed mode) | short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
-| A.Brown | WR | rec_tds | 0.5 | 0.252 | 0.3 | model-only (price-needed mode) | short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
+| D.Douglas | WR | rec_tds | 0.5 | 0.228 | 0.3 | model-only (price-needed mode) | PROJECTED next-man-up: +15% targets share (inactive: A.Brown); replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
 | J.Mason | RB | rush_att | 13.5 | 0.222 | 11.0 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration guard: proj 46.1% of team carries >= 20% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
-| D.Douglas | WR | receptions | 4.5 | 0.213 | 3.5 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | J.Mason | RB | rush_yds | 64.5 | 0.204 | 44.6 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration guard: proj 46.1% of team carries >= 20% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | J.Addison | WR | rec_yds | 54.5 | 0.178 | 32.8 | model-only (price-needed mode) | short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
+| E.Raridon | TE | receptions | 4.5 | 0.165 | 3.5 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | J.Addison | WR | rec_tds | 0.5 | 0.165 | 0.2 | model-only (price-needed mode) | short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
-| D.Douglas | WR | rec_tds | 0.5 | 0.155 | 0.2 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#6 |
 | A.Jones | RB | rush_yds | 64.5 | 0.141 | 35.9 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration guard: proj 34.8% of team carries >= 20% (fair_p capped 0.75, barred as shared slip leg); SHARED-LEG BARRED (concentration guard) | — |
 | T.Felton | WR | rec_yds | 54.5 | 0.136 | 26.9 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | C.Kiner | RB | rush_tds | 0.5 | 0.121 | 0.1 | model-only (price-needed mode) | replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#9 |
