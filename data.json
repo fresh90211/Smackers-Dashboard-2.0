@@ -353,15 +353,15 @@
   "date": "2026-12-10",
   "dateExcluded": [],
   "meta": {
-   "bandoGroups": 2,
-   "note": "DNA rebuilt 2026-12-10: Today 3 value slip(s), 2 Bando group(s), 6 risk leg(s); This Week 3 value slip(s), 3 Bando group(s), 0 risk leg(s).",
-   "riskLegs": 6,
+   "bandoGroups": 0,
+   "note": "DNA rebuilt 2026-12-10: Today 1 value slip(s), 0 Bando group(s), 14 risk leg(s); This Week 3 value slip(s), 3 Bando group(s), 0 risk leg(s).",
+   "riskLegs": 14,
    "today": {
-    "bandoGroups": 2,
-    "riskLegs": 6,
-    "valueSlips": 3
+    "bandoGroups": 0,
+    "riskLegs": 14,
+    "valueSlips": 1
    },
-   "valueSlips": 3,
+   "valueSlips": 1,
    "week": {
     "bandoGroups": 3,
     "riskLegs": 0,
@@ -373,155 +373,10 @@
     "excluded": [
      "18 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "6 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "Brandon Montour anytime goal @ +375 (Long Shots) — independence check: same game as Cole Hutson (WSH@SEA) — shared game script",
-     "Dylan Holloway anytime goal @ +250 (Long Shots) — independence check: same game as Vincent Trocheck (STL@UTA) — shared game script",
-     "Vincent Trocheck anytime goal @ +260 (Long Shots) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "M. Hollins receptions o2.5 @ -170 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
-    "groups": [
-     {
-      "dec": 85.765,
-      "label": "Bando Group 1",
-      "legs": [
-       {
-        "anchor": "Top 10 #2 · fair_p 0.965 · 5/5 L5 · vs #6 defense (hard)",
-        "book": "Hard Rock",
-        "copy": "M. Hollins over 2.5 receptions (-170)",
-        "date": "2026-12-10",
-        "fair": 0.965,
-        "game": "MIN @ NE",
-        "line": "o2.5",
-        "market": "receptions",
-        "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
-        "player": "M. Hollins",
-        "price": -170,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "NE"
-       },
-       {
-        "anchor": "Long Shots · share 0.526 · L10 4 goals · 2.43 SOG/g · opp GA 20",
-        "book": "Hard Rock",
-        "copy": "Victor Olofsson anytime goalscorer (+275)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "VGK@OTT",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 11 · GP 19 · scored in 53% of games · L10 4 · 2.37 SOG/gm (≥2 SOG in 63% of games) · sh 24.4% · +275 Hard Rock (Dec 10 pull) · ⚠️ sh% 24.4% vs 8.8% last season — hot shooting, may not hold",
-        "player": "Victor Olofsson",
-        "price": 275,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "VGK"
-       },
-       {
-        "anchor": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 10 (soft)",
-        "book": "Hard Rock",
-        "copy": "Boone Jenner anytime goalscorer (+260)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "WSH@SEA",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-        "player": "Boone Jenner",
-        "price": 260,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "WSH"
-       },
-       {
-        "anchor": "Long Shots · share 0.381 · L10 5 goals · 2.43 SOG/g · opp GA 30",
-        "book": "Hard Rock",
-        "copy": "James Hagens anytime goalscorer (+300)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "BOS@TBL",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 8 · GP 21 · scored in 38% of games · L10 5 · 2.10 SOG/gm (≥2 SOG in 67% of games) · sh 18.2% · +300 Hard Rock (Dec 10 pull)",
-        "player": "James Hagens",
-        "price": 300,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "BOS"
-       }
-      ],
-      "price": 8476
-     },
-     {
-      "dec": 212.625,
-      "label": "Bando Group 2",
-      "legs": [
-       {
-        "anchor": "Long Shots · share 0.321 · L10 6 goals · 2.86 SOG/g · opp GA 10 (soft)",
-        "book": "Hard Rock",
-        "copy": "Cole Hutson anytime goalscorer (+350)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "WSH@SEA",
-        "line": null,
-        "market": "anytime goal",
-        "note": "Defenseman — G 11 · GP 28 · scored in 32% of games · L10 6 · 2.39 SOG/gm (≥2 SOG in 75% of games) · sh 16.4% · +350 Hard Rock (Dec 10 pull)",
-        "player": "Cole Hutson",
-        "price": 350,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "WSH"
-       },
-       {
-        "anchor": "Long Shots · share 0.273 · L10 5 goals · 2.71 SOG/g · opp GA 8 (soft)",
-        "book": "Hard Rock",
-        "copy": "Jiri Kulich anytime goalscorer (+250)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "EDM@BUF",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
-        "player": "Jiri Kulich",
-        "price": 250,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "BUF"
-       },
-       {
-        "anchor": "Long Shots · share 0.250 · L10 9 goals · 2.43 SOG/g · opp GA 20",
-        "book": "Hard Rock",
-        "copy": "William Karlsson anytime goalscorer (+275)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "VGK@OTT",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 12 · GP 32 · scored in 25% of games · L10 9 · 2.06 SOG/gm (≥2 SOG in 53% of games) · sh 18.2% · +275 Hard Rock (Dec 10 pull)",
-        "player": "William Karlsson",
-        "price": 275,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "VGK"
-       },
-       {
-        "anchor": "Long Shots · share 0.250 · L10 5 goals · 3.57 SOG/g · opp GA 29",
-        "book": "Hard Rock",
-        "copy": "Zach Werenski anytime goalscorer (+260)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "MIN@CBJ",
-        "line": null,
-        "market": "anytime goal",
-        "note": "Defenseman — G 7 · GP 28 · scored in 25% of games · L10 5 · 3.32 SOG/gm (≥2 SOG in 79% of games) · sh 7.5% · +260 Hard Rock (Dec 10 pull)",
-        "player": "Zach Werenski",
-        "price": 260,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "CBJ"
-       }
-      ],
-      "price": 21162
-     }
-    ],
-    "note": "2 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
+    "groups": [],
+    "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
    },
    "risk": {
     "legs": [
@@ -614,9 +469,129 @@
       "reason": "The model projects MIL to win 113–116 (by 3.4) while the book has MIL as a 6.5-point underdog — MIL moneyline is +220. The model's own matchup edges all lean the away side's way. This is a disagreement, not a lean.",
       "sport": "nba",
       "team": "MIL"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +260 (Hard Rock)",
+      "copy": "Boone Jenner anytime goalscorer (+260)",
+      "date": "2026-12-10",
+      "game": "WSH@SEA",
+      "kind": "form-matchup",
+      "label": "Boone Jenner anytime goalscorer",
+      "modelLine": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 10 (soft)",
+      "player": "Boone Jenner",
+      "price": 260,
+      "reason": "Long Shot anytime goal at +260 — 7 goals in his last 10 (5 in last 5); facing the 10th-worst goals-against defense; scoring in 42.9% of his games, 2.71 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 20.3% vs 9.8% last season — hot shooting, may not hold.",
+      "sport": "hockey",
+      "team": "WSH"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +250 (Hard Rock)",
+      "copy": "Pierre-Luc Dubois anytime goalscorer (+250)",
+      "date": "2026-12-10",
+      "game": "WSH@SEA",
+      "kind": "form-matchup",
+      "label": "Pierre-Luc Dubois anytime goalscorer",
+      "modelLine": "Long Shots · share 0.348 · L10 3 goals · 1.29 SOG/g · opp GA 10 (soft)",
+      "player": "Pierre-Luc Dubois",
+      "price": 250,
+      "reason": "Long Shot anytime goal at +250 — 3 goals in his last 10 (2 in last 5); facing the 10th-worst goals-against defense; scoring in 34.8% of his games, 1.29 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "WSH"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +350 (Hard Rock)",
+      "copy": "Cole Hutson anytime goalscorer (+350)",
+      "date": "2026-12-10",
+      "game": "WSH@SEA",
+      "kind": "form-matchup",
+      "label": "Cole Hutson anytime goalscorer",
+      "modelLine": "Long Shots · share 0.321 · L10 6 goals · 2.86 SOG/g · opp GA 10 (soft)",
+      "player": "Cole Hutson",
+      "price": 350,
+      "reason": "Long Shot anytime goal at +350 — 6 goals in his last 10 (3 in last 5); facing the 10th-worst goals-against defense; scoring in 32.1% of his games, 2.86 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "WSH"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +300 (Hard Rock)",
+      "copy": "Quinn Hughes anytime goalscorer (+300)",
+      "date": "2026-12-10",
+      "game": "MIN@CBJ",
+      "kind": "form-matchup",
+      "label": "Quinn Hughes anytime goalscorer",
+      "modelLine": "Long Shots · share 0.296 · L10 3 goals · 2.57 SOG/g · opp GA 16 (soft)",
+      "player": "Quinn Hughes",
+      "price": 300,
+      "reason": "Long Shot anytime goal at +300 — 3 goals in his last 10 (1 in last 5); facing the 16th-worst goals-against defense; scoring in 29.6% of his games, 2.57 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 11.4% vs 3.7% last season — hot shooting, may not hold.",
+      "sport": "hockey",
+      "team": "MIN"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +325 (Hard Rock)",
+      "copy": "Tommy Novak anytime goalscorer (+325)",
+      "date": "2026-12-10",
+      "game": "PIT@FLA",
+      "kind": "form-matchup",
+      "label": "Tommy Novak anytime goalscorer",
+      "modelLine": "Long Shots · share 0.290 · L10 3 goals · 1.71 SOG/g · opp GA 5 (soft)",
+      "player": "Tommy Novak",
+      "price": 325,
+      "reason": "Long Shot anytime goal at +325 — 3 goals in his last 10 (1 in last 5); facing the 5th-worst goals-against defense; scoring in 29% of his games, 1.71 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "PIT"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +300 (Hard Rock)",
+      "copy": "Liam Ohgren anytime goalscorer (+300)",
+      "date": "2026-12-10",
+      "game": "NSH@VAN",
+      "kind": "form-matchup",
+      "label": "Liam Ohgren anytime goalscorer",
+      "modelLine": "Long Shots · share 0.281 · L10 3 goals · 2.57 SOG/g · opp GA 7 (soft)",
+      "player": "Liam Ohgren",
+      "price": 300,
+      "reason": "Long Shot anytime goal at +300 — 3 goals in his last 10 (3 in last 5); facing the 7th-worst goals-against defense; scoring in 28.1% of his games, 2.57 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "VAN"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +250 (Hard Rock)",
+      "copy": "Jiri Kulich anytime goalscorer (+250)",
+      "date": "2026-12-10",
+      "game": "EDM@BUF",
+      "kind": "form-matchup",
+      "label": "Jiri Kulich anytime goalscorer",
+      "modelLine": "Long Shots · share 0.273 · L10 5 goals · 2.71 SOG/g · opp GA 8 (soft)",
+      "player": "Jiri Kulich",
+      "price": 250,
+      "reason": "Long Shot anytime goal at +250 — 5 goals in his last 10 (1 in last 5); facing the 8th-worst goals-against defense; scoring in 27.3% of his games, 2.71 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "BUF"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "anytime goal @ +260 (Hard Rock)",
+      "copy": "Vincent Trocheck anytime goalscorer (+260)",
+      "date": "2026-12-10",
+      "game": "STL@UTA",
+      "kind": "form-matchup",
+      "label": "Vincent Trocheck anytime goalscorer",
+      "modelLine": "Long Shots · share 0.250 · L10 5 goals · 2.0 SOG/g · opp GA 13 (soft)",
+      "player": "Vincent Trocheck",
+      "price": 260,
+      "reason": "Long Shot anytime goal at +260 — 5 goals in his last 10 (3 in last 5); facing the 13th-worst goals-against defense; scoring in 25% of his games, 2.00 shots/game. High risk by design: the section hits about 1 in 4.",
+      "sport": "hockey",
+      "team": "UTA"
      }
     ],
-    "note": "6 risk setups identified today — model-vs-book disagreements and form-and-matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
+    "note": "14 risk setups identified today — model-vs-book disagreements, form-and-matchup spots, and long-shot streak/matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
    },
    "value": {
     "excluded": [
@@ -626,12 +601,13 @@
      "Jonathan Kuminga PTS o10.5 @ -549 (Lock Party, fails -200 cap)",
      "Brook Lopez PRA o10.5 @ -699 (Lock Party, fails -200 cap)",
      "Scottie Barnes PTS o20.5 @ -500 (Lock Party, fails -200 cap)",
-     "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)"
+     "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)",
+     "Shai Gilgeous-Alexander PTS o30.5 @ -120 (Lock Party) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
-    "note": "3 value slips built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, Long Shots GREEN) — every leg at -200 or better with a real book price. Nothing padded.",
+    "note": "1 value slip built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
-      "dec": 11.135,
+      "dec": 7.869,
       "label": "DNA Value Slip 1",
       "legs": [
        {
@@ -667,29 +643,6 @@
         "team": "WAS"
        },
        {
-        "anchor": "Long Shots · share 0.526 · L10 4 goals · 2.43 SOG/g · opp GA 20",
-        "book": "Hard Rock",
-        "copy": "Victor Olofsson anytime goalscorer (+275)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "VGK@OTT",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 11 · GP 19 · scored in 53% of games · L10 4 · 2.37 SOG/gm (≥2 SOG in 63% of games) · sh 24.4% · +275 Hard Rock (Dec 10 pull) · ⚠️ sh% 24.4% vs 8.8% last season — hot shooting, may not hold",
-        "player": "Victor Olofsson",
-        "price": 275,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "VGK"
-       }
-      ],
-      "price": 1013
-     },
-     {
-      "dec": 17.49,
-      "label": "DNA Value Slip 2",
-      "legs": [
-       {
         "anchor": "Top 10 #2 · fair_p 0.518 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat)",
         "book": "Hard Rock",
         "copy": "Grayson Allen over 20.5 points + rebounds + assists (+165)",
@@ -704,96 +657,9 @@
         "section": "Top 10",
         "sport": "nba",
         "team": "CHA"
-       },
-       {
-        "anchor": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 10 (soft)",
-        "book": "Hard Rock",
-        "copy": "Boone Jenner anytime goalscorer (+260)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "WSH@SEA",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-        "player": "Boone Jenner",
-        "price": 260,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "WSH"
-       },
-       {
-        "anchor": "Lock Party · fair_p 0.351 · L15 11/15 (avg 33.07)",
-        "book": "Hard Rock",
-        "copy": "Shai Gilgeous-Alexander over 30.5 points (-120)",
-        "date": "2026-12-10",
-        "fair": 0.351,
-        "game": "OKC @ PHX",
-        "line": "o30.5",
-        "market": "PTS",
-        "note": "L15 avg 33.07, 11/15 over the line",
-        "player": "Shai Gilgeous-Alexander",
-        "price": -120,
-        "section": "Lock Party",
-        "sport": "nba",
-        "team": "OKC"
        }
       ],
-      "price": 1649
-     },
-     {
-      "dec": 63.0,
-      "label": "DNA Value Slip 3",
-      "legs": [
-       {
-        "anchor": "Long Shots · share 0.381 · L10 5 goals · 2.43 SOG/g · opp GA 30",
-        "book": "Hard Rock",
-        "copy": "James Hagens anytime goalscorer (+300)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "BOS@TBL",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 8 · GP 21 · scored in 38% of games · L10 5 · 2.10 SOG/gm (≥2 SOG in 67% of games) · sh 18.2% · +300 Hard Rock (Dec 10 pull)",
-        "player": "James Hagens",
-        "price": 300,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "BOS"
-       },
-       {
-        "anchor": "Long Shots · share 0.321 · L10 6 goals · 2.86 SOG/g · opp GA 10 (soft)",
-        "book": "Hard Rock",
-        "copy": "Cole Hutson anytime goalscorer (+350)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "WSH@SEA",
-        "line": null,
-        "market": "anytime goal",
-        "note": "Defenseman — G 11 · GP 28 · scored in 32% of games · L10 6 · 2.39 SOG/gm (≥2 SOG in 75% of games) · sh 16.4% · +350 Hard Rock (Dec 10 pull)",
-        "player": "Cole Hutson",
-        "price": 350,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "WSH"
-       },
-       {
-        "anchor": "Long Shots · share 0.273 · L10 5 goals · 2.71 SOG/g · opp GA 8 (soft)",
-        "book": "Hard Rock",
-        "copy": "Jiri Kulich anytime goalscorer (+250)",
-        "date": "2026-12-10",
-        "fair": null,
-        "game": "EDM@BUF",
-        "line": null,
-        "market": "anytime goal",
-        "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
-        "player": "Jiri Kulich",
-        "price": 250,
-        "section": "Long Shots",
-        "sport": "hockey",
-        "team": "BUF"
-       }
-      ],
-      "price": 6200
+      "price": 687
      }
     ]
    }
@@ -1025,7 +891,7 @@
    },
    "risk": {
     "legs": [],
-    "note": "No risk setups identified this week — the model and the book agree everywhere that matters, and no form-and-matchup spot cleared the bar. Nothing padded."
+    "note": "No risk setups identified this week — the model and the book agree everywhere that matters, and no form-and-matchup or long-shot spot cleared the bar. Nothing padded."
    },
    "value": {
     "excluded": [
@@ -1034,7 +900,7 @@
      "J. Jeudy rec yards (Lab, no book price)",
      "K. Allen rec yards (Lab, no book price)"
     ],
-    "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, Long Shots GREEN) — every leg at -200 or better with a real book price. Nothing padded.",
+    "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
       "dec": 4.779,
@@ -7919,10 +7785,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 53,
+  "buildNumber": 57,
   "labRows": 30,
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers DNA updated — 3 Value slips, 2 Bando groups, 6 Risk legs.",
+  "releaseNotes": "Smackers DNA updated — 1 Value slips, 0 Bando groups, 14 Risk legs.",
   "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 10"
@@ -16909,5 +16775,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-10T17:27:10.573795-05:00"
+ "updatedAt": "2026-12-10T17:50:57.934387-05:00"
 }
