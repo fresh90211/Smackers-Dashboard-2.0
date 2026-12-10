@@ -116,6 +116,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-10",
+      "games": null,
+      "label": "Week 14 — TNF",
+      "path": "reports/football/scout_2026_w14_tnf.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_tnf.md"
+     },
+     {
       "date": "2026-12-09",
       "games": null,
       "label": "Week 14 — Full week",
@@ -353,15 +360,15 @@
   "date": "2026-12-10",
   "dateExcluded": [],
   "meta": {
-   "bandoGroups": 0,
-   "note": "DNA rebuilt 2026-12-10: Today 1 value slip(s), 0 Bando group(s), 14 risk leg(s); This Week 3 value slip(s), 3 Bando group(s), 0 risk leg(s).",
+   "bandoGroups": 3,
+   "note": "DNA rebuilt 2026-12-10: Today 2 value slip(s), 3 Bando group(s), 14 risk leg(s); This Week 3 value slip(s), 3 Bando group(s), 0 risk leg(s).",
    "riskLegs": 14,
    "today": {
-    "bandoGroups": 0,
+    "bandoGroups": 3,
     "riskLegs": 14,
-    "valueSlips": 1
+    "valueSlips": 2
    },
-   "valueSlips": 1,
+   "valueSlips": 2,
    "week": {
     "bandoGroups": 3,
     "riskLegs": 0,
@@ -371,12 +378,229 @@
   "today": {
    "bando": {
     "excluded": [
-     "18 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
+     "1 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "6 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "M. Hollins receptions o2.5 @ -170 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Cole Caufield anytime goal @ +130 (Goals) — independence check: teammates with Lane Hutson in ANA @ MTL — same team, same game",
+     "Dylan Larkin anytime goal @ +170 (Goals) — independence check: teammates with Lane Hutson in ANA @ MTL — same team, same game",
+     "Alex Ovechkin anytime goal @ +275 (Goals) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
+     "Steven Stamkos anytime goal @ +125 (All-Star) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
-    "groups": [],
-    "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
+    "groups": [
+     {
+      "dec": 5.708,
+      "label": "Bando Group 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #2 · fair_p 0.965 · 5/5 L5 · vs #6 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "M. Hollins over 2.5 receptions (-170)",
+        "date": "2026-12-10",
+        "fair": 0.965,
+        "game": "MIN @ NE",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
+        "player": "M. Hollins",
+        "price": -170,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "NE"
+       },
+       {
+        "anchor": "Assists GREEN · fair 0.714 · adj 1.22 · L10 3 goals · 3.14 SOG/g · opp GA #4 (soft)",
+        "book": "Hard Rock",
+        "copy": "Nick Suzuki over 0.5 assists (-130)",
+        "date": "2026-12-10",
+        "fair": 0.714,
+        "game": "ANA @ MTL",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Nick Suzuki",
+        "price": -130,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "MTL"
+       },
+       {
+        "anchor": "Assists GREEN · fair 0.695 · adj 1.17 · L10 6 goals · 3.00 SOG/g · opp GA #23",
+        "book": "Hard Rock",
+        "copy": "Connor McDavid over 0.5 assists (-426)",
+        "date": "2026-12-10",
+        "fair": 0.695,
+        "game": "EDM @ BUF",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Connor McDavid",
+        "price": -426,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "EDM"
+       },
+       {
+        "anchor": "Assists GREEN · fair 0.651 · adj 1.08 · L10 3 goals · 2.57 SOG/g · opp GA #16 (soft)",
+        "book": "Hard Rock",
+        "copy": "Quinn Hughes over 0.5 assists (-155)",
+        "date": "2026-12-10",
+        "fair": 0.651,
+        "game": "MIN @ CBJ",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Quinn Hughes",
+        "price": -155,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "MIN"
+       }
+      ],
+      "price": 471
+     },
+     {
+      "dec": 11.777,
+      "label": "Bando Group 2",
+      "legs": [
+       {
+        "anchor": "Assists GREEN · fair 0.669 · adj 1.12 · L10 3 goals · 2.29 SOG/g · opp GA #4 (soft)",
+        "book": "Hard Rock",
+        "copy": "Lane Hutson over 0.5 assists (-155)",
+        "date": "2026-12-10",
+        "fair": 0.669,
+        "game": "ANA @ MTL",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Lane Hutson",
+        "price": -155,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "MTL"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.413 · L10 3 goals · 1.43 SOG/g · opp GA #16 (soft)",
+        "book": "Hard Rock",
+        "copy": "Kirill Kaprizov anytime goalscorer (-105)",
+        "date": "2026-12-10",
+        "fair": 0.413,
+        "game": "MIN @ CBJ",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Kirill Kaprizov",
+        "price": -105,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "MIN"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.399 · L10 5 goals · 3.71 SOG/g · opp GA #6 (soft)",
+        "book": "Hard Rock",
+        "copy": "Kyle Connor anytime goalscorer (-150)",
+        "date": "2026-12-10",
+        "fair": 0.399,
+        "game": "CHI @ WPG",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Kyle Connor",
+        "price": -150,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "WPG"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.391 · L10 5 goals · 3.14 SOG/g · opp GA #1 (soft)",
+        "book": "Hard Rock",
+        "copy": "Filip Forsberg anytime goalscorer (+120)",
+        "date": "2026-12-10",
+        "fair": 0.391,
+        "game": "NSH @ VAN",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Filip Forsberg",
+        "price": 120,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "NSH"
+       }
+      ],
+      "price": 1078
+     },
+     {
+      "dec": 24.948,
+      "label": "Bando Group 3",
+      "legs": [
+       {
+        "anchor": "Goals GREEN · fair 0.436 · L10 4 goals · 3.57 SOG/g · opp GA #17",
+        "book": "Hard Rock",
+        "copy": "Cutter Gauthier anytime goalscorer (+110)",
+        "date": "2026-12-10",
+        "fair": 0.436,
+        "game": "ANA @ MTL",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Cutter Gauthier",
+        "price": 110,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "ANA"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.398 · L10 4 goals · 1.86 SOG/g · opp GA #16 (soft)",
+        "book": "Hard Rock",
+        "copy": "Matt Boldy anytime goalscorer (+125)",
+        "date": "2026-12-10",
+        "fair": 0.398,
+        "game": "MIN @ CBJ",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Matt Boldy",
+        "price": 125,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "MIN"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.389 · L10 5 goals · 2.14 SOG/g · opp GA #8 (soft)",
+        "book": "Hard Rock",
+        "copy": "Tage Thompson anytime goalscorer (+140)",
+        "date": "2026-12-10",
+        "fair": 0.389,
+        "game": "EDM @ BUF",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Tage Thompson",
+        "price": 140,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "BUF"
+       },
+       {
+        "anchor": "Goals GREEN · fair 0.384 · L10 0 goals · 2.29 SOG/g · opp GA #12 (soft)",
+        "book": "Hard Rock",
+        "copy": "Bo Horvat anytime goalscorer (+120)",
+        "date": "2026-12-10",
+        "fair": 0.384,
+        "game": "CGY @ NYI",
+        "line": "anytime goal",
+        "market": "anytime goal",
+        "note": "",
+        "player": "Bo Horvat",
+        "price": 120,
+        "section": "Goals",
+        "sport": "hockey",
+        "team": "NYI"
+       }
+      ],
+      "price": 2395
+     }
+    ],
+    "note": "3 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
    },
    "risk": {
     "legs": [
@@ -602,12 +826,13 @@
      "Brook Lopez PRA o10.5 @ -699 (Lock Party, fails -200 cap)",
      "Scottie Barnes PTS o20.5 @ -500 (Lock Party, fails -200 cap)",
      "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)",
-     "Shai Gilgeous-Alexander PTS o30.5 @ -120 (Lock Party) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Connor McDavid Assists o0.5 @ -426 (hockey Assists, fails -200 cap)",
+     "Quinn Hughes Assists o0.5 @ -155 (Assists) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
-    "note": "1 value slip built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party) — every leg at -200 or better with a real book price. Nothing padded.",
+    "note": "2 value slips built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
-      "dec": 7.869,
+      "dec": 5.253,
       "label": "DNA Value Slip 1",
       "legs": [
        {
@@ -643,6 +868,29 @@
         "team": "WAS"
        },
        {
+        "anchor": "Assists GREEN · fair 0.714 · adj 1.22 · L10 3 goals · 3.14 SOG/g · opp GA #4 (soft)",
+        "book": "Hard Rock",
+        "copy": "Nick Suzuki over 0.5 assists (-130)",
+        "date": "2026-12-10",
+        "fair": 0.714,
+        "game": "ANA @ MTL",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Nick Suzuki",
+        "price": -130,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "MTL"
+       }
+      ],
+      "price": 425
+     },
+     {
+      "dec": 7.993,
+      "label": "DNA Value Slip 2",
+      "legs": [
+       {
         "anchor": "Top 10 #2 · fair_p 0.518 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat)",
         "book": "Hard Rock",
         "copy": "Grayson Allen over 20.5 points + rebounds + assists (+165)",
@@ -657,9 +905,41 @@
         "section": "Top 10",
         "sport": "nba",
         "team": "CHA"
+       },
+       {
+        "anchor": "Assists GREEN · fair 0.669 · adj 1.12 · L10 3 goals · 2.29 SOG/g · opp GA #4 (soft)",
+        "book": "Hard Rock",
+        "copy": "Lane Hutson over 0.5 assists (-155)",
+        "date": "2026-12-10",
+        "fair": 0.669,
+        "game": "ANA @ MTL",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "",
+        "player": "Lane Hutson",
+        "price": -155,
+        "section": "Assists",
+        "sport": "hockey",
+        "team": "MTL"
+       },
+       {
+        "anchor": "Lock Party · fair_p 0.351 · L15 11/15 (avg 33.07)",
+        "book": "Hard Rock",
+        "copy": "Shai Gilgeous-Alexander over 30.5 points (-120)",
+        "date": "2026-12-10",
+        "fair": 0.351,
+        "game": "OKC @ PHX",
+        "line": "o30.5",
+        "market": "PTS",
+        "note": "L15 avg 33.07, 11/15 over the line",
+        "player": "Shai Gilgeous-Alexander",
+        "price": -120,
+        "section": "Lock Party",
+        "sport": "nba",
+        "team": "OKC"
        }
       ],
-      "price": 687
+      "price": 699
      }
     ]
    }
@@ -900,7 +1180,7 @@
      "J. Jeudy rec yards (Lab, no book price)",
      "K. Allen rec yards (Lab, no book price)"
     ],
-    "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party) — every leg at -200 or better with a real book price. Nothing padded.",
+    "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
       "dec": 4.779,
@@ -7785,10 +8065,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 57,
+  "buildNumber": 59,
   "labRows": 30,
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers DNA updated — 1 Value slips, 0 Bando groups, 14 Risk legs.",
+  "releaseNotes": "Smackers DNA updated — 2 Value slips, 3 Bando groups, 14 Risk legs.",
   "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 10"
@@ -16775,5 +17055,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-10T17:50:57.934387-05:00"
+ "updatedAt": "2026-12-10T18:28:39.833096-05:00"
 }
