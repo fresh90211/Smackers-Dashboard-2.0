@@ -350,524 +350,859 @@
   "totalRows": 9
  },
  "dna": {
-  "bando": {
-   "excluded": [
-    "18 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
-    "6 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-    "Top 10 #4 B. Irving (model fair_p 0.484, below the 0.75 green bar)",
-    "Top 10 #5 C. McCaffrey (model fair_p 0.299, below the 0.75 green bar)",
-    "Top 10 #6 J. Cook (model fair_p 0.528, below the 0.75 green bar)"
-   ],
-   "groups": [
-    {
-     "dec": 32.874,
-     "label": "Bando Group 1",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "M. Hollins over 2.5 receptions (-170)",
-       "fair": 0.965,
-       "game": "MIN @ NE",
-       "line": "o2.5",
-       "market": "receptions",
-       "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
-       "player": "M. Hollins",
-       "price": -170,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "NE"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Jiri Kulich anytime goalscorer (+250)",
-       "fair": null,
-       "game": "EDM@BUF",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
-       "player": "Jiri Kulich",
-       "price": 250,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "BUF"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "P. Bryant over 2.5 receptions (-145)",
-       "fair": 0.932,
-       "game": "DEN @ NYJ",
-       "line": "o2.5",
-       "market": "receptions",
-       "note": "L5 3/4/3/4/8 · med 4.0",
-       "player": "P. Bryant",
-       "price": -145,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "DEN"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Dylan Holloway anytime goalscorer (+250)",
-       "fair": null,
-       "game": "STL@UTA",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 9 · GP 31 · scored in 19% of games · L10 5 · 2.35 SOG/gm (≥2 SOG in 65% of games) · sh 12.3% · +250 Hard Rock (Dec 10 pull)",
-       "player": "Dylan Holloway",
-       "price": 250,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "STL"
-      }
-     ],
-     "price": 3187
-    },
-    {
-     "dec": 35.1,
-     "label": "Bando Group 2",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "B. Purdy over 249.5 passing yards (-150)",
-       "fair": 0.921,
-       "game": "LA @ SF",
-       "line": "o249.5",
-       "market": "pass yards",
-       "note": "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown",
-       "player": "B. Purdy",
-       "price": -150,
-       "section": "Conviction Lab",
-       "sport": "football",
-       "team": "SF"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Boone Jenner anytime goalscorer (+260)",
-       "fair": null,
-       "game": "WSH@SEA",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-       "player": "Boone Jenner",
-       "price": 260,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "WSH"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "J. Hill over 2.5 receptions (-160)",
-       "fair": 0.907,
-       "game": "TB @ BAL",
-       "line": "o2.5",
-       "market": "receptions",
-       "note": "L5 4/3/5/4/2 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)",
-       "player": "J. Hill",
-       "price": -160,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "BAL"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Vincent Trocheck anytime goalscorer (+260)",
-       "fair": null,
-       "game": "STL@UTA",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 9 · GP 32 · scored in 25% of games · L10 5 · 1.97 SOG/gm (≥2 SOG in 59% of games) · sh 14.3% · +260 Hard Rock (Dec 10 pull)",
-       "player": "Vincent Trocheck",
-       "price": 260,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "UTA"
-      }
-     ],
-     "price": 3410
-    },
-    {
-     "dec": 38.659,
-     "label": "Bando Group 3",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "D. Waller over 1.5 receptions (-200)",
-       "fair": 0.896,
-       "game": "NO @ CAR",
-       "line": "o1.5",
-       "market": "receptions",
-       "note": "L5 8/2/3/1/3 · med 3.0",
-       "player": "D. Waller",
-       "price": -200,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "CAR"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Zach Werenski anytime goalscorer (+260)",
-       "fair": null,
-       "game": "MIN@CBJ",
-       "line": null,
-       "market": "anytime goal",
-       "note": "Defenseman — G 7 · GP 28 · scored in 25% of games · L10 5 · 3.32 SOG/gm (≥2 SOG in 79% of games) · sh 7.5% · +260 Hard Rock (Dec 10 pull)",
-       "player": "Zach Werenski",
-       "price": 260,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "CBJ"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "H. Fannin over 44.5 receiving yards (-110)",
-       "fair": 0.887,
-       "game": "ATL @ CLE",
-       "line": "o44.5",
-       "market": "rec yards",
-       "note": "L5 154/42/91/52/61 · med 61",
-       "player": "H. Fannin",
-       "price": -110,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "CLE"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Victor Olofsson anytime goalscorer (+275)",
-       "fair": null,
-       "game": "VGK@OTT",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 11 · GP 19 · scored in 53% of games · L10 4 · 2.37 SOG/gm (≥2 SOG in 63% of games) · sh 24.4% · +275 Hard Rock (Dec 10 pull) · ⚠️ sh% 24.4% vs 8.8% last season — hot shooting, may not hold",
-       "player": "Victor Olofsson",
-       "price": 275,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "VGK"
-      }
-     ],
-     "price": 3766
-    },
-    {
-     "dec": 36.818,
-     "label": "Bando Group 4",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "J. Goff over 249.5 passing yards (-275)",
-       "fair": 0.871,
-       "game": "TEN @ DET",
-       "line": "o249.5",
-       "market": "pass yards",
-       "note": "Opp pass #20 · ✅ TD indicator LIT",
-       "player": "J. Goff",
-       "price": -275,
-       "section": "Conviction Lab",
-       "sport": "football",
-       "team": "DET"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "William Karlsson anytime goalscorer (+275)",
-       "fair": null,
-       "game": "VGK@OTT",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 12 · GP 32 · scored in 25% of games · L10 9 · 2.06 SOG/gm (≥2 SOG in 53% of games) · sh 18.2% · +275 Hard Rock (Dec 10 pull)",
-       "player": "William Karlsson",
-       "price": 275,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "VGK"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "R. Odunze over 3.5 receptions (-125)",
-       "fair": 0.834,
-       "game": "CHI @ MIA",
-       "line": "o3.5",
-       "market": "receptions",
-       "note": "L5 4/4/4/6/5 · med 4.0",
-       "player": "R. Odunze",
-       "price": -125,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "CHI"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "James Hagens anytime goalscorer (+300)",
-       "fair": null,
-       "game": "BOS@TBL",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 8 · GP 21 · scored in 38% of games · L10 5 · 2.10 SOG/gm (≥2 SOG in 67% of games) · sh 18.2% · +300 Hard Rock (Dec 10 pull)",
-       "player": "James Hagens",
-       "price": 300,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "BOS"
-      }
-     ],
-     "price": 3582
-    }
-   ],
-   "note": "4 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
-  },
   "date": "2026-12-10",
+  "dateExcluded": [],
   "meta": {
-   "bandoGroups": 4,
-   "note": "DNA rebuilt 2026-12-10: 3 value slip(s), 4 Bando group(s), 6 risk leg(s).",
+   "bandoGroups": 2,
+   "note": "DNA rebuilt 2026-12-10: Today 3 value slip(s), 2 Bando group(s), 6 risk leg(s); This Week 3 value slip(s), 3 Bando group(s), 0 risk leg(s).",
    "riskLegs": 6,
-   "valueSlips": 3
+   "today": {
+    "bandoGroups": 2,
+    "riskLegs": 6,
+    "valueSlips": 3
+   },
+   "valueSlips": 3,
+   "week": {
+    "bandoGroups": 3,
+    "riskLegs": 0,
+    "valueSlips": 3
+   }
   },
-  "risk": {
-   "legs": [
-    {
-     "book": "Hard Rock",
-     "bookLine": "LAL -6.5 · UTA ML +195 (Hard Rock)",
-     "copy": "UTA moneyline (+195)",
-     "game": "UTA @ LAL",
-     "kind": "model-vs-book",
-     "label": "UTA moneyline",
-     "modelLine": "LAL +9.5 (proj 124–114)",
-     "player": "UTA",
-     "price": 195,
-     "reason": "The model projects UTA to win 124–114 (by 9.5) while the book has UTA as a 6.5-point underdog — UTA moneyline is +195. The model's own matchup edges all lean the home side's way. Out tonight: Lauri Markkanen (UTA, questionable); Bez Mbeng (UTA, out); Kennedy Chandler (UTA, out); Jaren Jackson Jr. (UTA, out). This is a disagreement, not a lean.",
-     "team": "UTA"
-    },
-    {
-     "book": "Hard Rock",
-     "bookLine": "ORL -7.5 · CHI ML +260 (Hard Rock)",
-     "copy": "CHI moneyline (+260)",
-     "game": "CHI @ ORL",
-     "kind": "model-vs-book",
-     "label": "CHI moneyline",
-     "modelLine": "ORL +6.5 (proj 119–113)",
-     "player": "CHI",
-     "price": 260,
-     "reason": "The model projects CHI to win 119–113 (by 6.5) while the book has CHI as a 7.5-point underdog — CHI moneyline is +260. The model's only listed matchup edge leans the home side's way. Out tonight: Nic Claxton (CHI, out); Paolo Banchero (ORL, out); Anthony Black (ORL, out). This is a disagreement, not a lean.",
-     "team": "CHI"
-    },
-    {
-     "book": "Hard Rock",
-     "bookLine": "MIN -9.5 · SAC ML +325 (Hard Rock)",
-     "copy": "SAC moneyline (+325)",
-     "game": "MIN @ SAC",
-     "kind": "model-vs-book",
-     "label": "SAC moneyline",
-     "modelLine": "SAC -6.4 (proj 112–119)",
-     "player": "SAC",
-     "price": 325,
-     "reason": "The model projects SAC to win 112–119 (by 6.4) while the book has SAC as a 9.5-point underdog — SAC moneyline is +325. The model's own matchup edges all lean the away side's way. Out tonight: Anthony Edwards (MIN, out); Donte DiVincenzo (MIN, out); LaMelo Ball (MIN, out); Jaylen Clark (MIN, out). This is a disagreement, not a lean.",
-     "team": "SAC"
-    },
-    {
-     "book": "Hard Rock",
-     "bookLine": "OKC -3.5 · PHX ML +135 (Hard Rock)",
-     "copy": "PHX moneyline (+135)",
-     "game": "OKC @ PHX",
-     "kind": "model-vs-book",
-     "label": "PHX moneyline",
-     "modelLine": "PHX -4.1 (proj 112–116)",
-     "player": "PHX",
-     "price": 135,
-     "reason": "The model projects PHX to win 112–116 (by 4.1) while the book has PHX as a 3.5-point underdog — PHX moneyline is +135. The model's own matchup edges all lean the away side's way. Out tonight: Chet Holmgren (OKC, out); Jalen Williams (OKC, out); Cason Wallace (OKC, out); Jaylin Williams (OKC, out). This is a disagreement, not a lean.",
-     "team": "PHX"
-    },
-    {
-     "book": "Hard Rock",
-     "bookLine": "DEN -1.5 · GSW ML -105 (Hard Rock)",
-     "copy": "GSW moneyline (-105)",
-     "game": "DEN @ GSW",
-     "kind": "model-vs-book",
-     "label": "GSW moneyline",
-     "modelLine": "GSW -4.1 (proj 117–121)",
-     "player": "GSW",
-     "price": -105,
-     "reason": "The model projects GSW to win 117–121 (by 4.1) while the book has GSW as a 1.5-point underdog — GSW moneyline is -105. The model's only listed matchup edge leans the away side's way. Out tonight: Bruce Brown (DEN, out); Spencer Jones (DEN, out); Jimmy Butler III (GSW, out); Moses Moody (GSW, out). This is a disagreement, not a lean.",
-     "team": "GSW"
-    },
-    {
-     "book": "Hard Rock",
-     "bookLine": "TOR -6.5 · MIL ML +220 (Hard Rock)",
-     "copy": "MIL moneyline (+220)",
-     "game": "TOR @ MIL",
-     "kind": "model-vs-book",
-     "label": "MIL moneyline",
-     "modelLine": "MIL -3.4 (proj 113–116)",
-     "player": "MIL",
-     "price": 220,
-     "reason": "The model projects MIL to win 113–116 (by 3.4) while the book has MIL as a 6.5-point underdog — MIL moneyline is +220. The model's own matchup edges all lean the away side's way. This is a disagreement, not a lean.",
-     "team": "MIL"
-    }
-   ],
-   "note": "6 risk setups identified today — model-vs-book disagreements and form-and-matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
+  "today": {
+   "bando": {
+    "excluded": [
+     "18 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
+     "6 STRONG / fire soccer reads have no book price and are excluded from the Bando",
+     "Brandon Montour anytime goal @ +375 (Long Shots) — independence check: same game as Cole Hutson (WSH@SEA) — shared game script",
+     "Dylan Holloway anytime goal @ +250 (Long Shots) — independence check: same game as Vincent Trocheck (STL@UTA) — shared game script",
+     "Vincent Trocheck anytime goal @ +260 (Long Shots) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+    ],
+    "groups": [
+     {
+      "dec": 85.765,
+      "label": "Bando Group 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #2 · fair_p 0.965 · 5/5 L5 · vs #6 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "M. Hollins over 2.5 receptions (-170)",
+        "date": "2026-12-10",
+        "fair": 0.965,
+        "game": "MIN @ NE",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
+        "player": "M. Hollins",
+        "price": -170,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "NE"
+       },
+       {
+        "anchor": "Long Shots · share 0.526 · L10 4 goals · 2.43 SOG/g · opp GA 20",
+        "book": "Hard Rock",
+        "copy": "Victor Olofsson anytime goalscorer (+275)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "VGK@OTT",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 11 · GP 19 · scored in 53% of games · L10 4 · 2.37 SOG/gm (≥2 SOG in 63% of games) · sh 24.4% · +275 Hard Rock (Dec 10 pull) · ⚠️ sh% 24.4% vs 8.8% last season — hot shooting, may not hold",
+        "player": "Victor Olofsson",
+        "price": 275,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "VGK"
+       },
+       {
+        "anchor": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 10 (soft)",
+        "book": "Hard Rock",
+        "copy": "Boone Jenner anytime goalscorer (+260)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "WSH@SEA",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
+        "player": "Boone Jenner",
+        "price": 260,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "WSH"
+       },
+       {
+        "anchor": "Long Shots · share 0.381 · L10 5 goals · 2.43 SOG/g · opp GA 30",
+        "book": "Hard Rock",
+        "copy": "James Hagens anytime goalscorer (+300)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "BOS@TBL",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 8 · GP 21 · scored in 38% of games · L10 5 · 2.10 SOG/gm (≥2 SOG in 67% of games) · sh 18.2% · +300 Hard Rock (Dec 10 pull)",
+        "player": "James Hagens",
+        "price": 300,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "BOS"
+       }
+      ],
+      "price": 8476
+     },
+     {
+      "dec": 212.625,
+      "label": "Bando Group 2",
+      "legs": [
+       {
+        "anchor": "Long Shots · share 0.321 · L10 6 goals · 2.86 SOG/g · opp GA 10 (soft)",
+        "book": "Hard Rock",
+        "copy": "Cole Hutson anytime goalscorer (+350)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "WSH@SEA",
+        "line": null,
+        "market": "anytime goal",
+        "note": "Defenseman — G 11 · GP 28 · scored in 32% of games · L10 6 · 2.39 SOG/gm (≥2 SOG in 75% of games) · sh 16.4% · +350 Hard Rock (Dec 10 pull)",
+        "player": "Cole Hutson",
+        "price": 350,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "WSH"
+       },
+       {
+        "anchor": "Long Shots · share 0.273 · L10 5 goals · 2.71 SOG/g · opp GA 8 (soft)",
+        "book": "Hard Rock",
+        "copy": "Jiri Kulich anytime goalscorer (+250)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "EDM@BUF",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
+        "player": "Jiri Kulich",
+        "price": 250,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "BUF"
+       },
+       {
+        "anchor": "Long Shots · share 0.250 · L10 9 goals · 2.43 SOG/g · opp GA 20",
+        "book": "Hard Rock",
+        "copy": "William Karlsson anytime goalscorer (+275)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "VGK@OTT",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 12 · GP 32 · scored in 25% of games · L10 9 · 2.06 SOG/gm (≥2 SOG in 53% of games) · sh 18.2% · +275 Hard Rock (Dec 10 pull)",
+        "player": "William Karlsson",
+        "price": 275,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "VGK"
+       },
+       {
+        "anchor": "Long Shots · share 0.250 · L10 5 goals · 3.57 SOG/g · opp GA 29",
+        "book": "Hard Rock",
+        "copy": "Zach Werenski anytime goalscorer (+260)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "MIN@CBJ",
+        "line": null,
+        "market": "anytime goal",
+        "note": "Defenseman — G 7 · GP 28 · scored in 25% of games · L10 5 · 3.32 SOG/gm (≥2 SOG in 79% of games) · sh 7.5% · +260 Hard Rock (Dec 10 pull)",
+        "player": "Zach Werenski",
+        "price": 260,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "CBJ"
+       }
+      ],
+      "price": 21162
+     }
+    ],
+    "note": "2 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
+   },
+   "risk": {
+    "legs": [
+     {
+      "book": "Hard Rock",
+      "bookLine": "LAL -6.5 · UTA ML +195 (Hard Rock)",
+      "copy": "UTA moneyline (+195)",
+      "date": "2026-12-10",
+      "game": "UTA @ LAL",
+      "kind": "model-vs-book",
+      "label": "UTA moneyline",
+      "modelLine": "LAL +9.5 (proj 124–114)",
+      "player": "UTA",
+      "price": 195,
+      "reason": "The model projects UTA to win 124–114 (by 9.5) while the book has UTA as a 6.5-point underdog — UTA moneyline is +195. The model's own matchup edges all lean the home side's way. Out tonight: Lauri Markkanen (UTA, questionable); Bez Mbeng (UTA, out); Kennedy Chandler (UTA, out); Jaren Jackson Jr. (UTA, out). This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "UTA"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "ORL -7.5 · CHI ML +260 (Hard Rock)",
+      "copy": "CHI moneyline (+260)",
+      "date": "2026-12-10",
+      "game": "CHI @ ORL",
+      "kind": "model-vs-book",
+      "label": "CHI moneyline",
+      "modelLine": "ORL +6.5 (proj 119–113)",
+      "player": "CHI",
+      "price": 260,
+      "reason": "The model projects CHI to win 119–113 (by 6.5) while the book has CHI as a 7.5-point underdog — CHI moneyline is +260. The model's only listed matchup edge leans the home side's way. Out tonight: Nic Claxton (CHI, out); Paolo Banchero (ORL, out); Anthony Black (ORL, out). This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "CHI"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "MIN -9.5 · SAC ML +325 (Hard Rock)",
+      "copy": "SAC moneyline (+325)",
+      "date": "2026-12-10",
+      "game": "MIN @ SAC",
+      "kind": "model-vs-book",
+      "label": "SAC moneyline",
+      "modelLine": "SAC -6.4 (proj 112–119)",
+      "player": "SAC",
+      "price": 325,
+      "reason": "The model projects SAC to win 112–119 (by 6.4) while the book has SAC as a 9.5-point underdog — SAC moneyline is +325. The model's own matchup edges all lean the away side's way. Out tonight: Anthony Edwards (MIN, out); Donte DiVincenzo (MIN, out); LaMelo Ball (MIN, out); Jaylen Clark (MIN, out). This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "SAC"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "OKC -3.5 · PHX ML +135 (Hard Rock)",
+      "copy": "PHX moneyline (+135)",
+      "date": "2026-12-10",
+      "game": "OKC @ PHX",
+      "kind": "model-vs-book",
+      "label": "PHX moneyline",
+      "modelLine": "PHX -4.1 (proj 112–116)",
+      "player": "PHX",
+      "price": 135,
+      "reason": "The model projects PHX to win 112–116 (by 4.1) while the book has PHX as a 3.5-point underdog — PHX moneyline is +135. The model's own matchup edges all lean the away side's way. Out tonight: Chet Holmgren (OKC, out); Jalen Williams (OKC, out); Cason Wallace (OKC, out); Jaylin Williams (OKC, out). This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "PHX"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "DEN -1.5 · GSW ML -105 (Hard Rock)",
+      "copy": "GSW moneyline (-105)",
+      "date": "2026-12-10",
+      "game": "DEN @ GSW",
+      "kind": "model-vs-book",
+      "label": "GSW moneyline",
+      "modelLine": "GSW -4.1 (proj 117–121)",
+      "player": "GSW",
+      "price": -105,
+      "reason": "The model projects GSW to win 117–121 (by 4.1) while the book has GSW as a 1.5-point underdog — GSW moneyline is -105. The model's only listed matchup edge leans the away side's way. Out tonight: Bruce Brown (DEN, out); Spencer Jones (DEN, out); Jimmy Butler III (GSW, out); Moses Moody (GSW, out). This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "GSW"
+     },
+     {
+      "book": "Hard Rock",
+      "bookLine": "TOR -6.5 · MIL ML +220 (Hard Rock)",
+      "copy": "MIL moneyline (+220)",
+      "date": "2026-12-10",
+      "game": "TOR @ MIL",
+      "kind": "model-vs-book",
+      "label": "MIL moneyline",
+      "modelLine": "MIL -3.4 (proj 113–116)",
+      "player": "MIL",
+      "price": 220,
+      "reason": "The model projects MIL to win 113–116 (by 3.4) while the book has MIL as a 6.5-point underdog — MIL moneyline is +220. The model's own matchup edges all lean the away side's way. This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "MIL"
+     }
+    ],
+    "note": "6 risk setups identified today — model-vs-book disagreements and form-and-matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
+   },
+   "value": {
+    "excluded": [
+     "Giannis Antetokounmpo PRA o35.5 @ -599 (Lock Party, fails -200 cap)",
+     "Nikola Jokić PRA o35.5 @ -901 (Lock Party, fails -200 cap)",
+     "Ajay Mitchell PTS o10.5 @ -649 (Lock Party, fails -200 cap)",
+     "Jonathan Kuminga PTS o10.5 @ -549 (Lock Party, fails -200 cap)",
+     "Brook Lopez PRA o10.5 @ -699 (Lock Party, fails -200 cap)",
+     "Scottie Barnes PTS o20.5 @ -500 (Lock Party, fails -200 cap)",
+     "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)"
+    ],
+    "note": "3 value slips built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, Long Shots GREEN) — every leg at -200 or better with a real book price. Nothing padded.",
+    "slips": [
+     {
+      "dec": 11.135,
+      "label": "DNA Value Slip 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #2 · fair_p 0.965 · 5/5 L5 · vs #6 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "M. Hollins over 2.5 receptions (-170)",
+        "date": "2026-12-10",
+        "fair": 0.965,
+        "game": "MIN @ NE",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
+        "player": "M. Hollins",
+        "price": -170,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "NE"
+       },
+       {
+        "anchor": "Top 10 #1 · fair_p 0.691 · L5 1/5 (L5 avg 2.8 vs L15 4.1 — falling)",
+        "book": "Hard Rock",
+        "copy": "Bilal Coulibaly over 3.5 rebounds (-115)",
+        "date": "2026-12-10",
+        "fair": 0.691,
+        "game": "IND @ WAS",
+        "line": "o3.5",
+        "market": "REB",
+        "note": "book line o3.5 @ -115 (Hard Rock) — fair_p 0.691, price-needed -136; season mean 3.95 (22 gms) vs model 4.4; season 12/22 (55%) at the book line; form: L15 8/15 · L10 4/10 · L5 1/5 (L5 avg 2.8 vs L15 4.1 — falling).",
+        "player": "Bilal Coulibaly",
+        "price": -115,
+        "section": "Top 10",
+        "sport": "nba",
+        "team": "WAS"
+       },
+       {
+        "anchor": "Long Shots · share 0.526 · L10 4 goals · 2.43 SOG/g · opp GA 20",
+        "book": "Hard Rock",
+        "copy": "Victor Olofsson anytime goalscorer (+275)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "VGK@OTT",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 11 · GP 19 · scored in 53% of games · L10 4 · 2.37 SOG/gm (≥2 SOG in 63% of games) · sh 24.4% · +275 Hard Rock (Dec 10 pull) · ⚠️ sh% 24.4% vs 8.8% last season — hot shooting, may not hold",
+        "player": "Victor Olofsson",
+        "price": 275,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "VGK"
+       }
+      ],
+      "price": 1013
+     },
+     {
+      "dec": 17.49,
+      "label": "DNA Value Slip 2",
+      "legs": [
+       {
+        "anchor": "Top 10 #2 · fair_p 0.518 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat)",
+        "book": "Hard Rock",
+        "copy": "Grayson Allen over 20.5 points + rebounds + assists (+165)",
+        "date": "2026-12-10",
+        "fair": 0.518,
+        "game": "NYK @ CHA",
+        "line": "o20.5",
+        "market": "PRA",
+        "note": "book line o20.5 @ 165 (Hard Rock) — fair_p 0.518, price-needed +132; season mean 20.88 (17 gms) vs model 22.9; season 8/17 (47%) at the book line; form: L15 7/15 · L10 5/10 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat); SEASON-ADJUSTED — fair_p re-priced at the season mean (tweak 1).",
+        "player": "Grayson Allen",
+        "price": 165,
+        "section": "Top 10",
+        "sport": "nba",
+        "team": "CHA"
+       },
+       {
+        "anchor": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 10 (soft)",
+        "book": "Hard Rock",
+        "copy": "Boone Jenner anytime goalscorer (+260)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "WSH@SEA",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
+        "player": "Boone Jenner",
+        "price": 260,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "WSH"
+       },
+       {
+        "anchor": "Lock Party · fair_p 0.351 · L15 11/15 (avg 33.07)",
+        "book": "Hard Rock",
+        "copy": "Shai Gilgeous-Alexander over 30.5 points (-120)",
+        "date": "2026-12-10",
+        "fair": 0.351,
+        "game": "OKC @ PHX",
+        "line": "o30.5",
+        "market": "PTS",
+        "note": "L15 avg 33.07, 11/15 over the line",
+        "player": "Shai Gilgeous-Alexander",
+        "price": -120,
+        "section": "Lock Party",
+        "sport": "nba",
+        "team": "OKC"
+       }
+      ],
+      "price": 1649
+     },
+     {
+      "dec": 63.0,
+      "label": "DNA Value Slip 3",
+      "legs": [
+       {
+        "anchor": "Long Shots · share 0.381 · L10 5 goals · 2.43 SOG/g · opp GA 30",
+        "book": "Hard Rock",
+        "copy": "James Hagens anytime goalscorer (+300)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "BOS@TBL",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 8 · GP 21 · scored in 38% of games · L10 5 · 2.10 SOG/gm (≥2 SOG in 67% of games) · sh 18.2% · +300 Hard Rock (Dec 10 pull)",
+        "player": "James Hagens",
+        "price": 300,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "BOS"
+       },
+       {
+        "anchor": "Long Shots · share 0.321 · L10 6 goals · 2.86 SOG/g · opp GA 10 (soft)",
+        "book": "Hard Rock",
+        "copy": "Cole Hutson anytime goalscorer (+350)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "WSH@SEA",
+        "line": null,
+        "market": "anytime goal",
+        "note": "Defenseman — G 11 · GP 28 · scored in 32% of games · L10 6 · 2.39 SOG/gm (≥2 SOG in 75% of games) · sh 16.4% · +350 Hard Rock (Dec 10 pull)",
+        "player": "Cole Hutson",
+        "price": 350,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "WSH"
+       },
+       {
+        "anchor": "Long Shots · share 0.273 · L10 5 goals · 2.71 SOG/g · opp GA 8 (soft)",
+        "book": "Hard Rock",
+        "copy": "Jiri Kulich anytime goalscorer (+250)",
+        "date": "2026-12-10",
+        "fair": null,
+        "game": "EDM@BUF",
+        "line": null,
+        "market": "anytime goal",
+        "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
+        "player": "Jiri Kulich",
+        "price": 250,
+        "section": "Long Shots",
+        "sport": "hockey",
+        "team": "BUF"
+       }
+      ],
+      "price": 6200
+     }
+    ]
+   }
   },
-  "value": {
-   "excluded": [
-    "J. Gibbs anytime TD anytime TD @ -599 (Lab fire, fails -200 cap)",
-    "J. Goff pass yards o249.5 @ -275 (Lab fire, fails -200 cap)",
-    "Giannis Antetokounmpo PRA o35.5 @ -599 (Lock Party, fails -200 cap)",
-    "Nikola Jokić PRA o35.5 @ -901 (Lock Party, fails -200 cap)",
-    "Ajay Mitchell PTS o10.5 @ -649 (Lock Party, fails -200 cap)",
-    "Jonathan Kuminga PTS o10.5 @ -549 (Lock Party, fails -200 cap)",
-    "Brook Lopez PRA o10.5 @ -699 (Lock Party, fails -200 cap)",
-    "Scottie Barnes PTS o20.5 @ -500 (Lock Party, fails -200 cap)",
-    "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)",
-    "J. Jeudy rec yards (Lab, no book price)",
-    "K. Allen rec yards (Lab, no book price)"
-   ],
-   "note": "3 value slips built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, Long Shots GREEN) — every leg at -200 or better with a real book price. Nothing padded.",
-   "slips": [
-    {
-     "dec": 10.393,
-     "label": "DNA Value Slip 1",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "M. Hollins over 2.5 receptions (-170)",
-       "fair": 0.965,
-       "game": "MIN @ NE",
-       "line": "o2.5",
-       "market": "receptions",
-       "note": "L5 3/3/5/3/5 · med 3.0 · faces 🛡️#6 pass D",
-       "player": "M. Hollins",
-       "price": -170,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "NE"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Bilal Coulibaly over 3.5 rebounds (-115)",
-       "fair": 0.691,
-       "game": "IND @ WAS",
-       "line": "o3.5",
-       "market": "REB",
-       "note": "book line o3.5 @ -115 (Hard Rock) — fair_p 0.691, price-needed -136; season mean 3.95 (22 gms) vs model 4.4; season 12/22 (55%) at the book line; form: L15 8/15 · L10 4/10 · L5 1/5 (L5 avg 2.8 vs L15 4.1 — falling).",
-       "player": "Bilal Coulibaly",
-       "price": -115,
-       "section": "Top 10",
-       "sport": "nba",
-       "team": "WAS"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Jiri Kulich anytime goalscorer (+250)",
-       "fair": null,
-       "game": "EDM@BUF",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 10 pull)",
-       "player": "Jiri Kulich",
-       "price": 250,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "BUF"
-      }
-     ],
-     "price": 939
-    },
-    {
-     "dec": 15.672,
-     "label": "DNA Value Slip 2",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "P. Bryant over 2.5 receptions (-145)",
-       "fair": 0.932,
-       "game": "DEN @ NYJ",
-       "line": "o2.5",
-       "market": "receptions",
-       "note": "L5 3/4/3/4/8 · med 4.0",
-       "player": "P. Bryant",
-       "price": -145,
-       "section": "Top 10",
-       "sport": "football",
-       "team": "DEN"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Grayson Allen over 20.5 points + rebounds + assists (+165)",
-       "fair": 0.518,
-       "game": "NYK @ CHA",
-       "line": "o20.5",
-       "market": "PRA",
-       "note": "book line o20.5 @ 165 (Hard Rock) — fair_p 0.518, price-needed +132; season mean 20.88 (17 gms) vs model 22.9; season 8/17 (47%) at the book line; form: L15 7/15 · L10 5/10 · L5 2/5 (L5 avg 19.8 vs L15 20.7 — flat); SEASON-ADJUSTED — fair_p re-priced at the season mean (tweak 1).",
-       "player": "Grayson Allen",
-       "price": 165,
-       "section": "Top 10",
-       "sport": "nba",
-       "team": "CHA"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Dylan Holloway anytime goalscorer (+250)",
-       "fair": null,
-       "game": "STL@UTA",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 9 · GP 31 · scored in 19% of games · L10 5 · 2.35 SOG/gm (≥2 SOG in 65% of games) · sh 12.3% · +250 Hard Rock (Dec 10 pull)",
-       "player": "Dylan Holloway",
-       "price": 250,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "STL"
-      }
-     ],
-     "price": 1467
-    },
-    {
-     "dec": 11.0,
-     "label": "DNA Value Slip 3",
-     "legs": [
-      {
-       "book": "Hard Rock",
-       "copy": "B. Purdy over 249.5 passing yards (-150)",
-       "fair": 0.921,
-       "game": "LA @ SF",
-       "line": "o249.5",
-       "market": "pass yards",
-       "note": "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown",
-       "player": "B. Purdy",
-       "price": -150,
-       "section": "Conviction Lab",
-       "sport": "football",
-       "team": "SF"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Shai Gilgeous-Alexander over 30.5 points (-120)",
-       "fair": 0.351,
-       "game": "OKC @ PHX",
-       "line": "o30.5",
-       "market": "PTS",
-       "note": "L15 avg 33.07, 11/15 over the line",
-       "player": "Shai Gilgeous-Alexander",
-       "price": -120,
-       "section": "Lock Party",
-       "sport": "nba",
-       "team": "OKC"
-      },
-      {
-       "book": "Hard Rock",
-       "copy": "Boone Jenner anytime goalscorer (+260)",
-       "fair": null,
-       "game": "WSH@SEA",
-       "line": null,
-       "market": "anytime goal",
-       "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +260 Hard Rock (Dec 10 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-       "player": "Boone Jenner",
-       "price": 260,
-       "section": "Long Shots",
-       "sport": "hockey",
-       "team": "WSH"
-      }
-     ],
-     "price": 1000
-    }
-   ]
+  "week": {
+   "bando": {
+    "excluded": [
+     "Top 10 #4 B. Irving (model fair_p 0.484, below the 0.75 green bar)",
+     "Top 10 #5 C. McCaffrey (model fair_p 0.299, below the 0.75 green bar)",
+     "Top 10 #6 J. Cook (model fair_p 0.528, below the 0.75 green bar)",
+     "A. St. Brown rec yards o54.5 @ -426 (Conviction Lab) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+    ],
+    "groups": [
+     {
+      "dec": 7.413,
+      "label": "Bando Group 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #1 · fair_p 0.932 · 5/5 L5 · vs #27 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "P. Bryant over 2.5 receptions (-145)",
+        "date": "2026-12-13",
+        "fair": 0.932,
+        "game": "DEN @ NYJ",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 3/4/3/4/8 · med 4.0",
+        "player": "P. Bryant",
+        "price": -145,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "DEN"
+       },
+       {
+        "anchor": "Top 10 #3 · fair_p 0.834 · 5/5 L5 · vs #24 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "R. Odunze over 3.5 receptions (-125)",
+        "date": "2026-12-13",
+        "fair": 0.834,
+        "game": "CHI @ MIA",
+        "line": "o3.5",
+        "market": "receptions",
+        "note": "L5 4/4/4/6/5 · med 4.0",
+        "player": "R. Odunze",
+        "price": -125,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CHI"
+       },
+       {
+        "anchor": "Top 10 #7 · fair_p 0.896 · 4/5 L5 · vs #16 defense",
+        "book": "Hard Rock",
+        "copy": "D. Waller over 1.5 receptions (-200)",
+        "date": "2026-12-13",
+        "fair": 0.896,
+        "game": "NO @ CAR",
+        "line": "o1.5",
+        "market": "receptions",
+        "note": "L5 8/2/3/1/3 · med 3.0",
+        "player": "D. Waller",
+        "price": -200,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CAR"
+       },
+       {
+        "anchor": "Top 10 #8 · fair_p 0.907 · 4/5 L5 · vs #11 defense",
+        "book": "Hard Rock",
+        "copy": "J. Hill over 2.5 receptions (-160)",
+        "date": "2026-12-13",
+        "fair": 0.907,
+        "game": "TB @ BAL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 4/3/5/4/2 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)",
+        "player": "J. Hill",
+        "price": -160,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BAL"
+       }
+      ],
+      "price": 641
+     },
+     {
+      "dec": 7.051,
+      "label": "Bando Group 2",
+      "legs": [
+       {
+        "anchor": "Top 10 #9 · fair_p 0.810 · 4/5 L5 · vs #21 defense",
+        "book": "Hard Rock",
+        "copy": "J. Taylor over 2.5 receptions (-160)",
+        "date": "2026-12-13",
+        "fair": 0.81,
+        "game": "IND @ PHI",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 4/5/2/4/3 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)",
+        "player": "J. Taylor",
+        "price": -160,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "IND"
+       },
+       {
+        "anchor": "Top 10 #10 · fair_p 0.887 · 4/5 L5 · vs #23 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "H. Fannin over 44.5 receiving yards (-110)",
+        "date": "2026-12-13",
+        "fair": 0.887,
+        "game": "ATL @ CLE",
+        "line": "o44.5",
+        "market": "rec yards",
+        "note": "L5 154/42/91/52/61 · med 61",
+        "player": "H. Fannin",
+        "price": -110,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CLE"
+       },
+       {
+        "anchor": "Lab 🔥 fair_p 0.921 · vs #2 pass defense (hard)",
+        "book": "Hard Rock",
+        "copy": "B. Purdy over 249.5 passing yards (-150)",
+        "date": "2026-12-13",
+        "fair": 0.921,
+        "game": "LA @ SF",
+        "line": "o249.5",
+        "market": "pass yards",
+        "note": "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown",
+        "player": "B. Purdy",
+        "price": -150,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "SF"
+       },
+       {
+        "anchor": "Lab 🔥 fair_p 0.871 · vs #20 pass defense",
+        "book": "Hard Rock",
+        "copy": "J. Goff over 249.5 passing yards (-275)",
+        "date": "2026-12-13",
+        "fair": 0.871,
+        "game": "TEN @ DET",
+        "line": "o249.5",
+        "market": "pass yards",
+        "note": "Opp pass #20 · ✅ TD indicator LIT",
+        "player": "J. Goff",
+        "price": -275,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "DET"
+       }
+      ],
+      "price": 605
+     },
+     {
+      "dec": 25.058,
+      "label": "Bando Group 3",
+      "legs": [
+       {
+        "anchor": "Lab 🔥 fair_p 0.810 · vs #24 pass defense (soft)",
+        "book": "Hard Rock",
+        "copy": "C. Williams over 249.5 passing yards (+135)",
+        "date": "2026-12-13",
+        "fair": 0.81,
+        "game": "CHI @ MIA",
+        "line": "o249.5",
+        "market": "pass yards",
+        "note": "Opp pass 🎯#24 · ⚠️ +27% elevated vs L3 · ⛔ indicator dark: profile-unknown",
+        "player": "C. Williams",
+        "price": 135,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "CHI"
+       },
+       {
+        "anchor": "Lab 🔥 fair_p 0.701 · vs #32 rush defense (soft) · game Top-TD pick",
+        "book": "Hard Rock",
+        "copy": "J. Gibbs anytime touchdown (-599)",
+        "date": "2026-12-13",
+        "fair": 0.701,
+        "game": "TEN @ DET",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day",
+        "player": "J. Gibbs",
+        "price": -599,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "DET"
+       },
+       {
+        "anchor": "Lab 🔥 fair_p 0.548 · vs #2 pass defense (hard) · game Top-TD pick",
+        "book": "Hard Rock",
+        "copy": "G. Kittle anytime touchdown (+115)",
+        "date": "2026-12-13",
+        "fair": 0.548,
+        "game": "LA @ SF",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "Opp pass 🛡️#2 · de-shifted (scout 0.663) · game Top-TD pick · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · best converter",
+        "player": "G. Kittle",
+        "price": 115,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "SF"
+       },
+       {
+        "anchor": "Lab fair_p 0.810 · vs #23 pass defense (soft)",
+        "book": "Hard Rock",
+        "copy": "S. Sanders over 249.5 passing yards (+325)",
+        "date": "2026-12-13",
+        "fair": 0.81,
+        "game": "ATL @ CLE",
+        "line": "o249.5",
+        "market": "pass yards",
+        "note": "Opp pass 🎯#23 · ⚠️ Inflated +62% vs his two real starts · ⛔ indicator dark: profile-unknown",
+        "player": "S. Sanders",
+        "price": 325,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "CLE"
+       }
+      ],
+      "price": 2406
+     }
+    ],
+    "note": "3 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
+   },
+   "risk": {
+    "legs": [],
+    "note": "No risk setups identified this week — the model and the book agree everywhere that matters, and no form-and-matchup spot cleared the bar. Nothing padded."
+   },
+   "value": {
+    "excluded": [
+     "J. Gibbs anytime TD anytime TD @ -599 (Lab fire, fails -200 cap)",
+     "J. Goff pass yards o249.5 @ -275 (Lab fire, fails -200 cap)",
+     "J. Jeudy rec yards (Lab, no book price)",
+     "K. Allen rec yards (Lab, no book price)"
+    ],
+    "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, Long Shots GREEN) — every leg at -200 or better with a real book price. Nothing padded.",
+    "slips": [
+     {
+      "dec": 4.779,
+      "label": "DNA Value Slip 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #1 · fair_p 0.932 · 5/5 L5 · vs #27 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "P. Bryant over 2.5 receptions (-145)",
+        "date": "2026-12-13",
+        "fair": 0.932,
+        "game": "DEN @ NYJ",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 3/4/3/4/8 · med 4.0",
+        "player": "P. Bryant",
+        "price": -145,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "DEN"
+       },
+       {
+        "anchor": "Top 10 #3 · fair_p 0.834 · 5/5 L5 · vs #24 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "R. Odunze over 3.5 receptions (-125)",
+        "date": "2026-12-13",
+        "fair": 0.834,
+        "game": "CHI @ MIA",
+        "line": "o3.5",
+        "market": "receptions",
+        "note": "L5 4/4/4/6/5 · med 4.0",
+        "player": "R. Odunze",
+        "price": -125,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CHI"
+       },
+       {
+        "anchor": "Top 10 #4 · fair_p 0.484 · 5/5 L5 · vs #27 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "B. Irving anytime touchdown (-175)",
+        "date": "2026-12-13",
+        "fair": 0.484,
+        "game": "TB @ BAL",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "TD in 5/5 (1/2/1/2/1) · model fair_p 0.484 fails book bar — streak leg only",
+        "player": "B. Irving",
+        "price": -175,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "TB"
+       }
+      ],
+      "price": 378
+     },
+     {
+      "dec": 3.782,
+      "label": "DNA Value Slip 2",
+      "legs": [
+       {
+        "anchor": "Top 10 #5 · fair_p 0.299 · 5/5 L5 · vs #1 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "C. McCaffrey anytime touchdown (-195)",
+        "date": "2026-12-13",
+        "fair": 0.299,
+        "game": "LA @ SF",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "TD in 5/5 (2/3/1/1/1) · model fair_p 0.299 fails book bar — streak leg only",
+        "player": "C. McCaffrey",
+        "price": -195,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "SF"
+       },
+       {
+        "anchor": "Top 10 #6 · fair_p 0.528 · 5/5 L5 · vs #21 defense",
+        "book": "Hard Rock",
+        "copy": "J. Cook anytime touchdown (-150)",
+        "date": "2026-12-13",
+        "fair": 0.528,
+        "game": "BUF @ GB",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "TD in 5/5 (1/1/1/1/1) · model fair_p 0.528 fails book bar — streak leg only",
+        "player": "J. Cook",
+        "price": -150,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BUF"
+       },
+       {
+        "anchor": "Top 10 #7 · fair_p 0.896 · 4/5 L5 · vs #16 defense",
+        "book": "Hard Rock",
+        "copy": "D. Waller over 1.5 receptions (-200)",
+        "date": "2026-12-13",
+        "fair": 0.896,
+        "game": "NO @ CAR",
+        "line": "o1.5",
+        "market": "receptions",
+        "note": "L5 8/2/3/1/3 · med 3.0",
+        "player": "D. Waller",
+        "price": -200,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CAR"
+       }
+      ],
+      "price": 278
+     },
+     {
+      "dec": 5.041,
+      "label": "DNA Value Slip 3",
+      "legs": [
+       {
+        "anchor": "Top 10 #8 · fair_p 0.907 · 4/5 L5 · vs #11 defense",
+        "book": "Hard Rock",
+        "copy": "J. Hill over 2.5 receptions (-160)",
+        "date": "2026-12-13",
+        "fair": 0.907,
+        "game": "TB @ BAL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 4/3/5/4/2 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)",
+        "player": "J. Hill",
+        "price": -160,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BAL"
+       },
+       {
+        "anchor": "Top 10 #9 · fair_p 0.810 · 4/5 L5 · vs #21 defense",
+        "book": "Hard Rock",
+        "copy": "J. Taylor over 2.5 receptions (-160)",
+        "date": "2026-12-13",
+        "fair": 0.81,
+        "game": "IND @ PHI",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "L5 4/5/2/4/3 · med 4.0 · ALT DOWN to 1.5 @ −500 (100% L5)",
+        "player": "J. Taylor",
+        "price": -160,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "IND"
+       },
+       {
+        "anchor": "Top 10 #10 · fair_p 0.887 · 4/5 L5 · vs #23 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "H. Fannin over 44.5 receiving yards (-110)",
+        "date": "2026-12-13",
+        "fair": 0.887,
+        "game": "ATL @ CLE",
+        "line": "o44.5",
+        "market": "rec yards",
+        "note": "L5 154/42/91/52/61 · med 61",
+        "player": "H. Fannin",
+        "price": -110,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CLE"
+       }
+      ],
+      "price": 404
+     }
+    ]
+   }
   }
  },
  "edge": [
@@ -7584,8 +7919,10 @@
   ]
  ],
  "meta": {
+  "buildNumber": 53,
   "labRows": 30,
   "qualifying": "5 of 15",
+  "releaseNotes": "Smackers DNA updated — 3 Value slips, 2 Bando groups, 6 Risk legs.",
   "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 10"
@@ -13016,6 +13353,26 @@
     "miss": 0,
     "pending": 1,
     "sports": {
+     "dna": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Smackers DNA",
+      "miss": 0,
+      "note": "DNA combinations logged — grading runs after finals.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "dna",
+      "status": "pending",
+      "total": 0
+     },
      "football": {
       "categories": {
        "top10": {
@@ -16552,5 +16909,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-10T16:53:40.998380-05:00"
+ "updatedAt": "2026-12-10T17:27:10.573795-05:00"
 }

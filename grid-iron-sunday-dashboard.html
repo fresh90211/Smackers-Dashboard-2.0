@@ -74,6 +74,7 @@ tr.selRow[aria-selected=true] td{background:var(--chip)}
 tr.selRow[aria-selected=true]{box-shadow:inset 0 0 0 2px var(--teal)}
 .selMark{color:var(--teal);font-weight:800}
 .btn{background:var(--teal);color:#03211f;border:0;border-radius:10px;padding:10px 16px;font-weight:700}.btn2{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
+.dnaFilter{display:flex;gap:8px;align-items:center;margin:0 0 14px}.dnaFilter .btn2[aria-pressed=true]{outline:2px solid var(--teal);background:var(--chip)}
 code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;background:var(--panel2);padding:12px;border-radius:10px;font-size:12px}
 .sportGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
 .sportCard{text-align:left;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:200px;display:flex;flex-direction:column;gap:8px;width:100%}
@@ -3147,7 +3148,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
- archiveTab:"today",archiveOpen:null};
+ archiveTab:"today",archiveOpen:null,dnaFilter:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
 const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
@@ -3384,10 +3385,25 @@ const SPORTS=[
    price cap) and Risk legs (individual high-risk setups, NOT leans,
    each with its reason). All copy text comes precomputed from the
    builder (leg.copy) — the page never re-formats Gambly text. */
+/* ===== Smackers DNA: Today / This Week filter (10th addendum) =====
+   The builder ships BOTH scopes in data.json (dna.today / dna.week);
+   the buttons only switch the view — no rebuild, no re-fetch. Default
+   is Today (the dashboard is a daily product; today's legs are
+   actionable now). The same state drives the homepage DNA card counts,
+   the DNA page KPIs, and the three sections, so the counts always
+   describe what the user is looking at. The filter is rendered in two
+   places — on the homepage right after the DNA card, and at the top of
+   the DNA page above the three sections — both bound to S.dnaFilter. */
+function dnaScopeKey(){return S.dnaFilter==="week"?"week":"today"}
+function dnaScopeWord(){return dnaScopeKey()==="week"?"this week":"today"}
+function dnaScope(){const d=DATA.dna||{};return d[dnaScopeKey()]||{value:{slips:[]},bando:{groups:[]},risk:{legs:[]}}}
+function dnaScopeMeta(){const m=(DATA.dna||{}).meta||{};return m[dnaScopeKey()]||{valueSlips:0,bandoGroups:0,riskLegs:0}}
+function dnaFilterHtml(){const k=dnaScopeKey();
+ return '<div class="dnaFilter" role="group" aria-label="DNA scope"><button class="btn2" data-dna-filter="today" aria-pressed="'+(k==="today")+'">Today</button><button class="btn2" data-dna-filter="week" aria-pressed="'+(k==="week")+'">This Week</button></div>'}
 function dnaCardHtml(){
  const dna=DATA.dna;if(!dna)return"";
- const m=dna.meta||{},vs=m.valueSlips||0,bg=m.bandoGroups||0,rk=m.riskLegs||0;
- return '<button class="dnaCard" data-sport="dna"><h2>Smackers DNA</h2><span class="section">Ready-made slips from our analysis</span><p>Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p><p class="note">'+vs+" value slip"+(vs===1?"":"s")+" · "+bg+" Bando group"+(bg===1?"":"s")+" · "+rk+" risk setup"+(rk===1?"":"s")+' today</p><span class="go">Open Smackers DNA →</span></button>'}
+ const m=dnaScopeMeta(),vs=m.valueSlips||0,bg=m.bandoGroups||0,rk=m.riskLegs||0;
+ return '<button class="dnaCard" data-sport="dna"><h2>Smackers DNA</h2><span class="section">Ready-made slips from our analysis</span><p>Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p><p class="note">'+vs+" value slip"+(vs===1?"":"s")+" · "+bg+" Bando group"+(bg===1?"":"s")+" · "+rk+" risk setup"+(rk===1?"":"s")+" "+dnaScopeWord()+'</p><span class="go">Open Smackers DNA →</span></button>'}
 function dnaSlipHtml(kind,grp,i){
  const fmtP=p=>(p>0?"+":"")+p;
  const legs=grp.legs||[];
@@ -3404,18 +3420,20 @@ function dnaSlipHtml(kind,grp,i){
   "<p><b>Combined price: "+fmtP(grp.price)+"</b> ("+legs.length+" legs.)</p>"+
   gamblyBarHtml(id,msg,legs.length)+"</section>"}
 function vDna(){
- const dna=DATA.dna||{};
- const v=dna.value||{slips:[]},b=dna.bando||{groups:[]},r=dna.risk||{legs:[]};
+ const sc=dnaScope();
+ const v=sc.value||{slips:[]},b=sc.bando||{groups:[]},r=sc.risk||{legs:[]};
+ const when=dnaScopeWord();
  let h='<section class="panel"><h2>Smackers DNA</h2><p class="note">Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p>'+
   '<p><button class="btn2" data-home="1">← Back to all sports</button></p></section>';
+ h+=dnaFilterHtml();
  h+='<section class="panel"><h2>💎 Value</h2><p class="note">Up to three slips of three legs. High-conviction only, every leg at -200 or better with a real book price. Nothing padded, nothing carried from yesterday.</p></section>';
  if(v.slips&&v.slips.length)h+=v.slips.map((s,i)=>dnaSlipHtml("V",s,i)).join("");
- else h+='<section class="panel"><p class="note">'+esc(v.note||"No DNA value slips qualified today.")+"</p></section>";
- if(v.excluded&&v.excluded.length)h+='<section class="panel"><p class="note">Left out of Value today: '+v.excluded.map(esc).join("; ")+".</p></section>";
+ else h+='<section class="panel"><p class="note">'+esc(v.note||"No DNA value slips qualified "+when+".")+"</p></section>";
+ if(v.excluded&&v.excluded.length)h+='<section class="panel"><p class="note">Left out of Value '+when+": "+v.excluded.map(esc).join("; ")+".</p></section>";
  h+='<section class="panel"><h2>🏠 Smackers Bando</h2><p class="note">Green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price.</p></section>';
  if(b.groups&&b.groups.length)h+=b.groups.map((g,i)=>dnaSlipHtml("B",g,i)).join("");
- else h+='<section class="panel"><p class="note">'+esc(b.note||"No Bando groups qualified today.")+"</p></section>";
- if(b.excluded&&b.excluded.length)h+='<section class="panel"><p class="note">Left out of the Bando today: '+b.excluded.map(esc).join("; ")+".</p></section>";
+ else h+='<section class="panel"><p class="note">'+esc(b.note||"No Bando groups qualified "+when+".")+"</p></section>";
+ if(b.excluded&&b.excluded.length)h+='<section class="panel"><p class="note">Left out of the Bando '+when+": "+b.excluded.map(esc).join("; ")+".</p></section>";
  h+='<section class="panel"><h2>⚠️ Risk — high risk, possible setups</h2><p class="note">These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself. Each leg copies on its own; Risk legs are never combined into a slip.</p></section>';
  if(r.legs&&r.legs.length)h+=r.legs.map((leg,i)=>{
   const id="copyGamblyDnaR"+i,msg="gamblyDnaRMsg"+i;
@@ -3423,18 +3441,18 @@ function vDna(){
    tbl(["Model line","Book line","Price"],"<tr>"+td("Model line",esc(leg.modelLine||"—"))+td("Book line",esc(leg.bookLine||"—"))+td("Price",(leg.price>0?"+":"")+leg.price+" ("+esc(leg.book||"")+")")+"</tr>")+
    "<p>"+esc(leg.reason||"")+"</p>"+
    gamblyBarHtml(id,msg,1)+"</section>"}).join("");
- else h+='<section class="panel"><p class="note">'+esc(r.note||"No risk setups identified today.")+"</p></section>";
+ else h+='<section class="panel"><p class="note">'+esc(r.note||"No risk setups identified "+when+".")+"</p></section>";
  return h}
 function bindDnaCopy(){
- const dna=DATA.dna||{};
- (dna.value&&dna.value.slips||[]).forEach((s,i)=>{const b=$("#copyGamblyDnaV"+i);
+ const sc=dnaScope();
+ (sc.value&&sc.value.slips||[]).forEach((s,i)=>{const b=$("#copyGamblyDnaV"+i);
   if(b)b.onclick=()=>copyGamblyLines(s.legs.map(l=>l.copy),"gamblyDnaVMsg"+i)});
- (dna.bando&&dna.bando.groups||[]).forEach((g,i)=>{const b=$("#copyGamblyDnaB"+i);
+ (sc.bando&&sc.bando.groups||[]).forEach((g,i)=>{const b=$("#copyGamblyDnaB"+i);
   if(b)b.onclick=()=>copyGamblyLines(g.legs.map(l=>l.copy),"gamblyDnaBMsg"+i)});
- (dna.risk&&dna.risk.legs||[]).forEach((leg,i)=>{const b=$("#copyGamblyDnaR"+i);
+ (sc.risk&&sc.risk.legs||[]).forEach((leg,i)=>{const b=$("#copyGamblyDnaR"+i);
   if(b)b.onclick=()=>copyGamblyLines([leg.copy],"gamblyDnaRMsg"+i)})}
 function vHome(){
- return dnaCardHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+archiveHtml()}
+ return dnaCardHtml()+dnaFilterHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+archiveHtml()}
 
 /* ===== data.json shape normalization =====
    The scout builder publishes data.json in its own shapes (soccer
@@ -3804,7 +3822,8 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
   :"Analysis only — no bets placed. Thresholds are uncalibrated priors. Football book prices in this snapshot are the Dec 7, 4:00 PM ET Hard Rock pull and will have moved; re-price before using any leg.";
  const sp=SPORTS.find(x=>x.id===S.sport);
  $("#crumb").innerHTML=S.sport?'<button class="backBtn" data-home="1">← All sports</button>':"";
- if(!S.sport){$("#metaLine").textContent="Pick a sport to open its sections.";
+ if(!S.sport){const m=DATA.meta||{};
+  $("#metaLine").textContent=(m.buildNumber?"Build "+m.buildNumber+" — ":"")+"Release Notes: "+(m.releaseNotes||"Added Smackers DNA card — Value slips, Smackers Bando, and Risk sections.");
   $("#kpis").innerHTML="";$("#kpis").style.display="none";
   $("#dataStatus").textContent="Football, hockey, NBA and soccer are loaded from the snapshots baked into this file (a data.json beside the page on Netlify replaces them).";return}
  if(S.sport==="hockey"&&DATA.ice){const ice=DATA.ice;
@@ -3841,13 +3860,13 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
    [sc.btts.filter(x=>x.tier==="STRONG"&&!/landed/i.test(x.note)).length+" STRONG","BTTS reads (pre-match)"],
    ["Analyst tiers","no fair probability, no price-needed"]]
    .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
- if(S.sport==="dna"&&DATA.dna){const dna=DATA.dna;
+ if(S.sport==="dna"&&DATA.dna){const dna=DATA.dna,sm=dnaScopeMeta();
   $("#metaLine").textContent="Smackers DNA · "+(dna.meta&&dna.meta.note||"");
   $("#kpis").style.display="";
   $("#dataStatus").textContent="Rebuilt fresh from today's sections — Value slips, Bando groups and Risk setups never carry from yesterday.";
-  $("#kpis").innerHTML=[[dna.meta.valueSlips+" value slips","3 legs each · every leg -200 or better"],
-   [dna.meta.bandoGroups+" Bando groups","4 green-light legs each · no price cap"],
-   [dna.meta.riskLegs+" risk setups","NOT leans — high risk, possible setups"]]
+  $("#kpis").innerHTML=[[sm.valueSlips+" value slips","3 legs each · every leg -200 or better"],
+   [sm.bandoGroups+" Bando groups","4 green-light legs each · no price cap"],
+   [sm.riskLegs+" risk setups","NOT leans — high risk, possible setups"]]
    .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
  if(S.sport!=="football"){$("#metaLine").textContent=sp.name+" · "+sp.section;
   $("#kpis").innerHTML="";$("#kpis").style.display="none";$("#dataStatus").textContent="";return}
@@ -4393,7 +4412,8 @@ const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Pick
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"Update / Netlify":vUpdate};
 function bindChrome(){
  document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.soccerTab="Overview";render()});
- document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()})}
+ document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()});
+ document.querySelectorAll("[data-dna-filter]").forEach(b=>b.onclick=()=>{S.dnaFilter=b.dataset.dnaFilter;render()})}
 /* Selectable rows/cards whose Gambly line is the stored copy text itself
    (NBA / soccer), so selections survive filters and tab switches. */
 function bindCopyRows(attr,set){
