@@ -3892,7 +3892,7 @@ function vDeepDives(){const dives=DATA.deepDives||[];
   const heads=d.headers&&d.headers.length?d.headers:["Leg","Book","Mean/line","L5"];
   const legRows=(d.legs||[]).map(cells=>"<tr>"+heads.map((h,j)=>td(h,esc(cells[j]||""))).join("")+"</tr>").join("");
   const notes=(d.notes||[]).map(n=>"<li>"+esc(n)+"</li>").join("");
-  return '<section class="panel"><h2>🔎 Smackers Deep Dive — '+esc(d.game)+'</h2>'+
+  return '<section class="panel" id="deepdive-'+i+'"><h2>🔎 Smackers Deep Dive — '+esc(d.game)+'</h2>'+
    '<p class="note"><b>'+esc(d.tag||"🧪 Smackers High Conviction Lab")+'</b> · '+esc(d.title||d.game)+'</p>'+
    '<ul>'+analysis+'</ul></section>'+
    '<section class="panel"><h2>🎟️ Smackers Deep Dive — Suggested Slip · '+esc(d.game)+'</h2>'+
@@ -3912,13 +3912,20 @@ function vOverview(){
   ["1️⃣ Q1 Props","Real Q1 team lines + neutral-prior player reads. Drag the Q1 share of full-game mean."],
   ["⚡ Smackers Edge","Softer-qualifier legs outside the strict sections — 5/7 + L5 median + volume role + bottom-12 defense trending softer."]]
  .map(c=>'<div class="card"><b>'+c[0]+"</b><p class=note>"+c[1]+"</p></div>").join("")+"</div></section>"}
+function goDeepDive(i){S.tab="Overview";render();const el=document.getElementById("deepdive-"+i);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
+function vLabGamesCard(){const dives=DATA.deepDives||[];
+ if(!dives.length)return "";
+ return '<section class="panel"><h2>⭐ Conviction Lab games</h2><p class="note">This week\'s Lab games. Tap Smackers Deep Dive for the full analysis and suggested slip in Overview; the Lab props are right below.</p>'+
+ dives.map((d,i)=>'<div class="card"><b>⭐ '+esc(d.game)+'</b> <span class="note">'+esc(d.title||"")+'</span><br>'+
+  '<span class="note">'+esc(d.slipTitle||"")+'</span> '+
+  '<button class="btn" type="button" onclick="goDeepDive('+i+')">🔎 Smackers Deep Dive</button></div>').join("")+"</section>"}
 function vLab(){
  const pull=(DATA.meta&&DATA.meta.sub||"").match(/Hard Rock lines (.+?) pull/);
  const pullTxt=pull?pull[1]+" pull":"latest Hard Rock pull";
  let rows=DATA.lab.map((r,i)=>({r,i})).filter(x=>(S.labSec==="All"||x.r[0]===S.labSec)&&(S.window==="All"||x.r[4]===S.window)&&x.r[7]>=S.minFair&&
    (x.r[1]+" "+x.r[2]+" "+x.r[3]+" "+x.r[5]).toLowerCase().includes(S.search.toLowerCase()));
  rows.sort((a,b)=>S.sort==="fair"?b.r[7]-a.r[7]:S.sort==="mean"?b.r[8]-a.r[8]:a.r[1].localeCompare(b.r[1]));
- return vDeepDives()+'<section class="panel"><h2>🧪 Smackers High Conviction Lab</h2><p class="note">Favorite in a qualifying blowout script. Step 1: favorite by &gt;3.5. Step 2: implied favorite points ≥26.0 OR opponent defense bottom-10, role-matched. Receiver rows are de-shifted on matchup: \u2795 Smackers Bump (green) raised the mean, \u2796 Smackers Subtraction (red) lowered it \u2014 each badge shows the shifted mean and the fair_p move. Drag the thresholds — lights are recomputed, not stored. <b>Book price</b> is the Hard Rock price at the scout line ('+pullTxt+'); — where the book offers no line at that rung. The price is display only — it never changes a light, fair_p, or price-needed.</p>'+
+ return vLabGamesCard()+'<section class="panel"><h2>🧪 Smackers High Conviction Lab</h2><p class="note">Favorite in a qualifying blowout script. Step 1: favorite by &gt;3.5. Step 2: implied favorite points ≥26.0 OR opponent defense bottom-10, role-matched. Receiver rows are de-shifted on matchup: \u2795 Smackers Bump (green) raised the mean, \u2796 Smackers Subtraction (red) lowered it \u2014 each badge shows the shifted mean and the fair_p move. Drag the thresholds — lights are recomputed, not stored. <b>Book price</b> is the Hard Rock price at the scout line ('+pullTxt+'); — where the book offers no line at that rung. The price is display only — it never changes a light, fair_p, or price-needed.</p>'+
  controls(sel("labSec","Section",["All","RB","QB","Receiver"],S.labSec)+sel("window","Window",["All","Early","Late","SNF"],S.window)+
  slider("minFair","Min fair_p",0,.95,.01,S.minFair,v=>v.toFixed(2))+slider("edge","Price-needed edge",0,50,1,S.edge,v=>"+"+v+"%")+
  slider("tdGreen","TD GREEN ≥",.3,.8,.01,S.tdGreen,v=>v.toFixed(2))+slider("ydGreen","Yards GREEN ≥",.4,.9,.01,S.ydGreen,v=>v.toFixed(2))+
