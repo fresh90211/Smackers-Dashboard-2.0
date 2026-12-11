@@ -3147,7 +3147,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),
  spotTnfSel:new Set(),spotMnfSel:new Set(),
- nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),
+ nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
  archiveTab:"today",archiveOpen:null,dnaFilter:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -3542,6 +3542,7 @@ function normalizeNba(nba){
    note:(o.reason?o.reason+" — ":"")+(o.note||"")})),
   top10:(nba.top10||[]),
   lockParty:(nba.lockParty||null),
+  edge:(nba.edge||[]),
   limitations:nba.limitations||[
    "All thresholds are uncalibrated priors; price-needed is not a +EV claim.",
    (nba.meta&&nba.meta.top10Note)||"No Top 10 printed in this scout.",
@@ -3718,7 +3719,7 @@ function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
 const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots"];
-const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Gates & Flags"];
+const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Gates & Flags"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
  const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:
@@ -4383,6 +4384,21 @@ function vNbaValue(){const nba=DATA.nba;
    td("Player",selMark(S.nbaValueSel,text)+esc(p.tier)+" <b>"+esc(p.player)+"</b> ("+esc(p.team)+")")+
    td("Prop",p.market+" "+p.line)+td("Fair P",p.fair.toFixed(3))+td("Light",pill("RED"))+
    td("Price-needed",esc(p.price))+td("Opp Def",esc(p.oppDef))+"</tr>"}).join(""))).join("")+"</section>"}
+function vNbaEdge(){const nba=DATA.nba;const rows=nba.edge||[];
+ if(!rows.length)return '<section class="panel"><h2>⚡ Smackers Edge</h2><p class="warn"><b>Empty for this scout.</b> '+esc((nba.meta&&nba.meta.edgeNote)||"No gate-passing props tonight.")+'</p></section>';
+ const body=rows.map((r,i)=>{const text=nbaCopy({player:r.player,line:r.line,market:r.stat,price:r.price});
+  const marks=[r.gem?"★ Smacker Gem":"",r.floor?"🪙 floor":"",r.altDown?"📉 alt-down from "+r.origLine:"",r.altUp?"📈 feature":""].filter(Boolean).join(" · ");
+  const also=[r.inTop10?"Top 10":"",r.inLockParty?"Lock Party":""].filter(Boolean).join(" + ");
+  return "<tr "+copyAttrs(S.nbaEdgeSel,text,"data-nba-edge-copy")+">"+
+  td("#",i+1)+td("Player",selMark(S.nbaEdgeSel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.fire?" 🔥":""))+
+  td("Game",esc(r.game))+td("Prop",r.stat+" "+r.line)+td("Fair P",r.fair.toFixed(3))+
+  td("Price-needed",esc(r.price))+td("Season HR",esc(r.seasonHit||"—"))+
+  td("Also in",also||"—")+
+  td("Markers",esc(marks)+(r.floor&&r.floorNote?" — "+esc(r.floorNote):""))+"</tr>"}).join("");
+ return '<section class="panel"><h2>⚡ Smackers Edge</h2>'+
+ '<p class="note">'+esc((nba.meta&&nba.meta.edgeNote)||"")+' Every prop that passes the system tonight — all kept rows after the script gate (Top Props + value boards), across all games. Not only high-conviction or Lab games: the book-gap check, hot form (L15), season hit rate, and cal_p. Tap a row to select it for Gambly (copies at price-needed).</p>'+
+ gamblyBarHtml("copyGamblyNbaEdge","gamblyNbaEdgeMsg",S.nbaEdgeSel.size)+
+ tbl(["#","Player","Game","Prop","Fair P","Price-needed","Season HR","Also in","Markers"],body)+"</section>"}
 function vNbaGates(){const nba=DATA.nba;
  return '<section class="panel"><h2>🔒 Availability gate</h2>'+
  '<p class="note">Gate run at scout time: ESPN data ok, rosters checked for 8/8 teams. Excluded players are footer-only — never carded.</p>'+
@@ -4400,7 +4416,7 @@ function vNbaNoGames(){const nba=DATA.nba;
  +"</section>"}
 const NBA_VIEWS={"Overview":vNbaOverview,"High Conviction":vNbaHC,"Lab":vNbaLab,
  "Top 10":vNbaTop10,"Lock Party":vNbaLockParty,
- "Value Boards":vNbaValue,"Gates & Flags":vNbaGates};
+ "Value Boards":vNbaValue,"Smackers Edge":vNbaEdge,"Gates & Flags":vNbaGates};
 
 /* ===== Smackers Soccer sections =====
    Analyst tiers only (🔥 / STRONG / LEAN / COIN FLIP) from DATA.soccer —
@@ -4523,7 +4539,7 @@ function renderBody(){
   const sr=$("#nbaSearch");if(sr)sr.oninput=()=>{S.nbaSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#nbaSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindCopyRows("data-nba-copy",S.nbaSel);bindCopyRows("data-nba-value-copy",S.nbaValueSel);
   bindCopyRows("data-nba-lab-copy",S.nbaLabSel);
-  bindCopyRows("data-nba-t10-copy",S.nbaT10Sel);bindCopyRows("data-nba-lock-copy",S.nbaLockSel);
+  bindCopyRows("data-nba-t10-copy",S.nbaT10Sel);bindCopyRows("data-nba-lock-copy",S.nbaLockSel);bindCopyRows("data-nba-edge-copy",S.nbaEdgeSel);
   const cn=$("#copyGamblyNba");if(cn)cn.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaMsg");
   const ch=$("#copyGamblyNbaHC");if(ch)ch.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaHCMsg");
   const cv=$("#copyGamblyNbaValue");if(cv)cv.onclick=()=>copyGamblyLines(Array.from(S.nbaValueSel),"gamblyNbaValueMsg");
