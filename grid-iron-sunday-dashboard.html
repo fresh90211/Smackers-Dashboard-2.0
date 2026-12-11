@@ -3456,16 +3456,30 @@ function dnaSpecialsHtml(){
  if(!sp||!sp.games||!sp.games.length)
   return h+'<p class="note">No Sunday Game Firsts chart built yet — it builds with the weekly scout.</p></section>';
  const m=sp.meta||{};
- h+='<p class="note">Sunday Week '+esc(m.week||"")+' Game Firsts — who records the first 10+/15-yard rush and first 15+/20-yard catch in each game, ranked most likely to least likely. '+esc(m.note||"")+'</p>'+
+ h+='<p class="note">Sunday Week '+esc(m.week||"")+' Game Firsts — who records the first 10+/15-yard rush and first 15+/20-yard catch in each game, framework rank and naive rank side by side. '+esc(m.note||"")+'</p>'+
   '<p class="note">'+esc(m.method||"")+'</p>'+
+  (m.agreementNote?'<p class="note">🤝 '+esc(m.agreementNote)+'</p>':"")+
   (m.backtest?'<p class="note">'+esc(m.backtest)+'</p>':"")+'</section>';
+ const so=sp.standouts||[];
+ h+='<section class="panel"><h3>⭐ Standouts — the obvious ones</h3>'+
+  '<p class="note">'+esc(m.standoutsNote||"Only the obvious ones: framework #1, clear of #2, and naive #1–2. Selective, never padded.")+'</p>';
+ if(so.length)h+=tbl(["Player","Game","Market","Book","Why it sticks out"],
+  so.map(s=>"<tr>"+td("Player","<b>"+esc(s.player)+"</b> ("+esc(s.team)+" "+esc(s.pos)+")"+
+    (s.naiveRank===1?' <span class="agreeTag">🤝 both #1</span>':""))+
+   td("Game",esc(s.game)+'<span class="noteLine">'+esc(s.kickoff||"")+"</span>")+
+   td("Market",esc(s.market))+
+   td("Book",esc(s.bookLabel||"not captured"))+
+   td("Why it sticks out",esc(s.reason))+"</tr>").join(""));
+ h+='</section>';
  sp.games.forEach((g,i)=>{
   h+='<section class="panel"><h3>'+esc(g.game)+' <span class="note">'+esc(g.kickoff||"")+" · script: "+esc(g.script||"")+"</span></h3>"+
    '<p class="note">'+esc(g.note||"")+"</p>"+
    "<h3>First 10+ / 15+ yard rush</h3>"+
-   specialsRowsHtml(g.rush||[],"Book 10+ / 15+",6)+
+   (g.rushAgree?'<p class="note">'+esc(g.rushAgree)+"</p>":"")+
+   specialsRowsHtml(g.rush||[],"Book 10+ / 15+","Naive (10+ rushes)",6)+
    "<h3>First 15+ / 20+ yard catch</h3>"+
-   specialsRowsHtml(g.catch||[],"Book 15+ / 20+",8)+
+   (g.catchAgree?'<p class="note">'+esc(g.catchAgree)+"</p>":"")+
+   specialsRowsHtml(g.catch||[],"Book 15+ / 20+","Naive (15+ catches)",8)+
    gamblyBarHtml("copyGamblyDnaS"+i,"gamblyDnaSMsg"+i,(g.copy||[]).length)+
    '<p class="note">Copy sends this game\'s top rush + top catch pick.</p></section>'});
  return h}
