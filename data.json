@@ -333,6 +333,443 @@
   ],
   "totalRows": 6
  },
+ "deepDives": [
+  {
+   "analysis": [
+    {
+     "label": "Qualification — honest asterisk",
+     "text": "Dec 7 gate lines qualified all sections: CLE -4.0 (Step 1 pass), total 37.0, implied 20.50, Step 2 on defense (ATL rush #24 🎯, pass #23 🎯). Fresh Dec 9 pull moved CLE to -3.5, which would FAIL Gate-1 if re-run. Fresh kept the rows because it was a half-point; tag is carried, not re-earned. Dec 11 books disagree (-3 to -4.5, total ~35.5), so gate status is line-dependent."
+    },
+    {
+     "label": "Form/scripts",
+     "text": "CLE 7-5 off 27-10 over CIN (Sanders 209 pass yds, 2 TD, 75 rush). ATL 3-9, five straight losses, Penix Jr. on IR; Andy Dalton starts. Script CLE-controlled, garbage-time risk 0.71; model total 28.6 vs market 35.5 — low-scoring either way."
+    },
+    {
+     "label": "CLE offense vs ATL defense",
+     "text": "Lab engine. ATL pass def #23 softening, TE targets +0.217 EPA — Fannin's channel (team-high 657 rec yds). Sanders mean 411.1 is inflated +62% vs real starts 297/209; book near-even ~194.5, not Lab 249.5. Concepcion coin-flip, Jeudy yards RED."
+    },
+    {
+     "label": "ATL offense vs CLE defense / Bijan",
+     "text": "ATL run-heavy behind #6 rush attack; Bijan 58 carries last 3. CLE defense is game strength but lost Schwesinger, allows TDs on 66% of RZ trips. Bijan receiving is reliable channel (mean 5.8 rec, fair_p .817); rushing capped (mean 63.0). London volume runs into tight coverage + wind rule."
+    },
+    {
+     "label": "Narrative feeds/starves",
+     "text": "Sanders-vs-Stefanski revenge hype feeds Sanders/Fannin emotionally; actual script (CLE lead, clock-kill, rain/wind) starves late passing, deep shots, TD legs. Analyst scores cluster 20-13 to 23-17 CLE."
+    },
+    {
+     "label": "Injuries",
+     "text": "Judkins concussion, missed Wed/Thu, not cleared — next-up receptions leg unusable unless cleared. Fannin groin DNP Wed → limited Thu. Concepcion/Jeudy/OL limited. ATL Pitts foot DNP Thu. Friday designations pending at build."
+    },
+    {
+     "label": "Weather",
+     "text": "rain 80%, wind S 17 mph — worse than dashboard; wind-13+ WR receptions stay-away applies."
+    },
+    {
+     "label": "Market/sentiment",
+     "text": "opened CLE -1.5/40.5 → -4.5/36.5 on Penix news → back to -3/-3.5, total 35.5 on CLE injuries. Total down 5 is cleanest signal. Public ~72% CLE."
+    },
+    {
+     "label": "Script Gate",
+     "text": "conditional pass, volume-only. Feeds short-area volume; starves TDs/deep WR/Lab 249.5 rung. Fannin inactive/snap limit = slip off."
+    }
+   ],
+   "copyLines": [
+    "H. Fannin over 44.5 receiving yards (-110)",
+    "B. Robinson over 3.5 receptions (-145)",
+    "S. Sanders over 184.5 passing yards (-130)"
+   ],
+   "game": "ATL @ CLE",
+   "headers": [
+    "Leg",
+    "Book",
+    "Mean/line",
+    "fair_p",
+    "L5"
+   ],
+   "legs": [
+    [
+     "H. Fannin Jr. rec yards o44.5",
+     "-110",
+     "1.54 (de-shifted 68.5)",
+     ".887",
+     "154, 42, 91, 52, 61 (4/5, med 61)"
+    ],
+    [
+     "B. Robinson receptions o3.5",
+     "-145",
+     "1.33 (de-shifted 4.64)",
+     ".817 @4.5 ref",
+     "6, 4, 2, 6 (3/4 logged)"
+    ],
+    [
+     "S. Sanders pass yards o184.5",
+     "-130",
+     "1.37 vs real-start avg 253.0",
+     ".810 @249.5 Lab",
+     "297, 209 (2/2 real starts)"
+    ]
+   ],
+   "notes": [
+    "Why 3 not 4: Judkins protocol-blocked; Concepcion o39.5 3/5 on bad hamstring + third CLE pass leg; Sanders TDs fight total/RZ rate; Bijan TD single-play in low total. Never force.",
+    "Concentration: Fannin 36.1% targets — caution named, volume real (targets 12,2,9,7,9), fair_p>.75 advisory applied; groin makes it conditional.",
+    "Weakest: Sanders (2-start sample, leading script, wind/rain, OL). Correlation: Fannin+Sanders same pass game; Bijan partial offset; all share weather.",
+    "Stay-aways: Q1 TD Yes, WR receptions in wind, Jeudy yards, fair_p<.40, Pitts until cleared.",
+    "Kill: Fannin inactive/doubtful/snap count → off. Wind >20 or Sanders/OL out → re-price/pass. Recheck ~11:30 AM ET Sun."
+   ],
+   "slipTitle": "Suggested Slip (3 legs, conditional on Fannin active) · +471",
+   "tag": "🏷️ Smackers High Conviction Lab — all sections (carried tag, see asterisk)",
+   "title": "ATL @ CLE — Sun Dec 13, 2026 · 1:00 PM ET · Huntington Bank Field"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Qualification",
+     "text": "DET -10.0, total 54.5, implied 32.25; TEN rush def #32, pass #20. Model DET +19.8, total 61.0, DET-controlled, garbage-time risk 0.58. DET 9-3 vs TEN 2-10."
+    },
+    {
+     "label": "Form/scripts",
+     "text": "DET won 20-12 at ATL but Gibbs/Sewell left hurt. TEN upset WAS 27-20; Ward L5 pass 304/231/248/253/285. DET builds early, TEN chases."
+    },
+    {
+     "label": "DET offense vs TEN defense",
+     "text": "core edge. TEN +0.114 EPA/db, softest rush def. Goff mean 311.6 vs 249.5 (.871); Gibbs mean 108.7 rush/1.2 TD; St. Brown mean 76.8. Sewell out (~6 wks) hits lanes/protection; TEN pressure only average."
+    },
+    {
+     "label": "TEN offense vs DET defense",
+     "text": "DET pass def #25 vs rec TDs, missing Hutchinson/Campbell. Tate mean 106.6 rec yds is script-fed chase leg; Dike/Robinson reported IR (scout rows stale). Pollard vs #8 rush def — TEN path is Ward/Tate."
+    },
+    {
+     "label": "Narrative",
+     "text": "feeds early DET passing, Gibbs all-phase touches, TEN chase passing (66% pass rate). Starves late DET passing — Gate-1 clock-kill live at -10; precautionary Gibbs pull likely if blowout."
+    },
+    {
+     "label": "Injuries",
+     "text": "Gibbs questionable low-ankle, DNP Wed/Thu; Fri Dec 11 Campbell says practice Friday, on track no restrictions if goes well — biggest swing. Sewell out. Both QBs clean."
+    },
+    {
+     "label": "Market/sentiment",
+     "text": "lookahead -12.5 → -10.0, total 54.5; move is Gibbs/Sewell pricing. Analysts DET + Over, caveated on injuries."
+    },
+    {
+     "label": "Script Gate",
+     "text": "pass — DET-controlled high-total indoor. Alt-down early-volume legs + one TEN chase leg."
+    }
+   ],
+   "copyLines": [
+    "J. Goff over 249.5 passing yards (-275)",
+    "J. Gibbs over 3.5 receptions (-130)",
+    "C. Tate over 54.5 receiving yards (-300)",
+    "A. St. Brown over 64.5 receiving yards (-250)"
+   ],
+   "game": "TEN @ DET",
+   "headers": [
+    "Leg",
+    "Book",
+    "Mean/line",
+    "fair_p",
+    "L5"
+   ],
+   "legs": [
+    [
+     "J. Goff pass yards o249.5",
+     "-275",
+     "311.6/249.5",
+     ".871",
+     "170/303/279/313/258 (4/5)"
+    ],
+    [
+     "J. Gibbs receptions o3.5",
+     "-130",
+     "5.6/3.5",
+     ".852 @4.5",
+     "0/7/4/5/5 (4/5)"
+    ],
+    [
+     "C. Tate rec yards o54.5",
+     "-300",
+     "106.6/54.5",
+     ".695",
+     "70/69/58/141/187 (5/5)"
+    ],
+    [
+     "A. St. Brown rec yards o64.5",
+     "-250",
+     "76.8/64.5",
+     ".728 @54.5",
+     "86/98/37/146/61 (4/5)"
+    ]
+   ],
+   "notes": [
+    "Gibbs via receptions: rush main o94.5-96.5 fails book bar (.479), TD -599 shorter than price-needed. St. Brown stepped up from -426 rung, still under median 86.",
+    "Concentration advisory: Gibbs 62.8% carries — reliability healthy, fragility questionable.",
+    "Weakest: Gibbs receptions (ankle/snap management), then Tate spike-game L5. Correlation: 3 DET legs share script; Tate hedge.",
+    "Kill: Gibbs inactive/limited/snap count → slip off, no blind Vaki swap. Recheck Fri report + inactives."
+   ],
+   "slipTitle": "Suggested Slip (4 legs, conditional Gibbs active) · ≈+350",
+   "tag": "🏷️ Smackers High Conviction Lab — all sections",
+   "title": "TEN @ DET — Sun Dec 13, 2026 · 1:00 PM ET · Ford Field (indoor)"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Qualification/stale gate",
+     "text": "Lab CHI -17.5/total 43/implied 30.25. By Dec 11 consensus CHI -15.5/total 40.5/implied ~28; reverse line movement vs public CHI/Over — Willis return possibility + wind."
+    },
+    {
+     "label": "Script",
+     "text": "CHI-controlled, garbage-time 0.62, CHI pass rate 51% vs MIA 67%. CHI 10-2 vs MIA 1-11 (14.9 ppg). Blowout feeds CHI rushing/short-field TDs, starves 2nd-half dropbacks."
+    },
+    {
+     "label": "Weather veto",
+     "text": "forecast ESE 18 mph, PM storms 80% (model 21). Wind-13+ rule: WR/TE receptions step down; Odunze o3.5 already stepped, no o4.5."
+    },
+    {
+     "label": "MIA QB undecided",
+     "text": "Willis IR/limited, must activate, shared reps; McCord 54.6%, 691 yds, 2 TD/3 INT in 4 starts. Cache posts no MIA props except TD. Willis return tightens script slightly only."
+    },
+    {
+     "label": "Injuries",
+     "text": "Swift questionable knee limited; Loveland out; Caleb mallet finger full/off report. MIA Gordon questionable DNP Thu, Jackson DNP."
+    },
+    {
+     "label": "Caleb",
+     "text": "model 322.7 (+27% L3) vs book main 231.5, L5 247/279/181/345/234 — Lab 249.5 doesn't survive wind/finger/clock-kill. Pass TDs survive: mean 2.0, L5 1/2/2/2/3, MIA RZ TD allowed 61%."
+    },
+    {
+     "label": "Odunze",
+     "text": "MIA pass def #24 soft, delivery risk wind. Yards mean 72.8 vs book 51.5, L5 87/60/45/87/129; receptions 4/4/4/6/5 but wind + shrinking pass rate."
+    },
+    {
+     "label": "Monangai",
+     "text": "yards RED never; attempts/goal-line only. TD +100 vs model .346 no edge. L5 carries 10/30/8/8/12."
+    },
+    {
+     "label": "Script Gate",
+     "text": "pass only for script-surviving volume at stepped-down rungs; reject Dulcich/Gordon SSA artifacts."
+    }
+   ],
+   "copyLines": [
+    "Caleb Williams Over 200.5 Passing Yards",
+    "Caleb Williams Over 1.5 Passing Touchdowns",
+    "Rome Odunze Over 44.5 Receiving Yards",
+    "Kyle Monangai Over 10.5 Rushing Attempts"
+   ],
+   "game": "CHI @ MIA",
+   "headers": [
+    "Leg",
+    "Book",
+    "Mean/line",
+    "L5"
+   ],
+   "legs": [
+    [
+     "Caleb Williams pass yards o200.5 (stepped from 249.5)",
+     "-260",
+     "322.7/200.5, book main 231.5",
+     "247,279,181,345,234"
+    ],
+    [
+     "Caleb Williams pass TDs o1.5",
+     "-135",
+     "2.0/1.5",
+     "1,2,2,2,3"
+    ],
+    [
+     "Rome Odunze rec yards o44.5 (stepped from 54.5)",
+     "-170",
+     "72.8/44.5, book main 51.5",
+     "87,60,45,87,129"
+    ],
+    [
+     "Kyle Monangai rush attempts o10.5",
+     "-125",
+     "8.7/10.5 book/script leg",
+     "10,30,8,8,12"
+    ]
+   ],
+   "notes": [
+    "Excluded Odunze receptions o3.5 (wind rule, fair .834 not credible vs -130) and Monangai TD (no edge).",
+    "Weakest Monangai attempts: needs Swift limited + clock-kill. Swift full Friday → drop to 3-leg +398, don't force.",
+    "Correlation: Williams/Odunze early pass script; Monangai hedge.",
+    "Kill: Swift full-go (leg4), wind 20+/storm, Caleb/Odunze inactive."
+   ],
+   "slipTitle": "Suggested Slip (4 legs) · +589",
+   "tag": "🏷️ Smackers High Conviction Lab — all sections",
+   "title": "CHI @ MIA — Sun Dec 13, 2026 · 1:00 PM ET · Hard Rock Stadium"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Qualification",
+     "text": "SEA -7.0, total 40.5, implied 23.75; Step1 ✓, Step2 pass-only via NYG pass def #29. Low-total pass-matchup ticket, not shootout."
+    },
+    {
+     "label": "Honest thin pool",
+     "text": "6 Lab rows, only Smith-Njigba rec yards clears .40 floor at Lab rung. Darnold yards/TDs RED, Kupp yards RED, both TD legs sub-.40 stay-away. Charbonnet TD rejected (book -150 vs model .513, L5 TDs 0/0/0/0/2); rushing volume is supported wider-pool leg."
+    },
+    {
+     "label": "Smith-Njigba",
+     "text": "mean 74.5 vs 54.5, fair .590, book -800 rung, main 99.5; concentration 29.7%; L5 118/51/171/138/32."
+    },
+    {
+     "label": "Darnold",
+     "text": "mean 224.4 below Lab 249.5 RED; book main 217.5; L5 280/257/190/211/137. Alt-down only."
+    },
+    {
+     "label": "QBs/injuries",
+     "text": "Darnold vs McCarthy verified. SEA Lucas/Nelson DNP Thu, Wilson limited (Charbonnet share swing). NYG Nabers/Skattebo/Carter/Hood/Nubin limited."
+    },
+    {
+     "label": "Weather/market",
+     "text": "light rain 80%, wind ~9 rising 13 night. SEA -7 to -7.5, total 39.5-40.5 drifting under. Model SEA +17.3/total 51.1 far hotter than market — trust gate, clock-kill risk live."
+    },
+    {
+     "label": "Script Gate",
+     "text": "marginal pass, 3 legs only; no fourth without breaking floor/correlation rules."
+    }
+   ],
+   "copyLines": [
+    "Sam Darnold over 189.5 passing yards (-250)",
+    "Jaxon Smith-Njigba over 54.5 receiving yards (-800)",
+    "Zach Charbonnet over 64.5 rushing yards (-170)"
+   ],
+   "game": "NYG @ SEA",
+   "headers": [
+    "Leg",
+    "Book",
+    "Mean/line",
+    "fair_p",
+    "L5"
+   ],
+   "legs": [
+    [
+     "Sam Darnold pass yards o189.5 (alt-down)",
+     "-250",
+     "224.4/189.5",
+     ".698 repriced",
+     "280,257,190,211,137 (4/5)"
+    ],
+    [
+     "Jaxon Smith-Njigba rec yards o54.5",
+     "-800",
+     "74.5/54.5",
+     ".590",
+     "118,51,171,138,32 (3/5)"
+    ],
+    [
+     "Zach Charbonnet rush yards o64.5 (wider pool)",
+     "-170",
+     "88.7/64.5",
+     ".750 capped",
+     "23,77,94,58,111 (3/5)"
+    ]
+   ],
+   "notes": [
+    "Probability slip not value: joint fair ≈.309, price-needed ≈+289 vs book +150.",
+    "Weakest Smith-Njigba (-800 carrying .590, concentration, W13 dud). Correlation Darnold+JSN positive; Charbonnet hedge, concentration 57.3% carries.",
+    "Kill: SEA low-attempt win script, Wilson split, total dropping through 39.5. Recheck inactives."
+   ],
+   "slipTitle": "Suggested Slip (3 legs — only 3 clear) · +150",
+   "tag": "🏷️ Smackers High Conviction Lab — QB/Receiver only",
+   "title": "NYG @ SEA — Sun Dec 13, 2026 · 4:25 PM ET · Lumen Field"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Qualification",
+     "text": "SF -5.0, total 47, implied 26.0; Step2 only via implied points into LA rush #1/pass #2 — hardest Lab draw."
+    },
+    {
+     "label": "Market/sentiment",
+     "text": "cache SF -5.5/total 46.5, Pinnacle -6; opened -3.5/47.5 moved SF, total fell. Public SF 61-79%; under handle signal split. Model SF +6.6 total 50.2."
+    },
+    {
+     "label": "Weather neutral",
+     "text": "sunny 59F wind 7."
+    },
+    {
+     "label": "QBs",
+     "text": "Purdy healthy, W13 308/4 TD return, SF 11-1; indicator dark is profile gap. Stafford full Thu, not limited."
+    },
+    {
+     "label": "LA stars",
+     "text": "Nacua/Adams IR — dead legs. Kyren turf toe limited, workload collapsing (4 carries W13), book prices backup; Corum lead."
+    },
+    {
+     "label": "SF injuries",
+     "text": "Deebo limited non-contact, Evans/Puni DNP, McCaffrey/Allen full Thu, Mustapha/West out. LA Garrett DNP Wed/Thu expected play — biggest Purdy swing."
+    },
+    {
+     "label": "SF vs LA",
+     "text": "LA lockdown/stonewall, RZ TD 55%; crack is TE targets +0.200 EPA — Kittle/McCaffrey underneath path."
+    },
+    {
+     "label": "LA vs SF",
+     "text": "SF pass def #31 softest, but Stafford L5 157/228/249/140/126 without receivers; no Stafford leg. Corum ground vs SF rush #4 is live path."
+    },
+    {
+     "label": "Lab board",
+     "text": "McCaffrey TD model .299 excluded, streak-only Top10, fails price bar vs #1 rush; value receiving. Purdy yards mean345.8 fair.921 book o249.5 -150, TDs .712 book -180. Kittle yards RED de-shifted, TD .548 +115 Top-TD, concentration 25.2%. Allen pass."
+    },
+    {
+     "label": "Script Gate",
+     "text": "caution pass — pass-heavy favorite into #1/#2 defense; underneath volume + Corum hedge."
+    }
+   ],
+   "copyLines": [
+    "Brock Purdy over 249.5 passing yards",
+    "Christian McCaffrey over 3.5 receptions",
+    "Blake Corum over 64.5 rushing yards",
+    "George Kittle anytime touchdown"
+   ],
+   "game": "LA @ SF",
+   "headers": [
+    "Leg",
+    "Book",
+    "Mean/line",
+    "fair_p",
+    "L5"
+   ],
+   "legs": [
+    [
+     "Brock Purdy pass yards o249.5 (step down from 262.5)",
+     "-150",
+     "345.8/249.5",
+     ".921",
+     "288,232,391,255,308"
+    ],
+    [
+     "Christian McCaffrey receptions o3.5",
+     "-155",
+     "~5.0 de-shifted/3.5",
+     "~.86",
+     "2,4,2,5,5"
+    ],
+    [
+     "Blake Corum rush yards o64.5 (step down from 78.5)",
+     "-200",
+     "144.8 inflated/64.5, trust med100",
+     ".750 capped",
+     "73,58,100,184,107"
+    ],
+    [
+     "George Kittle anytime TD",
+     "+115",
+     "1.1/0.5",
+     ".548",
+     "TDs 0,0,2,1,1"
+    ]
+   ],
+   "notes": [
+    "Concentration Kittle 25.2% targets, Corum 79.9% carries — caution, not barred; Corum rests on L5/step-down not inflated mean.",
+    "Weakest Kittle TD. Correlation 3 SF pass legs positive; Corum hedge. Don't add McCaffrey rush/TD.",
+    "Kill: Purdy/Kittle inactive; Garrett full + Evans/Deebo full; Kyren full split; prices past Purdy -190/Corum -240."
+   ],
+   "slipTitle": "Suggested Slip (4 legs) · +784",
+   "tag": "🏷️ Smackers High Conviction Lab — all sections",
+   "title": "LA @ SF — Sun Dec 13, 2026 · 4:25 PM ET · Levi's Stadium"
+  }
+ ],
  "dna": {
   "date": "2026-12-11",
   "dateExcluded": [
@@ -5222,7 +5659,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 103,
+  "buildNumber": 105,
   "labRows": 30,
   "qualifying": "5 of 15",
   "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 8 Risk legs. Hockey scout updated (Dec 11).",
@@ -12829,5 +13266,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-11T12:06:17.174238-05:00"
+ "updatedAt": "2026-12-11T12:17:31.647192-05:00"
 }
