@@ -5307,6 +5307,7 @@
     }
    ],
    "meta": {
+    "backtest": "Backtest (walk-forward, Weeks 6–13, 114 games, ranked only on prior weeks): our #1 recorded the first 10+ rush 23% of the time (top-3 57%), first 15+ catch 13% (top-3 40%) — vs ~16%/6% for a random pick. Ranking accuracy only: no historical book prices exist (Game Firsts is app-only), so this is not a profitability claim.",
     "date": "2026-12-13",
     "games": 13,
     "method": "Firsts counted from 2026 play-by-play through Week 13; early share = last-4 first-quarter carries/targets; matchup = opponent explosive rate allowed; script = slate Script Gate label + expected pass rate.",
@@ -9148,7 +9149,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 128,
+  "buildNumber": 130,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 14",
@@ -15059,5 +15060,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-11T18:01:41.789729-05:00"
+ "updatedAt": "2026-12-11T18:06:53.831526-05:00"
 }

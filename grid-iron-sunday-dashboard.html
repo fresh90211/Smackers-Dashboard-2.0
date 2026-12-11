@@ -3450,7 +3450,8 @@ function dnaSpecialsHtml(){
   return h+'<p class="note">No Sunday Game Firsts chart built yet — it builds with the weekly scout.</p></section>';
  const m=sp.meta||{};
  h+='<p class="note">Sunday Week '+esc(m.week||"")+' Game Firsts — who records the first 10+/15-yard rush and first 15+/20-yard catch in each game, ranked most likely to least likely. '+esc(m.note||"")+'</p>'+
-  '<p class="note">'+esc(m.method||"")+'</p></section>';
+  '<p class="note">'+esc(m.method||"")+'</p>'+
+  (m.backtest?'<p class="note">'+esc(m.backtest)+'</p>':"")+'</section>';
  sp.games.forEach((g,i)=>{
   h+='<section class="panel"><h3>'+esc(g.game)+' <span class="note">'+esc(g.kickoff||"")+" · script: "+esc(g.script||"")+"</span></h3>"+
    '<p class="note">'+esc(g.note||"")+"</p>"+
