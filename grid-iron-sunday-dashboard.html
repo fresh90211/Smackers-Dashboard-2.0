@@ -96,6 +96,8 @@ code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;
 .dnaCard .section{font-weight:700;color:var(--teal)}
 .dnaCard p{color:var(--mut);margin:0}
 .dnaCard .go{margin-top:auto;padding-top:10px;font-weight:800;color:var(--acc)}
+.specialsTag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#0d2f2c;color:#5fd4d0;border:1px solid #1f5a55;margin-left:6px;vertical-align:1px}
+details.specialsMore{margin:6px 0 12px}details.specialsMore summary{cursor:pointer;color:var(--teal);font-weight:700;padding:6px 0}
 .riskTag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#3d1a10;color:#ffb26b;border:1px solid #8a3b1d;margin-left:6px;vertical-align:1px}
 .backBtn{background:transparent;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:12px;font-weight:700}
 [hidden]{display:none!important}
@@ -3407,7 +3409,8 @@ function dnaFilterHtml(){const k=dnaScopeKey();
 function dnaCardHtml(){
  const dna=DATA.dna;if(!dna)return"";
  const m=dnaScopeMeta(),vs=m.valueSlips||0,bg=m.bandoGroups||0,rk=m.riskLegs||0;
- return '<button class="dnaCard" data-sport="dna"><h2>Smackers DNA</h2><span class="section">Ready-made slips from our analysis</span><p>Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p><p class="note">'+vs+" value slip"+(vs===1?"":"s")+" · "+bg+" Bando group"+(bg===1?"":"s")+" · "+rk+" risk setup"+(rk===1?"":"s")+" "+dnaScopeWord()+'</p><span class="go">Open Smackers DNA →</span></button>'}
+ const sp=((dna.specials||{}).games||[]).length;
+ return '<button class="dnaCard" data-sport="dna"><h2>Smackers DNA</h2><span class="section">Ready-made slips from our analysis</span><p>Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p><p class="note">'+vs+" value slip"+(vs===1?"":"s")+" · "+bg+" Bando group"+(bg===1?"":"s")+(sp?" · "+sp+" Game Specials chart"+(sp===1?"":"s"):"")+" · "+rk+" risk setup"+(rk===1?"":"s")+" "+dnaScopeWord()+'</p><span class="go">Open Smackers DNA →</span></button>'}
 function dnaSlipHtml(kind,grp,i){
  const fmtP=p=>(p>0?"+":"")+p;
  const legs=grp.legs||[];
@@ -3423,6 +3426,41 @@ function dnaSlipHtml(kind,grp,i){
   tbl(["Player","Game","Leg","Book","Source"],body)+
   "<p><b>Combined price: "+fmtP(grp.price)+"</b> ("+legs.length+" legs.)</p>"+
   gamblyBarHtml(id,msg,legs.length)+"</section>"}
+/* Smackers Game Specials (Fresh, Dec 11 2026): Sunday Game Firsts
+   charts inside DNA between Bando and Risk. Our ranking from season
+   play-by-play + script + matchup; book prices are Hard Rock's where
+   captured, "not captured" where we don't have the board. Rank score
+   is an uncalibrated ordering index, never a probability/+EV claim. */
+function specialsRowsHtml(rows,bookHead,show){
+ const rowHtml=r=>"<tr>"+td("Rank","<b>"+r.rank+"</b>")+
+  td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+" "+esc(r.pos)+")"+
+   (r.obvious?' <span class="specialsTag">⭐ obvious top candidate</span>':"")+
+   (r.flag?'<span class="noteLine">⚠️ '+esc(r.flag)+"</span>":""))+
+  td(bookHead,esc(r.bookLabel||"not captured"))+
+  td("Evidence",esc(r.evidence)+(r.note?'<span class="noteLine">'+esc(r.note)+"</span>":""))+"</tr>";
+ const head=["Rank","Player",bookHead,"Evidence"];
+ let h=tbl(head,rows.slice(0,show).map(rowHtml).join(""));
+ if(rows.length>show)h+='<details class="specialsMore"><summary>Show ranks '+(show+1)+"–"+rows.length+"</summary>"+
+  tbl(head,rows.slice(show).map(rowHtml).join(""))+"</details>";
+ return h}
+function dnaSpecialsHtml(){
+ const sp=(DATA.dna||{}).specials;
+ let h='<section class="panel"><h2>🎯 Smackers Game Specials</h2>';
+ if(!sp||!sp.games||!sp.games.length)
+  return h+'<p class="note">No Sunday Game Firsts chart built yet — it builds with the weekly scout.</p></section>';
+ const m=sp.meta||{};
+ h+='<p class="note">Sunday Week '+esc(m.week||"")+' Game Firsts — who records the first 10+/15-yard rush and first 15+/20-yard catch in each game, ranked most likely to least likely. '+esc(m.note||"")+'</p>'+
+  '<p class="note">'+esc(m.method||"")+'</p></section>';
+ sp.games.forEach((g,i)=>{
+  h+='<section class="panel"><h3>'+esc(g.game)+' <span class="note">'+esc(g.kickoff||"")+" · script: "+esc(g.script||"")+"</span></h3>"+
+   '<p class="note">'+esc(g.note||"")+"</p>"+
+   "<h3>First 10+ / 15+ yard rush</h3>"+
+   specialsRowsHtml(g.rush||[],"Book 10+ / 15+",6)+
+   "<h3>First 15+ / 20+ yard catch</h3>"+
+   specialsRowsHtml(g.catch||[],"Book 15+ / 20+",8)+
+   gamblyBarHtml("copyGamblyDnaS"+i,"gamblyDnaSMsg"+i,(g.copy||[]).length)+
+   '<p class="note">Copy sends this game\'s top rush + top catch pick.</p></section>'});
+ return h}
 function vDna(){
  const sc=dnaScope();
  const v=sc.value||{slips:[]},b=sc.bando||{groups:[]},r=sc.risk||{legs:[]};
@@ -3438,6 +3476,7 @@ function vDna(){
  if(b.groups&&b.groups.length)h+=b.groups.map((g,i)=>dnaSlipHtml("B",g,i)).join("");
  else h+='<section class="panel"><p class="note">'+esc(b.note||"No Bando groups qualified "+when+".")+"</p></section>";
  if(b.excluded&&b.excluded.length)h+='<section class="panel"><p class="note">Left out of the Bando '+when+": "+b.excluded.map(esc).join("; ")+".</p></section>";
+ h+=dnaSpecialsHtml();
  h+='<section class="panel"><h2>⚠️ Risk — high risk, possible setups</h2><p class="note">These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself. Each leg copies on its own; Risk legs are never combined into a slip.</p></section>';
  if(r.legs&&r.legs.length)h+=r.legs.map((leg,i)=>{
   const id="copyGamblyDnaR"+i,msg="gamblyDnaRMsg"+i;
@@ -3453,6 +3492,8 @@ function bindDnaCopy(){
   if(b)b.onclick=()=>copyGamblyLines(s.legs.map(l=>l.copy),"gamblyDnaVMsg"+i)});
  (sc.bando&&sc.bando.groups||[]).forEach((g,i)=>{const b=$("#copyGamblyDnaB"+i);
   if(b)b.onclick=()=>copyGamblyLines(g.legs.map(l=>l.copy),"gamblyDnaBMsg"+i)});
+ (((DATA.dna||{}).specials||{}).games||[]).forEach((g,i)=>{const b=$("#copyGamblyDnaS"+i);
+  if(b)b.onclick=()=>copyGamblyLines(g.copy||[],"gamblyDnaSMsg"+i)});
  (sc.risk&&sc.risk.legs||[]).forEach((leg,i)=>{const b=$("#copyGamblyDnaR"+i);
   if(b)b.onclick=()=>copyGamblyLines([leg.copy],"gamblyDnaRMsg"+i)})}
 function vHome(){
