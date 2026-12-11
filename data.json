@@ -2010,7 +2010,7 @@
     "away": "NYR",
     "flags": [
      "NYR: key skater Pavel Dorofeyev is OUT (scout pass)",
-     "NYR: starting goalie Joonas Korpisalo (expected) differs from projected Igor Shesterkin",
+     "NYR: starting goalie Joonas Korpisalo (confirmed) differs from projected Igor Shesterkin",
      "DET: starting goalie Daniil Tarasov (confirmed) differs from projected John Gibson"
     ],
     "g": "NYR @ DET",
@@ -2021,7 +2021,7 @@
     "goalies": [
      {
       "name": "Joonas Korpisalo",
-      "status": "expected",
+      "status": "confirmed",
       "team": "NYR"
      },
      {
@@ -2043,7 +2043,7 @@
    {
     "away": "CGY",
     "flags": [
-     "CGY: starting goalie Devin Cooley (expected) differs from projected Dustin Wolf",
+     "CGY: starting goalie Devin Cooley (confirmed) differs from projected Dustin Wolf",
      "PHI: starting goalie Joseph Woll (confirmed) differs from projected Dan Vladar"
     ],
     "g": "CGY @ PHI",
@@ -2054,7 +2054,7 @@
     "goalies": [
      {
       "name": "Devin Cooley",
-      "status": "expected",
+      "status": "confirmed",
       "team": "CGY"
      },
      {
@@ -4707,7 +4707,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 115,
+  "buildNumber": 117,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 14",
@@ -5314,7 +5314,7 @@
    "cardStatus": "Dec 11, 2026 deep scout loaded · 1 game",
    "edgeNote": "11 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 2 also in the Lock Party.",
    "lockNote": "Lock Party: 2 legs at -196 — BELOW the +400 floor even at 2 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "sub": "Deep scout · run 2026-12-11 16:41 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
+   "sub": "Deep scout · run 2026-12-11 18:21 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 11, 2026 — 1-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 4 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
   },
@@ -10618,5 +10618,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-11T13:19:11.614569-05:00"
+ "updatedAt": "2026-12-11T13:31:38.262080-05:00"
 }
