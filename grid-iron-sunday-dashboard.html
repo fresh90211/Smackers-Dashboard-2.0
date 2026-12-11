@@ -97,6 +97,7 @@ code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;
 .dnaCard p{color:var(--mut);margin:0}
 .dnaCard .go{margin-top:auto;padding-top:10px;font-weight:800;color:var(--acc)}
 .specialsTag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#0d2f2c;color:#5fd4d0;border:1px solid #1f5a55;margin-left:6px;vertical-align:1px}
+.agreeTag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#3a2c07;color:#f2c14e;border:1px solid #8a6d1d;margin-left:6px;vertical-align:1px}
 details.specialsMore{margin:6px 0 12px}details.specialsMore summary{cursor:pointer;color:var(--teal);font-weight:700;padding:6px 0}
 .riskTag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;background:#3d1a10;color:#ffb26b;border:1px solid #8a3b1d;margin-left:6px;vertical-align:1px}
 .backBtn{background:transparent;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:12px;font-weight:700}
@@ -3427,18 +3428,24 @@ function dnaSlipHtml(kind,grp,i){
   "<p><b>Combined price: "+fmtP(grp.price)+"</b> ("+legs.length+" legs.)</p>"+
   gamblyBarHtml(id,msg,legs.length)+"</section>"}
 /* Smackers Game Specials (Fresh, Dec 11 2026): Sunday Game Firsts
-   charts inside DNA between Bando and Risk. Our ranking from season
-   play-by-play + script + matchup; book prices are Hard Rock's where
-   captured, "not captured" where we don't have the board. Rank score
-   is an uncalibrated ordering index, never a probability/+EV claim. */
-function specialsRowsHtml(rows,bookHead,show){
- const rowHtml=r=>"<tr>"+td("Rank","<b>"+r.rank+"</b>")+
+   charts inside DNA between Bando and Risk. Two rankings side by
+   side (Fresh's Dec 11 call after the backtest): the weighted
+   framework (season play-by-play + script + matchup) and the naive
+   baseline (most explosive plays season-to-date), with 🤝 agreement
+   markers and a selective Standouts section on top. Book prices are
+   Hard Rock's where captured, "not captured" where we don't have
+   the board. Rank score is an uncalibrated ordering index, never a
+   probability/+EV claim. */
+function specialsRowsHtml(rows,bookHead,naiveHead,show){
+ const rowHtml=r=>"<tr>"+td("Framework","<b>"+r.rank+"</b>")+
   td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+" "+esc(r.pos)+")"+
+   (r.agreeTop1?' <span class="agreeTag">🤝 both #1</span>':(r.agreeTop3?' <span class="agreeTag">🤝 both top-3</span>':""))+
    (r.obvious?' <span class="specialsTag">⭐ obvious top candidate</span>':"")+
    (r.flag?'<span class="noteLine">⚠️ '+esc(r.flag)+"</span>":""))+
+  td(naiveHead,r.naiveRank?("<b>#"+r.naiveRank+"</b> · "+r.naiveCount+"×"):"—")+
   td(bookHead,esc(r.bookLabel||"not captured"))+
   td("Evidence",esc(r.evidence)+(r.note?'<span class="noteLine">'+esc(r.note)+"</span>":""))+"</tr>";
- const head=["Rank","Player",bookHead,"Evidence"];
+ const head=["Framework","Player",naiveHead,bookHead,"Evidence"];
  let h=tbl(head,rows.slice(0,show).map(rowHtml).join(""));
  if(rows.length>show)h+='<details class="specialsMore"><summary>Show ranks '+(show+1)+"–"+rows.length+"</summary>"+
   tbl(head,rows.slice(show).map(rowHtml).join(""))+"</details>";
