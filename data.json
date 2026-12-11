@@ -136,6 +136,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-11",
+      "games": 4,
+      "label": "Dec 11, 2026",
+      "path": "reports/hockey/scout_2026-12-11.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-11.md"
+     },
+     {
       "date": "2026-12-10",
       "games": 11,
       "label": "Dec 10, 2026",
@@ -155,6 +162,13 @@
    },
    {
     "entries": [
+     {
+      "date": "2026-12-11",
+      "games": 1,
+      "label": "Dec 11, 2026",
+      "path": "reports/nba/scout_2026-12-11.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/nba/scout_2026-12-11.md"
+     },
      {
       "date": "2026-12-10",
       "games": 13,
@@ -291,17 +305,6 @@
     "team": "NE"
    },
    {
-    "game": "OKC @ PHX",
-    "line": "o30.5",
-    "market": "PTS",
-    "player": "Shai Gilgeous-Alexander",
-    "price": -120,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "OKC"
-   },
-   {
     "game": "MIN @ NE",
     "line": "o2.5",
     "market": "receptions",
@@ -311,94 +314,6 @@
     "section": "Top 10",
     "sport": "football",
     "team": "NE"
-   },
-   {
-    "game": "WSH@SEA",
-    "line": "",
-    "market": "Boone Jenner anytime goalscorer",
-    "player": "Boone Jenner",
-    "price": 260,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "WSH@SEA",
-    "line": "",
-    "market": "Pierre-Luc Dubois anytime goalscorer",
-    "player": "Pierre-Luc Dubois",
-    "price": 250,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "WSH@SEA",
-    "line": "",
-    "market": "Cole Hutson anytime goalscorer",
-    "player": "Cole Hutson",
-    "price": 350,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "MIN@CBJ",
-    "line": "",
-    "market": "Quinn Hughes anytime goalscorer",
-    "player": "Quinn Hughes",
-    "price": 300,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "MIN"
-   },
-   {
-    "game": "PIT@FLA",
-    "line": "",
-    "market": "Tommy Novak anytime goalscorer",
-    "player": "Tommy Novak",
-    "price": 325,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "PIT"
-   },
-   {
-    "game": "NSH@VAN",
-    "line": "",
-    "market": "Liam Ohgren anytime goalscorer",
-    "player": "Liam Ohgren",
-    "price": 300,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "VAN"
-   },
-   {
-    "game": "EDM@BUF",
-    "line": "",
-    "market": "Jiri Kulich anytime goalscorer",
-    "player": "Jiri Kulich",
-    "price": 250,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "BUF"
-   },
-   {
-    "game": "STL@UTA",
-    "line": "",
-    "market": "Vincent Trocheck anytime goalscorer",
-    "player": "Vincent Trocheck",
-    "price": 260,
-    "reason": "game dated 2026-12-10 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "UTA"
    }
   ],
   "meta": {
@@ -432,13 +347,6 @@
    },
    "value": {
     "excluded": [
-     "Giannis Antetokounmpo PRA o35.5 @ -599 (Lock Party, fails -200 cap)",
-     "Nikola Jokić PRA o35.5 @ -901 (Lock Party, fails -200 cap)",
-     "Ajay Mitchell PTS o10.5 @ -649 (Lock Party, fails -200 cap)",
-     "Jonathan Kuminga PTS o10.5 @ -549 (Lock Party, fails -200 cap)",
-     "Brook Lopez PRA o10.5 @ -699 (Lock Party, fails -200 cap)",
-     "Scottie Barnes PTS o20.5 @ -500 (Lock Party, fails -200 cap)",
-     "Ace Bailey PTS o10.5 @ -210 (Lock Party, fails -200 cap)",
      "Nick Suzuki Assists o0.5 (hockey Assists, no book price)",
      "Connor McDavid Assists o0.5 (hockey Assists, no book price)",
      "Lane Hutson Assists o0.5 (hockey Assists, no book price)",
@@ -6319,10 +6227,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 96,
+  "buildNumber": 101,
   "labRows": 30,
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers DNA — no slips qualified today. Soccer scout updated (Dec 11).",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "sub": "15 games · TNF Dec 10 + Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 10"
@@ -7963,213 +7871,19 @@
    }
   ],
   "lockParty": {
-   "candidates": 16,
-   "dec": 6.566,
-   "leftOut": [
-    {
-     "l15Avg": 15.0,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "De'Andre Hunter",
-     "stat": "PTS"
-    },
-    {
-     "l15Avg": 13.47,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "John Collins",
-     "stat": "PTS"
-    },
-    {
-     "l15Avg": 18.47,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o15.5",
-     "player": "LeBron James",
-     "stat": "PTS"
-    },
-    {
-     "l15Avg": 17.93,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o15.5",
-     "player": "Pelle Larsson",
-     "stat": "PRA"
-    },
-    {
-     "l15Avg": 4.13,
-     "l15Hits": 8,
-     "l15N": 15,
-     "line": "o3.5",
-     "player": "Bilal Coulibaly",
-     "stat": "REB"
-    },
-    {
-     "l15Avg": 11.27,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Toumani Camara",
-     "stat": "PTS"
-    },
-    {
-     "l15Avg": 16.07,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o15.5",
-     "player": "Egor Dëmin",
-     "stat": "PRA"
-    },
-    {
-     "l15Avg": 20.73,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o20.5",
-     "player": "Grayson Allen",
-     "stat": "PRA"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.129,
-     "fair": 0.746,
-     "game": "CLE @ MIA",
-     "inPlay": false,
-     "l15Avg": 47.33,
-     "l15Hits": 15,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Giannis Antetokounmpo",
-     "price": -599,
-     "stat": "PRA",
-     "team": "MIA",
-     "tip": "7:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.072,
-     "fair": 0.835,
-     "game": "DEN @ GSW",
-     "inPlay": false,
-     "l15Avg": 46.07,
-     "l15Hits": 14,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Nikola Jokić",
-     "price": -901,
-     "stat": "PRA",
-     "team": "DEN",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.212,
-     "fair": 0.683,
-     "game": "OKC @ PHX",
-     "inPlay": false,
-     "l15Avg": 17.53,
-     "l15Hits": 14,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Ajay Mitchell",
-     "price": -649,
-     "stat": "PTS",
-     "team": "OKC",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.193,
-     "fair": 0.683,
-     "game": "MIN @ SAC",
-     "inPlay": false,
-     "l15Avg": 15.07,
-     "l15Hits": 13,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Jonathan Kuminga",
-     "price": -549,
-     "stat": "PTS",
-     "team": "MIN",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.18,
-     "fair": 0.718,
-     "game": "HOU @ LAC",
-     "inPlay": false,
-     "l15Avg": 22.67,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Brook Lopez",
-     "price": -699,
-     "stat": "PRA",
-     "team": "LAC",
-     "tip": "10:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.511,
-     "fair": 0.408,
-     "game": "TOR @ MIL",
-     "inPlay": false,
-     "l15Avg": 29.53,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o20.5",
-     "player": "Scottie Barnes",
-     "price": -500,
-     "stat": "PTS",
-     "team": "TOR",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.357,
-     "fair": 0.351,
-     "game": "OKC @ PHX",
-     "inPlay": false,
-     "l15Avg": 33.07,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o30.5",
-     "player": "Shai Gilgeous-Alexander",
-     "price": -120,
-     "stat": "PTS",
-     "team": "OKC",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.064,
-     "fair": 0.721,
-     "game": "UTA @ LAL",
-     "inPlay": false,
-     "l15Avg": 15.27,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Ace Bailey",
-     "price": -210,
-     "stat": "PTS",
-     "team": "UTA",
-     "tip": "10:00 PM"
-    }
-   ],
-   "note": "Lock Party: 8 legs at +557 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 16,
-   "price": 557,
-   "reaches400": true
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "meta": {
    "cardStatus": "Dec 10, 2026 deep scout loaded · 13 games",
    "edgeNote": "0 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
-   "lockNote": "Lock Party: 8 legs at +557 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-10 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 10, 2026 — 13-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 23 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -16673,5 +16387,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-11T10:02:47.425523-05:00"
+ "updatedAt": "2026-12-11T11:41:13.669683-05:00"
 }
