@@ -1,5 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3889,7 +3892,7 @@ function vDeepDives(){const dives=DATA.deepDives||[];
   const legRows=(d.legs||[]).map(cells=>"<tr>"+heads.map((h,j)=>td(h,esc(cells[j]||""))).join("")+"</tr>").join("");
   const notes=(d.notes||[]).map(n=>"<li>"+esc(n)+"</li>").join("");
   return '<section class="panel"><h2>🔎 Smackers Deep Dive — '+esc(d.game)+'</h2>'+
-   '<p class="note"><b>🧪 Smackers High Conviction Lab</b> · '+esc(d.title||d.game)+(d.tag?' · '+esc(d.tag):"")+'</p>'+
+   '<p class="note"><b>'+esc(d.tag||"🧪 Smackers High Conviction Lab")+'</b> · '+esc(d.title||d.game)+'</p>'+
    '<ul>'+analysis+'</ul></section>'+
    '<section class="panel"><h2>🎟️ Smackers Deep Dive — Suggested Slip · '+esc(d.game)+'</h2>'+
    '<p class="note"><b>'+esc(d.slipTitle||"Suggested slip")+'</b> · Cached book prices — re-verify at lineup lock. Analysis only, no +EV claim.</p>'+
@@ -3981,7 +3984,7 @@ function vLock(){
  '<span class="gamblyMsg" id="gamblyMsg" role="status" aria-live="polite">'+
  (legs.length?legs.length+" selected leg"+(legs.length===1?"":"s")+" will copy, one per line.":"Select at least one leg to copy.")+"</span></div>"+
  DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
- '<p class="note">Standing primary from the report: Bryant receptions o2.5 + Hollins receptions o2.5 + Odunze receptions o3.5 + Hill receptions o2.5 = <b>+685</b>, joint 0.680 model / 0.800 L5 — all volume legs, no TD leg. Stretch (add J. Cook TD) = +1209 at joint 0.359 model / 0.800 L5. Alternate 4th leg: Waller receptions o1.5 instead of Hill = +625. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.</p></section>'}
+ ((DATA.meta&&DATA.meta.lockNote)?'<p class="note">'+DATA.meta.lockNote+'</p>':"")+'</section>'}
 function vQ1(){
  const rows=q1Parsed().filter(x=>S.q1Game==="All"||x.g[0]===S.q1Game);
  return '<section class="panel"><h2>1️⃣ First-Quarter Props</h2><p class="note">Q1 team lines are real Hard Rock lines (Dec 7 pull). Q1 player rows carry <b>no fair_p</b> — the model has no Q1 formula; thresholds are read against a neutral prior (25% of full-game mean by default). No Q1 TD prices exist in this pull for any Week 14 fixture — untested, not absent. App-only Q1 specials were not verified.</p>'+
@@ -3999,7 +4002,7 @@ function vQ1(){
    return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-q1-sel="'+p.idx+'">'+
    td("Player",(sel?'<span class="selMark">✓ </span>':"")+esc(p.label)+(p.note?"<br>"+esc(p.note):""))+td("Mean",p.mean)+td("Q1 prior","~"+(p.mean*S.q1Prior/100).toFixed(1))+"</tr>"}).join("")):'<p class=note>No Lab early-script players in this game.</p>')+"</div>"}).join("")+"</section>"}
 function vGates(){
- return '<section class="panel"><h2>Gate table — all 15 Week 14 games</h2><p class="note">Step 1 (locked): favorite by strictly more than 3.5. Step 2 (draft): implied favorite points ≥26.0 OR opponent defense bottom-10 (🎯), shown role-matched. Market spreads/totals, Hard Rock first, Dec 7 pull.</p>'+
+ return '<section class="panel"><h2>Gate table — '+DATA.gates.length+' games left this week</h2><p class="note">Step 1 (locked): favorite by strictly more than 3.5. Step 2 (draft): implied favorite points ≥26.0 OR opponent defense bottom-10 (🎯), shown role-matched. Market spreads/totals, Hard Rock first, Dec 7 pull. Played games drop off this table — forward-looking only.</p>'+
  tbl(["Game","Favorite","Spread","Total","Implied fav pts","Opp rush def","Opp pass def","Qualifies"],DATA.gates.map(g=>"<tr>"+
   td("Game","<b>"+g[0]+"</b>")+td("Fav",g[1])+td("Spread",g[2])+td("Total",g[3])+td("Implied",g[4].toFixed(2))+td("Rush def",g[5])+td("Pass def",g[6])+td("Qualifies",g[7])+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>🚩 Model input flags &amp; watch items</h2><ul>'+DATA.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul></section>"}
@@ -4045,6 +4048,15 @@ function vSpotlight(win){
  const label=win==="tnf"?"TNF":"MNF", full=win==="tnf"?"Thursday Night Football":"Monday Night Football";
  const sp=(DATA.spotlight||{})[win];
  if(!sp)return '<section class="panel"><h2>🏈 '+label+' — '+full+'</h2><p class="warn"><b>No '+label+' game this week.</b> There is no '+full.toLowerCase()+' game on this week\'s slate, so there is no spotlight card to show.</p></section>';
+ if(sp.preview){
+  return '<section class="panel"><h2>🏈 '+label+' — '+esc(sp.game)+' · Preview</h2>'+
+   '<p class="note">'+esc(sp.kickoff||"")+(sp.date?" · "+spotDate(sp.date):"")+' · '+esc(sp.venue||"")+'</p>'+
+   (sp.headline?'<p><b>'+esc(sp.headline)+'</b></p>':"")+
+   '<h3>Early pre-analysis</h3><ul>'+(sp.analysis||[]).map(a=>"<li>"+esc(a)+"</li>").join("")+'</ul>'+
+   ((sp.watch&&sp.watch.length)?'<h3>What to watch before kickoff</h3><ul>'+sp.watch.map(a=>"<li>"+esc(a)+"</li>").join("")+'</ul>':"")+
+   '<p class="warn"><b>'+esc(sp.marketNote||"Lines not yet available.")+'</b></p>'+
+   '<p class="note">'+esc(sp.note||"Preview only — the full spotlight card (analysis, slip, prop breakdown) builds with the Week 15 scout once lines post. Analysis only — no bets placed, no +EV claim.")+'</p></section>';
+ }
  const mk=sp.market||{}, ml=mk.ml||{};
  const mlTxt=Object.keys(ml).length?Object.keys(ml).map(t=>t+" "+fmtAm(ml[t])).join(" / "):"—";
  const slip=sp.slip||{legs:[]}, legs=slip.legs||[];
