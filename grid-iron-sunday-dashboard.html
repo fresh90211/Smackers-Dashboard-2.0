@@ -4288,10 +4288,31 @@ function nbaPropRows(games,set,attr){
    td("Light",pill(p.light))+td("Price-needed",esc(p.price.replace("-","−")))+
    td("Opp Def",esc(p.oppDef))+td("Note",esc(p.note))+"</tr>"})) }
 const NBA_PROP_HEAD=["Player","Game","Prop","Mean","Fair P","Light","Price-needed","Opp Def","Note"];
+function vNbaCupCards(){const nba=DATA.nba;const cup=nba&&nba.cupCard;
+ if(!cup||cup.date!==nba.date)return "";
+ const slip=cup.slip||{};const legs=slip.legs||[];
+ const analysis=(cup.analysis||[]).map(x=>"<li><b>"+esc(x.label)+":</b> "+esc(x.text)+"</li>").join("");
+ const legRows=legs.map((r,i)=>"<tr>"+td("#",i+1)+
+  td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+
+  td("Leg",esc(r.prop)+" @ "+esc(r.price))+
+  td("Why",esc(r.why||""))+"</tr>").join("");
+ return '<section class="panel"><h2>🏆 Smackers Deep Dive — NBA Cup Analysis</h2>'+
+  '<p class="note"><b>🧪 Smackers High Conviction Lab</b> · <b>'+esc(cup.title||"")+'</b> · One-time Cup layer. The regular Smackers Edge board stays separate under its tab.</p>'+
+  '<ul>'+analysis+'</ul></section>'+
+  '<section class="panel"><h2>🎟️ Smackers Deep Dive — Suggested Slip</h2>'+
+  '<p class="warn"><b>'+esc(slip.condition||"")+' · '+esc(slip.price||"")+'</b> '+esc(slip.priceNote||"")+'</p>'+
+  tbl(["#","Player","Leg","Why"],legRows)+
+  '<p><b>Why it fits:</b> '+esc(slip.why||"")+'</p>'+
+  '<p><b>Weakest leg:</b> '+esc(slip.weakest||"")+'</p>'+
+  '<p><b>Correlation risk:</b> '+esc(slip.correlation||"")+'</p>'+
+  '<p class="warn">'+esc(slip.ifOut||"")+'</p>'+
+  '<div class="gamblyBar"><button class="btn" id="copyGamblyNbaCup" type="button">Copy for Gambly</button>'+
+  '<span class="note" id="gamblyNbaCupMsg"></span></div>'+
+  '<p class="note">Analysis only — no bet placed, no +EV claim. Re-check Wembanyama/Harper status and market prices at lineup lock.</p></section>'}
 function vNbaOverview(){const nba=DATA.nba;
  const games=nba.games.filter(g=>S.nbaGame==="All"||g.g===S.nbaGame);
  const rows=nbaPropRows(games,S.nbaSel,"data-nba-copy");
- return '<section class="panel"><h2>🏀 '+esc(nba.meta.title)+'</h2><p class="note">'+esc(nba.meta.note)+'</p>'+
+ return vNbaCupCards()+'<section class="panel"><h2>🏀 '+esc(nba.meta.title)+'</h2><p class="note">'+esc(nba.meta.note)+'</p>'+
  tbl(["Game","Tip","Model","Total","Pace","Key edges"],
   games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+td("Tip",esc(g.time))+td("Model",esc(g.model))+
    td("Total",g.total)+td("Pace",g.pace)+td("Edges",g.edges.map(esc).join("<br>"))+"</tr>").join(""))+"</section>"+
@@ -4546,6 +4567,7 @@ function renderBody(){
   const cl=$("#copyGamblyNbaLab");if(cl)cl.onclick=()=>copyGamblyLines(Array.from(S.nbaLabSel),"gamblyNbaLabMsg");
   const ct=$("#copyGamblyNbaT10");if(ct)ct.onclick=()=>copyGamblyLines(Array.from(S.nbaT10Sel),"gamblyNbaT10Msg");
   const ck=$("#copyGamblyNbaLock");if(ck)ck.onclick=()=>copyGamblyLines(Array.from(S.nbaLockSel),"gamblyNbaLockMsg");
+  const ccup=$("#copyGamblyNbaCup");if(ccup)ccup.onclick=()=>copyGamblyLines(((DATA.nba.cupCard||{}).slip||{}).copyLines||[],"gamblyNbaCupMsg");
   return}
  if(S.sport==="soccer"&&DATA.soccer){$("#main").innerHTML=SOCCER_VIEWS[S.soccerTab]();head();bindChrome();
   bindCopyRows("data-soccer-hc-copy",S.soccerHcSel);bindCopyRows("data-soccer-btts-copy",S.soccerBttsSel);
