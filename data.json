@@ -878,12 +878,12 @@
   "specials": {
    "games": [
     {
-     "bookCaptured": false,
+     "bookCaptured": true,
      "catch": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 325,
+       "bookLabel": "+300 / +325",
+       "bookLow": 300,
        "evidence": "first 15+ catch in 1 of BAL's 12 games (0 of last 5); first 20+ in 3; 8 Q1 catches of 15+ this season; 20% of BAL's Q1 targets last 4",
        "firstHigh": 3,
        "firstLow": 1,
@@ -898,9 +898,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 600,
+       "bookLabel": "+600 / +600",
+       "bookLow": 600,
        "evidence": "first 15+ catch in 3 of TB's 12 games (1 of last 5); first 20+ in 0; 3 Q1 catches of 15+ this season; 18% of TB's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 3,
@@ -949,9 +949,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1200 / +1300",
+       "bookLow": 1200,
        "evidence": "first 15+ catch in 0 of TB's 12 games (0 of last 5); first 20+ in 1; 3 Q1 catches of 15+ this season; 27% of TB's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -966,9 +966,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1200,
+       "bookLabel": "+1200 / +1200",
+       "bookLow": 1200,
        "evidence": "first 15+ catch in 1 of TB's 12 games (1 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 18% of TB's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -983,9 +983,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 800,
+       "bookLabel": "+800 / +800",
+       "bookLow": 800,
        "evidence": "first 15+ catch in 0 of TB's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 12% of TB's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -1051,9 +1051,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1400 / +1300",
+       "bookLow": 1400,
        "evidence": "first 15+ catch in 0 of BAL's 12 games (0 of last 5); first 20+ in 0; 2 Q1 catches of 15+ this season; 3% of BAL's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -1091,12 +1091,12 @@
      ],
      "game": "TB @ BAL",
      "kickoff": "Sun 13:00 ET",
-     "note": "Script: coin-flip (expected pass rate TB 62%, BAL 50%). Book board not captured for this game — ranking is ours from play-by-play/script only.",
+     "note": "Script: coin-flip (expected pass rate TB 62%, BAL 50%). Josh Cuevas's catch price was cut off in the screenshot — reads 'not captured'.",
      "rush": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 210,
+       "bookLabel": "+210 / +210",
+       "bookLow": 210,
        "evidence": "first 10+ rush in 3 of BAL's 12 games (1 of last 5); first 15+ in 2; 6 Q1 rushes of 10+ this season; 75% of BAL's Q1 carries last 4",
        "firstHigh": 2,
        "firstLow": 3,
@@ -1111,9 +1111,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 135,
+       "bookLabel": "+135 / +135",
+       "bookLow": 135,
        "evidence": "first 10+ rush in 3 of TB's 12 games (1 of last 5); first 15+ in 5; 5 Q1 rushes of 10+ this season; 83% of TB's Q1 carries last 4",
        "firstHigh": 5,
        "firstLow": 3,
@@ -1128,9 +1128,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 650,
+       "bookLabel": "+700 / +650",
+       "bookLow": 700,
        "evidence": "first 10+ rush in 3 of BAL's 12 games (3 of last 5); first 15+ in 3; 2 Q1 rushes of 10+ this season; 22% of BAL's Q1 carries last 4",
        "firstHigh": 3,
        "firstLow": 3,
@@ -1145,9 +1145,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 700,
+       "bookLabel": "+700 / +700",
+       "bookLow": 700,
        "evidence": "first 10+ rush in 0 of TB's 12 games (0 of last 5); first 15+ in 1; 1 Q1 rushes of 10+ this season; 7% of TB's Q1 carries last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -1841,12 +1841,12 @@
      "script": "CLE-controlled"
     },
     {
-     "bookCaptured": false,
+     "bookCaptured": true,
      "catch": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 400,
+       "bookLabel": "+375 / +400",
+       "bookLow": 375,
        "evidence": "first 15+ catch in 4 of DET's 12 games (2 of last 5); first 20+ in 1; 9 Q1 catches of 15+ this season; 38% of DET's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 4,
@@ -1861,9 +1861,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 425,
+       "bookLabel": "+450 / +425",
+       "bookLow": 450,
        "evidence": "first 15+ catch in 2 of TEN's 12 games (1 of last 5); first 20+ in 1; 5 Q1 catches of 15+ this season; 29% of TEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 2,
@@ -1878,9 +1878,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 800,
+       "bookLabel": "+750 / +800",
+       "bookLow": 750,
        "evidence": "first 15+ catch in 2 of DET's 12 games (1 of last 5); first 20+ in 1; 2 Q1 catches of 15+ this season; 13% of DET's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 2,
@@ -1895,9 +1895,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1000,
+       "bookLabel": "+1100 / +1000",
+       "bookLow": 1100,
        "evidence": "first 15+ catch in 0 of TEN's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 17% of TEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -1912,9 +1912,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 425,
+       "bookLabel": "+475 / +425",
+       "bookLow": 475,
        "evidence": "first 15+ catch in 0 of DET's 12 games (0 of last 5); first 20+ in 0; 4 Q1 catches of 15+ this season; 10% of DET's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -1929,9 +1929,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1200,
+       "bookLabel": "+1200 / +1200",
+       "bookLow": 1200,
        "evidence": "first 15+ catch in 0 of DET's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 17% of DET's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -1946,9 +1946,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1400,
+       "bookLabel": "+1500 / +1400",
+       "bookLow": 1500,
        "evidence": "first 15+ catch in 1 of TEN's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 0% of TEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -1963,9 +1963,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1200 / +1300",
+       "bookLow": 1200,
        "evidence": "first 15+ catch in 1 of DET's 12 games (1 of last 5); first 20+ in 0; 1 Q1 catches of 15+ this season; 13% of DET's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 1,
@@ -2054,12 +2054,12 @@
      ],
      "game": "TEN @ DET",
      "kickoff": "Sun 13:00 ET",
-     "note": "Script: DET-controlled (expected pass rate TEN 66%, DET 52%). Book board not captured for this game — ranking is ours from play-by-play/script only.",
+     "note": "Script: DET-controlled (expected pass rate TEN 66%, DET 52%). Gunnar Helm's catch price was cut off in the screenshot — reads 'not captured'. Gibbs is QUESTIONABLE (ankle) — his rows are conditional.",
      "rush": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 225,
+       "bookLabel": "+210 / +225",
+       "bookLow": 210,
        "evidence": "first 10+ rush in 6 of TEN's 12 games (3 of last 5); first 15+ in 4; 6 Q1 rushes of 10+ this season; 77% of TEN's Q1 carries last 4",
        "firstHigh": 4,
        "firstLow": 6,
@@ -2074,9 +2074,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": -105,
+       "bookLabel": "+115 / -105",
+       "bookLow": 115,
        "evidence": "first 10+ rush in 5 of DET's 12 games (1 of last 5); first 15+ in 8; 7 Q1 rushes of 10+ this season; 68% of DET's Q1 carries last 4",
        "firstHigh": 8,
        "firstLow": 5,
@@ -2108,9 +2108,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 900,
+       "bookLabel": "+850 / +900",
+       "bookLow": 850,
        "evidence": "first 10+ rush in 0 of TEN's 12 games (0 of last 5); first 15+ in 0; 0 Q1 rushes of 10+ this season; 20% of TEN's Q1 carries last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -2500,12 +2500,12 @@
      "script": "CHI-controlled"
     },
     {
-     "bookCaptured": false,
+     "bookCaptured": true,
      "catch": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 475,
+       "bookLabel": "+475 / +475",
+       "bookLow": 475,
        "evidence": "first 15+ catch in 3 of NYJ's 12 games (1 of last 5); first 20+ in 2; 6 Q1 catches of 15+ this season; 31% of NYJ's Q1 targets last 4",
        "firstHigh": 2,
        "firstLow": 3,
@@ -2520,9 +2520,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 750,
+       "bookLabel": "+750 / +750",
+       "bookLow": 750,
        "evidence": "first 15+ catch in 1 of NYJ's 12 games (1 of last 5); first 20+ in 1; 2 Q1 catches of 15+ this season; 30% of NYJ's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2537,9 +2537,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 700,
+       "bookLabel": "+700 / +700",
+       "bookLow": 700,
        "evidence": "first 15+ catch in 2 of DEN's 12 games (2 of last 5); first 20+ in 1; 2 Q1 catches of 15+ this season; 14% of DEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 2,
@@ -2554,9 +2554,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 500,
+       "bookLabel": "+500 / +500",
+       "bookLow": 500,
        "evidence": "first 15+ catch in 1 of DEN's 12 games (1 of last 5); first 20+ in 1; 3 Q1 catches of 15+ this season; 24% of DEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2571,9 +2571,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1200 / +1300",
+       "bookLow": 1200,
        "evidence": "first 15+ catch in 1 of DEN's 12 games (0 of last 5); first 20+ in 1; 3 Q1 catches of 15+ this season; 14% of DEN's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2588,9 +2588,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 900,
+       "bookLabel": "+1000 / +900",
+       "bookLow": 1000,
        "evidence": "first 15+ catch in 1 of DEN's 12 games (0 of last 5); first 20+ in 2; 2 Q1 catches of 15+ this season; 8% of DEN's Q1 targets last 4",
        "firstHigh": 2,
        "firstLow": 1,
@@ -2605,9 +2605,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1600,
+       "bookLabel": "+1400 / +1600",
+       "bookLow": 1400,
        "evidence": "first 15+ catch in 1 of NYJ's 12 games (1 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 6% of NYJ's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2639,9 +2639,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1300 / +1300",
+       "bookLow": 1300,
        "evidence": "first 15+ catch in 1 of DEN's 12 games (0 of last 5); first 20+ in 0; 1 Q1 catches of 15+ this season; 12% of DEN's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 1,
@@ -2656,9 +2656,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1300,
+       "bookLabel": "+1300 / +1300",
+       "bookLow": 1300,
        "evidence": "first 15+ catch in 0 of NYJ's 12 games (0 of last 5); first 20+ in 0; 0 Q1 catches of 15+ this season; 19% of NYJ's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -2690,9 +2690,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 750,
+       "bookLabel": "+800 / +750",
+       "bookLow": 800,
        "evidence": "first 15+ catch in 1 of NYJ's 12 games (0 of last 5); first 20+ in 1; 2 Q1 catches of 15+ this season; 11% of NYJ's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2713,12 +2713,12 @@
      ],
      "game": "DEN @ NYJ",
      "kickoff": "Sun 13:00 ET",
-     "note": "Script: coin-flip (expected pass rate DEN 58%, NYJ 61%). Book board not captured for this game — ranking is ours from play-by-play/script only.",
+     "note": "Script: coin-flip (expected pass rate DEN 58%, NYJ 61%).",
      "rush": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 350,
+       "bookLabel": "+350 / +350",
+       "bookLow": 350,
        "evidence": "first 10+ rush in 4 of NYJ's 12 games (2 of last 5); first 15+ in 4; 7 Q1 rushes of 10+ this season; 33% of NYJ's Q1 carries last 4",
        "firstHigh": 4,
        "firstLow": 4,
@@ -2733,9 +2733,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 325,
+       "bookLabel": "+275 / +325",
+       "bookLow": 275,
        "evidence": "first 10+ rush in 1 of NYJ's 12 games (0 of last 5); first 15+ in 1; 0 Q1 rushes of 10+ this season; 56% of NYJ's Q1 carries last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -2750,9 +2750,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 230,
+       "bookLabel": "+200 / +230",
+       "bookLow": 200,
        "evidence": "first 10+ rush in 0 of DEN's 12 games (0 of last 5); first 15+ in 0; 0 Q1 rushes of 10+ this season; 64% of DEN's Q1 carries last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -2784,9 +2784,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 900,
+       "bookLabel": "+850 / +900",
+       "bookLow": 850,
        "evidence": "first 10+ rush in 0 of DEN's 12 games (0 of last 5); first 15+ in 1; 0 Q1 rushes of 10+ this season; 8% of DEN's Q1 carries last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -2818,9 +2818,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1000,
+       "bookLabel": "+1000 / +1000",
+       "bookLow": 1000,
        "evidence": "first 10+ rush in 0 of DEN's 12 games (0 of last 5); first 15+ in 0; 0 Q1 rushes of 10+ this season; 4% of DEN's Q1 carries last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -3193,12 +3193,12 @@
      "script": "PHI-controlled"
     },
     {
-     "bookCaptured": false,
+     "bookCaptured": true,
      "catch": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 475,
+       "bookLabel": "+450 / +475",
+       "bookLow": 450,
        "evidence": "first 15+ catch in 2 of HOU's 12 games (1 of last 5); first 20+ in 2; 7 Q1 catches of 15+ this season; 21% of HOU's Q1 targets last 4",
        "firstHigh": 2,
        "firstLow": 2,
@@ -3213,9 +3213,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 900,
+       "bookLabel": "+900 / +900",
+       "bookLow": 900,
        "evidence": "first 15+ catch in 2 of WAS's 12 games (1 of last 5); first 20+ in 1; 2 Q1 catches of 15+ this season; 26% of WAS's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 2,
@@ -3230,9 +3230,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1000,
+       "bookLabel": "+1000 / +1000",
+       "bookLow": 1000,
        "evidence": "first 15+ catch in 1 of HOU's 12 games (1 of last 5); first 20+ in 1; 3 Q1 catches of 15+ this season; 18% of HOU's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -3247,9 +3247,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 600,
+       "bookLabel": "+600 / +600",
+       "bookLow": 600,
        "evidence": "first 15+ catch in 1 of WAS's 12 games (1 of last 5); first 20+ in 0; 1 Q1 catches of 15+ this season; 30% of WAS's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 1,
@@ -3281,9 +3281,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 800,
+       "bookLabel": "+850 / +800",
+       "bookLow": 850,
        "evidence": "first 15+ catch in 1 of HOU's 12 games (1 of last 5); first 20+ in 2; 2 Q1 catches of 15+ this season; 12% of HOU's Q1 targets last 4",
        "firstHigh": 2,
        "firstLow": 1,
@@ -3298,9 +3298,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 700,
+       "bookLabel": "+750 / +700",
+       "bookLow": 750,
        "evidence": "first 15+ catch in 0 of WAS's 12 games (0 of last 5); first 20+ in 0; 1 Q1 catches of 15+ this season; 11% of WAS's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -3315,9 +3315,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1400,
+       "bookLabel": "+1400 / +1400",
+       "bookLow": 1400,
        "evidence": "first 15+ catch in 1 of HOU's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 9% of HOU's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 1,
@@ -3332,9 +3332,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 850,
+       "bookLabel": "+800 / +850",
+       "bookLow": 800,
        "evidence": "first 15+ catch in 0 of HOU's 12 games (0 of last 5); first 20+ in 1; 1 Q1 catches of 15+ this season; 11% of HOU's Q1 targets last 4",
        "firstHigh": 1,
        "firstLow": 0,
@@ -3383,9 +3383,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 1400,
+       "bookLabel": "+1500 / +1400",
+       "bookLow": 1500,
        "evidence": "first 15+ catch in 0 of WAS's 12 games (0 of last 5); first 20+ in 0; 1 Q1 catches of 15+ this season; 5% of WAS's Q1 targets last 4",
        "firstHigh": 0,
        "firstLow": 0,
@@ -3406,12 +3406,12 @@
      ],
      "game": "HOU @ WAS",
      "kickoff": "Sun 13:00 ET",
-     "note": "Script: coin-flip (expected pass rate HOU 61%, WAS 58%). Book board not captured for this game — ranking is ours from play-by-play/script only.",
+     "note": "Script: coin-flip (expected pass rate HOU 61%, WAS 58%). Austin Ekeler's catch price was cut off in the screenshot — reads 'not captured'.",
      "rush": [
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 275,
+       "bookLabel": "+275 / +275",
+       "bookLow": 275,
        "evidence": "first 10+ rush in 2 of WAS's 12 games (0 of last 5); first 15+ in 1; 2 Q1 rushes of 10+ this season; 52% of WAS's Q1 carries last 4",
        "firstHigh": 1,
        "firstLow": 2,
@@ -3426,9 +3426,9 @@
        "teamGames": 12
       },
       {
-       "bookHigh": null,
-       "bookLabel": "not captured",
-       "bookLow": null,
+       "bookHigh": 275,
+       "bookLabel": "+240 / +275",
+       "bookLow": 240,
        "evidence": "first 10+ rush in 2 of HOU's 12 games (1 of last 5); first 15+ in 0; 2 Q1 rushes of 10+ this season; 36% of HOU's Q1 carries last 4",
        "firstHigh": 0,
        "firstLow": 2,
@@ -9148,11 +9148,11 @@
   ]
  ],
  "meta": {
-  "buildNumber": 127,
+  "buildNumber": 128,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 8 Risk legs. Added Smackers Game Specials — Sunday Game Firsts charts inside Smackers DNA, between Bando and Risk.",
+  "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 8 Risk legs. Smackers Game Specials updated — 13 Sunday games charted.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -15059,5 +15059,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-11T17:53:00.813272-05:00"
+ "updatedAt": "2026-12-11T18:01:41.789729-05:00"
 }
