@@ -3151,7 +3151,7 @@ const SHOW_UPDATE=new URLSearchParams(location.search).has("update");
 const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"Overview",window:"All",search:"",labSec:"All",minFair:0,edge:20,tdGreen:.50,ydGreen:.66,sort:"fair",
  asDef:23,asTotal:26,asMode:"OR",t10Market:"All",t10L5:0,q1Game:"All",q1Prior:25,slip:new Set([0,1,2,7]),target:400,
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
- iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),
+ iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),icePlSel:new Set(),
  spotTnfSel:new Set(),spotMnfSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
@@ -3972,6 +3972,7 @@ function vDeepDives(){const dives=DATA.deepDives||[];
    tbl(heads,legRows)+
    (notes?'<ul>'+notes+'</ul>':"")+
    '<div class="gamblyBar"><button class="btn" id="copyGamblyDeepDive'+i+'" type="button">Copy for Gambly</button>'+
+   '<a class="btn2" href="https://gambly.com" target="_blank" rel="noopener noreferrer">Open Gambly</a>'+
    '<span class="note" id="gamblyDeepDiveMsg'+i+'"></span></div></section>'}).join("")}
 function vOverview(){
  const fires=DATA.lab.filter(r=>r[9]).sort((a,b)=>b[7]-a[7]);
@@ -4354,30 +4355,32 @@ function vIceGates(){const ice=DATA.ice;
  '<li><b>Form tracker not used:</b> its hot/cold flags read last-5 backwards and are unreliable, so they never appear here.</li>'+
  '<li><b>All-Star Picks:</b> top 10 season goal scorers who pass both modifiers — bottom-10 goals-against defense and team implied total ≥ 3.0. No price test: no book line, no fair_p, no edge gate.</li>'+
  '<li><b>Smackers Long Shots:</b> non-chalk anytime-goal scorers — ≥3 goals and ≥10 GP, scored in ≥20% of games or ≥2 in the last 10, ≥1.0 shots/game with ≥2 shots in ≥40% of games, real book price ≥ +250 (Hard Rock primary, Pinnacle fallback), +400 and longer needs a ≥30% scoring share. No game-script filter and no chalk exclusion (the Dec 9 sweep killed both as pre-game filters). Prices are same-day only — no pull, no rows, never stale prices.</li>'+
- '<li><b>Points Leaders:</b> top 12 skaters by points/game — season and last-5 lists side by side (GP ≥ 10 floor; last-5 from NHL game logs). ★ both lists, ↗ heating up (last-5 rate above season), tonight\'s opponent with soft/hard defense read, plus a third list ranking today\'s Long Shots pool by last-5 points/game (top 10, same-day only). A GREEN/YELLOW tag means today\'s anytime-goals board or All-Star Picks lights him (those two places only, green wins); no tag on a no-scout day — yesterday\'s lights are never carried. Form leaderboard only, no price claim.</li>'+
+ '<li><b>Points Leaders:</b> top 12 skaters by points/game — season and last-5 lists side by side (GP ≥ 10 floor; last-5 from NHL game logs). ★ both lists, ↗ heating up (last-5 rate above season), tonight\'s opponent with soft/hard defense read, plus a third list ranking today\'s Long Shots pool by last-5 points/game (top 10, same-day only). A GREEN/YELLOW tag means today\'s anytime-goals board or All-Star Picks lights him (those two places only, green wins); no tag on a no-scout day — yesterday\'s lights are never carried. Form leaderboard only, no price claim. Rows are selectable for Gambly — each pick copies as a 1-point leg (over 0.5 points), one per player across all three lists.</li>'+
  '<li><b>No Lock Party for hockey</b> in this build.</li></ul></section>'}
 function vIcePointsLeaders(){const ice=DATA.ice;const pl=ice.pointsLeaders||{season:[],last5:[],longshots:[],meta:{}};
  const meta=pl.meta||{};
  const tagHtml=r=>r.tag?" "+pill(r.tag)+((r.tagSources&&r.tagSources.length)?' <span class="note">('+esc(r.tagSources.join(" + "))+")</span>":""):"";
  const markHtml=r=>(r.bothLists?' <span title="On both the season and last-5 lists">★</span>':"")+(r.heatingUp?' <span title="Heating up: last-5 pts/game above his season rate">↗</span>':"");
  const tonightHtml=r=>r.tonight?esc((r.tonight.ha==="H"?"vs ":"@ ")+r.tonight.opp)+(r.tonight.oppGA?' <span class="note">('+(r.tonight.oppSoft?"soft":"hard")+" def, GA #"+r.tonight.oppGA+")</span>":""):"—";
- const nameHtml=r=>"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r);
- const seasonTbl=tbl(["#","Player","GP","Pts","G","A","Pts/G","Tonight"],(pl.season||[]).map((r,i)=>"<tr>"+
+ const nameHtml=r=>(S.icePlSel.has(r.player)?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r);
+ const rowAttrs=r=>'class="selRow" tabindex="0" aria-selected="'+S.icePlSel.has(r.player)+'" data-ice-pl-sel="'+esc(r.player)+'"';
+ const seasonTbl=tbl(["#","Player","GP","Pts","G","A","Pts/G","Tonight"],(pl.season||[]).map((r,i)=>"<tr "+rowAttrs(r)+">"+
   td("#",i+1)+td("Player",nameHtml(r))+
   td("GP",r.gp)+td("Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
   td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
- const last5Tbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.last5||[]).map((r,i)=>"<tr>"+
+ const last5Tbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.last5||[]).map((r,i)=>"<tr "+rowAttrs(r)+">"+
   td("#",i+1)+td("Player",nameHtml(r))+
   td("L5 Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
   td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
- const lsTbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.longshots||[]).map((r,i)=>"<tr>"+
+ const lsTbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.longshots||[]).map((r,i)=>"<tr "+rowAttrs(r)+">"+
   td("#",i+1)+td("Player",nameHtml(r))+
   td("L5 Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
   td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
  const empty=!(pl.season||[]).length&&!(pl.last5||[]).length;
  return '<section class="panel"><h2>🏆 Points Leaders</h2>'+
- '<p class="note">The league\'s top 12 skaters by <b>points per game</b> — season average, last-5-games average, and today\'s Long Shots pool ranked by last-5 points/game (top 10). GP ≥ '+(meta.gpFloor||10)+' floor; last-5 is the player\'s 5 most recent played games from NHL game logs. <b>★</b> = on both the season and last-5 lists (on the Long Shots list: also on one of the other two). <b>↗</b> = heating up, last-5 rate above his season rate. <b>Tonight</b> = tonight\'s opponent with the soft/hard defense read (bottom-16 soft, top-16 hard, GA worst-rank). A <b>GREEN</b> or <b>YELLOW</b> tag means today\'s hockey data lights him in the anytime-goals board or All-Star Picks — those two places only, green wins over yellow. No tag means neither board lights him today; he still belongs on the list. Form leaderboard, not a prop card — no book line, no price, no edge claim.</p>'+
+ '<p class="note">The league\'s top 12 skaters by <b>points per game</b> — season average, last-5-games average, and today\'s Long Shots pool ranked by last-5 points/game (top 10). GP ≥ '+(meta.gpFloor||10)+' floor; last-5 is the player\'s 5 most recent played games from NHL game logs. <b>★</b> = on both the season and last-5 lists (on the Long Shots list: also on one of the other two). <b>↗</b> = heating up, last-5 rate above his season rate. <b>Tonight</b> = tonight\'s opponent with the soft/hard defense read (bottom-16 soft, top-16 hard, GA worst-rank). A <b>GREEN</b> or <b>YELLOW</b> tag means today\'s hockey data lights him in the anytime-goals board or All-Star Picks — those two places only, green wins over yellow. No tag means neither board lights him today; he still belongs on the list. Form leaderboard, not a prop card — no book line, no price, no edge claim. <b>Tap any player to select him</b> — every pick copies as a <b>1-point leg</b> (over 0.5 points), across all three lists, one leg per player.</p>'+
  (meta.tagNote?'<p class="note">'+esc(meta.tagNote)+'</p>':"")+
+ gamblyBarHtml("copyGamblyIcePoints","gamblyIcePointsMsg",S.icePlSel.size)+
  (empty?'<p class="warn"><b>Empty this build.</b> '+esc(meta.note||"No NHL skater data was available — nothing invented, nothing carried.")+'</p>':
  '<div class="grid"><div class="card"><b>Season — points/game (top 12)</b>'+seasonTbl+'</div>'+
  '<div class="card"><b>Last 5 games — points/game (top 12)</b>'+last5Tbl+'</div>'+
@@ -4445,6 +4448,7 @@ function vNbaCupCards(){const nba=DATA.nba;const cup=nba&&nba.cupCard;
   '<p><b>Correlation risk:</b> '+esc(slip.correlation||"")+'</p>'+
   '<p class="warn">'+esc(slip.ifOut||"")+'</p>'+
   '<div class="gamblyBar"><button class="btn" id="copyGamblyNbaCup" type="button">Copy for Gambly</button>'+
+  '<a class="btn2" href="https://gambly.com" target="_blank" rel="noopener noreferrer">Open Gambly</a>'+
   '<span class="note" id="gamblyNbaCupMsg"></span></div>'+
   '<p class="note">Analysis only — no bet placed, no +EV claim. Re-check Wembanyama/Harper status and market prices at lineup lock.</p></section>'}
 function vNbaOverview(){const nba=DATA.nba;
@@ -4676,7 +4680,7 @@ function renderBody(){
   const sr=$("#iceSearch");if(sr)sr.oninput=()=>{S.iceSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#iceSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindSelRows("data-ice-hc-sel",S.iceHcSel);bindSelRows("data-ice-as-sel",S.iceAsSel);
   bindSelRows("data-ice-top-sel",S.iceTopSel);bindSelRows("data-ice-board-sel",S.iceBoardSel);
-  bindSelRows("data-ice-ls-sel",S.iceLsSel);
+  bindSelRows("data-ice-ls-sel",S.iceLsSel);bindSelRows("data-ice-pl-sel",S.icePlSel);
   const ice=DATA.ice;
   const ch=$("#copyGamblyIceHC");if(ch)ch.onclick=()=>copyGamblyLines(
    ice.games.filter((g,i)=>S.iceHcSel.has(i)&&g.lean).map(g=>g.lean.team+" moneyline"),"gamblyIceHCMsg");
@@ -4691,6 +4695,8 @@ function renderBody(){
   const cb2=$("#copyGamblyIceBoards2");if(cb2)cb2.onclick=()=>copyGamblyLines(boardLines(),"gamblyIceBoards2Msg");
   const cl=$("#copyGamblyIceLongShots");if(cl)cl.onclick=()=>copyGamblyLines(
    (ice.longshots||[]).filter((r,i)=>S.iceLsSel.has(i)).map(r=>r.player+" anytime goalscorer (+"+r.price+")"),"gamblyIceLongShotsMsg");
+  const cp=$("#copyGamblyIcePoints");if(cp)cp.onclick=()=>copyGamblyLines(
+   Array.from(S.icePlSel).map(name=>name+" over 0.5 points"),"gamblyIcePointsMsg");
   return}
  if(S.sport==="nba"&&DATA.nba&&nbaNoGamesToday()){$("#main").innerHTML=vNbaNoGames();head();bindChrome();return}
  if(S.sport==="nba"&&DATA.nba){$("#main").innerHTML=NBA_VIEWS[S.nbaTab]();head();bindChrome();
