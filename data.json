@@ -297,7 +297,7 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No Top 10 rows qualified tonight — all 10 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
+    "emptyNote": "No Top 10 rows qualified tonight — all 9 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -9072,12 +9072,12 @@
   "date": "2026-12-12",
   "dtd": [
    {
-    "note": "returning (day-to-day in the scout)",
+    "note": "day-to-day — gametime call",
     "player": "Oliver Ekman-Larsson",
     "team": "TOR"
    },
    {
-    "note": "returning (day-to-day in the scout)",
+    "note": "day-to-day — gametime call",
     "player": "Tyler Bertuzzi",
     "team": "CHI"
    },
@@ -9203,7 +9203,7 @@
    {
     "away": "WPG",
     "flags": [
-     "WPG: starting goalie Stuart Skinner (expected) differs from projected Eric Comrie",
+     "WPG: starting goalie Nico Daws (expected) differs from projected Eric Comrie",
      "MIN: starting goalie Jesper Wallstedt (confirmed) differs from projected Filip Gustavsson"
     ],
     "g": "WPG @ MIN",
@@ -9259,7 +9259,7 @@
      },
      {
       "name": "U. Luukkonen",
-      "status": "expected",
+      "status": "confirmed",
       "team": "BUF"
      }
     ],
@@ -9299,7 +9299,7 @@
      },
      {
       "name": "Anthony Stolarz",
-      "status": "expected",
+      "status": "confirmed",
       "team": "TOR"
      }
     ],
@@ -9324,7 +9324,7 @@
     "away": "EDM",
     "flags": [
      "EDM: key skater Zach Hyman is OUT (scout pass)",
-     "EDM: starting goalie Devon Levi (expected) differs from projected Connor Ingram",
+     "EDM: starting goalie Devon Levi (confirmed) differs from projected Connor Ingram",
      "OTT: key skater William Eklund is OUT (scout pass)"
     ],
     "g": "EDM @ OTT",
@@ -9335,7 +9335,7 @@
     "goalies": [
      {
       "name": "Devon Levi",
-      "status": "expected",
+      "status": "confirmed",
       "team": "EDM"
      },
      {
@@ -9365,7 +9365,7 @@
     "goalies": [
      {
       "name": "Jacob Markstrom",
-      "status": "expected",
+      "status": "confirmed",
       "team": "FLA"
      },
      {
@@ -9405,7 +9405,7 @@
      },
      {
       "name": "Spencer Knight",
-      "status": "expected",
+      "status": "confirmed",
       "team": "CHI"
      }
     ],
@@ -9433,12 +9433,12 @@
     "goalies": [
      {
       "name": "Joel Hofer",
-      "status": "expected",
+      "status": "confirmed",
       "team": "STL"
      },
      {
       "name": "Jake Oettinger",
-      "status": "expected",
+      "status": "confirmed",
       "team": "DAL"
      }
     ],
@@ -11144,12 +11144,12 @@
    }
   ],
   "lockNotes": [
-   "Oliver Ekman-Larsson (TOR) returning after the scout had him day-to-day.",
-   "Tyler Bertuzzi (CHI) returning after the scout had him day-to-day.",
    "Robert Thomas (STL) returning after the scout had him day-to-day.",
    "Jake DeBrusk (VAN) returning after the scout had him day-to-day.",
    "Quinton Byfield (LAK) returning after the scout had him day-to-day.",
-   "C. Hellebuyck (NJD), Jeremy Swayman (BOS) and Cam Talbot (CBJ) still expected-only in net — not confirmed."
+   "Oliver Ekman-Larsson (TOR) is a game-time decision.",
+   "Tyler Bertuzzi (CHI) is a game-time decision.",
+   "C. Hellebuyck (NJD), Jeremy Swayman (BOS), Cam Talbot (CBJ), Sergei Murashov (PIT), A. Vasilevskiy (TBL), Stuart Skinner (WPG), Lukas Dostal (ANA), Carter Hart (VGK), John Gibson (DET) and Karel Vejmelka (UTA) still expected-only in net — not confirmed."
   ],
   "longshots": [
    {
@@ -11198,7 +11198,7 @@
     "goals": 11,
     "gp": 27,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 5,
     "l10a": 7,
     "l10g": 5,
@@ -11272,7 +11272,7 @@
     "goals": 12,
     "gp": 33,
     "ha": "H",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 5,
     "l10a": 3,
     "l10g": 5,
@@ -11568,7 +11568,7 @@
     "goals": 11,
     "gp": 33,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 2,
     "l10a": 4,
     "l10g": 2,
@@ -11679,7 +11679,7 @@
     "goals": 8,
     "gp": 27,
     "ha": "H",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 3,
     "l10a": 11,
     "l10g": 3,
@@ -11753,7 +11753,7 @@
     "goals": 11,
     "gp": 31,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 3,
     "l10a": 3,
     "l10g": 3,
@@ -12469,15 +12469,15 @@
     "ANA@BUF": "FUT",
     "EDM@OTT": "FUT",
     "FLA@DET": "FUT",
-    "MTL@CBJ": "PRE",
-    "NJD@BOS": "PRE",
+    "MTL@CBJ": "OFF",
+    "NJD@BOS": "OFF",
     "NSH@SEA": "FUT",
-    "PIT@TBL": "FUT",
+    "PIT@TBL": "LIVE",
     "STL@DAL": "FUT",
     "UTA@CHI": "FUT",
     "VAN@LAK": "FUT",
     "VGK@TOR": "FUT",
-    "WPG@MIN": "FUT",
+    "WPG@MIN": "LIVE",
     "WSH@COL": "FUT"
    },
    "pullBooks": [
@@ -12500,7 +12500,7 @@
   "meta": {
    "cardStatus": "Dec 12 deep scout loaded · 13 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 3:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 9:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Dec 12, 2026 — 13-game slate"
   },
   "outs": [
@@ -12597,7 +12597,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 7,
-     "gp": 32,
+     "gp": 33,
      "heatingUp": true,
      "l5Ppg": 2.6,
      "lastGame": "2026-12-09",
@@ -12623,7 +12623,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 3,
-     "gp": 29,
+     "gp": 30,
      "heatingUp": true,
      "l5Ppg": 2.4,
      "lastGame": "2026-12-09",
@@ -12631,7 +12631,7 @@
      "points": 12,
      "pos": "R",
      "ppg": 2.4,
-     "seasonPpg": 0.828,
+     "seasonPpg": 0.8,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -12697,7 +12697,7 @@
      "bothLists": true,
      "games": 5,
      "goals": 3,
-     "gp": 32,
+     "gp": 33,
      "heatingUp": true,
      "l5Ppg": 2.2,
      "lastGame": "2026-12-09",
@@ -12705,7 +12705,7 @@
      "points": 11,
      "pos": "C",
      "ppg": 2.2,
-     "seasonPpg": 1.438,
+     "seasonPpg": 1.455,
      "tag": "GREEN",
      "tagSources": [
       "Goals board"
@@ -12761,7 +12761,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 4,
-     "gp": 32,
+     "gp": 33,
      "heatingUp": true,
      "l5Ppg": 1.8,
      "lastGame": "2026-12-09",
@@ -12769,7 +12769,7 @@
      "points": 9,
      "pos": "R",
      "ppg": 1.8,
-     "seasonPpg": 0.906,
+     "seasonPpg": 0.909,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -12969,7 +12969,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 3,
-     "gp": 32,
+     "gp": 33,
      "heatingUp": true,
      "l5Ppg": 1.2,
      "lastGame": "2026-12-09",
@@ -12979,7 +12979,7 @@
      "points": 6,
      "pos": "D",
      "ppg": 1.2,
-     "seasonPpg": 0.75,
+     "seasonPpg": 0.788,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -13047,7 +13047,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 2,
-     "gp": 22,
+     "gp": 23,
      "heatingUp": true,
      "l5Ppg": 0.8,
      "lastGame": "2026-12-10",
@@ -13057,7 +13057,7 @@
      "points": 4,
      "pos": "C",
      "ppg": 0.8,
-     "seasonPpg": 0.727,
+     "seasonPpg": 0.739,
      "tag": null,
      "tagSources": [],
      "team": "BOS",
@@ -13148,7 +13148,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-12T17:56:38",
+    "asOf": "2026-12-12T17:07:38",
     "date": "2026-12-12",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -13280,18 +13280,18 @@
      }
     },
     {
-     "assists": 31,
+     "assists": 32,
      "bothLists": true,
-     "goals": 15,
-     "gp": 32,
+     "goals": 16,
+     "gp": 33,
      "heatingUp": true,
      "l5Points": 11,
      "l5Ppg": 2.2,
      "player": "Jack Hughes",
-     "points": 46,
+     "points": 48,
      "pos": "C",
-     "ppg": 1.438,
-     "seasonPpg": 1.438,
+     "ppg": 1.455,
+     "seasonPpg": 1.455,
      "tag": "GREEN",
      "tagSources": [
       "Goals board"
@@ -16619,7 +16619,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 162,
+  "buildNumber": 178,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 14",
@@ -16671,26 +16671,6 @@
     "seasonHit": "season 13/21 (62%)",
     "stat": "PTS",
     "team": "DEN"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.765,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "GSW @ CLE",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o14.5",
-    "origLine": "o15.5",
-    "player": "Draymond Green",
-    "price": "+147",
-    "seasonHit": "season 8/19 (42%)",
-    "stat": "PRA",
-    "team": "GSW"
    },
    {
     "altDown": true,
@@ -17883,26 +17863,7 @@
     ],
     "spread": 7.2,
     "time": "8:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.765,
-      "flag": "",
-      "game": "GSW @ CLE",
-      "light": "YELLOW",
-      "line": "o14.5",
-      "mean": 17.6,
-      "minOpener": "21",
-      "minProj": 28,
-      "note": "",
-      "oppDef": "",
-      "player": "Draymond Green",
-      "price": "+147",
-      "sd": 4.3,
-      "stat": "PRA",
-      "team": "GSW",
-      "tier": "Gem"
-     }
-    ],
+    "topProps": [],
     "total": 234.8
    },
    {
@@ -17929,6 +17890,12 @@
       "note": "ESPN injury list: Out — Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
       "player": "Jordan Clarkson",
       "team": "NYK"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+      "player": "Pelle Larsson",
+      "team": "MIA"
      }
     ],
     "edges": [
@@ -18413,17 +18380,9 @@
   ],
   "lab": [],
   "lockParty": {
-   "candidates": 9,
+   "candidates": 8,
    "dec": 6.541,
    "leftOut": [
-    {
-     "l15Avg": 14.6,
-     "l15Hits": 8,
-     "l15N": 15,
-     "line": "o14.5",
-     "player": "Draymond Green",
-     "stat": "PRA"
-    },
     {
      "l15Avg": 10.8,
      "l15Hits": 7,
@@ -18532,17 +18491,17 @@
     }
    ],
    "note": "Lock Party: 6 legs at +554 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 8,
+   "picked": 7,
    "price": 554,
    "reaches400": true
   },
   "meta": {
    "cardStatus": "Dec 12, 2026 deep scout loaded · 8 games",
-   "edgeNote": "45 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 6 also in the Lock Party.",
+   "edgeNote": "44 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 6 also in the Lock Party.",
    "lockNote": "Lock Party: 6 legs at +554 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "sub": "Deep scout · run 2026-12-12 16:05 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
+   "sub": "Deep scout · run 2026-12-12 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 12, 2026 — 8-game slate",
-   "top10Note": "No Top 10 rows qualified tonight — all 10 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
+   "top10Note": "No Top 10 rows qualified tonight — all 9 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
   },
   "outs": [
    {
@@ -18631,6 +18590,13 @@
    },
    {
     "game": "GSW @ CLE",
+    "note": "ESPN injury list: Out — Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+    "player": "Draymond Green",
+    "reason": "OUT",
+    "team": "GSW"
+   },
+   {
+    "game": "GSW @ CLE",
     "note": "ESPN injury list: Out — Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
     "player": "Moses Moody",
     "reason": "OUT",
@@ -18670,6 +18636,13 @@
     "player": "Jordan Clarkson",
     "reason": "OUT",
     "team": "NYK"
+   },
+   {
+    "game": "NYK @ MIA",
+    "note": "ESPN injury list: Out — Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+    "player": "Pelle Larsson",
+    "reason": "OUT",
+    "team": "MIA"
    },
    {
     "game": "MIN @ PHX",
@@ -18829,24 +18802,6 @@
     "stat": "PTS",
     "team": "DEN",
     "tier": "Core"
-   },
-   {
-    "fair": 0.765,
-    "flag": "",
-    "game": "GSW @ CLE",
-    "light": "YELLOW",
-    "line": "o14.5",
-    "mean": 17.6,
-    "minOpener": "21",
-    "minProj": 28,
-    "note": "",
-    "oppDef": "",
-    "player": "Draymond Green",
-    "price": "+147",
-    "sd": 4.3,
-    "stat": "PRA",
-    "team": "GSW",
-    "tier": "Gem"
    },
    {
     "fair": 0.748,
@@ -24981,5 +24936,5 @@
    "L5 154/42/91/52/61 · med 61"
   ]
  ],
- "updatedAt": "2026-12-12T12:56:15.559455-05:00"
+ "updatedAt": "2026-12-12T17:07:15.571344-05:00"
 }
