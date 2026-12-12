@@ -72,8 +72,8 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .gamblyBar .btn2{text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
 .gamblyMsg{color:var(--mut);font-size:13px}
 .selCard{cursor:pointer}.selCard:focus-visible{outline:3px solid var(--acc);outline-offset:2px}.selCard[aria-pressed=true]{outline:2px solid var(--teal);background:var(--chip)}
-tr.selRow{cursor:pointer}tr.selRow:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
-tr.selRow[aria-selected=true] td{background:var(--chip)}
+tr.selRow{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}tr.selRow td{cursor:pointer}tr.selRow:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+tr.selRow[aria-selected=true] td{background:#123d3a}
 tr.selRow[aria-selected=true]{box-shadow:inset 0 0 0 2px var(--teal)}
 .selMark{color:var(--teal);font-weight:800}
 .btn{background:var(--teal);color:#03211f;border:0;border-radius:10px;padding:10px 16px;font-weight:700}.btn2{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
@@ -3313,6 +3313,28 @@ function bindSelRows(attr,set){
    set.has(i)?set.delete(i):set.add(i);renderBody()};
   row.onclick=toggle;
   row.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}}})}
+/* Points Leaders rows: document-level delegation instead of per-row
+   onclick. Taps on iOS Safari land on the <td>/<b> inside the row and
+   row-level onclick on a <tr> proved unreliable there (Build 161:
+   rows rendered selectable but taps did nothing on the phone, while
+   desktop/jsdom clicks worked). Delegation survives every re-render
+   and catches the tap wherever in the row it lands. Bound once. */
+let plDelegationBound=false;
+function bindPointsLeadersDelegation(){
+ if(plDelegationBound)return;plDelegationBound=true;
+ document.addEventListener("click",e=>{
+  const row=e.target.closest?e.target.closest("[data-ice-pl-sel]"):null;
+  if(!row)return;
+  const name=row.getAttribute("data-ice-pl-sel");
+  S.icePlSel.has(name)?S.icePlSel.delete(name):S.icePlSel.add(name);
+  renderBody()});
+ document.addEventListener("keydown",e=>{
+  if(e.key!=="Enter"&&e.key!==" ")return;
+  const row=e.target.closest?e.target.closest("[data-ice-pl-sel]"):null;
+  if(!row)return;e.preventDefault();
+  const name=row.getAttribute("data-ice-pl-sel");
+  S.icePlSel.has(name)?S.icePlSel.delete(name):S.icePlSel.add(name);
+  renderBody()})}
 /* One clean Gambly line per hockey leg. Top Props / board rows carry
    price-needed (no book price is attached in the Ice scout), copied as
    the row's price exactly as the football Lab copies at price-needed. */
@@ -4680,7 +4702,7 @@ function renderBody(){
   const sr=$("#iceSearch");if(sr)sr.oninput=()=>{S.iceSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#iceSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindSelRows("data-ice-hc-sel",S.iceHcSel);bindSelRows("data-ice-as-sel",S.iceAsSel);
   bindSelRows("data-ice-top-sel",S.iceTopSel);bindSelRows("data-ice-board-sel",S.iceBoardSel);
-  bindSelRows("data-ice-ls-sel",S.iceLsSel);bindSelRows("data-ice-pl-sel",S.icePlSel);
+  bindSelRows("data-ice-ls-sel",S.iceLsSel);bindPointsLeadersDelegation();
   const ice=DATA.ice;
   const ch=$("#copyGamblyIceHC");if(ch)ch.onclick=()=>copyGamblyLines(
    ice.games.filter((g,i)=>S.iceHcSel.has(i)&&g.lean).map(g=>g.lean.team+" moneyline"),"gamblyIceHCMsg");
