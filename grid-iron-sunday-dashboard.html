@@ -3382,7 +3382,7 @@ function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
 const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags","Smackers Edge","TNF","MNF"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
 const SPORTS=[
 {id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
-{id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, and Smackers Long Shots.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
+{id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, Smackers Long Shots, and Points Leaders.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Smackers Soccer",desc:"High Conviction tiers, BTTS & totals, top scorers & assists, GK saves and per-game tables.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 /* ===== Smackers DNA =====
@@ -3450,8 +3450,27 @@ function specialsRowsHtml(rows,bookHead,naiveHead,show){
  if(rows.length>show)h+='<details class="specialsMore"><summary>Show ranks '+(show+1)+"–"+rows.length+"</summary>"+
   tbl(head,rows.slice(show).map(rowHtml).join(""))+"</details>";
  return h}
-function dnaSpecialsHtml(){
+/* Layout (Fresh, Dec 11 2026 voice): the Specials header + Standouts
+   card sits after Bando where it's easy to see; Risk follows; the long
+   per-game charts render at the very bottom of the DNA page. */
+function dnaSpecialsHtml(part){
  const sp=(DATA.dna||{}).specials;
+ if(part==="games"){
+  if(!sp||!sp.games||!sp.games.length)return "";
+  let gh='<section class="panel"><h2>🎯 Smackers Game Specials — per-game charts</h2>'+
+   '<p class="note">The full game-by-game breakdowns, framework rank and naive rank side by side.</p></section>';
+  sp.games.forEach((g,i)=>{
+   gh+='<section class="panel"><h3>'+esc(g.game)+' <span class="note">'+esc(g.kickoff||"")+" · script: "+esc(g.script||"")+"</span></h3>"+
+    '<p class="note">'+esc(g.note||"")+"</p>"+
+    "<h3>First 10+ / 15+ yard rush</h3>"+
+    (g.rushAgree?'<p class="note">'+esc(g.rushAgree)+"</p>":"")+
+    specialsRowsHtml(g.rush||[],"Book 10+ / 15+","Naive (10+ rushes)",6)+
+    "<h3>First 15+ / 20+ yard catch</h3>"+
+    (g.catchAgree?'<p class="note">'+esc(g.catchAgree)+"</p>":"")+
+    specialsRowsHtml(g.catch||[],"Book 15+ / 20+","Naive (15+ catches)",8)+
+    gamblyBarHtml("copyGamblyDnaS"+i,"gamblyDnaSMsg"+i,(g.copy||[]).length)+
+    '<p class="note">Copy sends this game\'s top rush + top catch pick.</p></section>'});
+  return gh}
  let h='<section class="panel"><h2>🎯 Smackers Game Specials</h2>';
  if(!sp||!sp.games||!sp.games.length)
   return h+'<p class="note">No Sunday Game Firsts chart built yet — it builds with the weekly scout.</p></section>';
@@ -3470,18 +3489,7 @@ function dnaSpecialsHtml(){
    td("Market",esc(s.market))+
    td("Book",esc(s.bookLabel||"not captured"))+
    td("Why it sticks out",esc(s.reason))+"</tr>").join(""));
- h+='</section>';
- sp.games.forEach((g,i)=>{
-  h+='<section class="panel"><h3>'+esc(g.game)+' <span class="note">'+esc(g.kickoff||"")+" · script: "+esc(g.script||"")+"</span></h3>"+
-   '<p class="note">'+esc(g.note||"")+"</p>"+
-   "<h3>First 10+ / 15+ yard rush</h3>"+
-   (g.rushAgree?'<p class="note">'+esc(g.rushAgree)+"</p>":"")+
-   specialsRowsHtml(g.rush||[],"Book 10+ / 15+","Naive (10+ rushes)",6)+
-   "<h3>First 15+ / 20+ yard catch</h3>"+
-   (g.catchAgree?'<p class="note">'+esc(g.catchAgree)+"</p>":"")+
-   specialsRowsHtml(g.catch||[],"Book 15+ / 20+","Naive (15+ catches)",8)+
-   gamblyBarHtml("copyGamblyDnaS"+i,"gamblyDnaSMsg"+i,(g.copy||[]).length)+
-   '<p class="note">Copy sends this game\'s top rush + top catch pick.</p></section>'});
+ h+='<p class="note">Full per-game charts are at the bottom of this page, below Risk.</p></section>';
  return h}
 function vDna(){
  const sc=dnaScope();
@@ -3498,7 +3506,7 @@ function vDna(){
  if(b.groups&&b.groups.length)h+=b.groups.map((g,i)=>dnaSlipHtml("B",g,i)).join("");
  else h+='<section class="panel"><p class="note">'+esc(b.note||"No Bando groups qualified "+when+".")+"</p></section>";
  if(b.excluded&&b.excluded.length)h+='<section class="panel"><p class="note">Left out of the Bando '+when+": "+b.excluded.map(esc).join("; ")+".</p></section>";
- h+=dnaSpecialsHtml();
+ h+=dnaSpecialsHtml("standouts");
  h+='<section class="panel"><h2>⚠️ Risk — high risk, possible setups</h2><p class="note">These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself. Each leg copies on its own; Risk legs are never combined into a slip.</p></section>';
  if(r.legs&&r.legs.length)h+=r.legs.map((leg,i)=>{
   const id="copyGamblyDnaR"+i,msg="gamblyDnaRMsg"+i;
@@ -3507,6 +3515,7 @@ function vDna(){
    "<p>"+esc(leg.reason||"")+"</p>"+
    gamblyBarHtml(id,msg,1)+"</section>"}).join("");
  else h+='<section class="panel"><p class="note">'+esc(r.note||"No risk setups identified "+when+".")+"</p></section>";
+ h+=dnaSpecialsHtml("games");
  return h}
 function bindDnaCopy(){
  const sc=dnaScope();
@@ -3785,7 +3794,7 @@ function bindArchive(){
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
-const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots"];
+const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots","Points Leaders"];
 const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Gates & Flags"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
@@ -4345,7 +4354,35 @@ function vIceGates(){const ice=DATA.ice;
  '<li><b>Form tracker not used:</b> its hot/cold flags read last-5 backwards and are unreliable, so they never appear here.</li>'+
  '<li><b>All-Star Picks:</b> top 10 season goal scorers who pass both modifiers — bottom-10 goals-against defense and team implied total ≥ 3.0. No price test: no book line, no fair_p, no edge gate.</li>'+
  '<li><b>Smackers Long Shots:</b> non-chalk anytime-goal scorers — ≥3 goals and ≥10 GP, scored in ≥20% of games or ≥2 in the last 10, ≥1.0 shots/game with ≥2 shots in ≥40% of games, real book price ≥ +250 (Hard Rock primary, Pinnacle fallback), +400 and longer needs a ≥30% scoring share. No game-script filter and no chalk exclusion (the Dec 9 sweep killed both as pre-game filters). Prices are same-day only — no pull, no rows, never stale prices.</li>'+
+ '<li><b>Points Leaders:</b> top 12 skaters by points/game — season and last-5 lists side by side (GP ≥ 10 floor; last-5 from NHL game logs). ★ both lists, ↗ heating up (last-5 rate above season), tonight\'s opponent with soft/hard defense read, plus a third list ranking today\'s Long Shots pool by last-5 points/game (top 10, same-day only). A GREEN/YELLOW tag means today\'s anytime-goals board or All-Star Picks lights him (those two places only, green wins); no tag on a no-scout day — yesterday\'s lights are never carried. Form leaderboard only, no price claim.</li>'+
  '<li><b>No Lock Party for hockey</b> in this build.</li></ul></section>'}
+function vIcePointsLeaders(){const ice=DATA.ice;const pl=ice.pointsLeaders||{season:[],last5:[],longshots:[],meta:{}};
+ const meta=pl.meta||{};
+ const tagHtml=r=>r.tag?" "+pill(r.tag)+((r.tagSources&&r.tagSources.length)?' <span class="note">('+esc(r.tagSources.join(" + "))+")</span>":""):"";
+ const markHtml=r=>(r.bothLists?' <span title="On both the season and last-5 lists">★</span>':"")+(r.heatingUp?' <span title="Heating up: last-5 pts/game above his season rate">↗</span>':"");
+ const tonightHtml=r=>r.tonight?esc((r.tonight.ha==="H"?"vs ":"@ ")+r.tonight.opp)+(r.tonight.oppGA?' <span class="note">('+(r.tonight.oppSoft?"soft":"hard")+" def, GA #"+r.tonight.oppGA+")</span>":""):"—";
+ const nameHtml=r=>"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r);
+ const seasonTbl=tbl(["#","Player","GP","Pts","G","A","Pts/G","Tonight"],(pl.season||[]).map((r,i)=>"<tr>"+
+  td("#",i+1)+td("Player",nameHtml(r))+
+  td("GP",r.gp)+td("Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
+  td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
+ const last5Tbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.last5||[]).map((r,i)=>"<tr>"+
+  td("#",i+1)+td("Player",nameHtml(r))+
+  td("L5 Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
+  td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
+ const lsTbl=tbl(["#","Player","L5 Pts","G","A","Pts/G","Tonight"],(pl.longshots||[]).map((r,i)=>"<tr>"+
+  td("#",i+1)+td("Player",nameHtml(r))+
+  td("L5 Pts",r.points)+td("G",r.goals==null?"—":r.goals)+td("A",r.assists==null?"—":r.assists)+
+  td("Pts/G","<b>"+Number(r.ppg).toFixed(2)+"</b>")+td("Tonight",tonightHtml(r))+"</tr>").join(""));
+ const empty=!(pl.season||[]).length&&!(pl.last5||[]).length;
+ return '<section class="panel"><h2>🏆 Points Leaders</h2>'+
+ '<p class="note">The league\'s top 12 skaters by <b>points per game</b> — season average, last-5-games average, and today\'s Long Shots pool ranked by last-5 points/game (top 10). GP ≥ '+(meta.gpFloor||10)+' floor; last-5 is the player\'s 5 most recent played games from NHL game logs. <b>★</b> = on both the season and last-5 lists (on the Long Shots list: also on one of the other two). <b>↗</b> = heating up, last-5 rate above his season rate. <b>Tonight</b> = tonight\'s opponent with the soft/hard defense read (bottom-16 soft, top-16 hard, GA worst-rank). A <b>GREEN</b> or <b>YELLOW</b> tag means today\'s hockey data lights him in the anytime-goals board or All-Star Picks — those two places only, green wins over yellow. No tag means neither board lights him today; he still belongs on the list. Form leaderboard, not a prop card — no book line, no price, no edge claim.</p>'+
+ (meta.tagNote?'<p class="note">'+esc(meta.tagNote)+'</p>':"")+
+ (empty?'<p class="warn"><b>Empty this build.</b> '+esc(meta.note||"No NHL skater data was available — nothing invented, nothing carried.")+'</p>':
+ '<div class="grid"><div class="card"><b>Season — points/game (top 12)</b>'+seasonTbl+'</div>'+
+ '<div class="card"><b>Last 5 games — points/game (top 12)</b>'+last5Tbl+'</div>'+
+ '<div class="card"><b>Long Shots — last-5 points/game (top 10)</b>'+((pl.longshots||[]).length?lsTbl:'<p class="warn"><b>Empty.</b> No Long Shots pool today (same-day only — a missing board or stale pull shows empty, never yesterday\'s guys).</p>')+'</div></div>')+
+ '<p class="note">Source: '+esc(meta.source||"NHL API")+(meta.date?" · built "+esc(meta.date):"")+'. Ties at the same points/game are ordered by total points, then name.</p></section>'}
 function vIceLongShots(){const ice=DATA.ice;
  const rows=(ice.longshots||[]).map((r,i)=>({r,i})).filter(x=>iceFilter([x.r]).length);
  const meta=ice.longshotsMeta||{};
@@ -4619,7 +4656,7 @@ function vSoccerGames(){const sc=DATA.soccer;
 const SOCCER_VIEWS={"Overview":vSoccerOverview,"High Conviction":vSoccerHC,
  "BTTS & Totals":vSoccerBtts,"Scorers & Assists":vSoccerScorers,"GK Saves":vSoccerGk,
  "Per-Game Tables":vSoccerGames};
-const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates,"Smackers Long Shots":vIceLongShots};
+const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates,"Smackers Long Shots":vIceLongShots,"Points Leaders":vIcePointsLeaders};
 const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"TNF":vSpotlightTnf,"MNF":vSpotlightMnf,"Update / Netlify":vUpdate};
 function bindChrome(){
  document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.soccerTab="Overview";render()});
