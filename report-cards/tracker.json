@@ -1,1 +1,86 @@
-{"nights":[{"date":"2026-12-10","dna":{"combosHit":0,"combosTotal":5,"riskHit":1,"riskTotal":8},"frameworkNotes":[],"notWorking":["DNA combos 0-for-5 on the night"],"record":"partial (from Dec 10 card summary)","spotlightSport":"football","working":[]},{"date":"2026-12-12","dna":{"cashed":"Bando 1 (+768), 4-for-4: McDavid assist, Eichel assist, Quinn Hughes assist, Gauthier goal","combosHit":1,"combosTotal":5,"hiddenMisses":["Bando 2 (+2126): Kaprizov anytime goal DNP — never played, no OUT flag caught it; other three legs all scored","Bando 3 (+3316): Boldy anytime goal missed (0 on 3 shots); other three legs scored","Bando 4 (+2892): only Larkin scored; Connor/Panarin/Stamkos got points, no goals","Value 1 + Lock Party both killed by Jalen Johnson PRA o34.5 (6 PRA in 9 min); other five Lock legs all hit"]},"frameworkNotes":["PROPOSAL (watch, n=1 night): Bando construction leaning on hockey assist legs over anytime-goal legs cashed cleanly — track assist-vs-goal leg conversion in Bando before changing anything","PROPOSAL (watch): goals-board YELLOW volume vs conversion — candidate for tightening if the rate holds over the next slates","Heat-check trap flag: grade over 20-30 slates before any gate change (already standing)"],"notWorking":["Hockey goals YELLOWs 11-of-43 — volume of yellow goal legs is not converting","OUT-flag miss: Kaprizov DNP with a GREEN card and no flag — availability check gap","Fresh's 11-man action group 4-of-11 with a point, zero multi-point: correlation/grind-script trap (EDM @ OTT 1-0)"],"spotlightSport":"hockey","working":["Hockey assist legs: assists-board GREENs 3-for-3; the cashed Bando was 3 assists + 1 goal — assist legs carried it","Hockey productivity overall was good (DNA hockey legs 11 hit / 4 miss / 1 DNP)","Soccer 🔥 scorers 2-for-2 (Haaland, Raphinha); STRONG BTTS 5-of-6","Pregame heat-check trap flag (first slate): EDM @ OTT and PIT @ TBL traps both landed low; VGK @ TOR was an honest miss, ANA @ BUF confirmed-action partial","NBA Top 10 honestly empty and unpadded; Lock Party 5-of-6"]}],"purpose":"Running what's-working / what's-not-working read across nights for the Smackers Report Card. The nightly job appends one entry per carded night, reads the recent entries back into the card's trend section, and records framework-tightening ideas as PROPOSALS ONLY — never auto-applied; one night never carries a formula change. Fresh decides.","runningRead":{"asOf":"2026-12-12","summary":"Two carded nights. DNA combos: 0/5 (Dec 10) then 1/5 with two more 3-of-4 near-misses (Dec 12) — direction improving, sample tiny. Hockey assist legs and soccer fire/BTTS reads are the early strength; hockey yellow goal volume and availability flags are the early weakness. No framework change from this sample — proposals tracked above for Fresh."},"template":"report-cards/2026-12-12.html (the Dec 12 dynamic card Fresh approved)"}
+{
+ "nights": [
+  {
+   "date": "2026-12-10",
+   "dna": {
+    "combosHit": 0,
+    "combosTotal": 5,
+    "riskHit": 1,
+    "riskTotal": 8
+   },
+   "frameworkNotes": [],
+   "notWorking": [
+    "DNA combos 0-for-5 on the night"
+   ],
+   "record": "partial (from Dec 10 card summary)",
+   "spotlightSport": "football",
+   "working": []
+  },
+  {
+   "date": "2026-12-11",
+   "spotlightSport": "soccer",
+   "built": "catch-up Dec 13, 2026 (3:30 AM run)",
+   "dna": {
+    "combosHit": 0,
+    "combosTotal": 0,
+    "note": "No DNA Today combos in Dec 11 log; 6 This Week football combos pending on Dec 13 NFL",
+    "hiddenMisses": [
+     "No DNA Today ticket logged — hidden misses were soccer STRONG MLs (Hilal 90+2 equalizer, Genk 0-2), Byfield DNP unflagged, Wemby Lab PTS 30 vs o30.5"
+    ]
+   },
+   "working": [
+    "Soccer top scorer tiers: Toney fire scored (pen), Watkins STRONG brace; STRONG BTTS hit",
+    "Hockey YELLOW Top props 4/5, Inside Info 3/3 (Seider/Zegras SOG, CAR ML), assists board 2/3",
+    "NBA endorsed props 3/3 (Wemby PRA 45, Vassell 13, Castle 15); Castle alt-down from 15.5 saved the leg; form slip 2/2 (below +400 floor, not a Lock Party slip)"
+   ],
+   "notWorking": [
+    "Soccer STRONG moneylines 0/2, LEAN moneylines 1/5 — five draws in ten games; LEAN scorers 0/4",
+    "Hockey Long Shots 1/15, GREEN long shots 0/2 on a 4-game slate",
+    "Availability: Byfield DNP with no OUT flag — second straight carded night (Kaprizov Dec 12)"
+   ],
+   "frameworkNotes": [
+    "PROPOSAL (watch): soccer scorer tiers outperforming moneyline tiers across Dec 11-12 — grade more slates before any tier change",
+    "PROPOSAL (watch): Long Shots conversion on small (4-game) vs large slates",
+    "PROPOSAL: pre-lock DNP/availability sweep — unflagged DNP two carded nights running; Fresh decides"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "dna": {
+    "cashed": "Bando 1 (+768), 4-for-4: McDavid assist, Eichel assist, Quinn Hughes assist, Gauthier goal",
+    "combosHit": 1,
+    "combosTotal": 5,
+    "hiddenMisses": [
+     "Bando 2 (+2126): Kaprizov anytime goal DNP — never played, no OUT flag caught it; other three legs all scored",
+     "Bando 3 (+3316): Boldy anytime goal missed (0 on 3 shots); other three legs scored",
+     "Bando 4 (+2892): only Larkin scored; Connor/Panarin/Stamkos got points, no goals",
+     "Value 1 + Lock Party both killed by Jalen Johnson PRA o34.5 (6 PRA in 9 min); other five Lock legs all hit"
+    ]
+   },
+   "frameworkNotes": [
+    "PROPOSAL (watch, n=1 night): Bando construction leaning on hockey assist legs over anytime-goal legs cashed cleanly — track assist-vs-goal leg conversion in Bando before changing anything",
+    "PROPOSAL (watch): goals-board YELLOW volume vs conversion — candidate for tightening if the rate holds over the next slates",
+    "Heat-check trap flag: grade over 20-30 slates before any gate change (already standing)"
+   ],
+   "notWorking": [
+    "Hockey goals YELLOWs 11-of-43 — volume of yellow goal legs is not converting",
+    "OUT-flag miss: Kaprizov DNP with a GREEN card and no flag — availability check gap",
+    "Fresh's 11-man action group 4-of-11 with a point, zero multi-point: correlation/grind-script trap (EDM @ OTT 1-0)"
+   ],
+   "spotlightSport": "hockey",
+   "working": [
+    "Hockey assist legs: assists-board GREENs 3-for-3; the cashed Bando was 3 assists + 1 goal — assist legs carried it",
+    "Hockey productivity overall was good (DNA hockey legs 11 hit / 4 miss / 1 DNP)",
+    "Soccer 🔥 scorers 2-for-2 (Haaland, Raphinha); STRONG BTTS 5-of-6",
+    "Pregame heat-check trap flag (first slate): EDM @ OTT and PIT @ TBL traps both landed low; VGK @ TOR was an honest miss, ANA @ BUF confirmed-action partial",
+    "NBA Top 10 honestly empty and unpadded; Lock Party 5-of-6"
+   ]
+  }
+ ],
+ "purpose": "Running what's-working / what's-not-working read across nights for the Smackers Report Card. The nightly job appends one entry per carded night, reads the recent entries back into the card's trend section, and records framework-tightening ideas as PROPOSALS ONLY — never auto-applied; one night never carries a formula change. Fresh decides.",
+ "runningRead": {
+  "asOf": "2026-12-12",
+  "summary": "Three carded nights (Dec 10, 11, 12; Dec 11 built as Dec 13 catch-up). DNA combos: 0/5 (Dec 10), none logged Today (Dec 11), 1/5 with two 3-of-4 near-misses (Dec 12). Early strengths: soccer top-tier scorers (Toney/Watkins Dec 11, Haaland/Raphinha Dec 12), hockey assist/YELLOW legs, NBA endorsed props and script-gate alt-downs. Early weaknesses: soccer favourite moneylines on draw-heavy slates, hockey yellow goal volume (Dec 12) and Long Shots on small slates (Dec 11 1/15), and unflagged DNPs two nights running (Byfield, Kaprizov). No framework change from this sample — proposals tracked per night for Fresh."
+ },
+ "template": "report-cards/2026-12-12.html (the Dec 12 dynamic card Fresh approved)"
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><link rel="icon" href="data:,">
+<title>Smackers Report Card — Dec 11, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Friday · Dec 11, 2026 · Graded finals · Soccer front &amp; center · Catch-up card built Dec 13</div>
+<h1>The scorers delivered.<br>The favourites <em>didn't.</em></h1>
+<p class="sub">Soccer carried the slate (10 games). The 🔥 scorer and the STRONG scorer hit — Toney and a Watkins brace — but both STRONG moneylines died: Al-Hilal conceded at 90+2, Racing Genk lost 0–2 at home. No DNA “Today” combos were in the Dec 11 log; the six “This Week” football combos stay pending on Sunday.</p>
+<div class="score">
+<div class="stat"><b class="good">2 / 2</b><span>Top soccer scorers<br>Toney 🔥 · Watkins STRONG (brace)</span></div>
+<div class="stat"><b class="bad">0 / 2</b><span>STRONG soccer moneylines<br>Al-Hilal draw · Genk home loss</span></div>
+<div class="stat"><b>4 / 5</b><span>Hockey Top-prop YELLOWs<br>sole miss: Zuccarello assist</span></div>
+<div class="stat"><b class="ice">3 / 3</b><span>NBA endorsed props<br>Wemby PRA · Vassell · Castle</span></div>
+</div></header>
+
+<nav><a href="#hidden">Hidden misses</a><a href="#soccer">Soccer</a><a href="#hockey">Hockey</a><a href="#nba">NBA</a><a href="#trend">What's working</a></nav>
+
+<section id="hidden"><div class="eyebrow">The centerpiece</div><h2>Hidden misses</h2>
+<p class="lede">No DNA Today ticket died hidden — none was logged for Dec 11. These are the legs and reads that looked alive until the final minutes or the box score.</p>
+<div class="miss-grid">
+<article class="miss"><div class="tag">01 · SOCCER STRONG ML · 90+2'</div><h3>Al-Hilal — win at Al Kholood</h3>
+<p>Watkins scored twice (65' pen, 83') to put Hilal 2–1 up. Iker Kortajarena equalised at <strong>90+2'</strong> for 2–2. The STRONG moneyline and the LEAN win-by-2 both died in stoppage time; Watkins STRONG scorer and Over 2.5 STRONG both cashed.</p>
+<div class="killer"><span class="bad"><strong>Hidden:</strong></span> the scorer read was right twice over — the side read still lost.</div></article>
+
+<article class="miss"><div class="tag">02 · SOCCER STRONG ML + SCORER · HOME</div><h3>Racing Genk — 0–2 OH Leuven</h3>
+<p>Unbeaten in 13 straight home league games, Genk conceded at 79' and 90+3' and scored none. STRONG moneyline, STRONG Durosinmi scorer and LEAN win-by-2 all missed together — one game, three dead reads.</p>
+<div class="killer"><span class="bad"><strong>Correlation, soccer edition:</strong></span> side + scorer + margin were the same bet three times.</div></article>
+
+<article class="miss"><div class="tag">03 · HOCKEY · DID NOT PLAY</div><h3>Quinton Byfield — SOG o2.5 / goal board</h3>
+<p>No box-score line in LAK @ SJS (SJS won 5–2) and no OUT flag in the scout. He was a RED Top-prop row and a YELLOW goals-board row, so no endorsed ticket carried him — but the availability gap is the same one that bit on Dec 12.</p>
+<div class="killer"><span class="bad"><strong>DNP, unflagged.</strong></span> Counted as DNP, not a miss, in every rate below.</div></article>
+
+<article class="miss"><div class="tag">04 · NBA LAB · HALF A POINT</div><h3>Victor Wembanyama — PTS o30.5</h3>
+<p><strong>30 points</strong> (14 reb, 1 ast — PRA 45) in SAS 84–94 BOS. The Lab line missed by half a point while his GREEN PRA o35.5 Smacker Gem cleared by 9.5.</p>
+<div class="killer">Same player, same night: the endorsed line was never in doubt; the stretch line died on the hook.</div></article>
+</div>
+<div class="note" style="margin-top:14px"><strong class="warn">DNA — pending, not graded:</strong> the Dec 11 DNA log contains no “Today” combinations, only 6 “This Week” combos on Sunday NFL (Dec 13). They are not graded here and no hidden DNA miss is invented for a ticket that was never logged.</div>
+</section>
+
+<section id="soccer"><div class="eyebrow">Spotlight · 10 games · analyst tiers only</div><h2>Soccer recap</h2>
+<p class="lede">Tiers are analyst estimates — no fair price or value claim. GK-saves HIGH rows stay pending: the scout defines no numeric band to grade against.</p>
+<div class="grid2">
+<div class="card"><h3>Scorers &amp; goals reads</h3><ul>
+<li><strong class="good">🔥 Ivan Toney scored</strong> — 10' penalty, Al-Ittihad 1–1 Al-Ahli. <strong class="good">STRONG BTTS hit</strong>; STRONG Over 2.5 missed (2 total, both penalties).</li>
+<li><strong class="good">STRONG Ollie Watkins scored twice</strong> in the 2–2 at Al Kholood; <strong class="good">STRONG Over 2.5 hit</strong> (4 total). LEAN Martinelli did not score.</li>
+<li><strong class="bad">STRONG Rafiu Durosinmi</strong> blanked in Genk's 0–2 home loss.</li>
+<li>LEAN scorers 0-for-4: Martinelli, Tengstedt (Auxerre 1–1 Toulouse), Bobček (Udinese 2–3 Frosinone), Romero (Elche 0–0 Sevilla).</li>
+</ul></div>
+<div class="card"><h3>Moneylines, draws &amp; pending</h3><ul>
+<li><strong>STRONG ML 0/2:</strong> Al-Hilal 2–2 draw, Racing Genk 0–2 loss.</li>
+<li><strong>LEAN ML 1/5:</strong> Frosinone won 3–2 at Udinese ✓; Hamburg lost 1–3 to Schalke, Legia drew 1–1 with Pogoń, Toulouse drew 1–1 at Auxerre, Sevilla drew 0–0 at Elche ✗.</li>
+<li><strong>Draw LIVE 1/2:</strong> Viseu–Arouca 1–1 ✓ (the modal score); Bolton beat Wrexham 1–0 ✗.</li>
+<li><strong>GK saves HIGH — pending (3):</strong> Al-Shanqiti, Rajković, Karius. Not graded, by rule.</li>
+</ul></div>
+</div>
+<div class="note" style="margin-top:14px">Finals: Al Kholood 2–2 Al-Hilal · Al-Ittihad 1–1 Al-Ahli · Hamburg 1–3 Schalke · Legia 1–1 Pogoń · Udinese 2–3 Frosinone · Auxerre 1–1 Toulouse · Genk 0–2 OH Leuven · Elche 0–0 Sevilla · Bolton 1–0 Wrexham · Viseu 1–1 Arouca. Five of ten finished level — the draw-heavy Friday the LEAN moneylines ran into.</div>
+</section>
+
+<section id="hockey"><div class="eyebrow">4 games · all final</div><h2>Hockey recap</h2>
+<p class="lede">NYR 5–4 OT at DET · PHI 4–0 CGY · CAR 3–2 OT vs NYI · SJS 5–2 vs LAK. The YELLOW SOG/assist core and the CAR moneyline lean all landed; Long Shots did not.</p>
+<div class="grid2">
+<div class="card"><h3>Top Props &amp; Inside Info</h3>
+<div class="bar-row"><div class="bar-label"><span class="warn">YELLOW</span><strong>4 / 5</strong></div><div class="bar"><i class="y" style="width:80%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="bad">RED (calibration only)</span><strong>16 hit · 10 miss · 1 DNP</strong></div><div class="bar"><i class="r" style="width:62%"></i></div></div>
+<ul><li>YELLOW hits: Seider SOG (5), Zegras SOG (2), Panarin assist (1G 1A), Celebrini assist (3A). Sole miss: Zuccarello assist (0 pts).</li>
+<li>Inside Info: Seider SOG ✓, Zegras SOG ✓, CAR moneyline YELLOW ✓ (3–2 OT). Soft-matchup Raymond/Seider assists both hit.</li></ul></div>
+<div class="card"><h3>Boards &amp; Long Shots</h3>
+<div class="bar-row"><div class="bar-label"><span>Assists board (YELLOW)</span><strong>2 / 3</strong></div><div class="bar"><i style="width:67%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="good">Goals GREEN</span><strong>2 / 3</strong></div><div class="bar"><i class="g" style="width:67%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="warn">Goals YELLOW</span><strong>7 hit · 6 miss · 1 DNP</strong></div><div class="bar"><i class="y" style="width:54%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span>Long Shots</span><strong>1 / 15</strong></div><div class="bar"><i class="r" style="width:7%"></i></div></div>
+<ul><li>Goals GREEN: DeBrincat ✓ (8 SOG), Jarvis ✓, Celebrini ✗ (3 assists instead — points, not the goal).</li>
+<li>Long Shots: only J.T. Compher scored; both GREEN long shots (Jankowski, Moore) blanked. All-Star: Celebrini was the only one with a game — 0 goals, 3 assists.</li></ul></div>
+</div></section>
+
+<section id="nba"><div class="eyebrow">NBA Cup final · 1 game</div><h2>NBA recap — SAS 84–94 BOS</h2>
+<div class="grid2">
+<div class="card"><h3>Endorsed props 3/3</h3><ul>
+<li><strong class="good">🟢 Wembanyama PRA o35.5 — 45</strong> (30/14/1), the ★ Smacker Gem, cleared easily.</li>
+<li><strong class="good">🟡 Vassell PTS o9.5 — 13</strong> (original o10.5 would also have hit).</li>
+<li><strong class="good">🟡 Castle PTS o14.5 — 15</strong> — the script-gate alt-down from o15.5 is exactly what saved this leg.</li>
+<li>Top 10: empty by design on a 1-game slate — not padded. Form slip (2 legs, −196, below the +400 Lock Party floor, so not a Lock Party slip): <strong>2/2 hit</strong>.</li>
+</ul></div>
+<div class="card"><h3>The rest</h3><ul>
+<li>Value/Edge REDs 4/8: Paul George PTS 22 ✓ / AST 5 ✓, White REB 4 ✓, Tatum AST 7 ✓; Robinson REB 6, Queta REB 5, Tatum PTS 14, Harper PTS 11 ✗.</li>
+<li>Lab: Wemby PTS o30.5 missed at 30 (see hidden misses).</li>
+<li>Game read missed the shape: model had SAS 119–116 (total 235.6); it finished 84–94 (178). The player props survived a game script that never showed up.</li>
+</ul></div>
+</div></section>
+
+<section id="trend"><div class="eyebrow">Running read · tracker updated</div><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3 class="good">What's working</h3><ul>
+<li>Soccer top-end scorer tiers: 🔥 Toney and STRONG Watkins both scored — the same top-tier scorer strength Dec 12 showed (Haaland, Raphinha).</li>
+<li>Hockey YELLOW Top props 4/5 and Inside Info 3/3; assist legs (Panarin, Celebrini) converted again.</li>
+<li>NBA script-gate alt-downs: Castle's step-down turned a miss into a hit; endorsed props 3/3 on a 1-game slate.</li>
+</ul></div>
+<div class="card"><h3 class="bad">What's not working</h3><ul>
+<li>Soccer STRONG moneylines 0/2 and LEAN moneylines 1/5 — five draws in ten games punished every favourite-side read; scorer legs outperformed side legs.</li>
+<li>Long Shots 1/15 (GREEN 0/2) — the wide combo's ~25% expectation did not show on a 4-game slate.</li>
+<li>Availability: Byfield DNP unflagged — second straight carded night with an unflagged DNP (Kaprizov, Dec 12).</li>
+</ul></div>
+</div>
+<div class="note" style="margin-top:14px"><strong>Framework notes — proposals only, nothing auto-applied.</strong> (1) Watch: soccer scorer tiers vs moneyline tiers — two carded nights of scorer strength against side weakness; grade more slates before any tier change. (2) Watch: Long Shots conversion on small slates (4 games) vs big ones. (3) Availability-flag gap is now a two-night pattern — candidate for a pre-lock DNP sweep, Fresh's call. One night never carries a formula change.</div>
+</section>
+
+<footer>Catch-up card built Dec 13, 2026 from the Dec 11 scout reports and DNA input snapshot. Finals verified against the NHL official API score + boxscores (all 4 games final), ESPN NBA scoreboard + summary (final), and ESPN soccer scoreboards/summaries plus web results for Legia–Pogoń and the Saudi scorers (all 10 final). GK-saves rows pending by rule; DNA This Week combos pending on Sunday NFL. Analysis only — soccer tiers are analyst estimates, hockey/NBA thresholds are uncalibrated priors, no value claims.</footer>
+</div></body></html>
