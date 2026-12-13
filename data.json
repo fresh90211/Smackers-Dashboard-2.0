@@ -9,7 +9,7 @@
    32,
    32.25,
    null,
-   "🟡 YELLOW (adjusted) — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap."
+   "🟡 YELLOW (adjusted) — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed."
   ],
   [
    "C. McCaffrey",
@@ -967,11 +967,11 @@
     },
     {
      "label": "Narrative",
-     "text": "feeds early DET passing, Gibbs all-phase touches, TEN chase passing (66% pass rate). Starves late DET passing — Gate-1 clock-kill live at -10; precautionary Gibbs pull likely if blowout."
+     "text": "REBUILT read Dec 13 1:44 AM ET: DET passing vs league-softest TEN pass defense carries the slip (Goff/St. Brown/LaPorta), Tate chase leg hedges. Gibbs limitation argues against clock-kill rushing efficiency — Goff may throw longer into a lead; early blowout with backup-RB clock-kill is the main kill path. Sewell out vs TEN's weak pass rush (2.08 sacks/g) roughly offsets for Goff volume."
     },
     {
      "label": "Injuries",
-     "text": "ADJUSTED Dec 13 1:35 AM ET: Sewell confirmed IR/out. Gibbs questionable (ankle), Pacheco activated Sat leaning sit/limited — true game-time decision, inactives decide. Slip downgraded to ON HOLD; Gibbs legs downgraded, Goff/St. Brown annotated (pass-heavier offset vs protection hit). No re-priced model numbers — downgrade instead of fabricating."
+     "text": "REBUILT Dec 13 1:44 AM ET: Sewell confirmed IR/out. Gibbs questionable (ankle), Pacheco activated Sat leaning sit/limited — assumed limited for slip construction, no Gibbs leg. Backtest: Gibbs missed only 2/67 DET games (2023, tiny sample); no proven touch absorber behind him in 2026, targets redistribute to St. Brown/LaPorta/Jamo. If Gibbs clears at inactives: strong YELLOW/backup at most, never GREEN/🔥 that game."
     },
     {
      "label": "Market/sentiment",
@@ -984,9 +984,9 @@
    ],
    "copyLines": [
     "J. Goff over 249.5 passing yards (-275)",
-    "J. Gibbs over 3.5 receptions (-130)",
-    "C. Tate over 54.5 receiving yards (-300)",
-    "A. St. Brown over 64.5 receiving yards (-250)"
+    "A. St. Brown over 64.5 receiving yards (-250)",
+    "S. LaPorta over 2.5 receptions (-350)",
+    "C. Tate over 54.5 receiving yards (-300)"
    ],
    "game": "TEN @ DET",
    "headers": [
@@ -1005,11 +1005,18 @@
      "170/303/279/313/258 (4/5)"
     ],
     [
-     "J. Gibbs receptions o3.5",
-     "-130",
-     "5.6/3.5",
-     ".852 @4.5",
-     "0/7/4/5/5 (4/5)"
+     "A. St. Brown rec yards o64.5",
+     "-250",
+     "76.8/64.5",
+     ".728 @54.5",
+     "86/98/37/146/61 (4/5)"
+    ],
+    [
+     "S. LaPorta receptions o2.5",
+     "-350 cache",
+     "5.4 tgt/g L5",
+     "hit 4/5 L5, 10/12 season",
+     "o2.5 hit 4/5 L5 · rec yd L5 32/16/62/44/23"
     ],
     [
      "C. Tate rec yards o54.5",
@@ -1017,24 +1024,17 @@
      "106.6/54.5",
      ".695",
      "70/69/58/141/187 (5/5)"
-    ],
-    [
-     "A. St. Brown rec yards o64.5",
-     "-250",
-     "76.8/64.5",
-     ".728 @54.5",
-     "86/98/37/146/61 (4/5)"
     ]
    ],
    "notes": [
-    "⏸️ DOWNGRADED/HELD Dec 13 1:35 AM ET — Sewell confirmed IR/out and Gibbs questionable (Pacheco activated Sat leaning sit/limited). This is no longer a clean conditional: do not treat as live until inactives confirm Gibbs active with no snap limit. KILL: Gibbs inactive/limited → slip OFF, no blind Vaki swap.",
-    "Gibbs receptions leg: original full-workload read downgraded to ON HOLD — model not re-run for Sewell/limited Gibbs, no new fair_p claimed. Goff/St. Brown kept with annotation: pass-heavier offset vs protection hit roughly cancel for volume, efficiency risk noted.",
-    "Gibbs via receptions: rush main o94.5-96.5 fails book bar (.479), TD -599 shorter than price-needed. St. Brown stepped up from -426 rung, still under median 86.",
-    "Concentration advisory: Gibbs 62.8% carries — reliability healthy, fragility questionable.",
-    "Weakest: Gibbs receptions (ankle/snap management), then Tate spike-game L5. Correlation: 3 DET legs share script; Tate hedge.",
-    "Kill: Gibbs inactive/limited/snap count → slip off, no blind Vaki swap. Recheck Fri report + inactives."
+    "🔄 REBUILT BEST-AVAILABLE Dec 13 1:44 AM ET — no ON HOLD. Gibbs questionable (ankle, Pacheco activated Sat leaning sit/limited) + Sewell confirmed IR/out: questionable star assumed limited, Gibbs leg removed, slip rebuilt around the other weapons. Original held slip (Goff o249.5 / Gibbs o3.5 rec / Tate o54.5 / St. Brown o64.5, was ≈+350 conditional) is superseded.",
+    "Injury backtest (mandatory, sample labeled): Gibbs has missed only 2 of 67 DET games in local data, both 2023 as a committee back — tiny sample, NOT a finding, and the 2023 absorber (Montgomery, 26 RB touches/g in those games) is now in Houston. 2026 Gibbs is a 26.3-touch bellcow with no proven absorber (Vaki 5.3 touches/g, Pacheco no 2026 stats, no book props captured for either). Sewell-out evidence is n=1 identifiable game (2025 W18 @ CHI: no protection collapse, Goff 42 att/331 yd). Read: no reason to fade Goff/St. Brown — Gibbs' ~6 targets/g redistribute to St. Brown/LaPorta/Jamo checkdowns (inference, not backtest proof) vs TEN's league-softest pass defense (279.8 yd/g allowed, weak pass rush offsets Sewell).",
+    "New leg: LaPorta o2.5 receptions -350 (Hard Rock Dec 10 11 AM ET cache, pre-news price — re-verify at lock): 5.4 tgt/g L5, hit 4/5 L5, 10/12 season. Jamo o39.5 rec yd -325 was the higher-variance alternative (3/5 L5, floor 28 yd).",
+    "Weakest leg: Tate o54.5 (TEN chase script, spike-game L5) — then LaPorta receptions if DET blows it open early and clock-kill rushing takes over. Correlation: three DET passing legs are one script (DET throws efficiently vs soft TEN pass D, no early clock-kill); Tate is the hedge. Said plainly: single-script slip.",
+    "At inactives: if Gibbs is cleared completely, slip may upgrade with Gibbs back as strong YELLOW/backup at most — just-injured cap, never GREEN/🔥 that game, not back to the original clean form. If Gibbs sits, this rebuilt version stands as-is. Prices past Goff -325 / St. Brown -300 / LaPorta -400 → re-price or shrink, never pad.",
+    "Gibbs via receptions in the original: rush main o94.5-96.5 failed book bar (.479), TD price shorter than price-needed — that read is superseded with the leg."
    ],
-   "slipTitle": "⏸️ ON HOLD pending inactives — Suggested Slip (4 legs, downgraded Dec 13 1:35 AM ET: Sewell IR + Gibbs questionable) · was ≈+350 conditional",
+   "slipTitle": "Suggested Slip (4 legs, REBUILT best-available Dec 13 1:44 AM ET — Gibbs assumed limited, Sewell out) · ≈+227 at Dec 10 cache prices",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "TEN @ DET — Sun Dec 13, 2026 · 1:00 PM ET · Ford Field (indoor)"
   },
@@ -1058,7 +1058,7 @@
     },
     {
      "label": "Injuries",
-     "text": "ADJUSTED Dec 13 1:35 AM ET: Swift questionable (knee, limited all week), outlook optimistic, no clearance — Monangai leg conditional on Swift limited/out. Loveland out."
+     "text": "REBUILT Dec 13 1:44 AM ET: Swift questionable (knee, limited all week), outlook optimistic, no clearance — assumed limited, Monangai leg in as best-available. Swift full-go at inactives → 3-leg variant; Swift strong YELLOW at most (just-injured cap). Loveland out."
     },
     {
      "label": "Caleb",
@@ -1117,13 +1117,12 @@
     ]
    ],
    "notes": [
-    "⚠️ ANNOTATED Dec 13 1:35 AM ET — Swift questionable (knee, limited all week) but Saturday-night outlook optimistic. Monangai attempts leg is conditional, not clean: Swift full-go → drop leg 4, 3-leg version. Swift All-Star GREEN downgraded to YELLOW in this push.",
+    "🔄 BEST-AVAILABLE Dec 13 1:44 AM ET — no conditional limbo. Swift questionable (knee, limited all week, Saturday-night outlook optimistic, no clearance): assumed limited for slip construction, Monangai attempts leg is IN as the absorption leg. Variant if Swift is full-go at inactives: drop leg 4 → 3-leg +398 (Williams pass yds/TDs + Odunze), and Swift himself grades strong YELLOW at most that game (just-injured cap, never GREEN/🔥). Swift All-Star GREEN already downgraded to YELLOW.",
     "Excluded Odunze receptions o3.5 (wind rule, fair .834 not credible vs -130) and Monangai TD (no edge).",
-    "Weakest Monangai attempts: needs Swift limited + clock-kill. Swift full Friday → drop to 3-leg +398, don't force.",
-    "Correlation: Williams/Odunze early pass script; Monangai hedge.",
-    "Kill: Swift full-go (leg4), wind 20+/storm, Caleb/Odunze inactive."
+    "Weakest: Monangai attempts — needs Swift limited + clock-kill script. Correlation: Williams/Odunze early pass script; Monangai hedge.",
+    "Kill: wind 20+/storm, Caleb/Odunze inactive. Swift full-go does not kill the slip — it switches to the 3-leg variant above."
    ],
-   "slipTitle": "Suggested Slip (4 legs — leg 4 CONDITIONAL on Swift limited/out, annotated Dec 13 1:35 AM ET) · +589",
+   "slipTitle": "Suggested Slip (4 legs, BEST AVAILABLE assuming Swift limited — Dec 13 1:44 AM ET) · +589",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "CHI @ MIA — Sun Dec 13, 2026 · 1:00 PM ET · Hard Rock Stadium"
   },
@@ -1319,7 +1318,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Tuten (ankle/foot) and Parker Washington (shoulder) limited Thursday after missing two games — designations Saturday, neither a lock; JAX signed J.K. Dobbins for backfield depth. Meyers (ankle) limited. JAX down LT Walker Little and CB Jarrian Jones (IR), possibly to a fourth left tackle. PIT: Dowdle in concussion protocol (Warren share swing), Metcalf/Warren/Freiermuth clean."
+     "text": "UPDATED Dec 13 1:44 AM ET: Meyers full practice Sat, no designation — cleared. Parker Washington OUT, Tuten questionable (ankle/foot), Dobbins active for depth. JAX down LT Walker Little and CB Jarrian Jones (IR). PIT: Dowdle questionable (concussion/illness) — Warren share swing; Metcalf/Warren/Freiermuth clean."
     },
     {
      "label": "Market/sentiment/stakes",
@@ -1375,13 +1374,14 @@
     ]
    ],
    "notes": [
+    "✅ UPDATED Dec 13 1:44 AM ET: Meyers practiced full Saturday, off the injury report, no designation for Monday — conditional removed, leg live as best-available. Parker Washington OUT (shoulder), so Meyers' expanded role stands. Tuten questionable, Dowdle questionable (concussion/illness) — Warren share re-check Monday. Prices still illustrative until Monday lines post.",
     "Price honesty: two legs have no Hard Rock line in the Dec 10 cache (Warren attempts, Meyers receptions) and copy at price-needed (+20% edge) — combined +788 is illustrative until real lines post; re-price at lineup lock. Book legs are cached Dec 10 Hard Rock prices.",
     "Concentration: Warren 58.6% of team carries — reliability marker under the Dec 11 flip, but fair_p .750 is capped and the 0.75+ bucket historically hits ~53%, not 75%. Advisory named, leg kept for rain-script volume.",
     "Weakest: Meyers — ankle limited Thursday, price-needed, L5 median (4) sits under the line, and a full Parker Washington return cuts his share. The leg rests on the last two games (6, 9 catches) with Washington out and the short-area rain script.",
     "Correlation: Freiermuth + Rudolph completions are the same PIT short-pass game (positive); Warren attempts mildly offsets (run volume vs pass volume); Meyers is the JAX-side leg and needs the game to stay within reach. One-game slip — shared script, said plainly.",
     "Kill: Meyers inactive or on a snap count → slip off (do not swap in a TD leg). Washington full-go plus Meyers limited → drop Meyers, 3-leg version only. Dowdle clears protocol with a real share → re-price Warren. Weather clears dry → rain script is load-bearing, rebuild. Prices past Freiermuth -140 / Rudolph completions -240 → pass."
    ],
-   "slipTitle": "Suggested Slip (4 legs, conditional on Meyers active) · +788 illustrative",
+   "slipTitle": "Suggested Slip (4 legs — Meyers CLEARED Sat, conditional removed Dec 13 1:44 AM ET) · +788 illustrative, re-price Mon",
    "tag": "🏷️ Monday Night Football spotlight — Deep Dive built early by request (not a Lab qualifier)",
    "title": "PIT @ JAX — Mon Dec 14, 2026 · 8:15 PM ET · EverBank Stadium"
   }
@@ -1648,7 +1648,7 @@
         "game": "TEN @ DET",
         "line": "o249.5",
         "market": "pass yards",
-        "note": "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
+        "note": "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
         "player": "J. Goff",
         "price": -275,
         "section": "Conviction Lab",
@@ -1687,7 +1687,7 @@
         "game": "TEN @ DET",
         "line": "anytime TD",
         "market": "anytime TD",
-        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
+        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
         "player": "J. Gibbs",
         "price": -599,
         "section": "Conviction Lab",
@@ -2034,7 +2034,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dynamic injury adjustments applied Dec 13 1:35 AM ET: Gibbs legs ON HOLD (Sewell IR + Gibbs questionable), Waller GREEN→YELLOW, Swift/Monangai annotated, Fannin conditional removed (cleared), Judkins already reflected. Model numbers not re-run — lights/status downgraded instead of fabricating fair_p.",
+  "🔄 Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -5834,7 +5834,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-13T06:42:00",
+    "asOf": "2026-12-13T06:44:33",
     "date": "2026-12-13",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -9060,7 +9060,7 @@
     "label": "NFL",
     "rows": [
      {
-      "affects": "DET backfield and the TEN @ DET read; Deep Dive slip rebuilt best-available without a Gibbs leg (assumed limited). Sewell out tempers the blowout script. If Gibbs clears at inactives: strong YELLOW/backup at most, not GREEN. Adjustment applied in this push: ON HOLD pending inactives (light downgraded, 🔥 removed).",
+      "affects": "DET backfield and the TEN @ DET read; Deep Dive slip rebuilt best-available without a Gibbs leg (assumed limited). Sewell out tempers the blowout script. If Gibbs clears at inactives: strong YELLOW/backup at most, not GREEN. Adjustment applied in this push: YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him.",
       "answer": "Sunday inactives / early lock",
       "changed": "Pacheco activated from IR Saturday — roster tell leaning Gibbs toward sitting or limited. Sewell placed on IR Saturday.",
       "detail": "Ankle",
@@ -9126,7 +9126,7 @@
    0.701,
    1.2,
    0,
-   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
+   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
    -599
   ],
   [
@@ -9140,7 +9140,7 @@
    0.685,
    108.7,
    0,
-   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
+   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
    -426
   ],
   [
@@ -9154,7 +9154,7 @@
    0.346,
    0.4,
    0,
-   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives.",
+   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap).",
    100
   ],
   [
@@ -9168,7 +9168,7 @@
    0.134,
    34.6,
    0,
-   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives.",
+   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap).",
    185
   ],
   [
@@ -9210,7 +9210,7 @@
    0.871,
    311.6,
    1,
-   "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
+   "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
    -275
   ],
   [
@@ -9224,7 +9224,7 @@
    0.456,
    1.5,
    0,
-   "✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
+   "✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
    -300
   ],
   [
@@ -9378,7 +9378,7 @@
    0.728,
    76.8,
    0,
-   "Opp pass #20 · de-shifted (scout 0.637) · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall.",
+   "Opp pass #20 · de-shifted (scout 0.637) · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
    -426
   ],
   [
@@ -9392,7 +9392,7 @@
    0.347,
    0.4,
    0,
-   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is) · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall.",
+   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is) · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
    -140
   ],
   [
@@ -9537,10 +9537,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 215,
+  "buildNumber": 217,
   "dynamicAdjustments": {
    "applied": [
-    "hold:Gibbs (allstar,dna,injuryWatch,lab,q1)",
+    "downgrade:Gibbs (allstar,dna,injuryWatch,lab,q1)",
     "downgrade:Waller (daily,dna,injuryWatch,lockParty,top10)",
     "downgrade:Swift (allstar,injuryWatch)",
     "annotate:Monangai (lab,q1)",
@@ -9550,16 +9550,17 @@
     "annotate:St. Brown (lab,q1)",
     "deepDive:TEN @ DET",
     "deepDive:ATL @ CLE",
-    "deepDive:CHI @ MIA"
+    "deepDive:CHI @ MIA",
+    "deepDive:PIT @ JAX"
    ],
    "date": "2026-12-13",
-   "summary": "Dynamic injury adjustments applied Dec 13 1:35 AM ET: Gibbs legs ON HOLD (Sewell IR + Gibbs questionable), Waller GREEN→YELLOW, Swift/Monangai annotated, Fannin conditional removed (cleared), Judkins already reflected. Model numbers not re-run — lights/status downgraded instead of fabricating fair_p.",
-   "updatedAt": "2026-12-13T01:35:00-05:00"
+   "summary": "Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented.",
+   "updatedAt": "2026-12-13T01:44:00-05:00"
   },
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET</b> Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Injury Watch at the bottom of the dashboard — 5 names being watched today. Smackers DNA updated — 3 Value slips, 3 Bando groups, 0 Risk legs.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 5 names being watched today.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -12376,17 +12377,17 @@
     [
      "J. Gibbs rush yds",
      108.7,
-     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap."
+     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed."
     ],
     [
      "J. Goff pass yds",
      311.6,
-     "⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall."
+     "⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added)."
     ],
     [
      "A. St. Brown rec yds",
      76.8,
-     "⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall."
+     "⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added)."
     ]
    ]
   ],
@@ -12409,7 +12410,7 @@
     [
      "K. Monangai rush yds",
      34.6,
-     "⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives."
+     "⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap)."
     ]
    ]
   ],
@@ -18526,5 +18527,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-13T01:41:38.472736-05:00"
+ "updatedAt": "2026-12-13T01:44:12.370019-05:00"
 }
