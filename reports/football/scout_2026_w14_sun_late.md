@@ -1,6 +1,6 @@
 # Smackers Grid Iron — Sunday late lock
 
-Season 2026, Week 14 | run 2026-12-13T01:59:16 | scope `sun_late`
+Season 2026, Week 14 | run 2026-12-13T19:21:57 | scope `sun_late`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 3 games)
@@ -21,7 +21,7 @@ _Bars: rushing at/above expected rate · leans ≥75% hit rate · totals within 
 - **C.McCaffrey (SF) rush attempts over 13.5** — fair_p 0.415 [YELLOW] | LA @ SF
 - **B.Corum (LA) rush attempts over 13.5** — fair_p 1.000 [GREEN] | LA @ SF
 - **O.Hampton (LAC) rush yards over 64.5** — fair_p 0.455 [YELLOW] | LAC @ LV
-- **Z.Charbonnet (SEA) rush yards over 64.5** — fair_p 0.843 [GREEN] | NYG @ SEA
+- **Z.Charbonnet (SEA) rush yards over 64.5** — fair_p 0.803 [GREEN] | NYG @ SEA
 - **B.Corum (LA) rush yards over 64.5** — fair_p 0.938 [GREEN] | LA @ SF
 
 ### Mismatch moneyline leans (model ≥ 0.75)
@@ -31,7 +31,7 @@ _Bars: rushing at/above expected rate · leans ≥75% hit rate · totals within 
 ### Totals — unbiased on average, noisy per game
 
 - LAC @ LV: projected total 46.0 (typical range 34.0-58.0)
-- NYG @ SEA: projected total 50.0 (typical range 38.0-62.0)
+- NYG @ SEA: projected total 51.1 (typical range 39.1-63.1)
 - LA @ SF: projected total 50.1 (typical range 38.1-62.1)
 
 ## Soft-matchup targets (🎯) — scoring props vs bottom-10 defenses
@@ -186,7 +186,7 @@ SSA slips:
 
 ### NYG @ SEA — Sunday 16:25 ET [LOCKED]
 
-Model: **SEA +17.0** (p=0.90) | total **50.0** | 1H: SEA +9.3 / 26.0
+Model: **SEA +17.3** (p=0.90) | total **51.1** | 1H: SEA +9.5 / 26.6
 
 MIE battles (delta, + favors SEA):
 - pressure on QB: +0.038 (H +0.307 / A +0.269)
@@ -195,8 +195,7 @@ MIE battles (delta, + favors SEA):
 - explosive pass rate: -0.011 (H +0.075 / A +0.086)
 Defense tiers: SEA: neutral/tight/stonewall; NYG: porous/leaky/neutral
 Venue: Lumen Field (Seattle, WA)
-- EPF: wind 6 mph forecast x 0.65 exposure = 4 eff (neutral)
-- EPF: rain likely (p=68%) — run-lean shift, catch-rate dip
+- EPF: weather unavailable — venue layer only
 
 Team DNA (scheme DNA: 2023-2025 pbp; personnel: trailing-4wk form):
 - **SEA offense** [balanced, up-tempo, conservative-4th] — Mike Macdonald / OC Brian Fleury (defensive HC; reigning Super Bowl champ; new OC)
@@ -206,18 +205,18 @@ Team DNA (scheme DNA: 2023-2025 pbp; personnel: trailing-4wk form):
 - **SEA defense** [neutral] — EPA/db allowed -0.003, EPA/rush allowed -0.034, RZ trip TD% allowed 54%
 - **NYG defense** [neutral] — EPA/db allowed 0.062, EPA/rush allowed 0.067, RZ trip TD% allowed 61%
 Script: **SEA-controlled** (garbage-time risk 0.51; GARBAGE-TIME FLAG)
-  _garbage-time bump: NYG pass rate -> 62% (RZ TD% allowed 61%%, margin +17.0)_
-  expected pass rate: SEA 52% (lead 65% / neutral 30% / trail 4%)
-  expected pass rate: NYG 63% (lead 4% / neutral 30% / trail 65%)
+  _garbage-time bump: NYG pass rate -> 62% (RZ TD% allowed 61%%, margin +17.3)_
+  expected pass rate: SEA 51% (lead 66% / neutral 30% / trail 4%)
+  expected pass rate: NYG 63% (lead 4% / neutral 30% / trail 66%)
 DNA edges (mechanism-first):
 - [moderate, z=+0.94] **SEA run game** — favors SEA offense (SEA runs 41% of the time (pass rate 0.593, balanced); opponent run D allows +0.067 EPA/rush (soft) — expect RB volume) | players: Z.Charbonnet
-- [moderate, z=-0.62] **SEA game script** — favors NYG defense (anticipated script moves SEA to 52% pass (DNA 59%): leading script -> clock-killing run volume) | players: Z.Charbonnet
+- [moderate, z=-0.64] **SEA game script** — favors NYG defense (anticipated script moves SEA to 51% pass (DNA 59%): leading script -> clock-killing run volume) | players: Z.Charbonnet
 - [mild, z=+0.50] **SEA short-area passing** — favors SEA offense (SEA throws short 71% of attempts; vs a leaky coverage unit the TE/slot eats underneath) | players: A.Barner
 - [mild, z=+0.46] **NYG short-area passing** — favors NYG offense (NYG throws short 73% of attempts; vs a tight coverage unit the TE/slot eats underneath) | players: I.Likely
 - [mild, z=-0.43] **NYG deep passing** — favors SEA defense (NYG throws deep 10.2% (league 10.9%); opponent allows 7.9% explosive passes — chunk plays capped) | players: M.Nabers
 - [mild, z=-0.42] **NYG pass protection** — favors SEA defense (opponent generates pressure on 22.6% of dropbacks (average rush); vs a 59% pass team the QB efficiency drags and check-downs rise) | players: C.Skattebo
 - [mild, z=+0.33] **SEA pass game** — favors SEA offense (SEA passes 59% (balanced); opponent coverage allows +0.062 EPA/dropback (leaky) — expect dropback volume) | players: J.Smith-Njigba, A.Barner
-- [mild, z=-0.30] **NYG pass game** — favors SEA defense (NYG passes 59% (balanced); opponent coverage allows -0.003 EPA/dropback (tight) — coverage edge blunts the volume) | players: M.Nabers, I.Likely
+- [mild, z=+0.31] **NYG game script** — favors NYG offense (anticipated script moves NYG to 63% pass (DNA 59%): trailing script -> volume for pass-catchers) | players: M.Nabers, C.Skattebo
 Red-zone watch [SEA]:
   - A.Barner (+0.006 TD prob): SEA throws 50% in the red zone; opponent allows TDs on 61% of RZ trips (league 58%)
   - C.Kupp (+0.006 TD prob): SEA throws 50% in the red zone; opponent allows TDs on 61% of RZ trips (league 58%)
@@ -231,14 +230,14 @@ _DNA reported separately; projections use MIE/EPF only (dna.blend_into_projectio
 Prop DNA — top set (QB x coach x team-DNA x defense-DNA x script):
 - **SEA QB: Sam Darnold** [balanced]
   why: Sam Darnold QB (balanced) vs NYG coverage (+0.062 EPA/db, pressure 20%)
-  WR1 **J.Smith-Njigba** (tgt share 30%): rec mean 4.4 vs 4.5 (fair_p 0.484); yds mean 74.5 vs 54.5 (fair_p 0.514)
+  WR1 **J.Smith-Njigba** (tgt share 30%): rec mean 4.5 vs 4.5 (fair_p 0.527); yds mean 74.5 vs 54.5 (fair_p 0.514)
     why: J.Smith-Njigba target share 30%; NYG coverage allows +0.062 EPA/db
-  RB **Z.Charbonnet** [GREEN]: att mean 19.0 vs 13.5 (fair_p 0.898); yds mean 92.2 vs 64.5 (fair_p 0.843)
-    why: Z.Charbonnet projects 19.0 carries (script 48% run); has goal-line role; NYG run D allows +0.067 EPA/rush
+  RB **Z.Charbonnet** [GREEN]: att mean 19.0 vs 13.5 (fair_p 0.898); yds mean 88.7 vs 64.5 (fair_p 0.803)
+    why: Z.Charbonnet projects 19.0 carries (script 49% run); has goal-line role; NYG run D allows +0.067 EPA/rush
   Defense grade: **NYG 41/100** — NYG grades 41/100 vs SEA (balanced-leaning offense): run_d -2.0, red_zone -0.6
 - **NYG QB: J.J. McCarthy** [balanced] (REPLACEMENT PRIOR)
   why: J.J. McCarthy QB (balanced) vs SEA coverage (-0.003 EPA/db, pressure 23%)
-  TE **I.Likely** [YELLOW]: rec mean 6.0 vs 4.5 (fair_p 0.822); yds mean 69.4 vs 54.5 (fair_p 0.499)
+  TE **I.Likely** [YELLOW]: rec mean 6.1 vs 4.5 (fair_p 0.851); yds mean 69.4 vs 54.5 (fair_p 0.499)
     why: J.J. McCarthy targets TEs 20%; scheme dials 29%; SEA allows +0.306 EPA on TE targets
   Defense grade: **SEA 58/100** — SEA grades 58/100 vs NYG (pass-leaning offense): red_zone +0.9, pressure +0.7
 Top anytime-TD candidates:
@@ -246,7 +245,7 @@ Top anytime-TD candidates:
 - **I.Likely** (NYG rec_tds, fair_p 0.486) [🛡️#3]: script SEA-controlled
 _Prop DNA reported separately; projections use MIE/EPF only (prop_dna.blend_into_projections=false)_
 
-Inactives [NYG]: out: —; questionable: Tyrone Tracy Jr., Korie Black. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
+Inactives [NYG]: out: —; questionable: Korie Black. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
 Inactives [SEA]: out: Abraham Lucas, Nehemiah Pritchett; questionable: Jarran Reed, Michael Dickson, Quenton Nelson. (weekly practice report + weekly roster reserve list — NOT official gameday inactives)
 
 Props (lines are **reference lines**, not market lines):
@@ -254,38 +253,38 @@ Props (lines are **reference lines**, not market lines):
 | Player | Pos | Market | Line | Fair P(over) | Proj mean | Book | Flags | Opp Def |
 |---|---|---|---|---|---|---|---|---|
 | J.Smith-Njigba | WR | rec_yds | 54.5 | 0.514 | 74.5 | model-only (price-needed mode) | GATE ALT-UP — R10 concentration reliability: caution leg at fair_p 0.514 (54-59% hit); mean/line 1.52; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 35.4% >= 28%, rec/rec_yds x0.95; concentration reliability: proj 29.7% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
-| E.Wilson | RB | rush_yds | 64.5 | 0.512 | 69.1 | model-only (price-needed mode) | GATE ALT-UP — R10 concentration reliability: caution leg at fair_p 0.512 (54-59% hit); mean/line 1.07; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 40.8% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
-| Z.Charbonnet | RB | rush_yds | 64.5 | 0.843 | 92.2 | model-only (price-needed mode) | GATE ADVISORY — suggest step down: fair_p 0.75+ bucket hits 53%, not 80%; mean/line 1.43; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 57.3% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| J.Smith-Njigba | WR | receptions | 4.5 | 0.527 | 4.5 | model-only (price-needed mode) | GATE ALT-UP — R10 concentration reliability: caution leg at fair_p 0.527 (54-59% hit); mean/line 1.11; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 35.4% >= 28%, rec/rec_yds x0.95; concentration reliability: proj 29.7% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | Z.Charbonnet | RB | rush_att | 13.5 | 0.898 | 19.0 | model-only (price-needed mode) | GATE ADVISORY — suggest step down: fair_p 0.75+ bucket hits 53%, not 80%; mean/line 1.41; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 57.3% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | Z.Charbonnet | RB | rush_tds | 0.5 | 0.513 | 0.7 | model-only (price-needed mode) | mean/line 1.40; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
-| J.Smith-Njigba | WR | receptions | 4.5 | 0.484 | 4.4 | model-only (price-needed mode) | mean/line 1.09; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 35.4% >= 28%, rec/rec_yds x0.95; concentration reliability: proj 29.7% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| Z.Charbonnet | RB | rush_yds | 64.5 | 0.803 | 88.7 | model-only (price-needed mode) | GATE ADVISORY — suggest step down: fair_p 0.75+ bucket hits 53%, not 80%; mean/line 1.38; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 57.3% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | J.McCarthy | QB | pass_tds | 1.5 | 0.470 | 1.6 | model-only (price-needed mode) | mean/line 1.07; explosive-variance x1.35 on pass_yds (EPA mute, neutral explosives) | — |
+| E.Wilson | RB | rush_yds | 64.5 | 0.470 | 66.5 | model-only (price-needed mode) | mean/line 1.03; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 40.8% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| I.Likely | TE | receptions | 4.5 | 0.851 | 6.1 | model-only (price-needed mode) | GATE ADVISORY — suggest step down: fair_p 0.75+ bucket hits 53%, not 80%; mean/line 1.00; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 28.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | E.Wilson | RB | rush_att | 13.5 | 0.475 | 13.5 | model-only (price-needed mode) | mean/line 1.00; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 40.8% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | I.Likely | TE | rec_tds | 0.5 | 0.486 | 0.7 | model-only (price-needed mode) | GATE ALT-DOWN — R9 hard defense (🛡️) at fair_p 0.486 in 0.40-0.50 (15.9% hit); mean/line 1.40; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#3 |
-| I.Likely | TE | receptions | 4.5 | 0.822 | 6.0 | model-only (price-needed mode) | GATE ALT-DOWN — R15 mean/line 0.99 < 1.00 floor (ratio <1.00 band hits 31.6% among kept rows); GATE ADVISORY — suggest step down: fair_p 0.75+ bucket hits 53%, not 80%; mean/line 0.99; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 28.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | I.Likely | TE | rec_yds | 54.5 | 0.499 | 69.4 | model-only (price-needed mode) | GATE ALT-DOWN — R15 mean/line 0.94 < 1.00 floor (ratio <1.00 band hits 31.6% among kept rows); mean/line 0.94; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 28.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | M.Fields | WR | rec_yds | 54.5 | 0.346 | 55.2 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.346 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 1.13; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | M.Nabers | WR | rec_yds | 54.5 | 0.371 | 51.6 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.371 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 1.05; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | C.Skattebo | RB | rush_att | 13.5 | 0.393 | 12.7 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.393 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.94; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 59.0% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| M.Nabers | WR | receptions | 4.5 | 0.289 | 3.7 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.289 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.91; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | J.McCarthy | QB | pass_yds | 249.5 | 0.368 | 225.5 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.368 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.90; explosive-variance x1.35 on pass_yds (EPA mute, neutral explosives) | — |
 | S.Darnold | QB | pass_yds | 249.5 | 0.354 | 224.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.354 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.90; short form window (2 games) — high variance; blended to replacement | — |
-| M.Nabers | WR | receptions | 4.5 | 0.259 | 3.6 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.259 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.89; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
+| M.Fields | WR | receptions | 4.5 | 0.195 | 3.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.195 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.81; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | J.Smith-Njigba | WR | rec_tds | 0.5 | 0.363 | 0.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.363 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.80; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; WR1/WR2 redistribution prior (WEAK, n=1 injury-contaminated): WR1 trailing share 35.4% >= 28%, rec/rec_yds x0.95 | 🎯#29 |
 | C.Skattebo | RB | rush_tds | 0.5 | 0.338 | 0.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.338 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.80; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#10 |
 | C.Kupp | WR | rec_tds | 0.5 | 0.316 | 0.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.316 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.80; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | 🎯#29 |
-| M.Fields | WR | receptions | 4.5 | 0.175 | 3.2 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.175 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.79; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | S.Darnold | QB | pass_tds | 1.5 | 0.288 | 1.1 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.288 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.73; short form window (2 games) — high variance; blended to replacement | — |
 | D.Mooney | WR | rec_yds | 54.5 | 0.198 | 34.6 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.198 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.71; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
-| C.Skattebo | RB | rush_yds | 64.5 | 0.190 | 42.6 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.190 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.66; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 59.0% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| A.Barner | TE | receptions | 4.5 | 0.308 | 3.9 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.308 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.64; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 25.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| C.Skattebo | RB | rush_yds | 64.5 | 0.177 | 41.0 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.177 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.64; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 59.0% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | A.Barner | TE | rec_yds | 54.5 | 0.319 | 46.6 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.319 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.63; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 25.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
-| A.Barner | TE | receptions | 4.5 | 0.273 | 3.7 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.273 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.61; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; concentration reliability: proj 25.5% of team targets >= 25% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | E.Wilson | RB | rush_tds | 0.5 | 0.295 | 0.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.295 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.60; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | M.Fields | WR | rec_tds | 0.5 | 0.276 | 0.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.276 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.60; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#3 |
 | M.Nabers | WR | rec_tds | 0.5 | 0.249 | 0.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.249 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.60; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#3 |
 | C.Kupp | WR | rec_yds | 54.5 | 0.142 | 27.9 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.142 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.57; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
-| C.Skattebo | RB | receptions | 4.5 | 0.097 | 3.1 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.097 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.55; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
+| C.Skattebo | RB | receptions | 4.5 | 0.111 | 3.2 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.111 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.57; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | C.Kupp | WR | receptions | 4.5 | 0.000 | 2.0 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.49; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
-| D.Mooney | WR | receptions | 4.5 | 0.000 | 1.9 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.47; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
+| D.Mooney | WR | receptions | 4.5 | 0.000 | 2.0 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.49; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | Z.Charbonnet | RB | receptions | 4.5 | 0.000 | 2.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.43; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | C.Skattebo | RB | rec_yds | 54.5 | 0.165 | 28.2 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.165 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.41; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | A.Barner | TE | rec_tds | 0.5 | 0.184 | 0.2 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.184 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.40; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | 🎯#29 |
@@ -293,7 +292,7 @@ Props (lines are **reference lines**, not market lines):
 | P.Mafah | RB | rush_att | 13.5 | 0.001 | 5.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.001 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.39; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 24.5% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | R.Shaheed | WR | rec_yds | 54.5 | 0.092 | 18.8 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.092 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.38; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | Z.Charbonnet | RB | rec_yds | 54.5 | 0.108 | 22.1 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.108 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.32; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
-| P.Mafah | RB | rush_yds | 64.5 | 0.065 | 18.4 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.065 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.29; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 24.5% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
+| P.Mafah | RB | rush_yds | 64.5 | 0.064 | 17.7 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.064 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.27; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives); concentration reliability: proj 24.5% of team carries >= 20% (bell-cow usage — feedback study: caution legs hit 42.1% vs 23.9% pool; shared-slip bar still applies, max 1 slip/game); SHARED-LEG BAR (max 1 slip/game — concentration reliability) | — |
 | E.Wilson | RB | receptions | 4.5 | 0.000 | 1.5 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.27; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | P.Mafah | RB | receptions | 4.5 | 0.000 | 1.3 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.000 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.23; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 | P.Mafah | RB | rush_tds | 0.5 | 0.130 | 0.1 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.130 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.20; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | 🛡️#10 |
@@ -302,7 +301,12 @@ Props (lines are **reference lines**, not market lines):
 | E.Wilson | RB | rec_yds | 54.5 | 0.056 | 11.1 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.056 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.16; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR | — |
 | P.Mafah | RB | rec_yds | 54.5 | 0.042 | 8.5 | model-only (price-needed mode) | GATE STAY-AWAY — R14 fair_p 0.042 < 0.40 floor (fair_p <0.40 bucket hits 18.6%); mean/line 0.12; short form window (1 games) — high variance; blended to replacement; replacement-prior QB check-down shift (W10 TNF prior, n=1): targets x1.35 TE / x1.25 RB / x0.90 WR; explosive-variance x1.35 on rec_yds (EPA mute, neutral explosives) | — |
 
-SSA slips: none passed gating this pass.
+SSA slips:
+- **NYG @ SEA** (joint fair p=0.879, fair 1.14): qualifies at >= **1.37 (-274)**
+  - Z.Charbonnet rush_att over 13.5 (fair p=0.898)
+  - I.Likely receptions over 4.5 (fair p=0.851)
+  - Gate 1 sourced to market spread +9.5 via hardrockbet
+  - Rule 3: slip is +EV (20% edge) at book price >= 1.37 (-274). Evaluate against your book at ticket time; books shade SGP prices for correlation.
 
 ### LA @ SF — Sunday 16:25 ET [LOCKED]
 
@@ -315,7 +319,7 @@ MIE battles (delta, + favors SF):
 - explosive pass rate: +0.005 (H +0.068 / A +0.063)
 Defense tiers: SF: ferocious/neutral/neutral; LA: porous/lockdown/stonewall
 Venue: Levi's Stadium (Santa Clara, CA)
-- EPF: wind 9 mph forecast x 0.35 exposure = 3 eff (neutral)
+- EPF: weather unavailable — venue layer only
 
 Team DNA (scheme DNA: 2023-2025 pbp; personnel: trailing-4wk form):
 - **SF offense** [balanced, conservative-4th] — Kyle Shanahan / OC Klay Kubiak (Shanahan-tree outside-zone + play-action; calls plays)
@@ -450,7 +454,7 @@ _⭐ = prop faces a bottom-10 defense — the special-slip core (1 row)._
 ---
 ## Honest limitations
 
-- **Script gate (feedback study, Dec 10, 2026):** the gate ran BEFORE form ranked legs — stale-team void, fair_p <0.30 floor, Q1-TD exclusion, wind on receptions. This slate: 0 stale-team rows voided, 110 stay-away, 13 alt-down, 4 alt-up, 72 de-shifted, 6 advisory (concentration-caution legs at fair_p >=0.75 kept at their carded line with a suggested step-down note — Fresh, Dec 11). Props are ranked by model-mean / book-line ratio first, fair_p second; fair_p is a ranker only, never a probability (the >=0.75 bucket hits 53%). Game script does NOT gate prop hit rates — it stays for slip correlation only.
+- **Script gate (feedback study, Dec 10, 2026):** the gate ran BEFORE form ranked legs — stale-team void, fair_p <0.30 floor, Q1-TD exclusion, wind on receptions. This slate: 0 stale-team rows voided, 110 stay-away, 12 alt-down, 4 alt-up, 72 de-shifted, 6 advisory (concentration-caution legs at fair_p >=0.75 kept at their carded line with a suggested step-down note — Fresh, Dec 11). Props are ranked by model-mean / book-line ratio first, fair_p second; fair_p is a ranker only, never a probability (the >=0.75 bucket hits 53%). Game script does NOT gate prop hit rates — it stays for slip correlation only.
 - All config thresholds are **priors**, not calibrated findings, until the backtest harness says otherwise.
 - Prop lines are fixed **reference lines**, not market lines; fair probabilities are model-only until an odds feed is attached.
 - Never presented as +EV: without a no-vig market comparison the engine reports the **price needed** for a +20% edge.
