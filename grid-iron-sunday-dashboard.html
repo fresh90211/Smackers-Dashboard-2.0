@@ -105,7 +105,7 @@ details.specialsMore{margin:6px 0 12px}details.specialsMore summary{cursor:point
 
 /* Deep Scout Report Archive */
 .archiveTabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.archiveTabs button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700}
+.archiveTabs button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;min-height:44px}
 .archiveTabs button[aria-selected=true]{background:var(--teal);color:#03211f;border-color:var(--teal)}
 .archiveRow{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:8px 0}
 .archiveRow:hover{border-color:var(--teal)}
@@ -120,7 +120,31 @@ details.specialsMore{margin:6px 0 12px}details.specialsMore summary{cursor:point
 .archiveMeta{display:block;color:var(--mut);font-size:14px}
 .archiveGo{flex:0 0 auto;font-weight:800;color:var(--acc);white-space:nowrap}
 @media(max-width:560px){.archiveRow{flex-wrap:wrap}.archiveGo{margin-left:auto}}
-.reportsDay{margin-top:18px}.reportsDay h3{margin-bottom:4px}
+.archiveRow.latest{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.archiveRow.selected{border-color:var(--acc)}
+.latestTag{display:inline-block;background:var(--teal);color:#03211f;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-left:8px;vertical-align:2px}
+.reportCardFrame{width:100%;height:82vh;min-height:520px;border:1px solid var(--line);border-radius:14px;background:#0a0f14;margin:10px 0}
+.archiveHistHead{margin:20px 0 4px}
+/* Injury Watch (Fresh, Dec 13) — report-card visual style, under DNA */
+.injuryCard{border:1px solid var(--line);border-top:3px solid var(--acc);background:linear-gradient(150deg,#171208,var(--panel) 55%);border-radius:16px;padding:18px;margin:14px 0}
+.injuryCard h2{color:var(--head);font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:30px;line-height:1.05;margin:.05em 0 .15em}
+.injuryTabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.injuryTabs button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:999px;padding:8px 18px;font-weight:800;min-height:44px}
+.injuryTabs button[aria-selected=true]{background:var(--acc);color:#241300;border-color:var(--acc)}
+.injuryRow{display:grid;grid-template-columns:190px 1fr;gap:6px 18px;border:1px solid var(--line);background:rgba(16,26,32,.72);border-radius:12px;padding:14px 16px;margin:8px 0}
+.injuryWho b{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:26px;letter-spacing:.01em;color:var(--head);display:block;line-height:1.05}
+.injuryWho span{color:var(--mut);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.statusChip{display:inline-block;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;margin:6px 0 4px}
+.statusChip.q{background:#3a2c07;color:#f2c14e;border:1px solid #8a6d1d}
+.statusChip.out{background:#3d1a10;color:#ffb26b;border:1px solid #8a3b1d}
+.statusChip.ok{background:#0d2b1c;color:#5fe3a1;border:1px solid #1f6b45}
+.statusChip.dtd{background:#14222a;color:var(--teal);border:1px solid var(--line)}
+.injuryDetail{color:var(--mut);font-size:14px}
+.injuryFacts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px 18px}
+.injuryFacts div{min-width:0}
+.injuryFacts b{display:block;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
+.injuryFacts p{margin:0;font-size:14px;line-height:1.45}
+@media(max-width:760px){.injuryRow{grid-template-columns:1fr}.injuryFacts{grid-template-columns:1fr}}
 .reportViewer{border:1px solid var(--teal);border-radius:14px;background:var(--panel);padding:18px;margin:14px 0}
 .reportViewerHead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;border-bottom:1px dashed var(--red);padding-bottom:12px;margin-bottom:6px}
 .reportBody{overflow-wrap:anywhere}
@@ -3155,7 +3179,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  spotTnfSel:new Set(),spotMnfSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),
  soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
- archiveTab:"today",archiveOpen:null,dnaFilter:"today"};
+ archiveTab:"today",archiveOpen:null,reportCardOpen:null,injurySport:null,dnaFilter:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
 const dec=a=>a>0?1+a/100:1+100/Math.abs(a), toAm=d=>d>=2?"+"+Math.round((d-1)*100):"−"+Math.round(100/(d-1));
@@ -3549,8 +3573,50 @@ function bindDnaCopy(){
   if(b)b.onclick=()=>copyGamblyLines(g.copy||[],"gamblyDnaSMsg"+i)});
  (sc.risk&&sc.risk.legs||[]).forEach((leg,i)=>{const b=$("#copyGamblyDnaR"+i);
   if(b)b.onclick=()=>copyGamblyLines([leg.copy],"gamblyDnaRMsg"+i)})}
+/* Injury Watch (Fresh, Dec 13): cross-sport, last card before the Deep Scout Report Archive (Fresh moved it to the bottom Dec 13). Tap a
+   sport tab to switch sections; only sports in today's builder-fed
+   injuryWatch (playing today, verified flags) get a tab. Same-day only —
+   a stale date renders the clean empty state, never yesterday's names. */
+const INJURY_ORDER=["football","nba","hockey","soccer"];
+function injuryStatusClass(st){
+ st=String(st||"").toLowerCase();
+ if(/out|ruled out|inactive/.test(st))return "out";
+ if(/cleared|active|available|in\b/.test(st))return "ok";
+ if(/questionable|doubtful|game-time|gtd/.test(st))return "q";
+ return "dtd"}
+function injuryWatchHtml(){
+ const iw=DATA.injuryWatch||{};
+ const sports=INJURY_ORDER.filter(k=>iw.sports&&iw.sports[k]&&(iw.sports[k].rows||[]).length);
+ const fresh=iw.date&&iw.date===todayStamp();
+ let h='<section class="injuryCard" id="injuryPanel"><h2>🩹 Injury Watch</h2>';
+ if(!fresh||!sports.length){
+  return h+'<p class="note">Nobody on the watch list today — names land here as scout and lock checks flag them, and clear out overnight.</p></section>'}
+ const cur=sports.includes(S.injurySport)?S.injurySport:sports[0];
+ const total=sports.reduce((a,k)=>a+iw.sports[k].rows.length,0);
+ h+='<p class="note">'+total+" name"+(total===1?"":"s")+" being watched today"
+  +(iw.updatedAt?" · updated "+esc(new Date(iw.updatedAt).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:"America/New_York"}))+" ET":"")
+  +". Questionable means unconfirmed — not in, not out — until the answer lands.</p>"
+  +'<div class="injuryTabs" role="tablist">'
+  +sports.map(k=>'<button role="tab" data-injury-sport="'+k+'" aria-selected="'+(cur===k)+'">'
+    +esc(iw.sports[k].label||k)+" ("+iw.sports[k].rows.length+")</button>").join("")
+  +"</div>";
+ h+=iw.sports[cur].rows.map(r=>
+  '<div class="injuryRow"><div class="injuryWho"><b>'+esc(r.player)+'</b>'
+  +'<span>'+esc(r.team)+(r.game?" · "+esc(r.game):"")+'</span><br>'
+  +'<span class="statusChip '+injuryStatusClass(r.status)+'">'+esc(r.status||"Watch")+'</span>'
+  +(r.detail?'<div class="injuryDetail">'+esc(r.detail)+"</div>":"")
+  +'</div><div class="injuryFacts">'
+  +'<div><b>What changed</b><p>'+esc(r.changed||"—")+"</p></div>"
+  +'<div><b>What it affects</b><p>'+esc(r.affects||"—")+"</p></div>"
+  +'<div><b>When we know</b><p>'+esc(r.answer||"—")+"</p></div>"
+  +"</div></div>").join("");
+ return h+"</section>"}
+function bindInjuryWatch(){
+ document.querySelectorAll("[data-injury-sport]").forEach(b=>b.onclick=()=>{
+  S.injurySport=b.dataset.injurySport;renderBody();
+  const p=$("#injuryPanel");if(p)p.scrollIntoView({block:"start"})})}
 function vHome(){
- return dnaCardHtml()+dnaFilterHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+archiveHtml()}
+ return dnaCardHtml()+dnaFilterHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+injuryWatchHtml()+archiveHtml()}
 
 /* ===== data.json shape normalization =====
    The scout builder publishes data.json in its own shapes (soccer
@@ -3682,6 +3748,7 @@ function adoptData(d){
  if(!d.nba&&prev.nba)d.nba=prev.nba;
  if(!d.ice&&prev.ice)d.ice=prev.ice;
  if(!d.reports&&prev.reports)d.reports=prev.reports;
+ if((!d.reportCards||!(d.reportCards.cards||[]).length)&&prev.reportCards)d.reportCards=prev.reportCards;
  if(!d.daily&&prev.daily)d.daily=prev.daily;
  DATA=d;return true}
 
@@ -3704,51 +3771,52 @@ function archiveRowHtml(r){
   +'<span class="archiveTitle">'+esc(r.title)+'</span>'
   +'<span class="archiveMeta">'+esc(r.dateLabel)+" · "+esc(r.meta)+'</span></span>'
   +'<span class="archiveGo">'+(S.archiveOpen===r.id?"Close ↑":"Read report →")+'</span></button>'}
-function reportsHtml(){
- const rep=DATA.reports;
- if(!rep||!rep.days)return "";
- const today=todayStamp();
- const days=Object.keys(rep.days).sort().reverse()
-  .map(k=>rep.days[k]).filter(d=>d&&(d.date<today||d.total>0));
- if(!days.length)return "";
- const pct=r=>r==null?"—":Math.round(r*1000)/10+"%";
- const tot=days.reduce((a,d)=>({hit:a.hit+(d.hit||0),miss:a.miss+(d.miss||0),
-  pending:a.pending+(d.pending||0),total:a.total+(d.total||0)}),{hit:0,miss:0,pending:0,total:0});
- let h='<div class="reportsStats"><h3>Hit / miss stats</h3>'
-  +'<p class="note">Every suggested play, graded against the finals. Pending rows stay out of the hit rate. '
-  +"All graded days: <b>"+tot.hit+" hit · "+tot.miss+" miss · "+tot.pending+" pending</b> · "
-  +pct(tot.hit+tot.miss?tot.hit/(tot.hit+tot.miss):null)+" hit rate ("+tot.total+" rows).</p>";
- days.forEach(d=>{
-  h+='<div class="reportsDay"><h3>'+esc(fmtDateLabel(d.date))+"</h3>"
-   +'<p class="note"><b>'+d.hit+" hit · "+d.miss+" miss · "+d.pending+" pending</b> · "
-   +pct(d.hitRate)+" hit rate ("+d.total+" rows)"
-   +(d.verdict?" — "+esc(d.verdict):"")+"</p>";
-  const rows=[];
-  Object.keys(d.sports||{}).forEach(k=>{const sp=d.sports[k];
-   if(!sp.total){rows.push("<tr>"+td("Sport","<b>"+esc(sp.label)+"</b>")+
-     td("Hit","—")+td("Miss","—")+td("Pending","—")+
-     td("Hit rate",esc(sp.note||"No games."))+"</tr>");return}
-   rows.push("<tr>"+td("Sport","<b>"+esc(sp.label)+"</b>")+td("Hit",sp.hit)+
-    td("Miss",sp.miss)+td("Pending",sp.pending)+td("Hit rate",pct(sp.hitRate))+"</tr>");
-   Object.keys(sp.categories||{}).forEach(ck=>{const c=sp.categories[ck];
-    rows.push("<tr>"+td("Sport","&nbsp;&nbsp;"+esc(c.label))+td("Hit",c.hit)+
-     td("Miss",c.miss)+td("Pending",c.pending)+
-     td("Hit rate",pct(c.hit+c.miss?c.hit/(c.hit+c.miss):null))+"</tr>")})});
-  h+=tbl(["Sport","Hit","Miss","Pending","Hit rate"],rows.join(""))+"</div>"});
- return h+"</div>"}
+/* Report Cards (Fresh, Dec 13): calendar-style dated rows; the latest
+   (previous night's) card is highlighted first and shown; earlier cards
+   are history below it. Rows are real <button>s so phone taps land. */
+function reportCardsList(){
+ return ((DATA.reportCards||{}).cards||[]).slice()
+  .sort((x,y)=>String(y.date).localeCompare(String(x.date)))}
+function reportCardRowHtml(c,isLatest,isSel){
+ const d=new Date(c.date+"T12:00:00");
+ const mon=d.toLocaleDateString("en-US",{month:"short"}), day=d.getDate(), yr=d.getFullYear();
+ const dow=d.toLocaleDateString("en-US",{weekday:"long"});
+ return '<button class="archiveRow'+(isLatest?" latest":"")+(isSel?" selected":"")
+  +'" data-report-card-open="'+esc(c.date)+'" aria-expanded="'+isSel+'">'
+  +'<span class="archiveDate"><b>'+esc(mon)+" "+day+'</b><span>'+yr+'</span></span>'
+  +'<span class="archiveMain"><span class="archiveSport">Report Card'
+  +(isLatest?'<span class="latestTag">Latest</span>':"")+'</span>'
+  +'<span class="archiveTitle">'+esc(c.title||("Smackers Report Card — "+c.label))+'</span>'
+  +'<span class="archiveMeta">'+esc(dow)+" · "+esc(c.label||fmtDateLabel(c.date))+'</span></span>'
+  +'<span class="archiveGo">'+(isSel?"Showing ↓":"Open card →")+'</span></button>'}
+function reportCardsHtml(){
+ const cards=reportCardsList();
+ if(!cards.length)return '<p class="note">No report cards saved yet — the first one lands here after tonight’s last match wraps.</p>';
+ const sel=cards.find(c=>c.date===S.reportCardOpen)||cards[0];
+ let h=reportCardRowHtml(cards[0],true,sel.date===cards[0].date)
+  +'<div id="reportCardViewer"><iframe class="reportCardFrame" title="'
+  +esc(sel.title||("Smackers Report Card — "+sel.label))+'" src="'+esc(sel.path)
+  +'" loading="lazy"></iframe>'
+  +'<p class="note"><a href="'+esc(sel.path)+'" target="_blank" rel="noopener">Open the '
+  +esc(sel.label)+' card full screen ↗</a></p></div>';
+ if(cards.length>1){
+  h+='<h3 class="archiveHistHead">History</h3>'
+   +cards.slice(1).map(c=>reportCardRowHtml(c,false,sel.date===c.date)).join("")}
+ return h}
 function archiveHtml(){
  const rows=archiveEntries();
- const open=archiveAll().find(r=>r.id===S.archiveOpen);
+ const open=S.archiveTab==="cards"?null:archiveAll().find(r=>r.id===S.archiveOpen);
  let h='<section class="panel" id="archivePanel"><h2>Deep Scout Report Archive</h2>'
-  +'<p class="note">Today’s deep scout reports are here; History holds the previous days and the hit / miss stats. Open a row to read the report itself.</p>'
+  +'<p class="note">Today’s deep scout reports are here; History holds the previous days; Report Cards holds each night’s graded card, latest first. Open a row to read it.</p>'
   +'<div class="archiveTabs" role="tablist">'
   +'<button role="tab" data-archive-tab="today" aria-selected="'+(S.archiveTab==="today")+'">Today’s deep scout reports</button>'
-  +'<button role="tab" data-archive-tab="history" aria-selected="'+(S.archiveTab==="history")+'">History</button></div>';
- if(rows.length)h+=rows.map(archiveRowHtml).join("");
+  +'<button role="tab" data-archive-tab="history" aria-selected="'+(S.archiveTab==="history")+'">History</button>'
+  +'<button role="tab" data-archive-tab="cards" aria-selected="'+(S.archiveTab==="cards")+'">Report Cards</button></div>';
+ if(S.archiveTab==="cards")h+=reportCardsHtml();
+ else if(rows.length)h+=rows.map(archiveRowHtml).join("");
  else h+='<p class="note">'+(S.archiveTab==="history"
    ?"No previous days yet — the archive starts today, Dec 9, 2026. Earlier reports were not backfilled; each day moves here as the next scout lands."
    :"No deep scout reports yet today — basketball, hockey and the rest land here as their scouts run.")+'</p>';
- if(S.archiveTab==="history")h+=reportsHtml();
  if(open)h+='<div class="reportViewer" id="archiveViewer"><div class="reportViewerHead"><div>'
    +'<span class="archiveSport">'+esc(open.sport)+" · "+esc(open.section)+'</span>'
    +'<div class="archiveTitle">'+esc(open.title)+'</div>'
@@ -3804,6 +3872,10 @@ function bindArchive(){
  document.querySelectorAll("[data-archive-close]").forEach(b=>b.onclick=()=>{
   S.archiveOpen=null;renderBody();
   const p=$("#archivePanel");if(p)p.scrollIntoView({block:"start"})});
+ document.querySelectorAll("[data-report-card-open]").forEach(b=>b.onclick=()=>{
+  S.reportCardOpen=b.dataset.reportCardOpen;renderBody();
+  const v=$("#reportCardViewer")||$("#archivePanel");
+  if(v)v.scrollIntoView({block:"start"})});
  const open=archiveAll().find(r=>r.id===S.archiveOpen);
  const body=$("#archiveReportBody");
  if(open&&body){
@@ -4223,6 +4295,7 @@ function vUpdate(){
    day-to-day / game-time players are flagged, not dropped. */
 const icePrice=s=>String(s).replace("-","−");
 const iceFlag=r=>r.flag?' <span class="toughFlag">'+esc(r.flag)+"</span>":"";
+const iceCaution=r=>(r.cautions&&r.cautions.length)?r.cautions.map(c=>' <span class="toughFlag">'+esc(c)+"</span>").join(""):"";
 /* Hockey card context (Dec 9): L5 tallies from NHL game logs, opponent GA
    rank (worst-rank, 1 = most goals allowed; bottom-16 = soft, top-16 =
    hard), opposing goalie sv%, and the shot-volume tag — words only, never
@@ -4313,7 +4386,7 @@ function vIceAllStar(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceAllStar","gamblyIceAllStarMsg",S.iceAsSel.size)+
  tbl(["Player","Game","Opp GA defense","A","Team total","B","Verdict","L5 goals","Opp goalie","Tonight note"],shown.map(x=>{const sel=S.iceAsSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-as-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")"+iceVol(x.r))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")"+iceVol(x.r)+iceCaution(x.r))+
   td("Game",esc(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst · "+(x.r.oppDefWorst<=16?"bottom-16 soft":"top-16 hard"))+
   td("A",x.a?"✓":"—")+td("Team total","~"+x.r.teamTotal.toFixed(1))+td("B",x.b?"✓":"—")+
   td("Verdict",pill("GREEN"))+td("L5 goals",iceL5Goals(x.r))+td("Opp goalie",iceOppGoalie(x.r))+td("Note",esc(x.r.note))+"</tr>"}).join(""))+"</section>"}
@@ -4327,7 +4400,7 @@ function vIceTopProps(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceTop","gamblyIceTopMsg",S.iceTopSel.size)+
  tbl(["Player","Game","Prop","Line","Fair P","Light","Price-needed","Opp GA","L5","Opp goalie","Note"],rows.map(x=>{const r=x.r,sel=S.iceTopSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-top-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
   td("Prop",r.market)+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+
   td("L5",r.market==="Assists"?iceL5Ast(r):iceL5Sog(r))+td("Opp goalie",iceOppGoalie(r))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
@@ -4340,7 +4413,7 @@ function vIceBoards(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceBoards","gamblyIceBoardsMsg",S.iceBoardSel.size)+
  tbl(["Player","Game","Line","Fair P","Light","Price-needed","Adj ast/gm (team GE)","Opp GA","L5 ast","Opp goalie"],ast.map(x=>{const r=x.r,sel=S.iceBoardSel.has("a:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="a:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
   td("Line","o0.5")+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Adj",r.adj.toFixed(2)+" ("+r.teamGE.toFixed(1)+")")+
   td("Opp GA",iceOppGA(r))+td("L5 ast",iceL5Ast(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+"</section>"+
@@ -4349,7 +4422,7 @@ function vIceBoards(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceBoards2","gamblyIceBoards2Msg",S.iceBoardSel.size)+
  tbl(["Player","Game","P(goal)","Light","Price-needed","Opp GA","L5 goals","Opp goalie"],goal.map(x=>{const r=x.r,sel=S.iceBoardSel.has("g:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="g:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
   td("P(goal)",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+td("L5 goals",iceL5Goals(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+
  '<p class="note">Opp GA is annotation only — worst-rank, 1 = most goals allowed; bottom-16 = soft matchup, top-16 = hard. L5 tallies are from NHL game logs (last 5 games before today). It never changes fair_p, lights or 🔥.</p></section>'}
@@ -4384,7 +4457,7 @@ function vIcePointsLeaders(){const ice=DATA.ice;const pl=ice.pointsLeaders||{sea
  const tagHtml=r=>r.tag?" "+pill(r.tag)+((r.tagSources&&r.tagSources.length)?' <span class="note">('+esc(r.tagSources.join(" + "))+")</span>":""):"";
  const markHtml=r=>(r.bothLists?' <span title="On both the season and last-5 lists">★</span>':"")+(r.heatingUp?' <span title="Heating up: last-5 pts/game above his season rate">↗</span>':"");
  const tonightHtml=r=>r.tonight?esc((r.tonight.ha==="H"?"vs ":"@ ")+r.tonight.opp)+(r.tonight.oppGA?' <span class="note">('+(r.tonight.oppSoft?"soft":"hard")+" def, GA #"+r.tonight.oppGA+")</span>":""):"—";
- const nameHtml=r=>(S.icePlSel.has(r.player)?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r);
+ const nameHtml=r=>(S.icePlSel.has(r.player)?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r)+iceCaution(r);
  const rowAttrs=r=>'class="selRow" tabindex="0" aria-selected="'+S.icePlSel.has(r.player)+'" data-ice-pl-sel="'+esc(r.player)+'"';
  const seasonTbl=tbl(["#","Player","GP","Pts","G","A","Pts/G","Tonight"],(pl.season||[]).map((r,i)=>"<tr "+rowAttrs(r)+">"+
   td("#",i+1)+td("Player",nameHtml(r))+
@@ -4423,7 +4496,7 @@ function vIceLongShots(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceLongShots","gamblyIceLongShotsMsg",S.iceLsSel.size)+
  (rows.length?tbl(["Player","Game","Price","Share","L10","L5","SOG/gm","Opp GA","Opp goalie","Light","Note"],rows.map(x=>{const r=x.r,sel=S.iceLsSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-ls-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+" · "+esc(r.pos)+")"+iceVol(r)+iceFlag(r))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+" · "+esc(r.pos)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+
   td("Game","<b>"+esc(r.g)+"</b>"+(r.inPlay?" <b>(in play)</b>":""))+
   td("Price","<b>+"+r.price+"</b> "+esc(r.book))+
   td("Share",(r.share*100).toFixed(0)+"%")+td("L10",r.l10)+td("L5",iceL5Goals(r))+td("SOG/gm",r.sog_g.toFixed(2))+
@@ -4745,7 +4818,7 @@ function renderBody(){
   const cg=$("#copyGamblySoccerGk");if(cg)cg.onclick=()=>copyGamblyLines(Array.from(S.soccerGkSel),"gamblySoccerGkMsg");
   return}
  if(S.sport==="dna"&&DATA.dna){$("#main").innerHTML=vDna();head();bindChrome();bindDnaCopy();return}
- if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();bindArchive();return}
+ if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();bindArchive();bindInjuryWatch();return}
  $("#main").innerHTML=VIEWS[S.tab]();head();bindChrome();
  bind("labSec","labSec");bind("window","window");bind("sort","sort");bind("asMode","asMode");bind("t10Market","t10Market");bind("q1Game","q1Game");
  bind("minFair","minFair",v=>v.toFixed(2),1);bind("edge","edge",v=>"+"+v+"%",1);bind("tdGreen","tdGreen",v=>v.toFixed(2),1);

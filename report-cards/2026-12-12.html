@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><link rel="icon" href="data:,">
+<title>Smackers Report Card — Dec 12, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Saturday · Dec 12, 2026 · Graded finals · Hockey front &amp; center</div>
+<h1>One ticket cashed.<br>Three died <em>hidden.</em></h1>
+<p class="sub">Smackers DNA went <strong>1 of 5</strong> — Bando 1 (+768) ran the table 4-for-4. The story of the night is underneath it: a DNP nobody flagged, and three guys who delivered assists on goal legs.</p>
+<div class="score">
+<div class="stat"><b class="good">1 / 5</b><span>DNA combos hit<br>Bando 1 +768 · 4-for-4</span></div>
+<div class="stat"><b>11–4–1</b><span>Unique hockey DNA legs<br>hit – missed – DNP (of 16, repeats counted once)</span></div>
+<div class="stat"><b class="warn">4 / 11</b><span>Your hockey group with a point<br>0 multi-point nights</span></div>
+<div class="stat"><b class="ice">2 / 3</b><span>Heat-check traps confirmed<br>1 honest miss (VGK @ TOR)</span></div>
+</div></header>
+
+<nav><a href="#hidden">Hidden misses</a><a href="#dna">DNA combos</a><a href="#group">11-man group</a><a href="#heat">Heat check</a><a href="#boards">Hockey boards</a><a href="#recap">NBA + Soccer</a></nav>
+
+<section id="hidden"><div class="eyebrow">The centerpiece</div><h2>DNA hidden misses</h2>
+<p class="lede">Not blowouts. Not bad reads that got run over. Four legs that looked alive — or never existed — until the box score said otherwise.</p>
+<div class="miss-grid">
+<article class="miss"><div class="tag">01 · BANDO 2 +2126 · DID NOT PLAY</div><h3>Kirill Kaprizov — anytime goal</h3>
+<p>No box-score line in WPG @ MIN (MIN won 3–1). He never took the ice. The scout had him <strong class="good">GREEN, P(goal) .400</strong> — and no OUT flag caught it.</p>
+<div class="killer">The other 3 legs all scored: <strong>Tage Thompson ✓ · Jason Robertson ✓ · Jack Hughes ✓</strong><br><span class="bad"><strong>A 3-of-4 ticket killed by a guy who never played.</strong></span></div></article>
+
+<article class="miss"><div class="tag">02 · BANDO 3 +3316 · 0 GOALS · 3 SOG</div><h3>Matt Boldy — anytime goal</h3>
+<p>Blanked in the same 3–1 Minnesota win. This one was already the flagged soft spot: assists RED (.477), goal case P .385 — the thinnest leg on the ticket was the one that died.</p>
+<div class="killer">The other 3 scored: <strong>Guenther ✓ · Caufield ✓ · DeBrincat ✓</strong><br><span class="bad"><strong>3-of-4 again.</strong></span></div></article>
+
+<article class="miss"><div class="tag">03 · BANDO 4 +2892 · POINTS, NOT GOALS</div><h3>Four assists on goal legs</h3>
+<p>Only Larkin scored. <strong>Kyle Connor</strong> 0G (1A, 5 SOG — five shots, no finish). <strong>Artemi Panarin</strong> 0G (1A, 0 SOG). <strong>Steven Stamkos</strong> 0G (2A — two assists, no goal).</p>
+<div class="killer"><span class="bad"><strong>Hidden in plain sight:</strong></span> the leg asked for a goal. They delivered the point next to it. 1-of-4.</div></article>
+
+<article class="miss"><div class="tag">04 · VALUE 1 +285 · 9 MINUTES</div><h3>Jalen Johnson — PRA o34.5</h3>
+<p><strong>6 PRA (3/1/2) in only 9 minutes</strong> as ATL won 121–114 at POR. McDavid's assist and Eichel's assist both hit — one short-night leg was the whole story.</p>
+<div class="killer">Same leg also killed the <strong>Lock Party</strong>, where the other 5 legs all hit. One player, two dead tickets.</div></article>
+</div></section>
+
+<section id="dna"><div class="eyebrow">Every ticket, leg by leg</div><h2>DNA combos</h2>
+<p class="lede">Hockey legs carried the night — 11 hit, 4 missed, 1 DNP across 16 unique legs (McDavid and Eichel each appear on two tickets, counted once here). No Risk legs were in the Dec 12 log.</p>
+
+<div class="combo"><div class="combo-head"><h3>Bando 1 <span class="odds">+768</span></h3><span class="verdict hit">HIT · 4/4</span></div>
+<div class="legs"><span class="leg y">✓ McDavid assist — OT winner, EDM 1–0 OTT</span><span class="leg y">✓ Eichel assist — VGK lost 3–4 OT at TOR</span><span class="leg y">✓ Quinn Hughes assist — MIN 3–1</span><span class="leg y">✓ Gauthier goal — ANA lost 2–3 OT at BUF</span></div></div>
+
+<div class="combo"><div class="combo-head"><h3>Value 1 <span class="odds">+285</span></h3><span class="verdict missv">MISS · 2/3</span></div>
+<div class="legs"><span class="leg n">✗ Jalen Johnson PRA o34.5 — 6 in 9 min</span><span class="leg y">✓ McDavid assist</span><span class="leg y">✓ Eichel assist</span></div></div>
+
+<div class="combo"><div class="combo-head"><h3>Bando 2 <span class="odds">+2126</span></h3><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg y">✓ Tage Thompson goal</span><span class="leg y">✓ Jason Robertson goal — DAL 8–4</span><span class="leg n">✗ Kaprizov goal — DNP</span><span class="leg y">✓ Jack Hughes goal</span></div></div>
+
+<div class="combo"><div class="combo-head"><h3>Bando 3 <span class="odds">+3316</span></h3><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg y">✓ Guenther goal — UTA 7–1</span><span class="leg n">✗ Boldy goal — 0G, 3 SOG</span><span class="leg y">✓ Caufield goal — MTL 5–2</span><span class="leg y">✓ DeBrincat goal — DET lost 4–5 SO</span></div></div>
+
+<div class="combo"><div class="combo-head"><h3>Bando 4 <span class="odds">+2892</span></h3><span class="verdict missv">MISS · 1/4</span></div>
+<div class="legs"><span class="leg y">✓ Larkin goal</span><span class="leg n">✗ Connor — 1A, 5 SOG</span><span class="leg n">✗ Panarin — 1A, 0 SOG</span><span class="leg n">✗ Stamkos — 2A</span></div></div>
+
+<div class="note"><strong class="warn">Pending, not graded:</strong> DNA This Week — 6 combos on Sunday NFL (Dec 13) — and the Game Specials standouts, also Sunday NFL. Nothing from Dec 12 is left open; all NHL, NBA and soccer finals are verified.</div>
+</section>
+
+<section id="group"><div class="eyebrow">Your list, graded</div><h2>The 11-man hockey group</h2>
+<p class="lede"><strong>4 of 11 with a point, 0 multi-point.</strong> Four of the eleven sat in EDM @ OTT, who combined for 2 points — McDavid and Bouchard both assisting on the OT winner — while Draisaitl and Stützle blanked. The correlation lesson stands.</p>
+<div class="players">
+<div class="player y"><b>✓ Connor McDavid</b><span>1 assist · OT winner</span></div>
+<div class="player y"><b>✓ Evan Bouchard</b><span>1 assist · OT winner</span></div>
+<div class="player y"><b>✓ Cutter Gauthier</b><span>1 goal</span></div>
+<div class="player y"><b>✓ Jack Eichel</b><span>1 assist · TOR 4–3 OT final</span></div>
+<div class="player n"><b>✗ Leon Draisaitl</b><span>0 points</span></div>
+<div class="player n"><b>✗ Tim Stützle</b><span>0 points</span></div>
+<div class="player n"><b>✗ Beckett Sennecke</b><span>0 points</span></div>
+<div class="player n"><b>✗ Mitch Marner</b><span>0 points · 3 SOG</span></div>
+<div class="player n"><b>✗ Evgeni Malkin</b><span>0 points</span></div>
+<div class="player n"><b>✗ Matt Boldy</b><span>0 points</span></div>
+<div class="player n"><b>✗ Jake Guentzel</b><span>0 points · 0 SOG</span></div>
+</div></section>
+
+<section id="heat"><div class="eyebrow">Pregame heat check · dry-run vs finals</div><h2>Traps: two confirmed, one honest miss</h2>
+<p class="lede">Candidate flag only — it gets graded over 20–30 slates before it earns any gate. The other 9 games were neutral and stayed silent.</p>
+<div style="overflow:hidden;border:1px solid #22303c;border-radius:16px"><table>
+<tr><th>Game</th><th>Flag</th><th>Why</th><th>Final</th><th>Verdict</th></tr>
+<tr><td><strong>EDM @ OTT</strong></td><td class="warn">⚠️ Trap</td><td>Grind script ~54 shots, gap +0.6</td><td>1–0 OT</td><td class="good"><strong>✓ Confirmed</strong></td></tr>
+<tr><td><strong>PIT @ TBL</strong></td><td class="warn">⚠️ Trap</td><td>Gap +0.5; Kucherov / Hagel / Cirelli out</td><td>PIT 2–1 SO · 3 total</td><td class="good"><strong>✓ Confirmed</strong></td></tr>
+<tr><td><strong>VGK @ TOR</strong></td><td class="warn">⚠️ Trap</td><td>Gap +0.5</td><td>TOR 4–3 OT · 7 total</td><td class="bad"><strong>✗ Did not materialize</strong></td></tr>
+<tr><td><strong>ANA @ BUF</strong></td><td class="good">✅ Confirmed action</td><td>Track-meet ~61, market 6.5</td><td>BUF 3–2 OT · 5 total</td><td class="warn"><strong>Partial</strong> — action script, under expectancy</td></tr>
+</table></div></section>
+
+<section id="boards"><div class="eyebrow">The rest of the hockey card</div><h2>Hockey boards</h2>
+<div class="grid2">
+<div class="card"><h3>Assists board — 13 / 24</h3>
+<div class="bar-row"><div class="bar-label"><span class="good">GREEN</span><strong>3 / 3</strong></div><div class="bar"><i class="g" style="width:100%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="warn">YELLOW</span><strong>10 / 21</strong></div><div class="bar"><i class="y" style="width:48%"></i></div></div>
+<p>GREEN was perfect: McDavid, Eichel, Quinn Hughes. Misses included Draisaitl, Marner, Stützle, Guentzel and Malkin.</p></div>
+
+<div class="card"><h3>Goals board (deduped)</h3>
+<div class="bar-row"><div class="bar-label"><span class="good">GREEN</span><strong>8 hit · 5 miss · 1 DNP</strong></div><div class="bar"><i class="g" style="width:57%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="warn">YELLOW</span><strong>11 / 43</strong></div><div class="bar"><i class="y" style="width:26%"></i></div></div>
+<p>GREEN misses: Eichel, Boldy, McDavid, Connor, Panarin — plus Kaprizov's DNP.</p></div>
+
+<div class="card"><h3>Top Props</h3>
+<div class="bar-row"><div class="bar-label"><span class="good">GREEN</span><strong>1 / 1</strong></div><div class="bar"><i class="g" style="width:100%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="warn">YELLOW</span><strong>8 hit · 16 miss · 1 DNP</strong></div><div class="bar"><i class="y" style="width:32%"></i></div></div>
+<div class="bar-row"><div class="bar-label"><span class="bad">RED</span><strong>31 / 68</strong></div><div class="bar"><i class="r" style="width:46%"></i></div></div>
+<p>RED is not a recommendation — it's shown for calibration only.</p></div>
+
+<div class="card"><h3>All-Star (goal) &amp; Points Leaders</h3>
+<ul>
+<li><strong>All-Star hits:</strong> Caufield ✓ · Robertson ✓ · Johnston 2G ✓</li>
+<li><strong>All-Star misses:</strong> McDavid, Boldy, Stamkos ✗ · MacKinnon/Kucherov OUT · Celebrini no game · Kaprizov DNP</li>
+<li><strong>Season 12:</strong> 6 with a point — McDavid, Bouchard, J. Hughes (2), Q. Hughes, Panarin, Robertson (2). Draisaitl 0; 5 DNP/no-game.</li>
+<li><strong>Last-5 12:</strong> 7 with a point — Hischier, Hutson (3), McDavid, J. Hughes (2), Gritsyuk, Robertson (2), Rantanen (3).</li>
+</ul></div>
+</div>
+<div class="note" style="margin-top:14px"><strong>Long Shots — Dec 12 list unrecoverable.</strong> The section was empty in local data after rollover, so it's marked unrecoverable rather than reconstructed. No invented rows.</div>
+</section>
+
+<section id="recap"><div class="eyebrow">The other sections</div><h2>NBA + soccer recap</h2>
+<div class="grid2">
+<div class="card"><h3>🏀 NBA</h3><ul>
+<li><strong>Top 10 honestly empty</strong> — 0 qualified, not padded.</li>
+<li><strong>Lock Party +554: 5/6 hit.</strong> Giannis PRA 46 (o35.5), Okongwu 22 pts, Kuminga PRA 33, Braun 19, Clingan 10 (o9.5 by half a point). Jalen Johnson's 6 PRA in 9 minutes was the sole killer.</li>
+<li><strong>Q1 heat flags:</strong> 13 HOT + 4 PACING across 8 waves (Sensabaugh 11, Hyland 14, Bane 14, Braun 8 in Q1). Flags only — thresholds uncalibrated.</li>
+</ul></div>
+<div class="card"><h3>⚽ Soccer</h3><ul>
+<li><strong>🔥 Scorers 2/2:</strong> Haaland scored (City 3–3 Chelsea), Raphinha scored (Málaga 0–6 Barcelona).</li>
+<li><strong>STRONG BTTS 5/6</strong> — only Málaga–Barcelona missed (0–6).</li>
+<li><strong>STRONG ML 2/3</strong> — Barcelona ✓, Stuttgart 2–1 ✓, Betis 1–1 draw ✗. Win-by-2 STRONG Barcelona ✓.</li>
+<li>Zabiri scored for Racing; Wahi did not (Nice 1–2 Lens). Draw LIVE Liverpool–Leeds finished 0–0 ✓.</li>
+</ul></div>
+</div></section>
+
+<footer>Graded from local dashboard data and the Dec 12 DNA log (live site Build 178; pushes failing). Finals verified against the NHL official API score + boxscores (all 13 games final), ESPN NBA scoreboard + summaries (all 8 final), and soccer finals via web results (TSN/AP). Analysis only — no +EV claims; hockey prop thresholds are uncalibrated priors.</footer>
+</div></body></html>
