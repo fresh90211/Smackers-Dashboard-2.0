@@ -9,7 +9,7 @@
    32,
    32.25,
    null,
-   "🟡 YELLOW (adjusted) — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed."
+   "🟡 YELLOW (adjusted) — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN / 🔥 full-workload projection → now OUT — do not use any Gibbs prop/leg. Official inactives: Gibbs inactive (ankle). Pacheco ACTIVE, Vaki/Saylors also available. Deep Dive rebuilt slip without Gibbs is confirmed best-available. Model not re-run, no fair_p invented."
   ],
   [
    "C. McCaffrey",
@@ -86,7 +86,7 @@
    18,
    30.25,
    null,
-   "🟡 YELLOW (adjusted) — Modifier B (CHI implied 30.25; MIA rush #18) · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN (All-Star) → now YELLOW / caution pending inactives. Swift questionable (knee, limited all week); Saturday-night outlook optimistic but no clearance and workload/rest risk remains. No re-priced number claimed."
+   "🟡 YELLOW (adjusted) — Modifier B (CHI implied 30.25; MIA rush #18) · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN (All-Star) → now OUT — do not use Swift props; Monangai is the lead back. Official inactives: Swift inactive (knee). CHI @ MIA Monangai version is THE version. Miami wind 17/gust 27 adds deep-ball variance. Model not re-run."
   ],
   [
    "D. Henry",
@@ -116,18 +116,25 @@
    {
     "entries": [
      {
+      "date": "2026-12-13",
+      "games": null,
+      "label": "Week 14 — Sunday early",
+      "path": "reports/football/scout_2026_w14_sun_early.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_sun_early.md"
+     },
+     {
+      "date": "2026-12-13",
+      "games": null,
+      "label": "Week 14 — Full week",
+      "path": "reports/football/scout_2026_w14.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14.md"
+     },
+     {
       "date": "2026-12-12",
       "games": null,
       "label": "Week 14 — Sunday late",
       "path": "reports/football/scout_2026_w14_sun_late.md",
       "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_sun_late.md"
-     },
-     {
-      "date": "2026-12-12",
-      "games": null,
-      "label": "Week 14 — Sunday early",
-      "path": "reports/football/scout_2026_w14_sun_early.md",
-      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_sun_early.md"
      },
      {
       "date": "2026-12-12",
@@ -142,13 +149,6 @@
       "label": "Week 14 — TNF",
       "path": "reports/football/scout_2026_w14_tnf.md",
       "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_tnf.md"
-     },
-     {
-      "date": "2026-12-09",
-      "games": null,
-      "label": "Week 14 — Full week",
-      "path": "reports/football/scout_2026_w14.md",
-      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14.md"
      }
     ],
     "label": "Football",
@@ -845,7 +845,7 @@
       "light": "YELLOW",
       "line": "o1.5",
       "market": "receptions",
-      "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
+      "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN Top 10 #6 / DNA leg → now OUT — Waller receptions leg VOID everywhere (Top 10, Daily, DNA Value+Bando flagged adjusted); do not use. Official inactives: Waller inactive (knee, DNP Wed/Fri). No replacement leg invented — groups containing him are flagged, not presented clean. Model not re-run.",
       "player": "D. Waller",
       "price": "-200",
       "sport": "football",
@@ -1031,7 +1031,7 @@
     },
     {
      "label": "Injuries",
-     "text": "REBUILT Dec 13 1:44 AM ET: Sewell confirmed IR/out. Gibbs questionable (ankle), Pacheco activated Sat leaning sit/limited — assumed limited for slip construction, no Gibbs leg. Backtest: Gibbs missed only 2/67 DET games (2023, tiny sample); no proven touch absorber behind him in 2026, targets redistribute to St. Brown/LaPorta/Jamo. If Gibbs clears at inactives: strong YELLOW/backup at most, never GREEN/🔥 that game."
+     "text": "EARLY LOCK Dec 13 11:28 AM ET: Gibbs reported inactive (ankle, Pelissero), Vaki lead back, Pacheco backup (questionable). Sewell IR/out. Rebuilt slip (Goff/St. Brown/LaPorta/Tate) stands best-available; backtest n=2 tiny sample (2023), no proven absorber. REBUILT Dec 13 1:44 AM ET: Sewell confirmed IR/out. Gibbs questionable (ankle), Pacheco activated Sat leaning sit/limited — assumed limited for slip construction, no Gibbs leg. Backtest: Gibbs missed only 2/67 DET games (2023, tiny sample); no proven touch absorber behind him in 2026, targets redistribute to St. Brown/LaPorta/Jamo. If Gibbs clears at inactives: strong YELLOW/backup at most, never GREEN/🔥 that game."
     },
     {
      "label": "Market/sentiment",
@@ -1087,6 +1087,8 @@
     ]
    ],
    "notes": [
+    "✅ CONFIRMED Dec 13 11:40 AM ET (official inactives): Gibbs inactive, Pacheco active. Rebuilt slip stands as-is — no Gibbs leg, no ON HOLD, no further change.",
+    "⬇️ EARLY LOCK Dec 13 11:28 AM ET: Gibbs reported INACTIVE (Pelissero) — rebuilt best-available slip stands exactly as built, no Gibbs leg, no variant needed. Vaki lead / Pacheco backup; DET passing script read unchanged. Pipeline Gibbs props/SSA leg are void.",
     "🔄 REBUILT BEST-AVAILABLE Dec 13 1:44 AM ET — no ON HOLD. Gibbs questionable (ankle, Pacheco activated Sat leaning sit/limited) + Sewell confirmed IR/out: questionable star assumed limited, Gibbs leg removed, slip rebuilt around the other weapons. Original held slip (Goff o249.5 / Gibbs o3.5 rec / Tate o54.5 / St. Brown o64.5, was ≈+350 conditional) is superseded.",
     "Injury backtest (mandatory, sample labeled): Gibbs has missed only 2 of 67 DET games in local data, both 2023 as a committee back — tiny sample, NOT a finding, and the 2023 absorber (Montgomery, 26 RB touches/g in those games) is now in Houston. 2026 Gibbs is a 26.3-touch bellcow with no proven absorber (Vaki 5.3 touches/g, Pacheco no 2026 stats, no book props captured for either). Sewell-out evidence is n=1 identifiable game (2025 W18 @ CHI: no protection collapse, Goff 42 att/331 yd). Read: no reason to fade Goff/St. Brown — Gibbs' ~6 targets/g redistribute to St. Brown/LaPorta/Jamo checkdowns (inference, not backtest proof) vs TEN's league-softest pass defense (279.8 yd/g allowed, weak pass rush offsets Sewell).",
     "New leg: LaPorta o2.5 receptions -350 (Hard Rock Dec 10 11 AM ET cache, pre-news price — re-verify at lock): 5.4 tgt/g L5, hit 4/5 L5, 10/12 season. Jamo o39.5 rec yd -325 was the higher-variance alternative (3/5 L5, floor 28 yd).",
@@ -1094,7 +1096,7 @@
     "At inactives: if Gibbs is cleared completely, slip may upgrade with Gibbs back as strong YELLOW/backup at most — just-injured cap, never GREEN/🔥 that game, not back to the original clean form. If Gibbs sits, this rebuilt version stands as-is. Prices past Goff -325 / St. Brown -300 / LaPorta -400 → re-price or shrink, never pad.",
     "Gibbs via receptions in the original: rush main o94.5-96.5 failed book bar (.479), TD price shorter than price-needed — that read is superseded with the leg."
    ],
-   "slipTitle": "Suggested Slip (4 legs, REBUILT best-available Dec 13 1:44 AM ET — Gibbs assumed limited, Sewell out) · ≈+227 at Dec 10 cache prices",
+   "slipTitle": "Suggested Slip (4 legs, REBUILT best-available — Gibbs OFFICIALLY INACTIVE 11:40 AM ET, Pacheco active, Sewell out) · ≈+227 at Dec 10 cache prices",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "TEN @ DET — Sun Dec 13, 2026 · 1:00 PM ET · Ford Field (indoor)"
   },
@@ -1118,7 +1120,7 @@
     },
     {
      "label": "Injuries",
-     "text": "REBUILT Dec 13 1:44 AM ET: Swift questionable (knee, limited all week), outlook optimistic, no clearance — assumed limited, Monangai leg in as best-available. Swift full-go at inactives → 3-leg variant; Swift strong YELLOW at most (just-injured cap). Loveland out."
+     "text": "EARLY LOCK Dec 13 11:28 AM ET: Swift not expected to play (knee), Monangai starts, Ahmed also in line. Loveland out. Ollie Gordon/Austin Jackson/Trey Moore doubtful for MIA. REBUILT Dec 13 1:44 AM ET: Swift questionable (knee, limited all week), outlook optimistic, no clearance — assumed limited, Monangai leg in as best-available. Swift full-go at inactives → 3-leg variant; Swift strong YELLOW at most (just-injured cap). Loveland out."
     },
     {
      "label": "Caleb",
@@ -1177,12 +1179,14 @@
     ]
    ],
    "notes": [
+    "✅ CONFIRMED Dec 13 11:40 AM ET (official inactives): Swift inactive, Loveland inactive, Ollie Gordon inactive. Monangai version is THE version. Weather (10:20 AM check): Miami wind 17 mph gusting 27 — Caleb deep/Odunze reception variance up, run + short passing lean; legs already stepped down, no further change, no fair_p invented.",
+    "⬇️ EARLY LOCK Dec 13 11:28 AM ET: Swift not expected to play (Schefter/Rapoport), Monangai starts — best-available slip stands as built, Monangai leg confirmed as absorption leg; Swift full-go variant dead barring an inactives reversal. Backtest n=0 (Swift no missed games in 2026), absorption is inference.",
     "🔄 BEST-AVAILABLE Dec 13 1:44 AM ET — no conditional limbo. Swift questionable (knee, limited all week, Saturday-night outlook optimistic, no clearance): assumed limited for slip construction, Monangai attempts leg is IN as the absorption leg. Variant if Swift is full-go at inactives: drop leg 4 → 3-leg +398 (Williams pass yds/TDs + Odunze), and Swift himself grades strong YELLOW at most that game (just-injured cap, never GREEN/🔥). Swift All-Star GREEN already downgraded to YELLOW.",
     "Excluded Odunze receptions o3.5 (wind rule, fair .834 not credible vs -130) and Monangai TD (no edge).",
     "Weakest: Monangai attempts — needs Swift limited + clock-kill script. Correlation: Williams/Odunze early pass script; Monangai hedge.",
     "Kill: wind 20+/storm, Caleb/Odunze inactive. Swift full-go does not kill the slip — it switches to the 3-leg variant above."
    ],
-   "slipTitle": "Suggested Slip (4 legs, BEST AVAILABLE assuming Swift limited — Dec 13 1:44 AM ET) · +589",
+   "slipTitle": "Suggested Slip (4 legs, BEST AVAILABLE — Swift OFFICIALLY INACTIVE 11:40 AM ET, Monangai lead back) · +589",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "CHI @ MIA — Sun Dec 13, 2026 · 1:00 PM ET · Hard Rock Stadium"
   },
@@ -1448,107 +1452,7 @@
  ],
  "dna": {
   "date": "2026-12-13",
-  "dateExcluded": [
-   {
-    "game": "ATL @ POR",
-    "line": "o34.5",
-    "market": "PRA",
-    "player": "Jalen Johnson",
-    "price": -195,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "ATL"
-   },
-   {
-    "game": "NJD@BOS",
-    "line": "",
-    "market": "James Hagens anytime goalscorer",
-    "player": "James Hagens",
-    "price": 300,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "BOS"
-   },
-   {
-    "game": "FLA@DET",
-    "line": "",
-    "market": "Emmitt Finnie anytime goalscorer",
-    "player": "Emmitt Finnie",
-    "price": 260,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "DET"
-   },
-   {
-    "game": "WPG@MIN",
-    "line": "",
-    "market": "Blake Coleman anytime goalscorer",
-    "player": "Blake Coleman",
-    "price": 250,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "MIN"
-   },
-   {
-    "game": "WPG@MIN",
-    "line": "",
-    "market": "Quinn Hughes anytime goalscorer",
-    "player": "Quinn Hughes",
-    "price": 325,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "MIN"
-   },
-   {
-    "game": "NSH@SEA",
-    "line": "",
-    "market": "Ross Colton anytime goalscorer",
-    "player": "Ross Colton",
-    "price": 325,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NSH"
-   },
-   {
-    "game": "ANA@BUF",
-    "line": "",
-    "market": "Jiri Kulich anytime goalscorer",
-    "player": "Jiri Kulich",
-    "price": 250,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "BUF"
-   },
-   {
-    "game": "NSH@SEA",
-    "line": "",
-    "market": "Brandon Montour anytime goalscorer",
-    "player": "Brandon Montour",
-    "price": 325,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "SEA"
-   },
-   {
-    "game": "WSH@COL",
-    "line": "",
-    "market": "Boone Jenner anytime goalscorer",
-    "player": "Boone Jenner",
-    "price": 250,
-    "reason": "game dated 2026-12-12 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 3,
    "note": "DNA rebuilt 2026-12-13: Today 3 value slip(s), 3 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -1572,8 +1476,7 @@
      "6 STRONG / fire soccer reads have no book price and are excluded from the Bando",
      "Top 10 #3 B. Irving (model fair_p 0.484, below the 0.75 green bar)",
      "Top 10 #4 C. McCaffrey (model fair_p 0.299, below the 0.75 green bar)",
-     "Top 10 #5 J. Cook (model fair_p 0.528, below the 0.75 green bar)",
-     "A. St. Brown rec yards o54.5 @ -426 (Conviction Lab) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Top 10 #5 J. Cook (model fair_p 0.528, below the 0.75 green bar)"
     ],
     "groups": [
      {
@@ -1621,7 +1524,7 @@
         "game": "NO @ CAR",
         "line": "o1.5",
         "market": "receptions",
-        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
+        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN Top 10 #6 / DNA leg → now OUT — Waller receptions leg VOID everywhere (Top 10, Daily, DNA Value+Bando flagged adjusted); do not use. Official inactives: Waller inactive (knee, DNP Wed/Fri). No replacement leg invented — groups containing him are flagged, not presented clean. Model not re-run.",
         "player": "D. Waller",
         "price": -200,
         "section": "Top 10",
@@ -1648,7 +1551,7 @@
       "price": 641
      },
      {
-      "dec": 7.051,
+      "dec": 7.091,
       "label": "Bando Group 2",
       "legs": [
        {
@@ -1686,7 +1589,7 @@
        {
         "anchor": "Lab 🔥 fair_p 0.921 · vs #2 pass defense (hard)",
         "book": "Hard Rock",
-        "copy": "B. Purdy over 249.5 passing yards (-150)",
+        "copy": "B. Purdy over 249.5 passing yards (-140)",
         "date": "2026-12-13",
         "fair": 0.921,
         "game": "LA @ SF",
@@ -1694,7 +1597,7 @@
         "market": "pass yards",
         "note": "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown",
         "player": "B. Purdy",
-        "price": -150,
+        "price": -140,
         "section": "Conviction Lab",
         "sport": "football",
         "team": "SF"
@@ -1702,7 +1605,7 @@
        {
         "anchor": "Lab 🔥 fair_p 0.871 · vs #20 pass defense",
         "book": "Hard Rock",
-        "copy": "J. Goff over 249.5 passing yards (-275)",
+        "copy": "J. Goff over 249.5 passing yards (-300)",
         "date": "2026-12-13",
         "fair": 0.871,
         "game": "TEN @ DET",
@@ -1710,22 +1613,22 @@
         "market": "pass yards",
         "note": "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
         "player": "J. Goff",
-        "price": -275,
+        "price": -300,
         "section": "Conviction Lab",
         "sport": "football",
         "team": "DET"
        }
       ],
-      "price": 605
+      "price": 609
      },
      {
-      "dec": 25.058,
-      "label": "Bando Group 3 ⚠️ adjusted — Gibbs leg downgraded",
+      "dec": 30.139,
+      "label": "Bando Group 3",
       "legs": [
        {
         "anchor": "Lab 🔥 fair_p 0.810 · vs #24 pass defense (soft)",
         "book": "Hard Rock",
-        "copy": "C. Williams over 249.5 passing yards (+135)",
+        "copy": "C. Williams over 249.5 passing yards (+125)",
         "date": "2026-12-13",
         "fair": 0.81,
         "game": "CHI @ MIA",
@@ -1733,31 +1636,15 @@
         "market": "pass yards",
         "note": "Opp pass 🎯#24 · ⚠️ +27% elevated vs L3 · ⛔ indicator dark: profile-unknown",
         "player": "C. Williams",
-        "price": 135,
+        "price": 125,
         "section": "Conviction Lab",
         "sport": "football",
         "team": "CHI"
        },
        {
-        "anchor": "Lab 🔥 fair_p 0.701 · vs #32 rush defense (soft) · game Top-TD pick",
-        "book": "Hard Rock",
-        "copy": "J. Gibbs anytime touchdown (-599)",
-        "date": "2026-12-13",
-        "fair": 0.701,
-        "game": "TEN @ DET",
-        "line": "anytime TD",
-        "market": "anytime TD",
-        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
-        "player": "J. Gibbs",
-        "price": -599,
-        "section": "Conviction Lab",
-        "sport": "football",
-        "team": "DET"
-       },
-       {
         "anchor": "Lab 🔥 fair_p 0.548 · vs #2 pass defense (hard) · game Top-TD pick",
         "book": "Hard Rock",
-        "copy": "G. Kittle anytime touchdown (+115)",
+        "copy": "G. Kittle anytime touchdown (+135)",
         "date": "2026-12-13",
         "fair": 0.548,
         "game": "LA @ SF",
@@ -1765,7 +1652,7 @@
         "market": "anytime TD",
         "note": "Opp pass 🛡️#2 · de-shifted (scout 0.663) · game Top-TD pick · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · best converter",
         "player": "G. Kittle",
-        "price": 115,
+        "price": 135,
         "section": "Conviction Lab",
         "sport": "football",
         "team": "SF"
@@ -1773,7 +1660,7 @@
        {
         "anchor": "Lab fair_p 0.810 · vs #23 pass defense (soft)",
         "book": "Hard Rock",
-        "copy": "S. Sanders over 249.5 passing yards (+325)",
+        "copy": "S. Sanders over 249.5 passing yards (+375)",
         "date": "2026-12-13",
         "fair": 0.81,
         "game": "ATL @ CLE",
@@ -1781,13 +1668,29 @@
         "market": "pass yards",
         "note": "Opp pass 🎯#23 · ⚠️ Inflated +62% vs his two real starts · ⛔ indicator dark: profile-unknown",
         "player": "S. Sanders",
-        "price": 325,
+        "price": 375,
         "section": "Conviction Lab",
         "sport": "football",
         "team": "CLE"
+       },
+       {
+        "anchor": "Lab fair_p 0.728 · vs #20 pass defense",
+        "book": "Hard Rock",
+        "copy": "A. St. Brown over 54.5 receiving yards (-500)",
+        "date": "2026-12-13",
+        "fair": 0.728,
+        "game": "TEN @ DET",
+        "line": "o54.5",
+        "market": "rec yards",
+        "note": "Opp pass #20 · de-shifted (scout 0.637) · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
+        "player": "A. St. Brown",
+        "price": -500,
+        "section": "Conviction Lab",
+        "sport": "football",
+        "team": "DET"
        }
       ],
-      "price": 2406
+      "price": 2914
      }
     ],
     "note": "3 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
@@ -1798,15 +1701,7 @@
    },
    "value": {
     "excluded": [
-     "J. Gibbs anytime TD anytime TD @ -599 (Lab fire, fails -200 cap)",
-     "J. Goff pass yards o249.5 @ -275 (Lab fire, fails -200 cap)",
-     "Giannis Antetokounmpo PRA o35.5 @ -649 (Lock Party, fails -200 cap)",
-     "Onyeka Okongwu PTS o10.5 @ -275 (Lock Party, fails -200 cap)",
-     "Jonathan Kuminga PRA o19.5 @ -300 (Lock Party, fails -200 cap)",
-     "Christian Braun PTS o9.5 @ -220 (Lock Party, fails -200 cap)",
-     "Donovan Clingan PTS o9.5 @ -240 (Lock Party, fails -200 cap)",
-     "J. Jeudy rec yards (Lab, no book price)",
-     "K. Allen rec yards (Lab, no book price)",
+     "J. Goff pass yards o249.5 @ -300 (Lab fire, fails -200 cap)",
      "Quinn Hughes Assists o0.5 (hockey Top Props, no book price)",
      "Connor McDavid Assists o0.5 (hockey Assists, no book price)",
      "Jack Eichel Assists o0.5 (hockey Assists, no book price)",
@@ -1914,7 +1809,7 @@
         "game": "NO @ CAR",
         "line": "o1.5",
         "market": "receptions",
-        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
+        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN Top 10 #6 / DNA leg → now OUT — Waller receptions leg VOID everywhere (Top 10, Daily, DNA Value+Bando flagged adjusted); do not use. Official inactives: Waller inactive (knee, DNP Wed/Fri). No replacement leg invented — groups containing him are flagged, not presented clean. Model not re-run.",
         "player": "D. Waller",
         "price": -200,
         "section": "Top 10",
@@ -2019,7 +1914,7 @@
    28,
    "YELLOW",
    "1 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push.",
-   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 6.0 vs line 3.5 · tgt 7.8/g · opp ATL pass #23 (season #24 → L5 #28, softening) · line: Hard Rock book line (Dec 10 pull)",
+   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 6.0 vs line 3.5 · tgt 7.8/g · opp ATL pass #23 (season #24 → L5 #28, softening) · line: Hard Rock book line (Dec 13 pull)",
    "ATL @ CLE",
    "Early"
   ],
@@ -2028,7 +1923,7 @@
    "DEN",
    "WR",
    "rec yards",
-   34.5,
+   36.5,
    "book",
    0.362,
    5,
@@ -2042,7 +1937,7 @@
    23,
    "YELLOW",
    1,
-   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 47.0 vs line 34.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 10 pull)",
+   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 47.0 vs line 36.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
    "DEN @ NYJ",
    "Early"
   ],
@@ -2051,7 +1946,7 @@
    "DEN",
    "QB",
    "pass yards",
-   206.5,
+   207.5,
    "book",
    0.299,
    5,
@@ -2065,7 +1960,7 @@
    23,
    "RED",
    0,
-   "L7 5/7 (✗✓✓✓✓✗✓) · L5 med 225.0 vs line 206.5 · starter · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 10 pull)",
+   "L7 5/7 (✗✓✓✓✓✗✓) · L5 med 225.0 vs line 207.5 · starter · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
    "DEN @ NYJ",
    "Early"
   ],
@@ -2074,7 +1969,7 @@
    "DEN",
    "WR",
    "rec yards",
-   40.5,
+   37.5,
    "book",
    0.288,
    5,
@@ -2086,15 +1981,15 @@
    27,
    22,
    23,
-   "RED",
+   "YELLOW",
    0,
-   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 44.0 vs line 40.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 10 pull)",
+   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 44.0 vs line 37.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
    "DEN @ NYJ",
    "Early"
   ]
  ],
  "flags": [
-  "🔄 Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse. Soccer lock Dec 13 10:34 AM ET: Rennes-Monaco (Lepaul starts, Golovin/Vanderson out, Fati bench, Diop starts), Coventry-Villa (Mbaye starts/Alysson benched, Jackson/Rudoni start), Hoffenheim-Bayern (Ulreich GK/Urbig out, Kramaric benched, Diaz starts) — all reads stand, no tier change.",
+  "🔄 FINALIZED off official inactives Dec 13 11:40 AM ET (official inactives): Gibbs, Swift, Waller, Godwin, Bateman, Goedert, Loveland, Ollie Gordon INACTIVE. Gibbs/Swift/Waller props OUT — do not use; Waller leg in Top 10/Daily/DNA Value+Bando void, groups flagged adjusted. TEN @ DET rebuilt slip (Goff/St. Brown/LaPorta/Tate) CONFIRMED best-available, Pacheco active. CHI @ MIA Monangai version CONFIRMED, Swift out; Miami wind 17 mph gusting 27 (10:20 AM weather check) — deep/reception variance up. Godwin/Bateman/Goedert/Loveland touch no carded prop/slip (checked lab/top10/dna/q1/edge/allstar/deepDives/daily) — annotated only. Pitts ACTIVE (just-injured cap YELLOW max). Model not re-run, no fair_p invented. | Grid Iron Sunday early lock Dec 13 11:28 AM ET: all 18 early-window QBs verified vs pipeline (Brissett/Mayfield, Rattler/Young, Dalton/Sanders, Ward/Goff, Williams/McCord, Nix/Geno Smith, Richardson/Milton, Stroud/Daniels, Mahomes/Burrow) — no QB mismatch; pipeline QB flags CLE Watson->Sanders and IND Jones->Richardson already applied in-run. MODEL INPUT FLAGS: Gibbs reported INACTIVE (Pelissero) and Swift not expected to play (Schefter/Rapoport, Monangai starts) while the lock pipeline still projects both — Gibbs/Swift props OUT, do not use; Deep Dive slips already rebuilt best-available without Gibbs / with Monangai, those stand (no ON HOLD). Pitts expected to play (just-injured cap YELLOW max), Godwin iffy, Bateman doubtful, Ollie Gordon doubtful, Ekwonu out. Official inactives due 11:30 AM ET, after this lock pass started. Model not re-run for Gibbs/Swift outs (no manual player override in pipeline), no fair_p invented. | Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse. Soccer lock Dec 13 10:34 AM ET: Rennes-Monaco (Lepaul starts, Golovin/Vanderson out, Fati bench, Diop starts), Coventry-Villa (Mbaye starts/Alysson benched, Jackson/Rudoni start), Hoffenheim-Bayern (Ulreich GK/Urbig out, Kramaric benched, Diaz starts) — all reads stand, no tier change. Ice lock Dec 13 11:01 AM ET: no new games in 60–150 min window (BOS @ CAR already lock-verified 10:32 AM); NHL.com 10:55 AM ET confirms Ehlers returns (just-returned cap: strong YELLOW max, CAR 7-1 in the 8 games he missed, n=8) and Kochetkov starts; DiPietro still expected. Heat check: no games lock-verified this pass, nothing to run.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -2107,7 +2002,9 @@
   "IND @ PHI: Tank Bigsby activated from IR Sat — IN (was questionable). Goedert OUT confirmed.",
   "KC @ CIN: Tee Higgins cleared IN (CIN zero designations); pipeline rows were short-window low. Burrow/Mahomes confirmed.",
   "LAC @ LV: Bowers Q trending IN (expected to play). NYG @ SEA: Tracy activated from IR Sat, expected in. LA @ SF: Evans likely in, Deebo expected in, Garrett expected in.",
-  "HOU @ WAS: Tank Dell Q trending IN. CHI @ MIA: Swift Q optimistic but workload/rest risk. ATL @ CLE: Pitts Q uncertain, Fannin cleared IN, Judkins OUT."
+  "HOU @ WAS: Tank Dell Q trending IN. CHI @ MIA: Swift Q optimistic but workload/rest risk. ATL @ CLE: Pitts Q uncertain, Fannin cleared IN, Judkins OUT.",
+  "⚠️ J. Gibbs (DET) newly OUT — removed from the board: J. Gibbs; J. Gibbs.",
+  "EARLY LOCK 11:28 AM ET: all 18 early QBs verified vs pipeline, no mismatch. Pitts expected in (YELLOW cap), Godwin iffy, Bateman doubtful, Ollie Gordon doubtful, Ekwonu out. Official inactives 11:30 AM ET."
  ],
  "gameDates": {
   "ATL @ CLE": "2026-12-13",
@@ -2337,7 +2234,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "g": "EDM @ OTT",
@@ -2469,7 +2366,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Brandon Hagel, Anthony Cirelli OUT flag"
     ],
     "g": "PIT @ TBL",
@@ -2551,7 +2447,7 @@
    {
     "adj": 1.21,
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.71,
@@ -2583,9 +2479,6 @@
    },
    {
     "adj": 1.16,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.688,
     "fire": true,
     "flag": "",
@@ -2645,7 +2538,7 @@
    {
     "adj": 1.05,
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.634,
@@ -2677,9 +2570,6 @@
    },
    {
     "adj": 1.02,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.618,
     "fire": true,
     "flag": "",
@@ -2739,7 +2629,7 @@
    {
     "adj": 0.99,
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.604,
@@ -2836,9 +2726,6 @@
    },
    {
     "adj": 0.94,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.573,
     "fire": true,
     "flag": "",
@@ -2869,7 +2756,7 @@
    {
     "adj": 0.74,
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.561,
@@ -2902,7 +2789,6 @@
    {
     "adj": 0.75,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.561,
@@ -2934,9 +2820,6 @@
    },
    {
     "adj": 0.77,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.559,
     "fire": false,
     "flag": "",
@@ -3124,9 +3007,6 @@
    },
    {
     "adj": 0.73,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.555,
     "fire": false,
     "flag": "",
@@ -3927,9 +3807,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.418,
     "fire": true,
     "flag": "",
@@ -3957,9 +3834,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.418,
     "fire": false,
     "flag": "",
@@ -4151,7 +4025,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.378,
@@ -4299,7 +4173,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.337,
@@ -4330,7 +4204,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.336,
@@ -4360,9 +4234,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.336,
     "fire": false,
     "flag": "",
@@ -4390,9 +4261,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.336,
     "fire": false,
     "flag": "",
@@ -4420,9 +4288,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.336,
     "fire": false,
     "flag": "",
@@ -4598,9 +4463,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.335,
     "fire": false,
     "flag": "",
@@ -4683,7 +4545,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.333,
@@ -4713,9 +4575,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.333,
     "fire": false,
     "flag": "",
@@ -4865,7 +4724,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.331,
@@ -5042,9 +4900,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.325,
     "fire": false,
     "flag": "",
@@ -5277,9 +5132,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.308,
     "fire": false,
     "flag": "",
@@ -5516,7 +5368,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.287,
@@ -5894,7 +5746,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-13T15:36:08",
+    "asOf": "2026-12-13T16:42:24",
     "date": "2026-12-13",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -6621,9 +6473,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.559,
     "flag": "",
     "g": "PIT @ TBL",
@@ -6654,7 +6503,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.561,
@@ -6686,9 +6534,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.528,
     "flag": "",
     "g": "PIT @ TBL",
@@ -6719,7 +6564,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.465,
@@ -6751,9 +6595,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.513,
     "flag": "",
     "g": "PIT @ TBL",
@@ -6784,7 +6625,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.443,
@@ -7243,9 +7083,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.573,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7275,9 +7112,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.551,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7307,9 +7141,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.555,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7339,9 +7170,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.481,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7371,9 +7199,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.445,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7403,9 +7228,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.476,
     "flag": "",
     "g": "VGK @ TOR",
@@ -7436,7 +7258,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.561,
@@ -7469,7 +7291,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.547,
@@ -7502,7 +7324,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.454,
@@ -7535,7 +7357,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.439,
@@ -7568,7 +7390,7 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: grind script, model-market gap +0.6",
+     "⚠️ trap-game context: grind script",
      "⚠️ William Eklund OUT flag"
     ],
     "fair": 0.443,
@@ -9120,33 +8942,33 @@
     "label": "NFL",
     "rows": [
      {
-      "affects": "DET backfield and the TEN @ DET read; Deep Dive slip rebuilt best-available without a Gibbs leg (assumed limited). Sewell out tempers the blowout script. If Gibbs clears at inactives: strong YELLOW/backup at most, not GREEN. Adjustment applied in this push: YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him.",
-      "answer": "Sunday inactives / early lock",
-      "changed": "Pacheco activated from IR Saturday — roster tell leaning Gibbs toward sitting or limited. Sewell placed on IR Saturday.",
+      "affects": "All Gibbs props void. Rebuilt TEN @ DET slip confirmed best-available. Adjustment applied in this push: OUT — do not use any Gibbs prop/leg.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Gibbs inactive (ankle). Pacheco active.",
       "detail": "Ankle",
       "game": "TEN @ DET",
       "player": "Gibbs",
-      "status": "Questionable",
+      "status": "Out — officially inactive",
       "team": "DET"
      },
      {
-      "affects": "CHI @ MIA slip presented best-available assuming Swift limited (Monangai leg in); Swift full-go at inactives → 3-leg variant, Swift himself strong YELLOW at most that game. Adjustment applied in this push: YELLOW / caution pending inactives.",
-      "answer": "Sunday inactives / early lock",
-      "changed": "Saturday-night outlook turned optimistic, but no clearance yet.",
+      "affects": "Swift props void; Monangai slip version confirmed. Miami wind 17/gust 27. Adjustment applied in this push: OUT — do not use Swift props; Monangai is the lead back.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Swift inactive (knee). Monangai starts.",
       "detail": "Knee — limited all week",
       "game": "CHI @ MIA",
       "player": "Swift",
-      "status": "Questionable",
+      "status": "Out — officially inactive",
       "team": "CHI"
      },
      {
-      "affects": "CAR tight-end targets; Sanders is the fallback if Waller sits. Adjustment applied in this push: YELLOW / caution pending inactives.",
-      "answer": "Sunday inactives / early lock",
-      "changed": "No material Saturday update; practice pattern says true game-time call.",
+      "affects": "Waller leg void in Top 10/Daily/DNA Value+Bando — groups flagged adjusted, do not use. Adjustment applied in this push: OUT — Waller receptions leg VOID everywhere (Top 10, Daily, DNA Value+Bando flagged adjusted); do not use.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Waller inactive (knee).",
       "detail": "Knee — DNP Wed/Fri, limited Thu",
-      "game": "CAR @ NO",
+      "game": "NO @ CAR",
       "player": "Waller",
-      "status": "Questionable",
+      "status": "Out — officially inactive",
       "team": "CAR"
      },
      {
@@ -9168,6 +8990,76 @@
       "player": "Judkins",
       "status": "Out",
       "team": "CLE"
+     },
+     {
+      "affects": "Just-injured cap: strong YELLOW max. Adjustment applied in this push: Active — strong YELLOW max, no GREEN upgrade.",
+      "answer": "Answered — active",
+      "changed": "Official inactives 11:40 AM ET: Pitts active.",
+      "detail": "Foot",
+      "game": "ATL @ CLE",
+      "player": "Pitts",
+      "status": "Active",
+      "team": "ATL"
+     },
+     {
+      "affects": "No carded Godwin leg; Egbuka/Otton absorb. Adjustment applied in this push: OUT — no carded Godwin prop/slip exists to void.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Godwin inactive.",
+      "detail": "Shoulder",
+      "game": "TB @ BAL",
+      "player": "Godwin",
+      "status": "Out — officially inactive",
+      "team": "TB"
+     },
+     {
+      "affects": "No carded Bateman leg; Flowers concentration up. Adjustment applied in this push: OUT — no carded Bateman prop/slip exists to void.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Bateman inactive (illness).",
+      "detail": "Illness",
+      "game": "TB @ BAL",
+      "player": "Bateman",
+      "status": "Out — officially inactive",
+      "team": "BAL"
+     },
+     {
+      "affects": "No carded Gordon leg; Wright/Allen absorb. Adjustment applied in this push: OUT — no carded Gordon prop exists.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET: Gordon inactive (ankle).",
+      "detail": "Ankle",
+      "game": "CHI @ MIA",
+      "player": "Ollie Gordon",
+      "status": "Out — officially inactive",
+      "team": "MIA"
+     },
+     {
+      "affects": "No carded Goedert leg in any section. Adjustment applied in this push: Annotated only — no carded Goedert prop/slip.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET.",
+      "detail": "Inactive",
+      "game": "IND @ PHI",
+      "player": "Goedert",
+      "status": "Out — officially inactive",
+      "team": "PHI"
+     },
+     {
+      "affects": "No carded Loveland leg; CHI TE targets consolidate. Adjustment applied in this push: Annotated only — no carded Loveland prop/slip; CHI TE targets consolidate.",
+      "answer": "Answered — inactive",
+      "changed": "Official inactives 11:40 AM ET.",
+      "detail": "Inactive",
+      "game": "CHI @ MIA",
+      "player": "Loveland",
+      "status": "Out — officially inactive",
+      "team": "CHI"
+     },
+     {
+      "affects": "Vaki/Pacheco/Saylors split; just-returned caution, no leg carded. Adjustment applied in this push: Active — DET backfield Vaki/Pacheco/Saylors, no proven absorber; no Pacheco leg carded.",
+      "answer": "Answered — active",
+      "changed": "Official inactives 11:40 AM ET: Pacheco active, Gibbs out.",
+      "detail": "Back — activated Sat",
+      "game": "TEN @ DET",
+      "player": "Pacheco",
+      "status": "Active",
+      "team": "DET"
      }
     ]
    },
@@ -9185,23 +9077,23 @@
       "team": "BOS"
      },
      {
-      "affects": "If he plays: just-returned cap — strong YELLOW/backup at most, never GREEN that game; boosts Staal/Jarvis line. Kotkaniemi likely extra if Ehlers in. Adjustment applied in this push: May return today; if in, strong YELLOW/backup at most — never GREEN that game.",
-      "answer": "Warmups / confirmed lineup ~12:30 PM ET",
-      "changed": "Lock pass flagged Ehlers DTD gametime call; NHL.com: may return this afternoon, Brind'Amour hopeful.",
+      "affects": "Ehlers-Staal-Jarvis line, Kotkaniemi scratched. Just-returned cap: strong YELLOW/backup at most, never GREEN that game. CAR won 7 of 8 without him (n=8) — upside, not rescue; no CAR downgrade, numbers not re-run. Adjustment applied in this push: Confirmed returning today (Staal/Jarvis line) — strong YELLOW/backup at most, never GREEN that game; conditional removed, cap stays.",
+      "answer": "Answered — confirmed return",
+      "changed": "Confirmed returning Dec 13 pre-game (NHL.com 10:55 AM ET, Brind'Amour); was day-to-day gametime call at 10:32 AM lock.",
       "detail": "Lower-body, out since Nov 21 (8 games missed); full practice Sat on Staal/Jarvis line",
       "game": "BOS @ CAR",
       "player": "Nikolaj Ehlers",
-      "status": "Day-to-day — gametime call, may return",
+      "status": "Cleared — returning today",
       "team": "CAR"
      },
      {
-      "affects": "Both backups-by-projection are actually in strong form — no goaltending downgrade either side; low-total lean intact, BOS scoring props face Kochetkov. Adjustment applied in this push: DiPietro (BOS) + Kochetkov (CAR) expected, both unconfirmed at lock.",
-      "answer": "Confirmed starters pre-puck ~12:30 PM ET",
-      "changed": "Lock pass: both expected, differ from foundation projections (Swayman/Bussi), still unconfirmed at lock time.",
+      "affects": "Strong form both sides (Kochetkov 15-2-1, DiPietro 6-2 .925) — no goaltending downgrade either way; BOS side confirm at warmups. Adjustment applied in this push: Kochetkov (CAR) confirmed starter; DiPietro (BOS) still expected, unconfirmed.",
+      "answer": "CAR answered; BOS warmups",
+      "changed": "Kochetkov confirmed starter Dec 13 10:55 AM ET (NHL.com); DiPietro still expected/unconfirmed.",
       "detail": "DiPietro (not Swayman, who started Sat vs NJD) 6-2, .925; Kochetkov (not Bussi) 15-2-1, 1.78 GAA",
       "game": "BOS @ CAR",
       "player": "Michael DiPietro / Pyotr Kochetkov",
-      "status": "Expected starters — both unconfirmed",
+      "status": "Kochetkov confirmed; DiPietro expected",
       "team": "BOS / CAR"
      }
     ]
@@ -9312,37 +9204,9 @@
     ]
    }
   },
-  "updatedAt": "2026-12-13T10:40:00-05:00"
+  "updatedAt": "2026-12-13T11:40:00-05:00"
  },
  "lab": [
-  [
-   "RB",
-   "J. Gibbs",
-   "DET",
-   "TEN @ DET",
-   "Early",
-   "anytime TD",
-   0.5,
-   0.701,
-   1.2,
-   0,
-   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
-   -599
-  ],
-  [
-   "RB",
-   "J. Gibbs",
-   "DET",
-   "TEN @ DET",
-   "Early",
-   "rush yards",
-   64.5,
-   0.685,
-   108.7,
-   0,
-   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed.",
-   -426
-  ],
   [
    "RB",
    "K. Monangai",
@@ -9354,8 +9218,8 @@
    0.346,
    0.4,
    0,
-   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap).",
-   100
+   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ ABSORPTION LEG — Swift out expected, Dec 13 11:28 AM ET: was Lab/Deep Dive leg as carded → now Starting RB leg in best-available slip (Swift not expected to play). Swift not expected to play (Schefter/Rapoport Sun morning); Monangai expected to start vs MIA. Pipeline carry split (Monangai 8.7 att mean) understates a starter workload — direction only, no re-priced fair_p claimed. Backtest n=0 (Swift no missed games in 2026); absorption is inference. Slip stands best-available, never ON HOLD.",
+   -230
   ],
   [
    "RB",
@@ -9368,8 +9232,8 @@
    0.134,
    34.6,
    0,
-   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap).",
-   185
+   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ ABSORPTION LEG — Swift out expected, Dec 13 11:28 AM ET: was Lab/Deep Dive leg as carded → now Starting RB leg in best-available slip (Swift not expected to play). Swift not expected to play (Schefter/Rapoport Sun morning); Monangai expected to start vs MIA. Pipeline carry split (Monangai 8.7 att mean) understates a starter workload — direction only, no re-priced fair_p claimed. Backtest n=0 (Swift no missed games in 2026); absorption is inference. Slip stands best-available, never ON HOLD.",
+   -260
   ],
   [
    "QB",
@@ -9383,7 +9247,7 @@
    411.1,
    0,
    "Opp pass 🎯#23 · ⚠️ Inflated +62% vs his two real starts · ⛔ indicator dark: profile-unknown",
-   325
+   375
   ],
   [
    "QB",
@@ -9397,7 +9261,7 @@
    2.7,
    0,
    "⛔ indicator dark · Opp pass 🎯#23",
-   190
+   200
   ],
   [
    "QB",
@@ -9411,7 +9275,7 @@
    311.6,
    1,
    "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
-   -275
+   -300
   ],
   [
    "QB",
@@ -9425,7 +9289,7 @@
    1.5,
    0,
    "✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
-   -300
+   -275
   ],
   [
    "QB",
@@ -9439,7 +9303,7 @@
    322.7,
    1,
    "Opp pass 🎯#24 · ⚠️ +27% elevated vs L3 · ⛔ indicator dark: profile-unknown",
-   135
+   125
   ],
   [
    "QB",
@@ -9467,7 +9331,7 @@
    224.4,
    0,
    "RED · Opp pass 🎯#29 · ✅ TD indicator LIT",
-   185
+   180
   ],
   [
    "QB",
@@ -9481,7 +9345,7 @@
    1.1,
    0,
    "RED · ✅ TD indicator LIT",
-   120
+   110
   ],
   [
    "QB",
@@ -9495,7 +9359,7 @@
    345.8,
    1,
    "Opp pass 🛡️#2 hardest · ⛔ indicator dark: profile-unknown",
-   -150
+   -140
   ],
   [
    "QB",
@@ -9509,7 +9373,7 @@
    2.5,
    0,
    "⛔ indicator dark · Opp pass 🛡️#2",
-   -180
+   -175
   ],
   [
    "Receiver",
@@ -9523,7 +9387,7 @@
    56.5,
    0,
    "Opp pass 🎯#23 · de-shifted (scout 0.454)",
-   200
+   225
   ],
   [
    "Receiver",
@@ -9537,7 +9401,7 @@
    0.4,
    0,
    "Opp pass 🎯#23 · de-shifted (scout 0.323) · Not Top-TD pick (B. Robinson is)",
-   275
+   325
   ],
   [
    "Receiver",
@@ -9551,7 +9415,7 @@
    42.2,
    0,
    "RED · Opp pass 🎯#23 · de-shifted (scout 0.273)",
-   null
+   750
   ],
   [
    "Receiver",
@@ -9565,7 +9429,7 @@
    0.5,
    0,
    "Opp pass 🎯#23 · de-shifted (scout 0.399)",
-   525
+   650
   ],
   [
    "Receiver",
@@ -9579,7 +9443,7 @@
    76.8,
    0,
    "Opp pass #20 · de-shifted (scout 0.637) · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
-   -426
+   -500
   ],
   [
    "Receiver",
@@ -9593,7 +9457,7 @@
    0.4,
    0,
    "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is) · ⚠️ ANNOTATED — Dec 13 1:44 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept in the rebuilt best-available slip (Gibbs leg removed, LaPorta receptions added).",
-   -140
+   -160
   ],
   [
    "Receiver",
@@ -9621,7 +9485,7 @@
    0.8,
    1,
    "Opp pass 🎯#24 · de-shifted (scout 0.571) · game Top-TD pick",
-   150
+   155
   ],
   [
    "Receiver",
@@ -9635,7 +9499,7 @@
    74.5,
    0,
    "Opp pass 🎯#29 · de-shifted (scout 0.514) · ⚠️ Caution: projected for 29.7% of team targets — heavy workload concentration",
-   -800
+   -752
   ],
   [
    "Receiver",
@@ -9663,7 +9527,7 @@
    27.9,
    0,
    "RED · Opp pass 🎯#29 · de-shifted (scout 0.142)",
-   550
+   600
   ],
   [
    "Receiver",
@@ -9677,7 +9541,7 @@
    0.4,
    0,
    "Opp pass 🎯#29 · de-shifted (scout 0.316) · clears YELLOW by 0.033",
-   425
+   400
   ],
   [
    "Receiver",
@@ -9705,7 +9569,7 @@
    1.1,
    1,
    "Opp pass 🛡️#2 · de-shifted (scout 0.663) · game Top-TD pick · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · best converter",
-   115
+   135
   ],
   [
    "Receiver",
@@ -9719,7 +9583,7 @@
    44.5,
    0,
    "RED · Opp pass 🛡️#2 · de-shifted (scout 0.297)",
-   null
+   300
   ],
   [
    "Receiver",
@@ -9733,21 +9597,21 @@
    0.3,
    0,
    "Opp pass 🛡️#2 · de-shifted (scout 0.286) · thinnest Lab row — clears YELLOW by 0.005",
-   240
+   300
   ]
  ],
  "meta": {
-  "buildNumber": 251,
+  "buildNumber": 257,
   "dynamicAdjustments": {
    "applied": [
-    "downgrade:Gibbs (allstar,dna,injuryWatch,lab,q1)",
+    "downgrade:Gibbs (allstar,injuryWatch,q1)",
     "downgrade:Waller (daily,dna,injuryWatch,lockParty,top10)",
     "downgrade:Swift (allstar,injuryWatch)",
     "annotate:Monangai (lab,q1)",
     "cleared:Fannin (dna,edge,injuryWatch,top10)",
     "annotate:Judkins (injuryWatch)",
     "annotate:Goff (dna,lab,q1)",
-    "annotate:St. Brown (lab,q1)",
+    "annotate:St. Brown (dna,lab,q1)",
     "annotate:Romero (injuryWatch)",
     "annotate:Saliba / Havertz (injuryWatch)",
     "annotate:Thuram / Vlašić (injuryWatch)",
@@ -9755,19 +9619,26 @@
     "downgrade:David Pastrnak — BOS @ CAR (injuryWatch)",
     "annotate:Nikolaj Ehlers — BOS @ CAR (injuryWatch)",
     "annotate:DiPietro / Kochetkov — BOS @ CAR (injuryWatch)",
+    "annotate:Pitts (injuryWatch)",
+    "downgrade:Godwin (injuryWatch)",
+    "downgrade:Bateman (injuryWatch)",
+    "downgrade:Ollie Gordon (injuryWatch)",
+    "annotate:Goedert (injuryWatch)",
+    "annotate:Loveland (injuryWatch)",
+    "annotate:Pacheco (injuryWatch)",
     "deepDive:TEN @ DET",
     "deepDive:ATL @ CLE",
     "deepDive:CHI @ MIA",
     "deepDive:PIT @ JAX"
    ],
    "date": "2026-12-13",
-   "summary": "Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse. Soccer lock Dec 13 10:34 AM ET: Rennes-Monaco (Lepaul starts, Golovin/Vanderson out, Fati bench, Diop starts), Coventry-Villa (Mbaye starts/Alysson benched, Jackson/Rudoni start), Hoffenheim-Bayern (Ulreich GK/Urbig out, Kramaric benched, Diaz starts) — all reads stand, no tier change.",
-   "updatedAt": "2026-12-13T10:40:00-05:00"
+   "summary": "FINALIZED off official inactives Dec 13 11:40 AM ET (official inactives): Gibbs, Swift, Waller, Godwin, Bateman, Goedert, Loveland, Ollie Gordon INACTIVE. Gibbs/Swift/Waller props OUT — do not use; Waller leg in Top 10/Daily/DNA Value+Bando void, groups flagged adjusted. TEN @ DET rebuilt slip (Goff/St. Brown/LaPorta/Tate) CONFIRMED best-available, Pacheco active. CHI @ MIA Monangai version CONFIRMED, Swift out; Miami wind 17 mph gusting 27 (10:20 AM weather check) — deep/reception variance up. Godwin/Bateman/Goedert/Loveland touch no carded prop/slip (checked lab/top10/dna/q1/edge/allstar/deepDives/daily) — annotated only. Pitts ACTIVE (just-injured cap YELLOW max). Model not re-run, no fair_p invented. | Grid Iron Sunday early lock Dec 13 11:28 AM ET: all 18 early-window QBs verified vs pipeline (Brissett/Mayfield, Rattler/Young, Dalton/Sanders, Ward/Goff, Williams/McCord, Nix/Geno Smith, Richardson/Milton, Stroud/Daniels, Mahomes/Burrow) — no QB mismatch; pipeline QB flags CLE Watson->Sanders and IND Jones->Richardson already applied in-run. MODEL INPUT FLAGS: Gibbs reported INACTIVE (Pelissero) and Swift not expected to play (Schefter/Rapoport, Monangai starts) while the lock pipeline still projects both — Gibbs/Swift props OUT, do not use; Deep Dive slips already rebuilt best-available without Gibbs / with Monangai, those stand (no ON HOLD). Pitts expected to play (just-injured cap YELLOW max), Godwin iffy, Bateman doubtful, Ollie Gordon doubtful, Ekwonu out. Official inactives due 11:30 AM ET, after this lock pass started. Model not re-run for Gibbs/Swift outs (no manual player override in pipeline), no fair_p invented. | Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse. Soccer lock Dec 13 10:34 AM ET: Rennes-Monaco (Lepaul starts, Golovin/Vanderson out, Fati bench, Diop starts), Coventry-Villa (Mbaye starts/Alysson benched, Jackson/Rudoni start), Hoffenheim-Bayern (Ulreich GK/Urbig out, Kramaric benched, Diaz starts) — all reads stand, no tier change. Ice lock Dec 13 11:01 AM ET: no new games in 60–150 min window (BOS @ CAR already lock-verified 10:32 AM); NHL.com 10:55 AM ET confirms Ehlers returns (just-returned cap: strong YELLOW max, CAR 7-1 in the 8 games he missed, n=8) and Kochetkov starts; DiPietro still expected. Heat check: no games lock-verified this pass, nothing to run.",
+   "updatedAt": "2026-12-13T11:40:00-05:00"
   },
   "labRows": 30,
-  "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET</b> Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
+  "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives)</b> Official inactives: Waller inactive (knee, DNP Wed/Fri). No replacement leg invented — groups containing him are flagged, not presented clean. Model not re-run.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 25 names being watched today.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -9805,7 +9676,7 @@
     "floorNote": "",
     "game": "DEN @ UTA",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -9825,7 +9696,7 @@
     "floorNote": "",
     "game": "ATL @ POR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -9845,7 +9716,7 @@
     "floorNote": "",
     "game": "NYK @ MIA",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o35.5",
@@ -9865,7 +9736,7 @@
     "floorNote": "",
     "game": "MIN @ PHX",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o19.5",
@@ -9905,7 +9776,7 @@
     "floorNote": "",
     "game": "ATL @ POR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o34.5",
@@ -9945,7 +9816,7 @@
     "floorNote": "",
     "game": "ATL @ POR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -11524,125 +11395,19 @@
   ],
   "lab": [],
   "lockParty": {
-   "candidates": 8,
-   "dec": 6.541,
-   "leftOut": [
-    {
-     "l15Avg": 10.8,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Kentavious Caldwell-Pope",
-     "stat": "PRA"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.146,
-     "fair": 0.74,
-     "game": "NYK @ MIA",
-     "inPlay": false,
-     "l15Avg": 45.53,
-     "l15Hits": 14,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Giannis Antetokounmpo",
-     "price": -649,
-     "stat": "PRA",
-     "team": "MIA",
-     "tip": "8:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.057,
-     "fair": 0.691,
-     "game": "ATL @ POR",
-     "inPlay": false,
-     "l15Avg": 14.73,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Onyeka Okongwu",
-     "price": -275,
-     "stat": "PTS",
-     "team": "ATL",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.022,
-     "fair": 0.733,
-     "game": "MIN @ PHX",
-     "inPlay": false,
-     "l15Avg": 22.67,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o19.5",
-     "player": "Jonathan Kuminga",
-     "price": -300,
-     "stat": "PRA",
-     "team": "MIN",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.138,
-     "fair": 0.782,
-     "game": "DEN @ UTA",
-     "inPlay": false,
-     "l15Avg": 12.33,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Christian Braun",
-     "price": -220,
-     "stat": "PTS",
-     "team": "DEN",
-     "tip": "9:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.059,
-     "fair": 0.748,
-     "game": "ATL @ POR",
-     "inPlay": false,
-     "l15Avg": 11.0,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Donovan Clingan",
-     "price": -240,
-     "stat": "PTS",
-     "team": "POR",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.121,
-     "fair": 0.581,
-     "game": "ATL @ POR",
-     "inPlay": false,
-     "l15Avg": 35.53,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o34.5",
-     "player": "Jalen Johnson",
-     "price": -195,
-     "stat": "PRA",
-     "team": "ATL",
-     "tip": "10:00 PM"
-    }
-   ],
-   "note": "Lock Party: 6 legs at +554 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 7,
-   "price": 554,
-   "reaches400": true
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "meta": {
    "cardStatus": "Dec 12, 2026 deep scout loaded · 8 games",
-   "edgeNote": "44 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 6 also in the Lock Party.",
-   "lockNote": "Lock Party: 6 legs at +554 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "44 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-12 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 12, 2026 — 8-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 9 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -12584,7 +12349,7 @@
     [
      "J. Gibbs rush yds",
      108.7,
-     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ GREEN→YELLOW — adjusted Dec 13 1:44 AM ET: was GREEN / 🔥 full-workload projection → now YELLOW / caution — assumed limited for slip construction (🔥 removed); Deep Dive slip rebuilt without him. Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Questionable star assumed not the best option: Deep Dive slip rebuilt best-available around Goff/St. Brown/LaPorta/Tate, no Gibbs leg. Individual Gibbs props stay YELLOW/caution. If Gibbs clears completely at inactives, he returns at most as strong YELLOW/backup that game — never GREEN/🔥 (just-injured cap). Model not re-run for Sewell/limited Gibbs, no new fair_p claimed."
+     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN / 🔥 full-workload projection → now OUT — do not use any Gibbs prop/leg. Official inactives: Gibbs inactive (ankle). Pacheco ACTIVE, Vaki/Saylors also available. Deep Dive rebuilt slip without Gibbs is confirmed best-available. Model not re-run, no fair_p invented."
     ],
     [
      "J. Goff pass yds",
@@ -12617,7 +12382,7 @@
     [
      "K. Monangai rush yds",
      34.6,
-     "⚠️ BEST-AVAILABLE LEG — Dec 13 1:44 AM ET: was Lab/Deep Dive leg as carded → now In the best-available slip (Swift assumed limited); drops only if Swift is full-go. Swift questionable (knee, limited all week), Saturday-night outlook optimistic but no clearance. Slip presented best-available assuming Swift limited, Monangai attempts leg in. If Swift is full-go at inactives: drop leg 4 to the 3-leg +398 variant, and Swift himself is strong YELLOW at most that game (just-injured cap)."
+     "⚠️ ABSORPTION LEG — Swift out expected, Dec 13 11:28 AM ET: was Lab/Deep Dive leg as carded → now Starting RB leg in best-available slip (Swift not expected to play). Swift not expected to play (Schefter/Rapoport Sun morning); Monangai expected to start vs MIA. Pipeline carry split (Monangai 8.7 att mean) understates a starter workload — direction only, no re-priced fair_p claimed. Backtest n=0 (Swift no missed games in 2026); absorption is inference. Slip stands best-available, never ON HOLD."
     ]
    ]
   ],
@@ -16969,33 +16734,33 @@
    "market": {
     "book": "Hard Rock",
     "ml": {
-     "JAX": -300,
-     "PIT": 240
+     "JAX": -325,
+     "PIT": 250
     },
-    "pull": "Dec 10",
+    "pull": "Dec 13",
     "spread": "JAX −6.5",
-    "total": 38.5
+    "total": 38.0
    },
    "ou": {
-    "case": "Lean under 38.5 (mild case). rain likely (43%) — run-lean shift, catch-rate dip; low garbage-time risk (0.22) — fewer cheap late points; a red-zone defense allowing TDs on 58%+ of trips",
+    "case": "Lean under 38.0 (mild case). rain likely (43%) — run-lean shift, catch-rate dip; low garbage-time risk (0.22) — fewer cheap late points; a red-zone defense allowing TDs on 58%+ of trips",
     "reasons": [
      "rain likely (43%) — run-lean shift, catch-rate dip",
      "low garbage-time risk (0.22) — fewer cheap late points",
      "a red-zone defense allowing TDs on 58%+ of trips"
     ],
     "strength": "mild",
-    "total": 38.5,
+    "total": 38.0,
     "verdict": "LEAN UNDER"
    },
    "props": [
     {
-     "bookLine": 185.5,
+     "bookLine": 186.5,
      "bookPrice": -110,
-     "copy": "M.Rudolph over 185.5 passing yards (−110)",
+     "copy": "M.Rudolph over 186.5 passing yards (−110)",
      "display": "pass yards",
      "fairBasis": "book",
-     "fairEff": 0.949,
-     "fairP": 0.949,
+     "fairEff": 0.948,
+     "fairP": 0.948,
      "fairPRef": 0.881,
      "l5Med": 2.0,
      "l5N": 5,
@@ -17015,15 +16780,15 @@
      "oppDefTag": null,
      "player": "M.Rudolph",
      "pos": "QB",
-     "priceNeeded": -378,
+     "priceNeeded": -376,
      "refLine": 249.5,
      "slipNote": null,
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "B.Tuten over 13.5 rush attempts (−167)",
+     "bookLine": 14.5,
+     "bookPrice": -105,
+     "copy": "B.Tuten over 14.5 rush attempts (−105)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.75,
@@ -17053,9 +16818,9 @@
      "team": "JAX"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Warren over 13.5 rush attempts (−167)",
+     "bookLine": 15.5,
+     "bookPrice": -115,
+     "copy": "J.Warren over 15.5 rush attempts (−115)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.75,
@@ -17085,9 +16850,9 @@
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "P.Washington over 4.5 receptions (−144)",
+     "bookLine": 4.5,
+     "bookPrice": -105,
+     "copy": "P.Washington over 4.5 receptions (−105)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.709,
@@ -17117,13 +16882,45 @@
      "team": "JAX"
     },
     {
-     "bookLine": 19.5,
+     "bookLine": 50.5,
+     "bookPrice": -115,
+     "copy": "B.Tuten over 50.5 rushing yards (−115)",
+     "display": "rush yards",
+     "fairBasis": "book",
+     "fairEff": 0.676,
+     "fairP": 0.676,
+     "fairPRef": 0.602,
+     "l5Med": 39.0,
+     "l5N": 5,
+     "l5Vals": [
+      39.0,
+      104.0,
+      29.0,
+      88.0,
+      33.0
+     ],
+     "light": "GREEN",
+     "market": "rush_yds",
+     "mean": 92.8,
+     "meanDeshifted": 92.8,
+     "note": "⚠️ Caution: projected for 93.0% of team carries · thin sample (2 logged games) · opp run D neutral · L5 med 39.0",
+     "oppDef": "run D neutral",
+     "oppDefTag": null,
+     "player": "B.Tuten",
+     "pos": "RB",
+     "priceNeeded": -129,
+     "refLine": 64.5,
+     "slipNote": "⚠️ Caution: projected for 93.0% of team carries",
+     "team": "JAX"
+    },
+    {
+     "bookLine": 20.5,
      "bookPrice": -110,
-     "copy": "G.Bernard over 19.5 receiving yards (−110)",
+     "copy": "G.Bernard over 20.5 receiving yards (−110)",
      "display": "rec yards",
      "fairBasis": "book",
-     "fairEff": 0.649,
-     "fairP": 0.649,
+     "fairEff": 0.636,
+     "fairP": 0.636,
      "fairPRef": 0.155,
      "l5Med": 30.0,
      "l5N": 5,
@@ -17143,15 +16940,15 @@
      "oppDefTag": null,
      "player": "G.Bernard",
      "pos": "WR",
-     "priceNeeded": -118,
+     "priceNeeded": -113,
      "refLine": 54.5,
      "slipNote": null,
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "P.Washington over 54.5 receiving yards (−103)",
+     "bookLine": 61.5,
+     "bookPrice": -110,
+     "copy": "P.Washington over 61.5 receiving yards (−110)",
      "display": "rec yards",
      "fairBasis": "ref",
      "fairEff": 0.608,
@@ -17181,9 +16978,9 @@
      "team": "JAX"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Meyers over 4.5 receptions (−102)",
+     "bookLine": 4.5,
+     "bookPrice": -140,
+     "copy": "J.Meyers over 4.5 receptions (−140)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.605,
@@ -17213,73 +17010,73 @@
      "team": "JAX"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "B.Tuten over 64.5 rushing yards (−101)",
-     "display": "rush yards",
-     "fairBasis": "ref",
-     "fairEff": 0.602,
-     "fairP": 0.602,
-     "fairPRef": 0.602,
-     "l5Med": 39.0,
-     "l5N": 5,
-     "l5Vals": [
-      39.0,
-      104.0,
-      29.0,
-      88.0,
-      33.0
-     ],
-     "light": "YELLOW",
-     "market": "rush_yds",
-     "mean": 92.8,
-     "meanDeshifted": 92.8,
-     "note": "⚠️ Caution: projected for 93.0% of team carries · thin sample (2 logged games) · opp run D neutral · L5 med 39.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "B.Tuten",
-     "pos": "RB",
-     "priceNeeded": -101,
-     "refLine": 64.5,
-     "slipNote": "⚠️ Caution: projected for 93.0% of team carries",
-     "team": "JAX"
-    },
-    {
-     "bookLine": 20.5,
+     "bookLine": 7.5,
      "bookPrice": -115,
-     "copy": "P.Freiermuth over 20.5 receiving yards (−115)",
+     "copy": "R.Dowdle over 7.5 receiving yards (−115)",
      "display": "rec yards",
      "fairBasis": "book",
-     "fairEff": 0.552,
-     "fairP": 0.552,
-     "fairPRef": 0.225,
-     "l5Med": 35.0,
+     "fairEff": 0.589,
+     "fairP": 0.589,
+     "fairPRef": 0.089,
+     "l5Med": 3.0,
      "l5N": 5,
      "l5Vals": [
-      35.0,
-      35.0,
-      39.0,
-      1.0,
-      28.0
+      0.0,
+      8.0,
+      19.0,
+      3.0,
+      -7.0
      ],
      "light": "YELLOW",
      "market": "rec_yds",
-     "mean": 38.2,
-     "meanDeshifted": 28.3,
-     "note": "de-shifted (scout mean 38.2 was check-down-shifted) · opp coverage neutral · L5 med 35.0",
+     "mean": 18.3,
+     "meanDeshifted": 14.6,
+     "note": "de-shifted (scout mean 18.3 was check-down-shifted) · opp coverage neutral · L5 med 3.0",
      "oppDef": "coverage neutral",
      "oppDefTag": null,
-     "player": "P.Freiermuth",
-     "pos": "TE",
-     "priceNeeded": 117,
+     "player": "R.Dowdle",
+     "pos": "RB",
+     "priceNeeded": 104,
      "refLine": 54.5,
      "slipNote": null,
      "team": "PIT"
     },
     {
+     "bookLine": 55.5,
+     "bookPrice": -110,
+     "copy": "J.Meyers over 55.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.55,
+     "fairP": 0.55,
+     "fairPRef": 0.488,
+     "l5Med": 65.0,
+     "l5N": 5,
+     "l5Vals": [
+      65.0,
+      34.0,
+      85.0,
+      60.0,
+      83.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 61.3,
+     "meanDeshifted": 68.1,
+     "note": "de-shifted (scout mean 61.3 was WR-shifted) · opp coverage lockdown 🛡️ hard · L5 med 65.0",
+     "oppDef": "coverage lockdown",
+     "oppDefTag": "hard",
+     "player": "J.Meyers",
+     "pos": "WR",
+     "priceNeeded": 118,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "JAX"
+    },
+    {
      "bookLine": 0.5,
-     "bookPrice": -230,
-     "copy": "M.Rudolph passing touchdowns (−230)",
+     "bookPrice": -210,
+     "copy": "M.Rudolph passing touchdowns (−210)",
      "display": "pass TDs",
      "fairBasis": "ref",
      "fairEff": 0.546,
@@ -17309,13 +17106,77 @@
      "team": "PIT"
     },
     {
-     "bookLine": 41.5,
+     "bookLine": 21.5,
      "bookPrice": -110,
-     "copy": "D.Metcalf over 41.5 receiving yards (−110)",
+     "copy": "P.Freiermuth over 21.5 receiving yards (−110)",
      "display": "rec yards",
      "fairBasis": "book",
-     "fairEff": 0.522,
-     "fairP": 0.522,
+     "fairEff": 0.539,
+     "fairP": 0.539,
+     "fairPRef": 0.225,
+     "l5Med": 35.0,
+     "l5N": 5,
+     "l5Vals": [
+      35.0,
+      35.0,
+      39.0,
+      1.0,
+      28.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 38.2,
+     "meanDeshifted": 28.3,
+     "note": "de-shifted (scout mean 38.2 was check-down-shifted) · opp coverage neutral · L5 med 35.0",
+     "oppDef": "coverage neutral",
+     "oppDefTag": null,
+     "player": "P.Freiermuth",
+     "pos": "TE",
+     "priceNeeded": 123,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "PIT"
+    },
+    {
+     "bookLine": 18.5,
+     "bookPrice": -110,
+     "copy": "J.Warren over 18.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.52,
+     "fairP": 0.52,
+     "fairPRef": 0.14,
+     "l5Med": 1.0,
+     "l5N": 5,
+     "l5Vals": [
+      0.0,
+      26.0,
+      1.0,
+      0.0,
+      24.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 27.5,
+     "meanDeshifted": 22.0,
+     "note": "de-shifted (scout mean 27.5 was check-down-shifted) · opp coverage neutral · L5 med 1.0",
+     "oppDef": "coverage neutral",
+     "oppDefTag": null,
+     "player": "J.Warren",
+     "pos": "RB",
+     "priceNeeded": 131,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "PIT"
+    },
+    {
+     "bookLine": 43.5,
+     "bookPrice": -110,
+     "copy": "D.Metcalf over 43.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.494,
+     "fairP": 0.494,
      "fairPRef": 0.275,
      "l5Med": 36.0,
      "l5N": 5,
@@ -17326,7 +17187,7 @@
       36.0,
       59.0
      ],
-     "light": "YELLOW",
+     "light": "RED",
      "market": "rec_yds",
      "mean": 42.9,
      "meanDeshifted": 47.7,
@@ -17335,51 +17196,19 @@
      "oppDefTag": null,
      "player": "D.Metcalf",
      "pos": "WR",
-     "priceNeeded": 130,
+     "priceNeeded": 143,
      "refLine": 54.5,
      "slipNote": null,
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Meyers over 54.5 receiving yards (+146)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.488,
-     "fairP": 0.488,
-     "fairPRef": 0.488,
-     "l5Med": 65.0,
-     "l5N": 5,
-     "l5Vals": [
-      65.0,
-      34.0,
-      85.0,
-      60.0,
-      83.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 61.3,
-     "meanDeshifted": 68.1,
-     "note": "de-shifted (scout mean 61.3 was WR-shifted) · opp coverage lockdown 🛡️ hard · L5 med 65.0",
-     "oppDef": "coverage lockdown",
-     "oppDefTag": "hard",
-     "player": "J.Meyers",
-     "pos": "WR",
-     "priceNeeded": 146,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "JAX"
-    },
-    {
-     "bookLine": 229.5,
+     "bookLine": 230.5,
      "bookPrice": -110,
-     "copy": "T.Lawrence over 229.5 passing yards (−110)",
+     "copy": "T.Lawrence over 230.5 passing yards (−110)",
      "display": "pass yards",
      "fairBasis": "book",
-     "fairEff": 0.476,
-     "fairP": 0.476,
+     "fairEff": 0.472,
+     "fairP": 0.472,
      "fairPRef": 0.408,
      "l5Med": 258.0,
      "l5N": 5,
@@ -17399,7 +17228,7 @@
      "oppDefTag": "hard",
      "player": "T.Lawrence",
      "pos": "QB",
-     "priceNeeded": 152,
+     "priceNeeded": 154,
      "refLine": 249.5,
      "slipNote": null,
      "team": "JAX"
@@ -17433,6 +17262,38 @@
      "pos": "RB",
      "priceNeeded": 162,
      "refLine": 0.5,
+     "slipNote": null,
+     "team": "JAX"
+    },
+    {
+     "bookLine": 37.5,
+     "bookPrice": -110,
+     "copy": "J.Cameron over 37.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.444,
+     "fairP": 0.444,
+     "fairPRef": 0.231,
+     "l5Med": 44.0,
+     "l5N": 5,
+     "l5Vals": [
+      6.0,
+      67.0,
+      44.0,
+      58.0,
+      15.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 36.4,
+     "meanDeshifted": 40.4,
+     "note": "de-shifted (scout mean 36.4 was WR-shifted) · opp coverage lockdown 🛡️ hard · L5 med 44.0",
+     "oppDef": "coverage lockdown",
+     "oppDefTag": "hard",
+     "player": "J.Cameron",
+     "pos": "WR",
+     "priceNeeded": 170,
+     "refLine": 54.5,
      "slipNote": null,
      "team": "JAX"
     },
@@ -17501,6 +17362,38 @@
      "team": "JAX"
     },
     {
+     "bookLine": 31.5,
+     "bookPrice": -110,
+     "copy": "R.Dowdle over 31.5 rushing yards (−110)",
+     "display": "rush yards",
+     "fairBasis": "book",
+     "fairEff": 0.377,
+     "fairP": 0.377,
+     "fairPRef": 0.082,
+     "l5Med": 26.0,
+     "l5N": 5,
+     "l5Vals": [
+      56.0,
+      26.0,
+      15.0,
+      71.0,
+      0.0
+     ],
+     "light": "RED",
+     "market": "rush_yds",
+     "mean": 21.9,
+     "meanDeshifted": 21.9,
+     "note": "⚠️ Caution: projected for 20.9% of team carries · opp run D soft 🎯 soft · L5 med 26.0",
+     "oppDef": "run D soft",
+     "oppDefTag": "soft",
+     "player": "R.Dowdle",
+     "pos": "RB",
+     "priceNeeded": 218,
+     "refLine": 64.5,
+     "slipNote": "⚠️ Caution: projected for 20.9% of team carries",
+     "team": "PIT"
+    },
+    {
      "bookLine": 2.5,
      "bookPrice": 110,
      "copy": "P.Freiermuth over 2.5 receptions (+110)",
@@ -17531,6 +17424,38 @@
      "refLine": 4.5,
      "slipNote": null,
      "team": "PIT"
+    },
+    {
+     "bookLine": 34.5,
+     "bookPrice": -110,
+     "copy": "B.Strange over 34.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.336,
+     "fairP": 0.336,
+     "fairPRef": 0.231,
+     "l5Med": 22.0,
+     "l5N": 5,
+     "l5Vals": [
+      55.0,
+      22.0,
+      9.0,
+      16.0,
+      58.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 36.4,
+     "meanDeshifted": 27.0,
+     "note": "de-shifted (scout mean 36.4 was check-down-shifted) · opp coverage lockdown 🛡️ hard · L5 med 22.0",
+     "oppDef": "coverage lockdown",
+     "oppDefTag": "hard",
+     "player": "B.Strange",
+     "pos": "TE",
+     "priceNeeded": 257,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "JAX"
     },
     {
      "bookLine": null,
@@ -17594,9 +17519,41 @@
      "team": "PIT"
     },
     {
+     "bookLine": 57.5,
+     "bookPrice": -110,
+     "copy": "J.Warren over 57.5 rushing yards (−110)",
+     "display": "rush yards",
+     "fairBasis": "book",
+     "fairEff": 0.301,
+     "fairP": 0.301,
+     "fairPRef": 0.215,
+     "l5Med": 46.0,
+     "l5N": 5,
+     "l5Vals": [
+      143.0,
+      15.0,
+      28.0,
+      46.0,
+      63.0
+     ],
+     "light": "RED",
+     "market": "rush_yds",
+     "mean": 46.0,
+     "meanDeshifted": 46.0,
+     "note": "⚠️ Caution: projected for 58.6% of team carries · opp run D soft 🎯 soft · L5 med 46.0",
+     "oppDef": "run D soft",
+     "oppDefTag": "soft",
+     "player": "J.Warren",
+     "pos": "RB",
+     "priceNeeded": 299,
+     "refLine": 64.5,
+     "slipNote": "⚠️ Caution: projected for 58.6% of team carries",
+     "team": "PIT"
+    },
+    {
      "bookLine": 1.5,
-     "bookPrice": 105,
-     "copy": "T.Lawrence passing touchdowns (+105)",
+     "bookPrice": 120,
+     "copy": "T.Lawrence passing touchdowns (+120)",
      "display": "pass TDs",
      "fairBasis": "ref",
      "fairEff": 0.298,
@@ -17721,102 +17678,6 @@
     {
      "bookLine": null,
      "bookPrice": null,
-     "copy": "B.Strange over 54.5 receiving yards (+419)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.231,
-     "fairP": 0.231,
-     "fairPRef": 0.231,
-     "l5Med": 22.0,
-     "l5N": 5,
-     "l5Vals": [
-      55.0,
-      22.0,
-      9.0,
-      16.0,
-      58.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 36.4,
-     "meanDeshifted": 27.0,
-     "note": "de-shifted (scout mean 36.4 was check-down-shifted) · opp coverage lockdown 🛡️ hard · L5 med 22.0",
-     "oppDef": "coverage lockdown",
-     "oppDefTag": "hard",
-     "player": "B.Strange",
-     "pos": "TE",
-     "priceNeeded": 419,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "JAX"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Cameron over 54.5 receiving yards (+419)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.231,
-     "fairP": 0.231,
-     "fairPRef": 0.231,
-     "l5Med": 44.0,
-     "l5N": 5,
-     "l5Vals": [
-      6.0,
-      67.0,
-      44.0,
-      58.0,
-      15.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 36.4,
-     "meanDeshifted": 40.4,
-     "note": "de-shifted (scout mean 36.4 was WR-shifted) · opp coverage lockdown 🛡️ hard · L5 med 44.0",
-     "oppDef": "coverage lockdown",
-     "oppDefTag": "hard",
-     "player": "J.Cameron",
-     "pos": "WR",
-     "priceNeeded": 419,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "JAX"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Warren over 64.5 rushing yards (+458)",
-     "display": "rush yards",
-     "fairBasis": "ref",
-     "fairEff": 0.215,
-     "fairP": 0.215,
-     "fairPRef": 0.215,
-     "l5Med": 46.0,
-     "l5N": 5,
-     "l5Vals": [
-      143.0,
-      15.0,
-      28.0,
-      46.0,
-      63.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 46.0,
-     "meanDeshifted": 46.0,
-     "note": "⚠️ Caution: projected for 58.6% of team carries · opp run D soft 🎯 soft · L5 med 46.0",
-     "oppDef": "run D soft",
-     "oppDefTag": "soft",
-     "player": "J.Warren",
-     "pos": "RB",
-     "priceNeeded": 458,
-     "refLine": 64.5,
-     "slipNote": "⚠️ Caution: projected for 58.6% of team carries",
-     "team": "PIT"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
      "copy": "J.Meyers receiving touchdown (+480)",
      "display": "rec TD",
      "fairBasis": "ref",
@@ -17847,9 +17708,9 @@
      "team": "JAX"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "B.Strange over 4.5 receptions (+509)",
+     "bookLine": 3.5,
+     "bookPrice": 115,
+     "copy": "B.Strange over 3.5 receptions (+115)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.197,
@@ -17943,41 +17804,9 @@
      "team": "JAX"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Warren over 54.5 receiving yards (+757)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.14,
-     "fairP": 0.14,
-     "fairPRef": 0.14,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      26.0,
-      1.0,
-      0.0,
-      24.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 27.5,
-     "meanDeshifted": 22.0,
-     "note": "de-shifted (scout mean 27.5 was check-down-shifted) · opp coverage neutral · L5 med 1.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "J.Warren",
-     "pos": "RB",
-     "priceNeeded": 757,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "PIT"
-    },
-    {
      "bookLine": 3.5,
-     "bookPrice": 110,
-     "copy": "D.Metcalf over 3.5 receptions (+110)",
+     "bookPrice": 105,
+     "copy": "D.Metcalf over 3.5 receptions (+105)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.125,
@@ -18007,9 +17836,9 @@
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Cameron over 4.5 receptions (+876)",
+     "bookLine": 2.5,
+     "bookPrice": -180,
+     "copy": "J.Cameron over 2.5 receptions (−180)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.123,
@@ -18169,38 +17998,6 @@
     {
      "bookLine": null,
      "bookPrice": null,
-     "copy": "R.Dowdle over 54.5 receiving yards (+1248)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.089,
-     "fairP": 0.089,
-     "fairPRef": 0.089,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      8.0,
-      19.0,
-      3.0,
-      -7.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 18.3,
-     "meanDeshifted": 14.6,
-     "note": "de-shifted (scout mean 18.3 was check-down-shifted) · opp coverage neutral · L5 med 3.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "R.Dowdle",
-     "pos": "RB",
-     "priceNeeded": 1248,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "PIT"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
      "copy": "M.Hurleman over 4.5 receptions (+1363)",
      "display": "receptions",
      "fairBasis": "ref",
@@ -18225,38 +18022,6 @@
      "priceNeeded": 1363,
      "refLine": 4.5,
      "slipNote": null,
-     "team": "PIT"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "R.Dowdle over 64.5 rushing yards (+1363)",
-     "display": "rush yards",
-     "fairBasis": "ref",
-     "fairEff": 0.082,
-     "fairP": 0.082,
-     "fairPRef": 0.082,
-     "l5Med": 26.0,
-     "l5N": 5,
-     "l5Vals": [
-      56.0,
-      26.0,
-      15.0,
-      71.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 21.9,
-     "meanDeshifted": 21.9,
-     "note": "⚠️ Caution: projected for 20.9% of team carries · opp run D soft 🎯 soft · L5 med 26.0",
-     "oppDef": "run D soft",
-     "oppDefTag": "soft",
-     "player": "R.Dowdle",
-     "pos": "RB",
-     "priceNeeded": 1363,
-     "refLine": 64.5,
-     "slipNote": "⚠️ Caution: projected for 20.9% of team carries",
      "team": "PIT"
     },
     {
@@ -18421,8 +18186,8 @@
     },
     {
      "bookLine": 2.5,
-     "bookPrice": 100,
-     "copy": "G.Bernard over 2.5 receptions (+100)",
+     "bookPrice": 105,
+     "copy": "G.Bernard over 2.5 receptions (+105)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.0,
@@ -18452,9 +18217,9 @@
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Warren over 4.5 receptions (—)",
+     "bookLine": 2.5,
+     "bookPrice": -125,
+     "copy": "J.Warren over 2.5 receptions (−125)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.0,
@@ -18484,9 +18249,9 @@
      "team": "PIT"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "R.Dowdle over 4.5 receptions (—)",
+     "bookLine": 1.5,
+     "bookPrice": -125,
+     "copy": "R.Dowdle over 1.5 receptions (−125)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.0,
@@ -18527,17 +18292,17 @@
       "verdict": "2+ passing TDs: lean no. 1 passing TD is the expectation (mean 1.1)"
      },
      "passYds": {
-      "bookLine": 229.5,
+      "bookLine": 230.5,
       "bookPrice": -110,
-      "fairP": 0.476,
+      "fairP": 0.472,
       "fairPRef": 0.408,
       "mean": 223.3,
       "refLine": 249.5,
       "verdict": "Neutral"
      },
      "rush": {
-      "bookLine": null,
-      "bookPrice": null,
+      "bookLine": 10.5,
+      "bookPrice": -105,
       "l5Avg": 16.0,
       "l5Vals": [
        -1.0,
@@ -18560,17 +18325,17 @@
       "verdict": "2+ passing TDs: lean yes. 1 passing TD is the expectation (mean 1.8)"
      },
      "passYds": {
-      "bookLine": 185.5,
+      "bookLine": 186.5,
       "bookPrice": -110,
-      "fairP": 0.949,
+      "fairP": 0.948,
       "fairPRef": 0.881,
       "mean": 416.1,
       "refLine": 249.5,
       "verdict": "Over lean"
      },
      "rush": {
-      "bookLine": null,
-      "bookPrice": null,
+      "bookLine": 9.5,
+      "bookPrice": 170,
       "l5Avg": 2.4,
       "l5Vals": [
        3.0,
@@ -18586,13 +18351,13 @@
    ],
    "script": "coin-flip",
    "slip": {
-    "combined": 1479,
+    "combined": 1230,
     "legs": [
      {
       "basis": "book",
-      "copy": "M.Rudolph over 185.5 passing yards (−110)",
-      "fairP": 0.949,
-      "line": 185.5,
+      "copy": "M.Rudolph over 186.5 passing yards (−110)",
+      "fairP": 0.948,
+      "line": 186.5,
       "note": "⚠️ Model input flag: QB1 volume share from A.Rodgers — model mean is inflated; direction only",
       "player": "M.Rudolph",
       "price": -110,
@@ -18600,43 +18365,32 @@
       "team": "PIT"
      },
      {
-      "basis": "price-needed",
-      "copy": "B.Tuten over 13.5 rush attempts (−167)",
-      "fairP": 0.75,
-      "line": 13.5,
-      "note": "⚠️ Caution: projected for 93.0% of team carries · L5 med 12.0 vs line 13.5",
-      "player": "B.Tuten",
-      "price": -167,
-      "prop": "rush attempts",
-      "team": "JAX"
-     },
-     {
-      "basis": "price-needed",
-      "copy": "J.Warren over 13.5 rush attempts (−167)",
-      "fairP": 0.75,
-      "line": 13.5,
-      "note": "⚠️ Caution: projected for 58.6% of team carries",
-      "player": "J.Warren",
-      "price": -167,
-      "prop": "rush attempts",
-      "team": "PIT"
-     },
-     {
-      "basis": "price-needed",
-      "copy": "P.Washington over 4.5 receptions (−144)",
+      "basis": "book",
+      "copy": "P.Washington over 4.5 receptions (−105)",
       "fairP": 0.709,
       "line": 4.5,
       "note": "⚠️ Caution: projected for 26.8% of team targets · L5 med 4.0 vs line 4.5",
       "player": "P.Washington",
-      "price": -144,
+      "price": -105,
       "prop": "receptions",
       "team": "JAX"
      },
      {
       "basis": "book",
-      "copy": "G.Bernard over 19.5 receiving yards (−110)",
-      "fairP": 0.649,
-      "line": 19.5,
+      "copy": "B.Tuten over 50.5 rushing yards (−115)",
+      "fairP": 0.676,
+      "line": 50.5,
+      "note": "⚠️ Caution: projected for 93.0% of team carries · L5 med 39.0 vs line 50.5",
+      "player": "B.Tuten",
+      "price": -115,
+      "prop": "rush yards",
+      "team": "JAX"
+     },
+     {
+      "basis": "book",
+      "copy": "G.Bernard over 20.5 receiving yards (−110)",
+      "fairP": 0.636,
+      "line": 20.5,
       "note": "",
       "player": "G.Bernard",
       "price": -110,
@@ -18754,7 +18508,7 @@
    0.8,
    16,
    true,
-   "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive."
+   "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ OUT — OFFICIALLY INACTIVE, Dec 13 11:40 AM ET (official inactives): was GREEN Top 10 #6 / DNA leg → now OUT — Waller receptions leg VOID everywhere (Top 10, Daily, DNA Value+Bando flagged adjusted); do not use. Official inactives: Waller inactive (knee, DNP Wed/Fri). No replacement leg invented — groups containing him are flagged, not presented clean. Model not re-run."
   ],
   [
    7,
@@ -18796,5 +18550,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-13T10:35:39.575407-05:00"
+ "updatedAt": "2026-12-13T11:42:06.565475-05:00"
 }
