@@ -3178,7 +3178,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),icePlSel:new Set(),
  spotTnfSel:new Set(),spotMnfSel:new Set(),
  nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),
- soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
+ collegeTab:"College Basketball",soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
  archiveTab:"today",archiveOpen:null,reportCardOpen:null,injurySport:null,dnaFilter:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const am=p=>{if(p<=0||p>=1)return"—";const v=p>=.5?-100*p/(1-p):100*(1-p)/p;return (v>0?"+":"")+Math.round(v)};
@@ -3430,6 +3430,7 @@ const SPORTS=[
 {id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
 {id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, Smackers Long Shots, and Points Leaders.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
+{id:"college",name:"College Action",section:"College Basketball · College Football",desc:"Morning screen of the whole college slate, narrowed to high-conviction script games only — moneyline and over/under Edge leans, upset alerts, no player props.",status:"No College Action scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22 L32 12 L56 22 L32 32 Z"/><path d="M18 27 v12 c0 4 28 4 28 0 V27"/><path d="M56 22 v14"/></svg>'},
 {id:"soccer",name:"Soccer",section:"Smackers Soccer",desc:"High Conviction tiers, BTTS & totals, top scorers & assists, GK saves and per-game tables.",status:"Section reserved — no scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><polygon points="32,22 41,29 38,40 26,40 23,29"/><path d="M32 22 V8 M41 29 l13-5 M38 40 l8 11 M26 40 l-8 11 M23 29 L10 24"/></svg>'}];
 /* ===== Smackers DNA =====
    Homepage card (second on the page, after the header card) opening
@@ -3616,7 +3617,7 @@ function bindInjuryWatch(){
   S.injurySport=b.dataset.injurySport;renderBody();
   const p=$("#injuryPanel");if(p)p.scrollIntoView({block:"start"})})}
 function vHome(){
- return dnaCardHtml()+dnaFilterHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+injuryWatchHtml()+archiveHtml()}
+ return dnaCardHtml()+dnaFilterHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="college"&&DATA.college?esc(collegeCardStatus()):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+injuryWatchHtml()+archiveHtml()}
 
 /* ===== data.json shape normalization =====
    The scout builder publishes data.json in its own shapes (soccer
@@ -3890,18 +3891,20 @@ function vSport(){
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
 const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots","Points Leaders"];
 const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Gates & Flags"];
+const COLLEGE_TABS=["College Basketball","College Football"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
  const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:
-  S.sport==="nba"&&DATA.nba&&!nbaNoGamesToday()?NBA_TABS:S.sport==="soccer"&&DATA.soccer?SOCCER_TABS:null;
+  S.sport==="nba"&&DATA.nba&&!nbaNoGamesToday()?NBA_TABS:S.sport==="college"&&DATA.college?COLLEGE_TABS:S.sport==="soccer"&&DATA.soccer?SOCCER_TABS:null;
  nav.style.display=tabs?"":"none";
  if(!tabs){nav.innerHTML="";return}
- const cur=S.sport==="football"?S.tab:S.sport==="hockey"?S.iceTab:S.sport==="nba"?S.nbaTab:S.soccerTab;
+ const cur=S.sport==="football"?S.tab:S.sport==="hockey"?S.iceTab:S.sport==="nba"?S.nbaTab:S.sport==="college"?S.collegeTab:S.soccerTab;
  nav.innerHTML=tabs.map(t=>'<button role="tab" aria-selected="'+(cur===t)+'" data-tab="'+t+'">'+t+"</button>").join("");
  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
   if(S.sport==="football")S.tab=b.dataset.tab;
   else if(S.sport==="hockey")S.iceTab=b.dataset.tab;
   else if(S.sport==="nba")S.nbaTab=b.dataset.tab;
+  else if(S.sport==="college")S.collegeTab=b.dataset.tab;
   else S.soccerTab=b.dataset.tab;render()})}
 /* Header info strip (football only): Lab games come from the gate verdicts,
    weather and key notes from DATA.header — all refresh with the weekly data. */
@@ -3981,6 +3984,7 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
  if(S.sport==="football"){strip.innerHTML=infoStripHtml();strip.hidden=!strip.innerHTML}
  else if(S.sport==="hockey"&&DATA.ice){strip.innerHTML=iceInfoStripHtml();strip.hidden=!strip.innerHTML}
  else if(S.sport==="nba"&&DATA.nba){strip.innerHTML=nbaInfoStripHtml();strip.hidden=!strip.innerHTML}
+ else if(S.sport==="college"&&DATA.college){strip.innerHTML=collegeInfoStripHtml();strip.hidden=!strip.innerHTML}
  else if(S.sport==="soccer"&&DATA.soccer){strip.innerHTML=soccerInfoStripHtml();strip.hidden=!strip.innerHTML}
  else{strip.innerHTML="";strip.hidden=true}
  $("#footNote").textContent=S.sport==="hockey"&&DATA.ice
@@ -3989,6 +3993,8 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
   ?"Analysis only — no bets placed. Value legs are high-conviction with real book prices at -200 or better; Bando legs are green-light only. Risk legs are NOT leans — high-risk possible setups, read the reason on each one."
   :S.sport==="nba"&&DATA.nba
   ?"Analysis only — no bets placed. Hoops thresholds are uncalibrated priors; reference lines with price-needed, never a +EV claim. This scout printed no Top 10 and no Lock Party."
+  :S.sport==="college"&&DATA.college
+  ?"Analysis only — no bets placed. College Action is analyst-led with uncalibrated screening priors: game-outcome leans only, no player props, no fair probability, no +EV claim. Lines are the morning DraftKings pull via ESPN and will move."
   :S.sport==="soccer"&&DATA.soccer
   ?"Analysis only — no bets placed. Soccer is analyst-led: tiers and analyst estimates only, no fair probability, no price-needed, no +EV claim. Publication prices, not a live board."
   :"Analysis only — no bets placed. Thresholds are uncalibrated priors. Football book prices in this snapshot are the Dec 7, 4:00 PM ET Hard Rock pull and will have moved; re-price before using any leg.";
@@ -4022,6 +4028,16 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
    [props+" YELLOW","carded top props — no GREEN, no 🔥"],
    [nba.value.reduce((a,v)=>a+v.rows.length,0)+" value rows","plus-money price-needed boards"],
    [nba.outs.length+" OUT","excluded by the availability gate"]]
+   .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
+ if(S.sport==="college"&&DATA.college){const col=DATA.college;
+  const cbb=col.sports.cbb,cfb=col.sports.cfb;
+  const sel=cbb.games.length+cfb.games.length;
+  const greens=[cbb,cfb].reduce((a,sec)=>a+sec.games.reduce((b,g)=>b+(g.leans||[]).filter(l=>l.light==="GREEN").length,0),0);
+  const ups=[cbb,cfb].reduce((a,sec)=>a+sec.games.filter(g=>(g.angles||[]).some(x=>x.tag==="UPSET_ALERT")).length,0);
+  $("#metaLine").textContent="College Action · "+col.date+" · screened "+(cbb.screened+cfb.screened)+" games, "+sel+" high-conviction script games";
+  $("#kpis").style.display="";
+  $("#dataStatus").textContent="Morning screen (~5 AM ET) of the full college slate, narrowed by the College Action formula. Same-day only — yesterday's games never carry.";
+  $("#kpis").innerHTML=[[cbb.screened+" CBB screened",cbb.games.length+" selected"],[cfb.screened+" CFB screened",cfb.games.length+" selected"],[greens+" GREEN","Edge leans today"],[ups+" upset alert"+(ups===1?"":"s"),"live dogs flagged"]]
    .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
  if(S.sport==="soccer"&&DATA.soccer){const sc=DATA.soccer;
   $("#metaLine").textContent="Soccer · Smackers Soccer · "+sc.meta.title+" · "+sc.meta.sub;
@@ -4752,6 +4768,64 @@ function vSoccerGames(){const sc=DATA.soccer;
    td("Draw",esc(g.draw))+td("Score",esc(g.score))+"</tr>")+"</div>").join("")+"</section>"+
  '<section class="panel"><h2>🚩 Flags &amp; caveats</h2><ul>'+
   sc.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul></section>"}
+
+/* ===== College Action (Fresh, Dec 13) =====
+   Between NBA and soccer. Split: College Basketball / College Football.
+   Morning screen narrows the full slate to high-conviction script games;
+   Edge-style game-outcome leans only, no player props. Same-day only —
+   the builder empties the section when today's scout has not run. */
+function collegeCardStatus(){const col=DATA.college;if(!col)return"";
+ const cbb=col.sports.cbb,cfb=col.sports.cfb;
+ const sel=cbb.games.length+cfb.games.length;
+ if(!cbb.screened&&!cfb.screened)return"No College Action scout for today yet — screen runs ~5 AM ET";
+ return "Screened "+(cbb.screened+cfb.screened)+" college games · "+sel+" high-conviction script game"+(sel===1?"":"s")+" today"}
+function collegeInfoStripHtml(){const col=DATA.college;let h="";
+ const greens=[];
+ ["cbb","cfb"].forEach(k=>col.sports[k].games.forEach(g=>(g.leans||[]).forEach(l=>{
+  if(l.light==="GREEN")greens.push(l.pick+" ("+g.away.abbr+" @ "+g.home.abbr+")")})));
+ if(greens.length)h+='<section aria-label="Green Edge leans"><h2>🟢 Green Edge leans</h2><div class="labChips">'+
+  greens.map(x=>'<span class="labChip">🟢 '+esc(x)+"</span>").join("")+"</div></section>";
+ const ups=[];
+ ["cbb","cfb"].forEach(k=>col.sports[k].games.forEach(g=>{
+  if((g.angles||[]).some(a=>a.tag==="UPSET_ALERT"))ups.push(g.dog+" +"+g.spread+" at "+g.favorite)}));
+ if(ups.length)h+='<section aria-label="Upset alerts"><h2>🔺 Upset alerts</h2><ul>'+
+  ups.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul></section>";
+ return h}
+function collegeLight(l){return l==="GREEN"?"🟢 GREEN":l==="YELLOW"?"🟡 YELLOW":"⚪ WATCH"}
+function collegeGameHtml(g){
+ const upset=(g.angles||[]).some(a=>a.tag==="UPSET_ALERT");
+ let h='<section class="panel"><h2>'+(upset?"🔺 ":"")+esc(g.away.name)+" at "+esc(g.home.name)+"</h2>";
+ h+='<p class="note">'+esc(g.tip_et)+(g.venue?" · "+esc(g.venue):"")+
+  (g.notes&&g.notes.length?" · "+esc(g.notes.join("; ")):"")+"</p>";
+ h+="<p><b>Market ("+esc(g.book||"DraftKings")+"):</b> "+esc(g.favorite)+" -"+g.spread+
+  " · total "+g.total+" · ML "+esc(g.away.abbr)+" "+esc(g.ml_away||"—")+" / "+
+  esc(g.home.abbr)+" "+esc(g.ml_home||"—")+"</p>";
+ h+="<p><b>Records:</b> "+esc(g.away.name)+" "+esc(g.away.record||"—")+
+  (g.away.rank?" (#"+g.away.rank+")":"")+" · "+esc(g.home.name)+" "+esc(g.home.record||"—")+
+  (g.home.rank?" (#"+g.home.rank+")":"")+"</p>";
+ if(g.angles&&g.angles.length)h+="<ul>"+g.angles.map(a=>"<li><b>"+esc(a.tag.replace(/_/g," "))+
+  ":</b> "+esc(a.reason)+"</li>").join("")+"</ul>";
+ if(g.matchup_notes&&g.matchup_notes.length)h+='<p class="note">Matchup: '+
+  esc(g.matchup_notes.join(" · "))+"</p>";
+ if(g.analysis)h+="<p>"+esc(g.analysis)+"</p>";
+ if(g.leans&&g.leans.length)h+="<h3>Smackers Edge leans</h3><ul>"+
+  g.leans.map(l=>"<li>"+collegeLight(l.light)+" <b>"+esc(l.pick)+"</b> ("+esc(l.market)+") — "+
+   esc(l.why)+"</li>").join("")+"</ul>";
+ else h+='<p class="note">Analyst pass pending — screen candidate only, no lean carded yet.</p>';
+ if(g.kill)h+='<p class="note"><b>Kill conditions:</b> '+esc(g.kill)+"</p>";
+ return h+"</section>"}
+function vCollege(){const col=DATA.college;
+ const key=S.collegeTab==="College Football"?"cfb":"cbb";
+ const sec=col.sports[key];
+ let h='<section class="panel"><h2>🎓 College Action — '+esc(sec.label)+"</h2>"+
+  '<p class="note">Screened '+sec.screened+" "+esc(sec.label.toLowerCase())+
+  " games this morning · "+sec.qualified+" met the high-conviction script (2+ angles) · "+
+  sec.games.length+" selected. Game-outcome leans only — moneyline, over/under, game props. No player props.</p></section>";
+ if(!sec.games.length)
+  h+='<section class="panel"><p>'+esc(sec.empty_note||"No high-conviction script games today — empty by design, not padded.")+"</p></section>";
+ else h+=sec.games.map(collegeGameHtml).join("");
+ if(col.analystNote)h+='<section class="panel"><p class="note">'+esc(col.analystNote)+"</p></section>";
+ return h}
 const SOCCER_VIEWS={"Overview":vSoccerOverview,"High Conviction":vSoccerHC,
  "BTTS & Totals":vSoccerBtts,"Scorers & Assists":vSoccerScorers,"GK Saves":vSoccerGk,
  "Per-Game Tables":vSoccerGames};
@@ -4808,6 +4882,7 @@ function renderBody(){
   const ck=$("#copyGamblyNbaLock");if(ck)ck.onclick=()=>copyGamblyLines(Array.from(S.nbaLockSel),"gamblyNbaLockMsg");
   const ccup=$("#copyGamblyNbaCup");if(ccup)ccup.onclick=()=>copyGamblyLines(((DATA.nba.cupCard||{}).slip||{}).copyLines||[],"gamblyNbaCupMsg");
   return}
+ if(S.sport==="college"&&DATA.college){$("#main").innerHTML=vCollege();head();bindChrome();return}
  if(S.sport==="soccer"&&DATA.soccer){$("#main").innerHTML=SOCCER_VIEWS[S.soccerTab]();head();bindChrome();
   bindCopyRows("data-soccer-hc-copy",S.soccerHcSel);bindCopyRows("data-soccer-btts-copy",S.soccerBttsSel);
   bindCopyRows("data-soccer-scorer-copy",S.soccerScorerSel);bindCopyRows("data-soccer-gk-copy",S.soccerGkSel);

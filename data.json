@@ -259,6 +259,533 @@
   ],
   "start": "2026-12-09"
  },
+ "college": {
+  "analystNote": null,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T01:35:21.663598-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
+  "sports": {
+   "cbb": {
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Grind script: American (6-6) -13.5 at Maryland Eastern Shore (2-11), total 130.5, moneyline OFF at DraftKings. MES scores 57.8 ppg with a -16.3 season margin and 0-5 L5 (L5 margin -20.0); American is no offensive juggernaut either (69.8 ppg, -2.2 margin), which is exactly the under profile — a favorite that controls without running it up. Availability not verified for either side (thin reporting at this level) — named question.",
+      "angles": [
+       {
+        "reason": "American University Eagles favored by 13.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap American University Eagles (6-6) vs Maryland Eastern Shore Hawks (2-11)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap American University Eagles -2.2 vs Maryland Eastern Shore Hawks -16.3",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 130.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       }
+      ],
+      "away": {
+       "abbr": "AMER",
+       "form": {
+        "games": 12,
+        "l5": "1-4",
+        "l5_margin": -8.6,
+        "margin": -2.2,
+        "opp_ppg": 72.0,
+        "ppg": 69.8
+       },
+       "id": "44",
+       "name": "American University Eagles",
+       "rank": null,
+       "record": "6-6",
+       "win_pct": 0.5
+      },
+      "book": "DraftKings",
+      "dog": "Maryland Eastern Shore Hawks",
+      "favorite": "American University Eagles",
+      "group": "50",
+      "home": {
+       "abbr": "UMES",
+       "form": {
+        "games": 13,
+        "l5": "0-5",
+        "l5_margin": -20.0,
+        "margin": -16.3,
+        "opp_ppg": 74.1,
+        "ppg": 57.8
+       },
+       "id": "2379",
+       "name": "Maryland Eastern Shore Hawks",
+       "rank": null,
+       "record": "2-11",
+       "win_pct": 0.15384615384615385
+      },
+      "id": "401912218",
+      "kill": "MES gets a key scorer back or American pushes pace early → under downgraded. ML stays OFF → no ML lean exists to card.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 130.5",
+        "why": "MES 57.8 ppg + American's modest offense; control script without blowout scoring. Availability unverified caps the light."
+       },
+       {
+        "light": "WATCH",
+        "market": "Spread",
+        "pick": "American -13.5 — watch only",
+        "why": "Margin gap supports it, but American's own -2.2 margin makes laying 13.5 on the road a pass."
+       }
+      ],
+      "matchup_notes": [
+       "Maryland Eastern Shore Hawks 57.8 ppg vs American University Eagles allowing 72.0",
+       "American University Eagles 69.8 ppg vs Maryland Eastern Shore Hawks allowing 74.1",
+       "season margin Maryland Eastern Shore Hawks -16.3 vs American University Eagles -2.2"
+      ],
+      "ml_away": "OFF",
+      "ml_home": "OFF",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 13.5,
+      "spread_home": 13.5,
+      "spread_open_home": 13.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "2:00 PM ET",
+      "tip_iso": "2026-12-13T14:00:00-05:00",
+      "total": 130.5,
+      "venue": "Hytche Center"
+     },
+     {
+      "analysis": "Screen flagged a Navy upset alert (dog record 6-6 vs favorite 4-7, margin gap to West Florida). Analyst pass downgrades it: West Florida is 4-0 at home and Navy is 0-6 on the road — the home/road split kills the dog case, and West Florida's +12.2 margin came against a soft schedule. No lean carded; shown so the screen stays auditable.",
+      "angles": [
+       {
+        "reason": "season margin gap West Florida Argonauts +12.2 vs Navy Midshipmen -0.9",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "Navy Midshipmen +4.5 live dog: dog record 6-6 vs fav 4-7",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "NAVY",
+       "form": {
+        "games": 12,
+        "l5": "2-3",
+        "l5_margin": 1.2,
+        "margin": -0.9,
+        "opp_ppg": 67.8,
+        "ppg": 66.9
+       },
+       "id": "2426",
+       "name": "Navy Midshipmen",
+       "rank": null,
+       "record": "6-6",
+       "win_pct": 0.5
+      },
+      "book": "DraftKings",
+      "dog": "Navy Midshipmen",
+      "favorite": "West Florida Argonauts",
+      "group": "50",
+      "home": {
+       "abbr": "UWF",
+       "form": {
+        "games": 11,
+        "l5": "1-4",
+        "l5_margin": -1.2,
+        "margin": 12.2,
+        "opp_ppg": 70.8,
+        "ppg": 83.0
+       },
+       "id": "2697",
+       "name": "West Florida Argonauts",
+       "rank": null,
+       "record": "4-7",
+       "win_pct": 0.36363636363636365
+      },
+      "id": "401921246",
+      "kill": "N/A — watch only. Revisit only on verified West Florida availability news.",
+      "leans": [
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "No lean — upset alert downgraded",
+        "why": "Home/road split (UWF 4-0 home, Navy 0-6 road) overrides the record-gap upset flag."
+       }
+      ],
+      "matchup_notes": [
+       "West Florida Argonauts 83.0 ppg vs Navy Midshipmen allowing 67.8",
+       "Navy Midshipmen 66.9 ppg vs West Florida Argonauts allowing 70.8",
+       "season margin West Florida Argonauts +12.2 vs Navy Midshipmen -0.9"
+      ],
+      "ml_away": "+176",
+      "ml_home": "-215",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 4.5,
+      "spread_home": -4.5,
+      "spread_open_home": -5.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "1:00 PM ET",
+      "tip_iso": "2026-12-13T13:00:00-05:00",
+      "total": 134.5,
+      "venue": "UWF Field House"
+     },
+     {
+      "analysis": "Home control script: Illinois State (6-5, 4-0/4-1 at home) -12.5 vs North Dakota State (4-10, 1-7 road). Margin gap is the story: +14.0 vs -4.5; Redbirds 82.5 ppg vs Bison allowing 81.4, Bison 76.9 vs Redbirds allowing 68.5. Rematch — NDSU won 82-81 OT in Fargo Nov 13, so revenge spot at home. Availability: no confirmed outs found in latest check (questionables only, unverified). ML price -820 is heavy, which caps the light.",
+      "angles": [
+       {
+        "reason": "Illinois State Redbirds favored by 12.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Illinois State Redbirds (6-5) vs North Dakota State Bison (4-10)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Illinois State Redbirds +14.0 vs North Dakota State Bison -4.5",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "NDSU",
+       "form": {
+        "games": 14,
+        "l5": "1-4",
+        "l5_margin": -11.0,
+        "margin": -4.5,
+        "opp_ppg": 81.4,
+        "ppg": 76.9
+       },
+       "id": "2449",
+       "name": "North Dakota State Bison",
+       "rank": null,
+       "record": "4-10",
+       "win_pct": 0.2857142857142857
+      },
+      "book": "DraftKings",
+      "dog": "North Dakota State Bison",
+      "favorite": "Illinois State Redbirds",
+      "group": "50",
+      "home": {
+       "abbr": "ILST",
+       "form": {
+        "games": 11,
+        "l5": "3-2",
+        "l5_margin": 8.2,
+        "margin": 14.0,
+        "opp_ppg": 68.5,
+        "ppg": 82.5
+       },
+       "id": "2287",
+       "name": "Illinois State Redbirds",
+       "rank": null,
+       "record": "6-5",
+       "win_pct": 0.5454545454545454
+      },
+      "id": "401927376",
+      "kill": "Illinois State late scratch or total steams past 152 → over off. NDSU pace-down news → re-check.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Illinois State ML -820",
+        "why": "Script and matchup clear, price is the question — likeliest winner, not value at -820."
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 148.5",
+        "why": "Both matchup directions point up: 82.5 ppg offense vs 81.4 allowed; first meeting landed 163."
+       }
+      ],
+      "matchup_notes": [
+       "Illinois State Redbirds 82.5 ppg vs North Dakota State Bison allowing 81.4",
+       "North Dakota State Bison 76.9 ppg vs Illinois State Redbirds allowing 68.5",
+       "season margin Illinois State Redbirds +14.0 vs North Dakota State Bison -4.5"
+      ],
+      "ml_away": "+597",
+      "ml_home": "-820",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 12.5,
+      "spread_home": -12.5,
+      "spread_open_home": -11.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "5:00 PM ET",
+      "tip_iso": "2026-12-13T17:00:00-05:00",
+      "total": 148.5,
+      "venue": "CEFCU Arena"
+     },
+     {
+      "analysis": "Thin control script: Fairfield (7-4) -6.5 at home vs Le Moyne (4-8). Record gap qualifies it, but the scoring margins are close (-0.4 vs -4.1) and neither offense scares (68.2 / 69.4 ppg) — this is a likeliest-winner lean, not a mismatch. Availability unverified. Weakest carded lean of the day, labeled as such.",
+      "angles": [
+       {
+        "reason": "Fairfield Stags favored by 6.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Fairfield Stags (7-4) vs Le Moyne Dolphins (4-8)",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "LEM",
+       "form": {
+        "games": 12,
+        "l5": "1-4",
+        "l5_margin": -6.4,
+        "margin": -4.1,
+        "opp_ppg": 73.5,
+        "ppg": 69.4
+       },
+       "id": "2330",
+       "name": "Le Moyne Dolphins",
+       "rank": null,
+       "record": "4-8",
+       "win_pct": 0.3333333333333333
+      },
+      "book": "DraftKings",
+      "dog": "Le Moyne Dolphins",
+      "favorite": "Fairfield Stags",
+      "group": "50",
+      "home": {
+       "abbr": "FAIR",
+       "form": {
+        "games": 11,
+        "l5": "3-2",
+        "l5_margin": 1.6,
+        "margin": -0.4,
+        "opp_ppg": 68.6,
+        "ppg": 68.2
+       },
+       "id": "2217",
+       "name": "Fairfield Stags",
+       "rank": null,
+       "record": "7-4",
+       "win_pct": 0.6363636363636364
+      },
+      "id": "401919789",
+      "kill": "Any Fairfield availability news or line dropping under -4 → lean off.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Fairfield ML -228",
+        "why": "Home favorite in the control band vs a 4-8 road team; close margins cap it at YELLOW."
+       }
+      ],
+      "matchup_notes": [
+       "Fairfield Stags 68.2 ppg vs Le Moyne Dolphins allowing 73.5",
+       "Le Moyne Dolphins 69.4 ppg vs Fairfield Stags allowing 68.6",
+       "season margin Fairfield Stags -0.4 vs Le Moyne Dolphins -4.1"
+      ],
+      "ml_away": "+187",
+      "ml_home": "-228",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 6.5,
+      "spread_home": -6.5,
+      "spread_open_home": -5.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "5:00 PM ET",
+      "tip_iso": "2026-12-13T17:00:00-05:00",
+      "total": 141.5,
+      "venue": "Leo D. Mahoney Arena"
+     },
+     {
+      "analysis": "Control script on the road: #12 UCLA (9-1) favored by 9.5 at Washington (7-4), market moved 7.5→9.5 toward UCLA. Matchup both ways favors the Bruins — 89.1 ppg vs Washington allowing 69.9, and UCLA allowing 66.2 vs Washington's 78.0; season margin +22.9 vs +8.1. Availability tilts further: Washington's Wesley Yates III (calf) and Tayshawn Comer (knee) sat Dec 8 with no Sunday update found, Mady Traore out 4-6 weeks (knee procedure); UCLA game notes list no availability concerns (reserve Eric Freeny out per unofficial report). Named risk: true road spot, UCLA's first true road test.",
+      "angles": [
+       {
+        "reason": "UCLA Bruins favored by 9.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap UCLA Bruins (9-1) vs Washington Huskies (7-4)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap UCLA Bruins +22.9 vs Washington Huskies +8.1",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "#12 UCLA Bruins vs unranked Washington Huskies",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "spread moved 2.0 pts from open (7.5 → 9.5, home perspective)",
+        "tag": "MARKET_MOVE"
+       }
+      ],
+      "away": {
+       "abbr": "UCLA",
+       "form": {
+        "games": 10,
+        "l5": "4-1",
+        "l5_margin": 11.4,
+        "margin": 22.9,
+        "opp_ppg": 66.2,
+        "ppg": 89.1
+       },
+       "id": "26",
+       "name": "UCLA Bruins",
+       "rank": 12,
+       "record": "9-1",
+       "win_pct": 0.9
+      },
+      "book": "DraftKings",
+      "dog": "Washington Huskies",
+      "favorite": "UCLA Bruins",
+      "group": "50",
+      "home": {
+       "abbr": "WASH",
+       "form": {
+        "games": 11,
+        "l5": "2-3",
+        "l5_margin": 3.4,
+        "margin": 8.1,
+        "opp_ppg": 69.9,
+        "ppg": 78.0
+       },
+       "id": "264",
+       "name": "Washington Huskies",
+       "rank": null,
+       "record": "7-4",
+       "win_pct": 0.6363636363636364
+      },
+      "id": "401921890",
+      "kill": "Yates + Comer both confirmed in and UCLA late scratch → downgrade to YELLOW. Line runs past -12 → ML price too heavy, pass.",
+      "leans": [
+       {
+        "light": "GREEN",
+        "market": "Moneyline",
+        "pick": "UCLA Bruins ML -460",
+        "why": "Control + mismatch + market agreement; Washington availability edge to UCLA. Road spot is the named risk."
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over 145.5 — watch only",
+        "why": "UCLA offense vs Washington defense supports points, but Washington's missing guards cut its scoring; no lean carded."
+       }
+      ],
+      "matchup_notes": [
+       "Washington Huskies 78.0 ppg vs UCLA Bruins allowing 66.2",
+       "UCLA Bruins 89.1 ppg vs Washington Huskies allowing 69.9",
+       "season margin Washington Huskies +8.1 vs UCLA Bruins +22.9"
+      ],
+      "ml_away": "-460",
+      "ml_home": "+359",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 9.5,
+      "spread_home": 9.5,
+      "spread_open_home": 7.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "8:00 PM ET",
+      "tip_iso": "2026-12-13T20:00:00-05:00",
+      "total": 145.5,
+      "venue": "Alaska Airlines Arena"
+     },
+     {
+      "analysis": "Over-productivity script: total 157.5, the day's highest. Eastern Kentucky 82.9 ppg vs Lipscomb allowing 80.1; Lipscomb 74.6 vs EKU allowing 75.1 — both directions leak. Side is a coin flip (-1.5) and not carded; the total is the angle. Availability unverified — named question.",
+      "angles": [
+       {
+        "reason": "season margin gap Eastern Kentucky Colonels +7.8 vs Lipscomb Bisons -5.5",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 157.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       }
+      ],
+      "away": {
+       "abbr": "LIP",
+       "form": {
+        "games": 12,
+        "l5": "2-3",
+        "l5_margin": -5.0,
+        "margin": -5.5,
+        "opp_ppg": 80.1,
+        "ppg": 74.6
+       },
+       "id": "288",
+       "name": "Lipscomb Bisons",
+       "rank": null,
+       "record": "5-7",
+       "win_pct": 0.4166666666666667
+      },
+      "book": "DraftKings",
+      "dog": "Lipscomb Bisons",
+      "favorite": "Eastern Kentucky Colonels",
+      "group": "50",
+      "home": {
+       "abbr": "EKU",
+       "form": {
+        "games": 11,
+        "l5": "1-4",
+        "l5_margin": -9.8,
+        "margin": 7.8,
+        "opp_ppg": 75.1,
+        "ppg": 82.9
+       },
+       "id": "2198",
+       "name": "Eastern Kentucky Colonels",
+       "rank": null,
+       "record": "5-6",
+       "win_pct": 0.45454545454545453
+      },
+      "id": "401920712",
+      "kill": "Total steams past 161 or a top scorer is ruled out → downgrade/off.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 157.5",
+        "why": "Both offenses vs both defenses point up; 82.9 + 74.6 ppg with 75-80 allowed each way."
+       }
+      ],
+      "matchup_notes": [
+       "Eastern Kentucky Colonels 82.9 ppg vs Lipscomb Bisons allowing 80.1",
+       "Lipscomb Bisons 74.6 ppg vs Eastern Kentucky Colonels allowing 75.1",
+       "season margin Eastern Kentucky Colonels +7.8 vs Lipscomb Bisons -5.5"
+      ],
+      "ml_away": "-107",
+      "ml_home": "-113",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 20,
+      "spread": 1.5,
+      "spread_home": -1.5,
+      "spread_open_home": -1.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "4:00 PM ET",
+      "tip_iso": "2026-12-13T16:00:00-05:00",
+      "total": 157.5,
+      "venue": "Baptist Health Arena"
+     }
+    ],
+    "label": "College Basketball",
+    "qualified": 7,
+    "screened": 36
+   },
+   "cfb": {
+    "empty_note": "No college football games today.",
+    "games": [],
+    "label": "College Football",
+    "qualified": 0,
+    "screened": 0
+   }
+  }
+ },
  "daily": {
   "date": "Dec 13, 2026",
   "groups": [
@@ -1133,7 +1660,7 @@
      },
      {
       "dec": 25.058,
-      "label": "Bando Group 3 ⚠️ adjusted — Gibbs leg ON HOLD",
+      "label": "Bando Group 3 ⚠️ adjusted — Gibbs leg downgraded",
       "legs": [
        {
         "anchor": "Lab 🔥 fair_p 0.810 · vs #24 pass defense (soft)",
@@ -5307,7 +5834,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-13T06:32:01",
+    "asOf": "2026-12-13T06:42:00",
     "date": "2026-12-13",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -8533,7 +9060,7 @@
     "label": "NFL",
     "rows": [
      {
-      "affects": "DET backfield and the TEN @ DET read; the Deep Dive slip is conditional on him. Sewell out tempers the blowout script. Adjustment applied in this push: ON HOLD pending inactives (light downgraded, 🔥 removed).",
+      "affects": "DET backfield and the TEN @ DET read; Deep Dive slip rebuilt best-available without a Gibbs leg (assumed limited). Sewell out tempers the blowout script. If Gibbs clears at inactives: strong YELLOW/backup at most, not GREEN. Adjustment applied in this push: ON HOLD pending inactives (light downgraded, 🔥 removed).",
       "answer": "Sunday inactives / early lock",
       "changed": "Pacheco activated from IR Saturday — roster tell leaning Gibbs toward sitting or limited. Sewell placed on IR Saturday.",
       "detail": "Ankle",
@@ -8543,7 +9070,7 @@
       "team": "DET"
      },
      {
-      "affects": "Monangai leg stays alive if Swift is limited or out; full-go Swift reshapes the CHI @ MIA slip. Adjustment applied in this push: YELLOW / caution pending inactives.",
+      "affects": "CHI @ MIA slip presented best-available assuming Swift limited (Monangai leg in); Swift full-go at inactives → 3-leg variant, Swift himself strong YELLOW at most that game. Adjustment applied in this push: YELLOW / caution pending inactives.",
       "answer": "Sunday inactives / early lock",
       "changed": "Saturday-night outlook turned optimistic, but no clearance yet.",
       "detail": "Knee — limited all week",
@@ -8585,7 +9112,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-13T01:13:00-05:00"
+  "updatedAt": "2026-12-13T01:45:00-05:00"
  },
  "lab": [
   [
@@ -9010,7 +9537,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 210,
+  "buildNumber": 215,
   "dynamicAdjustments": {
    "applied": [
     "hold:Gibbs (allstar,dna,injuryWatch,lab,q1)",
@@ -9032,7 +9559,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET</b> Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, held, or cleared in this update; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 5 names being watched today.",
+  "releaseNotes": "Injury Watch at the bottom of the dashboard — 5 names being watched today. Smackers DNA updated — 3 Value slips, 3 Bando groups, 0 Risk legs.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -17999,5 +18526,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-13T01:31:41.909250-05:00"
+ "updatedAt": "2026-12-13T01:41:38.472736-05:00"
 }
