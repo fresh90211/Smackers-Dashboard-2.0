@@ -9,7 +9,7 @@
    32,
    32.25,
    null,
-   "🟢 GREEN — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day"
+   "🟡 YELLOW (adjusted) — both modifiers (TEN rush #32, DET implied 32.25) · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap."
   ],
   [
    "C. McCaffrey",
@@ -86,7 +86,7 @@
    18,
    30.25,
    null,
-   "🟢 GREEN — Modifier B (CHI implied 30.25; MIA rush #18)"
+   "🟡 YELLOW (adjusted) — Modifier B (CHI implied 30.25; MIA rush #18) · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN (All-Star) → now YELLOW / caution pending inactives. Swift questionable (knee, limited all week); Saturday-night outlook optimistic but no clearance and workload/rest risk remains. No re-priced number claimed."
   ],
   [
    "D. Henry",
@@ -298,10 +298,10 @@
       "copy": "D. Waller over 1.5 receptions (-200)",
       "fair": 0.896,
       "game": "",
-      "light": "GREEN",
+      "light": "YELLOW",
       "line": "o1.5",
       "market": "receptions",
-      "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock",
+      "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
       "player": "D. Waller",
       "price": "-200",
       "sport": "football",
@@ -357,7 +357,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Judkins concussion, missed Wed/Thu, not cleared — next-up receptions leg unusable unless cleared. Fannin groin DNP Wed → limited Thu. Concepcion/Jeudy/OL limited. ATL Pitts foot DNP Thu. Friday designations pending at build."
+     "text": "ADJUSTED Dec 13 1:35 AM ET: Fannin cleared (groin, no designation) — conditional removed. Judkins OUT (concussion), already reflected in script. Pitts questionable uncertain."
     },
     {
      "label": "Weather",
@@ -409,13 +409,14 @@
     ]
    ],
    "notes": [
+    "✅ UPDATED Dec 13 1:35 AM ET — Fannin cleared, no designation: conditional removed, leg live. Judkins OUT already reflected (Sampson load, Sanders volume script); no Judkins leg was carded.",
     "Why 3 not 4: Judkins protocol-blocked; Concepcion o39.5 3/5 on bad hamstring + third CLE pass leg; Sanders TDs fight total/RZ rate; Bijan TD single-play in low total. Never force.",
     "Concentration: Fannin 36.1% targets — caution named, volume real (targets 12,2,9,7,9), fair_p>.75 advisory applied; groin makes it conditional.",
     "Weakest: Sanders (2-start sample, leading script, wind/rain, OL). Correlation: Fannin+Sanders same pass game; Bijan partial offset; all share weather.",
     "Stay-aways: Q1 TD Yes, WR receptions in wind, Jeudy yards, fair_p<.40, Pitts until cleared.",
     "Kill: Fannin inactive/doubtful/snap count → off. Wind >20 or Sanders/OL out → re-price/pass. Recheck ~11:30 AM ET Sun."
    ],
-   "slipTitle": "Suggested Slip (3 legs, conditional on Fannin active) · +471",
+   "slipTitle": "Suggested Slip (3 legs — Fannin CLEARED, conditional removed Dec 13 1:35 AM ET) · +471",
    "tag": "🏷️ Smackers High Conviction Lab — all sections (carried tag, see asterisk)",
    "title": "ATL @ CLE — Sun Dec 13, 2026 · 1:00 PM ET · Huntington Bank Field"
   },
@@ -443,7 +444,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Gibbs questionable low-ankle, DNP Wed/Thu; Fri Dec 11 Campbell says practice Friday, on track no restrictions if goes well — biggest swing. Sewell out. Both QBs clean."
+     "text": "ADJUSTED Dec 13 1:35 AM ET: Sewell confirmed IR/out. Gibbs questionable (ankle), Pacheco activated Sat leaning sit/limited — true game-time decision, inactives decide. Slip downgraded to ON HOLD; Gibbs legs downgraded, Goff/St. Brown annotated (pass-heavier offset vs protection hit). No re-priced model numbers — downgrade instead of fabricating."
     },
     {
      "label": "Market/sentiment",
@@ -499,12 +500,14 @@
     ]
    ],
    "notes": [
+    "⏸️ DOWNGRADED/HELD Dec 13 1:35 AM ET — Sewell confirmed IR/out and Gibbs questionable (Pacheco activated Sat leaning sit/limited). This is no longer a clean conditional: do not treat as live until inactives confirm Gibbs active with no snap limit. KILL: Gibbs inactive/limited → slip OFF, no blind Vaki swap.",
+    "Gibbs receptions leg: original full-workload read downgraded to ON HOLD — model not re-run for Sewell/limited Gibbs, no new fair_p claimed. Goff/St. Brown kept with annotation: pass-heavier offset vs protection hit roughly cancel for volume, efficiency risk noted.",
     "Gibbs via receptions: rush main o94.5-96.5 fails book bar (.479), TD -599 shorter than price-needed. St. Brown stepped up from -426 rung, still under median 86.",
     "Concentration advisory: Gibbs 62.8% carries — reliability healthy, fragility questionable.",
     "Weakest: Gibbs receptions (ankle/snap management), then Tate spike-game L5. Correlation: 3 DET legs share script; Tate hedge.",
     "Kill: Gibbs inactive/limited/snap count → slip off, no blind Vaki swap. Recheck Fri report + inactives."
    ],
-   "slipTitle": "Suggested Slip (4 legs, conditional Gibbs active) · ≈+350",
+   "slipTitle": "⏸️ ON HOLD pending inactives — Suggested Slip (4 legs, downgraded Dec 13 1:35 AM ET: Sewell IR + Gibbs questionable) · was ≈+350 conditional",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "TEN @ DET — Sun Dec 13, 2026 · 1:00 PM ET · Ford Field (indoor)"
   },
@@ -528,7 +531,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Swift questionable knee limited; Loveland out; Caleb mallet finger full/off report. MIA Gordon questionable DNP Thu, Jackson DNP."
+     "text": "ADJUSTED Dec 13 1:35 AM ET: Swift questionable (knee, limited all week), outlook optimistic, no clearance — Monangai leg conditional on Swift limited/out. Loveland out."
     },
     {
      "label": "Caleb",
@@ -587,12 +590,13 @@
     ]
    ],
    "notes": [
+    "⚠️ ANNOTATED Dec 13 1:35 AM ET — Swift questionable (knee, limited all week) but Saturday-night outlook optimistic. Monangai attempts leg is conditional, not clean: Swift full-go → drop leg 4, 3-leg version. Swift All-Star GREEN downgraded to YELLOW in this push.",
     "Excluded Odunze receptions o3.5 (wind rule, fair .834 not credible vs -130) and Monangai TD (no edge).",
     "Weakest Monangai attempts: needs Swift limited + clock-kill. Swift full Friday → drop to 3-leg +398, don't force.",
     "Correlation: Williams/Odunze early pass script; Monangai hedge.",
     "Kill: Swift full-go (leg4), wind 20+/storm, Caleb/Odunze inactive."
    ],
-   "slipTitle": "Suggested Slip (4 legs) · +589",
+   "slipTitle": "Suggested Slip (4 legs — leg 4 CONDITIONAL on Swift limited/out, annotated Dec 13 1:35 AM ET) · +589",
    "tag": "🏷️ Smackers High Conviction Lab — all sections",
    "title": "CHI @ MIA — Sun Dec 13, 2026 · 1:00 PM ET · Hard Rock Stadium"
   },
@@ -987,7 +991,7 @@
     "groups": [
      {
       "dec": 7.413,
-      "label": "Bando Group 1",
+      "label": "Bando Group 1 ⚠️ adjusted — Waller leg downgraded",
       "legs": [
        {
         "anchor": "Top 10 #1 · fair_p 0.932 · 5/5 L5 · vs #27 defense (soft)",
@@ -1030,7 +1034,7 @@
         "game": "NO @ CAR",
         "line": "o1.5",
         "market": "receptions",
-        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock",
+        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
         "player": "D. Waller",
         "price": -200,
         "section": "Top 10",
@@ -1085,7 +1089,7 @@
         "game": "ATL @ CLE",
         "line": "o44.5",
         "market": "rec yards",
-        "note": "L5 154/42/91/52/61 · med 61",
+        "note": "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push.",
         "player": "H. Fannin",
         "price": -110,
         "section": "Top 10",
@@ -1117,7 +1121,7 @@
         "game": "TEN @ DET",
         "line": "o249.5",
         "market": "pass yards",
-        "note": "Opp pass #20 · ✅ TD indicator LIT",
+        "note": "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
         "player": "J. Goff",
         "price": -275,
         "section": "Conviction Lab",
@@ -1129,7 +1133,7 @@
      },
      {
       "dec": 25.058,
-      "label": "Bando Group 3",
+      "label": "Bando Group 3 ⚠️ adjusted — Gibbs leg ON HOLD",
       "legs": [
        {
         "anchor": "Lab 🔥 fair_p 0.810 · vs #24 pass defense (soft)",
@@ -1156,7 +1160,7 @@
         "game": "TEN @ DET",
         "line": "anytime TD",
         "market": "anytime TD",
-        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock",
+        "note": "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
         "player": "J. Gibbs",
         "price": -599,
         "section": "Conviction Lab",
@@ -1280,7 +1284,7 @@
      },
      {
       "dec": 3.782,
-      "label": "DNA Value Slip 2",
+      "label": "DNA Value Slip 2 ⚠️ adjusted — Waller leg downgraded",
       "legs": [
        {
         "anchor": "Top 10 #4 · fair_p 0.299 · 5/5 L5 · vs #1 defense (hard)",
@@ -1323,7 +1327,7 @@
         "game": "NO @ CAR",
         "line": "o1.5",
         "market": "receptions",
-        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock",
+        "note": "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
         "player": "D. Waller",
         "price": -200,
         "section": "Top 10",
@@ -1378,7 +1382,7 @@
         "game": "ATL @ CLE",
         "line": "o44.5",
         "market": "rec yards",
-        "note": "L5 154/42/91/52/61 · med 61",
+        "note": "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push.",
         "player": "H. Fannin",
         "price": -110,
         "section": "Top 10",
@@ -1427,7 +1431,7 @@
    24,
    28,
    "YELLOW",
-   1,
+   "1 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push.",
    "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 6.0 vs line 3.5 · tgt 7.8/g · opp ATL pass #23 (season #24 → L5 #28, softening) · line: Hard Rock book line (Dec 10 pull)",
    "ATL @ CLE",
    "Early"
@@ -1503,6 +1507,7 @@
   ]
  ],
  "flags": [
+  "🔄 Dynamic injury adjustments applied Dec 13 1:35 AM ET: Gibbs legs ON HOLD (Sewell IR + Gibbs questionable), Waller GREEN→YELLOW, Swift/Monangai annotated, Fannin conditional removed (cleared), Judkins already reflected. Model numbers not re-run — lights/status downgraded instead of fabricating fair_p.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -5285,7 +5290,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 5,
-     "gp": 32,
+     "gp": 33,
      "heatingUp": true,
      "l5Ppg": 1.8,
      "lastGame": "2026-12-10",
@@ -5293,7 +5298,7 @@
      "points": 9,
      "pos": "D",
      "ppg": 1.8,
-     "seasonPpg": 1.094,
+     "seasonPpg": 1.061,
      "tag": null,
      "tagSources": [],
      "team": "NSH",
@@ -5302,7 +5307,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-13T06:23:06",
+    "asOf": "2026-12-13T06:32:01",
     "date": "2026-12-13",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -8528,7 +8533,7 @@
     "label": "NFL",
     "rows": [
      {
-      "affects": "DET backfield and the TEN @ DET read; the Deep Dive slip is conditional on him. Sewell out tempers the blowout script.",
+      "affects": "DET backfield and the TEN @ DET read; the Deep Dive slip is conditional on him. Sewell out tempers the blowout script. Adjustment applied in this push: ON HOLD pending inactives (light downgraded, 🔥 removed).",
       "answer": "Sunday inactives / early lock",
       "changed": "Pacheco activated from IR Saturday — roster tell leaning Gibbs toward sitting or limited. Sewell placed on IR Saturday.",
       "detail": "Ankle",
@@ -8538,7 +8543,7 @@
       "team": "DET"
      },
      {
-      "affects": "Monangai leg stays alive if Swift is limited or out; full-go Swift reshapes the CHI @ MIA slip.",
+      "affects": "Monangai leg stays alive if Swift is limited or out; full-go Swift reshapes the CHI @ MIA slip. Adjustment applied in this push: YELLOW / caution pending inactives.",
       "answer": "Sunday inactives / early lock",
       "changed": "Saturday-night outlook turned optimistic, but no clearance yet.",
       "detail": "Knee — limited all week",
@@ -8548,7 +8553,7 @@
       "team": "CHI"
      },
      {
-      "affects": "CAR tight-end targets; Sanders is the fallback if Waller sits.",
+      "affects": "CAR tight-end targets; Sanders is the fallback if Waller sits. Adjustment applied in this push: YELLOW / caution pending inactives.",
       "answer": "Sunday inactives / early lock",
       "changed": "No material Saturday update; practice pattern says true game-time call.",
       "detail": "Knee — DNP Wed/Fri, limited Thu",
@@ -8558,7 +8563,7 @@
       "team": "CAR"
      },
      {
-      "affects": "ATL @ CLE Deep Dive leg is live, no condition attached.",
+      "affects": "ATL @ CLE Deep Dive leg is live, no condition attached. Adjustment applied in this push: Cleared, no designation — leg live, no condition.",
       "answer": "Answered — cleared",
       "changed": "Cleared Saturday; off the injury report.",
       "detail": "Groin — no designation",
@@ -8568,7 +8573,7 @@
       "team": "CLE"
      },
      {
-      "affects": "CLE backfield vs Atlanta; Sampson carries the load.",
+      "affects": "CLE backfield vs Atlanta; Sampson carries the load. Adjustment applied in this push: No change needed.",
       "answer": "Answered — ruled out",
       "changed": "Ruled out for Sunday.",
       "detail": "Concussion",
@@ -8593,8 +8598,8 @@
    0.5,
    0.701,
    1.2,
-   1,
-   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock",
+   0,
+   "Opp rush 🎯#32 · game Top-TD pick · 17 rush TDs/261 att · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
    -599
   ],
   [
@@ -8608,7 +8613,7 @@
    0.685,
    108.7,
    0,
-   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock",
+   "Opp rush 🎯#32 · ⚠️ Caution: projected for 62.8% of team carries — heavy workload concentration · ⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⚠️ Questionable at sun_early lock · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap.",
    -426
   ],
   [
@@ -8622,7 +8627,7 @@
    0.346,
    0.4,
    0,
-   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration",
+   "Opp rush #18 · 5 rush TDs/88 att · 7 logged games · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives.",
    100
   ],
   [
@@ -8636,7 +8641,7 @@
    0.134,
    34.6,
    0,
-   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration",
+   "RED · ⚠️ Caution: projected for 35.3% of team carries — heavy workload concentration · ⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives.",
    185
   ],
   [
@@ -8678,7 +8683,7 @@
    0.871,
    311.6,
    1,
-   "Opp pass #20 · ✅ TD indicator LIT",
+   "Opp pass #20 · ✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
    -275
   ],
   [
@@ -8692,7 +8697,7 @@
    0.456,
    1.5,
    0,
-   "✅ TD indicator LIT",
+   "✅ TD indicator LIT · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall.",
    -300
   ],
   [
@@ -8846,7 +8851,7 @@
    0.728,
    76.8,
    0,
-   "Opp pass #20 · de-shifted (scout 0.637)",
+   "Opp pass #20 · de-shifted (scout 0.637) · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall.",
    -426
   ],
   [
@@ -8860,7 +8865,7 @@
    0.347,
    0.4,
    0,
-   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is)",
+   "Opp pass #20 · de-shifted (scout 0.329) · Not Top-TD pick (Gibbs is) · ⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall.",
    -140
   ],
   [
@@ -9005,11 +9010,29 @@
   ]
  ],
  "meta": {
-  "buildNumber": 208,
+  "buildNumber": 210,
+  "dynamicAdjustments": {
+   "applied": [
+    "hold:Gibbs (allstar,dna,injuryWatch,lab,q1)",
+    "downgrade:Waller (daily,dna,injuryWatch,lockParty,top10)",
+    "downgrade:Swift (allstar,injuryWatch)",
+    "annotate:Monangai (lab,q1)",
+    "cleared:Fannin (dna,edge,injuryWatch,top10)",
+    "annotate:Judkins (injuryWatch)",
+    "annotate:Goff (dna,lab,q1)",
+    "annotate:St. Brown (lab,q1)",
+    "deepDive:TEN @ DET",
+    "deepDive:ATL @ CLE",
+    "deepDive:CHI @ MIA"
+   ],
+   "date": "2026-12-13",
+   "summary": "Dynamic injury adjustments applied Dec 13 1:35 AM ET: Gibbs legs ON HOLD (Sewell IR + Gibbs questionable), Waller GREEN→YELLOW, Swift/Monangai annotated, Fannin conditional removed (cleared), Judkins already reflected. Model numbers not re-run — lights/status downgraded instead of fabricating fair_p.",
+   "updatedAt": "2026-12-13T01:35:00-05:00"
+  },
   "labRows": 30,
-  "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
+  "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET</b> Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Injury Watch at the bottom of the dashboard — 5 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, held, or cleared in this update; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 5 names being watched today.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -11826,17 +11849,17 @@
     [
      "J. Gibbs rush yds",
      108.7,
-     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day"
+     "⚠️ QUESTIONABLE — low-ankle sprain, day-to-day · ⬇️ ON HOLD — downgraded Dec 13 1:35 AM ET: was GREEN / 🔥 full-workload projection → now ON HOLD pending inactives (light downgraded, 🔥 removed). Sewell confirmed IR/out + Gibbs questionable (ankle); Pacheco activated Sat leaning Gibbs sit/limited. Primer projection assumed full workload behind a healthy line — model not re-run for Sewell/limited Gibbs, so no new fair_p is claimed; recommendation downgraded instead. Kill: Gibbs inactive or snap-limited → leg/slip off, no blind Vaki swap."
     ],
     [
      "J. Goff pass yds",
      311.6,
-     ""
+     "⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Pass leg as carded → now Kept, with protection caution. Sewell out hits protection, but a limited/absent Gibbs tilts DET pass-heavier and TEN pressure is only average — offsets roughly cancel for volume; efficiency risk noted. Not re-priced; leg kept inside a slip that is ON HOLD overall."
     ],
     [
      "A. St. Brown rec yds",
      76.8,
-     ""
+     "⚠️ ANNOTATED — Dec 13 1:35 AM ET: was Rec-yards leg as carded → now Kept, with script caution. Pass-heavier offset if Gibbs limited helps target volume; Sewell out + tempered blowout script cuts both ways (more competitive script = more late passing, worse protection). Not re-priced; leg kept inside a slip that is ON HOLD overall."
     ]
    ]
   ],
@@ -11859,7 +11882,7 @@
     [
      "K. Monangai rush yds",
      34.6,
-     ""
+     "⚠️ CONDITIONAL — annotated Dec 13 1:35 AM ET: was Lab/Deep Dive leg as carded → now Conditional on Swift limited/out — NOT a clean leg. Swift's Saturday-night outlook turned optimistic: if Swift is full-go, Monangai attempts leg drops and CHI @ MIA slip goes to the 3-leg version. Leg stays only while Swift is limited/out; decide at inactives."
     ]
    ]
   ],
@@ -14274,47 +14297,572 @@
     "hit": 0,
     "hitRate": null,
     "miss": 0,
-    "pending": 0,
+    "pending": 48,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "bando": {
+        "hit": 0,
+        "label": "Bando groups (4 legs)",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       },
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Smackers DNA",
       "miss": 0,
-      "note": "DNA combinations logged — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 6,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 6,
+       "total": 6
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NYJ · CHI @ MIA · TB @ BAL",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+378) — P. Bryant receptions o2.5, R. Odunze receptions o3.5, B. Irving anytime TD",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF · BUF @ GB · NO @ CAR",
+        "id": "dna-today-value-2",
+        "label": "DNA Value Slip 2 (Today) (+278) — C. McCaffrey anytime TD, J. Cook anytime TD, D. Waller receptions o1.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "TB @ BAL · IND @ PHI · ATL @ CLE",
+        "id": "dna-today-value-3",
+        "label": "DNA Value Slip 3 (Today) (+404) — J. Hill receptions o2.5, J. Taylor receptions o2.5, H. Fannin rec yards o44.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NYJ · CHI @ MIA · NO @ CAR · TB @ BAL",
+        "id": "dna-today-bando-1",
+        "label": "DNA Bando Group 1 (Today) (+641) — P. Bryant receptions o2.5, R. Odunze receptions o3.5, D. Waller receptions o1.5, J. Hill receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "IND @ PHI · ATL @ CLE · LA @ SF · TEN @ DET",
+        "id": "dna-today-bando-2",
+        "label": "DNA Bando Group 2 (Today) (+605) — J. Taylor receptions o2.5, H. Fannin rec yards o44.5, B. Purdy pass yards o249.5, J. Goff pass yards o249.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA · TEN @ DET · LA @ SF · ATL @ CLE",
+        "id": "dna-today-bando-3",
+        "label": "DNA Bando Group 3 (Today) (+2406) — C. Williams pass yards o249.5, J. Gibbs anytime TD, G. Kittle anytime TD, S. Sanders pass yards o249.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-13.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 6
      },
      "football": {
-      "categories": {},
+      "categories": {
+       "allstar": {
+        "hit": 0,
+        "label": "All-Star Picks",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       },
+       "lab": {
+        "hit": 0,
+        "label": "lab",
+        "miss": 0,
+        "pending": 30,
+        "total": 30
+       },
+       "top10": {
+        "hit": 0,
+        "label": "top10",
+        "miss": 0,
+        "pending": 9,
+        "total": 9
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Football",
       "miss": 0,
-      "note": "Games today — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 42,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 42,
+       "total": 42
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NYJ",
+        "id": "nfl-t10-1",
+        "label": "P. Bryant (DEN) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-t10-2",
+        "label": "R. Odunze (CHI) receptions o3.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "TB @ BAL",
+        "id": "nfl-t10-3",
+        "label": "B. Irving (TB) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-t10-4",
+        "label": "C. McCaffrey (SF) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ GB",
+        "id": "nfl-t10-5",
+        "label": "J. Cook (BUF) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ CAR",
+        "id": "nfl-t10-6",
+        "label": "D. Waller (CAR) receptions o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "TB @ BAL",
+        "id": "nfl-t10-7",
+        "label": "J. Hill (BAL) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "IND @ PHI",
+        "id": "nfl-t10-8",
+        "label": "J. Taylor (IND) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-t10-9",
+        "label": "H. Fannin (CLE) rec yards o44.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-rb-j-gibbs-td",
+        "label": "J. Gibbs (DET) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-rb-j-gibbs-rush-yds",
+        "label": "J. Gibbs (DET) rush yards o64.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-rb-k-monangai-td",
+        "label": "K. Monangai (CHI) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-rb-k-monangai-rush-yds",
+        "label": "K. Monangai (CHI) rush yards o64.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-qb-s-sanders-pass-yds",
+        "label": "S. Sanders (CLE) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-qb-s-sanders-pass-tds",
+        "label": "S. Sanders (CLE) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-qb-j-goff-pass-yds",
+        "label": "J. Goff (DET) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-qb-j-goff-pass-tds",
+        "label": "J. Goff (DET) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-qb-c-williams-pass-yds",
+        "label": "C. Williams (CHI) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-qb-c-williams-pass-tds",
+        "label": "C. Williams (CHI) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-qb-s-darnold-pass-yds",
+        "label": "S. Darnold (SEA) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-qb-s-darnold-pass-tds",
+        "label": "S. Darnold (SEA) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-qb-b-purdy-pass-yds",
+        "label": "B. Purdy (SF) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-qb-b-purdy-pass-tds",
+        "label": "B. Purdy (SF) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-receiver-k-concepcion-rec-yds",
+        "label": "K. Concepcion (CLE) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-receiver-k-concepcion-td",
+        "label": "K. Concepcion (CLE) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-receiver-j-jeudy-rec-yds",
+        "label": "J. Jeudy (CLE) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ CLE",
+        "id": "nfl-lab-receiver-j-jeudy-td",
+        "label": "J. Jeudy (CLE) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-receiver-a-st-brown-rec-yds",
+        "label": "A. St. Brown (DET) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-lab-receiver-a-st-brown-td",
+        "label": "A. St. Brown (DET) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-receiver-r-odunze-rec-yds",
+        "label": "R. Odunze (CHI) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "CHI @ MIA",
+        "id": "nfl-lab-receiver-r-odunze-td",
+        "label": "R. Odunze (CHI) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-receiver-j-smith-njigba-rec-yds",
+        "label": "J. Smith-Njigba (SEA) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-receiver-j-smith-njigba-td",
+        "label": "J. Smith-Njigba (SEA) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-receiver-c-kupp-rec-yds",
+        "label": "C. Kupp (SEA) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-lab-receiver-c-kupp-td",
+        "label": "C. Kupp (SEA) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-receiver-g-kittle-rec-yds",
+        "label": "G. Kittle (SF) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-receiver-g-kittle-td",
+        "label": "G. Kittle (SF) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-receiver-k-allen-rec-yds",
+        "label": "K. Allen (SF) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-lab-receiver-k-allen-td",
+        "label": "K. Allen (SF) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": ""
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — not yet graded",
+        "game": "TEN @ DET",
+        "id": "nfl-as-j-gibbs",
+        "label": "J. Gibbs (DET) anytime TD — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": "GREEN"
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SF",
+        "id": "nfl-as-c-mccaffrey",
+        "label": "C. McCaffrey (SF) anytime TD — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": "GREEN"
+       },
+       {
+        "category": "allstar",
+        "detail": "Pending — not yet graded",
+        "game": "NYG @ SEA",
+        "id": "nfl-as-j-smith-njigba",
+        "label": "J. Smith-Njigba (SEA) anytime TD — All-Star Pick",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
+        "tier": "GREEN"
+       }
+      ],
+      "sources": [
+       "dashboard data.json (football section, as presented)"
+      ],
       "sport": "football",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 42
      },
      "hockey": {
       "categories": {},
@@ -14377,8 +14925,9 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 48,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
+    "verified_at": "2026-12-13T06:28:05Z"
    }
   },
   "firstDate": "2026-12-08",
@@ -17407,8 +17956,8 @@
    0.896,
    0.8,
    16,
-   false,
-   "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock"
+   true,
+   "L5 8/2/3/1/3 · med 3.0 · ⚠️ Questionable at sun_early lock · ⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET: was GREEN → now YELLOW / caution pending inactives. Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive."
   ],
   [
    7,
@@ -17447,8 +17996,8 @@
    0.8,
    23,
    true,
-   "L5 154/42/91/52/61 · med 61"
+   "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-13T01:22:46.058944-05:00"
+ "updatedAt": "2026-12-13T01:31:41.909250-05:00"
 }
