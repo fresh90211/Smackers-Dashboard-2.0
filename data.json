@@ -2094,7 +2094,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet.",
+  "🔄 Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -5894,7 +5894,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-13T10:14:12",
+    "asOf": "2026-12-13T15:33:47",
     "date": "2026-12-13",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -9171,6 +9171,41 @@
      }
     ]
    },
+   "hockey": {
+    "label": "NHL",
+    "rows": [
+     {
+      "affects": "BOS offense down its leading scorer on a back-to-back at CAR; BOS skater props caution, CAR side/total-under direction. Any Pastrnak card appearing later is dead — downgrade entry written. Adjustment applied in this push: OUT today — leg dead, remove/downgrade; BOS skater props caution.",
+      "answer": "Answered — out today",
+      "changed": "Lock pass 10:32 AM ET flagged Pastrnak OUT; verified vs NHL.com preview. No Dec 13 Ice scout yet (1:20 PM scout is after 1:00 PM puck drop), so no BOS@CAR cards exist to downgrade.",
+      "detail": "Lower-body — won't play today (NHL.com Canes preview Dec 13); also Lindholm/Zadorov out long-term",
+      "game": "BOS @ CAR",
+      "player": "David Pastrnak",
+      "status": "Out",
+      "team": "BOS"
+     },
+     {
+      "affects": "If he plays: just-returned cap — strong YELLOW/backup at most, never GREEN that game; boosts Staal/Jarvis line. Kotkaniemi likely extra if Ehlers in. Adjustment applied in this push: May return today; if in, strong YELLOW/backup at most — never GREEN that game.",
+      "answer": "Warmups / confirmed lineup ~12:30 PM ET",
+      "changed": "Lock pass flagged Ehlers DTD gametime call; NHL.com: may return this afternoon, Brind'Amour hopeful.",
+      "detail": "Lower-body, out since Nov 21 (8 games missed); full practice Sat on Staal/Jarvis line",
+      "game": "BOS @ CAR",
+      "player": "Nikolaj Ehlers",
+      "status": "Day-to-day — gametime call, may return",
+      "team": "CAR"
+     },
+     {
+      "affects": "Both backups-by-projection are actually in strong form — no goaltending downgrade either side; low-total lean intact, BOS scoring props face Kochetkov. Adjustment applied in this push: DiPietro (BOS) + Kochetkov (CAR) expected, both unconfirmed at lock.",
+      "answer": "Confirmed starters pre-puck ~12:30 PM ET",
+      "changed": "Lock pass: both expected, differ from foundation projections (Swayman/Bussi), still unconfirmed at lock time.",
+      "detail": "DiPietro (not Swayman, who started Sat vs NJD) 6-2, .925; Kochetkov (not Bussi) 15-2-1, 1.78 GAA",
+      "game": "BOS @ CAR",
+      "player": "Michael DiPietro / Pyotr Kochetkov",
+      "status": "Expected starters — both unconfirmed",
+      "team": "BOS / CAR"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -9277,7 +9312,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-13T09:34:00-05:00"
+  "updatedAt": "2026-12-13T10:40:00-05:00"
  },
  "lab": [
   [
@@ -9702,7 +9737,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 249,
+  "buildNumber": 250,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Gibbs (allstar,dna,injuryWatch,lab,q1)",
@@ -9717,19 +9752,22 @@
     "annotate:Saliba / Havertz (injuryWatch)",
     "annotate:Thuram / Vlašić (injuryWatch)",
     "annotate:Nico Williams / Berenguer — Deportivo vs Athletic Club (injuryWatch)",
+    "downgrade:David Pastrnak — BOS @ CAR (injuryWatch)",
+    "annotate:Nikolaj Ehlers — BOS @ CAR (injuryWatch)",
+    "annotate:DiPietro / Kochetkov — BOS @ CAR (injuryWatch)",
     "deepDive:TEN @ DET",
     "deepDive:ATL @ CLE",
     "deepDive:CHI @ MIA",
     "deepDive:PIT @ JAX"
    ],
    "date": "2026-12-13",
-   "summary": "Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet.",
-   "updatedAt": "2026-12-13T09:34:00-05:00"
+   "summary": "Dynamic injury adjustments Dec 13 1:44 AM ET: TEN @ DET Deep Dive slip REBUILT best-available (no ON HOLD) — Gibbs leg out (questionable, assumed limited; Sewell IR), LaPorta o2.5 receptions in; Gibbs props GREEN→YELLOW. CHI @ MIA slip best-available assuming Swift limited (full-go → 3-leg variant). PIT @ JAX Meyers cleared Sat, conditional removed. Waller GREEN→YELLOW, Fannin conditional removed, Judkins already reflected. Prices from Dec 10 11 AM ET cache, pre-news — re-verify at lock; no fair_p invented. Soccer Dec 13 5:10 AM ET: Schick doubtful → capped LEAN-if-starts, Kofane rebuilt leg; Olise/Kane/Musiala/Neuer/Kimmich out → Bayern LEAN only, Díaz leg; Álvarez/Baena out → Atlético LEAN, Grimaldo/David legs; Rabiot out → Milan 1-1 corridor; Højbjerg late call annotated. Analyst tiers only, no fabricated numbers. Soccer lock Dec 13 5:40 AM ET: Lazio-Roma official XIs — Taylor/Tavares and Dybala/Soule all start, Balerdi in; STRONG BTTS stands. Soccer lock Dec 13 7:04 AM ET: Atlético-Valencia official XIs — Romero starts on return, Arnau Ortiz benched despite Simeone saying he'd start, Álvarez/Baena confirmed out, Grimaldo/David/Dimitrievski start, Pepelu benched; Atlético LEAN / Grimaldo LEAN / Dimitrievski HIGH stand, no tier upgrade (just-returned caution on Romero). Soccer lock Dec 13 8:04 AM ET: Arsenal-Bournemouth + Inter-Torino official XIs — Saliba/Havertz start (Konsa/Gyökeres benched, Zubimendi out of squad), Evanilson/Tavernier start; J. Martínez GK, Diouf over Spence, Esposito+Lautaro start, Thuram bench, Torino Vlašić/Simeone benched. Reads stand, BTTS LEANs softer both games, no tier change. Soccer lock Dec 13 9:34 AM ET: Deportivo-Athletic official XIs — Nico/Berenguer/Sancet/Iñaki all start, Vivian benched, Aubameyang starts; STRONG BTTS stands, no tier upgrade. Rennes-Monaco, Coventry-Villa, Hoffenheim-Bayern no confirmed XI yet. Ice lock Dec 13 10:32 AM ET (BOS @ CAR, 1 PM puck): Pastrnak OUT verified (NHL.com), Ehlers DTD may return (just-injured cap), DiPietro/Kochetkov expected unconfirmed (both in strong form). No Dec 13 Ice scout/cards yet — 1:20 PM scout falls after puck drop — so no slip to rebuild; downgrade/annotate entries written so no stale GREEN can stand. Heat check silent: no scout report to parse.",
+   "updatedAt": "2026-12-13T10:40:00-05:00"
   },
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): P. Bryant receptions o2.5 + R. Odunze receptions o3.5 + D. Waller receptions o1.5 + J. Hill receptions o2.5 = <b>+641</b>, joint 0.632 model / 0.640 L5. Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⬇️ GREEN→YELLOW — downgraded Dec 13 1:35 AM ET</b> Waller questionable (knee, DNP Wed/Fri, limited Thu), true game-time call; Ekwonu effectively out also hits CAR protection. Fair_p was a full-availability number — not re-run, light downgraded instead. Sanders is the fallback if Waller sits; leg dies if inactive.",
   "qualifying": "5 of 14",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 15 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 18 names being watched today.",
   "sub": "14 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 9 (Thursday props removed after the final)"
@@ -18758,5 +18796,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-13T10:13:44.195213-05:00"
+ "updatedAt": "2026-12-13T10:33:11.887277-05:00"
 }
