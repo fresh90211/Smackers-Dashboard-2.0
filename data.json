@@ -140,6 +140,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-14",
+      "games": 6,
+      "label": "Dec 14, 2026",
+      "path": "reports/soccer/scout_2026-12-14.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/soccer/scout_2026-12-14.md"
+     },
+     {
       "date": "2026-12-13",
       "games": 13,
       "label": "Dec 13, 2026",
@@ -182,18 +189,286 @@
   "start": "2026-12-09"
  },
  "college": {
+  "analystNote": null,
   "date": "2026-12-14",
-  "generatedAt": null,
+  "generatedAt": "2026-12-14T05:05:15.256824-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
   "sports": {
    "cbb": {
-    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Script: UT Martin control at home (-9.5, inside 6.5-16.5 band; ML -469) vs Northwestern State, total 130.5 grind range. Matchup both ways: UT Martin 85.8 ppg vs NWST allowing 71.4; NWST 72.3 ppg vs UT Martin allowing 69.7; season margin +16.1 vs +0.9, L5 both positive (UTM 4-1/+13.2, NWST 3-2/+12.8). Caution that caps the light: this is UT Martin's first home game vs a D1 opponent (team release Dec 13; 24 straight nonconference home wins, 3-0 home), so the +16.1 margin is schedule-inflated and not verified against D1 home competition. Availability: no injuries listed for either team in multiple Dec 13-14 checks; NWST reported at full roster after shorthanded early road games (unverified beyond previews — college has no official report). Market: opened UTM -10.5, now -9.5 — 1 point toward the dog, mild warning, below the 1.5 market-signal threshold. Total 130.5 already prices the grind; both offenses' raw ppg argues against chasing the under at this number.",
+      "angles": [
+       {
+        "reason": "UT Martin Skyhawks favored by 9.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap UT Martin Skyhawks (8-4) vs Northwestern State Demons (4-6)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap UT Martin Skyhawks +16.1 vs Northwestern State Demons +0.9",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 130.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       }
+      ],
+      "away": {
+       "abbr": "NWST",
+       "form": {
+        "games": 10,
+        "l5": "3-2",
+        "l5_margin": 12.8,
+        "margin": 0.9,
+        "opp_ppg": 71.4,
+        "ppg": 72.3
+       },
+       "id": "2466",
+       "name": "Northwestern State Demons",
+       "rank": null,
+       "record": "4-6",
+       "win_pct": 0.4
+      },
+      "book": "DraftKings",
+      "dog": "Northwestern State Demons",
+      "favorite": "UT Martin Skyhawks",
+      "group": "50",
+      "home": {
+       "abbr": "UTM",
+       "form": {
+        "games": 12,
+        "l5": "4-1",
+        "l5_margin": 13.2,
+        "margin": 16.1,
+        "opp_ppg": 69.7,
+        "ppg": 85.8
+       },
+       "id": "2630",
+       "name": "UT Martin Skyhawks",
+       "rank": null,
+       "record": "8-4",
+       "win_pct": 0.6666666666666666
+      },
+      "id": "401926737",
+      "kill": "Verified UT Martin absence (esp. leading scorer Davi Remagen) or spread steaming through -8 toward NWST → ML lean off. NWST full-roster confirmation with a key return already partly priced in the move.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "UT Martin -469",
+        "why": "Control band + home script + margin gap, but margin is inflated vs non-D1 home slate and market ticked toward NWST — real lean, not GREEN."
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Under 130.5 — watch only",
+        "why": "Grind total already low; UTM 85.8 ppg offense makes the under a pass at 130.5 despite both defenses allowing ~70."
+       }
+      ],
+      "matchup_notes": [
+       "UT Martin Skyhawks 85.8 ppg vs Northwestern State Demons allowing 71.4",
+       "Northwestern State Demons 72.3 ppg vs UT Martin Skyhawks allowing 69.7",
+       "season margin UT Martin Skyhawks +16.1 vs Northwestern State Demons +0.9"
+      ],
+      "ml_away": "+365",
+      "ml_home": "-469",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 9.5,
+      "spread_home": -9.5,
+      "spread_open_home": -10.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "7:00 PM ET",
+      "tip_iso": "2026-12-14T19:00:00-05:00",
+      "total": 130.5,
+      "venue": "Kathleen and Tom Elam Center"
+     },
+     {
+      "analysis": "Script: Queens road favorite -5.5 (ML -225) at Sacred Heart, total 167.5 — over-productivity + upset-alert screen. Matchup both ways: Queens 81.2 ppg but allowing 91.5 (inflated by recent Colorado State/Baylor road losses); Sacred Heart 77.6 ppg allowing 76.4; season margin SHU +1.2 vs Queens -10.3, L5 both 2-3. Over check: framework wants both offenses >=78 ppg — Queens clears (81.2), Sacred Heart just misses (77.6), and SHU's last game was a 63-62 grind vs UMass Lowell, so pace is not verified both ways. Upset check: dog +5.5 at home, records near-even (4-6 vs 5-7), road favorite — but market moved from Queens -4.5 to -5.5 (away from dog) and one Dec 13 source lists Sacred Heart rotation pieces Jo Van Buggenhout, Jojo Wallace and Jaylen Robinson as expected outs while other previews list no injury designations — conflicting/unverified, labeled as such; none are projected starters. That conflict + market move downgrades the upset alert to watch.",
+      "angles": [
+       {
+        "reason": "total 167.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Sacred Heart Pioneers +5.5 live dog: dog record 4-6 vs fav 5-7; road favorite in a true road spot",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "QUC",
+       "form": {
+        "games": 12,
+        "l5": "2-3",
+        "l5_margin": -5.6,
+        "margin": -10.3,
+        "opp_ppg": 91.5,
+        "ppg": 81.2
+       },
+       "id": "2511",
+       "name": "Queens University Royals",
+       "rank": null,
+       "record": "5-7",
+       "win_pct": 0.4166666666666667
+      },
+      "book": "DraftKings",
+      "dog": "Sacred Heart Pioneers",
+      "favorite": "Queens University Royals",
+      "group": "50",
+      "home": {
+       "abbr": "SHU",
+       "form": {
+        "games": 10,
+        "l5": "2-3",
+        "l5_margin": -7.0,
+        "margin": 1.2,
+        "opp_ppg": 76.4,
+        "ppg": 77.6
+       },
+       "id": "2529",
+       "name": "Sacred Heart Pioneers",
+       "rank": null,
+       "record": "4-6",
+       "win_pct": 0.4
+      },
+      "id": "401922235",
+      "kill": "Confirmed Sacred Heart starter absence or Queens availability loss (Mann/Jones/Watford) → over downgraded/off. Total steaming past 170 → pass; SHU outs confirmed as starters → upset watch closed entirely.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 167.5",
+        "why": "Queens allowing 91.5 with an 81.2 ppg offense drives the number; SHU 77.6 ppg just under the 78 bar and coming off a 63-62 game caps it at YELLOW."
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "Sacred Heart +184 upset — watch only",
+        "why": "Upset criteria screened, but market moved toward Queens (-4.5 to -5.5) and unverified SHU rotation outs cloud the dog — no lean, shown for audit."
+       }
+      ],
+      "matchup_notes": [
+       "Sacred Heart Pioneers 77.6 ppg vs Queens University Royals allowing 91.5",
+       "Queens University Royals 81.2 ppg vs Sacred Heart Pioneers allowing 76.4",
+       "season margin Sacred Heart Pioneers +1.2 vs Queens University Royals -10.3"
+      ],
+      "ml_away": "-225",
+      "ml_home": "+184",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 5.5,
+      "spread_home": 5.5,
+      "spread_open_home": 4.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "11:00 AM ET",
+      "tip_iso": "2026-12-14T11:00:00-05:00",
+      "total": 167.5,
+      "venue": "William H. Pitt Center"
+     },
+     {
+      "analysis": "Script: Wyoming -21.5 at home — past the control band, blowout-watch, totals-only look (ML -3300 not cardable). Matchup both ways: Wyoming 81.1 ppg vs Winthrop allowing 91.9; Winthrop 87.1 ppg vs Wyoming allowing 65.4; season margin +15.7 vs -4.8. Form/fatigue: Winthrop lost 127-72 at No. 25 Utah State on Dec 12 (1 day off, road trip continues to Laramie altitude); Wyoming lost in OT at Colorado State Dec 11 (2 days off) and is 19-0 in nonconference home games under Sundance Wicks. Availability: no injury designations reported for either team in Dec 13-14 previews (unverified — no official college report). Market: opened Wyoming -20.5, now -21.5 — moved toward favorite, confirming blowout script. Over check: both offenses >=78 ppg verified (81.1 / 87.1) and Winthrop's defense leaks, but Wyoming's 65.4 allowed + blowout clock/garbage-time risk + Winthrop fatigue (72 points at Utah State) cap the total lean.",
+      "angles": [
+       {
+        "reason": "Wyoming Cowboys -21.5 — past the control band; garbage-time/clock risk, totals-only look",
+        "tag": "BLOWOUT_WATCH"
+       },
+       {
+        "reason": "record gap Wyoming Cowboys (8-3) vs Winthrop Eagles (3-9)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Wyoming Cowboys +15.7 vs Winthrop Eagles -4.8",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 160.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       }
+      ],
+      "away": {
+       "abbr": "WIN",
+       "form": {
+        "games": 12,
+        "l5": "3-2",
+        "l5_margin": 5.8,
+        "margin": -4.8,
+        "opp_ppg": 91.9,
+        "ppg": 87.1
+       },
+       "id": "2737",
+       "name": "Winthrop Eagles",
+       "rank": null,
+       "record": "3-9",
+       "win_pct": 0.25
+      },
+      "book": "DraftKings",
+      "dog": "Winthrop Eagles",
+      "favorite": "Wyoming Cowboys",
+      "group": "50",
+      "home": {
+       "abbr": "WYO",
+       "form": {
+        "games": 11,
+        "l5": "3-2",
+        "l5_margin": 13.0,
+        "margin": 15.7,
+        "opp_ppg": 65.4,
+        "ppg": 81.1
+       },
+       "id": "2751",
+       "name": "Wyoming Cowboys",
+       "rank": null,
+       "record": "8-3",
+       "win_pct": 0.7272727272727273
+      },
+      "id": "401924924",
+      "kill": "Verified Wyoming absence (esp. Nasir Meyer) or Winthrop key return + total dropping under 157 → over off. Early Wyoming pace grind / big lead with clock-kill script → live downgrade.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 160.5",
+        "why": "Both offenses clear 78 ppg and Winthrop allows 91.9; Wyoming defense (65.4 allowed), blowout clock and Winthrop short-rest fatigue keep it YELLOW, not GREEN."
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "Wyoming -3300 — no lean",
+        "why": "Past control band; price juiced past usefulness per framework — totals-only game."
+       }
+      ],
+      "matchup_notes": [
+       "Wyoming Cowboys 81.1 ppg vs Winthrop Eagles allowing 91.9",
+       "Winthrop Eagles 87.1 ppg vs Wyoming Cowboys allowing 65.4",
+       "season margin Wyoming Cowboys +15.7 vs Winthrop Eagles -4.8"
+      ],
+      "ml_away": "+1700",
+      "ml_home": "-3300",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 20,
+      "spread": 21.5,
+      "spread_home": -21.5,
+      "spread_open_home": -20.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "8:30 PM ET",
+      "tip_iso": "2026-12-14T20:30:00-05:00",
+      "total": 160.5,
+      "venue": "Arena-Auditorium"
+     }
+    ],
     "label": "College Basketball",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 3,
+    "screened": 16
    },
    "cfb": {
-    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
+    "empty_note": "No college football games today.",
     "games": [],
     "label": "College Football",
     "qualified": 0,
@@ -223,13 +498,56 @@
     "sport": "nba"
    },
    {
-    "emptyNote": "No soccer games today.",
+    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
     "label": "Soccer",
-    "rows": [],
+    "rows": [
+     {
+      "copy": "Vangelis Pavlidis anytime goalscorer (Benfica vs SC Braga) — 🔥 tier",
+      "fair": null,
+      "game": "Benfica vs SC Braga",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. ~50% — highest-conviction tier",
+      "player": "Vangelis Pavlidis",
+      "price": "",
+      "sport": "soccer",
+      "team": "Benfica",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Atalanta–Genoa only BTTS Yes (STRONG)",
+      "fair": null,
+      "game": "Atalanta–Genoa only",
+      "light": "",
+      "line": "",
+      "market": "BTTS Yes",
+      "note": "STRONG BTTS — highest-conviction tier",
+      "player": "",
+      "price": "",
+      "sport": "soccer",
+      "team": "",
+      "tier": "STRONG"
+     },
+     {
+      "copy": "Konstantinos Tzolakis GK saves HIGH (Hull City vs Tottenham Hotspur) — 🔥 tier",
+      "fair": null,
+      "game": "Hull City vs Tottenham Hotspur",
+      "light": "",
+      "line": "",
+      "market": "GK saves HIGH",
+      "note": "GK saves HIGH — highest-conviction tier",
+      "player": "Konstantinos Tzolakis",
+      "price": "",
+      "sport": "soccer",
+      "team": "Hull City",
+      "tier": "🔥"
+     }
+    ],
     "sport": "soccer"
    }
   ],
-  "totalRows": 0
+  "totalRows": 3
  },
  "deepDives": [
   {
@@ -687,7 +1005,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Tuten (ankle/foot) and Parker Washington (shoulder) limited Thursday after missing two games — designations Saturday, neither a lock; JAX signed J.K. Dobbins for backfield depth. Meyers (ankle) limited. JAX down LT Walker Little and CB Jarrian Jones (IR), possibly to a fourth left tackle. PIT: Dowdle in concussion protocol (Warren share swing), Metcalf/Warren/Freiermuth clean."
+     "text": "UPDATED Dec 14 2:40 AM ET (carried forward, no overnight change): Meyers full practice Sat, no designation — cleared. Parker Washington OUT (shoulder), Tuten questionable (ankle/foot), Dobbins active for depth. JAX down LT Walker Little and CB Jarrian Jones (IR). PIT: Dowdle questionable (concussion/illness) — Warren share swing; Echols/Sawyer/Kent OUT; Metcalf/Warren/Freiermuth clean."
     },
     {
      "label": "Market/sentiment/stakes",
@@ -743,13 +1061,14 @@
     ]
    ],
    "notes": [
+    "✅ CARRIED FORWARD Dec 14 2:40 AM ET (no overnight change; statuses re-verified vs Saturday final injury report): Meyers practiced full Saturday, off the injury report, no designation for Monday — conditional removed, leg live as best-available. Parker Washington OUT (shoulder), so Meyers' expanded role stands. Tuten questionable (ankle/foot), Dowdle questionable (concussion/illness) — Warren share re-check at MNF lock/inactives. Prices still illustrative until Monday lines post. Model not re-run, no fair_p invented.",
     "Price honesty: two legs have no Hard Rock line in the Dec 10 cache (Warren attempts, Meyers receptions) and copy at price-needed (+20% edge) — combined +788 is illustrative until real lines post; re-price at lineup lock. Book legs are cached Dec 10 Hard Rock prices.",
     "Concentration: Warren 58.6% of team carries — reliability marker under the Dec 11 flip, but fair_p .750 is capped and the 0.75+ bucket historically hits ~53%, not 75%. Advisory named, leg kept for rain-script volume.",
     "Weakest: Meyers — ankle limited Thursday, price-needed, L5 median (4) sits under the line, and a full Parker Washington return cuts his share. The leg rests on the last two games (6, 9 catches) with Washington out and the short-area rain script.",
     "Correlation: Freiermuth + Rudolph completions are the same PIT short-pass game (positive); Warren attempts mildly offsets (run volume vs pass volume); Meyers is the JAX-side leg and needs the game to stay within reach. One-game slip — shared script, said plainly.",
     "Kill: Meyers inactive or on a snap count → slip off (do not swap in a TD leg). Washington full-go plus Meyers limited → drop Meyers, 3-leg version only. Dowdle clears protocol with a real share → re-price Warren. Weather clears dry → rain script is load-bearing, rebuild. Prices past Freiermuth -140 / Rudolph completions -240 → pass."
    ],
-   "slipTitle": "Suggested Slip (4 legs, conditional on Meyers active) · +788 illustrative",
+   "slipTitle": "Suggested Slip (4 legs — Meyers CLEARED Sat, conditional removed Dec 13 1:44 AM ET) · +788 illustrative, re-price Mon",
    "tag": "🏷️ Monday Night Football spotlight — Deep Dive built early by request (not a Lab qualifier)",
    "title": "PIT @ JAX — Mon Dec 14, 2026 · 8:15 PM ET · EverBank Stadium"
   }
@@ -769,61 +1088,6 @@
     "team": "TOR"
    },
    {
-    "game": "ANA@TOR",
-    "line": "",
-    "market": "Stian Solberg anytime goalscorer",
-    "player": "Stian Solberg",
-    "price": 400,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "ANA"
-   },
-   {
-    "game": "ANA@TOR",
-    "line": "",
-    "market": "Ryan Poehling anytime goalscorer",
-    "player": "Ryan Poehling",
-    "price": 325,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "ANA"
-   },
-   {
-    "game": "ANA@TOR",
-    "line": "",
-    "market": "A.J. Greer anytime goalscorer",
-    "player": "A.J. Greer",
-    "price": 375,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "ANA"
-   },
-   {
-    "game": "TBL@STL",
-    "line": "",
-    "market": "Ilya Mikheyev anytime goalscorer",
-    "player": "Ilya Mikheyev",
-    "price": 275,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "TBL"
-   },
-   {
-    "game": "BOS@CAR",
-    "line": "",
-    "market": "Mark Jankowski anytime goalscorer",
-    "player": "Mark Jankowski",
-    "price": 300,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "CAR"
-   },
-   {
     "game": "BOS@CAR",
     "line": "",
     "market": "James Hagens anytime goalscorer",
@@ -835,26 +1099,15 @@
     "team": "BOS"
    },
    {
-    "game": "BOS@CAR",
+    "game": "CBJ@NYR",
     "line": "",
-    "market": "Fraser Minten anytime goalscorer",
-    "player": "Fraser Minten",
-    "price": 300,
+    "market": "Zach Werenski anytime goalscorer",
+    "player": "Zach Werenski",
+    "price": 260,
     "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
     "section": "Risk",
     "sport": "hockey",
-    "team": "BOS"
-   },
-   {
-    "game": "ANA@TOR",
-    "line": "",
-    "market": "Easton Cowan anytime goalscorer",
-    "player": "Easton Cowan",
-    "price": 275,
-    "reason": "game dated 2026-12-13 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "TOR"
+    "team": "CBJ"
    }
   ],
   "meta": {
@@ -877,7 +1130,7 @@
    "bando": {
     "excluded": [
      "6 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
-     "6 STRONG / fire soccer reads have no book price and are excluded from the Bando"
+     "3 STRONG / fire soccer reads have no book price and are excluded from the Bando"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
@@ -1009,6 +1262,7 @@
   ]
  ],
  "flags": [
+  "🔄 ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -2481,7 +2735,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-14T07:03:43",
+    "asOf": "2026-12-14T14:34:53",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -3746,8 +4000,99 @@
  },
  "injuryWatch": {
   "date": "2026-12-14",
-  "sports": {},
-  "updatedAt": null
+  "sports": {
+   "football": {
+    "label": "NFL",
+    "rows": [
+     {
+      "affects": "Spotlight MNF slip leg void — rebuild best-available at MNF primer/lock; Meyers expanded role stands. Adjustment applied in this push: OUT — leg void; spotlight not reachable by dynamic adjustments, MNF primer/lock must rebuild slip best-available (Meyers expanded role stands).",
+      "answer": "Answered — out",
+      "changed": "Ruled out Saturday final report; no overnight change (re-verified Dec 14 2:40 AM ET).",
+      "detail": "Shoulder (AC joint)",
+      "game": "PIT @ JAX",
+      "player": "Parker Washington",
+      "status": "Out",
+      "team": "JAX"
+     },
+     {
+      "affects": "Carded rush props + spotlight slip leg — assumed limited for slip construction until inactives. Adjustment applied in this push: Annotate only at this pass — questionable assumed limited for slip construction; MNF primer/lock to rebuild best-available, inactives ~6:45 PM ET.",
+      "answer": "Monday inactives ~6:45 PM ET",
+      "changed": "Questionable on Saturday final report; no overnight change.",
+      "detail": "Ankle/foot — limited all week",
+      "game": "PIT @ JAX",
+      "player": "Tuten",
+      "status": "Questionable",
+      "team": "JAX"
+     },
+     {
+      "affects": "Warren share swing — re-check at MNF lock/inactives. Adjustment applied in this push: Annotate only at this pass — Warren share re-check at MNF lock/inactives.",
+      "answer": "Monday inactives ~6:45 PM ET",
+      "changed": "Questionable on Saturday final report; no overnight change.",
+      "detail": "Concussion/illness — full Fri, DNP Sat",
+      "game": "PIT @ JAX",
+      "player": "Dowdle",
+      "status": "Questionable",
+      "team": "PIT"
+     },
+     {
+      "affects": "Deep Dive leg live as best-available; Washington OUT keeps expanded role.",
+      "answer": "Answered — cleared",
+      "changed": "Full practice Saturday, off injury report; conditional removed Dec 13, carried forward Dec 14.",
+      "detail": "Ankle — no designation",
+      "game": "PIT @ JAX",
+      "player": "Meyers",
+      "status": "Cleared",
+      "team": "JAX"
+     }
+    ]
+   },
+   "soccer": {
+    "label": "Soccer",
+    "rows": [
+     {
+      "affects": "Oh leads line; Besiktas moneyline LEAN, win-by-2 weak LEAN. Adjustment applied in this push: Oh Hyeon-gyu leads line (~35% analyst est. LEAN); Besiktas moneyline capped LEAN, win-by-2 weak LEAN.",
+      "answer": "Answered — out",
+      "changed": "Out for Dec 14 (verified in scout research Dec 14 5:05 AM ET); Trossard also suspended.",
+      "detail": "Muscle — 13 league goals",
+      "game": "Gaziantep vs Beşiktaş",
+      "player": "Vlahović",
+      "status": "Out",
+      "team": "Beşiktaş"
+     },
+     {
+      "affects": "Scorer leg XI-conditional LEAN only; dead if benched. Adjustment applied in this push: XI-conditional LEAN only (~30% if starts); assumed limited/not best option until XI confirms; leg dead if benched.",
+      "answer": "Official XI ~2:00 PM ET",
+      "changed": "Doubtful vs trained normally vs out across sources, Dec 14 5:05 AM ET.",
+      "detail": "Knee knock — reports conflict",
+      "game": "Espanyol vs Celta Vigo",
+      "player": "Roberto Fernández",
+      "status": "Doubtful",
+      "team": "Espanyol"
+     },
+     {
+      "affects": "Scorer leg capped LEAN; BTTS LEAN NO strengthens if he benches. Adjustment applied in this push: Capped LEAN (~35% if starts), not STRONG; assumed limited until XI confirms; Cutrone standby.",
+      "answer": "Official XI ~1:45 PM ET",
+      "changed": "Doubt Dec 13 previews; Dec 14 update expects start, Cutrone standby.",
+      "detail": "Thigh — expected to start per latest update",
+      "game": "Juventus vs Monza",
+      "player": "Gustavo Varela",
+      "status": "Doubtful",
+      "team": "Monza"
+     },
+     {
+      "affects": "Benfica win-by-2 LEAN cap; BTTS LEAN YES. Adjustment applied in this push: Makeshift CBs; Benfica win-by-2 capped LEAN, no clean-sheet read, BTTS LEAN YES.",
+      "answer": "Answered — suspended",
+      "changed": "Suspended for Dec 14; makeshift CB pairing.",
+      "detail": "5 yellow cards; Lenglet doubtful",
+      "game": "Benfica vs Braga",
+      "player": "Tomás Araújo",
+      "status": "Suspended",
+      "team": "Benfica"
+     }
+    ]
+   }
+  },
+  "updatedAt": "2026-12-14T05:05:00-05:00"
  },
  "lab": [
   [
@@ -4144,10 +4489,25 @@
   ]
  ],
  "meta": {
-  "buildNumber": 329,
+  "buildNumber": 345,
+  "dynamicAdjustments": {
+   "applied": [
+    "annotate:Tuten (injuryWatch)",
+    "annotate:Dowdle (injuryWatch)",
+    "annotate:Parker Washington (injuryWatch)",
+    "annotate:Vlahović (injuryWatch)",
+    "downgrade:Roberto Fernández (injuryWatch)",
+    "downgrade:Gustavo Varela (injuryWatch)",
+    "annotate:Tomás Araújo (injuryWatch)",
+    "deepDive:PIT @ JAX"
+   ],
+   "date": "2026-12-14",
+   "summary": "ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented.",
+   "updatedAt": "2026-12-14T05:05:00-05:00"
+  },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Report Cards archive — latest card Dec 13, in the archive at the bottom. Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -9382,1016 +9742,512 @@
  "soccer": {
   "assists": [
    {
-    "game": "Real Madrid vs Osasuna",
-    "note": "6 assists, anchors to the 🔥 Mbappé leg",
-    "players": "Arda Güler",
-    "team": "Real Madrid"
+    "game": "Atalanta vs Genoa",
+    "note": "7 assists, joint league-best, anchors to the STRONG Krstović leg",
+    "players": "Nicola Zalewski",
+    "team": "Atalanta"
    },
    {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "note": "6 league assists, anchors to the STRONG Füllkrug leg in the same match",
-    "players": "Marco Grüll",
-    "team": "Werder Bremen"
+    "game": "Espanyol vs Celta Vigo",
+    "note": "7 assists; anchors only if Roberto Fernández starts",
+    "players": "Javi Hernández",
+    "team": "Espanyol"
    },
    {
-    "game": "Lazio vs AS Roma",
-    "note": "7 assists, joint league-best",
-    "players": "Mattia Zaccagni",
-    "team": "Lazio"
+    "game": "Benfica vs SC Braga",
+    "note": "5 assists, anchors to the 🔥 Pavlidis leg",
+    "players": "Andreas Schjelderup",
+    "team": "Benfica"
    },
    {
-    "game": "Arsenal vs Bournemouth",
-    "note": "6 assists, most in the Premier League",
-    "players": "Declan Rice",
-    "team": "Arsenal"
+    "game": "Benfica vs SC Braga",
+    "note": "4 assists",
+    "players": "Gianluca Prestianni",
+    "team": "Benfica"
    },
    {
-    "game": "Deportivo La Coruña vs Athletic Club",
-    "note": "5–6 assists, sources conflict",
-    "players": "Álex Berenguer",
-    "team": "Athletic Club"
+    "game": "Hull City vs Tottenham Hotspur",
+    "note": "4 assists",
+    "players": "Andy Robertson",
+    "team": "Tottenham"
    },
    {
-    "game": "Atlético Madrid vs Valencia",
-    "note": "5 assists",
-    "players": "Javi Guerra",
-    "team": "Valencia"
-   },
-   {
-    "game": "Inter vs Torino",
-    "note": "5 assists",
-    "players": "Andy Diouf",
-    "team": "Inter"
+    "game": "Gaziantep FK vs Beşiktaş",
+    "note": "3–4 assists, sources conflict; also penalty taker with Vlahović out",
+    "players": "Orkun Kökçü",
+    "team": "Beşiktaş"
    }
   ],
   "bttsAll": [
    {
-    "game": "Lazio vs AS Roma",
+    "game": "Gaziantep FK vs Beşiktaş",
     "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs: Lazio scored 5/5, clean sheets 1/5; Roma scored 4/5, clean sheets 2/5. Derby cage history is the counterweight, flagged in the summary. Market Yes 1.47–1.53 agrees.",
+    "note": "LEAN YES — Beşiktaş no away clean sheet and BTTS 4/5, but Gaziantep scored 1/5 blocks STRONG. Market Yes 1.57–1.65 is shorter than the desk.",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "Atalanta vs Genoa",
+    "inPlay": false,
+    "note": "**STRONG BTTS** — Gate 3 both legs: Atalanta scored 4/5, clean sheets 1/5; Genoa scored 4/5, clean sheets 1/5. Market Yes 1.60–1.65 agrees.",
     "tier": "STRONG"
    },
    {
-    "game": "Atlético Madrid vs Valencia",
+    "game": "Juventus vs Monza",
     "inPlay": false,
-    "note": "LEAN YES — Atlético scored 5/5 and concede freely right now; Valencia clean sheets 3/5 and BTTS 1/5 block STRONG. Market Yes 2.00–2.10 is more cautious than the desk.",
+    "note": "LEAN NO — Juventus clean sheets 3/5 and BTTS 1/5, Monza scored 3/5; Varela alone is why the market prices Yes at 1.90–2.00. If Varela benches, LEAN NO strengthens.",
+    "tier": "LEAN NO"
+   },
+   {
+    "game": "Hull City vs Tottenham Hotspur",
+    "inPlay": false,
+    "note": "LEAN YES, capped — both scored 4/5 with clean sheets 2/5, but BTTS is only 2/5 for both and the relevant splits (Hull home, Tottenham away) are Under profiles; that blocks STRONG. Market Yes 1.80–1.87.",
     "tier": "LEAN YES"
    },
    {
-    "game": "Arsenal vs Bournemouth",
+    "game": "Espanyol vs Celta Vigo",
     "inPlay": false,
-    "note": "LEAN YES — Arsenal BTTS 4/5 and conceded in 6 straight; Bournemouth scored 3/5 and blanked last two league games, which blocks STRONG. Market Yes ~1.75–1.80 agrees.",
+    "note": "LEAN NO — Espanyol clean sheets 4/5 and BTTS 1/5, Celta 3 away goals in 7; market Yes 1.80–1.83 is shorter than the desk.",
+    "tier": "LEAN NO"
+   },
+   {
+    "game": "Benfica vs SC Braga",
+    "inPlay": false,
+    "note": "LEAN YES — Braga scored 4/5 and Benfica's CB pairing is makeshift, but Benfica clean sheets 3/5 block STRONG. Market Yes 1.65–1.75 agrees directionally.",
     "tier": "LEAN YES"
-   },
-   {
-    "game": "Inter vs Torino",
-    "inPlay": false,
-    "note": "LEAN YES — Inter leak (11 conceded in L5, makeshift back three) but Torino scored 3/5 with 4 goals in L5, which blocks STRONG. Market Yes 1.70–1.83.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Deportivo La Coruña vs Athletic Club",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs: Deportivo scored 4/5, clean sheets 1/5; Athletic scored 4/5, clean sheets 1/5. The BTTS read and the low total coexist: 1-1 is the shape. Market Yes ~1.72 is more cautious.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Rennes vs Monaco",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs, cleanest pass on the slate: Rennes scored 5/5, clean sheets 0/5; Monaco scored 5/5, clean sheets 0/5. Market Yes 1.44–1.50 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs: Coventry scored 4/5, clean sheets 1/5; Villa scored 4/5, clean sheets 1/5. Market Yes 1.53–1.61 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Hoffenheim vs Bayern Munich",
-    "inPlay": false,
-    "note": "LEAN YES — Hoffenheim scored 2/5 in league L5 blocks STRONG despite the 1.29–1.36 market price; the case rests on home openness and Bayern's patched spine, not Hoffenheim's recent scoring. Flagged as the slate's biggest desk-vs-market BTTS gap.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs: Bremen scored 4/5, clean sheets 2/5; Leverkusen scored 5/5, clean sheets 1/5. Market Yes 1.33–1.40 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "inPlay": false,
-    "note": "LEAN YES — Palace scored 5/5 with 0/5 clean sheets, but United scored 3/5 and blanked in 6 of 14 league games, which blocks STRONG. Market Yes 1.46–1.50 is shorter than the desk.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Napoli vs AC Milan",
-    "inPlay": false,
-    "note": "LEAN YES — Milan scored 5/5 and Napoli's creation says a goal is coming; Napoli scored 2/5 blocks STRONG. Market Yes 1.57–1.67 is shorter than the desk.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Lyon vs Marseille",
-    "inPlay": false,
-    "note": "LEAN YES — Marseille scored 5/5 and Lyon scored in all 6 home league games; Marseille clean sheets 3/5 and both BTTS 2/5 block STRONG. Market Yes ~1.62 agrees directionally.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Real Madrid vs Osasuna",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — Gate 3 both legs: Real Madrid scored 5/5, clean sheets 2/5; Osasuna scored 5/5, clean sheets 2/5. Weakest STRONG on the board: Osasuna's goal is Budimir-or-bust and the market disagrees (Yes 1.94–2.05, drifting out).",
-    "tier": "STRONG"
    }
   ],
   "bttsBoard": [
    {
-    "game": "Lazio–AS Roma",
-    "note": "Gate 3 both legs shown: Lazio scored 5/5, clean sheets 1/5; Roma scored 4/5, clean sheets 2/5 (league L5). Counterweight noted: 9 of the last 10 derbies finished Under 2.5 and Roma BTTS only 2/5 — the gate still passes on both legs, and both attacks are the league's best (32 and 40 scored). Market BTTS Yes 1.47–1.53 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Deportivo La Coruña–Athletic Club",
-    "note": "Gate 3 both legs shown: Deportivo scored 4/5, clean sheets 1/5; Athletic scored 4/5, clean sheets 1/5. Deportivo no home clean sheet all season, BTTS in 86% of home games. Market Yes ~1.72 is the cautious side.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Rennes–Monaco",
-    "note": "Gate 3 both legs shown: Rennes scored 5/5, clean sheets 0/5; Monaco scored 5/5, clean sheets 0/5. Both BTTS 5/5 in league L5 — the cleanest gate pass on the slate. Market Yes 1.44–1.50 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Coventry City–Aston Villa",
-    "note": "Gate 3 both legs shown: Coventry scored 4/5, clean sheets 1/5; Villa scored 4/5, clean sheets 1/5. Villa BTTS 4/5, Coventry conceded 3 in 3 of last 5. Market Yes 1.53–1.61 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Werder Bremen–Bayer Leverkusen",
-    "note": "Gate 3 both legs shown: Bremen scored 4/5, clean sheets 2/5; Leverkusen scored 5/5, clean sheets 1/5. Leverkusen 0 clean sheets in 6 away, BTTS 5/6 away; Bremen scored in all 6 home games. Market Yes 1.33–1.40 agrees.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Real Madrid–Osasuna",
-    "note": "Gate 3 both legs shown: Real Madrid scored 5/5, clean sheets 2/5; Osasuna scored 5/5, clean sheets 2/5. Counterweight noted: Osasuna's goal rests almost entirely on Budimir (10 of their 16) and Madrid concede fewest in La Liga — the gate passes, but this is the weakest STRONG on the board and the market disagrees (Yes 1.94–2.05, No favoured).",
+    "game": "Atalanta–Genoa",
+    "note": "Gate 3 both legs shown: Atalanta scored 4/5, clean sheets 1/5; Genoa scored 4/5, clean sheets 1/5 (league L5). Atalanta home games are 15-15 in 7. Market BTTS Yes 1.60–1.65 agrees.",
     "tier": "STRONG"
    }
   ],
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "draws": [
    {
-    "game": "Lazio vs AS Roma",
-    "note": "Draw live as the secondary shape; most likely scoreline Lazio 1-1 AS Roma, then 1-2.",
-    "score": "Lazio 1-1 AS Roma, then 1-2",
-    "status": "secondary"
-   },
-   {
-    "game": "Atlético Madrid vs Valencia",
-    "note": "Draw unlikely as the primary shape; most likely scoreline Atlético Madrid 2-0 Valencia, then 2-1 / 1-1.",
-    "score": "Atlético Madrid 2-0 Valencia, then 2-1 / 1-1",
+    "game": "Gaziantep FK vs Beşiktaş",
+    "note": "Draw unlikely as the primary shape; most likely scoreline Gaziantep 0-2 Beşiktaş, then 1-2.",
+    "score": "Gaziantep 0-2 Beşiktaş, then 1-2",
     "status": "unlikely"
    },
    {
-    "game": "Arsenal vs Bournemouth",
-    "note": "Draw live as the secondary shape — 4 straight Arsenal league draws; most likely scoreline Arsenal 2-1 Bournemouth, then 1-1.",
-    "score": "Arsenal 2-1 Bournemouth, then 1-1",
+    "game": "Atalanta vs Genoa",
+    "note": "Draw live as the secondary shape; most likely scoreline Atalanta 2-1 Genoa, then 1-1.",
+    "score": "Atalanta 2-1 Genoa, then 1-1",
     "status": "secondary"
    },
    {
-    "game": "Inter vs Torino",
-    "note": "Draw unlikely; most likely scoreline Inter 2-0 Torino, then 2-1 / 3-1.",
-    "score": "Inter 2-0 Torino, then 2-1 / 3-1",
+    "game": "Juventus vs Monza",
+    "note": "Draw unlikely; most likely scoreline Juventus 2-0 Monza, then 3-1 / 2-1.",
+    "score": "Juventus 2-0 Monza, then 3-1 / 2-1",
     "status": "unlikely"
    },
    {
-    "game": "Deportivo La Coruña vs Athletic Club",
-    "note": "Draw LIVE — 1-1 consensus score, Deportivo 6 draws in 15, Athletic short turnaround; most likely scoreline Deportivo La Coruña 1-1 Athletic Club.",
-    "score": "Deportivo La Coruña 1-1 Athletic Club",
+    "game": "Hull City vs Tottenham Hotspur",
+    "note": "Draw LIVE — 1-1 consensus across previews, Hull five home draws; most likely scoreline Hull City 1-1 Tottenham.",
+    "score": "Hull City 1-1 Tottenham",
     "status": "live"
    },
    {
-    "game": "Rennes vs Monaco",
-    "note": "Draw live as the secondary shape; most likely scoreline Rennes 2-1 Monaco, then 1-1 / 2-2.",
-    "score": "Rennes 2-1 Monaco, then 1-1 / 2-2",
-    "status": "secondary"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "note": "Draw live as the secondary shape — Villa 7 draws in 14 vs Coventry zero draws all season is the tension; most likely scoreline Coventry City 1-2 Aston Villa, then 1-1.",
-    "score": "Coventry City 1-2 Aston Villa, then 1-1",
-    "status": "secondary"
-   },
-   {
-    "game": "Hoffenheim vs Bayern Munich",
-    "note": "Draw live as the secondary shape; most likely scoreline Hoffenheim 1-2 Bayern Munich, then 2-2.",
-    "score": "Hoffenheim 1-2 Bayern Munich, then 2-2",
-    "status": "secondary"
-   },
-   {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "note": "Draw live as the secondary shape; most likely scoreline Werder Bremen 1-2 Bayer Leverkusen, then 1-1 / 2-2.",
-    "score": "Werder Bremen 1-2 Bayer Leverkusen, then 1-1 / 2-2",
-    "status": "secondary"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "note": "Draw live as the secondary shape; most likely scoreline Crystal Palace 1-2 Manchester United, then 2-2 / 1-1.",
-    "score": "Crystal Palace 1-2 Manchester United, then 2-2 / 1-1",
-    "status": "secondary"
-   },
-   {
-    "game": "Napoli vs AC Milan",
-    "note": "Draw LIVE — 1-1 modal across previews, Napoli cage plus Milan missing Rabiot; most likely scoreline Napoli 1-1 AC Milan.",
-    "score": "Napoli 1-1 AC Milan",
+    "game": "Espanyol vs Celta Vigo",
+    "note": "Draw LIVE — Celta 7 draws in 15, Espanyol draw-heavy at home; most likely scoreline Espanyol 1-0 Celta Vigo, then 1-1.",
+    "score": "Espanyol 1-0 Celta Vigo, then 1-1",
     "status": "live"
    },
    {
-    "game": "Lyon vs Marseille",
-    "note": "Draw LIVE — 1-1 is the single likeliest score across models, Lyon depleted, Marseille regression risk; most likely scoreline Lyon 1-1 Marseille. Flagged against Marseille's zero draws in 13 — the structural trap is named.",
-    "score": "Lyon 1-1 Marseille",
-    "status": "live"
-   },
-   {
-    "game": "Real Madrid vs Osasuna",
-    "note": "Draw unlikely; most likely scoreline Real Madrid 3-0 Osasuna, then 2-0 / 3-1.",
-    "score": "Real Madrid 3-0 Osasuna, then 2-0 / 3-1",
+    "game": "Benfica vs SC Braga",
+    "note": "Draw unlikely as the primary shape despite 3 draws in last 4 meetings; most likely scoreline Benfica 2-1 Braga, then 3-1 / 2-0.",
+    "score": "Benfica 2-1 Braga, then 3-1 / 2-0",
     "status": "unlikely"
    }
   ],
   "fireBtts": [
-   "Lazio–AS Roma",
-   "Deportivo La Coruña–Athletic Club",
-   "Rennes–Monaco",
-   "Coventry City–Aston Villa",
-   "Werder Bremen–Bayer Leverkusen",
-   "Real Madrid–Osasuna"
+   "Atalanta–Genoa only"
   ],
   "fireGk": [
    {
-    "game": "Crystal Palace vs Manchester United",
+    "game": "Hull City vs Tottenham Hotspur",
     "level": "HIGH",
-    "player": "Dean Henderson",
-    "team": "Crystal Palace"
+    "player": "Konstantinos Tzolakis",
+    "team": "Hull City"
    },
    {
-    "game": "Lyon vs Marseille",
+    "game": "Espanyol vs Celta Vigo",
     "level": "HIGH",
-    "player": "Jeffrey de Lange",
-    "team": "Marseille"
+    "player": "Ángel Fortuño",
+    "team": "Espanyol"
    },
    {
-    "game": "Lyon vs Marseille",
+    "game": "Atalanta vs Genoa",
     "level": "HIGH",
-    "player": "Dominik Greif",
-    "team": "Lyon"
-   },
-   {
-    "game": "Atlético Madrid vs Valencia",
-    "level": "HIGH",
-    "player": "Stole Dimitrievski",
-    "team": "Valencia"
-   },
-   {
-    "game": "Lazio vs AS Roma",
-    "level": "HIGH",
-    "player": "Christos Mandas",
-    "team": "Lazio"
+    "player": "Marco Sportiello",
+    "team": "Atalanta"
    }
   ],
   "fireScorers": [
    {
     "est": "~50%",
-    "game": "Real Madrid vs Osasuna",
-    "player": "Kylian Mbappé",
-    "team": "Real Madrid",
+    "game": "Benfica vs SC Braga",
+    "player": "Vangelis Pavlidis",
+    "team": "Benfica",
     "tier": "🔥"
    }
   ],
   "games": [
    {
     "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Lazio scored 5/5, clean sheets 1/5; Roma scored 4/5, clean sheets 2/5. Derby cage history is the counterweight, flagged in the summary. Market Yes 1.47–1.53 agrees.",
-     "Draw watch": "Draw live as the secondary shape; most likely scoreline Lazio 1-1 AS Roma, then 1-2.",
-     "First-half goal": "Coin flip — derbies start cagey, both attacks are elite; Lazio came from 0-2 down vs Atalanta last time out.",
-     "Form": "Lazio league L5 3-2-0, GF10-GA5; scored 5/5, clean sheets 1/5, BTTS 4/5. L10 8-2-0, scored 10/10. Roma league L5 4-0-1, GF17-GA4; scored 4/5, clean sheets 2/5, BTTS 2/5. Roma goalless in last two all comps (0-1 Bologna, 0-0 Sporting).",
-     "Goalkeeper saves": "Christos Mandas (Lazio) HIGH — 3.79 saves/game facing Roma's 19.4 shots/game. Mile Svilar (Roma) HIGH — 3.38 saves/game, clean sheet vs Sporting Tuesday.",
-     "Header": "Lazio vs AS Roma, Serie A Matchday 15, 6:30 AM ET, Stadio Olimpico. Coaches: Gennaro Gattuso (Lazio) vs Gian Piero Gasperini (Roma). Lazio 1st, 36 pts from 14 (11-3-0, 32-12); Roma 2nd, 33 pts from 14 (10-3-1, 40-12). Market: Lazio 3.20–3.60, draw 3.60–3.75, Roma 2.00–2.11; Over 2.5 1.53–1.62; BTTS Yes 1.47–1.53.",
-     "Script": "First 1st-vs-2nd Rome derby this deep into a season. Roma are the volume side (19.4 shots/game, league-best high turnovers) against an unbeaten Lazio massively overperforming their chance creation (32 goals from ~22 xG). Both concede 0.86/game. The current scoring rates say goals; derby history (9 of last 10 Under 2.5) says cage — the tension is the game.",
-     "Sentiment check": "Market and models favour Roma narrowly despite Lazio leading the table unbeaten — the xG overperformance and Roma's volume explain it. Trap is two-sided: pricing Lazio's finishing as sustainable, or pricing the derby cage against two attacks scoring 72 combined league goals.",
-     "Style clash": "Gasperini's man-to-man Roma press vs Gattuso's direct, left-side-focused Lazio (Tavares/Zaccagni/Taylor). Roma missing Mancini, Wesley, Rensch and Pellegrini; Lazio missing Dele-Bashiru (suspended) with Taylor/Tavares returning but maybe not 90-minute fit. Rest edge Lazio (no Europe, last played Dec 6; Roma UCL Tuesday 0-0 vs Sporting).",
-     "Top assist candidates": "Mattia Zaccagni (Lazio, 7 assists, joint league-best) and Paulo Dybala (Roma, 4; Roma's top provider Wesley, 5, is out) — supply notes only, no STRONG scorer to anchor.",
-     "Top scorer candidates": "Donyell Malen (Roma) ~30% analyst est. — 13 league goals, 0 penalties, league top scorer; blank last two all comps. Tijjani Noslin (Lazio) ~25% — 6 goals, 0 penalties. Gustav Isaksen / Davide Frattesi (Lazio) ~20% — 5 each. Matías Soulé (Roma) 5 goals.",
-     "Totals ladder": "Expected total ~2.9. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP. Not a low-scoring candidate on current rates, derby history noted.",
-     "Win by 2+": "Neither — one-goal margin script; Roma unbeaten in last five derbies but Lazio unbeaten all season."
+     "BTTS indicator": "LEAN YES — Beşiktaş no away clean sheet and BTTS 4/5, but Gaziantep scored 1/5 blocks STRONG. Market Yes 1.57–1.65 is shorter than the desk.",
+     "Draw watch": "Draw unlikely as the primary shape; most likely scoreline Gaziantep 0-2 Beşiktaş, then 1-2.",
+     "First-half goal": "Coin flip — Beşiktaş score late, Gaziantep concede after half-time.",
+     "Form": "Gaziantep league L5 0-0-5, GF1-GA9; scored 1/5, clean sheets 0/5, BTTS 1/5. Winless in 10, conceded in last 9, home 0-2-5. Beşiktaş league L5 3-2-0, GF16-GA7; scored 5/5, clean sheets 1/5, BTTS 4/5. Away 2-1-3 with no away clean sheet. L10 league splits not cleanly verified — not printed.",
+     "Goalkeeper saves": "Ataberk Dadakdeniz (Gaziantep, deputy) MID — 2.67 saves/game in 3 apps, 0 clean sheets, small sample. Alexander Nübel (Beşiktaş) MID — 2.71 saves/game, 4 clean sheets.",
+     "Header": "Gaziantep FK vs Beşiktaş, Süper Lig Matchday 15, 12:00 PM ET, Gaziantep Stadyumu. Gaziantep 17th, 8 pts from 14 (2-2-10, 10-24); Beşiktaş 4th, 29 pts from 14 (9-2-3, 34-17). Market: Gaziantep 5.50–5.80, draw 4.40–4.85, Beşiktaş 1.47–1.55; Over 2.5 1.47–1.53; BTTS Yes 1.57–1.65.",
+     "Script": "The league's weakest attack (1 goal in L5, 9 straight league losses) hosts a favourite missing its spine: Vlahović (13 of 34 league goals) out, Trossard (3G/5A) suspended, Agbadou and Murillo out, off a 0-4 Europa League loss at Leverkusen Thursday. Beşiktaş still likeliest winners; the margin and Gaziantep scoring are the questions. Gaziantep rested 9 days, Beşiktaş 4 with travel.",
+     "Sentiment check": "Previews split 1-2 / 0-2 Beşiktaş; price drifted 1.40 → ~1.51 as team news landed. Trap: paying a full-strength Beşiktaş price without Vlahović/Trossard, or pricing Gaziantep's bogey H2H over 9 straight losses.",
+     "Style clash": "Beşiktaş 61% possession, 17.2 shots/game, score late (10 of 34 goals 76'+); Gaziantep 0.71 GF/game, concede heavily 46-60' and 76'+. H2H last 10: Gaziantep 2W, 4D, Beşiktaş 4W — a bogey side historically, including a 2-1 Gaziantep win in Istanbul in the recent run.",
+     "Top assist candidates": "Orkun Kökçü (Beşiktaş, 3–4 assists, sources conflict) — supply note; Beşiktaş' top provider Trossard (5) is suspended. Gaziantep max is Maxim (2).",
+     "Top scorer candidates": "Oh Hyeon-gyu (Beşiktaş) ~35% analyst est. — 3 league goals, 2G+1A off the bench vs Samsunspor, leads the line with Vlahović out. Fabio Miretti / Václav Černý (Beşiktaş) ~25% — 3 each, Miretti hat-trick last league game. Gaziantep: nobody above 2 (Sorescu, Kozłowski, Dursun). Orkun Kökçü is penalty taker with Vlahović out.",
+     "Totals ladder": "Expected total ~2.8. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP. Desk sits below the market total — Gaziantep's 1 goal in L5 and Vlahović's absence both point down.",
+     "Win by 2+": "Beşiktaş LEAN (weak) — Gaziantep's collapse profile supports it, Beşiktaş' absences cap it."
     },
-    "g": "Lazio vs AS Roma",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.9,
-     "game": "Lazio vs AS Roma",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
-    },
-    "time": "6:30 AM ET",
-    "venue": "Stadio Olimpico, Rome"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Atlético scored 5/5 and concede freely right now; Valencia clean sheets 3/5 and BTTS 1/5 block STRONG. Market Yes 2.00–2.10 is more cautious than the desk.",
-     "Draw watch": "Draw unlikely as the primary shape; most likely scoreline Atlético Madrid 2-0 Valencia, then 2-1 / 1-1.",
-     "First-half goal": "Coin flip — 76.5% of Atlético's home league goals come in second halves; Valencia away games are cages early.",
-     "Form": "Atlético league L5 2-0-3, GF13-GA12; scored 5/5, clean sheets 1/5, BTTS 4/5. Valencia league L5 3-1-1, GF6-GA4; scored 4/5, clean sheets 3/5, BTTS 1/5. Valencia 13 of 16 points earned away, only 6 conceded in 7 away.",
-     "Goalkeeper saves": "Stole Dimitrievski (Valencia) HIGH — 3.80 saves/game, clean sheets in 4 of 7 away. Jan Oblak (Atlético) MID — 2.69 saves/game, league-high 7 clean sheets but 12 conceded in L5.",
-     "Header": "Atlético Madrid vs Valencia, La Liga Matchday 16, 8:00 AM ET, Riyadh Air Metropolitano. Coaches: Diego Simeone (Atlético) vs Javier Aguirre (Valencia). Atlético 3rd, 34 pts from 16 (11-1-4, 35-20); Valencia 15th, 16 pts from 15 (4-4-7, 13-21). Market: Atlético 1.29–1.42, draw 4.64–5.50, Valencia 7.62–10.60; Over 2.5 1.67–1.80; BTTS Yes 2.00–2.10.",
-     "Script": "A short home price missing its attack: Julián Álvarez, Álex Baena, Alexander Sørloth and Ademola Lookman are all out, leaving Jonathan David the only fit senior striker, against a Valencia side unbeaten in 5 away with three straight away wins, all clean sheets. Atlético have conceded 12 in L5 league games, including a 5-6 loss to Betis after leading 2-0. Narrow home win or a grind — not a rout script.",
-     "Sentiment check": "Previews near-unanimous narrow home win, but several pre-Dec-12 previews assumed Álvarez played — discount their attacking assumptions. Price has drifted toward Valencia (−305 to −250 US). Trap: paying a full-strength Atlético price for a patched attack against the form away defence.",
-     "Style clash": "Simeone's 4-4-2 via Grimaldo's left flank, Lee Kang-in between lines, set pieces and penalties; Aguirre's compact mid-low block countering through Javi Guerra to Danjuma/Sadiq. Rest edge Valencia (7 days, no Europe; Atlético UCL at PSV Wednesday, where the Álvarez/Baena injuries happened). H2H: Atlético won last 5 league meetings, 12-1 aggregate.",
-     "Top assist candidates": "Javi Guerra (Valencia, 5 assists) and Giuliano Simeone (Atlético, 3; Atlético's top two creators Álvarez 6 and Baena 4 are both out) — supply notes only.",
-     "Top scorer candidates": "Alejandro Grimaldo (Atlético) ~30% analyst est. — 7 league goals, 5 penalties, keeps penalty duty. Jonathan David (Atlético) ~25% — 5 goals in ~491 minutes, scored last two league apps, lone striker. Arnaut Danjuma (Valencia) ~20% — 2 goals, both last match at Getafe. Pepelu (Valencia) is penalty taker, 2 pen goals.",
-     "Totals ladder": "Expected total ~2.7. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 AGAINST.",
-     "Win by 2+": "Atlético Madrid LEAN (weak) — H2H aggregate supports it, four attacking absences and Valencia's away clean sheets cap it."
-    },
-    "g": "Atlético Madrid vs Valencia",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.7,
-     "game": "Atlético Madrid vs Valencia",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "AGAINST"
-    },
-    "time": "8:00 AM ET",
-    "venue": "Riyadh Air Metropolitano, Madrid"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Arsenal BTTS 4/5 and conceded in 6 straight; Bournemouth scored 3/5 and blanked last two league games, which blocks STRONG. Market Yes ~1.75–1.80 agrees.",
-     "Draw watch": "Draw live as the secondary shape — 4 straight Arsenal league draws; most likely scoreline Arsenal 2-1 Bournemouth, then 1-1.",
-     "First-half goal": "Likely — Bournemouth's away games open up and Arsenal's recent games have not been cages.",
-     "Form": "Arsenal league L5 1-4-0, GF7-GA6; scored 5/5, clean sheets 1/5, BTTS 4/5. Bournemouth league L5 3-1-1, GF6-GA4; scored 3/5, clean sheets 2/5, BTTS 2/5. Bournemouth away 3-1-2, 11-11.",
-     "Goalkeeper saves": "David Raya (Arsenal) MID — 2.14 saves/game, 7 clean sheets but none in last 6 all comps. Đorđe Petrović (Bournemouth) MID — 1.79 saves/game, 5 clean sheets.",
-     "Header": "Arsenal vs Bournemouth, Premier League Matchweek 15, 9:00 AM ET, Emirates Stadium. Coaches: Mikel Arteta (Arsenal) vs Marco Rose (Bournemouth). Arsenal 1st, 31 pts from 14 (9-4-1, 21-11); Bournemouth 8th, 22 pts from 14 (6-4-4, 20-17). Market: Arsenal 1.60–1.70, draw 3.80–4.17, Bournemouth 5.00–5.59; Over 2.5 1.72–1.88; BTTS Yes ~1.75–1.80.",
-     "Script": "League leaders who have stopped winning: 4 straight league draws, winless in 6 all comps, conceded in 6 straight, Saka out. Bournemouth won their last two league visits to the Emirates (both 2-1) and their away games are high-event (BTTS 5/6, 3+ goals in all 6), but they blanked their last two league games. Narrow Arsenal win with Bournemouth scoring is the modal shape.",
-     "Sentiment check": "Consensus narrow Arsenal win (Opta ~62%), split on Bournemouth scoring. Money has moved toward Bournemouth since Dec 6. Trap: pricing Arsenal as the early-season defensive side — they have conceded in 6 straight and Bournemouth have won here twice running.",
-     "Style clash": "Arteta's control vs Rose's pressing counter side (2nd for final-third possession wins, 49 big chances). Both played Europe midweek at home — Arsenal lost 2-4 to Real Madrid Wednesday, Bournemouth lost 2-3 to Viktoria Plzeň Thursday with heavy rotation, so Bournemouth's league core is fresher despite one fewer recovery day.",
-     "Top assist candidates": "Declan Rice (Arsenal, 6 assists, most in the Premier League, primary corner taker) and Evanilson (Bournemouth, 5) — supply notes only.",
-     "Top scorer candidates": "Evanilson (Bournemouth) ~25% analyst est. — 6 goals, 5 assists, scored/assisted in each of last 4 away league games. Kai Havertz (Arsenal) ~25% if he starts — team league top scorer with 4. Marcus Tavernier (Bournemouth) 6 goals. Ødegaard 3, Eze 2 (both in L5). Arsenal penalty taker with Saka out is unconfirmed — Ødegaard inferred if Gyökeres benches, flagged.",
-     "Totals ladder": "Expected total ~2.8. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP.",
-     "Win by 2+": "Arsenal COIN FLIP — one-goal margin script through the draw run."
-    },
-    "g": "Arsenal vs Bournemouth",
+    "g": "Gaziantep FK vs Beşiktaş",
     "inPlay": false,
     "ladder": {
      "expected": 2.8,
-     "game": "Arsenal vs Bournemouth",
+     "game": "Gaziantep FK vs Beşiktaş",
      "over15": "STRONG",
      "over25": "LEAN",
      "over35": "COIN FLIP"
     },
-    "time": "9:00 AM ET",
-    "venue": "Emirates Stadium, London"
+    "time": "12:00 PM ET",
+    "venue": "Gaziantep Stadyumu, Gaziantep"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Inter leak (11 conceded in L5, makeshift back three) but Torino scored 3/5 with 4 goals in L5, which blocks STRONG. Market Yes 1.70–1.83.",
-     "Draw watch": "Draw unlikely; most likely scoreline Inter 2-0 Torino, then 2-1 / 3-1.",
-     "First-half goal": "Likely — Inter's home starts and Torino's box vulnerability.",
-     "Form": "Inter league L5 2-2-1, GF15-GA11; scored 5/5, clean sheets 2/5, BTTS 3/5. Torino league L5 0-2-3, GF4-GA8; scored 3/5, clean sheets 0/5, BTTS 3/5.",
-     "Goalkeeper saves": "Lucas Perri (Torino) HIGH — 3.08 saves/90, 1 clean sheet, facing the league's highest shot volume. Inter GK (Josep Martínez expected, Provedel also tipped — unresolved) LOW — Torino third-lowest shots in Serie A.",
-     "Header": "Inter vs Torino, Serie A Matchday 15, 9:00 AM ET, San Siro. Coaches: Cristian Chivu (Inter) vs Ignazio Abate (Torino). Inter 3rd, 33 pts from 14 (10-3-1, 40-21); Torino 13th, 15 pts from 14 (4-3-7, 18-22). Market: Inter 1.20–1.30, draw 5.80–7.02, Torino 8.30–12.20; Over 2.5 1.36–1.45; BTTS Yes 1.70–1.83.",
-     "Script": "Perfect home record (7-0-0, 23-7) and 4 goals in each of last three league games, against a Torino side winless in 6. The counterweight is Inter's team sheet: Bisseck dropped, Bastoni, Carlos Augusto, Çalhanoğlu and Zieliński out, Thuram minutes-managed, a makeshift back three, and the goalkeeper unresolved. Inter win; the margin and the clean sheet are the questions.",
-     "Sentiment check": "Universal Inter win in previews; split between 2-0 and 3-1 shapes. Trap: Thuram (9 goals) likely benched — any scorer read built on him is XI-dead; and the BTTS price assumes Inter's away leakiness travels home, where recent games were clean sheets.",
-     "Style clash": "Chivu's 3-5-2 possession side (league-high shots, scored in all 14 league games) vs Abate's low-press Torino, set-piece threat, vulnerable to edge runners. Rest edge Torino (7 days; Inter lost 2-1 at Dortmund Wednesday). H2H: Inter unbeaten in last 14 league meetings.",
-     "Top assist candidates": "Andy Diouf (Inter, 5 assists) and Federico Dimarco (Inter, 3, team-high xA) — Diouf anchors to the STRONG Esposito leg; Torino's joint-top provider Belghali is out.",
-     "Top scorer candidates": "Francesco Pio Esposito (Inter) ~35% analyst est. — 8 league goals in ~722 minutes, 6 since start of November, starts with Thuram managed. Lautaro Martínez (Inter) ~30% — 5 goals in 8 apps, 6 career league goals vs Torino. Ché Adams (Torino) ~20% — 5 of Torino's 18. Petar Sučić (Inter) is designated penalty taker with Çalhanoğlu and Zieliński out, converted pens in last two league games.",
-     "Totals ladder": "Expected total ~3.1. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP.",
-     "Win by 2+": "Inter LEAN — home record and scoring run support it; absences cap it below STRONG."
-    },
-    "g": "Inter vs Torino",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.1,
-     "game": "Inter vs Torino",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
-    },
-    "time": "9:00 AM ET",
-    "venue": "San Siro, Milan"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Deportivo scored 4/5, clean sheets 1/5; Athletic scored 4/5, clean sheets 1/5. The BTTS read and the low total coexist: 1-1 is the shape. Market Yes ~1.72 is more cautious.",
-     "Draw watch": "Draw LIVE — 1-1 consensus score, Deportivo 6 draws in 15, Athletic short turnaround; most likely scoreline Deportivo La Coruña 1-1 Athletic Club.",
-     "First-half goal": "Coin flip — Deportivo's goals skew late (6 scored 76'+).",
-     "Form": "Deportivo league L5 2-1-2, GF6-GA10; scored 4/5, clean sheets 1/5, BTTS 4/5. Athletic league L5 2-2-1, GF11-GA6; scored 4/5, clean sheets 1/5, BTTS 3/5.",
-     "Goalkeeper saves": "Leo Román (Deportivo) MID — 1 clean sheet in last 10. Unai Simón (Athletic) MID — 40% clean-sheet rate on the season. Saves/game not verified for either — flagged.",
-     "Header": "Deportivo La Coruña vs Athletic Club, La Liga, 10:15 AM ET, Estadio de Riazor. Coaches: Antonio Hidalgo (Deportivo) vs Edin Terzić (Athletic — verify on XI sheet). Deportivo 12th, 18 pts from 15 (4-6-5, 19-23); Athletic 7th, 23 pts from 15 (6-5-4, 25-16). Market: Deportivo 3.13–3.50, draw 3.25–3.55, Athletic 2.05–2.29; Over 2.5 ~2.00; BTTS Yes ~1.72.",
-     "Script": "Athletic are the better side and unbeaten in 4 away, but they played Wednesday (5-0 at Rayo) while Deportivo have rested since Dec 5, and Deportivo's home games always have goals at both ends — no home clean sheet all season, BTTS in 86% of home games, late goals a habit. 1-1 is the consensus shape with Athletic the likeliest winner.",
-     "Sentiment check": "Consensus 1-1 with Athletic likeliest 1X2 outcome. Trap: pricing Athletic off the 5-0 Wednesday rout without the rest/suspension context, or pricing Deportivo's home BTTS profile as an Over profile — it is a 1-1 profile.",
-     "Style clash": "Hidalgo's 4-4-2 built around Aubameyang (7 of Deportivo's 19 goals) vs Terzić's possession 4-2-3-1. Athletic missing Guruzeta (ACL) and Gerenabarrena (suspended, scored Wednesday); Nico Williams expected back — whether all three of Nico, Iñaki and Berenguer start is the trigger.",
-     "Top assist candidates": "Álex Berenguer (Athletic, 5–6 assists, sources conflict) and Iñaki Williams (4–5, conflict) — supply notes only; Deportivo's max is 2.",
-     "Top scorer candidates": "Álex Berenguer (Athletic) ~25% analyst est. — 6 league goals. Pierre-Emerick Aubameyang (Deportivo) ~25% — 7 in 12, 35% of team goals, scored the winner at Racing Dec 5. Iñaki Williams / Nico Williams / Oihan Sancet (Athletic) 3 each. Penalty takers not verified — flagged.",
-     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN, Over 2.5 AGAINST, Over 3.5 AGAINST. Low-scoring candidate.",
-     "Win by 2+": "Neither — Athletic away wins are narrow and Deportivo draw at home."
-    },
-    "g": "Deportivo La Coruña vs Athletic Club",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.4,
-     "game": "Deportivo La Coruña vs Athletic Club",
-     "over15": "LEAN",
-     "over25": "AGAINST",
-     "over35": "AGAINST"
-    },
-    "time": "10:15 AM ET",
-    "venue": "Estadio de Riazor, A Coruña"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs, cleanest pass on the slate: Rennes scored 5/5, clean sheets 0/5; Monaco scored 5/5, clean sheets 0/5. Market Yes 1.44–1.50 agrees.",
-     "Draw watch": "Draw live as the secondary shape; most likely scoreline Rennes 2-1 Monaco, then 1-1 / 2-2.",
-     "First-half goal": "Likely — Rennes' home games open up early and neither side keeps clean sheets right now.",
-     "Form": "Rennes league L5 1-1-3, GF10-GA14; scored 5/5, clean sheets 0/5, BTTS 5/5. Monaco league L5 2-2-1, GF8-GA7; scored 5/5, clean sheets 0/5, BTTS 5/5.",
-     "Goalkeeper saves": "Kilian Belazzoug (Rennes, deputy for Samba) MID, unrated sample — band is script-based, flagged. Lukáš Hrádecký (Monaco) HIGH — Rennes' 16.5 shots/game at home.",
-     "Header": "Rennes vs Monaco, Ligue 1, 11:15 AM ET, Roazhon Park. Coaches: Sébastien Tambouret (Rennes, interim) vs Filipe Luís (Monaco). Rennes 10th, 20 pts from 13 (6-2-5, 28-28); Monaco 5th, 23 pts from 13 (6-5-2, 19-14). Market: Rennes 2.25–2.43, draw 3.50–3.82, Monaco 2.62–2.97; Over 2.5 1.56–1.67; BTTS Yes 1.44–1.50.",
-     "Script": "The slate's cleanest goals game. Rennes score and concede 2.15 per game, Over 2.5 in 85% of league games, and their goalkeeper Samba is out; Monaco BTTS 5/5 in L5 despite a tighter season profile, and both their top creators are out. Both played Europe Thursday — equal rest, rotation risk both sides.",
-     "Sentiment check": "Consensus 1-1 then 2-1 either way, goals markets heavily Over/BTTS. Trap: Monaco's season defensive numbers (14 conceded) flatter their current L5 (0 clean sheets, creators out) — the recent profile, not the season profile, is the read.",
-     "Style clash": "Tambouret's front-foot chaos Rennes (16.5 shots/game, home 5-1-1) vs Filipe Luís's Monaco, unbeaten in 7 all comps, scored in last 10. Monaco won 4 of last 5 H2H. Rennes deputy keeper Belazzoug starts; Monaco creation depleted with Golovin and Vanderson out.",
-     "Top assist candidates": "Adrien Thomasson (Rennes, 3 assists) — supply note; Monaco's top two providers (Vanderson 3, Golovin 3) are both out, which is itself the note.",
-     "Top scorer candidates": "Estéban Lepaul (Rennes) ~35% analyst est. — 11 league goals, league top scorer, 5 in last 5. Boulaye Dia (Rennes) 6 goals. Matthis Abline / Folarin Balogun (Monaco) 4 each; Edan Diop 4 in last 5 all comps.",
-     "Totals ladder": "Expected total ~3.3. Over 1.5 STRONG, Over 2.5 STRONG, Over 3.5 LEAN.",
-     "Win by 2+": "Neither — both concede too freely for a two-goal margin read."
-    },
-    "g": "Rennes vs Monaco",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.3,
-     "game": "Rennes vs Monaco",
-     "over15": "STRONG",
-     "over25": "STRONG",
-     "over35": "LEAN"
-    },
-    "time": "11:15 AM ET",
-    "venue": "Roazhon Park, Rennes"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Coventry scored 4/5, clean sheets 1/5; Villa scored 4/5, clean sheets 1/5. Market Yes 1.53–1.61 agrees.",
-     "Draw watch": "Draw live as the secondary shape — Villa 7 draws in 14 vs Coventry zero draws all season is the tension; most likely scoreline Coventry City 1-2 Aston Villa, then 1-1.",
-     "First-half goal": "Likely — Coventry home games and Villa's leaky starts.",
-     "Form": "Coventry league L5 2-0-3, GF7-GA11; scored 4/5, clean sheets 1/5, BTTS 3/5. Villa league L5 1-4-0, GF11-GA10; scored 4/5, clean sheets 1/5, BTTS 4/5.",
-     "Goalkeeper saves": "Zion Suzuki (Villa) HIGH — ~3.2 saves/game. Carl Rushworth (Coventry) MID — ~2.7 saves/game.",
-     "Header": "Coventry City vs Aston Villa, Premier League, 11:30 AM ET, Coventry Building Society Arena. Coaches: Frank Lampard (Coventry) vs Unai Emery (Villa). Coventry 14th, 15 pts from 14 (5-0-9, 16-27); Villa 11th, 19 pts from 14 (4-7-3, 21-23). Market: Coventry 3.80–4.31, draw 3.50–3.80, Villa 1.83–2.01; Over 2.5 1.62–1.83; BTTS Yes 1.53–1.61.",
-     "Script": "All-or-nothing meets draw specialists: Coventry have zero draws all season and won their last 3 home games; Villa are unbeaten in 10 league games but drew 7 of 14 and are winless in 5 away. Villa played UCL Tuesday (1-1 PSG), Coventry rested since Dec 5 — rest edge Coventry, quality edge Villa. First league meeting since 2001, derby framing.",
-     "Sentiment check": "No score consensus (2-1 Coventry, 1-2 Villa, 0-2 all tipped); BTTS + Over 2.5 is the fashionable angle and the desk agrees. Trap: Villa's unbeaten run reads stronger than it is — 1 win in L5 league, winless away in 5.",
-     "Style clash": "Both 4-2-3-1. Coventry run through Rudoni (hand in 7 of 16 team goals); Villa through Jackson and McGinn's delivery, McGinn also penalty taker. Villa rotation expected after Tuesday; Coventry missing Awoniyi, Wright, Woolfenden, Eccles.",
-     "Top assist candidates": "John McGinn / Johan Manzambi (Villa, 4 assists each) and Jack Rudoni (Coventry, 3) — supply notes only, no STRONG scorer to anchor.",
-     "Top scorer candidates": "Nicolas Jackson (Villa) ~30% analyst est. — 6 league goals in 13. Jack Rudoni (Coventry) ~25% — 4 goals, 3 assists. Alysson (Villa) 4 goals. McGinn (Villa) penalty taker, 2 goals.",
+     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Atalanta scored 4/5, clean sheets 1/5; Genoa scored 4/5, clean sheets 1/5. Market Yes 1.60–1.65 agrees.",
+     "Draw watch": "Draw live as the secondary shape; most likely scoreline Atalanta 2-1 Genoa, then 1-1.",
+     "First-half goal": "Likely — both sides score early in their profiles.",
+     "Form": "Atalanta league L5 2-2-1, GF9-GA10; scored 4/5, clean sheets 1/5, BTTS 3/5. Genoa league L5 2-1-2, GF7-GA9; scored 4/5, clean sheets 1/5, BTTS 3/5. Genoa away 2-0-4, scored in only 50% away. L10 league splits not cleanly verified — not printed.",
+     "Goalkeeper saves": "Marco Sportiello (Atalanta, deputy for Carnesecchi, out to late Jan) HIGH — 4.00 saves/game in 3 apps, 0 clean sheets, small sample. Justin Bijlow (Genoa) HIGH — ~3.07 saves/game, 3 clean sheets.",
+     "Header": "Atalanta vs Genoa, Serie A Matchday 15, 12:30 PM ET, New Balance Arena. Atalanta 10th, 19 pts from 14 (5-4-5, 25-27); Genoa 11th, 17 pts from 14 (5-2-7, 15-22). Market: Atalanta 1.75–1.87, draw 3.80–3.95, Genoa 4.20–4.40; Over 2.5 1.65–1.76; BTTS Yes 1.60–1.65.",
+     "Script": "Atalanta home games are shootouts (15-15 in 7, BTTS 86% at home) but they have not won at home in any comp since Oct 15; Genoa are rested (8 days vs Atalanta's Thursday 6-1 Conference League win at Riga) and a win draws them level on points. Goals at both ends is the read; the side is only LEAN.",
+     "Sentiment check": "Consensus 2-1 Atalanta with 1-0/1-1 in model grids. Trap: Atalanta's home winless run since Oct 15 and Genoa's rest edge vs the H2H dominance — the BTTS read does not need Atalanta to win.",
+     "Style clash": "Atalanta front-foot 4-2-3-1 (13.9 shots/game) vs Genoa low-possession (42%) 3-4-2-1 counter. Atalanta score early and concede mid-second-half; Genoa score early (9 of 15 in first 30') and concede late. H2H: Atalanta unbeaten in last 10 meetings; Genoa's last win in Bergamo was 2015.",
+     "Top assist candidates": "Nicola Zalewski (Atalanta, 7 assists, joint league-best — anchors to the STRONG Krstović leg) and De Ketelaere (3). Genoa supply spread at 2 each.",
+     "Top scorer candidates": "Nikola Krstović (Atalanta) ~40% analyst est. — 9 league goals, 0 penalties. Miljan Osmajić (Genoa) ~30% — 6 goals, 0 penalties, both goals at Sassuolo recently. Elmas / De Ketelaere (Atalanta) 3 each. Franck Kessié (Atalanta) is current penalty taker — converted pens in last two league games. Genoa penalty taker unverified (team 0/1).",
      "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP.",
-     "Win by 2+": "Neither — Villa's draw habit and Coventry's home wins block a margin read."
+     "Win by 2+": "Neither — Atalanta concede too freely at home for a margin read."
     },
-    "g": "Coventry City vs Aston Villa",
+    "g": "Atalanta vs Genoa",
     "inPlay": false,
     "ladder": {
      "expected": 3.0,
-     "game": "Coventry City vs Aston Villa",
+     "game": "Atalanta vs Genoa",
      "over15": "STRONG",
      "over25": "LEAN",
      "over35": "COIN FLIP"
     },
-    "time": "11:30 AM ET",
-    "venue": "Coventry Building Society Arena, Coventry"
+    "time": "12:30 PM ET",
+    "venue": "New Balance Arena, Bergamo"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Hoffenheim scored 2/5 in league L5 blocks STRONG despite the 1.29–1.36 market price; the case rests on home openness and Bayern's patched spine, not Hoffenheim's recent scoring. Flagged as the slate's biggest desk-vs-market BTTS gap.",
-     "Draw watch": "Draw live as the secondary shape; most likely scoreline Hoffenheim 1-2 Bayern Munich, then 2-2.",
-     "First-half goal": "Likely — Hoffenheim home games and Bayern's early pressure.",
-     "Form": "Hoffenheim league L5 1-1-3, GF3-GA9; scored 2/5, clean sheets 0/5, BTTS 2/5. Bayern league L5 2-3-0, GF6-GA4; scored 4/5, clean sheets 2/5, BTTS 3/5.",
-     "Goalkeeper saves": "Oliver Baumann (Hoffenheim) HIGH — Bayern possession volume even depleted. Bayern GK (Ulreich vs Urbig, unresolved) MID — Hoffenheim home games are open; band steps up if Ulreich starts.",
-     "Header": "Hoffenheim vs Bayern Munich, Bundesliga, 11:30 AM ET, PreZero Arena. Coaches: Christian Ilzer (Hoffenheim) vs Vincent Kompany (Bayern). Hoffenheim 15th, 13 pts from 12 (4-1-7, 17-23); Bayern 2nd, 26 pts from 12 (7-5-0, 31-10). Market: Hoffenheim 2.90–3.84, draw 4.00–4.45, Bayern 1.80–1.97; Over 2.5 ~1.33; BTTS Yes 1.29–1.36.",
-     "Script": "15th vs 2nd priced like a coin flip, because Bayern's spine is gone: Kane, Musiala, Neuer, Olise (late withdrawal), Kimmich (suspended), Laimer and Saibari all out, goalkeeper unresolved between Urbig and third-choice Ulreich, and the attack cooled to 6 goals in L5 league games. Hoffenheim's defence is equally makeshift (Kabak banned, back three patched) and their league attack scored 3 in L5 — but all 6 home league games went Over 2.5. Bayern lost 3-5 at home to Slavia in the UCL Tuesday; Hoffenheim won 4-1 at Anderlecht Thursday.",
-     "Sentiment check": "Scores split: Bayern 2-1 vs Hoffenheim 3-2 upset both tipped. Trap is two-sided: paying Bayern's name price for a reserve spine, or fading them into a Hoffenheim side that scored 3 in L5 league games. GK and Gnabry/Davies XI news moves this more than any other early game.",
-     "Style clash": "Ilzer's high press and open home games vs Kompany's possession side funnelled through Díaz with the creators out. Bayern won last 4 H2H league meetings. Both Europe midweek, Hoffenheim shorter rest (~70h).",
-     "Top assist candidates": "Tom Bischof (Bayern, 3 assists; Kane 7–8, Olise 3, Kimmich 3 all out) and Fisnik Asllani (Hoffenheim, 3) — supply notes only.",
-     "Top scorer candidates": "Luis Díaz (Bayern) ~30% analyst est. — 4 goals in 8, focal point, scored late vs Slavia Tuesday. Lennart Karl (Bayern) 2 goals. Adam Daghim (Hoffenheim) 3 goals. Kramarić (Hoffenheim) doubtful; he is their penalty taker when fit.",
-     "Totals ladder": "Expected total ~3.2. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP. The market total is higher than the desk's — Hoffenheim's 3 goals in L5 league games is why.",
-     "Win by 2+": "Neither — Bayern's margin read died with the team sheet; Hoffenheim upset is live in previews."
+     "BTTS indicator": "LEAN NO — Juventus clean sheets 3/5 and BTTS 1/5, Monza scored 3/5; Varela alone is why the market prices Yes at 1.90–2.00. If Varela benches, LEAN NO strengthens.",
+     "Draw watch": "Draw unlikely; most likely scoreline Juventus 2-0 Monza, then 3-1 / 2-1.",
+     "First-half goal": "Likely — Juventus' recent home wins opened up early.",
+     "Form": "Juventus league L5 3-1-1, GF12-GA5; scored 4/5, clean sheets 3/5, BTTS 1/5. L10 5-2-3, GF17-GA11, BTTS 2/10. Monza league L5 2-0-3, GF6-GA7; scored 3/5, clean sheets 2/5, BTTS 1/5. L10 4-0-6, GF16-GA18, BTTS 5/10.",
+     "Goalkeeper saves": "Demba Thiam (Monza, projected) HIGH — 3.17 saves/game in 6 apps; alternative Noel Törnqvist 4.57 saves/game if rotated back. Guglielmo Vicario (Juventus) LOW — 1.79 saves/game, five home clean sheets.",
+     "Header": "Juventus vs Monza, Serie A Matchday 15, 2:45 PM ET, Allianz Stadium. Juventus 7th, 24 pts from 14 (7-3-4, 23-15); Monza 14th, 13 pts from 14 (4-1-9, 22-29). Market: Juventus 1.40–1.43, draw 4.75–5.07, Monza 7.50–8.30; Over 2.5 1.70–1.77; BTTS Yes 1.90–2.00.",
+     "Script": "Home fortress vs away collapse: Juventus home 5-1-1 (15-4, five clean sheets, won last three home league games to nil) against Monza away 0-1-6 (8-20, one away point, no away clean sheet). The counterweight is one man — Varela has 12 of Monza's 22 goals — and Juventus' scoring is spread thin with Kolo Muani suspended. Juventus played Thursday (5-1 at Hapoel Be'er Sheva, heavy rotation); Monza rested 9 days.",
+     "Sentiment check": "Consensus Juventus win, 3-1 / 2-1 modal. Trap: building any Monza read on Varela before the XI, or a Juventus rout read on a side whose top scorers have 3 goals.",
+     "Style clash": "Both 3-4-2-1; Juventus 55% possession vs Monza 43%. Juventus boom-or-bust (4-0/2-0 home wins, blanked in all three L5 losses); Monza win-or-lose (no draws in L10). H2H: Juventus won last four meetings; Jurić has lost all eight career meetings with Spalletti.",
+     "Top assist candidates": "Edon Zhegrova (Juventus, 3 assists) and Riccardo Mangas / Dany Mota (Monza, 3 each) — supply notes only, no STRONG scorer to anchor.",
+     "Top scorer candidates": "Gustavo Varela (Monza) ~35% analyst est. if he starts — 12 goals in 13 apps (3 penalties, penalty taker); thigh doubt, latest update expects him to start, assumed limited until XI confirms. Nick Woltemade / Bremer (Juventus) ~25% — 3 each, Juventus' joint-top; Woltemade inferred penalty taker with Kolo Muani suspended, league-unverified. Jay Robinson (Monza) 3.",
+     "Totals ladder": "Expected total ~2.9. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP.",
+     "Win by 2+": "Juventus LEAN — Monza's away defence supports it, Juventus' thin scoring caps it."
     },
-    "g": "Hoffenheim vs Bayern Munich",
+    "g": "Juventus vs Monza",
     "inPlay": false,
     "ladder": {
-     "expected": 3.2,
-     "game": "Hoffenheim vs Bayern Munich",
+     "expected": 2.9,
+     "game": "Juventus vs Monza",
      "over15": "STRONG",
      "over25": "LEAN",
      "over35": "COIN FLIP"
     },
-    "time": "11:30 AM ET",
-    "venue": "PreZero Arena, Sinsheim"
+    "time": "2:45 PM ET",
+    "venue": "Allianz Stadium, Turin"
    },
    {
     "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Bremen scored 4/5, clean sheets 2/5; Leverkusen scored 5/5, clean sheets 1/5. Market Yes 1.33–1.40 agrees.",
-     "Draw watch": "Draw live as the secondary shape; most likely scoreline Werder Bremen 1-2 Bayer Leverkusen, then 1-1 / 2-2.",
-     "First-half goal": "Likely — Leverkusen's early territory and Bremen's home starts; late goals also profile strongly both ways.",
-     "Form": "Bremen league L5 2-1-2, GF10-GA6; scored 4/5, clean sheets 2/5, BTTS 2/5. Leverkusen league L5 4-0-1, GF13-GA7; scored 5/5, clean sheets 1/5, BTTS 4/5.",
-     "Goalkeeper saves": "Karl Hein (Bremen) HIGH — 3.17 saves/game. Mark Flekken (Leverkusen) HIGH — 2.50 saves/game, 3.20 in last 5, 0 away clean sheets.",
-     "Header": "Werder Bremen vs Bayer Leverkusen, Bundesliga Matchday 13, 1:30 PM ET, Weser-Stadion. Coaches: Daniel Thioune (Bremen) vs Carles Martínez Novell (Leverkusen). Bremen 7th, 19 pts from 12 (5-4-3, 25-20); Leverkusen 3rd, 25 pts from 12 (8-1-3, 29-19). Market: Bremen 3.40–3.90, draw 3.90–4.41, Leverkusen 1.80–1.92; Over 2.5 1.33–1.41; BTTS Yes 1.33–1.40.",
-     "Script": "Leverkusen territory and volume against Bremen's home counter and set pieces — Bremen unbeaten at home (4-2-0, 17-8), Leverkusen 0 clean sheets in 6 away with BTTS in 5 of 6. The swing factor is Patrik Schick (13 league goals, league top scorer): off at half-time Thursday holding his thigh, scan result unconfirmed, doubtful-to-out across sources. Even if he starts, minutes risk after ~70h. Bremen rested 8 days; Leverkusen played Thursday Europa League.",
-     "Sentiment check": "Models Leverkusen 48-54%, goals near-universal. Trap: building any Leverkusen read on Schick before the XI — he is assumed limited/not the best option until confirmed, and Kofane is the rebuilt leg if he sits. Bremen's home record was built with Deman starting every game; he is out.",
-     "Style clash": "Martínez Novell's possession Leverkusen (59-60%, high full-backs, transition space behind) vs Thioune's compact counter into Füllkrug, 27.8% of goals from set pieces. Bremen's left side is an emergency construction (Deman, Agu, N'Diaye all out; Schmetgens at left-back) against Diaby/Moreira width. Both sides score late — 10 league goals each in 76'+.",
-     "Top assist candidates": "Marco Grüll (Bremen, 6 league assists — anchors to the STRONG Füllkrug leg) and Miguel Gutiérrez (Leverkusen, 4, overlapping left-back).",
-     "Top scorer candidates": "Niclas Füllkrug (Bremen) ~35% analyst est. — 11 league goals, 3 penalties, penalty taker. Patrik Schick (Leverkusen) ~30% if he starts — 13 goals, doubtful, dead if benched, just-injured cap applies if he plays. Christian Kofane (Leverkusen) ~25% if Schick is out — scored Thursday replacing him. Eren Dinkçi (Bremen) 4 goals.",
-     "Totals ladder": "Expected total ~3.2. Over 1.5 STRONG, Over 2.5 STRONG, Over 3.5 COIN FLIP.",
-     "Win by 2+": "Neither — no blowout consensus; 1-1 and 1-2 are joint-modal."
+     "BTTS indicator": "LEAN YES, capped — both scored 4/5 with clean sheets 2/5, but BTTS is only 2/5 for both and the relevant splits (Hull home, Tottenham away) are Under profiles; that blocks STRONG. Market Yes 1.80–1.87.",
+     "Draw watch": "Draw LIVE — 1-1 consensus across previews, Hull five home draws; most likely scoreline Hull City 1-1 Tottenham.",
+     "First-half goal": "Coin flip — Hull's home games start cagey.",
+     "Form": "Hull league L5 3-1-1, GF8-GA4; scored 4/5, clean sheets 2/5, BTTS 2/5. L10 3-4-3, GF14-GA12. Tottenham league L5 2-2-1, GF6-GA3; scored 4/5, clean sheets 2/5, BTTS 2/5. L10 5-3-2, GF16-GA8.",
+     "Goalkeeper saves": "Konstantinos Tzolakis (Hull) HIGH 🔥 — 4.36 saves/game, most in the Premier League, 81.3% save rate, 8 saves at Bournemouth last week. Antonín Kinský (Tottenham) MID — 2.29 saves/game, 6 clean sheets.",
+     "Header": "Hull City vs Tottenham Hotspur, Premier League Matchweek 16, 3:00 PM ET, MKM Stadium. Hull 11th, 21 pts from 14 (5-6-3, 19-14); Tottenham 12th, 20 pts from 14 (5-5-4, 16-13). Market: Hull 4.50–4.72, draw 3.60–3.80, Tottenham 1.80–1.85; Over 2.5 1.91–2.02; BTTS Yes 1.80–1.87.",
+     "Script": "Unbeaten-at-home low block vs possession side that cannot convert: Hull home 2-5-0 (10-6, five draws, 5/7 Under 2.5); Tottenham away conceded only 5 in 6, the league's best away defence, but scored 16 in 14 all season. 1-1 is the consensus shape. Both rested 8–9 days, no Europe; both have hard trips Dec 19.",
+     "Sentiment check": "Consensus 1-1 with Tottenham likeliest 1X2 outcome. Trap: pricing Tottenham's possession as goals (16 in 14), or Hull's home unbeaten run as a win read (2 wins, 5 draws).",
+     "Style clash": "Hull 5-4-1, ~33% possession, counter/set pieces through McBurnie (returns from suspension); Tottenham ~61.5% possession, 14.9 shots/game, Maddison/Kudus creation, Solanke penalty taker (no league penalties scored yet). Hull missing Iroegbunam, Matazo, Targett, Morita; Tottenham missing Xavi Simons, Odobert, Savio, Mudryk.",
+     "Top assist candidates": "Andy Robertson (Tottenham, 4 assists, team-high) and Mohammed Kudus (3); McBurnie / Belloumi (Hull, 3 each official count) — supply notes only.",
+     "Top scorer candidates": "Oli McBurnie (Hull) ~30% analyst est. — 6 goals (2 penalties, penalty taker), 5 at home, scored in last three league apps. James Maddison (Tottenham) ~25% — team-high 3 in ~400 minutes. Mohamed Belloumi (Hull) 4 goals. Dominic Solanke (Tottenham) 2.",
+     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN, Over 2.5 AGAINST, Over 3.5 AGAINST. Low-scoring candidate.",
+     "Win by 2+": "Neither — Hull do not lose at home, Tottenham do not score enough away."
     },
-    "g": "Werder Bremen vs Bayer Leverkusen",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.2,
-     "game": "Werder Bremen vs Bayer Leverkusen",
-     "over15": "STRONG",
-     "over25": "STRONG",
-     "over35": "COIN FLIP"
-    },
-    "time": "1:30 PM ET",
-    "venue": "Weser-Stadion, Bremen"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Palace scored 5/5 with 0/5 clean sheets, but United scored 3/5 and blanked in 6 of 14 league games, which blocks STRONG. Market Yes 1.46–1.50 is shorter than the desk.",
-     "Draw watch": "Draw live as the secondary shape; most likely scoreline Crystal Palace 1-2 Manchester United, then 2-2 / 1-1.",
-     "First-half goal": "Likely — Palace score first often in this fixture and United concede early and late.",
-     "Form": "Palace league L5 0-1-4, GF9-GA14; scored 5/5, clean sheets 0/5, BTTS 5/5. Man Utd league L5 1-1-3, GF8-GA15; scored 3/5, clean sheets 0/5, BTTS 3/5.",
-     "Goalkeeper saves": "Dean Henderson (Palace) HIGH 🔥 — 4.67 saves/game, most per match in the Premier League, 0 clean sheets. Senne Lammens (Man Utd) HIGH — 3.43 saves/game, 0 clean sheets, kept Leipzig to 1 despite 28 shots Tuesday.",
-     "Header": "Crystal Palace vs Manchester United, Premier League Matchday 15, 2:00 PM ET, Selhurst Park. Coaches: Thomas Frank (Palace) vs Mauricio Pochettino (Man Utd). Palace 20th, 8 pts from 14 (2-2-10, 18-35); Man Utd 19th, 11 pts from 14 (2-5-7, 18-30). Market: Palace 3.10–3.25, draw 3.75–3.93, Man Utd 2.05–2.22; Over 2.5 1.50–1.58; BTTS Yes 1.46–1.50.",
-     "Script": "Bottom-two six-pointer between the league's two leakiest defences. Palace score first and collapse late (led 3-0 at Villa, drew 3-3; conceded 2+ in 8 straight league games); United score late (9 of 18 league goals after the hour), have no away league win and no clean sheet in 14 league games. Palace played Thursday in Poland; United Tuesday at home — rest edge United.",
-     "Sentiment check": "Consensus United slight favourites, goals near-universal, nobody predicts a clean sheet. Trap: false dawn both ways — United's only recent win was Coventry before being outshot 28-8 by Leipzig; Palace's improvement still yielded 1 point from Chelsea and Villa after leading both late.",
-     "Style clash": "Frank's back three, Mateta/Pino early threat, wing-back slots patched by Chilwell/Mitchell doubts; Pochettino's 4-2-3-1, Fernandes-centric, forced Maguire/De Ligt centre-back pair, midfield thin with Ugarte/Baleba out and Mainoo ill. Rashford at best bench.",
-     "Top assist candidates": "Bruno Fernandes (Man Utd, 4 assists) and Daichi Kamada (Palace, 3) — supply notes only, no STRONG scorer to anchor.",
-     "Top scorer candidates": "Jean-Philippe Mateta (Palace) ~30% analyst est. — 4 goals in last 4 all comps, brace at Villa, scored in 3 of last 4 league apps vs United. Bruno Fernandes (Man Utd) ~30% — 5 goals (2 penalties, penalty taker), 4 assists. Matheus Cunha (Man Utd) 3 goals, brace in first 10 minutes vs Coventry. Bryan Mbeumo (Man Utd) 4 goals. Palace penalty taker unverified — flagged.",
-     "Totals ladder": "Expected total ~3.2. Over 1.5 STRONG, Over 2.5 STRONG, Over 3.5 LEAN.",
-     "Win by 2+": "Neither — neither side can close a game."
-    },
-    "g": "Crystal Palace vs Manchester United",
-    "inPlay": false,
-    "ladder": {
-     "expected": 3.2,
-     "game": "Crystal Palace vs Manchester United",
-     "over15": "STRONG",
-     "over25": "STRONG",
-     "over35": "LEAN"
-    },
-    "time": "2:00 PM ET",
-    "venue": "Selhurst Park, London"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES — Milan scored 5/5 and Napoli's creation says a goal is coming; Napoli scored 2/5 blocks STRONG. Market Yes 1.57–1.67 is shorter than the desk.",
-     "Draw watch": "Draw LIVE — 1-1 modal across previews, Napoli cage plus Milan missing Rabiot; most likely scoreline Napoli 1-1 AC Milan.",
-     "First-half goal": "Coin flip — Milan start fast, Napoli rarely concede early (once in opening 15 all season).",
-     "Form": "Napoli league L5 1-2-2, GF2-GA4; scored 2/5, clean sheets 2/5, BTTS 1/5. Milan league L5 5-0-0, GF12-GA3; scored 5/5, clean sheets 2/5, BTTS 3/5.",
-     "Goalkeeper saves": "Mike Maignan (Milan) HIGH — 3.00 saves/game. Vanja Milinković-Savić (Napoli, Meret out) MID — 2.71 saves/game in 7 apps.",
-     "Header": "Napoli vs AC Milan, Serie A Matchday 15, 2:45 PM ET, Stadio Diego Armando Maradona. Coaches: Massimiliano Allegri (Napoli) vs Rúben Amorim (Milan). Napoli 9th, 19 pts from 14 (5-4-5, 19-15); Milan 4th, 33 pts from 14 (10-3-1, 30-14). Market: Napoli 2.20–2.36, draw 3.07–3.58, Milan 2.74–3.35; Over 2.5 1.73–1.88; BTTS Yes 1.57–1.67.",
-     "Script": "The market favourite is the side 14 points behind — home, H2H (Napoli won 3 of last 4 league meetings), rest (Napoli Tuesday, Milan Thursday plus travel) and Rabiot's absence explain it. Napoli have scored 2 goals in L5 league games but created plenty (xG 3.13 vs Lecce) and scored twice Tuesday vs Brugge; Milan won 5 straight league games but their top producer Rabiot (6 goals, 6 assists) is out. 1-1 is modal almost everywhere.",
-     "Sentiment check": "Result lean split, exact-score consensus 1-1. Trap: pricing Milan's winning run at full strength without Rabiot, or pricing Napoli's two league blanks as no creation — the xG and Tuesday say otherwise.",
-     "Style clash": "Allegri's volume Napoli (17.1 shots/game, finishing is the problem, not creation) vs Amorim's efficient Milan (30 goals on lower volume, league-high 8 goals in opening 15 minutes). First goal disproportionate both ways. Milan shape genuinely uncertain across previews — do not lock player reads pre-XI.",
-     "Top assist candidates": "Matteo Politano (Napoli, 3 assists) and Diego Moreira (Milan, 4; Rabiot's 6 are out) — supply notes only.",
-     "Top scorer candidates": "Christian Pulišić (Milan) ~25% analyst est. — 5 league goals, expected start behind Ramos. Kevin De Bruyne (Napoli) ~25% — 4 goals (1 penalty), scored late pen Tuesday, team-high chances created. Rasmus Højlund (Napoli) 3 goals, poor conversion (3 from 31 shots). Alphadjo Cissè (Milan) 6 goals in 498 minutes but start not guaranteed. Gonçalo Ramos (Milan) 3 goals, under-finishing his chances.",
-     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN, Over 2.5 AGAINST, Over 3.5 AGAINST. Low-scoring candidate — desk sits below the market total, because Napoli's finishing and Rabiot's absence both point down.",
-     "Win by 2+": "Neither — 1-1 corridor game."
-    },
-    "g": "Napoli vs AC Milan",
+    "g": "Hull City vs Tottenham Hotspur",
     "inPlay": false,
     "ladder": {
      "expected": 2.4,
-     "game": "Napoli vs AC Milan",
+     "game": "Hull City vs Tottenham Hotspur",
      "over15": "LEAN",
      "over25": "AGAINST",
      "over35": "AGAINST"
     },
-    "time": "2:45 PM ET",
-    "venue": "Stadio Diego Armando Maradona, Naples"
+    "time": "3:00 PM ET",
+    "venue": "MKM Stadium, Hull"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Marseille scored 5/5 and Lyon scored in all 6 home league games; Marseille clean sheets 3/5 and both BTTS 2/5 block STRONG. Market Yes ~1.62 agrees directionally.",
-     "Draw watch": "Draw LIVE — 1-1 is the single likeliest score across models, Lyon depleted, Marseille regression risk; most likely scoreline Lyon 1-1 Marseille. Flagged against Marseille's zero draws in 13 — the structural trap is named.",
-     "First-half goal": "Coin flip — H2H pattern is tight at half-time, opens up after.",
-     "Form": "Lyon league L5 3-0-2, GF6-GA6; scored 4/5, clean sheets 2/5, BTTS 2/5. Marseille league L5 4-0-1, GF9-GA4; scored 5/5, clean sheets 3/5, BTTS 2/5. Marseille zero draws in 13 league games.",
-     "Goalkeeper saves": "Jeffrey de Lange (Marseille) HIGH — 4.18–4.23 saves/90, league-high 55 saves, elite goals-prevented masking Marseille's chance prevention. Dominik Greif (Lyon) HIGH — 3.87–3.91 saves/90.",
-     "Header": "Lyon vs Marseille, Ligue 1 Matchday 14, 2:45 PM ET, Groupama Stadium. Coaches: Carlos Vicens (Lyon) vs Bruno Genesio (Marseille). Lyon 4th, 23 pts from 13 (7-2-4, 19-13); Marseille 2nd, 24 pts from 13 (8-0-5, 27-17). Market: Lyon 2.10–2.25, draw 3.15–3.74, Marseille 2.84–3.42; Over 2.5 1.67–1.76; BTTS Yes ~1.62.",
-     "Script": "Lyon are home favourites with nine absences — 18-year-old Rémi Himbert expected to lead the line, midfield shield thinned. Marseille's results (4 wins in L5, conceded once in last four all comps) run well ahead of their chance prevention, propped up by de Lange's shot-stopping. Højbjerg is a genuine late call for Marseille. Both played Europa League Thursday — equal rest, Lyon's bench far thinner.",
-     "Sentiment check": "Models lean Lyon narrowly or draw; contrarian analyst voice Marseille 2-1. Trap: Lyon's favourite status sits awkwardly against nine absences, and Marseille's defensive record is a goalkeeper story — if de Lange has an ordinary night, the goals read strengthens.",
-     "Style clash": "Vicens's possession Lyon, chronic finishing waste, vs Genesio's territorial, clinical Marseille with Gouiri dropping to link and Paixão running direct. H2H: no draws in last five meetings, 17 goals, three of last four finished 3-2 — against Lyon's last two home wins in the fixture both 1-0.",
-     "Top assist candidates": "Amine Gouiri (Marseille, 4 assists) and Corentin Tolisso (Lyon, 4) — supply notes only, no STRONG scorer to anchor.",
-     "Top scorer candidates": "Amine Gouiri (Marseille) ~30% analyst est. — 9 league goals (1 penalty), 4 assists. Igor Paixão (Marseille) ~25% — 4 goals, scored Thursday. Ernest Nuamah (Lyon) ~20% — club top league scorer with 4. Rémi Himbert (Lyon) 1 goal in 108 minutes, expected to lead the line.",
-     "Totals ladder": "Expected total ~2.9. Over 1.5 STRONG, Over 2.5 LEAN, Over 3.5 COIN FLIP.",
+     "BTTS indicator": "LEAN NO — Espanyol clean sheets 4/5 and BTTS 1/5, Celta 3 away goals in 7; market Yes 1.80–1.83 is shorter than the desk.",
+     "Draw watch": "Draw LIVE — Celta 7 draws in 15, Espanyol draw-heavy at home; most likely scoreline Espanyol 1-0 Celta Vigo, then 1-1.",
+     "First-half goal": "Coin flip leaning no — both sides start cagey, Espanyol's home goals have dried up.",
+     "Form": "Espanyol league L5 2-3-0, GF4-GA2; scored 3/5, clean sheets 4/5, BTTS 1/5. Celta league L5 0-1-4, GF3-GA11; scored 3/5, clean sheets 1/5, BTTS 3/5. Celta away 0-4-3. L10 league splits not cleanly verified — not printed.",
+     "Goalkeeper saves": "Ángel Fortuño (Espanyol) HIGH — 4.5 saves/game in 8 apps, 4 clean sheets, small sample; Celta's low away scoring caps the band from 🔥. Ionuț Radu (Celta) HIGH — ~3.1 saves/game, 6 clean sheets.",
+     "Header": "Espanyol vs Celta Vigo, La Liga Matchday 16, 3:00 PM ET, RCDE Stadium. Espanyol 14th, 17 pts from 15 (4-5-6, 16-16); Celta 16th, 13 pts from 15 (2-7-6, 13-18). Market: Espanyol 2.55–2.68, draw 3.10–3.30, Celta 2.90–2.96; Over 2.5 2.05–2.21; BTTS Yes 1.80–1.83.",
+     "Script": "The slate's lowest total. Espanyol: 4 clean sheets in L5 but no home win since opening weekend and no goal in last 3 home league games; rested ~10 days. Celta: winless in 6 league games, 3 away goals all season, played Europa League at Marseille Thursday (1-1), missing Aspas. First goal likely decisive; 1-0 Espanyol / 1-1 are the shapes.",
+     "Sentiment check": "Consensus 1-0 Espanyol, one model 1-1. Trap: pricing Espanyol's rest/H2H edge without the home scoring drought, or any Espanyol scorer read before Roberto Fernández is confirmed in the XI.",
+     "Style clash": "Espanyol build-from-back with counter threat, back three likely without suspended El Hilali, everything through Roberto Fernández (8 of 16 team goals) if fit; Celta possession-heavy with the league's second-worst big-chance conversion (23.1%). H2H: Espanyol unbeaten in last 4 meetings.",
+     "Top assist candidates": "Javi Hernández (Espanyol, 7 assists — anchors only if Roberto starts); Celta supply spread at 2 each.",
+     "Top scorer candidates": "Roberto Fernández (Espanyol) ~30% analyst est. if he starts — 8 goals, 0 penalties, half the team total; knee-knock doubt with conflicting reports, XI-conditional only, assumed limited until confirmed. Ferran Jutglà / Pablo Durán (Celta) 3 each. Espanyol's next best is 1. Penalty takers single-source only — flagged unverified.",
+     "Totals ladder": "Expected total ~2.0. Over 1.5 LEAN, Over 2.5 AGAINST, Over 3.5 AGAINST. Low-scoring candidate — the slate's strongest Under profile.",
      "Win by 2+": "Neither — one-goal margin script."
     },
-    "g": "Lyon vs Marseille",
+    "g": "Espanyol vs Celta Vigo",
     "inPlay": false,
     "ladder": {
-     "expected": 2.9,
-     "game": "Lyon vs Marseille",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": "COIN FLIP"
+     "expected": 2.0,
+     "game": "Espanyol vs Celta Vigo",
+     "over15": "LEAN",
+     "over25": "AGAINST",
+     "over35": "AGAINST"
     },
-    "time": "2:45 PM ET",
-    "venue": "Groupama Stadium, Décines-Charpieu"
+    "time": "3:00 PM ET",
+    "venue": "RCDE Stadium, Barcelona"
    },
    {
     "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — Gate 3 both legs: Real Madrid scored 5/5, clean sheets 2/5; Osasuna scored 5/5, clean sheets 2/5. Weakest STRONG on the board: Osasuna's goal is Budimir-or-bust and the market disagrees (Yes 1.94–2.05, drifting out).",
-     "Draw watch": "Draw unlikely; most likely scoreline Real Madrid 3-0 Osasuna, then 2-0 / 3-1.",
-     "First-half goal": "Likely — Madrid scored 4 first-half goals at Arsenal Wednesday; Osasuna's goals concentrate 46-60'.",
-     "Form": "Real Madrid league L5 3-1-1, GF11-GA4; scored 5/5, clean sheets 2/5, BTTS 3/5. Osasuna league L5 2-2-1, GF6-GA4; scored 5/5, clean sheets 2/5, BTTS 3/5.",
-     "Goalkeeper saves": "Sergio Herrera (Osasuna) HIGH — only 1.9 saves/90 in Osasuna's low-event games, but Madrid average 8.0 shots on target at home; script-based step-up, flagged. Thibaut Courtois (Real Madrid) MID — 2.8 saves/90, 5 clean sheets.",
-     "Header": "Real Madrid vs Osasuna, La Liga Matchday 16, 3:00 PM ET, Santiago Bernabéu. Coaches: José Mourinho (Real Madrid) vs Jagoba Arrasate (Osasuna). Real Madrid 2nd, 37 pts from 16 (12-1-3, 39-14); Osasuna 11th, 19 pts from 15 (5-4-6, 16-24). Market: Real Madrid 1.09–1.16, draw 8.30–11.00, Osasuna 13.41–20.00; Over 2.5 1.28–1.31; BTTS Yes 1.94–2.05.",
-     "Script": "The slate's biggest mismatch with a live counterweight. Madrid 6-0-1 at home, 20 scored, Mbappé in form off a Wednesday brace at Arsenal; Osasuna 1-1-5 away with a league-high 20 conceded — but unbeaten in 4 league games, rested a full week, and won the most recent meeting. Madrid must win to keep Barcelona in sight, which argues against heavy rotation.",
-     "Sentiment check": "Near-unanimous Madrid win by 2+. Trap: Wednesday's intensity plus Osasuna's rest and unbeaten run, and Madrid dropped points in 2 of last 3 league games. Mendy/Valverde status conflicts across previews — official squad list includes both, trust it; XI selection among returning names is the trigger.",
-     "Style clash": "Mourinho's possession Madrid (59% at home, late-goal heavy) vs Arrasate's compact, foul-heavy Osasuna whose entire attack is Budimir (10 of 16 league goals, 5 penalties). Tchouaméni suspended thins Madrid's midfield protection — the BTTS route runs through Budimir against a side with 2 clean sheets in 7 home league games.",
-     "Top assist candidates": "Arda Güler (Real Madrid, 6 assists — anchors to the 🔥 Mbappé leg) and Raúl Moro (Osasuna, 2; joint assist leader Moi Gómez is out).",
-     "Top scorer candidates": "Kylian Mbappé (Real Madrid) ~50% analyst est. 🔥 — 14 league goals (3 penalties), brace Wednesday. Ante Budimir (Osasuna) ~25% — 10 league goals (5 penalties; one source says 11, flagged), 100th Osasuna career goal last time out. Jude Bellingham (Real Madrid) 5 goals. Arda Güler (Real Madrid) 4 goals, 6 assists.",
-     "Totals ladder": "Expected total ~3.4. Over 1.5 STRONG, Over 2.5 STRONG, Over 3.5 LEAN.",
-     "Win by 2+": "Real Madrid STRONG — home attack vs league-worst away defence, modal 3-0; steps down if Mbappé is rotated."
+     "BTTS indicator": "LEAN YES — Braga scored 4/5 and Benfica's CB pairing is makeshift, but Benfica clean sheets 3/5 block STRONG. Market Yes 1.65–1.75 agrees directionally.",
+     "Draw watch": "Draw unlikely as the primary shape despite 3 draws in last 4 meetings; most likely scoreline Benfica 2-1 Braga, then 3-1 / 2-0.",
+     "First-half goal": "Likely — Benfica's home starts and recent scoring run.",
+     "Form": "Benfica league L5 5-0-0, GF14-GA3; scored 5/5, clean sheets 3/5, BTTS 2/5. L10 9-0-1. Braga league L5 3-1-1, GF8-GA4; scored 4/5, clean sheets 2/5, BTTS 2/5. L10 4-2-4.",
+     "Goalkeeper saves": "Bernardo Fontes (Braga) MID — ~1.8–1.9 saves/game; Benfica volume pushes the band up, his season rate caps it. Benfica GK unconfirmed — Samuel Soares (league first-choice, 1.7 saves/game) vs Trubin in several preview XIs; band LOW either way, starter flagged.",
+     "Header": "Benfica vs SC Braga, Primeira Liga Matchday 14, 3:15 PM ET, Estádio da Luz. Benfica 2nd, 34 pts from 13 (11-1-1, 38-10); Braga 6th, 21 pts from 13 (6-3-4, 17-14). Market: Benfica 1.45–1.49, draw 4.50–4.90, Braga 6.00–7.00; Over 2.5 1.50–1.62; BTTS Yes 1.65–1.75.",
+     "Script": "The slate's strongest attack (2.9 GF/game, 14 goals in last 3 all comps, 6-1 vs OFI Crete Thursday) at home to a Braga side that lost 1-0 at Brann Thursday and is winless in the fixture's recent run the other way — Benfica have not beaten Braga in the last 4 meetings (3 draws). Benfica's cracks are at the back: Tomás Araújo suspended, Lenglet doubtful, GK unconfirmed. Both played Thursday; Braga travelled to Norway and play again Thursday.",
+     "Sentiment check": "Preview scores cluster 2-0 / 2-1 / 3-1 Benfica. Trap: pricing the H2H draw run over current form (Benfica 5 straight league wins, Braga off a Norway trip), or a Benfica clean-sheet read with a makeshift CB pairing and unconfirmed GK.",
+     "Style clash": "Benfica ~62% possession, Pavlidis focal point, Prestianni/Schjelderup supply; Braga ~55-58% possession, Pau Víctor/Horta front, underperformed their xG (17 GF vs ~19 xG), Horta 2 goals from ~4.2 xG. Meetings trend open — 14 goals across last 4.",
+     "Top assist candidates": "Andreas Schjelderup (Benfica, 5 assists — anchors to the 🔥 Pavlidis leg), Prestianni (4), Pavlidis (4). Braga max 2.",
+     "Top scorer candidates": "Vangelis Pavlidis (Benfica) ~50% analyst est. 🔥 — 16 league goals (4 penalties, penalty taker) + 4 assists, league top scorer. Gianluca Prestianni (Benfica) ~30% — 8 goals. Pau Víctor (Braga) ~30% — 5 goals, 0 penalties. Ricardo Horta (Braga) 2 goals, penalty taker, finishing variance noted. Gabri Martínez (Braga, 3 goals) suspended.",
+     "Totals ladder": "Expected total ~3.1. Over 1.5 STRONG, Over 2.5 STRONG, Over 3.5 LEAN.",
+     "Win by 2+": "Benfica LEAN — attack vs Braga's CB doubts supports it; Benfica's own back line and the H2H run cap it below STRONG."
     },
-    "g": "Real Madrid vs Osasuna",
+    "g": "Benfica vs SC Braga",
     "inPlay": false,
     "ladder": {
-     "expected": 3.4,
-     "game": "Real Madrid vs Osasuna",
+     "expected": 3.1,
+     "game": "Benfica vs SC Braga",
      "over15": "STRONG",
      "over25": "STRONG",
      "over35": "LEAN"
     },
-    "time": "3:00 PM ET",
-    "venue": "Santiago Bernabéu, Madrid"
+    "time": "3:15 PM ET",
+    "venue": "Estádio da Luz, Lisbon"
    }
   ],
   "gkSaves": [
    {
-    "game": "Lazio vs AS Roma",
-    "level": "HIGH",
-    "note": "3.79 saves/game facing Roma's 19.4 shots/game",
-    "player": "Christos Mandas",
-    "team": "Lazio"
-   },
-   {
-    "game": "Lazio vs AS Roma",
-    "level": "HIGH",
-    "note": "3.38 saves/game, clean sheet vs Sporting Tuesday",
-    "player": "Mile Svilar",
-    "team": "Roma"
-   },
-   {
-    "game": "Atlético Madrid vs Valencia",
-    "level": "HIGH",
-    "note": "3.80 saves/game, clean sheets in 4 of 7 away",
-    "player": "Stole Dimitrievski",
-    "team": "Valencia"
-   },
-   {
-    "game": "Atlético Madrid vs Valencia",
-    "level": "MID",
-    "note": "2.69 saves/game, league-high 7 clean sheets but 12 conceded in L5",
-    "player": "Jan Oblak",
-    "team": "Atlético"
-   },
-   {
-    "game": "Arsenal vs Bournemouth",
-    "level": "MID",
-    "note": "2.14 saves/game, 7 clean sheets but none in last 6 all comps. Đorđe",
-    "player": "David Raya",
-    "team": "Arsenal"
-   },
-   {
-    "game": "Arsenal vs Bournemouth",
-    "level": "MID",
-    "note": "1.79 saves/game, 5 clean sheets",
-    "player": "Petrović",
-    "team": "Bournemouth"
-   },
-   {
-    "game": "Inter vs Torino",
-    "level": "HIGH",
-    "note": "3.08 saves/90, 1 clean sheet, facing the league's highest shot volume",
-    "player": "Lucas Perri",
-    "team": "Torino"
-   },
-   {
     "game": "",
+    "level": "MID",
+    "note": "2.67 saves/game in 3 apps, 0 clean sheets, small sample",
+    "player": "Ataberk Dadakdeniz",
+    "team": "Gaziantep, deputy"
+   },
+   {
+    "game": "Gaziantep FK vs Beşiktaş",
+    "level": "MID",
+    "note": "2.71 saves/game, 4 clean sheets",
+    "player": "Alexander Nübel",
+    "team": "Beşiktaş"
+   },
+   {
+    "game": "Atalanta vs Genoa",
+    "level": "HIGH",
+    "note": "4.00 saves/game in 3 apps, 0 clean sheets, small sample",
+    "player": "Marco Sportiello",
+    "team": "Atalanta, deputy for Carnesecchi, out to late Jan"
+   },
+   {
+    "game": "Atalanta vs Genoa",
+    "level": "HIGH",
+    "note": "~3.07 saves/game, 3 clean sheets",
+    "player": "Justin Bijlow",
+    "team": "Genoa"
+   },
+   {
+    "game": "Juventus vs Monza",
+    "level": "HIGH",
+    "note": "3.17 saves/game in 6 apps; alternative Noel Törnqvist 4.57 saves/game if rotated back",
+    "player": "Demba Thiam",
+    "team": "Monza, projected"
+   },
+   {
+    "game": "Juventus vs Monza",
     "level": "LOW",
-    "note": "Torino third-lowest shots in Serie A",
-    "player": "Inter GK",
-    "team": "Josep Martínez expected, Provedel also tipped — unresolved"
+    "note": "1.79 saves/game, five home clean sheets",
+    "player": "Guglielmo Vicario",
+    "team": "Juventus"
    },
    {
-    "game": "Deportivo La Coruña vs Athletic Club",
+    "game": "Hull City vs Tottenham Hotspur",
+    "level": "HIGH",
+    "note": "4.36 saves/game, most in the Premier League, 81.3% save rate, 8 saves at Bournemouth last week",
+    "player": "Konstantinos Tzolakis",
+    "team": "Hull"
+   },
+   {
+    "game": "Hull City vs Tottenham Hotspur",
     "level": "MID",
-    "note": "1 clean sheet in last 10",
-    "player": "Leo Román",
-    "team": "Deportivo"
+    "note": "2.29 saves/game, 6 clean sheets",
+    "player": "Antonín Kinský",
+    "team": "Tottenham"
    },
    {
-    "game": "Deportivo La Coruña vs Athletic Club",
+    "game": "Espanyol vs Celta Vigo",
+    "level": "HIGH",
+    "note": "4.5 saves/game in 8 apps, 4 clean sheets, small sample; Celta's low away scoring caps the band from 🔥",
+    "player": "Ángel Fortuño",
+    "team": "Espanyol"
+   },
+   {
+    "game": "Espanyol vs Celta Vigo",
+    "level": "HIGH",
+    "note": "~3.1 saves/game, 6 clean sheets",
+    "player": "Ionuț Radu",
+    "team": "Celta"
+   },
+   {
+    "game": "Benfica vs SC Braga",
     "level": "MID",
-    "note": "40% clean-sheet rate on the season. Saves/game not verified for either — flagged",
-    "player": "Unai Simón",
-    "team": "Athletic"
-   },
-   {
-    "game": "Rennes vs Monaco",
-    "level": "HIGH",
-    "note": "Rennes' 16.5 shots/game at home",
-    "player": "Lukáš Hrádecký",
-    "team": "Monaco"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "level": "HIGH",
-    "note": "~3.2 saves/game",
-    "player": "Zion Suzuki",
-    "team": "Villa"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "level": "MID",
-    "note": "~2.7 saves/game",
-    "player": "Carl Rushworth",
-    "team": "Coventry"
-   },
-   {
-    "game": "Hoffenheim vs Bayern Munich",
-    "level": "HIGH",
-    "note": "Bayern possession volume even depleted",
-    "player": "Oliver Baumann",
-    "team": "Hoffenheim"
-   },
-   {
-    "game": "",
-    "level": "MID",
-    "note": "Hoffenheim home games are open; band steps up if Ulreich starts",
-    "player": "Bayern GK",
-    "team": "Ulreich vs Urbig, unresolved"
-   },
-   {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "level": "HIGH",
-    "note": "3.17 saves/game",
-    "player": "Karl Hein",
-    "team": "Bremen"
-   },
-   {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "level": "HIGH",
-    "note": "2.50 saves/game, 3.20 in last 5, 0 away clean sheets",
-    "player": "Mark Flekken",
-    "team": "Leverkusen"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "level": "HIGH",
-    "note": "4.67 saves/game, most per match in the Premier League, 0 clean sheets",
-    "player": "Dean Henderson",
-    "team": "Palace"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "level": "HIGH",
-    "note": "3.43 saves/game, 0 clean sheets, kept Leipzig to 1 despite 28 shots Tuesday",
-    "player": "Senne Lammens",
-    "team": "Man Utd"
-   },
-   {
-    "game": "Napoli vs AC Milan",
-    "level": "HIGH",
-    "note": "3.00 saves/game",
-    "player": "Mike Maignan",
-    "team": "Milan"
-   },
-   {
-    "game": "Napoli vs AC Milan",
-    "level": "MID",
-    "note": "2.71 saves/game in 7 apps",
-    "player": "Vanja Milinković-Savić",
-    "team": "Napoli, Meret out"
-   },
-   {
-    "game": "Lyon vs Marseille",
-    "level": "HIGH",
-    "note": "4.18–4.23 saves/90, league-high 55 saves, elite goals-prevented masking Marseille's chance prevention",
-    "player": "Lange",
-    "team": "Marseille"
-   },
-   {
-    "game": "Lyon vs Marseille",
-    "level": "HIGH",
-    "note": "3.87–3.91 saves/90",
-    "player": "Dominik Greif",
-    "team": "Lyon"
-   },
-   {
-    "game": "Real Madrid vs Osasuna",
-    "level": "HIGH",
-    "note": "only 1.9 saves/90 in Osasuna's low-event games, but Madrid average 8.0 shots on target at home; script-based step-up, flagged",
-    "player": "Sergio Herrera",
-    "team": "Osasuna"
-   },
-   {
-    "game": "Real Madrid vs Osasuna",
-    "level": "MID",
-    "note": "2.8 saves/90, 5 clean sheets",
-    "player": "Thibaut Courtois",
-    "team": "Real Madrid"
+    "note": "~1.8–1.9 saves/game; Benfica volume pushes the band up, his season rate caps it. Benfica GK unconfirmed — Samuel Soares (league first-choice, 1.7 saves/game) vs Trubin in several preview XIs; band LOW either way, starter flagged",
+    "player": "Bernardo Fontes",
+    "team": "Braga"
    }
   ],
   "highConviction": [
    {
-    "fav": "~1.12",
-    "game": "Real Madrid vs Osasuna",
+    "fav": "~1.47",
+    "game": "Benfica vs SC Braga",
     "kind": "scorer",
-    "note": "14 league goals, 41 shots on target, brace Wednesday; Osasuna away defence is the league's leakiest (20 conceded in 7). Supplied by Arda Güler (6 assists).",
-    "player": "Kylian Mbappé",
-    "team": "Real Madrid",
+    "note": "16 league goals, penalty taker, supplied by Schjelderup (5 assists) and Prestianni (8 goals, 4 assists); Braga away concede and their CB pairing is doubtful. Benfica's own makeshift CBs help the BTTS side, not hurt Pavlidis.",
+    "player": "Vangelis Pavlidis",
+    "team": "Benfica",
     "tier": "🔥"
    },
    {
-    "fav": "~1.25",
-    "game": "Inter vs Torino",
+    "fav": "~1.81",
+    "game": "Atalanta vs Genoa",
     "kind": "scorer",
-    "note": "8 league goals in ~722 minutes, 6 since the start of November; Thuram (9 goals) is minutes-managed and not expected to start, so Esposito partners Lautaro against a Torino side with 0 clean sheets in L5. Penalty route sits with Sučić, not Esposito — noted.",
-    "player": "Francesco Pio Esposito",
-    "team": "Inter",
+    "note": "9 league goals (0 penalties), Atalanta's home games average 2.14 scored and 2.14 conceded, Genoa concede 10 in 6 away; supplied by Zalewski (7 assists, joint league-best). Penalty route sits with Kessié, noted.",
+    "player": "Nikola Krstović",
+    "team": "Atalanta",
     "tier": "STRONG"
    },
    {
-    "fav": "~2.34",
-    "game": "Rennes vs Monaco",
-    "kind": "scorer",
-    "note": "Ligue 1's leading scorer with 11 league goals, 5 in his last 5; Monaco 0 clean sheets in L5 and missing both top creators (Golovin, Vanderson out). The scorer leg is stronger than the side leg — Rennes concede as freely as they score.",
-    "player": "Estéban Lepaul",
-    "team": "Rennes",
-    "tier": "STRONG"
-   },
-   {
-    "fav": "~3.65",
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "kind": "scorer",
-    "note": "11 league goals (3 penalties, penalty taker), 11 of Bremen's 25; Leverkusen 0 clean sheets in 6 away league games. Underdog scorer leg, capped by finishing overperformance (11 goals vs ~7 xG).",
-    "player": "Niclas Füllkrug",
-    "team": "Werder Bremen",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Rennes vs Monaco",
-    "kind": "goals",
-    "note": "both BTTS 5/5 in league L5, both scored 5/5 with 0/5 clean sheets; Rennes score and concede 2.15/game, expected total ~3.3.",
+    "game": "",
+    "kind": "note",
+    "note": "goals, not the side — Atalanta–Genoa BTTS Yes — both scored 4/5 with clean sheets 1/5 in league L5; Atalanta season BTTS 71%, home BTTS 86%. The side is only LEAN (no Atalanta home win in any comp since Oct 15).",
     "player": "",
     "team": "",
     "tier": "STRONG"
    },
    {
-    "game": "Crystal Palace vs Manchester United",
-    "kind": "goals",
-    "note": "the league's two leakiest defences (35 and 30 conceded), Palace BTTS 5/5, United 0 clean sheets in 14 league games; the side is a coin flip, the goals are the read.",
+    "game": "",
+    "kind": "note",
+    "note": "Gustavo Varela anytime (Monza, dog ~7.9) — 12 of Monza's 22 league goals, penalty taker, 2nd in Serie A scoring; capped hard by Monza's away collapse (0-1-6, 8-20), Juventus' five home clean sheets, and a thigh doubt — expected to start per the latest update, but assumed limited until the XI confirms him, so he is not the best option for slip construction pre-XI.",
     "player": "",
     "team": "",
-    "tier": "STRONG"
-   },
-   {
-    "fav": "~2.05",
-    "game": "Lazio vs AS Roma",
-    "kind": "scorer",
-    "note": "Serie A top scorer, 13 goals, 0 penalties; capped by the derby cage history (9 of last 10 derbies Under 2.5, Lazio scored once in last 6 derbies) and Roma goalless in two straight all comps.",
-    "player": "Donyell Malen",
-    "team": "AS Roma",
     "tier": "LEAN"
    },
    {
-    "fav": "~1.40",
-    "game": "Atlético Madrid vs Valencia",
+    "fav": "~1.51",
+    "game": "Gaziantep FK vs Beşiktaş",
     "kind": "scorer",
-    "note": "7 league goals, 5 from penalties, and he keeps penalty duty with Álvarez and Baena both out; Valencia's away defence (3 straight away wins, all clean sheets) caps it below STRONG.",
-    "player": "Alejandro Grimaldo",
-    "team": "Atlético Madrid",
+    "note": "3 league goals, 2 goals + 1 assist off the bench vs Samsunspor, leads the line with Vlahović (13 goals) out, against the league's weakest side (Gaziantep 1 goal in L5, 9 straight league losses). Capped because Beşiktaş are also missing Trossard (3G/5A, suspended), Agbadou and Murillo, and lost 0-4 at Leverkusen Thursday.",
+    "player": "Oh Hyeon-gyu",
+    "team": "Beşiktaş",
     "tier": "LEAN"
    },
    {
-    "fav": "~1.88",
-    "game": "Hoffenheim vs Bayern Munich",
-    "kind": "scorer",
-    "note": "4 goals in 8, the focal point with Kane, Musiala, Olise and Kimmich all out; capped because Bayern's attack has cooled to 6 goals in L5 league games and the XI around him is makeshift.",
-    "player": "Luis Díaz",
-    "team": "Bayern Munich",
+    "game": "",
+    "kind": "note",
+    "note": "Oli McBurnie anytime (Hull City, dog ~4.6) — 6 league goals (2 penalties, penalty taker), 5 of 6 at home, scored in each of his last three league apps, returns from suspension; capped by Tottenham's league-best away defence (5 conceded in 6 away).",
+    "player": "",
+    "team": "",
     "tier": "LEAN"
    },
    {
-    "fav": "~1.92",
-    "game": "Coventry City vs Aston Villa",
-    "kind": "scorer",
-    "note": "6 league goals in 13; Coventry conceded 3 in 3 of last 5, but Villa are draw-heavy, winless in 5 away, and off a Tuesday UCL game.",
-    "player": "Nicolas Jackson",
-    "team": "Aston Villa",
+    "game": "",
+    "kind": "note",
+    "note": "Roberto Fernández anytime (Espanyol, fav ~2.6) — XI-conditional only — 8 goals, half of Espanyol's team total, but a knee-knock doubt with conflicting reports (doubtful vs trained normally vs out). A questionable star is assumed limited / not the best option until confirmed; if he benches, Espanyol have no scorer above 1 league goal and the read dies.",
+    "player": "",
+    "team": "",
     "tier": "LEAN"
    }
   ],
   "meta": {
-   "cardStatus": "Dec 13, 2026 deep scout loaded · Top-5 domestic leagues · 13 matches",
+   "cardStatus": "Dec 14, 2026 deep scout loaded · domestic leagues · 6 matches",
    "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV.",
-   "title": "Dec 13, 2026 — Top-5 domestic leagues · 13 matches"
+   "title": "Dec 14, 2026 — domestic leagues · 6 matches"
   },
   "moneylines": [
    {
-    "game": "Real Madrid vs Osasuna",
-    "note": "2nd, 39 scored, fewest conceded, Osasuna 1-1-5 away with 20 conceded — the caution is Wednesday's UCL game at Arsenal and Osasuna's unbeaten run",
-    "odds": "1.09–1.16",
-    "pick": "Real Madrid",
+    "game": "Benfica vs SC Braga",
+    "note": "11-1-1, 38-10, won 5 straight league games — the caution is a makeshift CB pairing without suspended Tomás Araújo and doubtful Lenglet, plus winless in last 4 meetings with Braga",
+    "odds": "1.45–1.49",
+    "pick": "Benfica",
     "tier": "STRONG"
    },
    {
-    "game": "Inter vs Torino",
-    "note": "7-0-0 at home, 40 scored, Torino winless in 6 — the caution is five-plus absences and a makeshift back three",
-    "odds": "1.20–1.30",
-    "pick": "Inter",
+    "game": "Juventus vs Monza",
+    "note": "home 5-1-1 with five clean sheets vs Monza away 0-1-6, one away point all season — the caution is Varela's 12 goals and Juventus' spread-thin scoring",
+    "odds": "1.40–1.43",
+    "pick": "Juventus",
     "tier": "STRONG"
    },
    {
-    "game": "Atlético Madrid vs Valencia",
-    "note": "won last 5 league meetings 12-1 on aggregate — but Álvarez, Baena, Sørloth and Lookman all out against the form away defence",
-    "odds": "1.29–1.42",
-    "pick": "Atlético Madrid",
+    "game": "Gaziantep FK vs Beşiktaş",
+    "note": "Gaziantep 17th, 9 straight league losses — but Vlahović, Trossard, Agbadou and Murillo all out, 0-4 at Leverkusen Thursday, price drifted from 1.40",
+    "odds": "1.47–1.55",
+    "pick": "Beşiktaş",
     "tier": "LEAN"
    },
    {
-    "game": "Arsenal vs Bournemouth",
-    "note": "1st, unbeaten at home — but 4 straight league draws, Saka out, Bournemouth won their last two league visits to the Emirates",
-    "odds": "1.60–1.70",
-    "pick": "Arsenal",
+    "game": "Atalanta vs Genoa",
+    "note": "unbeaten in 4 league, unbeaten in last 10 meetings — but no home win in any comp since Oct 15 and Genoa had 4 more days' rest",
+    "odds": "1.75–1.87",
+    "pick": "Atalanta",
     "tier": "LEAN"
    },
    {
-    "game": "Hoffenheim vs Bayern Munich",
-    "note": "unbeaten in the league — but Kane, Musiala, Neuer, Olise and Kimmich all out and the attack cooled",
-    "odds": "1.80–1.97",
-    "pick": "Bayern Munich",
+    "game": "Hull City vs Tottenham Hotspur",
+    "note": "best away defence in the league — but Hull unbeaten at home 2-5-0 and Spurs score 16 in 14",
+    "odds": "1.80–1.85",
+    "pick": "Tottenham",
     "tier": "LEAN"
    },
    {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "note": "3rd, won 4 of L5 — but 0 away clean sheets, Schick doubtful, Thursday Europa League",
-    "odds": "1.80–1.92",
-    "pick": "Bayer Leverkusen",
-    "tier": "LEAN"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "note": "unbeaten in 10 league games — but 7 draws, winless in 5 away, Tuesday UCL",
-    "odds": "1.83–2.01",
-    "pick": "Aston Villa",
-    "tier": "LEAN"
-   },
-   {
-    "game": "Lazio vs AS Roma",
-    "note": "joint-best attack and defence — but Lazio are unbeaten league leaders, rested, and Roma are goalless in two straight",
-    "odds": "2.00–2.11",
-    "pick": "AS Roma",
-    "tier": "LEAN"
-   },
-   {
-    "game": "Deportivo La Coruña vs Athletic Club",
-    "note": "unbeaten in 4 away — but Wednesday game, Gerenabarrena suspended, Deportivo rested",
-    "odds": "2.05–2.29",
-    "pick": "Athletic Club",
-    "tier": "LEAN"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "note": "slight favourites in a bottom-two six-pointer — but no away league win all season and no clean sheet in 14",
-    "odds": "2.05–2.22",
-    "pick": "Manchester United",
-    "tier": "LEAN"
-   },
-   {
-    "game": "Rennes vs Monaco",
-    "note": "Rennes ~2.34, Monaco ~2.80; goals read ranks ahead of the side",
-    "odds": "",
-    "pick": "",
-    "tier": "COIN FLIP"
-   },
-   {
-    "game": "Lyon vs Marseille",
-    "note": "Lyon ~2.17, Marseille ~3.13; Lyon favourites at home but with nine absences",
-    "odds": "",
-    "pick": "",
-    "tier": "COIN FLIP"
-   },
-   {
-    "game": "Napoli vs AC Milan",
-    "note": "Napoli ~2.30, Milan ~3.10; market favourite is the side 14 points behind — 1-1 corridor",
+    "game": "Espanyol vs Celta Vigo",
+    "note": "Espanyol ~2.6, Celta ~2.93; Espanyol rested 10 days and unbeaten in last 4 meetings, but no home win since opening weekend and no goal in last 3 home league games; Celta winless in 6 league games and played in Marseille Thursday",
     "odds": "",
     "pick": "",
     "tier": "COIN FLIP"
@@ -10400,257 +10256,175 @@
   "scorers": [
    {
     "est": "~50%",
-    "game": "Real Madrid vs Osasuna",
-    "player": "Kylian Mbappé",
-    "team": "Real Madrid",
+    "game": "Benfica vs SC Braga",
+    "player": "Vangelis Pavlidis",
+    "team": "Benfica",
     "tier": "🔥"
    },
    {
-    "est": "~35%",
-    "game": "Inter vs Torino",
-    "player": "Francesco Pio Esposito",
-    "team": "Inter",
+    "est": "~40%",
+    "game": "Atalanta vs Genoa",
+    "player": "Nikola Krstović",
+    "team": "Atalanta",
     "tier": ""
    },
    {
     "est": "~35%",
-    "game": "Rennes vs Monaco",
-    "player": "Estéban Lepaul",
-    "team": "Rennes",
+    "game": "Juventus vs Monza",
+    "player": "Gustavo Varela",
+    "team": "Monza",
     "tier": ""
    },
    {
     "est": "~35%",
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "player": "Niclas Füllkrug",
-    "team": "Werder Bremen",
+    "game": "Gaziantep FK vs Beşiktaş",
+    "player": "Oh Hyeon-gyu",
+    "team": "Beşiktaş",
     "tier": ""
    },
    {
     "est": "~30%",
-    "game": "Lazio vs AS Roma",
-    "player": "Donyell Malen",
-    "team": "AS Roma",
+    "game": "Hull City vs Tottenham Hotspur",
+    "player": "Oli McBurnie",
+    "team": "Hull City",
     "tier": ""
    },
    {
     "est": "~30%",
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "player": "Patrik Schick",
-    "team": "Bayer Leverkusen",
+    "game": "Espanyol vs Celta Vigo",
+    "player": "Roberto Fernández",
+    "team": "Espanyol",
     "tier": ""
    },
    {
     "est": "~30%",
-    "game": "Atlético Madrid vs Valencia",
-    "player": "Alejandro Grimaldo",
-    "team": "Atlético Madrid",
+    "game": "Benfica vs SC Braga",
+    "player": "Pau Víctor",
+    "team": "Braga",
     "tier": ""
    },
    {
     "est": "~30%",
-    "game": "Hoffenheim vs Bayern Munich",
-    "player": "Luis Díaz",
-    "team": "Bayern Munich",
-    "tier": ""
-   },
-   {
-    "est": "~30%",
-    "game": "Coventry City vs Aston Villa",
-    "player": "Nicolas Jackson",
-    "team": "Aston Villa",
-    "tier": ""
-   },
-   {
-    "est": "~30%",
-    "game": "Lyon vs Marseille",
-    "player": "Amine Gouiri",
-    "team": "Marseille",
+    "game": "Benfica vs SC Braga",
+    "player": "Gianluca Prestianni",
+    "team": "Benfica",
     "tier": ""
    },
    {
     "est": "~25%",
-    "game": "Real Madrid vs Osasuna",
-    "player": "Ante Budimir",
-    "team": "Osasuna",
+    "game": "Gaziantep FK vs Beşiktaş",
+    "player": "Fabio Miretti",
+    "team": "Beşiktaş",
+    "tier": ""
+   },
+   {
+    "est": "~25%",
+    "game": "Juventus vs Monza",
+    "player": "Nick Woltemade",
+    "team": "Juventus",
     "tier": ""
    }
   ],
   "scores": [
    {
-    "game": "Napoli vs AC Milan",
-    "pct": 13,
-    "score": "Napoli 1-1 AC Milan"
+    "game": "Espanyol vs Celta Vigo",
+    "pct": 14,
+    "score": "Espanyol 1-0 Celta Vigo"
    },
    {
-    "game": "Deportivo La Coruña vs Athletic Club",
+    "game": "Hull City vs Tottenham",
     "pct": 12,
-    "score": "Deportivo La Coruña 1-1 Athletic Club"
+    "score": "Hull City 1-1 Tottenham"
    },
    {
-    "game": "Lyon vs Marseille",
+    "game": "Juventus vs Monza",
     "pct": 11,
-    "score": "Lyon 1-1 Marseille"
+    "score": "Juventus 2-0 Monza"
    },
    {
-    "game": "Lazio vs AS Roma",
+    "game": "Atalanta vs Genoa",
     "pct": 10,
-    "score": "Lazio 1-1 AS Roma"
+    "score": "Atalanta 2-1 Genoa"
    },
    {
-    "game": "Arsenal vs Bournemouth",
+    "game": "Benfica vs Braga",
     "pct": 10,
-    "score": "Arsenal 2-1 Bournemouth"
+    "score": "Benfica 2-1 Braga"
    },
    {
-    "game": "Atlético Madrid vs Valencia",
+    "game": "Gaziantep vs Beşiktaş",
     "pct": 10,
-    "score": "Atlético Madrid 2-0 Valencia"
+    "score": "Gaziantep 0-2 Beşiktaş"
    },
    {
-    "game": "Rennes vs Monaco",
-    "pct": 9,
-    "score": "Rennes 2-1 Monaco"
-   },
-   {
-    "game": "Coventry City vs Aston Villa",
-    "pct": 9,
-    "score": "Coventry City 1-2 Aston Villa"
-   },
-   {
-    "game": "Inter vs Torino",
-    "pct": 9,
-    "score": "Inter 2-0 Torino"
-   },
-   {
-    "game": "Hoffenheim vs Bayern Munich",
-    "pct": 9,
-    "score": "Hoffenheim 1-2 Bayern Munich"
-   },
-   {
-    "game": "Werder Bremen vs Bayer Leverkusen",
-    "pct": 9,
-    "score": "Werder Bremen 1-2 Bayer Leverkusen"
-   },
-   {
-    "game": "Crystal Palace vs Manchester United",
-    "pct": 9,
-    "score": "Crystal Palace 1-2 Manchester United"
-   },
-   {
-    "game": "Real Madrid vs Osasuna",
+    "game": "Benfica vs Braga",
     "pct": 8,
-    "score": "Real Madrid 3-0 Osasuna"
+    "score": "Benfica 3-1 Braga"
+   },
+   {
+    "game": "Juventus vs Monza",
+    "pct": 8,
+    "score": "Juventus 3-1 Monza"
    }
   ],
   "totals": [
    {
-    "expected": 3.4,
-    "game": "Real Madrid–Osasuna",
-    "over25": "STRONG"
-   },
-   {
-    "expected": 3.3,
-    "game": "Rennes–Monaco",
-    "over25": "STRONG"
-   },
-   {
-    "expected": 3.2,
-    "game": "Crystal Palace–Manchester United",
-    "over25": "STRONG"
-   },
-   {
-    "expected": 3.2,
-    "game": "Werder Bremen–Bayer Leverkusen",
-    "over25": "STRONG"
-   },
-   {
-    "expected": 3.2,
-    "game": "Hoffenheim–Bayern Munich",
-    "over25": "LEAN"
-   },
-   {
     "expected": 3.1,
-    "game": "Inter–Torino",
-    "over25": "LEAN"
+    "game": "Benfica–Braga",
+    "over25": "STRONG"
    },
    {
     "expected": 3.0,
-    "game": "Coventry City–Aston Villa",
+    "game": "Atalanta–Genoa",
     "over25": "LEAN"
    },
    {
     "expected": 2.9,
-    "game": "Lazio–AS Roma",
+    "game": "Juventus–Monza",
     "over25": "LEAN"
    },
    {
-    "expected": 2.9,
-    "game": "Lyon–Marseille",
-    "over25": "LEAN"
-   },
-   {
-    "expected": 2.8,
-    "game": "Arsenal–Bournemouth",
-    "over25": "LEAN"
-   },
-   {
-    "expected": 2.7,
-    "game": "Atlético Madrid–Valencia",
-    "over25": "LEAN"
-   },
-   {
-    "expected": 2.4,
-    "game": "Napoli–AC Milan",
+    "expected": 2.0,
+    "game": "Espanyol–Celta Vigo",
     "over25": "AGAINST"
    },
    {
     "expected": 2.4,
-    "game": "Deportivo La Coruña–Athletic Club",
+    "game": "Hull City–Tottenham",
     "over25": "AGAINST"
    }
   ],
   "triggers": [
-   "Lazio Taylor/Tavares start-or-bench + Marušić conflict",
-   "Roma Dybala/Soulé/Mora two-of-three + Balerdi-vs-Ghilardi",
-   "Atlético Álvarez/Baena confirmed OUT (stale previews still start them), Romero start, Jonathan David lone striker",
-   "Arsenal Havertz-vs-Gyökeres, Saliba-vs-Konsa, Zubimendi fitness, penalty taker with Saka out",
-   "Inter Thuram bench-vs-start, GK Martínez-vs-Provedel, Diouf-vs-Spence",
-   "Deportivo–Athletic Nico Williams start, Vivian doubt",
-   "Rennes Belazzoug deputises for Samba (out)",
-   "Monaco Golovin/Vanderson confirmed OUT, Fati bench-or-not",
-   "Coventry Yirenkyi/Amenda available per Lampard",
-   "Villa rotation after UCL, Alysson-vs-McGinn",
-   "Hoffenheim Kramarić doubt, Rots ban conflict",
-   "Bayern GK Ulreich-vs-Urbig, Gnabry/Davies/Upamecano conflicts, Olise/Kimmich confirmed OUT",
-   "Bremen Stark illness, emergency left-back Schmetgens",
-   "Leverkusen Schick start/bench/out — the slate's biggest single XI trigger",
-   "Palace Chilwell/Mitchell/Sarr/Strand Larsen doubts",
-   "Man Utd Rashford/Mainoo bench-or-out, Cunha-vs-Zirkzee striker",
-   "Napoli CB pair + Gilmour-vs-Anguissa, Lobotka bench return",
-   "Milan shape + Cissè/Jashari starts, Gila start-vs-bench, Rabiot confirmed OUT",
-   "Lyon Himbert leads the line, nine absences",
-   "Marseille Højbjerg late call",
-   "Real Madrid Mendy/Valverde in official squad (previews conflict), rotation after Arsenal",
-   "Osasuna shape conflict"
+   "Gaziantep GK Tobiasz-vs-Dadakdeniz + Camara/Sylla status",
+   "Beşiktaş Ndidi bench-or-out, full-back pairing, Oh leads the line confirmed",
+   "Atalanta back four + Kessié/Pašalić/Éderson midfield, Krstović start after Riga rotation",
+   "Genoa Baldanzi/Østigård/Otoa status, Vitinha available (no suspension per Lega Serie A)",
+   "Juventus Yıldız bench-or-out, Lucumí-vs-Kelly, penalty taker with Kolo Muani suspended (Woltemade inferred, league-unverified)",
+   "Monza **Varela start-vs-bench — the slate's biggest single XI trigger**, Lucchesi fitness test, GK Thiam-vs-Törnqvist",
+   "Hull McBurnie start confirmed, Gelhardt bench-or-out, Norton-Cuffy-vs-Coyle",
+   "Tottenham Williams-Barnett-vs-Marmoush, Tel/Kulusevski bench minutes",
+   "Espanyol **Roberto Fernández start-vs-bench**, second striker Puado-vs-Milla, El Hilali suspended cover",
+   "Celta striker Jutglà-vs-Iglesias, rotation after Marseille, Miguel Román status conflict",
+   "Benfica **GK Soares-vs-Trubin**, makeshift CB pairing without Araújo/Lenglet, Bah status",
+   "Braga Lagerbielke/Niakaté status, Gabri Martínez suspended cover"
   ],
   "winBy2": [
    {
-    "game": "Real Madrid vs Osasuna",
-    "note": "the slate's biggest mismatch (1.12 favourites, 20 home goals vs 20 away conceded, modal 3-0); STRONG only because the moneyline is STRONG, and it steps down if Mbappé is rotated after Wednesday.",
-    "team": "Real Madrid",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Inter vs Torino",
-    "note": "7-0-0 at home, 4 goals in each of last three league games; capped by the makeshift back three and Thuram minutes-managed.",
-    "team": "Inter",
+    "game": "Benfica vs SC Braga",
+    "note": "38 scored in 13, Pavlidis 16, Braga CB doubts; capped by Benfica's own makeshift CBs and four straight meetings without a Benfica win.",
+    "team": "Benfica",
     "tier": "LEAN"
    },
    {
-    "game": "Atlético Madrid vs Valencia",
-    "note": "12-1 aggregate across last 5 league meetings; capped hard by four attacking absences and Valencia's three straight away clean sheets.",
-    "team": "Atlético Madrid",
+    "game": "Juventus vs Monza",
+    "note": "Monza away 8-20 with no clean sheet, Juventus won last three home league games to nil (2-0, 4-0, 4-0); capped by Juventus' thin scoring spread (top scorers on 3) and Kolo Muani suspended.",
+    "team": "Juventus",
+    "tier": "LEAN"
+   },
+   {
+    "game": "Gaziantep FK vs Beşiktaş",
+    "note": "Gaziantep GF10-GA24 and 9 straight losses; capped hard by Beşiktaş' absences (Vlahović 13 goals out) and Thursday's 0-4.",
+    "team": "Beşiktaş",
     "tier": "LEAN"
    }
   ]
@@ -12477,5 +12251,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T02:03:16.888312-05:00"
+ "updatedAt": "2026-12-14T09:34:21.283389-05:00"
 }
