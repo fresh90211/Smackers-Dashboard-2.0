@@ -3932,7 +3932,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-14T18:40:05",
+    "asOf": "2026-12-14T18:51:38",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5804,7 +5804,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 362,
+  "buildNumber": 363,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Tuten (injuryWatch)",
@@ -5838,7 +5838,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 1 hit, 1 trending up, 2 trending down, 0 off-radar. As of 1:35 PM ET check — Beşiktaş lead 1–0 at Gaziantep (Oh 74'), Atalanta 1–0 Genoa early 2H, Queens 89–85 Sacred Heart final (Over hit)",
+  "releaseNotes": "Smackers Live updated — 4 hit, 2 trending up, 1 trending down, 1 off-radar. As of 1:50 PM ET check — Beşiktaş 2–1 at Gaziantep late (Oh brace 74'/78', Hansen 88'), Atalanta 2–0 Genoa 62' (Krstović 56'), Queens Over hit final",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12233,13 +12233,13 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 1:35 PM ET check — Beşiktaş lead 1–0 at Gaziantep (Oh 74'), Atalanta 1–0 Genoa early 2H, Queens 89–85 Sacred Heart final (Over hit)",
+  "asOfLabel": "As of 1:50 PM ET check — Beşiktaş 2–1 at Gaziantep late (Oh brace 74'/78', Hansen 88'), Atalanta 2–0 Genoa 62' (Krstović 56'), Queens Over hit final",
   "counts": {
-   "hit": 1,
-   "offRadar": 0,
+   "hit": 4,
+   "offRadar": 1,
    "overperforming": 0,
-   "trendingDown": 2,
-   "trendingUp": 1
+   "trendingDown": 1,
+   "trendingUp": 2
   },
   "date": "2026-12-14",
   "games": [
@@ -12251,12 +12251,12 @@
    {
     "game": "Gaziantep vs Beşiktaş",
     "sport": "soccer",
-    "state": "Gaziantep 0–1 Beşiktaş · 74' elapsed, Oh 74'"
+    "state": "Gaziantep 1–2 Beşiktaş · 88' elapsed, Oh 74'/78', Hansen 88'"
    },
    {
     "game": "Atalanta vs Genoa",
     "sport": "soccer",
-    "state": "Atalanta 1–0 Genoa · 46' elapsed, Elmas 28'"
+    "state": "Atalanta 2–0 Genoa · 62' elapsed, Elmas 28', Krstović 56'"
    },
    {
     "game": "PIT @ JAX",
@@ -12277,50 +12277,95 @@
      "sport": "college",
      "stat": "174 total pts · Queens 89–85, Final",
      "team": ""
-    }
-   ],
-   "offRadar": [],
-   "overperforming": [],
-   "trendingDown": [
+    },
     {
-     "context": "Oh's 74' goal helps the total but the math is still steep: Over 2.5 needs two more goals in ~16 minutes and BTTS still hinges on a Gaziantep goal — always the question (1 goal in L5). Both reads are running out of clock.",
+     "context": "Both landed late: Oh's second at 78' made it 0–2, then substitute Hansen pulled one back at 88' — Over 2.5 and BTTS Yes are home. The reads that looked dead at 74' flipped in 14 minutes.",
      "game": "Gaziantep vs Beşiktaş",
-     "pct": 33,
+     "pct": 100,
      "player": "Gaziantep vs Beşiktaş",
      "prop": "Over 2.5 / BTTS Yes",
      "section": "Soccer scout LEAN totals/BTTS",
      "sport": "soccer",
-     "stat": "Gaziantep 0–1 Beşiktaş · 74' elapsed",
+     "stat": "Gaziantep 1–2 Beşiktaş · 88' elapsed",
      "team": ""
     },
     {
-     "context": "Second half under way with the first goal in (Elmas 28'): Over 2.5 needs two more goals and BTTS hinges entirely on a Genoa goal. Early chances both ways kept the STRONG BTTS read alive, but it is a one-team ask for the rest of the match. Krstović STRONG scorer leg still scoreless; Elmas was in the pregame scorer pool context, not an off-radar find.",
+     "context": "The STRONG scorer leg landed at 56' to double the lead after Elmas 28'. Atalanta now sit on the win-by-2 margin; one more goal either way also lands Over 2.5.",
      "game": "Atalanta vs Genoa",
-     "pct": 40,
+     "pct": 100,
+     "player": "Nikola Krstović",
+     "prop": "Anytime scorer (STRONG)",
+     "section": "Soccer scout STRONG scorer",
+     "sport": "soccer",
+     "stat": "1 goal · 56' · Atalanta 2–0 Genoa, 62' elapsed",
+     "team": "Atalanta"
+    },
+    {
+     "context": "Benched at the lock and downgraded as a starter leg, Oh came on at 69' and scored twice in four minutes. A downgraded pregame leg landing twice over — not an off-radar find.",
+     "game": "Gaziantep vs Beşiktaş",
+     "pct": 100,
+     "player": "Oh Hyeon-gyu",
+     "prop": "Anytime scorer (downgraded LEAN)",
+     "section": "Soccer lock-downgraded scorer",
+     "sport": "soccer",
+     "stat": "2 goals · 74', 78' · subbed on 69'",
+     "team": "Beşiktaş"
+    }
+   ],
+   "offRadar": [
+    {
+     "context": "On at 85', scored at 88' to make it 1–2 — verified absent from the day's pregame pool in data.json. His goal landed BTTS/Over for the carded reads and cut Beşiktaş win-by-2.",
+     "game": "Gaziantep vs Beşiktaş",
+     "pct": 100,
+     "player": "Sontje Hansen",
+     "prop": "Anytime scorer",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · 88' · subbed on 85'",
+     "team": "Gaziantep"
+    }
+   ],
+   "overperforming": [],
+   "trendingDown": [
+    {
+     "context": "Still a one-team ask: STRONG BTTS hinges entirely on a Genoa goal in the final ~28 minutes. Atalanta have done their half twice over; Genoa have 7 shots, 2 on target so far.",
+     "game": "Atalanta vs Genoa",
+     "pct": 50,
      "player": "Atalanta vs Genoa",
-     "prop": "BTTS Yes (STRONG) / Over 2.5 LEAN",
+     "prop": "BTTS Yes (STRONG)",
      "section": "Soccer scout STRONG BTTS",
      "sport": "soccer",
-     "stat": "Atalanta 1–0 · 46' elapsed (Elmas 28')",
+     "stat": "Atalanta 2–0 · 62' elapsed, Genoa scoreless",
      "team": ""
     }
    ],
    "trendingUp": [
     {
-     "context": "The late Beşiktaş goal the pregame read banked on finally landed: Oh Hyeon-gyu, benched at the lock (scorer LEAN downgraded/dead as a starter leg), came on and scored at 74'. Beşiktaş LEAN moneyline now leads with ~16 minutes to protect; win-by-2 still needs one more. Oh was in the pregame pool, so this is a downgraded leg landing, not an off-radar find.",
+     "context": "LEAN moneyline leads late but Hansen's 88' goal killed the win-by-2 margin — now just protecting a one-goal lead through stoppage time.",
      "game": "Gaziantep vs Beşiktaş",
      "pct": 100,
-     "player": "Oh Hyeon-gyu / Beşiktaş",
-     "prop": "Beşiktaş moneyline (LEAN) / Oh scorer (downgraded LEAN)",
-     "section": "Soccer scout LEAN moneyline / lock-downgraded scorer",
+     "player": "Beşiktaş",
+     "prop": "Moneyline (LEAN)",
+     "section": "Soccer scout LEAN moneyline",
      "sport": "soccer",
-     "stat": "Gaziantep 0–1 Beşiktaş · 74' elapsed, Oh 74'",
+     "stat": "Gaziantep 1–2 Beşiktaş · 88' elapsed",
      "team": "Beşiktaş"
+    },
+    {
+     "context": "Two goals in with ~28 minutes left: Over 2.5 needs one more goal from either side, and the win-by-2 margin is currently in hand. Genoa goal would land both Over and BTTS but cut the margin.",
+     "game": "Atalanta vs Genoa",
+     "pct": 80,
+     "player": "Atalanta vs Genoa",
+     "prop": "Over 2.5 (LEAN) / Atalanta win-by-2",
+     "section": "Soccer scout LEAN total",
+     "sport": "soccer",
+     "stat": "Atalanta 2–0 · 62' elapsed",
+     "team": ""
     }
    ]
   },
-  "source": "Live score snapshots checked ~1:35 PM ET via Sportradar live results (Gaziantep 0-1 Beşiktaş, 74' elapsed, Oh Hyeon-gyu goal 74'; Atalanta 1-0 Genoa, 46' elapsed, Elmas 28'; Queens 89-85 Sacred Heart, Final) + College Action scout 2026-12-14 + soccer scout/lock + dashboard data.json pregame sections (off-radar verified against it). Pending: Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 1:35 PM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T13:35:00-05:00"
+  "source": "Live score snapshots checked ~1:50 PM ET via Sportradar live results (Gaziantep 1-2 Beşiktaş, 88-89' elapsed, Oh Hyeon-gyu 74'/78', Sontje Hansen 88'; Atalanta 2-0 Genoa, 62' elapsed, Elmas 28', Krstović 56'; Queens 89-85 Sacred Heart, Final) + College Action scout 2026-12-14 + soccer scout/lock + dashboard data.json pregame sections (off-radar verified against it: Hansen absent). Pending: Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 1:35 PM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T13:50:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -14845,5 +14890,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T13:39:26.461928-05:00"
+ "updatedAt": "2026-12-14T13:51:01.156305-05:00"
 }
