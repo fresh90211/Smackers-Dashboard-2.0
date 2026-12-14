@@ -1,6 +1,6 @@
 # Smackers Grid Iron — SNF lock
 
-Season 2026, Week 14 | run 2026-12-13T01:59:42 | scope `snf`
+Season 2026, Week 14 | run 2026-12-13T23:20:49 | scope `snf`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 1 games)
