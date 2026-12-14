@@ -3941,7 +3941,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-14T22:06:12",
+    "asOf": "2026-12-14T22:33:00",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5833,7 +5833,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 380,
+  "buildNumber": 382,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5870,7 +5870,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 13 hit, 0 trending up, 8 trending down, 9 off-radar. As of 5:08 PM ET check — Hull 2–0 Tottenham Final, Espanyol 1–1 Celta Final (draw-LIVE landed), Benfica 2–2 Braga 89', BUF 4–3 OTT Final/OT, Monza 2–1 Juventus Final",
+  "releaseNotes": "Smackers Live updated — 13 hit, 0 trending up, 8 trending down, 10 off-radar. As of 5:22 PM ET check — Benfica 3–2 Braga Final (Palhinha 90+5' winner), Hull 2–0 Tottenham Final, Espanyol 1–1 Celta Final, BUF 4–3 OTT Final/OT, Monza 2–1 Juventus Final",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12265,10 +12265,10 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 5:08 PM ET check — Hull 2–0 Tottenham Final, Espanyol 1–1 Celta Final (draw-LIVE landed), Benfica 2–2 Braga 89', BUF 4–3 OTT Final/OT, Monza 2–1 Juventus Final",
+  "asOfLabel": "As of 5:22 PM ET check — Benfica 3–2 Braga Final (Palhinha 90+5' winner), Hull 2–0 Tottenham Final, Espanyol 1–1 Celta Final, BUF 4–3 OTT Final/OT, Monza 2–1 Juventus Final",
   "counts": {
    "hit": 13,
-   "offRadar": 9,
+   "offRadar": 10,
    "overperforming": 3,
    "trendingDown": 8,
    "trendingUp": 0
@@ -12313,7 +12313,7 @@
    {
     "game": "Benfica vs SC Braga",
     "sport": "soccer",
-    "state": "Benfica 2–2 SC Braga · 89' at check, Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62'"
+    "state": "Benfica 3–2 SC Braga · Final, Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62', Palhinha 90+5' winner"
    },
    {
     "game": "PIT @ JAX",
@@ -12446,14 +12446,14 @@
      "team": "BUF"
     },
     {
-     "context": "Four goals by 62' — Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62' — landed the STRONG Over 2.5 and BTTS with time to spare. The flip side: Benfica win-by-2 LEAN is dying at 2–2 and the 🔥 Pavlidis scorer leg is still scoreless.",
+     "context": "Five goals — Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62', Palhinha 90+5' winner — landed the STRONG Over 2.5 and BTTS. Benfica ML also landed on the stoppage-time winner; win-by-2 did not (one-goal margin).",
      "game": "Benfica vs SC Braga",
      "pct": 100,
      "player": "Benfica vs SC Braga",
      "prop": "Over 2.5 (STRONG) / BTTS Yes",
      "section": "Soccer scout STRONG total",
      "sport": "soccer",
-     "stat": "Benfica 2–2 SC Braga · 89' at check",
+     "stat": "Benfica 3–2 SC Braga · Final, 5 goals",
      "team": ""
     },
     {
@@ -12543,7 +12543,7 @@
      "prop": "Anytime scorer",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal · 58' go-ahead · Benfica 2–2 Braga, ~75'",
+     "stat": "1 goal · 58' go-ahead · Benfica 3–2 Braga, Final",
      "team": "Benfica"
     },
     {
@@ -12567,6 +12567,17 @@
      "sport": "soccer",
      "stat": "1 goal · 84' equalizer · Espanyol 1–1 Celta Vigo, Final",
      "team": "Celta Vigo"
+    },
+    {
+     "context": "Stoppage-time winner at 90+5' sealed Benfica's 3–2 final after Horta's 62' equalizer. Verified absent from the pregame pool in data.json (0 hits outside this live board) — the holding midfielder, not the 🔥 Pavlidis leg, decided it.",
+     "game": "Benfica vs SC Braga",
+     "pct": 100,
+     "player": "João Palhinha",
+     "prop": "Anytime scorer — 90+5' winner",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · 90+5' · Benfica 3–2 Braga, Final",
+     "team": "Benfica"
     }
    ],
    "overperforming": [
@@ -12582,25 +12593,25 @@
      "team": "Espanyol"
     },
     {
-     "context": "Carded pregame on the assists board (5 assists, anchors to the 🔥 Pavlidis leg) — instead he scored the 23' opener off Alexander Bah's assist. Role flip, not off-radar: the supply man finished the chance while Pavlidis stays scoreless.",
+     "context": "Carded pregame on the assists board (5 assists, anchors to the 🔥 Pavlidis leg) — instead he scored the 23' opener off Alexander Bah's assist. Role flip, not off-radar: the supply man finished the chance while Pavlidis finished scoreless.",
      "game": "Benfica vs SC Braga",
      "pct": 100,
      "player": "Andreas Schjelderup",
      "prop": "Anytime scorer (carded as assist anchor)",
      "section": "Soccer assists board",
      "sport": "soccer",
-     "stat": "1 goal · 23' · Benfica 2–2 Braga, 89' at check",
+     "stat": "1 goal · 23' · Benfica 3–2 Braga, Final",
      "team": "Benfica"
     },
     {
-     "context": "Named in the scout candidates only as a finishing-variance note (2 goals from ~4.2 xG, penalty taker) — he has a goal and an assist in a 2–2 game at 89'. Carded-pool name overperforming, not off-radar.",
+     "context": "Named in the scout candidates only as a finishing-variance note — he finished with a goal and an assist in the 3–2 final. Carded-pool name overperforming, not off-radar.",
      "game": "Benfica vs SC Braga",
      "pct": 100,
      "player": "Ricardo Horta",
      "prop": "Anytime scorer + assist (scout candidate note)",
      "section": "Soccer scorer candidates (note)",
      "sport": "soccer",
-     "stat": "1 goal · 62' equalizer + assist on Pau Victor 51' · Benfica 2–2 Braga, ~75'",
+     "stat": "1 goal · 62' equalizer + assist on Pau Victor 51' · Benfica 3–2 Braga, Final",
      "team": "SC Braga"
     }
    ],
@@ -12637,23 +12648,23 @@
      "team": ""
     },
     {
-     "context": "Prestianni went down at 10', returned at 13', and is still without an assist at 89' in a 2–2 game — the assist-anchor read is out of time, not availability.",
+     "context": "Prestianni went down at 10', returned at 13', and finished without an assist in a five-goal final — the assist-anchor read died on supply flip (Schjelderup/Echeverri/Palhinha scored), not availability.",
      "game": "Benfica vs SC Braga",
      "player": "Gianluca Prestianni",
      "prop": "Assist anchor (4 assists)",
      "section": "Soccer assists board",
      "sport": "soccer",
-     "stat": "Injury event 10', returned 13', no assist · Benfica 2–2 Braga, 89' at check",
+     "stat": "Injury event 10', returned 13', no assist · Benfica 3–2 Braga, Final",
      "team": "Benfica"
     },
     {
-     "context": "The 🔥 scorer leg is scoreless at 89' in a four-goal game — Schjelderup, Echeverri, Pau Victor and Horta have the goals. Still time, but the supply flip is working against the script.",
+     "context": "The 🔥 scorer leg finished scoreless in a five-goal game — Schjelderup, Echeverri and Palhinha had Benfica's goals. Script flip: the focal point never got his, the supply men did.",
      "game": "Benfica vs SC Braga",
      "player": "Vangelis Pavlidis",
-     "prop": "Anytime scorer (🔥)",
+     "prop": "Anytime scorer (🔥) — DEAD at final",
      "section": "Soccer scout 🔥 scorer",
      "sport": "soccer",
-     "stat": "Scoreless · Benfica 2–2 Braga, 89' at check",
+     "stat": "Scoreless · Benfica 3–2 Braga, Final",
      "team": "Benfica"
     },
     {
@@ -12667,13 +12678,13 @@
      "team": ""
     },
     {
-     "context": "Benfica led twice (1–0, 2–1) and got pegged back twice, Horta's 62' equalizer the latest. Win-by-2 now needs two unanswered goals in stoppage time; the STRONG Over 2.5 already landed.",
+     "context": "Benfica led twice, got pegged back twice, and won it 3–2 on Palhinha's 90+5' goal — ML landed, win-by-2 died on the one-goal margin. STRONG Over 2.5/BTTS already landed.",
      "game": "Benfica vs SC Braga",
      "player": "Benfica vs SC Braga",
-     "prop": "Benfica win-by-2 (LEAN) — dying",
+     "prop": "Benfica win-by-2 (LEAN) — DEAD at final",
      "section": "Soccer scout LEAN win-by-2",
      "sport": "soccer",
-     "stat": "Benfica 2–2 SC Braga · 89' at check, Horta 62'",
+     "stat": "Benfica 3–2 SC Braga · Final, Palhinha 90+5' winner",
      "team": ""
     },
     {
@@ -12690,8 +12701,8 @@
    ],
    "trendingUp": []
   },
-  "source": "Live score snapshots checked ~5:05–5:08 PM ET via Sportradar live results (Hull City 2-0 Tottenham Final — Kinsky OG 10', McBurnie pen 21'; Espanyol 1-1 Celta Vigo Final — Javier Hernandez 16', Ilaix Moriba 84'; Benfica 2-2 SC Braga 89' — Schjelderup 23', Pau Victor 51', Echeverri 58', Ricardo Horta 62'; BUF 4-3 OTT Final/OT; Juventus 1-2 Monza Final; Atalanta 3-0 Genoa Final; Gaziantep 1-3 Besiktas Final; Queens 89-85 Sacred Heart Final) + soccer scout/lock + Ice scout + College Action scout + dashboard data.json pregame sections (off-radar verified against it excluding this live board: Helenius, Moriba and Echeverri absent; Horta was named in the scout scorer candidates, so not off-radar). Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; no new dead/inactive carded leg at this check beyond the Espanyol BTTS-No, Hull Over 2.5/BTTS and Benfica win-by-2 reads dying (known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T17:08:00-05:00"
+  "source": "Live/final snapshots checked ~5:20–5:22 PM ET: Benfica 3-2 SC Braga Final confirmed via Sportradar final (Winner: SL Benfica, 3-2; periods 1-0 / 2-2) + match report (Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62', Joao Palhinha 90+5' winner) — supersedes the 5:08 PM board's 2-2 at 89'. Prior finals carried from 5:08 PM check (Hull 2-0 Tottenham, Espanyol 1-1 Celta, BUF 4-3 OTT Final/OT, Monza 2-1 Juventus, Atalanta 3-0 Genoa, Gaziantep 1-3 Besiktas, Queens 89-85 Sacred Heart). Off-radar verified against data.json pregame sections excluding this live board: Palhinha absent (0 hits), as were Helenius/Moriba/Echeverri; Horta was a scout candidate note, not off-radar. Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; Benfica final kills win-by-2 LEAN and the Pavlidis fire / Prestianni assist reads (known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T17:22:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15216,5 +15227,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T17:05:52.796300-05:00"
+ "updatedAt": "2026-12-14T17:32:32.239786-05:00"
 }
