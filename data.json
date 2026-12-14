@@ -3941,7 +3941,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-14T20:40:30",
+    "asOf": "2026-12-14T21:06:52",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5833,7 +5833,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 373,
+  "buildNumber": 374,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5870,7 +5870,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 11 hit, 3 trending up, 3 trending down, 3 off-radar. As of 3:26 PM ET check — Hull 2–0 Tottenham (McBurnie pen), Juventus 1–0 Monza (Woltemade 35'), Espanyol 1–0 Celta, OTT 2–1 BUF in P2 (Dahlin reply), Benfica 0–0 Braga early",
+  "releaseNotes": "Smackers Live updated — 11 hit, 3 trending up, 4 trending down, 4 off-radar. As of 4:08 PM ET check — OTT 3–2 BUF into P3 (Stützle 2nd goal, Benson SH reply), Benfica 1–0 Braga HT (Schjelderup 23'), Hull 2–0 Tottenham HT, Espanyol 1–0 Celta HT, Juventus 1–0 Monza 2nd half",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12265,12 +12265,12 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 3:26 PM ET check — Hull 2–0 Tottenham (McBurnie pen), Juventus 1–0 Monza (Woltemade 35'), Espanyol 1–0 Celta, OTT 2–1 BUF in P2 (Dahlin reply), Benfica 0–0 Braga early",
+  "asOfLabel": "As of 4:08 PM ET check — OTT 3–2 BUF into P3 (Stützle 2nd goal, Benson SH reply), Benfica 1–0 Braga HT (Schjelderup 23'), Hull 2–0 Tottenham HT, Espanyol 1–0 Celta HT, Juventus 1–0 Monza 2nd half",
   "counts": {
    "hit": 11,
-   "offRadar": 3,
-   "overperforming": 1,
-   "trendingDown": 3,
+   "offRadar": 4,
+   "overperforming": 2,
+   "trendingDown": 4,
    "trendingUp": 3
   },
   "date": "2026-12-14",
@@ -12278,22 +12278,22 @@
    {
     "game": "BUF @ OTT",
     "sport": "hockey",
-    "state": "OTT 2–1 BUF · P2, ~9:19 left at check — Giroux 6:31, Stützle 6:46, Dahlin 3:22 P2"
+    "state": "OTT 3–2 BUF · P3, ~18:56 left at check — Stützle 2 goals, Benson SH late P2"
    },
    {
     "game": "Juventus vs Monza",
     "sport": "soccer",
-    "state": "Juventus 1–0 Monza · 39' at check, Woltemade 35'"
+    "state": "Juventus 1–0 Monza · ~62' at check, Woltemade 35'"
    },
    {
     "game": "Hull City vs Tottenham Hotspur",
     "sport": "soccer",
-    "state": "Hull City 2–0 Tottenham · 24' at check, Kinsky OG 10', McBurnie pen 21'"
+    "state": "Hull City 2–0 Tottenham · halftime at check, Kinsky OG 10', McBurnie pen 21'"
    },
    {
     "game": "Espanyol vs Celta Vigo",
     "sport": "soccer",
-    "state": "Espanyol 1–0 Celta Vigo · 23' at check, Javier Hernandez 16'"
+    "state": "Espanyol 1–0 Celta Vigo · halftime at check, Javier Hernandez 16'"
    },
    {
     "game": "Atalanta vs Genoa",
@@ -12313,7 +12313,7 @@
    {
     "game": "Benfica vs SC Braga",
     "sport": "soccer",
-    "state": "Benfica 0–0 SC Braga · 10' at check, Prestianni injury noted"
+    "state": "Benfica 1–0 SC Braga · halftime at check, Schjelderup 23', Prestianni injury 19'"
    },
    {
     "game": "PIT @ JAX",
@@ -12402,14 +12402,14 @@
      "team": ""
     },
     {
-     "context": "Scored 15 seconds after Giroux's opener to make it 2–0 inside seven minutes; Dahlin's P2 reply cut it to 2–1, but the carded goals-board name landed early, with his assists/SOG top-prop rows still live.",
+     "context": "Scored 15 seconds after Giroux's opener, then again in P2 for his second of the day to make it 3–1; Benson's short-handed reply late in P2 cut it to 3–2 into the third. The carded goals-board name has landed twice over.",
      "game": "BUF @ OTT",
      "pct": 100,
      "player": "Tim Stützle",
      "prop": "Anytime goal / 1+ point",
      "section": "Ice goals board / top props",
      "sport": "hockey",
-     "stat": "1 goal · P1 6:46 · OTT 2–1 BUF, P2 at check",
+     "stat": "2 goals · P1 6:46, P2 · OTT 3–2 BUF, P3 at check",
      "team": "OTT"
     },
     {
@@ -12420,7 +12420,7 @@
      "prop": "Anytime scorer (~25% analyst est.)",
      "section": "Soccer scorer candidates",
      "sport": "soccer",
-     "stat": "1 goal · 35' · Juventus 1–0 Monza, 39' at check",
+     "stat": "1 goal · 35' · Juventus 1–0 Monza, ~62' at check",
      "team": "Juventus"
     },
     {
@@ -12431,18 +12431,18 @@
      "prop": "Anytime scorer (LEAN)",
      "section": "Soccer scout LEAN scorer",
      "sport": "soccer",
-     "stat": "1 goal · 21' penalty · Hull City 2–0 Tottenham, 24' at check",
+     "stat": "1 goal · 21' penalty · Hull City 2–0 Tottenham, halftime at check",
      "team": "Hull City"
     },
     {
-     "context": "Dahlin's early-P2 goal (Kulich + Zucker assists) cut Ottawa's 2–0 lead to 2–1 and landed his YELLOW goals-board row. His separate assists o0.5 row still needs an assist — a goal alone does not clear it.",
+     "context": "Dahlin's early-P2 goal (Kulich + Zucker assists) cut Ottawa's 2–0 lead to 2–1 and landed his YELLOW goals-board row; Stützle's second and Benson's short-handed goal followed. His separate assists o0.5 row still needs an assist — a goal alone does not clear it.",
      "game": "BUF @ OTT",
      "pct": 100,
      "player": "Rasmus Dahlin",
      "prop": "Anytime goal / 1+ point (YELLOW goals board)",
      "section": "Ice goals board / assists board",
      "sport": "hockey",
-     "stat": "1 goal · P2 3:22 · OTT 2–1 BUF, P2 at check",
+     "stat": "1 goal · P2 3:22 · OTT 3–2 BUF, P3 at check",
      "team": "BUF"
     }
    ],
@@ -12470,15 +12470,26 @@
      "team": "Atalanta"
     },
     {
-     "context": "Opened the scoring (Chabot + Greig assists) before Stützle doubled it 15 seconds later; Dahlin cut it to 2–1 early in P2 — verified absent from the day's pregame pool in data.json.",
+     "context": "Opened the scoring (Chabot + Greig assists) before Stützle doubled it 15 seconds later and scored again in P2 — verified absent from the day's pregame pool in data.json.",
      "game": "BUF @ OTT",
      "pct": 100,
      "player": "Claude Giroux",
      "prop": "Anytime goal",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "1 goal · P1 6:31 opener · OTT 2–1 BUF, P2 at check",
+     "stat": "1 goal · P1 6:31 opener · OTT 3–2 BUF, P3 at check",
      "team": "OTT"
+    },
+    {
+     "context": "Short-handed goal with ~1:26 left in P2 cut Ottawa's lead to 3–2 going into the third — verified not carded pregame in data.json (only listed excluded below the +250 Long Shots floor at +220).",
+     "game": "BUF @ OTT",
+     "pct": 100,
+     "player": "Zach Benson",
+     "prop": "Anytime goal (short-handed)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · late P2, short-handed · OTT 3–2 BUF, P3 at check",
+     "team": "BUF"
     }
    ],
    "overperforming": [
@@ -12490,8 +12501,19 @@
      "prop": "Anytime scorer (carded as assist anchor)",
      "section": "Soccer assists board",
      "sport": "soccer",
-     "stat": "1 goal · 16' · Espanyol 1–0 Celta Vigo, 23' at check",
+     "stat": "1 goal · 16' · Espanyol 1–0 Celta Vigo, halftime at check",
      "team": "Espanyol"
+    },
+    {
+     "context": "Carded pregame on the assists board (5 assists, anchors to the 🔥 Pavlidis leg) — instead he scored the 23' opener off Alexander Bah's assist. Role flip, not off-radar: the supply man finished the chance while Pavlidis stays scoreless.",
+     "game": "Benfica vs SC Braga",
+     "pct": 100,
+     "player": "Andreas Schjelderup",
+     "prop": "Anytime scorer (carded as assist anchor)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "1 goal · 23' · Benfica 1–0 Braga, halftime at check",
+     "team": "Benfica"
     }
    ],
    "trendingDown": [
@@ -12507,62 +12529,72 @@
      "team": ""
     },
     {
-     "context": "The 1–1 draw-LIVE, low-total read is in trouble early: Hull lead 2–0 inside 21 minutes. A draw now needs two Tottenham goals; Belloumi benched had narrowed Hull scoring to McBurnie, and he has the penalty goal already.",
+     "context": "The 1–1 draw-LIVE, low-total read is in deep trouble at halftime: Hull lead 2–0. A draw now needs two Tottenham goals in the second half; Belloumi benched had narrowed Hull scoring to McBurnie, and he has the penalty goal already.",
      "game": "Hull City vs Tottenham Hotspur",
      "player": "Hull City vs Tottenham Hotspur",
      "prop": "Draw LIVE / low-total shape — breaking",
      "section": "Soccer scout draw LIVE / Over 2.5 AGAINST",
      "sport": "soccer",
-     "stat": "Hull City 2–0 Tottenham · 24' at check",
+     "stat": "Hull City 2–0 Tottenham · halftime at check",
      "team": ""
     },
     {
-     "context": "In-match injury flagged at 10' in a scoreless start — his assist-anchor row is at risk if he cannot continue; no substitution confirmed at check, so this is a watch flag, not a dead leg. Pavlidis fire scorer leg scoreless early.",
+     "context": "In-match injury flagged early (19' event) — his assist-anchor row is at risk; Schjelderup's 23' goal (Bah assist) put Benfica 1–0 up to halftime without him. Pavlidis 🔥 scorer leg still scoreless at halftime.",
      "game": "Benfica vs SC Braga",
      "player": "Gianluca Prestianni",
      "prop": "Assist anchor (4 assists)",
      "section": "Soccer assists board",
      "sport": "soccer",
-     "stat": "Injury noted 10' · Benfica 0–0 Braga at check",
+     "stat": "Injury event 19' · Benfica 1–0 Braga, halftime at check",
+     "team": "Benfica"
+    },
+    {
+     "context": "The 🔥 scorer leg is scoreless at halftime — Schjelderup, carded as his assist anchor, scored the 23' opener instead. Still a full second half to land, but the supply flip and Prestianni injury are working against the script.",
+     "game": "Benfica vs SC Braga",
+     "player": "Vangelis Pavlidis",
+     "prop": "Anytime scorer (🔥)",
+     "section": "Soccer scout 🔥 scorer",
+     "sport": "soccer",
+     "stat": "Scoreless · Benfica 1–0 Braga, halftime at check",
      "team": "Benfica"
     }
    ],
    "trendingUp": [
     {
-     "context": "Woltemade's 35' goal flipped the early pace: the LEAN NO clean-sheet script still holds with Monza scoreless, and win-by-2 now needs one more Juventus goal. Over 2.5 LEAN still needs two more goals in ~51 minutes.",
+     "context": "Woltemade's 35' goal still stands past the hour: the LEAN NO clean-sheet script holds with Monza scoreless, and win-by-2 needs one more Juventus goal. Over 2.5 LEAN needs two more goals in ~28 minutes — fading.",
      "game": "Juventus vs Monza",
      "player": "Juventus vs Monza",
      "prop": "BTTS No (LEAN NO) / Juventus win-by-2 (LEAN)",
      "section": "Soccer scout LEAN BTTS NO / win-by-2",
      "sport": "soccer",
-     "stat": "Juventus 1–0 Monza · 39' at check",
+     "stat": "Juventus 1–0 Monza · ~62' at check",
      "team": ""
     },
     {
-     "context": "Javier Hernandez 16' (Roberto Fernandez assist) puts the game exactly on the scout's most-likely 1–0 scoreline, with the LEAN NO / Over-AGAINST reads on pace early. Roberto's LEAN scorer leg is still scoreless — the assist is supply, not the leg.",
+     "context": "Javier Hernandez 16' (Roberto Fernandez assist) holds to halftime, exactly on the scout's most-likely 1–0 scoreline, with the LEAN NO / Over-AGAINST reads on pace. Roberto's LEAN scorer leg is still scoreless — the assist is supply, not the leg.",
      "game": "Espanyol vs Celta Vigo",
      "player": "Espanyol vs Celta Vigo",
      "prop": "BTTS No (LEAN NO) / Espanyol 1–0 shape",
      "section": "Soccer scout LEAN BTTS NO / draw LIVE",
      "sport": "soccer",
-     "stat": "Espanyol 1–0 Celta Vigo · 23' at check",
+     "stat": "Espanyol 1–0 Celta Vigo · halftime at check",
      "team": ""
     },
     {
-     "context": "Two goals in 21 minutes (Kinsky own goal, McBurnie penalty) put Over 2.5 one goal away and break the pregame low-total / draw-LIVE 1–1 shape. BTTS LEAN YES still needs a Tottenham goal; Hull's clean sheet so far is the other half of the script break.",
+     "context": "Two goals in 21 minutes (Kinsky own goal, McBurnie penalty) hold to halftime, putting Over 2.5 one goal away and breaking the pregame low-total / draw-LIVE 1–1 shape. BTTS LEAN YES still needs a Tottenham goal.",
      "game": "Hull City vs Tottenham Hotspur",
      "pct": 67,
      "player": "Hull City vs Tottenham Hotspur",
      "prop": "Over 2.5 — against the pregame AGAINST read",
      "section": "Soccer scout Over 2.5 AGAINST / draw LIVE",
      "sport": "soccer",
-     "stat": "Hull City 2–0 Tottenham · 24' at check",
+     "stat": "Hull City 2–0 Tottenham · halftime at check",
      "team": ""
     }
    ]
   },
-  "source": "Live score snapshots checked ~3:24–3:26 PM ET via Sportradar live results (OTT 2-1 BUF, P2 ~9:19 left — Giroux 6:31 + Stützle 6:46 P1, Dahlin 3:22 P2; Juventus 1-0 Monza, 39' — Woltemade 35', McKennie assist; Hull City 2-0 Tottenham, 24' — Kinsky own goal 10', McBurnie penalty 21'; Espanyol 1-0 Celta Vigo, 23' — Javier Hernandez 16', Roberto Fernandez assist; Benfica 0-0 SC Braga, 10', Prestianni injury noted 10'; Atalanta 3-0 Genoa Final; Gaziantep 1-3 Beşiktaş Final; Queens 89-85 Sacred Heart Final) + soccer scout/lock (2:04 PM ET XI lock) + Ice scout + College Action scout + dashboard data.json pregame sections (off-radar verified against it excluding this live board: Hansen, Scamacca, Giroux absent; Stützle, Dahlin, Woltemade, McBurnie and Javi Hernández were all carded pregame). Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; no new dead/inactive carded leg at this check (Prestianni in-match injury noted, assist-anchor only; known carried gap from the 2:35 PM MNF primer: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T15:26:00-05:00"
+  "source": "Live score snapshots checked ~4:05–4:08 PM ET via Sportradar live results (OTT 3-2 BUF, P3 ~18:56 left — Giroux 6:31 + Stützle 6:46 P1, Dahlin 3:22 P2, Stützle 2nd goal P2, Zach Benson short-handed late P2; Benfica 1-0 SC Braga, halftime — Andreas Schjelderup 23', Alexander Bah assist, Prestianni injury event 19'; Hull City 2-0 Tottenham, halftime/second half starting — Kinsky own goal 10', McBurnie penalty 21'; Espanyol 1-0 Celta Vigo, halftime — Javier Hernandez 16', Roberto Fernandez assist; Juventus 1-0 Monza, ~62' — Woltemade 35', McKennie assist; Atalanta 3-0 Genoa Final; Gaziantep 1-3 Beşiktaş Final; Queens 89-85 Sacred Heart Final) + soccer scout/lock + Ice scout + College Action scout + dashboard data.json pregame sections (off-radar verified against it excluding this live board: Hansen, Scamacca, Giroux absent, Benson only in excluded-below-floor list, not carded; Stützle, Dahlin, Woltemade, McBurnie, Javi Hernández and Schjelderup-assist-anchor were carded pregame). Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; no new dead/inactive carded leg at this check (Prestianni in-match injury, assist-anchor only; known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T16:08:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15087,5 +15119,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T15:39:59.745793-05:00"
+ "updatedAt": "2026-12-14T16:06:13.803401-05:00"
 }
