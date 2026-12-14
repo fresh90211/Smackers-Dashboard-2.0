@@ -58,6 +58,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-14",
+      "games": 5,
+      "label": "Dec 14, 2026",
+      "path": "reports/hockey/scout_2026-12-14.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-14.md"
+     },
+     {
       "date": "2026-12-13",
       "games": 4,
       "label": "Dec 13, 2026",
@@ -2684,7 +2691,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-14T18:07:07",
+    "asOf": "2026-12-14T18:21:09",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -4475,7 +4482,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 358,
+  "buildNumber": 359,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Tuten (injuryWatch)",
@@ -4497,7 +4504,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 0 hit, 1 trending up, 2 trending down, 0 off-radar. As of 1:07 PM ET check — Queens 83–81 Sacred Heart late H2, Atalanta 1–0 Genoa, Gaziantep–Beşiktaş scoreless at halftime",
+  "releaseNotes": "Smackers Live updated — 1 hit, 0 trending up, 2 trending down, 0 off-radar. As of 1:20 PM ET check — Queens 89–85 Sacred Heart final (Over hit), Atalanta 1–0 Genoa at halftime, Gaziantep–Beşiktaş 0–0 at 58'",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -9610,30 +9617,30 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 1:07 PM ET check — Queens 83–81 Sacred Heart late H2, Atalanta 1–0 Genoa, Gaziantep–Beşiktaş scoreless at halftime",
+  "asOfLabel": "As of 1:20 PM ET check — Queens 89–85 Sacred Heart final (Over hit), Atalanta 1–0 Genoa at halftime, Gaziantep–Beşiktaş 0–0 at 58'",
   "counts": {
-   "hit": 0,
+   "hit": 1,
    "offRadar": 0,
    "overperforming": 0,
    "trendingDown": 2,
-   "trendingUp": 1
+   "trendingUp": 0
   },
   "date": "2026-12-14",
   "games": [
    {
     "game": "Queens @ Sacred Heart",
     "sport": "college",
-    "state": "Queens 83–81 Sacred Heart · H2 1:29 left (feed snapshot ~1:04 PM ET)"
+    "state": "Queens 89–85 Sacred Heart · Final"
    },
    {
     "game": "Atalanta vs Genoa",
     "sport": "soccer",
-    "state": "Atalanta 1–0 Genoa · 34' elapsed, Elmas 28' (feed snapshot ~1:04 PM ET)"
+    "state": "Atalanta 1–0 Genoa · halftime, Elmas 28'"
    },
    {
     "game": "Gaziantep vs Beşiktaş",
     "sport": "soccer",
-    "state": "0–0 · halftime snapshot; second-half score not yet verified in feed"
+    "state": "0–0 · 58' elapsed"
    },
    {
     "game": "PIT @ JAX",
@@ -9643,49 +9650,49 @@
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
   "sections": {
-   "hit": [],
+   "hit": [
+    {
+     "context": "Cleared: 174 total points vs the 167.5 line. A 71-point first half flipped to a 103-point second half (Queens 52, Sacred Heart 51), and Queens closed the upset on the road. Sacred Heart was WATCH only pregame, so no carded side leg died with it.",
+     "game": "Queens @ Sacred Heart",
+     "pct": 100,
+     "player": "Queens @ Sacred Heart",
+     "prop": "Over 167.5",
+     "section": "College Action YELLOW total",
+     "sport": "college",
+     "stat": "174 total pts · Queens 89–85, Final",
+     "team": ""
+    }
+   ],
    "offRadar": [],
    "overperforming": [],
    "trendingDown": [
     {
-     "context": "Scoreless at the break: Over 2.5 needs three second-half goals and BTTS needs both sides to score in 45'. Mitigants from the pregame profile still stand — Beşiktaş score late (10 of 34 league goals 76'+) and Gaziantep concede heavily after half-time — but the Gaziantep goal was always the BTTS question (1 goal in L5). Beşiktaş LEAN moneyline / weak win-by-2 also needs a two-goal second half. Feed had not verified a second-half score at this check.",
+     "context": "Still scoreless deep into the second half: Over 2.5 now needs three goals in ~32 minutes and BTTS needs both sides to score in that window. The pregame mitigants (Beşiktaş score late, Gaziantep concede after half-time) are running out of clock, and the Gaziantep goal was always the BTTS question (1 goal in L5). Beşiktaş LEAN moneyline / weak win-by-2 also needs a two-goal close.",
      "game": "Gaziantep vs Beşiktaş",
      "pct": 0,
      "player": "Gaziantep vs Beşiktaş",
      "prop": "Over 2.5 / BTTS Yes",
      "section": "Soccer scout LEAN totals/BTTS",
      "sport": "soccer",
-     "stat": "0–0 · halftime",
+     "stat": "0–0 · 58' elapsed",
      "team": ""
     },
     {
-     "context": "First goal is in (Elmas 28'), so Over 2.5 needs two more and BTTS now hinges entirely on a Genoa goal — the open script is showing (chances both ways early: Osmajić wide, Traorè forced Sportiello to save), which keeps the STRONG BTTS read alive rather than dead. Krstović STRONG scorer leg still scoreless; Elmas was in the pregame scorer pool context, not an off-radar find.",
+     "context": "First goal is in (Elmas 28') and the half is done: Over 2.5 needs two second-half goals and BTTS hinges entirely on a Genoa goal in 45'. Early chances both ways kept the STRONG BTTS read alive, but it is now a one-team, one-half ask. Krstović STRONG scorer leg still scoreless; Elmas was in the pregame scorer pool context, not an off-radar find.",
      "game": "Atalanta vs Genoa",
      "pct": 40,
      "player": "Atalanta vs Genoa",
      "prop": "BTTS Yes (STRONG) / Over 2.5 LEAN",
      "section": "Soccer scout STRONG BTTS",
      "sport": "soccer",
-     "stat": "Atalanta 1–0 · 34' elapsed (Elmas 28')",
+     "stat": "Atalanta 1–0 · halftime (Elmas 28')",
      "team": ""
     }
    ],
-   "trendingUp": [
-    {
-     "context": "On the doorstep: needs just 4 points in the final 1:29 to clear 167.5, and a 2-point game late brings fouling/free throws. Second half has produced 93 points after a 71-point first half. Not home yet — a scoreless final minute with no fouls would strand it — but the pace flip from the earlier checks has done the work. Queens still control the upset watch (Sacred Heart was WATCH only pregame).",
-     "game": "Queens @ Sacred Heart",
-     "pct": 98,
-     "player": "Queens @ Sacred Heart",
-     "prop": "Over 167.5",
-     "section": "College Action YELLOW total",
-     "sport": "college",
-     "stat": "164 total pts · Queens 83–81, H2 1:29 left",
-     "team": ""
-    }
-   ]
+   "trendingUp": []
   },
-  "source": "Live score snapshots checked ~1:04–1:07 PM ET via Sportradar live results (Queens 83-81 Sacred Heart, H2 1:29 left; Atalanta 1-0 Genoa, 34' elapsed, Elmas 28'; Gaziantep 0-0 Beşiktaş at halftime — feed had not yet verified a second-half score) + Football Italia liveblog for Atalanta-Genoa early chances; College Action scout 2026-12-14 + soccer scout/lock + dashboard data.json pregame sections (off-radar verified against it). Pending: Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:39 AM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown. No verified updated player box score at this check, so no off-radar player row shown.",
-  "updatedAt": "2026-12-14T13:07:00-05:00"
+  "source": "Live score snapshots checked ~1:20 PM ET via Sportradar live results (Queens 89-85 Sacred Heart, Final; Atalanta 1-0 Genoa, halftime, Elmas 28'; Gaziantep 0-0 Beşiktaş, 58' elapsed) + College Action scout 2026-12-14 + soccer scout/lock + dashboard data.json pregame sections (off-radar verified against it). Pending: Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:39 AM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown. No verified updated player box score at this check, so no off-radar player row shown.",
+  "updatedAt": "2026-12-14T13:20:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -12210,5 +12217,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T13:06:40.891176-05:00"
+ "updatedAt": "2026-12-14T13:20:25.528885-05:00"
 }
