@@ -1,6 +1,6 @@
 # Smackers Grid Iron — MNF lock
 
-Season 2026, Week 14 | run 2026-12-14T19:21:50 | scope `mnf`
+Season 2026, Week 14 | run 2026-12-14T23:21:18 | scope `mnf`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 1 games)
@@ -46,7 +46,7 @@ MIE battles (delta, + favors JAX):
 Defense tiers: JAX: porous/neutral/stout; PIT: porous/lockdown/stout
 Venue: EverBank Stadium (Jacksonville, FL)
 - EPF: wind 5 mph forecast x 0.65 exposure = 3 eff (neutral)
-- EPF: rain likely (p=65%) — run-lean shift, catch-rate dip
+- EPF: rain likely (p=80%) — run-lean shift, catch-rate dip
 
 Team DNA (scheme DNA: 2023-2025 pbp; personnel: trailing-4wk form):
 - **JAX offense** [balanced] — Liam Coen / OC Grant Udinski (Coen McVay-tree play-action)
