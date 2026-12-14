@@ -17,6 +17,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-14",
+      "games": null,
+      "label": "Week 14 — MNF",
+      "path": "reports/football/scout_2026_w14_mnf.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_mnf.md"
+     },
+     {
       "date": "2026-12-13",
       "games": null,
       "label": "Week 14 — Sunday late",
@@ -565,7 +572,7 @@
       "light": "",
       "line": "",
       "market": "anytime goalscorer",
-      "note": "Analyst est. ~50% — highest-conviction tier",
+      "note": "Analyst est. ~50% — highest-conviction tier · ✅ STARTS — confirmed XI Dec 14 2:44 PM ET; 🔥 anytime leg live as scouted: was 🔥 anytime (~50% analyst est.), XI to confirm → now Starts with Prestianni/Schjelderup supply; tier unchanged 🔥. Official XIs via Dia de Jogo / Visão de Mercado ~2:13 PM ET. Numbers not re-run.",
       "player": "Vangelis Pavlidis",
       "price": "",
       "sport": "soccer",
@@ -1118,6 +1125,7 @@
     ]
    ],
    "notes": [
+    "⬇️ MNF PRIMER Dec 14 2:35 PM ET: Tuten questionable (ankle/foot, expected to play per Garafolo) + J.K. Dobbins expected debut — primer's bell-cow Tuten projection (20.3 att, 93% carries) downgraded, not a clean slip anchor; rebuild around Meyers/Warren, Tuten strong-YELLOW backup at most if active. Dowdle questionable (illness). Inactives ~6:45 PM ET. Model not re-run for Dobbins split.",
     "✅ CARRIED FORWARD Dec 14 2:40 AM ET (no overnight change; statuses re-verified vs Saturday final injury report): Meyers practiced full Saturday, off the injury report, no designation for Monday — conditional removed, leg live as best-available. Parker Washington OUT (shoulder), so Meyers' expanded role stands. Tuten questionable (ankle/foot), Dowdle questionable (concussion/illness) — Warren share re-check at MNF lock/inactives. Prices still illustrative until Monday lines post. Model not re-run, no fair_p invented.",
     "Price honesty: two legs have no Hard Rock line in the Dec 10 cache (Warren attempts, Meyers receptions) and copy at price-needed (+20% edge) — combined +788 is illustrative until real lines post; re-price at lineup lock. Book legs are cached Dec 10 Hard Rock prices.",
     "Concentration: Warren 58.6% of team carries — reliability marker under the Dec 11 flip, but fair_p .750 is capped and the 0.75+ bucket historically hits ~53%, not 75%. Advisory named, leg kept for rain-script volume.",
@@ -1487,7 +1495,7 @@
   ]
  ],
  "flags": [
-  "🔄 ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented.",
+  "🔄 MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed).",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -1503,7 +1511,8 @@
   "HOU @ WAS: Tank Dell Q trending IN. CHI @ MIA: Swift Q optimistic but workload/rest risk. ATL @ CLE: Pitts Q uncertain, Fannin cleared IN, Judkins OUT.",
   "EARLY LOCK 11:28 AM ET: all 18 early QBs verified vs pipeline, no mismatch. Pitts expected in (YELLOW cap), Godwin iffy, Bateman doubtful, Ollie Gordon doubtful, Ekwonu out. Official inactives 11:30 AM ET.",
   "SUN LATE LOCK 2:32 PM ET: all 6 late QBs verified (Herbert/Mendoza, McCarthy/Darnold, Stafford/Purdy); LAC flag Uiagalelei→Herbert applied in-pipeline. Bowers/Harris/Evans/Deebo expected in (just-injured cap), Tracy activated, Reed/Wallace doubtful. Official inactives pending.",
-  "SNF LOCK Dec 13 6:25 PM ET: Allen vs Love verified, no QB mismatch. Rousseau out (in pipeline), Moore/Oliver out, Banks/Rhyan/Monk Q, Watson/Golden/Parsons clear. Official inactives ~6:50 PM ET pending."
+  "SNF LOCK Dec 13 6:25 PM ET: Allen vs Love verified, no QB mismatch. Rousseau out (in pipeline), Moore/Oliver out, Banks/Rhyan/Monk Q, Watson/Golden/Parsons clear. Official inactives ~6:50 PM ET pending.",
+  "PIT: pipeline QB A.Rodgers → verified starter Mason Rudolph (Rodgers released late Nov)."
  ],
  "gameDates": {
   "ATL @ CLE": "2026-12-13",
@@ -3141,7 +3150,7 @@
     }
    ],
    "games": {
-    "BUF@OTT": "PRE",
+    "BUF@OTT": "LIVE",
     "EDM@MTL": "FUT",
     "FLA@PHI": "FUT",
     "UTA@COL": "FUT",
@@ -3195,7 +3204,7 @@
      "g": "BUF@OTT",
      "goals": 6,
      "gp": 22,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 5,
      "light": "GREEN",
      "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +300 Hard Rock (Dec 14 pull)",
@@ -3300,7 +3309,7 @@
      "g": "BUF@OTT",
      "goals": 7,
      "gp": 27,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 7 · GP 27 · scored in 26% of games · L10 4 · 2.41 SOG/gm (≥2 SOG in 78% of games) · sh 10.8% · +350 Hard Rock (Dec 14 pull)",
@@ -3489,7 +3498,7 @@
      "g": "BUF@OTT",
      "goals": 6,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 6 · GP 33 · scored in 18% of games · L10 3 · 1.42 SOG/gm (≥2 SOG in 45% of games) · sh 12.8% · +325 Hard Rock (Dec 14 pull)",
@@ -3552,7 +3561,7 @@
      "g": "BUF@OTT",
      "goals": 3,
      "gp": 25,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "Defenseman — G 3 · GP 25 · scored in 12% of games · L10 2 · 1.88 SOG/gm (≥2 SOG in 52% of games) · sh 6.4% · +350 Hard Rock (Dec 14 pull)",
@@ -3932,7 +3941,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-14T19:03:05",
+    "asOf": "2026-12-14T20:40:30",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5175,9 +5184,9 @@
       "team": "JAX"
      },
      {
-      "affects": "Carded rush props + spotlight slip leg — assumed limited for slip construction until inactives. Adjustment applied in this push: Annotate only at this pass — questionable assumed limited for slip construction; MNF primer/lock to rebuild best-available, inactives ~6:45 PM ET.",
+      "affects": "Primer bell-cow props + SSA leg DOWNGRADED — assumed limited for slips; Meyers/Warren carry best-available build. Adjustment applied in this push: DOWNGRADED: questionable assumed limited for slip construction; not a clean slip anchor. Best-available MNF legs rebuild around Meyers/Warren; Tuten at most strong-YELLOW backup if active. Model not re-run for Dobbins split, no fair_p invented..",
       "answer": "Monday inactives ~6:45 PM ET",
-      "changed": "Questionable on Saturday final report; no overnight change.",
+      "changed": "Questionable Sat final report; primer Dec 14 2:35 PM ET: expected to play (Garafolo) but Dobbins debut = committee risk.",
       "detail": "Ankle/foot — limited all week",
       "game": "PIT @ JAX",
       "player": "Tuten",
@@ -5375,39 +5384,59 @@
       "team": "Beşiktaş"
      },
      {
-      "affects": "Scorer leg XI-conditional LEAN only; dead if benched. Adjustment applied in this push: XI-conditional LEAN only (~30% if starts); assumed limited/not best option until XI confirms; leg dead if benched.",
-      "answer": "Official XI ~2:00 PM ET",
-      "changed": "Doubtful vs trained normally vs out across sources, Dec 14 5:05 AM ET.",
-      "detail": "Knee knock — reports conflict",
+      "affects": "LEAN scorer leg live, Javi Hernández supply anchors; no tier upgrade. Adjustment applied in this push: Roberto Fernandez starts with Marcos Fernandez (Puado/Milla bench); LEAN scorer leg live, Javi Hernandez supply anchors, tier NOT upgraded, assumed-limited caution stays; coin-flip/Over AGAINST/BTTS LEAN NO/draw LIVE stand.",
+      "answer": "Answered — starts",
+      "changed": "CONFIRMED XI Dec 14 2:04 PM ET: starts with Marcos Fernández (Puado/Milla bench).",
+      "detail": "Knee knock all week — just-doubted cap, LEAN at most",
       "game": "Espanyol vs Celta Vigo",
       "player": "Roberto Fernández",
-      "status": "Doubtful",
+      "status": "Starting",
       "team": "Espanyol"
      },
      {
-      "affects": "Scorer leg capped LEAN; BTTS LEAN NO strengthens if he benches. Adjustment applied in this push: Capped LEAN (~35% if starts), not STRONG; assumed limited until XI confirms; Cutrone standby.",
-      "answer": "Official XI ~1:45 PM ET",
-      "changed": "Doubt Dec 13 previews; Dec 14 update expects start, Cutrone standby.",
-      "detail": "Thigh — expected to start per latest update",
+      "affects": "LEAN scorer leg live; BTTS LEAN NO softens in direction, tiers unchanged. Adjustment applied in this push: Varela starts (12 of Monza 22 league goals, penalty taker); LEAN scorer leg live as starter leg, tier NOT upgraded; BTTS LEAN NO softens in direction, Juventus STRONG ML / LEAN win-by-2 stand.",
+      "answer": "Answered — starts",
+      "changed": "CONFIRMED XI Dec 14 2:04 PM ET: starts; Lucchesi/Ngonge out, Yıldız bench for Juventus.",
+      "detail": "Thigh — shaken off per official line-ups; just-doubted cap, LEAN at most",
       "game": "Juventus vs Monza",
       "player": "Gustavo Varela",
-      "status": "Doubtful",
+      "status": "Starting",
       "team": "Monza"
      },
      {
-      "affects": "Benfica win-by-2 LEAN cap; BTTS LEAN YES. Adjustment applied in this push: Makeshift CBs; Benfica win-by-2 capped LEAN, no clean-sheet read, BTTS LEAN YES.",
+      "affects": "Benfica STRONG ML / Over 2.5 STRONG / 🔥 Pavlidis stand; win-by-2 LEAN firms directionally, BTTS LEAN YES softens slightly, no tier upgrade. Adjustment applied in this push: Makeshift CBs; Benfica win-by-2 capped LEAN, no clean-sheet read, BTTS LEAN YES.",
       "answer": "Answered — suspended",
-      "changed": "Suspended for Dec 14; makeshift CB pairing.",
-      "detail": "5 yellow cards; Lenglet doubtful",
+      "changed": "CONFIRMED XI Dec 14 2:44 PM ET: Araújo suspended, Lenglet+Circati start, Trubin in goal, Pavlidis 🔥 starts. Braga Lagerbielke/Niakaté/Gabri Martínez out.",
+      "detail": "5 yellow cards; Lenglet STARTS after doubt (confirmed XI)",
       "game": "Benfica vs Braga",
       "player": "Tomás Araújo",
       "status": "Suspended",
+      "team": "Benfica"
+     },
+     {
+      "affects": "Hull scoring narrows to McBurnie; BTTS LEAN YES softens, low-total read reinforced. Adjustment applied in this push: Bench only (Crooks starts); McBurnie LEAN leg lives but supply thins; BTTS LEAN YES softens in direction, Over 2.5 AGAINST / draw LIVE reinforced, tiers unchanged.",
+      "answer": "Answered — benched",
+      "changed": "CONFIRMED XI Dec 14 2:04 PM ET: Belloumi bench, McBurnie + Tzolakis start.",
+      "detail": "Selection — Crooks starts; Gelhardt back on bench",
+      "game": "Hull City vs Tottenham Hotspur",
+      "player": "Mohamed Belloumi",
+      "status": "Benched",
+      "team": "Hull City"
+     },
+     {
+      "affects": "Benfica back line firmer; win-by-2 LEAN firms in direction, BTTS LEAN YES softens slightly, tiers unchanged. Adjustment applied in this push: Starts beside Circati, Bah in, Trubin in goal over Soares; win-by-2 LEAN firms in direction (not upgraded), BTTS LEAN YES softens slightly, tiers unchanged.",
+      "answer": "Answered — starts",
+      "changed": "CONFIRMED XI Dec 14 2:44 PM ET: Lenglet starts, Bah in, Trubin over Soares.",
+      "detail": "Doubtful in scout — starts beside Circati",
+      "game": "Benfica vs Braga",
+      "player": "Clément Lenglet",
+      "status": "Starting",
       "team": "Benfica"
      }
     ]
    }
   },
-  "updatedAt": "2026-12-14T13:35:00-05:00"
+  "updatedAt": "2026-12-14T14:50:00-05:00"
  },
  "lab": [
   [
@@ -5804,14 +5833,14 @@
   ]
  ],
  "meta": {
-  "buildNumber": 364,
+  "buildNumber": 373,
   "dynamicAdjustments": {
    "applied": [
-    "annotate:Tuten (injuryWatch)",
+    "downgrade:Tuten (injuryWatch)",
     "annotate:Dowdle (injuryWatch)",
     "annotate:Parker Washington (injuryWatch)",
-    "downgrade:Roberto Fernández (injuryWatch)",
-    "downgrade:Gustavo Varela (injuryWatch)",
+    "cleared:Roberto Fernández (injuryWatch)",
+    "cleared:Gustavo Varela (injuryWatch)",
     "annotate:Tomás Araújo (injuryWatch)",
     "cleared:Vlahović (injuryWatch)",
     "cleared:Amir Murillo (injuryWatch)",
@@ -5830,15 +5859,18 @@
     "annotate:Joseph Woll (injuryWatch)",
     "annotate:Devon Levi (injuryWatch)",
     "annotate:Leevi Merilainen (injuryWatch)",
+    "downgrade:Mohamed Belloumi (injuryWatch)",
+    "annotate:Vangelis Pavlidis (daily)",
+    "cleared:Clément Lenglet (injuryWatch)",
     "deepDive:PIT @ JAX"
    ],
    "date": "2026-12-14",
-   "summary": "ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented.",
-   "updatedAt": "2026-12-14T13:35:00-05:00"
+   "summary": "MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed).",
+   "updatedAt": "2026-12-14T14:50:00-05:00"
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 4 hit, 2 trending up, 1 trending down, 1 off-radar. As of 1:50 PM ET check — Beşiktaş 2–1 at Gaziantep late (Oh brace 74'/78', Hansen 88'), Atalanta 2–0 Genoa 62' (Krstović 56'), Queens Over hit final",
+  "releaseNotes": "Smackers Live updated — 11 hit, 3 trending up, 3 trending down, 3 off-radar. As of 3:26 PM ET check — Hull 2–0 Tottenham (McBurnie pen), Juventus 1–0 Monza (Woltemade 35'), Espanyol 1–0 Celta, OTT 2–1 BUF in P2 (Dahlin reply), Benfica 0–0 Braga early",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12233,30 +12265,55 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 1:50 PM ET check — Beşiktaş 2–1 at Gaziantep late (Oh brace 74'/78', Hansen 88'), Atalanta 2–0 Genoa 62' (Krstović 56'), Queens Over hit final",
+  "asOfLabel": "As of 3:26 PM ET check — Hull 2–0 Tottenham (McBurnie pen), Juventus 1–0 Monza (Woltemade 35'), Espanyol 1–0 Celta, OTT 2–1 BUF in P2 (Dahlin reply), Benfica 0–0 Braga early",
   "counts": {
-   "hit": 4,
-   "offRadar": 1,
-   "overperforming": 0,
-   "trendingDown": 1,
-   "trendingUp": 2
+   "hit": 11,
+   "offRadar": 3,
+   "overperforming": 1,
+   "trendingDown": 3,
+   "trendingUp": 3
   },
   "date": "2026-12-14",
   "games": [
+   {
+    "game": "BUF @ OTT",
+    "sport": "hockey",
+    "state": "OTT 2–1 BUF · P2, ~9:19 left at check — Giroux 6:31, Stützle 6:46, Dahlin 3:22 P2"
+   },
+   {
+    "game": "Juventus vs Monza",
+    "sport": "soccer",
+    "state": "Juventus 1–0 Monza · 39' at check, Woltemade 35'"
+   },
+   {
+    "game": "Hull City vs Tottenham Hotspur",
+    "sport": "soccer",
+    "state": "Hull City 2–0 Tottenham · 24' at check, Kinsky OG 10', McBurnie pen 21'"
+   },
+   {
+    "game": "Espanyol vs Celta Vigo",
+    "sport": "soccer",
+    "state": "Espanyol 1–0 Celta Vigo · 23' at check, Javier Hernandez 16'"
+   },
+   {
+    "game": "Atalanta vs Genoa",
+    "sport": "soccer",
+    "state": "Atalanta 3–0 Genoa · Final, Elmas 28', Krstović 56', Scamacca 90+1'"
+   },
+   {
+    "game": "Gaziantep vs Beşiktaş",
+    "sport": "soccer",
+    "state": "Gaziantep 1–3 Beşiktaş · Final, Oh 74'/78', Hansen 87', Vlahović 90+3'"
+   },
    {
     "game": "Queens @ Sacred Heart",
     "sport": "college",
     "state": "Queens 89–85 Sacred Heart · Final"
    },
    {
-    "game": "Gaziantep vs Beşiktaş",
+    "game": "Benfica vs SC Braga",
     "sport": "soccer",
-    "state": "Gaziantep 1–2 Beşiktaş · 88' elapsed, Oh 74'/78', Hansen 88'"
-   },
-   {
-    "game": "Atalanta vs Genoa",
-    "sport": "soccer",
-    "state": "Atalanta 2–0 Genoa · 62' elapsed, Elmas 28', Krstović 56'"
+    "state": "Benfica 0–0 SC Braga · 10' at check, Prestianni injury noted"
    },
    {
     "game": "PIT @ JAX",
@@ -12279,25 +12336,25 @@
      "team": ""
     },
     {
-     "context": "Both landed late: Oh's second at 78' made it 0–2, then substitute Hansen pulled one back at 88' — Over 2.5 and BTTS Yes are home. The reads that looked dead at 74' flipped in 14 minutes.",
+     "context": "Both landed late and stayed home: Oh's second at 78' made it 0–2, Hansen pulled one back at 87', and Vlahović's 90+3' third sealed a 1–3 final. The reads that looked dead at 74' flipped in the last 16 minutes.",
      "game": "Gaziantep vs Beşiktaş",
      "pct": 100,
      "player": "Gaziantep vs Beşiktaş",
      "prop": "Over 2.5 / BTTS Yes",
      "section": "Soccer scout LEAN totals/BTTS",
      "sport": "soccer",
-     "stat": "Gaziantep 1–2 Beşiktaş · 88' elapsed",
+     "stat": "Gaziantep 1–3 Beşiktaş · Final",
      "team": ""
     },
     {
-     "context": "The STRONG scorer leg landed at 56' to double the lead after Elmas 28'. Atalanta now sit on the win-by-2 margin; one more goal either way also lands Over 2.5.",
+     "context": "The STRONG scorer leg landed at 56' to double the lead after Elmas 28', and Scamacca's 90+1' third closed a 3–0 final. The one Atalanta read that died was STRONG BTTS — Genoa never scored.",
      "game": "Atalanta vs Genoa",
      "pct": 100,
      "player": "Nikola Krstović",
      "prop": "Anytime scorer (STRONG)",
      "section": "Soccer scout STRONG scorer",
      "sport": "soccer",
-     "stat": "1 goal · 56' · Atalanta 2–0 Genoa, 62' elapsed",
+     "stat": "1 goal · 56' · Atalanta 3–0 Genoa, Final",
      "team": "Atalanta"
     },
     {
@@ -12310,62 +12367,202 @@
      "sport": "soccer",
      "stat": "2 goals · 74', 78' · subbed on 69'",
      "team": "Beşiktaş"
+    },
+    {
+     "context": "LEAN moneyline landed, and Vlahović's 90+3' goal restored the win-by-2 margin Hansen's 87' strike had cut. Final 1–3.",
+     "game": "Gaziantep vs Beşiktaş",
+     "pct": 100,
+     "player": "Beşiktaş",
+     "prop": "Moneyline / win-by-2 (LEAN)",
+     "section": "Soccer scout LEAN moneyline",
+     "sport": "soccer",
+     "stat": "Gaziantep 1–3 Beşiktaş · Final",
+     "team": "Beşiktaş"
+    },
+    {
+     "context": "Scouted OUT, then confirmed starting at the lock and capped LEAN at most as just-returned — he scored the 90+3' sealer. A capped pregame name landing, not an off-radar find.",
+     "game": "Gaziantep vs Beşiktaş",
+     "pct": 100,
+     "player": "Dušan Vlahović",
+     "prop": "Anytime scorer (lock-capped LEAN)",
+     "section": "Soccer lock — just-returned, capped LEAN",
+     "sport": "soccer",
+     "stat": "1 goal · 90+3' · Gaziantep 1–3 Beşiktaş, Final",
+     "team": "Beşiktaş"
+    },
+    {
+     "context": "Scamacca's 90+1' third goal landed Over 2.5 and the win-by-2 margin at the final whistle. The flip side stands: STRONG BTTS died with Genoa scoreless.",
+     "game": "Atalanta vs Genoa",
+     "pct": 100,
+     "player": "Atalanta vs Genoa",
+     "prop": "Over 2.5 (LEAN) / Atalanta win-by-2",
+     "section": "Soccer scout LEAN total",
+     "sport": "soccer",
+     "stat": "Atalanta 3–0 Genoa · Final",
+     "team": ""
+    },
+    {
+     "context": "Scored 15 seconds after Giroux's opener to make it 2–0 inside seven minutes; Dahlin's P2 reply cut it to 2–1, but the carded goals-board name landed early, with his assists/SOG top-prop rows still live.",
+     "game": "BUF @ OTT",
+     "pct": 100,
+     "player": "Tim Stützle",
+     "prop": "Anytime goal / 1+ point",
+     "section": "Ice goals board / top props",
+     "sport": "hockey",
+     "stat": "1 goal · P1 6:46 · OTT 2–1 BUF, P2 at check",
+     "team": "OTT"
+    },
+    {
+     "context": "The joint-top Juventus scorer candidate landed at 35' (McKennie assist) to break the deadlock — a carded scorer name, not off-radar. Varela's Monza scorer leg is scoreless so far.",
+     "game": "Juventus vs Monza",
+     "pct": 100,
+     "player": "Nick Woltemade",
+     "prop": "Anytime scorer (~25% analyst est.)",
+     "section": "Soccer scorer candidates",
+     "sport": "soccer",
+     "stat": "1 goal · 35' · Juventus 1–0 Monza, 39' at check",
+     "team": "Juventus"
+    },
+    {
+     "context": "With Belloumi benched, Hull scoring narrowed to McBurnie pregame — he converted the 21' penalty after Kinsky's 10' own goal to make it 2–0. The LEAN scorer leg landed inside 21 minutes.",
+     "game": "Hull City vs Tottenham Hotspur",
+     "pct": 100,
+     "player": "Oli McBurnie",
+     "prop": "Anytime scorer (LEAN)",
+     "section": "Soccer scout LEAN scorer",
+     "sport": "soccer",
+     "stat": "1 goal · 21' penalty · Hull City 2–0 Tottenham, 24' at check",
+     "team": "Hull City"
+    },
+    {
+     "context": "Dahlin's early-P2 goal (Kulich + Zucker assists) cut Ottawa's 2–0 lead to 2–1 and landed his YELLOW goals-board row. His separate assists o0.5 row still needs an assist — a goal alone does not clear it.",
+     "game": "BUF @ OTT",
+     "pct": 100,
+     "player": "Rasmus Dahlin",
+     "prop": "Anytime goal / 1+ point (YELLOW goals board)",
+     "section": "Ice goals board / assists board",
+     "sport": "hockey",
+     "stat": "1 goal · P2 3:22 · OTT 2–1 BUF, P2 at check",
+     "team": "BUF"
     }
    ],
    "offRadar": [
     {
-     "context": "On at 85', scored at 88' to make it 1–2 — verified absent from the day's pregame pool in data.json. His goal landed BTTS/Over for the carded reads and cut Beşiktaş win-by-2.",
+     "context": "On at 85', scored at 87' to make it 1–2 — verified absent from the day's pregame pool in data.json. His goal landed BTTS/Over for the carded reads; Vlahović's 90+3' third later restored Beşiktaş win-by-2.",
      "game": "Gaziantep vs Beşiktaş",
      "pct": 100,
      "player": "Sontje Hansen",
      "prop": "Anytime scorer",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal · 88' · subbed on 85'",
+     "stat": "1 goal · 87' · subbed on 85'",
      "team": "Gaziantep"
+    },
+    {
+     "context": "On for Krstović at 87', scored at 90+1' (Rowe assist) to close the 3–0 final — verified absent from the day's pregame pool in data.json. His goal is the one that landed the carded Over 2.5 / win-by-2 reads.",
+     "game": "Atalanta vs Genoa",
+     "pct": 100,
+     "player": "Gianluca Scamacca",
+     "prop": "Anytime scorer",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · 90+1' · on at 87' for Krstović",
+     "team": "Atalanta"
+    },
+    {
+     "context": "Opened the scoring (Chabot + Greig assists) before Stützle doubled it 15 seconds later; Dahlin cut it to 2–1 early in P2 — verified absent from the day's pregame pool in data.json.",
+     "game": "BUF @ OTT",
+     "pct": 100,
+     "player": "Claude Giroux",
+     "prop": "Anytime goal",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · P1 6:31 opener · OTT 2–1 BUF, P2 at check",
+     "team": "OTT"
     }
    ],
-   "overperforming": [],
+   "overperforming": [
+    {
+     "context": "Carded pregame on the assists board (7 assists, anchors to Roberto Fernández) — instead he scored the 16' opener off Roberto's assist. Role flip, not off-radar: the supply man finished the chance.",
+     "game": "Espanyol vs Celta Vigo",
+     "pct": 100,
+     "player": "Javi Hernández",
+     "prop": "Anytime scorer (carded as assist anchor)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "1 goal · 16' · Espanyol 1–0 Celta Vigo, 23' at check",
+     "team": "Espanyol"
+    }
+   ],
    "trendingDown": [
     {
-     "context": "Still a one-team ask: STRONG BTTS hinges entirely on a Genoa goal in the final ~28 minutes. Atalanta have done their half twice over; Genoa have 7 shots, 2 on target so far.",
+     "context": "Dead at the final whistle: STRONG BTTS needed any Genoa goal and Genoa never scored in a 3–0 loss, even as Over 2.5, win-by-2 and the Krstović STRONG scorer all landed. The day's clearest script miss so far.",
      "game": "Atalanta vs Genoa",
      "pct": 50,
      "player": "Atalanta vs Genoa",
-     "prop": "BTTS Yes (STRONG)",
+     "prop": "BTTS Yes (STRONG) — DEAD",
      "section": "Soccer scout STRONG BTTS",
      "sport": "soccer",
-     "stat": "Atalanta 2–0 · 62' elapsed, Genoa scoreless",
+     "stat": "Atalanta 3–0 Genoa · Final, Genoa scoreless",
      "team": ""
+    },
+    {
+     "context": "The 1–1 draw-LIVE, low-total read is in trouble early: Hull lead 2–0 inside 21 minutes. A draw now needs two Tottenham goals; Belloumi benched had narrowed Hull scoring to McBurnie, and he has the penalty goal already.",
+     "game": "Hull City vs Tottenham Hotspur",
+     "player": "Hull City vs Tottenham Hotspur",
+     "prop": "Draw LIVE / low-total shape — breaking",
+     "section": "Soccer scout draw LIVE / Over 2.5 AGAINST",
+     "sport": "soccer",
+     "stat": "Hull City 2–0 Tottenham · 24' at check",
+     "team": ""
+    },
+    {
+     "context": "In-match injury flagged at 10' in a scoreless start — his assist-anchor row is at risk if he cannot continue; no substitution confirmed at check, so this is a watch flag, not a dead leg. Pavlidis fire scorer leg scoreless early.",
+     "game": "Benfica vs SC Braga",
+     "player": "Gianluca Prestianni",
+     "prop": "Assist anchor (4 assists)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "Injury noted 10' · Benfica 0–0 Braga at check",
+     "team": "Benfica"
     }
    ],
    "trendingUp": [
     {
-     "context": "LEAN moneyline leads late but Hansen's 88' goal killed the win-by-2 margin — now just protecting a one-goal lead through stoppage time.",
-     "game": "Gaziantep vs Beşiktaş",
-     "pct": 100,
-     "player": "Beşiktaş",
-     "prop": "Moneyline (LEAN)",
-     "section": "Soccer scout LEAN moneyline",
+     "context": "Woltemade's 35' goal flipped the early pace: the LEAN NO clean-sheet script still holds with Monza scoreless, and win-by-2 now needs one more Juventus goal. Over 2.5 LEAN still needs two more goals in ~51 minutes.",
+     "game": "Juventus vs Monza",
+     "player": "Juventus vs Monza",
+     "prop": "BTTS No (LEAN NO) / Juventus win-by-2 (LEAN)",
+     "section": "Soccer scout LEAN BTTS NO / win-by-2",
      "sport": "soccer",
-     "stat": "Gaziantep 1–2 Beşiktaş · 88' elapsed",
-     "team": "Beşiktaş"
+     "stat": "Juventus 1–0 Monza · 39' at check",
+     "team": ""
     },
     {
-     "context": "Two goals in with ~28 minutes left: Over 2.5 needs one more goal from either side, and the win-by-2 margin is currently in hand. Genoa goal would land both Over and BTTS but cut the margin.",
-     "game": "Atalanta vs Genoa",
-     "pct": 80,
-     "player": "Atalanta vs Genoa",
-     "prop": "Over 2.5 (LEAN) / Atalanta win-by-2",
-     "section": "Soccer scout LEAN total",
+     "context": "Javier Hernandez 16' (Roberto Fernandez assist) puts the game exactly on the scout's most-likely 1–0 scoreline, with the LEAN NO / Over-AGAINST reads on pace early. Roberto's LEAN scorer leg is still scoreless — the assist is supply, not the leg.",
+     "game": "Espanyol vs Celta Vigo",
+     "player": "Espanyol vs Celta Vigo",
+     "prop": "BTTS No (LEAN NO) / Espanyol 1–0 shape",
+     "section": "Soccer scout LEAN BTTS NO / draw LIVE",
      "sport": "soccer",
-     "stat": "Atalanta 2–0 · 62' elapsed",
+     "stat": "Espanyol 1–0 Celta Vigo · 23' at check",
+     "team": ""
+    },
+    {
+     "context": "Two goals in 21 minutes (Kinsky own goal, McBurnie penalty) put Over 2.5 one goal away and break the pregame low-total / draw-LIVE 1–1 shape. BTTS LEAN YES still needs a Tottenham goal; Hull's clean sheet so far is the other half of the script break.",
+     "game": "Hull City vs Tottenham Hotspur",
+     "pct": 67,
+     "player": "Hull City vs Tottenham Hotspur",
+     "prop": "Over 2.5 — against the pregame AGAINST read",
+     "section": "Soccer scout Over 2.5 AGAINST / draw LIVE",
+     "sport": "soccer",
+     "stat": "Hull City 2–0 Tottenham · 24' at check",
      "team": ""
     }
    ]
   },
-  "source": "Live score snapshots checked ~1:50 PM ET via Sportradar live results (Gaziantep 1-2 Beşiktaş, 88-89' elapsed, Oh Hyeon-gyu 74'/78', Sontje Hansen 88'; Atalanta 2-0 Genoa, 62' elapsed, Elmas 28', Krstović 56'; Queens 89-85 Sacred Heart, Final) + College Action scout 2026-12-14 + soccer scout/lock + dashboard data.json pregame sections (off-radar verified against it: Hansen absent). Pending: Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 1:35 PM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T13:50:00-05:00"
+  "source": "Live score snapshots checked ~3:24–3:26 PM ET via Sportradar live results (OTT 2-1 BUF, P2 ~9:19 left — Giroux 6:31 + Stützle 6:46 P1, Dahlin 3:22 P2; Juventus 1-0 Monza, 39' — Woltemade 35', McKennie assist; Hull City 2-0 Tottenham, 24' — Kinsky own goal 10', McBurnie penalty 21'; Espanyol 1-0 Celta Vigo, 23' — Javier Hernandez 16', Roberto Fernandez assist; Benfica 0-0 SC Braga, 10', Prestianni injury noted 10'; Atalanta 3-0 Genoa Final; Gaziantep 1-3 Beşiktaş Final; Queens 89-85 Sacred Heart Final) + soccer scout/lock (2:04 PM ET XI lock) + Ice scout + College Action scout + dashboard data.json pregame sections (off-radar verified against it excluding this live board: Hansen, Scamacca, Giroux absent; Stützle, Dahlin, Woltemade, McBurnie and Javi Hernández were all carded pregame). Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; no new dead/inactive carded leg at this check (Prestianni in-match injury noted, assist-anchor only; known carried gap from the 2:35 PM MNF primer: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T15:26:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -14890,5 +15087,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T14:02:25.376478-05:00"
+ "updatedAt": "2026-12-14T15:39:59.745793-05:00"
 }
