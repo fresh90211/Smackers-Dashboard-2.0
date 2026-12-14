@@ -2684,7 +2684,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-14T16:41:07",
+    "asOf": "2026-12-14T16:50:47",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -4497,7 +4497,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 12 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 0 trending up, 1 trending down, 0 off-radar. As of 11:52 AM ET check — Queens @ Sacred Heart at halftime break, rest of Monday slate pending",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -9610,10 +9610,10 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 11:21 AM ET check — Queens @ Sacred Heart early 1st half, rest of Monday slate pending",
+  "asOfLabel": "As of 11:52 AM ET check — Queens @ Sacred Heart at halftime break, rest of Monday slate pending",
   "counts": {
    "hit": 0,
-   "offRadar": 1,
+   "offRadar": 0,
    "overperforming": 0,
    "trendingDown": 1,
    "trendingUp": 0
@@ -9623,12 +9623,12 @@
    {
     "game": "Queens @ Sacred Heart",
     "sport": "college",
-    "state": "Queens 21–10 Sacred Heart · H1 11:35 left (feed snapshot ~11:20 AM ET)"
+    "state": "Queens 37–34 Sacred Heart · H1 0:18 left / halftime break (feed snapshot ~11:51 AM ET)"
    },
    {
     "game": "Gaziantep vs Beşiktaş",
     "sport": "soccer",
-    "state": "12:00 PM ET · XIs confirmed, not in play"
+    "state": "12:00 PM ET · XIs confirmed, not in play at check"
    },
    {
     "game": "Atalanta vs Genoa",
@@ -9644,36 +9644,25 @@
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
   "sections": {
    "hit": [],
-   "offRadar": [
-    {
-     "context": "Queens 21–10 Sacred Heart H1 — early scoring leader in a low-total start; player not carded pregame (College Action is game leans only).",
-     "game": "Queens @ Sacred Heart",
-     "player": "Caleb Jones",
-     "prop": "Points",
-     "section": "Not carded pregame",
-     "sport": "college",
-     "stat": "7 pts early H1 (team high)",
-     "team": "Queens"
-    }
-   ],
+   "offRadar": [],
    "overperforming": [],
    "trendingDown": [
     {
-     "context": "Early pace ~148 total vs 167.5 line — Sacred Heart held to 10 in first 8:25; over needs a major pace jump. Queens (road fav -5.5) up 11 early, so the Sacred Heart upset watch is also fading.",
+     "context": "Halftime pace ~142 total vs 167.5 line — over needs a much faster second half (97+ pts). Queens' early 11-point lead is down to 3, so the Sacred Heart upset watch is live again, but the total is the clear trending-down leg.",
      "game": "Queens @ Sacred Heart",
-     "pct": 19,
+     "pct": 42,
      "player": "Queens @ Sacred Heart",
      "prop": "Over 167.5",
      "section": "College Action YELLOW total",
      "sport": "college",
-     "stat": "31 total pts · Queens 21–10, H1 11:35 left",
+     "stat": "71 total pts · Queens 37–34, H1 0:18 left",
      "team": ""
     }
    ],
    "trendingUp": []
   },
-  "source": "Live score/box-score snapshot checked ~11:19-11:21 AM ET (Queens 21-10 Sacred Heart, H1 11:35 left on feed); College Action scout 2026-12-14 + soccer scout/lock (Gaziantep-Besiktas XI confirmed 11:04 AM ET) + dashboard data.json pregame sections (off-radar verified against it). Pending: Gaziantep-Besiktas 12:00 PM ET, Atalanta-Genoa 12:30 PM ET, Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:04 AM ET) applied by builder. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T11:21:00-05:00"
+  "source": "Live score snapshot checked ~11:50-11:52 AM ET (Queens 37-34 Sacred Heart, H1 0:18 left on feed, halftime imminent); College Action scout 2026-12-14 + soccer scout/lock (Gaziantep-Besiktas XI confirmed 11:04 AM ET) + dashboard data.json pregame sections (off-radar verified against it). Pending: Gaziantep-Besiktas 12:00 PM ET, Atalanta-Genoa 12:30 PM ET, Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:39 AM ET) applied by builder. No live book lines verified at this check — no live prices shown. No verified updated player box score at this check, so no off-radar player row shown.",
+  "updatedAt": "2026-12-14T11:52:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -12198,5 +12187,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T11:40:25.217212-05:00"
+ "updatedAt": "2026-12-14T11:50:05.133895-05:00"
 }
