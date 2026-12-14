@@ -2684,7 +2684,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-14T17:02:32",
+    "asOf": "2026-12-14T17:21:05",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -4475,7 +4475,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 353,
+  "buildNumber": 354,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Tuten (injuryWatch)",
@@ -4497,7 +4497,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 0 hit, 0 trending up, 1 trending down, 0 off-radar. As of 11:52 AM ET check — Queens @ Sacred Heart at halftime break, rest of Monday slate pending",
+  "releaseNotes": "Smackers Live updated — 0 hit, 0 trending up, 2 trending down, 0 off-radar. As of 12:20 PM ET check — Queens @ Sacred Heart in 2nd half, Gaziantep–Beşiktaş scoreless early, Atalanta–Genoa XIs confirmed",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -9610,12 +9610,12 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 11:52 AM ET check — Queens @ Sacred Heart at halftime break, rest of Monday slate pending",
+  "asOfLabel": "As of 12:20 PM ET check — Queens @ Sacred Heart in 2nd half, Gaziantep–Beşiktaş scoreless early, Atalanta–Genoa XIs confirmed",
   "counts": {
    "hit": 0,
    "offRadar": 0,
    "overperforming": 0,
-   "trendingDown": 1,
+   "trendingDown": 2,
    "trendingUp": 0
   },
   "date": "2026-12-14",
@@ -9623,17 +9623,17 @@
    {
     "game": "Queens @ Sacred Heart",
     "sport": "college",
-    "state": "Queens 37–34 Sacred Heart · H1 0:18 left / halftime break (feed snapshot ~11:51 AM ET)"
+    "state": "Queens 49–44 Sacred Heart · H2 15:33 left (feed snapshot ~12:20 PM ET)"
    },
    {
     "game": "Gaziantep vs Beşiktaş",
     "sport": "soccer",
-    "state": "12:00 PM ET · XIs confirmed, not in play at check"
+    "state": "0–0 · 17' elapsed (feed snapshot ~12:20 PM ET)"
    },
    {
     "game": "Atalanta vs Genoa",
     "sport": "soccer",
-    "state": "12:30 PM ET · not in play"
+    "state": "12:30 PM ET · XIs confirmed (Krstović starts), not in play at check"
    },
    {
     "game": "PIT @ JAX",
@@ -9648,21 +9648,32 @@
    "overperforming": [],
    "trendingDown": [
     {
-     "context": "Halftime pace ~142 total vs 167.5 line — over needs a much faster second half (97+ pts). Queens' early 11-point lead is down to 3, so the Sacred Heart upset watch is live again, but the total is the clear trending-down leg.",
+     "context": "Still behind full-game pace (56% of the line with ~61% of the game gone; needs 75 pts in 15:33), but the second half opened fast — 22 pts in the first 4:27 of H2 after a 71-point first half — so the over is back within reach if that H2 rate holds. Queens' lead is 5; the Sacred Heart upset watch (WATCH only pregame) is still live but Queens control the game.",
      "game": "Queens @ Sacred Heart",
-     "pct": 42,
+     "pct": 56,
      "player": "Queens @ Sacred Heart",
      "prop": "Over 167.5",
      "section": "College Action YELLOW total",
      "sport": "college",
-     "stat": "71 total pts · Queens 37–34, H1 0:18 left",
+     "stat": "93 total pts · Queens 49–44, H2 15:33 left",
+     "team": ""
+    },
+    {
+     "context": "Scoreless through 17' is a mild early drag on the Over 2.5 LEAN and BTTS LEAN YES, not a kill — Beşiktaş' profile is late scoring (10 of 34 league goals 76'+) and Gaziantep scoring was always the BTTS question (1 goal in L5). Beşiktaş LEAN moneyline / weak win-by-2 unchanged in direction with Vlahović starting (just-returned cap; Oh benched, his scorer leg already dead as a starter leg).",
+     "game": "Gaziantep vs Beşiktaş",
+     "pct": 0,
+     "player": "Gaziantep vs Beşiktaş",
+     "prop": "Over 2.5 / BTTS Yes",
+     "section": "Soccer scout LEAN totals/BTTS",
+     "sport": "soccer",
+     "stat": "0–0 · 17' elapsed",
      "team": ""
     }
    ],
    "trendingUp": []
   },
-  "source": "Live score snapshot checked ~11:50-11:52 AM ET (Queens 37-34 Sacred Heart, H1 0:18 left on feed, halftime imminent); College Action scout 2026-12-14 + soccer scout/lock (Gaziantep-Besiktas XI confirmed 11:04 AM ET) + dashboard data.json pregame sections (off-radar verified against it). Pending: Gaziantep-Besiktas 12:00 PM ET, Atalanta-Genoa 12:30 PM ET, Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:39 AM ET) applied by builder. No live book lines verified at this check — no live prices shown. No verified updated player box score at this check, so no off-radar player row shown.",
-  "updatedAt": "2026-12-14T11:52:00-05:00"
+  "source": "Live score snapshots checked ~12:20 PM ET (Queens 49-44 Sacred Heart, H2 15:33 left; Gaziantep 0-0 Beşiktaş, 17' elapsed); College Action scout 2026-12-14 + soccer scout/lock (Gaziantep-Beşiktaş XI confirmed 11:04 AM ET; Atalanta-Genoa confirmed XIs ~11:45 AM ET — Krstović, Zalewski, Sportiello, Bijlow, Osmajić all start, so carded reads stand) + dashboard data.json pregame sections (off-radar verified against it). Pending: Atalanta-Genoa 12:30 PM ET, Juventus-Monza 2:45 PM ET, Hull-Tottenham + Espanyol-Celta 3:00 PM ET, Benfica-Braga 3:15 PM ET, Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; NBA/NHL scouts not yet run today. Dynamic adjustments + injury watch dated 2026-12-14 (updated 11:39 AM ET) applied by builder; no new dead/inactive carded leg at this check. No live book lines verified at this check — no live prices shown. No verified updated player box score at this check, so no off-radar player row shown.",
+  "updatedAt": "2026-12-14T12:20:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -12187,5 +12198,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T12:01:42.755016-05:00"
+ "updatedAt": "2026-12-14T12:20:26.109696-05:00"
 }
