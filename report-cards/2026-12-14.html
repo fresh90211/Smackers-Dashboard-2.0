@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 14, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow">Monday · Dec 14, 2026 · Official report card · NBA spotlight</div>
+<h1>Six of seven.<br><em>One leg killed two slips.</em></h1>
+<p class="sub">The NBA Lock Party (+576) went 6-for-7 and the only DNA combo published — Value 1 (+319) — went 2-for-3. Both died on the same leg: Pelle Larsson PRA o14.5 landed 12, while both hockey assist legs (Celebrini 2 assists, Draisaitl 1) hit. Giannis, the lone NBA GREEN, went for 51 PRA. MNF Deep Dive also went 3-for-4, dead on Jaylen Warren's 13 rush attempts vs o13.5. Soccer totals were perfect again; the 🔥 scorer Pavlidis blanked.</p>
+<div class="score">
+<div class="stat bad"><b>0 / 1</b><span>DNA combos cashed<br>Value 1 +319 · 2/3 legs · no Bando published</span></div>
+<div class="stat warn"><b>6 / 7</b><span>NBA Lock Party +576<br>dead on Larsson 12 PRA</span></div>
+<div class="stat good"><b>7 / 11</b><span>NBA top props hit<br>GREEN 1/1 · YELLOW 6/10 · Top 10 empty</span></div>
+<div class="stat warn"><b>3 / 4</b><span>MNF Deep Dive +788<br>JAX 27–9 PIT · Warren 13 att</span></div>
+</div>
+</header>
+
+<section><h2>DNA hidden misses</h2>
+<p class="lede">Only one DNA combo was published for Dec 14 — a thin, honest board, not padded. The hidden miss is the leg it shared with the Lock Party.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">2-of-3 · DNA Value 1 +319 · also killed Lock Party</div><h3>Larsson 12, needed 15</h3>
+<p>Pelle Larsson finished 7 pts / 2 reb / 3 ast = <b>12 PRA</b> in MIA's 125–120 win at CHI — 2.5 short of o14.5. Macklin Celebrini (2 assists, SJS 5–2 VAN) and Leon Draisaitl (1 assist, EDM 1–4 MTL) both delivered. The same Larsson leg was the only miss in the 7-leg NBA Lock Party.</p>
+<p class="killer">Killer leg: Larsson PRA o14.5 — one leg, two dead slips. Shared-leg concentration, said plainly.</p></div>
+<div class="miss"><div class="tag">3-of-4 · MNF Deep Dive +788</div><h3>Warren 13 attempts, needed 14</h3>
+<p>Jaylen Warren carried <b>13</b> times (42 yd) vs o13.5 attempts. Freiermuth 52 rec yd, Meyers 9 catches / 88 yd / 1 TD, and Rudolph 19 completions all hit around him in JAX's 27–9 win.</p>
+<p class="killer">Killer leg: Warren rush attempts o13.5 — one more carry and the Deep Dive cashes.</p></div>
+<div class="miss"><div class="tag">GREEN SOGs both missed by one</div><h3>Thompson 1 · Guenther 1</h3>
+<p>Both hockey GREEN top props were SOG o1.5 and both landed exactly <b>1 shot</b> — Tage Thompson (BUF 4–3 OTT) and Dylan Guenther (UTA 3–2 COL, though he scored). The YELLOW SOG/assist rows underneath went 9-for-12.</p>
+<p class="killer">Strict GREEN bar, one shot short twice — priors, not promises.</p></div>
+<div class="miss"><div class="tag">🔥 scorer blanked</div><h3>Pavlidis 0 in a 3–2</h3>
+<p>Vangelis Pavlidis, the slate's only 🔥 scorer, did not score in Benfica's 3–2 win over Braga — Schjelderup, Echeverri and Palhinha (90+5') did. Pau Víctor, carded at ~30%, scored for Braga.</p>
+<p class="killer">Top tier missed on a five-goal game; the totals read was right, the name was wrong.</p></div>
+</div>
+<div class="combo"><div class="combo-head"><span>DNA Value 1 +319</span><span class="verdict missv">❌ DEAD · 2/3</span></div>
+<div class="legs"><span class="leg n">Larsson PRA o14.5 — 12 ❌</span><span class="leg y">Celebrini assist — 2 ✅</span><span class="leg y">Draisaitl assist — 1 ✅</span></div>
+<p>No Bando groups and no other Value slips were published Dec 14 — empty by design on a 5-game hockey / Monday slate, never padded. The Dec 10–12 This-Week Bando groups also graded miss overnight (their legs were Dec 13 NFL, already recapped on the Dec 13 card); one Dec 10 Value row remains pending/unmatched in the grader and is labeled as such, not guessed.</p></div>
+</section>
+
+<section><h2>NBA spotlight — GREEN cashed, Lock Party near-missed</h2>
+<p class="lede">Finals: CHA 110–99 TOR · BKN 108–106 DET · ORL 133–101 PHI · BOS 134–103 WAS · MIA 125–120 CHI · DAL 119–104 MIL · MEM 135–129 GSW · NYK 113–107 HOU · PHX 124–106 ATL · MIN 119–115 UTA · LAL 111–103 NOP. All 11 verified final (ESPN).</p>
+<p class="lede">Top 10 honestly empty, unpadded — all 11 pool rows died on book lines / script gate / fair_p floor. Top props <b>7/11</b>: lone GREEN Giannis PRA o35.5 went for <b>51</b> (28/13/10); YELLOWs 6/10 — Barnes 41 PRA, Grimes 32, da Silva 17 pts / 27 PRA, Fears 20 PRA (by half a point), Okongwu 18 pts hit; Larsson 12, Naji Marshall 3, Wiggins 6, Caldwell-Pope 9 PRA missed. Gate-passing Edge board: GREEN/YELLOW 7/11, RED rows 16/37 graded (4 unmatched/DNP excluded, not guessed).</p>
+<p class="lede"><b>Lock Party +576 went 6/7</b> — Giannis, Barnes, Fears, da Silva, Okongwu and Grimes all hit; Larsson alone killed it. Probability pass, not a value screen. Honest flag: the model's game leans went just <b>3/11</b> (BKN, NYK, MEM) — the prop floors held up far better than the side reads tonight.</p>
+</section>
+
+<section><h2>MNF — JAX 27–9 PIT</h2>
+<p class="lede">Deep Dive <b>3/4</b> (Warren, above). Scout volume reads mostly landed: Tuten 20 att / 79 yd / 1 TD, Meyers 9 rec / 88 yd / 1 TD, Freiermuth 52 yd. Rudolph 231 pass yd / 0 TD missed his high rungs; Lawrence 175 yd — the stay-away was right. Total 36 stayed under the 38.5 market; JAX covered -6.5 comfortably. Metcalf 3 rec / 91 yd — the rec-yards stay-away missed, the receptions stay-away hit.</p>
+</section>
+
+<section><h2>Hockey — assists carried, goals mixed</h2>
+<p class="lede">Finals: BUF 4–3 OTT · PHI 4–3 FLA · MTL 4–1 EDM · UTA 3–2 COL · SJS 5–2 VAN. All 5 verified final (NHL API, OFF).</p>
+<p class="lede">Assists board <b>6/8</b> (GREEN 2/3 — Celebrini + Draisaitl hit, McDavid blanked on assists though he scored; YELLOW 4/5, Hutson the miss). Goals board <b>7/19</b> unique (GREEN 1/3 — McDavid hit, Celebrini + Caufield missed; YELLOW 6/16). Top props: GREEN 0/2 (both SOG by one shot), YELLOW 9/12, RED 7/17. Moneyline leans: GREEN SJS cashed 5–2; YELLOW COL lost 2–3. Long Shots: none published under the tightened Dec 14 rule — empty, not padded. All-Star rows who played: Caufield, McDavid (goal ✅), Celebrini — MacKinnon OUT-flagged and correctly excluded. Goalies as named in net: Ellis (W), Ersson, Schmid, Woll (W), Levi, Dobes (W), Vejmelka (W), Wedgewood, Lankinen, Askarov (W).</p>
+</section>
+
+<section><h2>Soccer + College</h2>
+<p class="lede">Soccer (analyst tiers only). Finals: Gaziantep 1–3 Beşiktaş · Atalanta 3–0 Genoa · Juventus 1–2 Monza · Hull 2–0 Tottenham · Espanyol 1–1 Celta · Benfica 3–2 Braga. All 6 verified full-time (ESPN).</p>
+<p class="lede"><b>Totals ladder perfect again: Over 2.5 STRONG 1/1, LEAN 3/3, AGAINST 2/2.</b> Scorers 5/10 — Krstović (STRONG), Oh Hyeon-gyu (brace), McBurnie (pen), Pau Víctor and Woltemade hit; 🔥 Pavlidis, Varela, Roberto Fernández, Prestianni and Miretti missed. Moneylines: STRONG 1/2 (Benfica ✅, Juventus ❌ at home to Monza), LEAN 2/3 (Beşiktaş + Atalanta ✅, Tottenham ❌ at Hull). BTTS: STRONG Atalanta–Genoa ❌ (3–0 shutout), LEAN YES 2/3, LEAN NO 0/2. Win-by-2 LEAN 1/3 (Beşiktaş only). Draw LIVE 1/2 (Espanyol 1–1 ✅, Hull ❌). GK-saves HIGH rows stay pending by rule — no numeric band is invented.</p>
+<p class="lede"><b>College YELLOW leans 2/3</b> — Queens/Sacred Heart Over 167.5 ✅ (174) and Winthrop/Wyoming Over 160.5 ✅ (167); UT Martin ML ❌, upset at home 65–72 to Northwestern State. CFB empty by design.</p>
+</section>
+
+<section><h2>What's working / what's not</h2>
+<p class="lede"><b>Working:</b> NBA prop floors / Lock Party construction (6/7, and the GREEN Giannis leg smashed); hockey assist legs again (board 6/8, both DNA assist legs hit — third straight night assists out-convert goals); soccer totals ladder (perfect Dec 13 and Dec 14); MNF volume reads (Tuten/Meyers/Freiermuth); college totals leans.</p>
+<p class="lede"><b>Not working:</b> shared-leg concentration (Larsson killed DNA + Lock Party; Warren one carry short); NBA model side leans (3/11); hockey GREEN SOG + goals-board volume (GREEN goals 1/3, YELLOW goals 6/16); soccer favourite moneylines/BTTS NO reads (Juventus + Tottenham lost, LEAN NO 0/2) even while totals stay perfect.</p>
+<p class="lede">Tracker read: DNA Today combos Dec 10–14: 0/5, none, 1/5, 2/7, <b>0/1</b> — tonight's only combo was a 2-of-3 volume construction, in line with the Dec 12–13 cashes' shape; the miss was a single NBA PRA floor, not a TD/goal streak leg. Framework notes are proposals for Fresh — one night never carries a formula change, nothing auto-applies. Analysis only — no bets placed by Vision.</p>
+</section>
+
+<footer><p class="lede">Graded Dec 15 ~1:30 AM ET from verified finals only: NHL API (5/5 OFF), ESPN NBA (11/11 final), ESPN NFL MNF final, ESPN soccer (6/6 full-time), ESPN college basketball (3/3 final). GK-saves rows pending by rule. One Dec 10 DNA Value row still pending/unmatched in the grader — labeled, not guessed. Fresh's own slips: none confirmed placed for Dec 14, so none graded. Soccer analyst tiers only; hockey/NBA thresholds are uncalibrated priors, price-needed only.</p></footer>
+</div>
+</body></html>
