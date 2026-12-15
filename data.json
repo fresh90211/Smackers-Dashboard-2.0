@@ -5678,7 +5678,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-15T22:32:24",
+    "asOf": "2026-12-15T22:57:14",
     "date": "2026-12-15",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -9222,7 +9222,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 460,
+  "buildNumber": 462,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Raphinha (injuryWatch)",
@@ -9247,7 +9247,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 18 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 7 hit, 1 trending up, 6 trending down, 0 off-radar. As of ~5:56 PM ET check — Sevilla won pens 2–0 at Cartagena, Antequera won pens 4–2 vs Villarreal, Siena 25–25 at Monmouth late H1, Kennesaw–Tulsa bowl 7–7 Q1",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -15579,13 +15579,13 @@
   "today": "2026-12-15"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~5:05 PM ET check — Man City 5–0 Bradford FT, Barcelona 3–0 at Zaragoza FT, Bologna 1–1 Palermo (won 2–1 on pens), Cartagena 1–1 Sevilla in extra time, Antequera 1–1 Villarreal in extra time",
+  "asOfLabel": "As of ~5:56 PM ET check — Sevilla won pens 2–0 at Cartagena, Antequera won pens 4–2 vs Villarreal, Siena 25–25 at Monmouth late H1, Kennesaw–Tulsa bowl 7–7 Q1",
   "counts": {
-   "hit": 5,
+   "hit": 7,
    "offRadar": 0,
    "overperforming": 0,
-   "trendingDown": 5,
-   "trendingUp": 0
+   "trendingDown": 6,
+   "trendingUp": 1
   },
   "date": "2026-12-15",
   "games": [
@@ -15602,7 +15602,7 @@
    {
     "game": "FC Cartagena vs Sevilla FC",
     "sport": "soccer",
-    "state": "Cartagena 1–1 Sevilla · extra time — Bueno 42', Ribeiro 85' equalizer; weak LEAN ML dead in 90, tie alive in ET"
+    "state": "Cartagena 1–1 Sevilla · Sevilla won 2–0 on pens — Bueno 42', Ribeiro 85'; 90-min weak LEAN ML dead, BTTS Yes hit"
    },
    {
     "game": "Real Zaragoza vs FC Barcelona",
@@ -15612,7 +15612,7 @@
    {
     "game": "Antequera CF vs Villarreal CF",
     "sport": "soccer",
-    "state": "Antequera 1–1 Villarreal · extra time — Moreno 20', equalizer 61'; LEAN ML dead in 90, tie alive in ET"
+    "state": "Antequera 1–1 Villarreal · Antequera won 4–2 on pens — Moreno 20', Gene 61'; LEAN ML dead in 90, BTTS Yes hit"
    },
    {
     "game": "Manchester City vs Bradford City",
@@ -15627,7 +15627,7 @@
    {
     "game": "College Action (6 CBB + 2 bowls)",
     "sport": "college",
-    "state": "First tip 5:00 PM ET (Siena @ Monmouth) just underway — no verified score at check"
+    "state": "Siena 25–25 at Monmouth (H1 4:00 left) · Kennesaw 7–7 Tulsa bowl (Q1 6:32 left) · rest 7:00/9:00 PM ET pending"
    },
    {
     "game": "SAS @ CLE",
@@ -15702,6 +15702,28 @@
      "sport": "soccer",
      "stat": "Won 5–0 · FT vs Bradford",
      "team": "Manchester City"
+    },
+    {
+     "context": "Bueno 42' for Sevilla, Ribeiro 85' equalizer — BTTS LEAN YES hit; Over 2.5 dead at 2 goals.",
+     "game": "FC Cartagena vs Sevilla FC",
+     "pct": 100,
+     "player": "FC Cartagena vs Sevilla FC",
+     "prop": "BTTS Yes (LEAN YES)",
+     "section": "Soccer scout BTTS LEAN YES",
+     "sport": "soccer",
+     "stat": "Both scored · 1–1 after extra time",
+     "team": ""
+    },
+    {
+     "context": "Gerard Moreno 20', Gene 61' — BTTS LEAN YES and Over 1.5 STRONG hit; Over 2.5 LEAN dead at 2 goals.",
+     "game": "Antequera CF vs Villarreal CF",
+     "pct": 100,
+     "player": "Antequera CF vs Villarreal CF",
+     "prop": "BTTS Yes (LEAN YES) / Over 1.5 (STRONG)",
+     "section": "Soccer scout BTTS / totals ladder",
+     "sport": "soccer",
+     "stat": "Both scored · 1–1 after extra time",
+     "team": ""
     }
    ],
    "offRadar": [],
@@ -15728,23 +15750,23 @@
      "team": ""
     },
     {
-     "context": "Bueno 42' lead erased by Ribeiro 85' — 90-min weak LEAN ML dead; tie now in extra time.",
+     "context": "Bueno 42' lead erased by Ribeiro 85', scoreless extra time — 90-min weak LEAN ML dead, though Sevilla advanced on penalties.",
      "game": "FC Cartagena vs Sevilla FC",
      "player": "Sevilla FC",
      "prop": "Moneyline (weak LEAN)",
      "section": "Soccer scout weak LEAN moneyline",
      "sport": "soccer",
-     "stat": "Level 1–1 · extra time",
+     "stat": "Drew 1–1 · won 2–0 on pens",
      "team": "Sevilla FC"
     },
     {
-     "context": "Gerard Moreno 20' lead erased 61' after Akhomach missed 58' penalty — 90-min LEAN ML dead; tie now in extra time.",
+     "context": "Gerard Moreno 20' lead erased 61' after Akhomach missed 58' penalty, scoreless extra time, Antequera won shootout 4-2 — 90-min LEAN ML dead and Villarreal out.",
      "game": "Antequera CF vs Villarreal CF",
      "player": "Villarreal CF",
      "prop": "Moneyline (LEAN)",
      "section": "Soccer scout LEAN moneyline",
      "sport": "soccer",
-     "stat": "Level 1–1 · extra time",
+     "stat": "Drew 1–1 · lost 2–4 on pens",
      "team": "Villarreal CF"
     },
     {
@@ -15756,12 +15778,33 @@
      "sport": "soccer",
      "stat": "Drew 1–1 · won 2–1 on pens",
      "team": "Bologna"
+    },
+    {
+     "context": "Road favorite level late in the first half vs the -6.5 pregame spread, scoring pace well under the 167.5 total (total was WATCH/no-lean) — YELLOW ML alive but trending down, no separation from a 1-10 Monmouth side.",
+     "game": "Siena Saints @ Monmouth Hawks",
+     "player": "Siena Saints",
+     "prop": "Moneyline (YELLOW, -264 pregame)",
+     "section": "College Action YELLOW moneyline",
+     "sport": "college",
+     "stat": "Tied 25–25 · H1 4:00 left at Monmouth",
+     "team": "Siena Saints"
     }
    ],
-   "trendingUp": []
+   "trendingUp": [
+    {
+     "context": "Tulsa scored first (Damari Alston rushing TD, 13-play drive), Kennesaw answered to level it — upset ML read alive early vs Tulsa -4 pregame.",
+     "game": "Kennesaw State vs Tulsa (Salute to Veterans Bowl)",
+     "player": "Kennesaw State Owls",
+     "prop": "Moneyline upset (YELLOW, bowl coverage)",
+     "section": "College Action YELLOW moneyline (bowl coverage)",
+     "sport": "college",
+     "stat": "Tied 7–7 · Q1 6:32 left",
+     "team": "Kennesaw State Owls"
+    }
+   ]
   },
-  "source": "Live scores checked ~5:05 PM ET via Sportradar live feed: Man City 5-0 Bradford FT (O'Reilly 3', Lewis 33', Ait-Nouri 47', Cherki 51', Semenyo 53'; Pennington red 7'), Barcelona 3-0 at Zaragoza FT (Gabriel Jesus 7',42', Adeyemi 12'; Cancelo red 66'), Bologna 1-1 Palermo, Bologna won shootout 2-1 (Mbangula 35', Gabrielloni 62') — 90-min ML dead, tie won on pens, Cartagena 1-1 Sevilla in extra time (M. Bueno 42'; I. Ribeiro 85' equalizer), Antequera 1-1 Villarreal in extra time (Gerard Moreno 20', Antequera equalizer 61'; Akhomach missed pen 58'). Earlier finals stand: Real Betis 3-0 at Zamora, CE Europa 1-0 Málaga. College Action first tip Siena @ Monmouth 5:00 PM ET just underway/no verified score yet at check; pending NHL 11-game evening slate, NBA SAS @ CLE 8:00 PM and DEN @ POR 11:00 PM ET. Dynamic adjustments + injury watch dated 2026-12-15 (updated 4:40 PM ET) applied by builder. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-15T17:05:00-05:00"
+  "source": "Live scores checked ~5:56 PM ET via Sportradar live feed: Cartagena 1-1 Sevilla, Sevilla won shootout 2-0 (Bueno 42'; Ribeiro 85'); Antequera 1-1 Villarreal, Antequera won shootout 4-2 (Gerard Moreno 20', Gene 61'; Akhomach missed pen 58'); Siena 25-25 at Monmouth, H1 4:00 left; Kennesaw State 7-7 Tulsa, Q1 6:32 left, Tulsa ball 2nd & 10 at TLSA 25 (Tulsa scored first on Damari Alston rushing TD). Earlier soccer finals stand: Man City 5-0 Bradford, Barcelona 3-0 at Zaragoza, Bologna 1-1 Palermo (Bologna won 2-1 on pens), Real Betis 3-0 at Zamora, CE Europa 1-0 Malaga. Pending: College 7:00 PM ET tips (ETSU, UIC, Charlotte, Delaware), Colorado + North Texas bowl 9:00 PM ET, NHL 11-game evening slate, NBA SAS @ CLE 8:00 PM and DEN @ POR 11:00 PM ET. Dynamic adjustments + injury watch dated 2026-12-15 (updated 5:31 PM ET) applied by builder. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-15T17:56:23-05:00"
  },
  "soccer": {
   "assists": [
@@ -16608,5 +16651,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-15T17:31:58.571040-05:00"
+ "updatedAt": "2026-12-15T17:56:48.762702-05:00"
 }
