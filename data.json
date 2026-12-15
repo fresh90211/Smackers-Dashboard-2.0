@@ -2897,7 +2897,7 @@
     "goals": 13,
     "gp": 31,
     "ha": "A",
-    "inPlay": true,
+    "inPlay": false,
     "l10": 6,
     "l10a": 5,
     "l10g": 6,
@@ -3142,7 +3142,7 @@
    "games": {
     "BUF@OTT": "OFF",
     "EDM@MTL": "LIVE",
-    "FLA@PHI": "CRIT",
+    "FLA@PHI": "FINAL",
     "UTA@COL": "LIVE",
     "VAN@SJS": "PRE"
    },
@@ -3215,7 +3215,7 @@
      "g": "FLA@PHI",
      "goals": 13,
      "gp": 31,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 6,
      "light": "GREEN",
      "note": "G 13 · GP 31 · scored in 26% of games · L10 6 · 2.45 SOG/gm (≥2 SOG in 65% of games) · sh 17.1% · +250 Hard Rock (Dec 14 pull)",
@@ -3320,7 +3320,7 @@
      "g": "FLA@PHI",
      "goals": 12,
      "gp": 31,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 12 · GP 31 · scored in 26% of games · L10 2 · 2.32 SOG/gm (≥2 SOG in 65% of games) · sh 16.7% · +260 Hard Rock (Dec 14 pull)",
@@ -3404,7 +3404,7 @@
      "g": "FLA@PHI",
      "goals": 5,
      "gp": 25,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 5 · GP 25 · scored in 20% of games · L10 3 · 2.12 SOG/gm (≥2 SOG in 56% of games) · sh 9.4% · +260 Hard Rock (Dec 14 pull)",
@@ -3425,7 +3425,7 @@
      "g": "FLA@PHI",
      "goals": 9,
      "gp": 30,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 9 · GP 30 · scored in 20% of games · L10 2 · 2.17 SOG/gm (≥2 SOG in 53% of games) · sh 13.8% · +300 Hard Rock (Dec 14 pull)",
@@ -3446,7 +3446,7 @@
      "g": "FLA@PHI",
      "goals": 6,
      "gp": 32,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 6 · GP 32 · scored in 19% of games · L10 2 · 2.09 SOG/gm (≥2 SOG in 62% of games) · sh 9.0% · +300 Hard Rock (Dec 14 pull)",
@@ -3530,7 +3530,7 @@
      "g": "FLA@PHI",
      "goals": 5,
      "gp": 33,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 5 · GP 33 · scored in 15% of games · L10 2 · 1.52 SOG/gm (≥2 SOG in 42% of games) · sh 10.0% · +325 Hard Rock (Dec 14 pull)",
@@ -3939,7 +3939,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-15T02:39:18",
+    "asOf": "2026-12-15T03:02:25",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5870,7 +5870,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 397,
+  "buildNumber": 398,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5912,7 +5912,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 20 hit, 0 trending up, 10 trending down, 14 off-radar. As of 9:27 PM ET check — JAX 10–6 PIT Q2 (Dobbins TD), FLA tied PHI 3–3 P3, MTL 4–1 EDM end P2, CHA 106–91 TOR Q4 late, UT Martin ML dead final",
+  "releaseNotes": "Smackers Live updated — 21 hit, 0 trending up, 10 trending down, 15 off-radar. As of 10:02 PM ET check — JAX 17–6 PIT early Q3 (Tuten TD), PHI beat FLA 4–3 SO final, CHA/ORL/BKN finals, MTL 4–1 EDM P3",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -7992,7 +7992,7 @@
      "edge": 0.06,
      "fair": 0.734,
      "game": "NOP @ LAL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 25.87,
      "l15Hits": 12,
      "l15N": 15,
@@ -8040,7 +8040,7 @@
      "edge": -0.233,
      "fair": 0.703,
      "game": "NOP @ LAL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 19.87,
      "l15Hits": 9,
      "l15N": 15,
@@ -12307,11 +12307,11 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 9:27 PM ET check — JAX 10–6 PIT Q2 (Dobbins TD), FLA tied PHI 3–3 P3, MTL 4–1 EDM end P2, CHA 106–91 TOR Q4 late, UT Martin ML dead final",
+  "asOfLabel": "As of 10:02 PM ET check — JAX 17–6 PIT early Q3 (Tuten TD), PHI beat FLA 4–3 SO final, CHA/ORL/BKN finals, MTL 4–1 EDM P3",
   "counts": {
-   "hit": 20,
-   "offRadar": 14,
-   "overperforming": 3,
+   "hit": 21,
+   "offRadar": 15,
+   "overperforming": 4,
    "trendingDown": 10,
    "trendingUp": 0
   },
@@ -12320,57 +12320,57 @@
    {
     "game": "PIT @ JAX",
     "sport": "football",
-    "state": "JAX 10–6 PIT · Q2 5:49 left — Boswell 36-yd FG put PIT up 6–3, J.K. Dobbins 8-yd TD flipped it"
+    "state": "JAX 17–6 PIT · Q3 ~14:09 left — halftime 17–6; Dobbins TD then Tuten 5-yd wildcat TD Q2; PIT only two Boswell FGs"
    },
    {
     "game": "TOR @ CHA",
     "sport": "nba",
-    "state": "CHA 106–91 TOR · Q4 ~2:14 left — Barnes PRA o34.5 already hit; Charlotte closing it out"
+    "state": "CHA 110–99 TOR · Final — Barnes PRA o34.5 hit stands"
    },
    {
     "game": "PHI @ ORL",
     "sport": "nba",
-    "state": "ORL 116–85 PHI · Q4 8:37 left — da Silva 15/3/5 = 23 PRA, o14.5 hit; blowout"
+    "state": "ORL 133–101 PHI · Final — da Silva PRA o14.5 hit stands; blowout"
    },
    {
     "game": "BKN @ DET",
     "sport": "nba",
-    "state": "DET 100–97 BKN · Q4 3:07 left — tight finish"
+    "state": "BKN 108–106 DET · Final — Brooklyn flipped DET 100–97 Q4 lead late"
    },
    {
     "game": "WAS @ BOS",
     "sport": "nba",
-    "state": "BOS 99–69 WAS · Q3 2:09 left — blowout script"
+    "state": "BOS ~121–91 WAS · Q4 ~5:27 left — blowout script, not called final"
    },
    {
     "game": "MIA @ CHI",
     "sport": "nba",
-    "state": "MIA 74–57 CHI · Halftime — Miami flipped the Q1 deficit and pulled away"
+    "state": "MIA 102–90 CHI · End Q3"
    },
    {
     "game": "GSW @ MEM",
     "sport": "nba",
-    "state": "MEM 71–69 GSW · Q3 10:25 left — Curry + Coward 15 Q1 pts each"
+    "state": "MEM 99–94 GSW · Q3 0:34 left"
    },
    {
     "game": "MIL @ DAL",
     "sport": "nba",
-    "state": "MIL 59–56 DAL · Q3 7:46 left"
+    "state": "DAL 98–80 MIL · Q4 7:29 left — Dallas flipped halftime deficit"
    },
    {
     "game": "NYK @ HOU",
     "sport": "nba",
-    "state": "NYK 49–39 HOU · Q2 7:01 left"
+    "state": "HOU 56–55 NYK · Halftime / start Q3 — Houston flipped NYK Q1 lead"
    },
    {
     "game": "FLA @ PHI",
     "sport": "hockey",
-    "state": "FLA 3–3 PHI · P3 6:37 left — Florida scored twice in P3 to tie after trailing 3–1; Michkov/Zegras/Tippett hits stand"
+    "state": "PHI 4–3 FLA · Final/SO — Florida tied 3–3 in P3, Philadelphia won shootout 1–0; Michkov/Zegras/Tippett hits stand"
    },
    {
     "game": "EDM @ MTL",
     "sport": "hockey",
-    "state": "MTL 4–1 EDM · End P2 — Kapanen P2 goal added to Dobson/Larkin/Slafkovsky; McDavid for EDM"
+    "state": "MTL 4–1 EDM · P3 7:26 left — Kapanen P2 goal added to Dobson/Larkin/Slafkovsky; McDavid for EDM"
    },
    {
     "game": "Northwestern State @ UT Martin",
@@ -12420,37 +12420,48 @@
    {
     "game": "Winthrop @ Wyoming",
     "sport": "college",
-    "state": "Winthrop 38–38 Wyoming · Halftime — 76 first-half pts, carded Over 160.5 pacing under (152 pace)"
+    "state": "Wyoming 47–45 Winthrop · H2 12:40 left — 92 total pts, carded Over 160.5 pacing well under"
    },
    {
     "game": "ATL @ PHX",
     "sport": "nba",
-    "state": "PHX 24–19 ATL · Q1 3:54 left"
+    "state": "PHX 58–48 ATL · Q2 3:37 left"
    },
    {
     "game": "MIN @ UTA",
     "sport": "nba",
-    "state": "MIN 17–12 UTA · Q1 5:28 left"
+    "state": "MIN 57–38 UTA · Q2 3:34 left"
    },
    {
     "game": "UTA @ COL",
     "sport": "hockey",
-    "state": "UTA 1–0 COL · P1 7:38 left — Simashev goal; MacKinnon/Sergachev OUT"
+    "state": "UTA 1–0 COL · Start P2 — Simashev goal; MacKinnon/Sergachev OUT"
    },
    {
     "game": "NOP @ LAL",
     "sport": "nba",
-    "state": "Tips 10:00 PM ET · pending"
+    "state": "Tipped 10:00 PM ET · no verified score yet this pass"
    },
    {
     "game": "VAN @ SJS",
     "sport": "hockey",
-    "state": "Puck drop 10:00 PM ET · pending — Lankinen (flip from Meriläinen), Toffoli OUT dead leg removed"
+    "state": "Puck drop 10:00 PM ET · no verified score yet — Lankinen (flip from Meriläinen), Toffoli OUT dead leg removed"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
   "sections": {
    "hit": [
+    {
+     "context": "Downgraded pregame (questionable ankle/foot, careful workload, Dobbins debut) and kept out of slip anchors — the carded rush-TD row still landed before halftime, with Tuten+Dobbins combining for 101 rush yds and both JAX TDs in H1.",
+     "game": "PIT @ JAX",
+     "pct": 100,
+     "player": "Bhayshul Tuten",
+     "prop": "Rushing TD (carded +162 ref)",
+     "section": "Grid Iron MNF props (downgraded)",
+     "sport": "football",
+     "stat": "1 rushing TD · 5-yd wildcat, Q2 1:10 left · JAX 17–6 PIT early Q3",
+     "team": "JAX"
+    },
     {
      "context": "Carded PRA o34.5 is home early in Q4 (37 PRA) even as Charlotte flipped the game to lead 93–85 — the leg landed, the Toronto script did not.",
      "game": "TOR @ CHA",
@@ -12674,6 +12685,17 @@
    ],
    "offRadar": [
     {
+     "context": "Scored the only goal through P1 in Colorado — verified absent from today's pregame pool in data.json outside this live board.",
+     "game": "UTA @ COL",
+     "pct": 100,
+     "player": "Simashev",
+     "prop": "Anytime goal",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · P1 · UTA 1–0 COL, start P2",
+     "team": "UTA"
+    },
+    {
      "context": "Scored Montreal's fourth goal in P2 (Newhook + Larkin assists) to make it 4–1 — verified not in any pregame section in today's data.json (0 hits outside this live board).",
      "game": "EDM @ MTL",
      "pct": 100,
@@ -12830,6 +12852,17 @@
    ],
    "overperforming": [
     {
+     "context": "Named pregame only in lock notes as debut/committee depth with no carded prop — scored the go-ahead TD in his Jaguars debut and split the H1 backfield production with Tuten (101 combined rush yds, 2 TDs).",
+     "game": "PIT @ JAX",
+     "pct": 100,
+     "player": "J.K. Dobbins",
+     "prop": "Anytime TD — Jaguars debut",
+     "section": "MNF lock note — no carded prop",
+     "sport": "football",
+     "stat": "1 rushing TD · Q2 6:53 left · 43 yds on first 6 carries",
+     "team": "JAX"
+    },
+    {
      "context": "Carded pregame on the assists board (7 assists, anchors to Roberto Fernández) — instead he scored the 16' opener off Roberto's assist. Role flip, not off-radar: the supply man finished the chance.",
      "game": "Espanyol vs Celta Vigo",
      "pct": 100,
@@ -12876,14 +12909,14 @@
      "team": "UTM"
     },
     {
-     "context": "Carded YELLOW Over 160.5 is pacing well under: 47 points in the first ~13 minutes projects to the high-140s without a second-half pace flip.",
+     "context": "Carded YELLOW Over 160.5 still pacing well under: 76 at halftime, only 16 pts in first ~7 minutes of H2 — needs 69 more in 12:40.",
      "game": "Winthrop @ Wyoming",
-     "pct": 47,
+     "pct": 57,
      "player": "Winthrop @ Wyoming",
      "prop": "Over 160.5",
      "section": "College Action YELLOW total",
      "sport": "college",
-     "stat": "38–38 at halftime · 76 pts, 152 pace vs Over 160.5",
+     "stat": "92 total pts · Wyoming 47–45, H2 12:40 left vs Over 160.5",
      "team": ""
     },
     {
@@ -12971,8 +13004,8 @@
    ],
    "trendingUp": []
   },
-  "source": "Live snapshots checked ~9:25–9:27 PM ET via Sportradar live feeds + NHL.com/MNF live blogs: JAX 10-6 PIT Q2 5:49 left (Boswell 36-yd FG, then J.K. Dobbins 8-yd TD), CHA 106-91 TOR Q4 ~2:14 left, DET 100-97 BKN Q4 3:07 left, BOS 99-69 WAS Q3 2:09 left, MIA 74-57 CHI halftime, MIL 59-56 DAL Q3 7:46 left, MEM 71-69 GSW Q3 10:25 left, NYK 49-39 HOU Q2 7:01 left, PHX 24-19 ATL Q1 3:54 left, MIN 17-12 UTA Q1 5:28 left, FLA 3-3 PHI P3 6:37 left (Florida scored twice in P3 to tie), MTL 4-1 EDM end P2, UTA 1-0 COL P1 7:38 left (Simashev goal), Northwestern State 72-65 UT Martin Final, Winthrop 38-38 Wyoming halftime. PHI @ ORL last verified ORL 116-85 Q4 8:37 left at prior check — no newer verified score this pass, not called final. Pending NOP @ LAL + VAN @ SJS 10:00 PM ET. Dynamic adjustments + injury watch dated 2026-12-14 applied by builder. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T21:26:42.666107-05:00"
+  "source": "Live snapshots checked ~10:00–10:05 PM ET via Sportradar live feeds + MNF live blogs: JAX 17-6 PIT Q3 ~14:09 left (halftime 17-6; Dobbins + Tuten rushing TDs, Tuten 5-yd wildcat TD Q2), CHA 110-99 TOR Final, ORL 133-101 PHI Final, BKN 108-106 DET Final (Brooklyn comeback), BOS ~121-91 WAS Q4 ~5:27 left, MIA 102-90 CHI end Q3, DAL 98-80 MIL Q4 7:29 left, MEM 99-94 GSW Q3 0:34 left, HOU 56-55 NYK halftime/start Q3, PHX 58-48 ATL Q2 3:37 left, MIN 57-38 UTA Q2 3:34 left, PHI 4-3 FLA Final/SO (shootout 1-0), MTL 4-1 EDM P3 7:26 left, UTA 1-0 COL start P2 (Simashev goal), Wyoming 47-45 Winthrop H2 12:40 left, Northwestern State 72-65 UT Martin Final. NOP @ LAL + VAN @ SJS tipping/puck drop 10:00 PM ET — no verified score yet this pass. Dynamic adjustments + injury watch dated 2026-12-14 applied by builder. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T22:02:11.982502-05:00"
  },
  "soccer": {
   "assists": [
@@ -15497,5 +15530,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T21:38:52.973774-05:00"
+ "updatedAt": "2026-12-14T22:01:58.667849-05:00"
 }
