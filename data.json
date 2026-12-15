@@ -113,6 +113,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-15",
+      "games": 2,
+      "label": "Dec 15, 2026",
+      "path": "reports/nba/scout_2026-12-15.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/nba/scout_2026-12-15.md"
+     },
+     {
       "date": "2026-12-14",
       "games": 11,
       "label": "Dec 14, 2026",
@@ -902,7 +909,7 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No NBA games scouted for today.",
+    "emptyNote": "No Top 10 rows qualified tonight — all 4 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -1486,17 +1493,6 @@
   "date": "2026-12-15",
   "dateExcluded": [
    {
-    "game": "MIA @ CHI",
-    "line": "o14.5",
-    "market": "PRA",
-    "player": "Pelle Larsson",
-    "price": -170,
-    "reason": "game dated 2026-12-14 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "MIA"
-   },
-   {
     "game": "EDM@MTL",
     "line": "",
     "market": "Vasily Podkolzin anytime goalscorer",
@@ -1538,7 +1534,7 @@
   "today": {
    "bando": {
     "excluded": [
-     "13 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
+     "14 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "2 STRONG / fire soccer reads have no book price and are excluded from the Bando"
     ],
     "groups": [],
@@ -1550,12 +1546,6 @@
    },
    "value": {
     "excluded": [
-     "Giannis Antetokounmpo PRA o35.5 @ -1000 (Lock Party, fails -200 cap)",
-     "Scottie Barnes PRA o34.5 @ -220 (Lock Party, fails -200 cap)",
-     "Jeremiah Fears PRA o19.5 @ -225 (Lock Party, fails -200 cap)",
-     "Tristan da Silva PRA o14.5 @ -300 (Lock Party, fails -200 cap)",
-     "Onyeka Okongwu PTS o10.5 @ -375 (Lock Party, fails -200 cap)",
-     "Quentin Grimes PRA o15.5 @ -1099 (Lock Party, fails -200 cap)",
      "Tage Thompson SOG o1.5 (hockey Top Props, no book price)",
      "Dylan Guenther SOG o1.5 (hockey Top Props, no book price)",
      "Connor McDavid Assists o0.5 (hockey Assists, no book price)",
@@ -1678,7 +1668,7 @@
   ]
  ],
  "flags": [
-  "🔄 SOCCER SCOUT Dec 15 5:05 AM ET: 7-game domestic-cup slate scouted (Copa del Rey R32 x5, EFL Cup QF, Coppa Italia R16); no UEFA matchday. Rotation/injury pass before builder: Yamal/Pedri out + Raphinha rotation risk caps Barcelona scorer at STRONG XI-conditional, no 🔥 on slate; Haaland expected rested caps City win-by-2 LEAN; Isaac Romero out + Sevilla near-full rotation caps Sevilla weak LEAN; Betis benched scorers cap Betis LEAN and push Zamora-Betis Under; Málaga winless/injured/rotating makes Europa-Málaga coin flip with Khalid STRONG; Johnsen/Pohjanpalo/Perin bench report caps Johnsen LEAN XI-conditional; Ferguson out caps Bologna weak LEAN; Sarcevic/Lapslie suspended supports City; Mikautadze bench risk caps Villarreal LEAN. No slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented.",
+  "🔄 SOCCER SCOUT Dec 15 5:05 AM ET: 7-game domestic-cup slate scouted (Copa del Rey R32 x5, EFL Cup QF, Coppa Italia R16); no UEFA matchday. Rotation/injury pass before builder: Yamal/Pedri out + Raphinha rotation risk caps Barcelona scorer at STRONG XI-conditional, no 🔥 on slate; Haaland expected rested caps City win-by-2 LEAN; Isaac Romero out + Sevilla near-full rotation caps Sevilla weak LEAN; Betis benched scorers cap Betis LEAN and push Zamora-Betis Under; Málaga winless/injured/rotating makes Europa-Málaga coin flip with Khalid STRONG; Johnsen/Pohjanpalo/Perin bench report caps Johnsen LEAN XI-conditional; Ferguson out caps Bologna weak LEAN; Sarcevic/Lapslie suspended supports City; Mikautadze bench risk caps Villarreal LEAN. No slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. NBA EARLY UPDATE Dec 15 ~10:40 AM ET (2 games SAS@CLE, DEN@POR): availability gate excluded Fox/Keldon Johnson/Kornet (SAS), Tomlin (CLE), Spencer Jones (DEN), Sharpe/Holiday/Krejci (POR) before carding — no stale GREEN; Wembanyama + Jokic GREEN/🔥/Smacker Gem scouted with those OUTs already priced. Long Shots 3PT lights use teammate-OUT as opportunity. Top 10/Lock Party pending 11 AM odds pull.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -3301,7 +3291,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-15T15:32:35",
+    "asOf": "2026-12-15T15:47:58",
     "date": "2026-12-15",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -4492,6 +4482,41 @@
  "injuryWatch": {
   "date": "2026-12-15",
   "sports": {
+   "nba": {
+    "label": "NBA",
+    "rows": [
+     {
+      "affects": "Castle/Harper/Vassell/Wembanyama absorb; SAS 3PT Long Shots opportunity. Adjustment applied in this push: Excluded by availability gate pre-carding; Castle/Harper/Vassell/Wembanyama absorb — Long Shots opportunity flag on SAS shooters; no GREEN moved (scout ran with OUTs known).",
+      "answer": "Pre-tip sweep / 1:20 PM scout re-run",
+      "changed": "NBA early scout Dec 15 ~10:40 AM ET: excluded by availability gate.",
+      "detail": "Right hamstring — expected to miss several weeks; Keldon Johnson also out (hamstring), Kornet out (personal)",
+      "game": "SAS @ CLE",
+      "player": "De'Aaron Fox",
+      "status": "Out",
+      "team": "SAS"
+     },
+     {
+      "affects": "Lillard/Camara/Avdija absorb; POR 3PT opportunity. Adjustment applied in this push: Excluded by gate; Lillard/Camara/Avdija absorb — Long Shots opportunity flag on POR shooters.",
+      "answer": "Pre-tip sweep",
+      "changed": "NBA early scout Dec 15: excluded by gate.",
+      "detail": "Shoulder; Sharpe out (meniscus, ~6 months), Krejci out (ankle surgery)",
+      "game": "DEN @ POR",
+      "player": "Jrue Holiday",
+      "status": "Out",
+      "team": "POR"
+     },
+     {
+      "affects": "DEN rotation thinner; Jokic GREEN unchanged (scouted with OUT known).",
+      "answer": "Pre-tip sweep",
+      "changed": "NBA early scout Dec 15: excluded by gate.",
+      "detail": "Thumb — specialist visit next week",
+      "game": "DEN @ POR",
+      "player": "Spencer Jones",
+      "status": "Out",
+      "team": "DEN"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -4598,7 +4623,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-15T05:05:00-05:00"
+  "updatedAt": "2026-12-15T10:40:00-05:00"
  },
  "lab": [
   [
@@ -4995,7 +5020,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 429,
+  "buildNumber": 431,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Raphinha (injuryWatch)",
@@ -5005,522 +5030,124 @@
     "downgrade:Dennis Johnsen (injuryWatch)",
     "annotate:Lewis Ferguson (injuryWatch)",
     "annotate:Antoni Sarcevic (injuryWatch)",
-    "annotate:Mikautadze (injuryWatch)"
+    "annotate:Mikautadze (injuryWatch)",
+    "annotate:De'Aaron Fox (injuryWatch)",
+    "annotate:Jrue Holiday (injuryWatch)"
    ],
    "date": "2026-12-15",
-   "summary": "SOCCER SCOUT Dec 15 5:05 AM ET: 7-game domestic-cup slate scouted (Copa del Rey R32 x5, EFL Cup QF, Coppa Italia R16); no UEFA matchday. Rotation/injury pass before builder: Yamal/Pedri out + Raphinha rotation risk caps Barcelona scorer at STRONG XI-conditional, no 🔥 on slate; Haaland expected rested caps City win-by-2 LEAN; Isaac Romero out + Sevilla near-full rotation caps Sevilla weak LEAN; Betis benched scorers cap Betis LEAN and push Zamora-Betis Under; Málaga winless/injured/rotating makes Europa-Málaga coin flip with Khalid STRONG; Johnsen/Pohjanpalo/Perin bench report caps Johnsen LEAN XI-conditional; Ferguson out caps Bologna weak LEAN; Sarcevic/Lapslie suspended supports City; Mikautadze bench risk caps Villarreal LEAN. No slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented.",
-   "updatedAt": "2026-12-15T05:05:00-05:00"
+   "summary": "SOCCER SCOUT Dec 15 5:05 AM ET: 7-game domestic-cup slate scouted (Copa del Rey R32 x5, EFL Cup QF, Coppa Italia R16); no UEFA matchday. Rotation/injury pass before builder: Yamal/Pedri out + Raphinha rotation risk caps Barcelona scorer at STRONG XI-conditional, no 🔥 on slate; Haaland expected rested caps City win-by-2 LEAN; Isaac Romero out + Sevilla near-full rotation caps Sevilla weak LEAN; Betis benched scorers cap Betis LEAN and push Zamora-Betis Under; Málaga winless/injured/rotating makes Europa-Málaga coin flip with Khalid STRONG; Johnsen/Pohjanpalo/Perin bench report caps Johnsen LEAN XI-conditional; Ferguson out caps Bologna weak LEAN; Sarcevic/Lapslie suspended supports City; Mikautadze bench risk caps Villarreal LEAN. No slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. NBA EARLY UPDATE Dec 15 ~10:40 AM ET (2 games SAS@CLE, DEN@POR): availability gate excluded Fox/Keldon Johnson/Kornet (SAS), Tomlin (CLE), Spencer Jones (DEN), Sharpe/Holiday/Krejci (POR) before carding — no stale GREEN; Wembanyama + Jokic GREEN/🔥/Smacker Gem scouted with those OUTs already priced. Long Shots 3PT lights use teammate-OUT as opportunity. Top 10/Lock Party pending 11 AM odds pull.",
+   "updatedAt": "2026-12-15T10:40:00-05:00"
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "College Action updated — 8 high-conviction college games today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 13 names being watched today.",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
  },
  "nba": {
   "cupCard": null,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "edge": [
    {
     "altDown": false,
-    "altUp": true,
-    "fair": 0.783,
-    "fire": false,
+    "altUp": false,
+    "fair": 0.891,
+    "fire": true,
     "floor": false,
     "floorNote": "",
-    "game": "MIA @ CHI",
+    "game": "DEN @ POR",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
     "origLine": "",
-    "player": "Giannis Antetokounmpo",
-    "price": "-188",
-    "seasonHit": "season 20/22 (91%)",
+    "player": "Nikola Jokić",
+    "price": "-288",
+    "seasonHit": "season 18/23 (78%)",
     "stat": "PRA",
-    "team": "MIA"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.781,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o9.5",
-    "origLine": "o10.5",
-    "player": "Tristan da Silva",
-    "price": "+140",
-    "seasonHit": "season 15/21 (71%)",
-    "stat": "PTS",
-    "team": "ORL"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.77,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": true,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o14.5",
-    "origLine": "o15.5",
-    "player": "Pelle Larsson",
-    "price": "+145",
-    "seasonHit": "season 11/20 (55%)",
-    "stat": "PRA",
-    "team": "MIA"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.759,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": true,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o14.5",
-    "origLine": "o15.5",
-    "player": "Tristan da Silva",
-    "price": "+151",
-    "seasonHit": "season 15/21 (71%)",
-    "stat": "PRA",
-    "team": "ORL"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.756,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIL @ DAL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o9.5",
-    "origLine": "o10.5",
-    "player": "Naji Marshall",
-    "price": "-153",
-    "seasonHit": "season 9/20 (45%)",
-    "stat": "PTS",
-    "team": "DAL"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.734,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NOP @ LAL",
-    "gem": false,
-    "inLockParty": true,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o19.5",
-    "origLine": "o20.5",
-    "player": "Jeremiah Fears",
-    "price": "+164",
-    "seasonHit": "season 18/25 (72%)",
-    "stat": "PRA",
-    "team": "NOP"
-   },
-   {
-    "altDown": true,
-    "altUp": false,
-    "fair": 0.721,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": true,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o34.5",
-    "origLine": "o35.5",
-    "player": "Scottie Barnes",
-    "price": "-136",
-    "seasonHit": "season 13/17 (76%)",
-    "stat": "PRA",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.715,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "ATL @ PHX",
-    "gem": false,
-    "inLockParty": true,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Onyeka Okongwu",
-    "price": "-133",
-    "seasonHit": "season 17/24 (71%)",
-    "stat": "PTS",
-    "team": "ATL"
+    "team": "DEN"
    },
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.705,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Andrew Wiggins",
-    "price": "-129",
-    "seasonHit": "season 8/24 (33%)",
-    "stat": "PTS",
-    "team": "MIA"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.701,
+    "fair": 0.79,
     "fire": true,
     "floor": false,
     "floorNote": "",
-    "game": "NOP @ LAL",
+    "game": "SAS @ CLE",
+    "gem": true,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "GREEN",
+    "line": "o35.5",
+    "origLine": "",
+    "player": "Victor Wembanyama",
+    "price": "-193",
+    "seasonHit": "season 21/25 (84%)",
+    "stat": "PRA",
+    "team": "SAS"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.693,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "SAS @ CLE",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Quentin Grimes",
-    "price": "-127",
-    "seasonHit": "season 12/22 (55%)",
-    "stat": "PRA",
-    "team": "LAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.692,
-    "fire": false,
-    "floor": true,
-    "floorNote": "the book offers the main line o10.5; o10.5 is where he's actually performing well — we'd take it lower to lock it in, but this is the lowest offered, and that's why it's a good play",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
     "line": "o10.5",
     "origLine": "",
-    "player": "Kentavious Caldwell-Pope",
-    "price": "+191",
-    "seasonHit": "season 12/26 (46%)",
-    "stat": "PRA",
-    "team": "PHI"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.596,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Bobby Portis Jr.",
-    "price": "+101",
-    "seasonHit": "season 12/24 (50%)",
-    "stat": "REB",
-    "team": "MIA"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.595,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Naz Reid",
-    "price": "+102",
-    "seasonHit": "season 19/23 (83%)",
-    "stat": "REB",
-    "team": "CHA"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.595,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NYK @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Oscar Tshiebwe",
-    "price": "+102",
-    "seasonHit": "season 2/12 (17%)",
-    "stat": "REB",
-    "team": "HOU"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.591,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "WAS @ BOS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o20.5",
-    "origLine": "",
-    "player": "Anthony Davis",
-    "price": "+103",
-    "seasonHit": "season 14/22 (64%)",
+    "player": "Devin Vassell",
+    "price": "-123",
+    "seasonHit": "season 15/25 (60%)",
     "stat": "PTS",
-    "team": "WAS"
+    "team": "SAS"
    },
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.591,
+    "fair": 0.583,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "WAS @ BOS",
+    "game": "SAS @ CLE",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o7.5",
+    "origLine": "",
+    "player": "Evan Mobley",
+    "price": "+106",
+    "seasonHit": "season 7/14 (50%)",
+    "stat": "REB",
+    "team": "CLE"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.569,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "DEN @ POR",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o3.5",
     "origLine": "",
-    "player": "Bilal Coulibaly",
-    "price": "+103",
-    "seasonHit": "season 12/24 (50%)",
+    "player": "Jamal Murray",
+    "price": "+111",
+    "seasonHit": "season 13/22 (59%)",
     "stat": "REB",
-    "team": "WAS"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.591,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "WAS @ BOS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Neemias Queta",
-    "price": "+103",
-    "seasonHit": "season 12/24 (50%)",
-    "stat": "PTS",
-    "team": "BOS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.59,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Nikola Vučević",
-    "price": "+103",
-    "seasonHit": "season 2/20 (10%)",
-    "stat": "PTS",
-    "team": "ORL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.586,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIL @ DAL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Naji Marshall",
-    "price": "+105",
-    "seasonHit": "season 6/20 (30%)",
-    "stat": "REB",
-    "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.586,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIN @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Ayo Dosunmu",
-    "price": "+105",
-    "seasonHit": "season 17/26 (65%)",
-    "stat": "PTS",
-    "team": "MIN"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.58,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Davion Mitchell",
-    "price": "+107",
-    "seasonHit": "season 22/24 (92%)",
-    "stat": "PTS",
-    "team": "MIA"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.579,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "GSW @ MEM",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Jaylen Wells",
-    "price": "+107",
-    "seasonHit": "season 11/26 (42%)",
-    "stat": "PTS",
-    "team": "MEM"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.578,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "ATL @ PHX",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Dyson Daniels",
-    "price": "+108",
-    "seasonHit": "season 9/24 (38%)",
-    "stat": "PTS",
-    "team": "ATL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.576,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NYK @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Kevin Durant",
-    "price": "+108",
-    "seasonHit": "season 12/24 (50%)",
-    "stat": "AST",
-    "team": "HOU"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.571,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIN @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Ace Bailey",
-    "price": "+110",
-    "seasonHit": "season 20/26 (77%)",
-    "stat": "REB",
-    "team": "UTA"
+    "team": "DEN"
    },
    {
     "altDown": false,
@@ -5529,158 +5156,58 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "ATL @ PHX",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o2.5",
-    "origLine": "",
-    "player": "Nickeil Alexander-Walker",
-    "price": "+111",
-    "seasonHit": "season 14/24 (58%)",
-    "stat": "AST",
-    "team": "ATL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.566,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "WAS @ BOS",
+    "game": "SAS @ CLE",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o7.5",
     "origLine": "",
-    "player": "Neemias Queta",
-    "price": "+112",
-    "seasonHit": "season 7/24 (29%)",
+    "player": "Jarrett Allen",
+    "price": "+111",
+    "seasonHit": "season 14/22 (64%)",
     "stat": "REB",
-    "team": "BOS"
+    "team": "CLE"
    },
    {
     "altDown": false,
-    "altUp": true,
-    "fair": 0.563,
+    "altUp": false,
+    "fair": 0.564,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "ATL @ PHX",
+    "game": "SAS @ CLE",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o10.5",
+    "line": "o15.5",
     "origLine": "",
-    "player": "Aaron Wiggins",
+    "player": "Dylan Harper",
+    "price": "+113",
+    "seasonHit": "season 14/21 (67%)",
+    "stat": "PTS",
+    "team": "SAS"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.564,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "SAS @ CLE",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o3.5",
+    "origLine": "",
+    "player": "Donovan Mitchell",
     "price": "+113",
     "seasonHit": "season 18/24 (75%)",
-    "stat": "PTS",
-    "team": "ATL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.562,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NYK @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Karl-Anthony Towns",
-    "price": "+114",
-    "seasonHit": "season 13/23 (56%)",
-    "stat": "AST",
-    "team": "NYK"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.562,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "ATL @ PHX",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Ryan Dunn",
-    "price": "+114",
-    "seasonHit": "season 11/24 (46%)",
     "stat": "REB",
-    "team": "PHX"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.561,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Pelle Larsson",
-    "price": "+114",
-    "seasonHit": "season 12/20 (60%)",
-    "stat": "PTS",
-    "team": "MIA"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.559,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o25.5",
-    "origLine": "",
-    "player": "Scottie Barnes",
-    "price": "+115",
-    "seasonHit": "season 12/17 (71%)",
-    "stat": "PTS",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.559,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "GSW @ MEM",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Zach Edey",
-    "price": "+115",
-    "seasonHit": "season 6/20 (30%)",
-    "stat": "PTS",
-    "team": "MEM"
+    "team": "CLE"
    },
    {
     "altDown": false,
@@ -5689,38 +5216,18 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "WAS @ BOS",
+    "game": "SAS @ CLE",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o15.5",
+    "line": "o25.5",
     "origLine": "",
-    "player": "Kyshawn George",
+    "player": "Donovan Mitchell",
     "price": "+116",
-    "seasonHit": "season 14/25 (56%)",
+    "seasonHit": "season 12/24 (50%)",
     "stat": "PTS",
-    "team": "WAS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.554,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "WAS @ BOS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o7.5",
-    "origLine": "",
-    "player": "Trae Young",
-    "price": "+117",
-    "seasonHit": "season 17/25 (68%)",
-    "stat": "AST",
-    "team": "WAS"
+    "team": "CLE"
    },
    {
     "altDown": false,
@@ -5729,98 +5236,78 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "ATL @ PHX",
+    "game": "SAS @ CLE",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o10.5",
+    "origLine": "",
+    "player": "Julian Champagnie",
+    "price": "+117",
+    "seasonHit": "season 12/27 (44%)",
+    "stat": "PTS",
+    "team": "SAS"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.548,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "SAS @ CLE",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o10.5",
+    "origLine": "",
+    "player": "Sam Merrill",
+    "price": "+119",
+    "seasonHit": "season 4/19 (21%)",
+    "stat": "PTS",
+    "team": "CLE"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.545,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "DEN @ POR",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o2.5",
     "origLine": "",
-    "player": "Jordan Goodwin",
-    "price": "+117",
-    "seasonHit": "season 8/20 (40%)",
-    "stat": "AST",
-    "team": "PHX"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.546,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NYK @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o7.5",
-    "origLine": "",
-    "player": "Andre Drummond",
+    "player": "Christian Braun",
     "price": "+120",
-    "seasonHit": "season 10/21 (48%)",
-    "stat": "REB",
-    "team": "NYK"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.543,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Scottie Barnes",
-    "price": "+121",
-    "seasonHit": "season 6/17 (35%)",
+    "seasonHit": "season 13/22 (59%)",
     "stat": "AST",
-    "team": "TOR"
+    "team": "DEN"
    },
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.541,
+    "fair": 0.539,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "TOR @ CHA",
+    "game": "DEN @ POR",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o5.5",
     "origLine": "",
-    "player": "Kawhi Leonard",
-    "price": "+122",
-    "seasonHit": "",
-    "stat": "REB",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.538,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Jalen Smith",
+    "player": "Deni Avdija",
     "price": "+123",
-    "seasonHit": "season 15/20 (75%)",
-    "stat": "PTS",
-    "team": "CHI"
+    "seasonHit": "season 13/23 (56%)",
+    "stat": "AST",
+    "team": "POR"
    },
    {
     "altDown": false,
@@ -5829,158 +5316,18 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "MIL @ DAL",
+    "game": "SAS @ CLE",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o20.5",
     "origLine": "",
-    "player": "Tyler Herro",
+    "player": "James Harden",
     "price": "+123",
-    "seasonHit": "season 12/24 (50%)",
+    "seasonHit": "season 5/23 (22%)",
     "stat": "PTS",
-    "team": "MIL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.538,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NYK @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "OG Anunoby",
-    "price": "+123",
-    "seasonHit": "season 11/19 (58%)",
-    "stat": "PTS",
-    "team": "NYK"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.538,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "NOP @ LAL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Jake LaRavia",
-    "price": "+123",
-    "seasonHit": "season 12/23 (52%)",
-    "stat": "REB",
-    "team": "LAL"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.531,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIN @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Jaden McDaniels",
-    "price": "+126",
-    "seasonHit": "season 14/25 (56%)",
-    "stat": "PTS",
-    "team": "MIN"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.53,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIL @ DAL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Max Christie",
-    "price": "+126",
-    "seasonHit": "season 6/20 (30%)",
-    "stat": "PTS",
-    "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.529,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Immanuel Quickley",
-    "price": "+127",
-    "seasonHit": "season 12/20 (60%)",
-    "stat": "PTS",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.528,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ CHI",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o7.5",
-    "origLine": "",
-    "player": "Davion Mitchell",
-    "price": "+127",
-    "seasonHit": "season 17/24 (71%)",
-    "stat": "AST",
-    "team": "MIA"
-   },
-   {
-    "altDown": false,
-    "altUp": true,
-    "fair": 0.527,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "GSW @ MEM",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Cedric Coward",
-    "price": "+128",
-    "seasonHit": "season 21/25 (84%)",
-    "stat": "REB",
-    "team": "MEM"
+    "team": "CLE"
    },
    {
     "altDown": false,
@@ -5989,2351 +5336,2758 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "NYK @ HOU",
+    "game": "DEN @ POR",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o7.5",
+    "line": "o15.5",
     "origLine": "",
-    "player": "Steven Adams",
+    "player": "Scoot Henderson",
     "price": "+128",
-    "seasonHit": "season 0/9 (0%)",
-    "stat": "REB",
-    "team": "HOU"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.526,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "TOR @ CHA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Jamal Shead",
-    "price": "+128",
-    "seasonHit": "season 15/23 (65%)",
-    "stat": "AST",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.524,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Tyrese Maxey",
-    "price": "+129",
-    "seasonHit": "season 14/25 (56%)",
-    "stat": "REB",
-    "team": "PHI"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.522,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ ORL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Desmond Bane",
-    "price": "+130",
-    "seasonHit": "season 9/22 (41%)",
-    "stat": "REB",
-    "team": "ORL"
+    "seasonHit": "season 6/25 (24%)",
+    "stat": "PTS",
+    "team": "POR"
    }
   ],
   "fantasy": [
    {
-    "ast": 6.3,
-    "game": "TOR @ CHA",
+    "ast": 9.8,
+    "game": "DEN @ POR",
     "note": "",
-    "player": "Scottie Barnes",
-    "pts": 26.6,
+    "player": "Nikola Jokić",
+    "pts": 25.7,
     "rank": 1,
-    "reb": 7.2,
-    "score": 50.8,
-    "team": "TOR"
+    "reb": 12.8,
+    "score": 58.7,
+    "team": "DEN"
    },
    {
-    "ast": 4.5,
-    "game": "MIA @ CHI",
+    "ast": 3.0,
+    "game": "SAS @ CLE",
     "note": "",
-    "player": "Giannis Antetokounmpo",
-    "pts": 28.8,
+    "player": "Victor Wembanyama",
+    "pts": 29.5,
     "rank": 2,
-    "reb": 10.2,
-    "score": 49.4,
-    "team": "MIA"
+    "reb": 11.4,
+    "score": 57.6,
+    "team": "SAS"
+   },
+   {
+    "ast": 5.6,
+    "game": "SAS @ CLE",
+    "note": "",
+    "player": "Donovan Mitchell",
+    "pts": 26.6,
+    "rank": 3,
+    "reb": 4.4,
+    "score": 42.9,
+    "team": "CLE"
+   },
+   {
+    "ast": 6.2,
+    "game": "DEN @ POR",
+    "note": "",
+    "player": "Deni Avdija",
+    "pts": 22.9,
+    "rank": 4,
+    "reb": 6.9,
+    "score": 40.9,
+    "team": "POR"
+   },
+   {
+    "ast": 5.0,
+    "game": "DEN @ POR",
+    "note": "",
+    "player": "Jamal Murray",
+    "pts": 25.4,
+    "rank": 5,
+    "reb": 4.3,
+    "score": 39.7,
+    "team": "DEN"
    },
    {
     "ast": 7.1,
-    "game": "NYK @ HOU",
+    "game": "SAS @ CLE",
     "note": "",
-    "player": "Alperen Sengun",
-    "pts": 21.9,
-    "rank": 3,
-    "reb": 8.8,
-    "score": 46.8,
-    "team": "HOU"
-   },
-   {
-    "ast": 3.1,
-    "game": "WAS @ BOS",
-    "note": "",
-    "player": "Anthony Davis",
-    "pts": 22.1,
-    "rank": 4,
-    "reb": 10.9,
-    "score": 46.1,
-    "team": "WAS"
-   },
-   {
-    "ast": 6.8,
-    "game": "MIL @ DAL",
-    "note": "",
-    "player": "Cooper Flagg",
-    "pts": 23.6,
-    "rank": 5,
-    "reb": 6.6,
-    "score": 45.7,
-    "team": "DAL"
-   },
-   {
-    "ast": 6.0,
-    "game": "PHI @ ORL",
-    "note": "",
-    "player": "Joel Embiid",
-    "pts": 24.2,
+    "player": "James Harden",
+    "pts": 21.2,
     "rank": 6,
-    "reb": 8.0,
-    "score": 45.3,
-    "team": "PHI"
+    "reb": 4.6,
+    "score": 38.4,
+    "team": "CLE"
    },
    {
-    "ast": 5.9,
-    "game": "PHI @ ORL",
+    "ast": 7.7,
+    "game": "SAS @ CLE",
     "note": "",
-    "player": "Tyrese Maxey",
-    "pts": 24.8,
+    "player": "Stephon Castle",
+    "pts": 18.2,
     "rank": 7,
-    "reb": 4.1,
-    "score": 44.3,
-    "team": "PHI"
+    "reb": 5.4,
+    "score": 37.2,
+    "team": "SAS"
    },
    {
-    "ast": 4.1,
-    "game": "NYK @ HOU",
+    "ast": 3.6,
+    "game": "SAS @ CLE",
     "note": "",
-    "player": "Karl-Anthony Towns",
-    "pts": 19.7,
+    "player": "Evan Mobley",
+    "pts": 15.7,
     "rank": 8,
-    "reb": 11.7,
-    "score": 41.6,
-    "team": "NYK"
+    "reb": 8.6,
+    "score": 36.7,
+    "team": "CLE"
    },
    {
-    "ast": 6.6,
-    "game": "PHI @ ORL",
+    "ast": 2.0,
+    "game": "DEN @ POR",
     "note": "",
-    "player": "LeBron James",
-    "pts": 21.7,
+    "player": "Donovan Clingan",
+    "pts": 12.4,
     "rank": 9,
-    "reb": 6.2,
-    "score": 41.4,
-    "team": "PHI"
+    "reb": 11.4,
+    "score": 34.8,
+    "team": "POR"
    },
    {
-    "ast": 3.5,
-    "game": "MIA @ CHI",
+    "ast": 2.0,
+    "game": "SAS @ CLE",
     "note": "",
-    "player": "Bam Adebayo",
-    "pts": 20.1,
+    "player": "Jarrett Allen",
+    "pts": 14.7,
     "rank": 10,
-    "reb": 9.9,
-    "score": 41.3,
-    "team": "MIA"
+    "reb": 8.5,
+    "score": 32.0,
+    "team": "CLE"
    }
   ],
   "games": [
    {
-    "away": "TOR",
+    "away": "SAS",
     "dropped": [],
     "edges": [
-     "exploit (away): away transition game vs deliberate home — pace-up spot for away counting stats"
+     "away offense: Matchup-adjusted ORtg 118.4 vs league 114.79 — efficiency edge"
     ],
-    "fav": "TOR",
+    "fav": "SAS",
     "flags": [
      {
-      "note": "left calf strain (verified 2026-10-23)",
-      "player": "Coby White",
-      "team": "CHA"
-     },
-     {
-      "note": "left hamstring strain (verified 2026-10-23)",
-      "player": "Kon Knueppel",
-      "team": "CHA"
-     },
-     {
-      "note": "right hamstring strain (verified 2026-10-23)",
-      "player": "Grant Williams",
-      "team": "CHA"
+      "note": "left calf strain (verified 2026-10-23; still out)",
+      "player": "Tobias Harris",
+      "team": "SAS"
      },
      {
       "note": "right knee surgery (verified 2026-10-23)",
-      "player": "Kylan Boswell",
-      "team": "CHA"
-     },
-     {
-      "note": "right foot avulsion fracture (verified 2026-10-23)",
-      "player": "Nate Bittle",
-      "team": "TOR"
+      "player": "Jayden Quaintance",
+      "team": "SAS"
      }
     ],
-    "g": "TOR @ CHA",
-    "home": "CHA",
-    "margin": 5.2,
-    "pace": 99.3,
-    "proj": [
-     119,
-     114
-    ],
-    "spread": 5.2,
-    "time": "7:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.721,
-      "flag": "",
-      "game": "TOR @ CHA",
-      "light": "YELLOW",
-      "line": "o34.5",
-      "mean": 40.0,
-      "minOpener": "26",
-      "minProj": 34,
-      "note": "",
-      "oppDef": "",
-      "player": "Scottie Barnes",
-      "price": "-136",
-      "sd": 9.4,
-      "stat": "PRA",
-      "team": "TOR",
-      "tier": "Core"
-     }
-    ],
-    "total": 232.4
-   },
-   {
-    "away": "BKN",
-    "dropped": [],
-    "edges": [
-     "talent gap: Net-rating gap +18.4 favors home",
-     "exploit (home): paint-first vs soft-interior — home interior exploit",
-     "exploit (home): home transition game vs deliberate away — pace-up spot for home counting stats",
-     "away offense: Matchup-adjusted ORtg 105.3 vs league 114.79 — efficiency tax",
-     "home offense: Matchup-adjusted ORtg 119.0 vs league 114.79 — efficiency edge"
-    ],
-    "fav": "BKN",
-    "flags": [
-     {
-      "note": "G League two-way designation, not with team tonight (verified 2026-10-23)",
-      "player": "Elijah Harkless",
-      "team": "DET"
-     }
-    ],
-    "g": "BKN @ DET",
-    "home": "DET",
-    "margin": 16.2,
-    "pace": 99.5,
-    "proj": [
-     121,
-     105
-    ],
-    "spread": 16.2,
-    "time": "7:00 PM ET",
-    "topProps": [],
-    "total": 225.7
-   },
-   {
-    "away": "PHI",
-    "dropped": [],
-    "edges": [],
-    "fav": "PHI",
-    "flags": [
-     {
-      "note": "right ankle sprain (verified 2026-10-23)",
-      "player": "Anthony Black",
-      "team": "ORL"
-     },
-     {
-      "note": "left knee injury management (verified 2026-10-23)",
-      "player": "Jonathan Isaac",
-      "team": "ORL"
-     },
-     {
-      "note": "partially torn right hamstring (verified 2026-10-23)",
-      "player": "Noah Penda",
-      "team": "ORL"
-     },
-     {
-      "note": "left ankle injury recovery (verified 2026-10-23)",
-      "player": "Izaiyah Nelson",
-      "team": "ORL"
-     }
-    ],
-    "g": "PHI @ ORL",
-    "home": "ORL",
-    "margin": 2.8,
-    "pace": 100.3,
-    "proj": [
-     117,
-     114
-    ],
-    "spread": 2.8,
-    "time": "7:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.781,
-      "flag": "",
-      "game": "PHI @ ORL",
-      "light": "YELLOW",
-      "line": "o9.5",
-      "mean": 12.6,
-      "minOpener": "28",
-      "minProj": 25,
-      "note": "",
-      "oppDef": "",
-      "player": "Tristan da Silva",
-      "price": "+140",
-      "sd": 4.0,
-      "stat": "PTS",
-      "team": "ORL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.759,
-      "flag": "",
-      "game": "PHI @ ORL",
-      "light": "YELLOW",
-      "line": "o14.5",
-      "mean": 17.8,
-      "minOpener": "28",
-      "minProj": 25,
-      "note": "",
-      "oppDef": "",
-      "player": "Tristan da Silva",
-      "price": "+151",
-      "sd": 4.7,
-      "stat": "PRA",
-      "team": "ORL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.692,
-      "flag": "",
-      "game": "PHI @ ORL",
-      "light": "YELLOW",
-      "line": "o10.5",
-      "mean": 12.3,
-      "minOpener": "25",
-      "minProj": 21,
-      "note": "",
-      "oppDef": "",
-      "player": "Kentavious Caldwell-Pope",
-      "price": "+191",
-      "sd": 3.4,
-      "stat": "PRA",
-      "team": "PHI",
-      "tier": "Gem"
-     }
-    ],
-    "total": 231.1
-   },
-   {
-    "away": "WAS",
-    "dropped": [],
-    "edges": [
-     "talent gap: Net-rating gap +20.1 favors home",
-     "exploit (away): away transition game vs deliberate home — pace-up spot for away counting stats",
-     "away offense: Matchup-adjusted ORtg 108.2 vs league 114.79 — efficiency tax",
-     "home offense: Matchup-adjusted ORtg 123.4 vs league 114.79 — efficiency edge"
-    ],
-    "fav": "WAS",
-    "flags": [
-     {
-      "note": "illness (verified 2026-10-23)",
-      "player": "Devin Carter",
-      "team": "BOS"
-     },
-     {
-      "note": "left ankle sprain (verified 2026-10-23)",
-      "player": "AJ Dybantsa",
-      "team": "WAS"
-     },
-     {
-      "note": "left hip impingement (verified 2026-10-23)",
-      "player": "Tristan Vukcevic",
-      "team": "WAS"
-     },
-     {
-      "note": "left ACL surgery, out for season (verified 2026-10-23)",
-      "player": "Jamir Watkins",
-      "team": "WAS"
-     }
-    ],
-    "g": "WAS @ BOS",
-    "home": "BOS",
-    "margin": 17.6,
-    "pace": 99.6,
-    "proj": [
-     125,
-     108
-    ],
-    "spread": 17.6,
-    "time": "7:30 PM ET",
-    "topProps": [],
-    "total": 233.2
-   },
-   {
-    "away": "MIA",
-    "dropped": [
-     {
-      "fair": 0.745,
-      "kind": "dropped",
-      "light": "YELLOW",
-      "line": "o14.5",
-      "note": "opener MIN 16",
-      "player": "Klay Thompson",
-      "stat": "PRA",
-      "team": "MIA"
-     },
-     {
-      "kind": "OUT",
-      "note": "CHI — left hamstring strain (verified 2026-10-23)",
-      "player": "Nic Claxton",
-      "team": "CHI"
-     }
-    ],
-    "edges": [
-     "pace environment: Game pace 102.0 vs league 100.22 — track meet, counting-stat friendly",
-     "talent gap: Net-rating gap -7.4 favors away",
-     "home offense: Matchup-adjusted ORtg 111.5 vs league 114.79 — efficiency tax"
-    ],
-    "fav": "CHI",
-    "flags": [
-     {
-      "note": "left hamstring strain (verified 2026-10-23)",
-      "player": "Nic Claxton",
-      "team": "CHI"
-     }
-    ],
-    "g": "MIA @ CHI",
-    "home": "CHI",
-    "margin": 3.2,
-    "pace": 102.0,
-    "proj": [
-     116,
-     119
-    ],
-    "spread": -3.2,
-    "time": "8:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.783,
-      "flag": "",
-      "game": "MIA @ CHI",
-      "light": "GREEN",
-      "line": "o35.5",
-      "mean": 43.4,
-      "minOpener": "30",
-      "minProj": 29,
-      "note": "",
-      "oppDef": "",
-      "player": "Giannis Antetokounmpo",
-      "price": "-188",
-      "sd": 10.2,
-      "stat": "PRA",
-      "team": "MIA",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.705,
-      "flag": "",
-      "game": "MIA @ CHI",
-      "light": "YELLOW",
-      "line": "o10.5",
-      "mean": 12.6,
-      "minOpener": "27",
-      "minProj": 30,
-      "note": "",
-      "oppDef": "🎯#21",
-      "player": "Andrew Wiggins",
-      "price": "-129",
-      "sd": 4.0,
-      "stat": "PTS",
-      "team": "MIA",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.77,
-      "flag": "",
-      "game": "MIA @ CHI",
-      "light": "YELLOW",
-      "line": "o14.5",
-      "mean": 17.6,
-      "minOpener": "24",
-      "minProj": 26,
-      "note": "",
-      "oppDef": "",
-      "player": "Pelle Larsson",
-      "price": "+145",
-      "sd": 4.2,
-      "stat": "PRA",
-      "team": "MIA",
-      "tier": "Gem"
-     }
-    ],
-    "total": 235.7
-   },
-   {
-    "away": "MIL",
-    "dropped": [],
-    "edges": [
-     "exploit (home): home transition game vs deliberate away — pace-up spot for home counting stats"
-    ],
-    "fav": "MIL",
-    "flags": [
-     {
-      "note": "right foot surgery (verified 2026-10-23)",
-      "player": "Dereck Lively II",
-      "team": "DAL"
-     },
-     {
-      "note": "knee injury (verified 2026-10-23)",
-      "player": "Santi Aldama",
-      "team": "DAL"
-     },
-     {
-      "note": "heel injury (verified 2026-10-23)",
-      "player": "Tarik Biberovic",
-      "team": "DAL"
-     },
-     {
-      "note": "thumb injury (verified 2026-10-23)",
-      "player": "Caleb Martin",
-      "team": "DAL"
-     },
-     {
-      "note": "not on current roster (stale foundation entry, excluded 2026-10-23)",
-      "player": "John Poulakidas",
-      "team": "DAL"
-     }
-    ],
-    "g": "MIL @ DAL",
-    "home": "DAL",
-    "margin": 2.0,
-    "pace": 100.3,
-    "proj": [
-     115,
-     113
-    ],
-    "spread": 2.0,
-    "time": "8:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.756,
-      "flag": "",
-      "game": "MIL @ DAL",
-      "light": "YELLOW",
-      "line": "o9.5",
-      "mean": 12.2,
-      "minOpener": "29",
-      "minProj": 30,
-      "note": "rest rust x0.94 (4d since last game)",
-      "oppDef": "🎯#30",
-      "player": "Naji Marshall",
-      "price": "-153",
-      "sd": 3.9,
-      "stat": "PTS",
-      "team": "DAL",
-      "tier": "Core"
-     }
-    ],
-    "total": 228.0
-   },
-   {
-    "away": "GSW",
-    "dropped": [
-     {
-      "fair": 0.782,
-      "kind": "dropped",
-      "light": "YELLOW",
-      "line": "o9.5",
-      "note": "opener MIN 16",
-      "player": "Cam Spencer",
-      "stat": "PTS",
-      "team": "MEM"
-     },
-     {
-      "fair": 0.714,
-      "kind": "dropped",
-      "light": "YELLOW",
-      "line": "o10.5",
-      "note": "opener MIN no opener sample",
-      "player": "Kris Murray",
-      "stat": "PRA",
-      "team": "MEM"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few",
-      "player": "Jimmy Butler III",
-      "team": "GSW"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-      "player": "Moses Moody",
-      "team": "GSW"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Porzingis announced on his social media that he's stepping away from basketball.",
-      "player": "Kristaps Porziņģis",
-      "team": "GSW"
-     },
-     {
-      "kind": "OUT",
-      "note": "MEM — not on current roster (stale foundation entry, excluded 2026-10-23)",
-      "player": "Tyler Burton",
-      "team": "MEM"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
-      "player": "Ty Jerome",
-      "team": "MEM"
-     }
-    ],
-    "edges": [],
-    "fav": "MEM",
-    "flags": [
-     {
-      "note": "recovering from right ACL surgery (verified 2026-10-23)",
-      "player": "Jimmy Butler",
-      "team": "GSW"
-     },
-     {
-      "note": "recovering from right ACL surgery (verified 2026-10-23)",
-      "player": "Jimmy Butler III",
-      "team": "GSW"
-     },
-     {
-      "note": "recovering from left patellar tendon surgery (verified 2026-10-23)",
-      "player": "Moses Moody",
-      "team": "GSW"
-     },
-     {
-      "note": "not with team (verified 2026-10-23)",
-      "player": "Kristaps Porzingis",
-      "team": "GSW"
-     },
-     {
-      "note": "not on current roster (stale foundation entry, excluded 2026-10-23)",
-      "player": "Tyler Burton",
-      "team": "MEM"
-     }
-    ],
-    "g": "GSW @ MEM",
-    "home": "MEM",
-    "margin": 0.9,
+    "g": "SAS @ CLE",
+    "home": "CLE",
+    "margin": 0.2,
     "pace": 100.5,
     "proj": [
-     115,
-     116
+     119,
+     119
     ],
-    "spread": -0.9,
+    "spread": 0.2,
     "time": "8:00 PM ET",
-    "topProps": [],
-    "total": 231.6
-   },
-   {
-    "away": "NYK",
-    "dropped": [
+    "topProps": [
      {
-      "fair": 0.765,
-      "kind": "dropped",
-      "light": "YELLOW",
-      "line": "o14.5",
-      "note": "opener MIN 3",
-      "player": "Tari Eason",
+      "fair": 0.79,
+      "flag": "",
+      "game": "SAS @ CLE",
+      "light": "GREEN",
+      "line": "o35.5",
+      "mean": 44.0,
+      "minOpener": "34",
+      "minProj": 29,
+      "note": "",
+      "oppDef": "",
+      "player": "🔥 Victor Wembanyama",
+      "price": "-193",
+      "sd": 10.6,
       "stat": "PRA",
-      "team": "HOU"
+      "team": "SAS",
+      "tier": "Core"
      },
      {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-      "player": "Miles McBride",
-      "team": "NYK"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-      "player": "Jordan Clarkson",
-      "team": "NYK"
+      "fair": 0.693,
+      "flag": "",
+      "game": "SAS @ CLE",
+      "light": "YELLOW",
+      "line": "o10.5",
+      "mean": 12.6,
+      "minOpener": "31",
+      "minProj": 30,
+      "note": "",
+      "oppDef": "🎯#29",
+      "player": "Devin Vassell",
+      "price": "-123",
+      "sd": 4.0,
+      "stat": "PTS",
+      "team": "SAS",
+      "tier": "Core"
      }
     ],
-    "edges": [],
-    "fav": "NYK",
-    "flags": [],
-    "g": "NYK @ HOU",
-    "home": "HOU",
-    "margin": 1.4,
-    "pace": 98.8,
+    "total": 238.1
+   },
+   {
+    "away": "DEN",
+    "dropped": [],
+    "edges": [
+     "away offense: Matchup-adjusted ORtg 120.6 vs league 114.79 — efficiency edge"
+    ],
+    "fav": "POR",
+    "flags": [
+     {
+      "note": "right meniscus surgery (verified 2026-10-23)",
+      "player": "Shaedon Sharpe",
+      "team": "POR"
+     },
+     {
+      "note": "concussion protocol (verified 2026-10-23)",
+      "player": "Branden Carlson",
+      "team": "POR"
+     },
+     {
+      "note": "left ankle soreness (verified 2026-10-23)",
+      "player": "Chris Youngblood",
+      "team": "POR"
+     }
+    ],
+    "g": "DEN @ POR",
+    "home": "POR",
+    "margin": 4.4,
+    "pace": 100.4,
     "proj": [
      117,
-     116
+     121
     ],
-    "spread": 1.4,
-    "time": "8:30 PM ET",
-    "topProps": [],
-    "total": 233.3
-   },
-   {
-    "away": "ATL",
-    "dropped": [],
-    "edges": [
-     "exploit (away): away transition game vs deliberate home — pace-up spot for away counting stats"
-    ],
-    "fav": "ATL",
-    "flags": [
-     {
-      "note": "left foot fracture (verified 2026-10-23)",
-      "player": "Mouhamed Gueye",
-      "team": "ATL"
-     },
-     {
-      "note": "right ACL tear (verified 2026-10-23)",
-      "player": "Henri Veesaar",
-      "team": "ATL"
-     }
-    ],
-    "g": "ATL @ PHX",
-    "home": "PHX",
-    "margin": 1.7,
-    "pace": 100.3,
-    "proj": [
-     116,
-     114
-    ],
-    "spread": 1.7,
-    "time": "9:00 PM ET",
+    "spread": -4.4,
+    "time": "11:00 PM ET",
     "topProps": [
      {
-      "fair": 0.715,
+      "fair": 0.891,
       "flag": "",
-      "game": "ATL @ PHX",
-      "light": "YELLOW",
-      "line": "o10.5",
-      "mean": 12.9,
-      "minOpener": "29",
-      "minProj": 31,
-      "note": "",
-      "oppDef": "🎯#28",
-      "player": "Onyeka Okongwu",
-      "price": "-133",
-      "sd": 4.1,
-      "stat": "PTS",
-      "team": "ATL",
-      "tier": "Core"
-     }
-    ],
-    "total": 230.5
-   },
-   {
-    "away": "MIN",
-    "dropped": [],
-    "edges": [
-     "talent gap: Net-rating gap -11.3 favors away",
-     "away offense: Matchup-adjusted ORtg 118.6 vs league 114.79 — efficiency edge",
-     "home offense: Matchup-adjusted ORtg 111.6 vs league 114.79 — efficiency tax"
-    ],
-    "fav": "UTA",
-    "flags": [
-     {
-      "note": "right Achilles surgery (verified 2026-10-23)",
-      "player": "Donte DiVincenzo",
-      "team": "MIN"
-     },
-     {
-      "note": "right second-toe plantar plate tear (verified 2026-10-23)",
-      "player": "Jusuf Nurkic",
-      "team": "UTA"
-     },
-     {
-      "note": "right second-toe plantar plate tear (verified 2026-10-23)",
-      "player": "Jusuf Nurkić",
-      "team": "UTA"
-     },
-     {
-      "note": "not on current roster (stale foundation entry, excluded 2026-10-23)",
-      "player": "Bez Mbeng",
-      "team": "UTA"
-     }
-    ],
-    "g": "MIN @ UTA",
-    "home": "UTA",
-    "margin": 4.6,
-    "pace": 101.4,
-    "proj": [
-     116,
-     120
-    ],
-    "spread": -4.6,
-    "time": "9:00 PM ET",
-    "topProps": [],
-    "total": 235.9
-   },
-   {
-    "away": "NOP",
-    "dropped": [
-     {
-      "fair": 0.775,
-      "kind": "dropped",
+      "game": "DEN @ POR",
       "light": "GREEN",
-      "line": "o10.5",
-      "note": "opener MIN 17",
-      "player": "Herbert Jones",
-      "stat": "PRA",
-      "team": "NOP"
-     },
-     {
-      "fair": 0.745,
-      "kind": "dropped",
-      "light": "YELLOW",
-      "line": "o9.5",
-      "note": "opener MIN no opener sample",
-      "player": "Collin Sexton",
-      "stat": "PTS",
-      "team": "LAL"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Murphy (knees) has been ruled out for Monday's game against the Pistons.",
-      "player": "Trey Murphy III",
-      "team": "NOP"
-     },
-     {
-      "kind": "OUT",
-      "note": "NOP — G League two-way designation, not with team tonight (verified 2026-10-23)",
-      "player": "Julian Reese",
-      "team": "NOP"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Mathurin (foot) is out for Sunday's game against the Kings.",
-      "player": "Bennedict Mathurin",
-      "team": "NOP"
-     },
-     {
-      "kind": "OUT",
-      "note": "NOP — not on current ESPN roster (stale foundation entry)",
-      "player": "Dejounte Murray",
-      "team": "NOP"
-     },
-     {
-      "kind": "OUT",
-      "note": "NOP — not on current ESPN roster (stale foundation entry)",
-      "player": "Jordan Poole",
-      "team": "NOP"
-     },
-     {
-      "kind": "OUT",
-      "note": "ESPN injury list: Out — Doncic (calf) is out for Monday's game against the Pelicans.",
-      "player": "Luka Dončić",
-      "team": "LAL"
-     }
-    ],
-    "edges": [
-     "exploit (away): paint-first vs soft-interior — away interior exploit",
-     "home offense: Matchup-adjusted ORtg 118.4 vs league 114.79 — efficiency edge"
-    ],
-    "fav": "NOP",
-    "flags": [
-     {
-      "note": "right oblique strain (verified 2026-10-23)",
-      "player": "Cameron Carr",
-      "team": "LAL"
-     },
-     {
-      "note": "left knee effusion (verified 2026-10-23)",
-      "player": "Adou Thiero",
-      "team": "LAL"
-     },
-     {
-      "note": "G League two-way designation, not with team tonight (verified 2026-10-23)",
-      "player": "Julian Reese",
-      "team": "NOP"
-     }
-    ],
-    "g": "NOP @ LAL",
-    "home": "LAL",
-    "margin": 7.3,
-    "pace": 100.3,
-    "proj": [
-     121,
-     114
-    ],
-    "spread": 7.3,
-    "time": "10:00 PM ET",
-    "topProps": [
-     {
-      "fair": 0.701,
-      "flag": "",
-      "game": "NOP @ LAL",
-      "light": "YELLOW",
-      "line": "o15.5",
-      "mean": 17.9,
-      "minOpener": "27",
-      "minProj": 29,
-      "note": "rest rust x0.94 (4d since last game)",
-      "oppDef": "",
-      "player": "🔥 Quentin Grimes",
-      "price": "-127",
-      "sd": 4.5,
-      "stat": "PRA",
-      "team": "LAL",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.734,
-      "flag": "",
-      "game": "NOP @ LAL",
-      "light": "YELLOW",
-      "line": "o19.5",
-      "mean": 23.0,
-      "minOpener": "21",
-      "minProj": 26,
+      "line": "o35.5",
+      "mean": 48.3,
+      "minOpener": "35",
+      "minProj": 35,
       "note": "",
       "oppDef": "",
-      "player": "Jeremiah Fears",
-      "price": "+164",
-      "sd": 5.6,
+      "player": "🔥 Nikola Jokić",
+      "price": "-288",
+      "sd": 10.7,
       "stat": "PRA",
-      "team": "NOP",
-      "tier": "Gem"
+      "team": "DEN",
+      "tier": "Core"
      }
     ],
-    "total": 235.2
+    "total": 237.7
    }
   ],
-  "held": [
-   {
-    "game": "BKN @ DET",
-    "note": "DNP on 2026-10-27; re-cards once he logs minutes",
-    "player": "Terance Mann",
-    "reason": "repeat-DNP hold",
-    "team": "BKN"
-   },
-   {
-    "game": "NYK @ HOU",
-    "note": "DNP on 2026-10-27; re-cards once he logs minutes",
-    "player": "Jose Alvarado",
-    "reason": "repeat-DNP hold",
-    "team": "NYK"
-   }
-  ],
+  "held": [],
   "highConviction": [
    {
-    "fav": "WAS",
-    "g": "WAS @ BOS",
-    "label": "Model lean — WAS by 17.6 · total 233.2",
-    "margin": 17.6,
-    "total": 233.2
+    "fav": "POR",
+    "g": "DEN @ POR",
+    "label": "Model lean — POR by 4.4 · total 237.7",
+    "margin": 4.4,
+    "total": 237.7
    },
    {
-    "fav": "BKN",
-    "g": "BKN @ DET",
-    "label": "Model lean — BKN by 16.2 · total 225.7",
-    "margin": 16.2,
-    "total": 225.7
-   },
-   {
-    "fav": "NOP",
-    "g": "NOP @ LAL",
-    "label": "Model lean — NOP by 7.3 · total 235.2",
-    "margin": 7.3,
-    "total": 235.2
-   },
-   {
-    "fav": "TOR",
-    "g": "TOR @ CHA",
-    "label": "Model lean — TOR by 5.2 · total 232.4",
-    "margin": 5.2,
-    "total": 232.4
-   },
-   {
-    "fav": "UTA",
-    "g": "MIN @ UTA",
-    "label": "Model lean — UTA by 4.6 · total 235.9",
-    "margin": 4.6,
-    "total": 235.9
-   },
-   {
-    "fav": "CHI",
-    "g": "MIA @ CHI",
-    "label": "Model lean — CHI by 3.2 · total 235.7",
-    "margin": 3.2,
-    "total": 235.7
-   },
-   {
-    "fav": "PHI",
-    "g": "PHI @ ORL",
-    "label": "Model lean — PHI by 2.8 · total 231.1",
-    "margin": 2.8,
-    "total": 231.1
-   },
-   {
-    "fav": "MIL",
-    "g": "MIL @ DAL",
-    "label": "Model lean — MIL by 2.0 · total 228.0",
-    "margin": 2.0,
-    "total": 228.0
-   },
-   {
-    "fav": "ATL",
-    "g": "ATL @ PHX",
-    "label": "Model lean — ATL by 1.7 · total 230.5",
-    "margin": 1.7,
-    "total": 230.5
-   },
-   {
-    "fav": "NYK",
-    "g": "NYK @ HOU",
-    "label": "Model lean — NYK by 1.4 · total 233.3",
-    "margin": 1.4,
-    "total": 233.3
-   },
-   {
-    "fav": "MEM",
-    "g": "GSW @ MEM",
-    "label": "Model lean — MEM by 0.9 · total 231.6",
-    "margin": 0.9,
-    "total": 231.6
+    "fav": "SAS",
+    "g": "SAS @ CLE",
+    "label": "Model lean — SAS by 0.2 · total 238.1",
+    "margin": 0.2,
+    "total": 238.1
    }
   ],
-  "lab": [],
+  "lab": [
+   {
+    "fair": 0.458,
+    "game": "SAS @ CLE",
+    "light": "RED",
+    "line": "o30.5",
+    "oppDef": "🎯#29",
+    "player": "Victor Wembanyama",
+    "price": "+162",
+    "star": true,
+    "stat": "PTS",
+    "streak": "25+ PTS in each of last 5",
+    "team": "SAS"
+   }
+  ],
   "lockParty": {
-   "candidates": 9,
-   "dec": 6.763,
-   "leftOut": [
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
+  },
+  "longShots": {
+   "altUps": [
     {
-     "l15Avg": 10.8,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Kentavious Caldwell-Pope",
-     "stat": "PRA"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.141,
-     "fair": 0.781,
-     "game": "MIA @ CHI",
-     "inPlay": false,
-     "l15Avg": 45.4,
-     "l15Hits": 14,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Giannis Antetokounmpo",
-     "price": -1000,
+     "game": "SAS @ CLE",
+     "l5": [
+      50,
+      48,
+      50,
+      45,
+      69
+     ],
+     "l5Avg": 52.4,
+     "light": "GREEN",
+     "mainLine": 35.5,
+     "oppDef": "",
+     "player": "Victor Wembanyama",
+     "rungs": [
+      {
+       "gp": 25,
+       "hits": 21,
+       "l5Hits": 5,
+       "label": "main",
+       "line": 35.5,
+       "priceNeeded": "−233",
+       "rate": 0.84
+      },
+      {
+       "gp": 25,
+       "hits": 19,
+       "l5Hits": 5,
+       "label": "alt+1",
+       "line": 40.5,
+       "priceNeeded": "−173",
+       "rate": 0.76
+      },
+      {
+       "gp": 25,
+       "hits": 14,
+       "l5Hits": 4,
+       "label": "alt+2",
+       "line": 45.5,
+       "priceNeeded": "+114",
+       "rate": 0.56
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 0,
+       "label": "ceiling",
+       "line": 77.5,
+       "priceNeeded": "+2900",
+       "rate": 0.04
+      }
+     ],
+     "seasonAvg": 47.7,
      "stat": "PRA",
-     "team": "MIA",
-     "tip": "8:00 PM"
+     "team": "SAS"
     },
     {
-     "book": "hardrockbet",
-     "edge": 0.048,
-     "fair": 0.721,
-     "game": "TOR @ CHA",
-     "inPlay": false,
-     "l15Avg": 43.87,
-     "l15Hits": 13,
-     "l15N": 15,
-     "line": "o34.5",
-     "player": "Scottie Barnes",
-     "price": -220,
-     "stat": "PRA",
-     "team": "TOR",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.06,
-     "fair": 0.734,
-     "game": "NOP @ LAL",
-     "inPlay": false,
-     "l15Avg": 25.87,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o19.5",
-     "player": "Jeremiah Fears",
-     "price": -225,
-     "stat": "PRA",
-     "team": "NOP",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.012,
-     "fair": 0.759,
-     "game": "PHI @ ORL",
-     "inPlay": false,
-     "l15Avg": 19.4,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o14.5",
-     "player": "Tristan da Silva",
-     "price": -300,
-     "stat": "PRA",
-     "team": "ORL",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.087,
-     "fair": 0.721,
-     "game": "ATL @ PHX",
-     "inPlay": false,
-     "l15Avg": 15.27,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Onyeka Okongwu",
-     "price": -375,
+     "game": "SAS @ CLE",
+     "l5": [
+      17,
+      7,
+      16,
+      13,
+      12
+     ],
+     "l5Avg": 13.0,
+     "light": "YELLOW",
+     "mainLine": 10.5,
+     "oppDef": "",
+     "player": "Devin Vassell",
+     "rungs": [
+      {
+       "gp": 25,
+       "hits": 15,
+       "l5Hits": 4,
+       "label": "main",
+       "line": 10.5,
+       "priceNeeded": "−100",
+       "rate": 0.6
+      },
+      {
+       "gp": 25,
+       "hits": 7,
+       "l5Hits": 2,
+       "label": "alt+1",
+       "line": 15.5,
+       "priceNeeded": "+329",
+       "rate": 0.28
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 0,
+       "label": "alt+2",
+       "line": 20.5,
+       "priceNeeded": "+2900",
+       "rate": 0.04
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 0,
+       "label": "ceiling",
+       "line": 20.5,
+       "priceNeeded": "+2900",
+       "rate": 0.04
+      }
+     ],
+     "seasonAvg": 11.9,
      "stat": "PTS",
-     "team": "ATL",
-     "tip": "9:00 PM"
+     "team": "SAS"
     },
     {
-     "book": "hardrockbet",
-     "edge": -0.233,
-     "fair": 0.703,
-     "game": "NOP @ LAL",
-     "inPlay": false,
-     "l15Avg": 19.87,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o15.5",
-     "player": "Quentin Grimes",
-     "price": -1099,
-     "stat": "PRA",
-     "team": "LAL",
-     "tip": "10:00 PM"
+     "game": "DEN @ POR",
+     "l5": [
+      7,
+      10,
+      5,
+      4,
+      11
+     ],
+     "l5Avg": 7.4,
+     "light": "RED",
+     "mainLine": 5.5,
+     "oppDef": "",
+     "player": "Deni Avdija",
+     "rungs": [
+      {
+       "gp": 23,
+       "hits": 13,
+       "l5Hits": 3,
+       "label": "main",
+       "line": 5.5,
+       "priceNeeded": "+112",
+       "rate": 0.565
+      },
+      {
+       "gp": 23,
+       "hits": 6,
+       "l5Hits": 2,
+       "label": "alt+1",
+       "line": 7.5,
+       "priceNeeded": "+360",
+       "rate": 0.261
+      },
+      {
+       "gp": 23,
+       "hits": 4,
+       "l5Hits": 2,
+       "label": "alt+2",
+       "line": 9.5,
+       "priceNeeded": "+590",
+       "rate": 0.174
+      },
+      {
+       "gp": 23,
+       "hits": 1,
+       "l5Hits": 0,
+       "label": "ceiling",
+       "line": 11.5,
+       "priceNeeded": "+2660",
+       "rate": 0.043
+      }
+     ],
+     "seasonAvg": 6.2,
+     "stat": "AST",
+     "team": "POR"
     },
     {
-     "book": "hardrockbet",
-     "edge": 0.223,
-     "fair": 0.77,
-     "game": "MIA @ CHI",
-     "inPlay": false,
-     "l15Avg": 16.67,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o14.5",
-     "player": "Pelle Larsson",
-     "price": -170,
-     "stat": "PRA",
-     "team": "MIA",
-     "tip": "8:00 PM"
+     "game": "SAS @ CLE",
+     "l5": [
+      27,
+      22,
+      31,
+      20,
+      38
+     ],
+     "l5Avg": 27.6,
+     "light": "RED",
+     "mainLine": 25.5,
+     "oppDef": "",
+     "player": "Donovan Mitchell",
+     "rungs": [
+      {
+       "gp": 24,
+       "hits": 12,
+       "l5Hits": 3,
+       "label": "main",
+       "line": 25.5,
+       "priceNeeded": "+140",
+       "rate": 0.5
+      },
+      {
+       "gp": 24,
+       "hits": 6,
+       "l5Hits": 2,
+       "label": "alt+1",
+       "line": 30.5,
+       "priceNeeded": "+380",
+       "rate": 0.25
+      },
+      {
+       "gp": 24,
+       "hits": 3,
+       "l5Hits": 1,
+       "label": "alt+2",
+       "line": 35.5,
+       "priceNeeded": "+860",
+       "rate": 0.125
+      },
+      {
+       "gp": 24,
+       "hits": 1,
+       "l5Hits": 0,
+       "label": "ceiling",
+       "line": 38.5,
+       "priceNeeded": "+2780",
+       "rate": 0.042
+      }
+     ],
+     "seasonAvg": 25.6,
+     "stat": "PTS",
+     "team": "CLE"
+    },
+    {
+     "game": "SAS @ CLE",
+     "l5": [
+      21,
+      31,
+      31,
+      5,
+      11
+     ],
+     "l5Avg": 19.8,
+     "light": "RED",
+     "mainLine": 15.5,
+     "oppDef": "",
+     "player": "Dylan Harper",
+     "rungs": [
+      {
+       "gp": 21,
+       "hits": 14,
+       "l5Hits": 3,
+       "label": "main",
+       "line": 15.5,
+       "priceNeeded": "−125",
+       "rate": 0.667
+      },
+      {
+       "gp": 21,
+       "hits": 7,
+       "l5Hits": 3,
+       "label": "alt+1",
+       "line": 20.5,
+       "priceNeeded": "+260",
+       "rate": 0.333
+      },
+      {
+       "gp": 21,
+       "hits": 3,
+       "l5Hits": 2,
+       "label": "alt+2",
+       "line": 25.5,
+       "priceNeeded": "+740",
+       "rate": 0.143
+      },
+      {
+       "gp": 21,
+       "hits": 3,
+       "l5Hits": 2,
+       "label": "ceiling",
+       "line": 30.5,
+       "priceNeeded": "+740",
+       "rate": 0.143
+      }
+     ],
+     "seasonAvg": 18.5,
+     "stat": "PTS",
+     "team": "SAS"
     }
    ],
-   "note": "Lock Party: 7 legs at +576 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 8,
-   "price": 576,
-   "reaches400": true
+   "last5": [
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 7.08,
+     "fg3pct": 37.288135290145874,
+     "game": "DEN @ POR",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      1,
+      1,
+      1,
+      4,
+      0,
+      6,
+      4,
+      1,
+      4,
+      4
+     ],
+     "l10Rate": 2.6,
+     "l5": [
+      6,
+      4,
+      1,
+      4,
+      4
+     ],
+     "l5Fg3a": 8.8,
+     "l5Rate": 3.8,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 13,
+       "l5Hits": 4,
+       "priceNeeded": "+131",
+       "rate": 0.52,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 11,
+       "l5Hits": 4,
+       "priceNeeded": "+173",
+       "rate": 0.44,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 2,
+       "l5Hits": 1,
+       "priceNeeded": "+1400",
+       "rate": 0.08,
+       "rung": 5
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2900",
+       "rate": 0.04,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "GREEN",
+     "lightWhy": "7.1 3PA/g; form up (L5 3.8 3PM / 8.8 3PA vs season 2.6 / 7.1); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Toumani Camara",
+     "priceNeeded": "+131",
+     "rate": 2.64,
+     "rung": 3,
+     "rungHits": 13,
+     "rungRate": 0.52,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 66
+    },
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 9.111111,
+     "fg3pct": 34.14634168148041,
+     "game": "DEN @ POR",
+     "gp": 18,
+     "heatingUp": true,
+     "l10": [
+      2,
+      4,
+      2,
+      6,
+      2,
+      5,
+      5,
+      1,
+      1,
+      5
+     ],
+     "l10Rate": 3.3,
+     "l5": [
+      5,
+      5,
+      1,
+      1,
+      5
+     ],
+     "l5Fg3a": 10.0,
+     "l5Rate": 3.4,
+     "ladder": [
+      {
+       "gp": 18,
+       "hits": 9,
+       "l5Hits": 3,
+       "priceNeeded": "+140",
+       "rate": 0.5,
+       "rung": 3
+      },
+      {
+       "gp": 18,
+       "hits": 8,
+       "l5Hits": 3,
+       "priceNeeded": "+170",
+       "rate": 0.444,
+       "rung": 4
+      },
+      {
+       "gp": 18,
+       "hits": 5,
+       "l5Hits": 3,
+       "priceNeeded": "+332",
+       "rate": 0.278,
+       "rung": 5
+      },
+      {
+       "gp": 18,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+980",
+       "rate": 0.111,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-11-25",
+     "light": "YELLOW",
+     "lightWhy": "9.1 3PA/g; teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Damian Lillard",
+     "priceNeeded": "+170",
+     "rate": 3.11,
+     "rung": 4,
+     "rungHits": 8,
+     "rungRate": 0.444,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 56
+    },
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 7.25,
+     "fg3pct": 35.63218414783478,
+     "game": "SAS @ CLE",
+     "gp": 24,
+     "heatingUp": true,
+     "l10": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      4,
+      2,
+      6
+     ],
+     "l10Rate": 2.3,
+     "l5": [
+      1,
+      2,
+      4,
+      2,
+      6
+     ],
+     "l5Fg3a": 7.6,
+     "l5Rate": 3.0,
+     "ladder": [
+      {
+       "gp": 24,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+311",
+       "rate": 0.292,
+       "rung": 3
+      },
+      {
+       "gp": 24,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+311",
+       "rate": 0.292,
+       "rung": 4
+      },
+      {
+       "gp": 24,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+476",
+       "rate": 0.208,
+       "rung": 5
+      },
+      {
+       "gp": 24,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2780",
+       "rate": 0.042,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.2 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 238.1 / pace 100.5",
+     "player": "Donovan Mitchell",
+     "priceNeeded": "+311",
+     "rate": 2.58,
+     "rung": 3,
+     "rungHits": 7,
+     "rungRate": 0.292,
+     "team": "CLE",
+     "tonight": "vs SAS",
+     "total3pm": 62
+    },
+    {
+     "bothLists": true,
+     "ceiling": 7,
+     "fg3a": 7.2173915,
+     "fg3pct": 39.1566276550293,
+     "game": "SAS @ CLE",
+     "gp": 23,
+     "heatingUp": true,
+     "l10": [
+      2,
+      3,
+      7,
+      3,
+      1,
+      2,
+      4,
+      4,
+      2,
+      3
+     ],
+     "l10Rate": 3.1,
+     "l5": [
+      2,
+      4,
+      4,
+      2,
+      3
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 3.0,
+     "ladder": [
+      {
+       "gp": 23,
+       "hits": 14,
+       "l5Hits": 3,
+       "priceNeeded": "−103",
+       "rate": 0.609,
+       "rung": 3
+      },
+      {
+       "gp": 23,
+       "hits": 4,
+       "l5Hits": 2,
+       "priceNeeded": "+590",
+       "rate": 0.174,
+       "rung": 4
+      },
+      {
+       "gp": 23,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1280",
+       "rate": 0.087,
+       "rung": 5
+      },
+      {
+       "gp": 23,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2660",
+       "rate": 0.043,
+       "rung": 6
+      },
+      {
+       "gp": 23,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2660",
+       "rate": 0.043,
+       "rung": 7
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.2 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 238.1 / pace 100.5",
+     "player": "James Harden",
+     "priceNeeded": "−103",
+     "rate": 2.83,
+     "rung": 3,
+     "rungHits": 14,
+     "rungRate": 0.609,
+     "team": "CLE",
+     "tonight": "vs SAS",
+     "total3pm": 65
+    },
+    {
+     "bothLists": true,
+     "ceiling": 8,
+     "fg3a": 7.0454545,
+     "fg3pct": 44.51612830162048,
+     "game": "DEN @ POR",
+     "gp": 22,
+     "heatingUp": false,
+     "l10": [
+      2,
+      1,
+      6,
+      2,
+      3,
+      0,
+      7,
+      1,
+      1,
+      5
+     ],
+     "l10Rate": 2.8,
+     "l5": [
+      0,
+      7,
+      1,
+      1,
+      5
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 22,
+       "hits": 11,
+       "l5Hits": 2,
+       "priceNeeded": "+140",
+       "rate": 0.5,
+       "rung": 3
+      },
+      {
+       "gp": 22,
+       "hits": 9,
+       "l5Hits": 2,
+       "priceNeeded": "+193",
+       "rate": 0.409,
+       "rung": 4
+      },
+      {
+       "gp": 22,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+277",
+       "rate": 0.318,
+       "rung": 5
+      },
+      {
+       "gp": 22,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+560",
+       "rate": 0.182,
+       "rung": 6
+      },
+      {
+       "gp": 22,
+       "hits": 3,
+       "l5Hits": 1,
+       "priceNeeded": "+780",
+       "rate": 0.136,
+       "rung": 7
+      },
+      {
+       "gp": 22,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2540",
+       "rate": 0.045,
+       "rung": 8
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.0 3PA/g; teammate OUT: Bruce Brown, Spencer Jones; high total 237.7 / pace 100.4",
+     "player": "Jamal Murray",
+     "priceNeeded": "+193",
+     "rate": 3.14,
+     "rung": 4,
+     "rungHits": 9,
+     "rungRate": 0.409,
+     "team": "DEN",
+     "tonight": "@ POR",
+     "total3pm": 69
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "dipGame": 1,
+     "dueScore": 4.0,
+     "fg3a": 6.24,
+     "fg3pct": 39.10256326198578,
+     "game": "SAS @ CLE",
+     "gp": 26,
+     "heatingUp": true,
+     "l10": [
+      5,
+      4,
+      2,
+      4,
+      3,
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l10Rate": 3.2,
+     "l5": [
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l5Fg3a": 7.8,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 26,
+       "hits": 12,
+       "l5Hits": 3,
+       "priceNeeded": "+160",
+       "rate": 0.462,
+       "rung": 3
+      },
+      {
+       "gp": 26,
+       "hits": 6,
+       "l5Hits": 1,
+       "priceNeeded": "+420",
+       "rate": 0.231,
+       "rung": 4
+      },
+      {
+       "gp": 26,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+680",
+       "rate": 0.154,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "YELLOW",
+     "lightWhy": "6.2 3PA/g; form up (L5 2.8 3PM / 7.8 3PA vs season 2.5 / 6.2); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Stephon Castle",
+     "priceNeeded": "+160",
+     "rate": 2.46,
+     "rung": 3,
+     "rungHits": 12,
+     "rungRate": 0.462,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 64
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 6.5416665,
+     "fg3pct": 33.7579607963562,
+     "game": "SAS @ CLE",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      2,
+      5,
+      3,
+      2,
+      1,
+      3,
+      3,
+      4,
+      2,
+      2
+     ],
+     "l10Rate": 2.7,
+     "l5": [
+      3,
+      3,
+      4,
+      2,
+      2
+     ],
+     "l5Fg3a": 7.2,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 10,
+       "l5Hits": 3,
+       "priceNeeded": "+200",
+       "rate": 0.4,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+500",
+       "rate": 0.2,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2900",
+       "rate": 0.04,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "GREEN",
+     "lightWhy": "6.5 3PA/g; form up (L5 2.8 3PM / 7.2 3PA vs season 2.2 / 6.5); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Victor Wembanyama",
+     "priceNeeded": "+200",
+     "rate": 2.2,
+     "rung": 3,
+     "rungHits": 10,
+     "rungRate": 0.4,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 55
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 5.826087,
+     "fg3pct": 38.805970549583435,
+     "game": "DEN @ POR",
+     "gp": 23,
+     "heatingUp": true,
+     "l10": [
+      2,
+      5,
+      5,
+      0,
+      0,
+      0,
+      3,
+      4,
+      3,
+      3
+     ],
+     "l10Rate": 2.5,
+     "l5": [
+      0,
+      3,
+      4,
+      3,
+      3
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 2.6,
+     "ladder": [
+      {
+       "gp": 23,
+       "hits": 10,
+       "l5Hits": 4,
+       "priceNeeded": "+176",
+       "rate": 0.435,
+       "rung": 3
+      },
+      {
+       "gp": 23,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+452",
+       "rate": 0.217,
+       "rung": 4
+      },
+      {
+       "gp": 23,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1280",
+       "rate": 0.087,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.6 3PM / 7.0 3PA vs season 2.3 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Deni Avdija",
+     "priceNeeded": "+176",
+     "rate": 2.26,
+     "rung": 3,
+     "rungHits": 10,
+     "rungRate": 0.435,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 52
+    },
+    {
+     "bothLists": false,
+     "ceiling": 5,
+     "fg3a": 5.2,
+     "fg3pct": 29.230770468711853,
+     "game": "DEN @ POR",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      0,
+      3,
+      1,
+      2,
+      2,
+      0,
+      4,
+      3,
+      1,
+      5
+     ],
+     "l10Rate": 2.1,
+     "l5": [
+      0,
+      4,
+      3,
+      1,
+      5
+     ],
+     "l5Fg3a": 6.4,
+     "l5Rate": 2.6,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 6,
+       "l5Hits": 3,
+       "priceNeeded": "+400",
+       "rate": 0.24,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 3,
+       "l5Hits": 2,
+       "priceNeeded": "+900",
+       "rate": 0.12,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 2,
+       "l5Hits": 1,
+       "priceNeeded": "+1400",
+       "rate": 0.08,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "5.2 3PA/g; form up (L5 2.6 3PM / 6.4 3PA vs season 1.5 / 5.2); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Scoot Henderson",
+     "priceNeeded": "+400",
+     "rate": 1.52,
+     "rung": 3,
+     "rungHits": 6,
+     "rungRate": 0.24,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 38
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 5.25,
+     "fg3pct": 34.92063581943512,
+     "game": "SAS @ CLE",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      4,
+      3,
+      1,
+      2,
+      5,
+      2,
+      1,
+      3,
+      3,
+      2
+     ],
+     "l10Rate": 2.6,
+     "l5": [
+      2,
+      1,
+      3,
+      3,
+      2
+     ],
+     "l5Fg3a": 6.2,
+     "l5Rate": 2.2,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+329",
+       "rate": 0.28,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 4,
+       "l5Hits": 0,
+       "priceNeeded": "+650",
+       "rate": 0.16,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1400",
+       "rate": 0.08,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "YELLOW",
+     "lightWhy": "5.2 3PA/g; form up (L5 2.2 3PM / 6.2 3PA vs season 1.9 / 5.2); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Devin Vassell",
+     "priceNeeded": "+329",
+     "rate": 1.88,
+     "rung": 3,
+     "rungHits": 7,
+     "rungRate": 0.28,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 47
+    },
+    {
+     "bothLists": true,
+     "ceiling": 4,
+     "fg3a": 5.9,
+     "fg3pct": 34.7457617521286,
+     "game": "DEN @ POR",
+     "gp": 20,
+     "heatingUp": false,
+     "l10": [
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      3,
+      1,
+      3,
+      2
+     ],
+     "l10Rate": 2.4,
+     "l5": [
+      1,
+      3,
+      1,
+      3,
+      2
+     ],
+     "l5Fg3a": 6.4,
+     "l5Rate": 2.0,
+     "ladder": [
+      {
+       "gp": 20,
+       "hits": 6,
+       "l5Hits": 2,
+       "priceNeeded": "+300",
+       "rate": 0.3,
+       "rung": 3
+      },
+      {
+       "gp": 20,
+       "hits": 4,
+       "l5Hits": 0,
+       "priceNeeded": "+500",
+       "rate": 0.2,
+       "rung": 4
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "RED",
+     "lightWhy": "5.9 3PA/g; teammate OUT: Bruce Brown, Spencer Jones; high total 237.7 / pace 100.4",
+     "player": "Cameron Johnson",
+     "priceNeeded": "+300",
+     "rate": 2.05,
+     "rung": 3,
+     "rungHits": 6,
+     "rungRate": 0.3,
+     "team": "DEN",
+     "tonight": "@ POR",
+     "total3pm": 41
+    },
+    {
+     "bothLists": false,
+     "ceiling": 4,
+     "fg3a": null,
+     "fg3pct": null,
+     "game": "DEN @ POR",
+     "gp": 10,
+     "heatingUp": true,
+     "l10": [
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      4,
+      0,
+      2
+     ],
+     "l10Rate": 1.7,
+     "l5": [
+      1,
+      2,
+      4,
+      0,
+      2
+     ],
+     "l5Fg3a": 5.6,
+     "l5Rate": 1.8,
+     "ladder": [
+      {
+       "gp": 10,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+1100",
+       "rate": 0.1,
+       "rung": 3
+      },
+      {
+       "gp": 10,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+1100",
+       "rate": 0.1,
+       "rung": 4
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Ja Morant",
+     "priceNeeded": "+1100",
+     "rate": 1.7,
+     "rung": 3,
+     "rungHits": 1,
+     "rungRate": 0.1,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 17
+    }
+   ],
+   "meta": {
+    "date": "2026-12-15",
+    "gpFloor": 8,
+    "logThrough": "2026-12-14",
+    "note": "Tonight's slate only (47 shooters with ≥8 logged games); verified OUT / held players excluded. Lights (uncalibrated priors, hockey shape): GREEN = ≥6.5 3PA/g + form up + opportunity (teammate OUT / high total+pace / soft opp def); YELLOW = ≥5.0 3PA/g with form up, ≥7.0 3PA/g holding form with opportunity, or ≥2.5 3PM/g with both. Ladder rungs carry season + L5 hit rates; price-needed at +20% edge; no book 3PT line attached (pending the 11 AM pull).",
+    "pool": 47,
+    "source": "ESPN box-score game log (current season)"
+   },
+   "season": [
+    {
+     "bothLists": true,
+     "ceiling": 8,
+     "fg3a": 7.0454545,
+     "fg3pct": 44.51612830162048,
+     "game": "DEN @ POR",
+     "gp": 22,
+     "heatingUp": false,
+     "l10": [
+      2,
+      1,
+      6,
+      2,
+      3,
+      0,
+      7,
+      1,
+      1,
+      5
+     ],
+     "l10Rate": 2.8,
+     "l5": [
+      0,
+      7,
+      1,
+      1,
+      5
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 22,
+       "hits": 11,
+       "l5Hits": 2,
+       "priceNeeded": "+140",
+       "rate": 0.5,
+       "rung": 3
+      },
+      {
+       "gp": 22,
+       "hits": 9,
+       "l5Hits": 2,
+       "priceNeeded": "+193",
+       "rate": 0.409,
+       "rung": 4
+      },
+      {
+       "gp": 22,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+277",
+       "rate": 0.318,
+       "rung": 5
+      },
+      {
+       "gp": 22,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+560",
+       "rate": 0.182,
+       "rung": 6
+      },
+      {
+       "gp": 22,
+       "hits": 3,
+       "l5Hits": 1,
+       "priceNeeded": "+780",
+       "rate": 0.136,
+       "rung": 7
+      },
+      {
+       "gp": 22,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2540",
+       "rate": 0.045,
+       "rung": 8
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.0 3PA/g; teammate OUT: Bruce Brown, Spencer Jones; high total 237.7 / pace 100.4",
+     "player": "Jamal Murray",
+     "priceNeeded": "+193",
+     "rate": 3.14,
+     "rung": 4,
+     "rungHits": 9,
+     "rungRate": 0.409,
+     "team": "DEN",
+     "tonight": "@ POR",
+     "total3pm": 69
+    },
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 9.111111,
+     "fg3pct": 34.14634168148041,
+     "game": "DEN @ POR",
+     "gp": 18,
+     "heatingUp": true,
+     "l10": [
+      2,
+      4,
+      2,
+      6,
+      2,
+      5,
+      5,
+      1,
+      1,
+      5
+     ],
+     "l10Rate": 3.3,
+     "l5": [
+      5,
+      5,
+      1,
+      1,
+      5
+     ],
+     "l5Fg3a": 10.0,
+     "l5Rate": 3.4,
+     "ladder": [
+      {
+       "gp": 18,
+       "hits": 9,
+       "l5Hits": 3,
+       "priceNeeded": "+140",
+       "rate": 0.5,
+       "rung": 3
+      },
+      {
+       "gp": 18,
+       "hits": 8,
+       "l5Hits": 3,
+       "priceNeeded": "+170",
+       "rate": 0.444,
+       "rung": 4
+      },
+      {
+       "gp": 18,
+       "hits": 5,
+       "l5Hits": 3,
+       "priceNeeded": "+332",
+       "rate": 0.278,
+       "rung": 5
+      },
+      {
+       "gp": 18,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+980",
+       "rate": 0.111,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-11-25",
+     "light": "YELLOW",
+     "lightWhy": "9.1 3PA/g; teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Damian Lillard",
+     "priceNeeded": "+170",
+     "rate": 3.11,
+     "rung": 4,
+     "rungHits": 8,
+     "rungRate": 0.444,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 56
+    },
+    {
+     "bothLists": true,
+     "ceiling": 7,
+     "fg3a": 7.2173915,
+     "fg3pct": 39.1566276550293,
+     "game": "SAS @ CLE",
+     "gp": 23,
+     "heatingUp": true,
+     "l10": [
+      2,
+      3,
+      7,
+      3,
+      1,
+      2,
+      4,
+      4,
+      2,
+      3
+     ],
+     "l10Rate": 3.1,
+     "l5": [
+      2,
+      4,
+      4,
+      2,
+      3
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 3.0,
+     "ladder": [
+      {
+       "gp": 23,
+       "hits": 14,
+       "l5Hits": 3,
+       "priceNeeded": "−103",
+       "rate": 0.609,
+       "rung": 3
+      },
+      {
+       "gp": 23,
+       "hits": 4,
+       "l5Hits": 2,
+       "priceNeeded": "+590",
+       "rate": 0.174,
+       "rung": 4
+      },
+      {
+       "gp": 23,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1280",
+       "rate": 0.087,
+       "rung": 5
+      },
+      {
+       "gp": 23,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2660",
+       "rate": 0.043,
+       "rung": 6
+      },
+      {
+       "gp": 23,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2660",
+       "rate": 0.043,
+       "rung": 7
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.2 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 238.1 / pace 100.5",
+     "player": "James Harden",
+     "priceNeeded": "−103",
+     "rate": 2.83,
+     "rung": 3,
+     "rungHits": 14,
+     "rungRate": 0.609,
+     "team": "CLE",
+     "tonight": "vs SAS",
+     "total3pm": 65
+    },
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 7.08,
+     "fg3pct": 37.288135290145874,
+     "game": "DEN @ POR",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      1,
+      1,
+      1,
+      4,
+      0,
+      6,
+      4,
+      1,
+      4,
+      4
+     ],
+     "l10Rate": 2.6,
+     "l5": [
+      6,
+      4,
+      1,
+      4,
+      4
+     ],
+     "l5Fg3a": 8.8,
+     "l5Rate": 3.8,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 13,
+       "l5Hits": 4,
+       "priceNeeded": "+131",
+       "rate": 0.52,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 11,
+       "l5Hits": 4,
+       "priceNeeded": "+173",
+       "rate": 0.44,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 2,
+       "l5Hits": 1,
+       "priceNeeded": "+1400",
+       "rate": 0.08,
+       "rung": 5
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2900",
+       "rate": 0.04,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "GREEN",
+     "lightWhy": "7.1 3PA/g; form up (L5 3.8 3PM / 8.8 3PA vs season 2.6 / 7.1); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Toumani Camara",
+     "priceNeeded": "+131",
+     "rate": 2.64,
+     "rung": 3,
+     "rungHits": 13,
+     "rungRate": 0.52,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 66
+    },
+    {
+     "bothLists": true,
+     "ceiling": 6,
+     "fg3a": 7.25,
+     "fg3pct": 35.63218414783478,
+     "game": "SAS @ CLE",
+     "gp": 24,
+     "heatingUp": true,
+     "l10": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      4,
+      2,
+      6
+     ],
+     "l10Rate": 2.3,
+     "l5": [
+      1,
+      2,
+      4,
+      2,
+      6
+     ],
+     "l5Fg3a": 7.6,
+     "l5Rate": 3.0,
+     "ladder": [
+      {
+       "gp": 24,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+311",
+       "rate": 0.292,
+       "rung": 3
+      },
+      {
+       "gp": 24,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+311",
+       "rate": 0.292,
+       "rung": 4
+      },
+      {
+       "gp": 24,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+476",
+       "rate": 0.208,
+       "rung": 5
+      },
+      {
+       "gp": 24,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2780",
+       "rate": 0.042,
+       "rung": 6
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "7.2 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 238.1 / pace 100.5",
+     "player": "Donovan Mitchell",
+     "priceNeeded": "+311",
+     "rate": 2.58,
+     "rung": 3,
+     "rungHits": 7,
+     "rungRate": 0.292,
+     "team": "CLE",
+     "tonight": "vs SAS",
+     "total3pm": 62
+    },
+    {
+     "bothLists": false,
+     "ceiling": 8,
+     "fg3a": 6.8846154,
+     "fg3pct": 37.988826632499695,
+     "game": "SAS @ CLE",
+     "gp": 27,
+     "heatingUp": false,
+     "l10": [
+      6,
+      1,
+      1,
+      2,
+      7,
+      0,
+      2,
+      2,
+      1,
+      0
+     ],
+     "l10Rate": 2.2,
+     "l5": [
+      0,
+      2,
+      2,
+      1,
+      0
+     ],
+     "l5Fg3a": 5.8,
+     "l5Rate": 1.0,
+     "ladder": [
+      {
+       "gp": 27,
+       "hits": 11,
+       "l5Hits": 0,
+       "priceNeeded": "+195",
+       "rate": 0.407,
+       "rung": 3
+      },
+      {
+       "gp": 27,
+       "hits": 6,
+       "l5Hits": 0,
+       "priceNeeded": "+440",
+       "rate": 0.222,
+       "rung": 4
+      },
+      {
+       "gp": 27,
+       "hits": 3,
+       "l5Hits": 0,
+       "priceNeeded": "+980",
+       "rate": 0.111,
+       "rung": 5
+      },
+      {
+       "gp": 27,
+       "hits": 3,
+       "l5Hits": 0,
+       "priceNeeded": "+980",
+       "rate": 0.111,
+       "rung": 6
+      },
+      {
+       "gp": 27,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1520",
+       "rate": 0.074,
+       "rung": 7
+      },
+      {
+       "gp": 27,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+3140",
+       "rate": 0.037,
+       "rung": 8
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "RED",
+     "lightWhy": "6.9 3PA/g; teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Julian Champagnie",
+     "priceNeeded": "+195",
+     "rate": 2.56,
+     "rung": 3,
+     "rungHits": 11,
+     "rungRate": 0.407,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 69
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "dipGame": 1,
+     "dueScore": 4.0,
+     "fg3a": 6.24,
+     "fg3pct": 39.10256326198578,
+     "game": "SAS @ CLE",
+     "gp": 26,
+     "heatingUp": true,
+     "l10": [
+      5,
+      4,
+      2,
+      4,
+      3,
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l10Rate": 3.2,
+     "l5": [
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l5Fg3a": 7.8,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 26,
+       "hits": 12,
+       "l5Hits": 3,
+       "priceNeeded": "+160",
+       "rate": 0.462,
+       "rung": 3
+      },
+      {
+       "gp": 26,
+       "hits": 6,
+       "l5Hits": 1,
+       "priceNeeded": "+420",
+       "rate": 0.231,
+       "rung": 4
+      },
+      {
+       "gp": 26,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+680",
+       "rate": 0.154,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "YELLOW",
+     "lightWhy": "6.2 3PA/g; form up (L5 2.8 3PM / 7.8 3PA vs season 2.5 / 6.2); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Stephon Castle",
+     "priceNeeded": "+160",
+     "rate": 2.46,
+     "rung": 3,
+     "rungHits": 12,
+     "rungRate": 0.462,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 64
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 5.826087,
+     "fg3pct": 38.805970549583435,
+     "game": "DEN @ POR",
+     "gp": 23,
+     "heatingUp": true,
+     "l10": [
+      2,
+      5,
+      5,
+      0,
+      0,
+      0,
+      3,
+      4,
+      3,
+      3
+     ],
+     "l10Rate": 2.5,
+     "l5": [
+      0,
+      3,
+      4,
+      3,
+      3
+     ],
+     "l5Fg3a": 7.0,
+     "l5Rate": 2.6,
+     "ladder": [
+      {
+       "gp": 23,
+       "hits": 10,
+       "l5Hits": 4,
+       "priceNeeded": "+176",
+       "rate": 0.435,
+       "rung": 3
+      },
+      {
+       "gp": 23,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+452",
+       "rate": 0.217,
+       "rung": 4
+      },
+      {
+       "gp": 23,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1280",
+       "rate": 0.087,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "YELLOW",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.6 3PM / 7.0 3PA vs season 2.3 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí; high total 237.7 / pace 100.4",
+     "player": "Deni Avdija",
+     "priceNeeded": "+176",
+     "rate": 2.26,
+     "rung": 3,
+     "rungHits": 10,
+     "rungRate": 0.435,
+     "team": "POR",
+     "tonight": "vs DEN",
+     "total3pm": 52
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 6.5416665,
+     "fg3pct": 33.7579607963562,
+     "game": "SAS @ CLE",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      2,
+      5,
+      3,
+      2,
+      1,
+      3,
+      3,
+      4,
+      2,
+      2
+     ],
+     "l10Rate": 2.7,
+     "l5": [
+      3,
+      3,
+      4,
+      2,
+      2
+     ],
+     "l5Fg3a": 7.2,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 10,
+       "l5Hits": 3,
+       "priceNeeded": "+200",
+       "rate": 0.4,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 5,
+       "l5Hits": 1,
+       "priceNeeded": "+500",
+       "rate": 0.2,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 1,
+       "l5Hits": 0,
+       "priceNeeded": "+2900",
+       "rate": 0.04,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "GREEN",
+     "lightWhy": "6.5 3PA/g; form up (L5 2.8 3PM / 7.2 3PA vs season 2.2 / 6.5); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Victor Wembanyama",
+     "priceNeeded": "+200",
+     "rate": 2.2,
+     "rung": 3,
+     "rungHits": 10,
+     "rungRate": 0.4,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 55
+    },
+    {
+     "bothLists": false,
+     "ceiling": 4,
+     "fg3a": 5.15,
+     "fg3pct": 42.718446254730225,
+     "game": "SAS @ CLE",
+     "gp": 20,
+     "heatingUp": false,
+     "l10": [
+      3,
+      1,
+      4,
+      0,
+      1,
+      2,
+      3,
+      3,
+      1,
+      0
+     ],
+     "l10Rate": 1.8,
+     "l5": [
+      2,
+      3,
+      3,
+      1,
+      0
+     ],
+     "l5Fg3a": 3.4,
+     "l5Rate": 1.8,
+     "ladder": [
+      {
+       "gp": 20,
+       "hits": 10,
+       "l5Hits": 2,
+       "priceNeeded": "+140",
+       "rate": 0.5,
+       "rung": 3
+      },
+      {
+       "gp": 20,
+       "hits": 3,
+       "l5Hits": 0,
+       "priceNeeded": "+700",
+       "rate": 0.15,
+       "rung": 4
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "RED",
+     "lightWhy": "5.2 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 238.1 / pace 100.5",
+     "player": "Meleek Thomas",
+     "priceNeeded": "+140",
+     "rate": 2.2,
+     "rung": 3,
+     "rungHits": 10,
+     "rungRate": 0.5,
+     "team": "CLE",
+     "tonight": "vs SAS",
+     "total3pm": 44
+    },
+    {
+     "bothLists": true,
+     "ceiling": 4,
+     "fg3a": 5.9,
+     "fg3pct": 34.7457617521286,
+     "game": "DEN @ POR",
+     "gp": 20,
+     "heatingUp": false,
+     "l10": [
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      3,
+      1,
+      3,
+      2
+     ],
+     "l10Rate": 2.4,
+     "l5": [
+      1,
+      3,
+      1,
+      3,
+      2
+     ],
+     "l5Fg3a": 6.4,
+     "l5Rate": 2.0,
+     "ladder": [
+      {
+       "gp": 20,
+       "hits": 6,
+       "l5Hits": 2,
+       "priceNeeded": "+300",
+       "rate": 0.3,
+       "rung": 3
+      },
+      {
+       "gp": 20,
+       "hits": 4,
+       "l5Hits": 0,
+       "priceNeeded": "+500",
+       "rate": 0.2,
+       "rung": 4
+      }
+     ],
+     "lastGame": "2026-12-12",
+     "light": "RED",
+     "lightWhy": "5.9 3PA/g; teammate OUT: Bruce Brown, Spencer Jones; high total 237.7 / pace 100.4",
+     "player": "Cameron Johnson",
+     "priceNeeded": "+300",
+     "rate": 2.05,
+     "rung": 3,
+     "rungHits": 6,
+     "rungRate": 0.3,
+     "team": "DEN",
+     "tonight": "@ POR",
+     "total3pm": 41
+    },
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "fg3a": 5.25,
+     "fg3pct": 34.92063581943512,
+     "game": "SAS @ CLE",
+     "gp": 25,
+     "heatingUp": true,
+     "l10": [
+      4,
+      3,
+      1,
+      2,
+      5,
+      2,
+      1,
+      3,
+      3,
+      2
+     ],
+     "l10Rate": 2.6,
+     "l5": [
+      2,
+      1,
+      3,
+      3,
+      2
+     ],
+     "l5Fg3a": 6.2,
+     "l5Rate": 2.2,
+     "ladder": [
+      {
+       "gp": 25,
+       "hits": 7,
+       "l5Hits": 2,
+       "priceNeeded": "+329",
+       "rate": 0.28,
+       "rung": 3
+      },
+      {
+       "gp": 25,
+       "hits": 4,
+       "l5Hits": 0,
+       "priceNeeded": "+650",
+       "rate": 0.16,
+       "rung": 4
+      },
+      {
+       "gp": 25,
+       "hits": 2,
+       "l5Hits": 0,
+       "priceNeeded": "+1400",
+       "rate": 0.08,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "YELLOW",
+     "lightWhy": "5.2 3PA/g; form up (L5 2.2 3PM / 6.2 3PA vs season 1.9 / 5.2); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Devin Vassell",
+     "priceNeeded": "+329",
+     "rate": 1.88,
+     "rung": 3,
+     "rungHits": 7,
+     "rungRate": 0.28,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 47
+    }
+   ],
+   "upNext": [
+    {
+     "bothLists": true,
+     "ceiling": 5,
+     "dipGame": 1,
+     "dueScore": 4.0,
+     "fg3a": 6.24,
+     "fg3pct": 39.10256326198578,
+     "game": "SAS @ CLE",
+     "gp": 26,
+     "heatingUp": true,
+     "l10": [
+      5,
+      4,
+      2,
+      4,
+      3,
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l10Rate": 3.2,
+     "l5": [
+      5,
+      3,
+      2,
+      3,
+      1
+     ],
+     "l5Fg3a": 7.8,
+     "l5Rate": 2.8,
+     "ladder": [
+      {
+       "gp": 26,
+       "hits": 12,
+       "l5Hits": 3,
+       "priceNeeded": "+160",
+       "rate": 0.462,
+       "rung": 3
+      },
+      {
+       "gp": 26,
+       "hits": 6,
+       "l5Hits": 1,
+       "priceNeeded": "+420",
+       "rate": 0.231,
+       "rung": 4
+      },
+      {
+       "gp": 26,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+680",
+       "rate": 0.154,
+       "rung": 5
+      }
+     ],
+     "lastGame": "2026-12-13",
+     "light": "YELLOW",
+     "lightWhy": "6.2 3PA/g; form up (L5 2.8 3PM / 7.8 3PA vs season 2.5 / 6.2); teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson; high total 238.1 / pace 100.5; soft opp defense (scout 🎯)",
+     "player": "Stephon Castle",
+     "priceNeeded": "+160",
+     "rate": 2.46,
+     "rung": 3,
+     "rungHits": 12,
+     "rungRate": 0.462,
+     "team": "SAS",
+     "tonight": "@ CLE",
+     "total3pm": 64
+    }
+   ]
   },
   "meta": {
-   "cardStatus": "Dec 14, 2026 deep scout loaded · 11 games",
-   "edgeNote": "52 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 7 also in the Lock Party.",
-   "lockNote": "Lock Party: 7 legs at +576 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "sub": "Deep scout · run 2026-12-14 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
-   "title": "Dec 14, 2026 — 11-game slate",
-   "top10Note": "No Top 10 rows qualified tonight — all 11 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 1 row was kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
+   "cardStatus": "Dec 15, 2026 deep scout loaded · 2 games",
+   "edgeNote": "15 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "sub": "Deep scout · run 2026-12-15 15:35 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
+   "title": "Dec 15, 2026 — 2-game slate",
+   "top10Note": "No Top 10 rows qualified tonight — all 4 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
   },
   "outs": [
    {
-    "game": "TOR @ CHA",
-    "note": "ESPN injury list: Out — Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-    "player": "RJ Barrett",
+    "game": "SAS @ CLE",
+    "note": "ESPN injury list: Out — Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+    "player": "De'Aaron Fox",
     "reason": "OUT",
-    "team": "TOR"
+    "team": "SAS"
    },
    {
-    "game": "TOR @ CHA",
-    "note": "ESPN injury list: Out — Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
-    "player": "Kon Knueppel",
+    "game": "SAS @ CLE",
+    "note": "SAS — left calf strain (verified 2026-10-23; still out)",
+    "player": "Tobias Harris",
     "reason": "OUT",
-    "team": "CHA"
+    "team": "SAS"
    },
    {
-    "game": "TOR @ CHA",
-    "note": "CHA — left calf strain (verified 2026-10-23)",
-    "player": "Coby White",
+    "game": "SAS @ CLE",
+    "note": "ESPN injury list: Out — Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+    "player": "Keldon Johnson",
     "reason": "OUT",
-    "team": "CHA"
+    "team": "SAS"
    },
    {
-    "game": "BKN @ DET",
-    "note": "BKN — not on current ESPN roster (stale foundation entry)",
-    "player": "Michael Porter Jr.",
+    "game": "SAS @ CLE",
+    "note": "ESPN injury list: Out — Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "player": "Luke Kornet",
+    "reason": "OUT",
+    "team": "SAS"
+   },
+   {
+    "game": "SAS @ CLE",
+    "note": "CLE — not on current ESPN roster (stale foundation entry)",
+    "player": "Lonzo Ball",
     "reason": "NOT_ON_ROSTER",
-    "team": "BKN"
+    "team": "CLE"
    },
    {
-    "game": "BKN @ DET",
-    "note": "ESPN injury list: Out — Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
-    "player": "Nolan Traore",
+    "game": "SAS @ CLE",
+    "note": "ESPN injury list: Out — Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+    "player": "Nae'Qwan Tomlin",
     "reason": "OUT",
-    "team": "BKN"
+    "team": "CLE"
    },
    {
-    "game": "BKN @ DET",
-    "note": "BKN — G League assignment (verified 2026-10-27) — ESPN roster shows Active with no marker",
-    "player": "Ben Saraf",
-    "reason": "OUT",
-    "team": "BKN"
-   },
-   {
-    "game": "BKN @ DET",
-    "note": "ESPN injury list: Out — Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-    "player": "Cade Cunningham",
-    "reason": "OUT",
-    "team": "DET"
-   },
-   {
-    "game": "BKN @ DET",
-    "note": "ESPN injury list: Out — Duren (ankle) won't play Sunday against the Pacers.",
-    "player": "Jalen Duren",
-    "reason": "OUT",
-    "team": "DET"
-   },
-   {
-    "game": "BKN @ DET",
-    "note": "ESPN injury list: Out — Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-    "player": "Taurean Prince",
-    "reason": "OUT",
-    "team": "DET"
-   },
-   {
-    "game": "BKN @ DET",
-    "note": "DET — G League two-way designation, not with team tonight (verified 2026-10-23)",
-    "player": "Elijah Harkless",
-    "reason": "OUT",
-    "team": "DET"
-   },
-   {
-    "game": "PHI @ ORL",
-    "note": "ESPN injury list: Out — Brown (hamstring) is listed as out for Monday's game versus Orlando.",
-    "player": "Jaylen Brown",
-    "reason": "OUT",
-    "team": "PHI"
-   },
-   {
-    "game": "PHI @ ORL",
-    "note": "ESPN injury list: Out — Wade (hamstring) won't play in Monday's game against Orlando.",
-    "player": "Dean Wade",
-    "reason": "OUT",
-    "team": "PHI"
-   },
-   {
-    "game": "PHI @ ORL",
-    "note": "ESPN injury list: Out — Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a tim",
-    "player": "Paolo Banchero",
-    "reason": "OUT",
-    "team": "ORL"
-   },
-   {
-    "game": "PHI @ ORL",
-    "note": "ESPN injury list: Out — Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
-    "player": "Franz Wagner",
-    "reason": "OUT",
-    "team": "ORL"
-   },
-   {
-    "game": "PHI @ ORL",
-    "note": "ORL — right ankle sprain (verified 2026-10-23)",
-    "player": "Anthony Black",
-    "reason": "OUT",
-    "team": "ORL"
-   },
-   {
-    "game": "WAS @ BOS",
-    "note": "ESPN injury list: Out — Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
-    "player": "Jayson Tatum",
-    "reason": "OUT",
-    "team": "BOS"
-   },
-   {
-    "game": "WAS @ BOS",
-    "note": "ESPN injury list: Out — Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
-    "player": "Payton Pritchard",
-    "reason": "OUT",
-    "team": "BOS"
-   },
-   {
-    "game": "WAS @ BOS",
-    "note": "ESPN injury list: Out — Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
-    "player": "Mitchell Robinson",
-    "reason": "OUT",
-    "team": "BOS"
-   },
-   {
-    "game": "WAS @ BOS",
-    "note": "BOS — illness (verified 2026-10-23)",
-    "player": "Devin Carter",
-    "reason": "OUT",
-    "team": "BOS"
-   },
-   {
-    "game": "MIA @ CHI",
-    "note": "CHI — left hamstring strain (verified 2026-10-23)",
-    "player": "Nic Claxton",
-    "reason": "OUT",
-    "team": "CHI"
-   },
-   {
-    "game": "MIL @ DAL",
-    "note": "MIL — not on current ESPN roster (stale foundation entry)",
-    "player": "Kevin Porter Jr.",
+    "game": "DEN @ POR",
+    "note": "DEN — not on current ESPN roster (stale foundation entry)",
+    "player": "Bruce Brown",
     "reason": "NOT_ON_ROSTER",
-    "team": "MIL"
+    "team": "DEN"
    },
    {
-    "game": "MIL @ DAL",
-    "note": "ESPN injury list: Out — The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma",
-    "player": "Myles Turner",
+    "game": "DEN @ POR",
+    "note": "ESPN injury list: Out — Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+    "player": "Spencer Jones",
     "reason": "OUT",
-    "team": "MIL"
+    "team": "DEN"
    },
    {
-    "game": "MIL @ DAL",
-    "note": "DAL — knee injury (verified 2026-10-23)",
-    "player": "Santi Aldama",
+    "game": "DEN @ POR",
+    "note": "ESPN injury list: Out — Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+    "player": "Shaedon Sharpe",
     "reason": "OUT",
-    "team": "DAL"
+    "team": "POR"
    },
    {
-    "game": "MIL @ DAL",
-    "note": "DAL — not on current roster (stale foundation entry, excluded 2026-10-23)",
-    "player": "John Poulakidas",
+    "game": "DEN @ POR",
+    "note": "ESPN injury list: Out — Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+    "player": "Jrue Holiday",
     "reason": "OUT",
-    "team": "DAL"
+    "team": "POR"
    },
    {
-    "game": "MIL @ DAL",
-    "note": "DAL — not on current ESPN roster (stale foundation entry)",
-    "player": "Jeremiah Robinson-Earl",
-    "reason": "NOT_ON_ROSTER",
-    "team": "DAL"
-   },
-   {
-    "game": "MIL @ DAL",
-    "note": "DAL — thumb injury (verified 2026-10-23)",
-    "player": "Caleb Martin",
+    "game": "DEN @ POR",
+    "note": "ESPN injury list: Out — Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+    "player": "Vít Krejčí",
     "reason": "OUT",
-    "team": "DAL"
-   },
-   {
-    "game": "GSW @ MEM",
-    "note": "ESPN injury list: Out — Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few",
-    "player": "Jimmy Butler III",
-    "reason": "OUT",
-    "team": "GSW"
-   },
-   {
-    "game": "GSW @ MEM",
-    "note": "ESPN injury list: Out — Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-    "player": "Moses Moody",
-    "reason": "OUT",
-    "team": "GSW"
-   },
-   {
-    "game": "GSW @ MEM",
-    "note": "ESPN injury list: Out — Porzingis announced on his social media that he's stepping away from basketball.",
-    "player": "Kristaps Porziņģis",
-    "reason": "OUT",
-    "team": "GSW"
-   },
-   {
-    "game": "GSW @ MEM",
-    "note": "MEM — not on current roster (stale foundation entry, excluded 2026-10-23)",
-    "player": "Tyler Burton",
-    "reason": "OUT",
-    "team": "MEM"
-   },
-   {
-    "game": "GSW @ MEM",
-    "note": "ESPN injury list: Out — Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
-    "player": "Ty Jerome",
-    "reason": "OUT",
-    "team": "MEM"
-   },
-   {
-    "game": "NYK @ HOU",
-    "note": "ESPN injury list: Out — McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-    "player": "Miles McBride",
-    "reason": "OUT",
-    "team": "NYK"
-   },
-   {
-    "game": "NYK @ HOU",
-    "note": "ESPN injury list: Out — Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-    "player": "Jordan Clarkson",
-    "reason": "OUT",
-    "team": "NYK"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "ESPN injury list: Out — Johnson (ankle) won't play in Monday's game against the Suns.",
-    "player": "Jalen Johnson",
-    "reason": "OUT",
-    "team": "ATL"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "ESPN injury list: Out — McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
-    "player": "CJ McCollum",
-    "reason": "OUT",
-    "team": "ATL"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "ESPN injury list: Out — Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
-    "player": "Luguentz Dort",
-    "reason": "OUT",
-    "team": "ATL"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "PHX — not on current ESPN roster (stale foundation entry)",
-    "player": "Jalen Green",
-    "reason": "NOT_ON_ROSTER",
-    "team": "PHX"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "ESPN injury list: Out — Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
-    "player": "Mark Williams",
-    "reason": "OUT",
-    "team": "PHX"
-   },
-   {
-    "game": "ATL @ PHX",
-    "note": "ESPN injury list: Out — Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-    "player": "Luke Kennard",
-    "reason": "OUT",
-    "team": "PHX"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "ESPN injury list: Out — Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
-    "player": "Anthony Edwards",
-    "reason": "OUT",
-    "team": "MIN"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "ESPN injury list: Out — DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-    "player": "Donte DiVincenzo",
-    "reason": "OUT",
-    "team": "MIN"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "ESPN injury list: Out — Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-    "player": "LaMelo Ball",
-    "reason": "OUT",
-    "team": "MIN"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "ESPN injury list: Out — Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
-    "player": "Jaylen Clark",
-    "reason": "OUT",
-    "team": "MIN"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "UTA — not on current roster (stale foundation entry, excluded 2026-10-23)",
-    "player": "Bez Mbeng",
-    "reason": "OUT",
-    "team": "UTA"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "UTA — not on current ESPN roster (stale foundation entry)",
-    "player": "Kennedy Chandler",
-    "reason": "NOT_ON_ROSTER",
-    "team": "UTA"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "ESPN injury list: Out — Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-    "player": "Jaren Jackson Jr.",
-    "reason": "OUT",
-    "team": "UTA"
-   },
-   {
-    "game": "MIN @ UTA",
-    "note": "UTA — right second-toe plantar plate tear (verified 2026-10-23)",
-    "player": "Jusuf Nurkić",
-    "reason": "OUT",
-    "team": "UTA"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "ESPN injury list: Out — Murphy (knees) has been ruled out for Monday's game against the Pistons.",
-    "player": "Trey Murphy III",
-    "reason": "OUT",
-    "team": "NOP"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "NOP — G League two-way designation, not with team tonight (verified 2026-10-23)",
-    "player": "Julian Reese",
-    "reason": "OUT",
-    "team": "NOP"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "ESPN injury list: Out — Mathurin (foot) is out for Sunday's game against the Kings.",
-    "player": "Bennedict Mathurin",
-    "reason": "OUT",
-    "team": "NOP"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "NOP — not on current ESPN roster (stale foundation entry)",
-    "player": "Dejounte Murray",
-    "reason": "NOT_ON_ROSTER",
-    "team": "NOP"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "NOP — not on current ESPN roster (stale foundation entry)",
-    "player": "Jordan Poole",
-    "reason": "NOT_ON_ROSTER",
-    "team": "NOP"
-   },
-   {
-    "game": "NOP @ LAL",
-    "note": "ESPN injury list: Out — Doncic (calf) is out for Monday's game against the Pelicans.",
-    "player": "Luka Dončić",
-    "reason": "OUT",
-    "team": "LAL"
+    "team": "POR"
    }
   ],
   "soft": [
    {
-    "defRank": 21,
+    "defRank": 29,
     "defSym": "🎯",
-    "fair": 0.705,
-    "game": "MIA @ CHI",
+    "fair": 0.693,
+    "game": "SAS @ CLE",
     "light": "YELLOW",
     "line": "o10.5",
-    "player": "Andrew Wiggins",
+    "player": "Devin Vassell",
     "stat": "PTS",
-    "team": "MIA"
-   },
-   {
-    "defRank": 30,
-    "defSym": "🎯",
-    "fair": 0.756,
-    "game": "MIL @ DAL",
-    "light": "YELLOW",
-    "line": "o9.5",
-    "player": "Naji Marshall",
-    "stat": "PTS",
-    "team": "DAL"
-   },
-   {
-    "defRank": 28,
-    "defSym": "🎯",
-    "fair": 0.715,
-    "game": "ATL @ PHX",
-    "light": "YELLOW",
-    "line": "o10.5",
-    "player": "Onyeka Okongwu",
-    "stat": "PTS",
-    "team": "ATL"
+    "team": "SAS"
    }
   ],
   "top10": [],
   "topProps": [
    {
-    "fair": 0.783,
+    "fair": 0.891,
     "flag": "",
-    "game": "MIA @ CHI",
+    "game": "DEN @ POR",
     "light": "GREEN",
     "line": "o35.5",
-    "mean": 43.4,
-    "minOpener": "30",
+    "mean": 48.3,
+    "minOpener": "35",
+    "minProj": 35,
+    "note": "",
+    "oppDef": "",
+    "player": "🔥 Nikola Jokić",
+    "price": "-288",
+    "sd": 10.7,
+    "stat": "PRA",
+    "team": "DEN",
+    "tier": "Core"
+   },
+   {
+    "fair": 0.79,
+    "flag": "",
+    "game": "SAS @ CLE",
+    "light": "GREEN",
+    "line": "o35.5",
+    "mean": 44.0,
+    "minOpener": "34",
     "minProj": 29,
     "note": "",
     "oppDef": "",
-    "player": "Giannis Antetokounmpo",
-    "price": "-188",
-    "sd": 10.2,
+    "player": "🔥 Victor Wembanyama",
+    "price": "-193",
+    "sd": 10.6,
     "stat": "PRA",
-    "team": "MIA",
+    "team": "SAS",
     "tier": "Core"
    },
    {
-    "fair": 0.781,
+    "fair": 0.693,
     "flag": "",
-    "game": "PHI @ ORL",
-    "light": "YELLOW",
-    "line": "o9.5",
-    "mean": 12.6,
-    "minOpener": "28",
-    "minProj": 25,
-    "note": "",
-    "oppDef": "",
-    "player": "Tristan da Silva",
-    "price": "+140",
-    "sd": 4.0,
-    "stat": "PTS",
-    "team": "ORL",
-    "tier": "Gem"
-   },
-   {
-    "fair": 0.77,
-    "flag": "",
-    "game": "MIA @ CHI",
-    "light": "YELLOW",
-    "line": "o14.5",
-    "mean": 17.6,
-    "minOpener": "24",
-    "minProj": 26,
-    "note": "",
-    "oppDef": "",
-    "player": "Pelle Larsson",
-    "price": "+145",
-    "sd": 4.2,
-    "stat": "PRA",
-    "team": "MIA",
-    "tier": "Gem"
-   },
-   {
-    "fair": 0.759,
-    "flag": "",
-    "game": "PHI @ ORL",
-    "light": "YELLOW",
-    "line": "o14.5",
-    "mean": 17.8,
-    "minOpener": "28",
-    "minProj": 25,
-    "note": "",
-    "oppDef": "",
-    "player": "Tristan da Silva",
-    "price": "+151",
-    "sd": 4.7,
-    "stat": "PRA",
-    "team": "ORL",
-    "tier": "Gem"
-   },
-   {
-    "fair": 0.756,
-    "flag": "",
-    "game": "MIL @ DAL",
-    "light": "YELLOW",
-    "line": "o9.5",
-    "mean": 12.2,
-    "minOpener": "29",
-    "minProj": 30,
-    "note": "rest rust x0.94 (4d since last game)",
-    "oppDef": "🎯#30",
-    "player": "Naji Marshall",
-    "price": "-153",
-    "sd": 3.9,
-    "stat": "PTS",
-    "team": "DAL",
-    "tier": "Core"
-   },
-   {
-    "fair": 0.734,
-    "flag": "",
-    "game": "NOP @ LAL",
-    "light": "YELLOW",
-    "line": "o19.5",
-    "mean": 23.0,
-    "minOpener": "21",
-    "minProj": 26,
-    "note": "",
-    "oppDef": "",
-    "player": "Jeremiah Fears",
-    "price": "+164",
-    "sd": 5.6,
-    "stat": "PRA",
-    "team": "NOP",
-    "tier": "Gem"
-   },
-   {
-    "fair": 0.721,
-    "flag": "",
-    "game": "TOR @ CHA",
-    "light": "YELLOW",
-    "line": "o34.5",
-    "mean": 40.0,
-    "minOpener": "26",
-    "minProj": 34,
-    "note": "",
-    "oppDef": "",
-    "player": "Scottie Barnes",
-    "price": "-136",
-    "sd": 9.4,
-    "stat": "PRA",
-    "team": "TOR",
-    "tier": "Core"
-   },
-   {
-    "fair": 0.715,
-    "flag": "",
-    "game": "ATL @ PHX",
-    "light": "YELLOW",
-    "line": "o10.5",
-    "mean": 12.9,
-    "minOpener": "29",
-    "minProj": 31,
-    "note": "",
-    "oppDef": "🎯#28",
-    "player": "Onyeka Okongwu",
-    "price": "-133",
-    "sd": 4.1,
-    "stat": "PTS",
-    "team": "ATL",
-    "tier": "Core"
-   },
-   {
-    "fair": 0.705,
-    "flag": "",
-    "game": "MIA @ CHI",
+    "game": "SAS @ CLE",
     "light": "YELLOW",
     "line": "o10.5",
     "mean": 12.6,
-    "minOpener": "27",
+    "minOpener": "31",
     "minProj": 30,
     "note": "",
-    "oppDef": "🎯#21",
-    "player": "Andrew Wiggins",
-    "price": "-129",
+    "oppDef": "🎯#29",
+    "player": "Devin Vassell",
+    "price": "-123",
     "sd": 4.0,
     "stat": "PTS",
-    "team": "MIA",
+    "team": "SAS",
     "tier": "Core"
-   },
-   {
-    "fair": 0.701,
-    "flag": "",
-    "game": "NOP @ LAL",
-    "light": "YELLOW",
-    "line": "o15.5",
-    "mean": 17.9,
-    "minOpener": "27",
-    "minProj": 29,
-    "note": "rest rust x0.94 (4d since last game)",
-    "oppDef": "",
-    "player": "🔥 Quentin Grimes",
-    "price": "-127",
-    "sd": 4.5,
-    "stat": "PRA",
-    "team": "LAL",
-    "tier": "Core"
-   },
-   {
-    "fair": 0.692,
-    "flag": "",
-    "game": "PHI @ ORL",
-    "light": "YELLOW",
-    "line": "o10.5",
-    "mean": 12.3,
-    "minOpener": "25",
-    "minProj": 21,
-    "note": "",
-    "oppDef": "",
-    "player": "Kentavious Caldwell-Pope",
-    "price": "+191",
-    "sd": 3.4,
-    "stat": "PRA",
-    "team": "PHI",
-    "tier": "Gem"
    }
   ],
   "valueBoards": [
    {
-    "g": "TOR @ CHA",
+    "g": "SAS @ CLE",
     "rows": [
      {
-      "fair": 0.595,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Naz Reid",
-      "price": "+102",
-      "stat": "REB",
-      "team": "CHA",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.559,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o25.5",
-      "oppDef": "🎯#24",
-      "player": "Scottie Barnes",
-      "price": "+115",
-      "stat": "PTS",
-      "team": "TOR",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.543,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "🎯#24",
-      "player": "Scottie Barnes",
-      "price": "+121",
-      "stat": "AST",
-      "team": "TOR",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.541,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Kawhi Leonard",
-      "price": "+122",
-      "stat": "REB",
-      "team": "TOR",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.529,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🎯#24",
-      "player": "Immanuel Quickley",
-      "price": "+127",
-      "stat": "PTS",
-      "team": "TOR",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.526,
-      "game": "TOR @ CHA",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "🎯#24",
-      "player": "Jamal Shead",
-      "price": "+128",
-      "stat": "AST",
-      "team": "TOR",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "BKN @ DET",
-    "rows": []
-   },
-   {
-    "g": "PHI @ ORL",
-    "rows": [
-     {
-      "fair": 0.59,
-      "game": "PHI @ ORL",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Nikola Vučević",
-      "price": "+103",
-      "stat": "PTS",
-      "team": "ORL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.524,
-      "game": "PHI @ ORL",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Tyrese Maxey",
-      "price": "+129",
-      "stat": "REB",
-      "team": "PHI",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.522,
-      "game": "PHI @ ORL",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Desmond Bane",
-      "price": "+130",
-      "stat": "REB",
-      "team": "ORL",
-      "tier": "Core"
-     }
-    ]
-   },
-   {
-    "g": "WAS @ BOS",
-    "rows": [
-     {
-      "fair": 0.591,
-      "game": "WAS @ BOS",
-      "light": "RED",
-      "line": "o20.5",
-      "oppDef": "🛡️#1",
-      "player": "Anthony Davis",
-      "price": "+103",
-      "stat": "PTS",
-      "team": "WAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.591,
-      "game": "WAS @ BOS",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Bilal Coulibaly",
-      "price": "+103",
-      "stat": "REB",
-      "team": "WAS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.591,
-      "game": "WAS @ BOS",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#23",
-      "player": "Neemias Queta",
-      "price": "+103",
-      "stat": "PTS",
-      "team": "BOS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.566,
-      "game": "WAS @ BOS",
+      "fair": 0.583,
+      "game": "SAS @ CLE",
       "light": "RED",
       "line": "o7.5",
       "oppDef": "",
-      "player": "Neemias Queta",
-      "price": "+112",
+      "player": "Evan Mobley",
+      "price": "+106",
       "stat": "REB",
-      "team": "BOS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.555,
-      "game": "WAS @ BOS",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🛡️#1",
-      "player": "Kyshawn George",
-      "price": "+116",
-      "stat": "PTS",
-      "team": "WAS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.554,
-      "game": "WAS @ BOS",
-      "light": "RED",
-      "line": "o7.5",
-      "oppDef": "🛡️#1",
-      "player": "Trae Young",
-      "price": "+117",
-      "stat": "AST",
-      "team": "WAS",
-      "tier": "Core"
-     }
-    ]
-   },
-   {
-    "g": "MIA @ CHI",
-    "rows": [
-     {
-      "fair": 0.596,
-      "game": "MIA @ CHI",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Bobby Portis Jr.",
-      "price": "+101",
-      "stat": "REB",
-      "team": "MIA",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.58,
-      "game": "MIA @ CHI",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#21",
-      "player": "Davion Mitchell",
-      "price": "+107",
-      "stat": "PTS",
-      "team": "MIA",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.561,
-      "game": "MIA @ CHI",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#21",
-      "player": "Pelle Larsson",
-      "price": "+114",
-      "stat": "PTS",
-      "team": "MIA",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.538,
-      "game": "MIA @ CHI",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Jalen Smith",
-      "price": "+123",
-      "stat": "PTS",
-      "team": "CHI",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.528,
-      "game": "MIA @ CHI",
-      "light": "RED",
-      "line": "o7.5",
-      "oppDef": "🎯#21",
-      "player": "Davion Mitchell",
-      "price": "+127",
-      "stat": "AST",
-      "team": "MIA",
-      "tier": "Core"
-     }
-    ]
-   },
-   {
-    "g": "MIL @ DAL",
-    "rows": [
-     {
-      "fair": 0.586,
-      "game": "MIL @ DAL",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Naji Marshall",
-      "price": "+105",
-      "stat": "REB",
-      "team": "DAL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.538,
-      "game": "MIL @ DAL",
-      "light": "RED",
-      "line": "o20.5",
-      "oppDef": "",
-      "player": "Tyler Herro",
-      "price": "+123",
-      "stat": "PTS",
-      "team": "MIL",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.53,
-      "game": "MIL @ DAL",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#30",
-      "player": "Max Christie",
-      "price": "+126",
-      "stat": "PTS",
-      "team": "DAL",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "GSW @ MEM",
-    "rows": [
-     {
-      "fair": 0.579,
-      "game": "GSW @ MEM",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Jaylen Wells",
-      "price": "+107",
-      "stat": "PTS",
-      "team": "MEM",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.559,
-      "game": "GSW @ MEM",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Zach Edey",
-      "price": "+115",
-      "stat": "PTS",
-      "team": "MEM",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.527,
-      "game": "GSW @ MEM",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Cedric Coward",
-      "price": "+128",
-      "stat": "REB",
-      "team": "MEM",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "NYK @ HOU",
-    "rows": [
-     {
-      "fair": 0.595,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Oscar Tshiebwe",
-      "price": "+102",
-      "stat": "REB",
-      "team": "HOU",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.576,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Kevin Durant",
-      "price": "+108",
-      "stat": "AST",
-      "team": "HOU",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.562,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "🛡️#10",
-      "player": "Karl-Anthony Towns",
-      "price": "+114",
-      "stat": "AST",
-      "team": "NYK",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.546,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o7.5",
-      "oppDef": "",
-      "player": "Andre Drummond",
-      "price": "+120",
-      "stat": "REB",
-      "team": "NYK",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.538,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🛡️#10",
-      "player": "OG Anunoby",
-      "price": "+123",
-      "stat": "PTS",
-      "team": "NYK",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.527,
-      "game": "NYK @ HOU",
-      "light": "RED",
-      "line": "o7.5",
-      "oppDef": "",
-      "player": "Steven Adams",
-      "price": "+128",
-      "stat": "REB",
-      "team": "HOU",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "ATL @ PHX",
-    "rows": [
-     {
-      "fair": 0.578,
-      "game": "ATL @ PHX",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#28",
-      "player": "Dyson Daniels",
-      "price": "+108",
-      "stat": "PTS",
-      "team": "ATL",
+      "team": "CLE",
       "tier": "Core"
      },
      {
       "fair": 0.568,
-      "game": "ATL @ PHX",
+      "game": "SAS @ CLE",
       "light": "RED",
-      "line": "o2.5",
-      "oppDef": "🎯#28",
-      "player": "Nickeil Alexander-Walker",
+      "line": "o7.5",
+      "oppDef": "",
+      "player": "Jarrett Allen",
       "price": "+111",
-      "stat": "AST",
-      "team": "ATL",
-      "tier": "Core"
+      "stat": "REB",
+      "team": "CLE",
+      "tier": "Gem"
      },
      {
-      "fair": 0.563,
-      "game": "ATL @ PHX",
+      "fair": 0.564,
+      "game": "SAS @ CLE",
       "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#28",
-      "player": "Aaron Wiggins",
+      "line": "o15.5",
+      "oppDef": "🎯#29",
+      "player": "Dylan Harper",
       "price": "+113",
       "stat": "PTS",
-      "team": "ATL",
+      "team": "SAS",
       "tier": "Core"
      },
      {
-      "fair": 0.562,
-      "game": "ATL @ PHX",
+      "fair": 0.564,
+      "game": "SAS @ CLE",
       "light": "RED",
       "line": "o3.5",
       "oppDef": "",
-      "player": "Ryan Dunn",
-      "price": "+114",
+      "player": "Donovan Mitchell",
+      "price": "+113",
       "stat": "REB",
-      "team": "PHX",
-      "tier": "Gem"
+      "team": "CLE",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.555,
+      "game": "SAS @ CLE",
+      "light": "RED",
+      "line": "o25.5",
+      "oppDef": "🛡️#3",
+      "player": "Donovan Mitchell",
+      "price": "+116",
+      "stat": "PTS",
+      "team": "CLE",
+      "tier": "Core"
      },
      {
       "fair": 0.552,
-      "game": "ATL @ PHX",
+      "game": "SAS @ CLE",
       "light": "RED",
-      "line": "o2.5",
-      "oppDef": "🛡️#6",
-      "player": "Jordan Goodwin",
+      "line": "o10.5",
+      "oppDef": "🎯#29",
+      "player": "Julian Champagnie",
       "price": "+117",
-      "stat": "AST",
-      "team": "PHX",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "MIN @ UTA",
-    "rows": [
-     {
-      "fair": 0.586,
-      "game": "MIN @ UTA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "",
-      "player": "Ayo Dosunmu",
-      "price": "+105",
       "stat": "PTS",
-      "team": "MIN",
-      "tier": "Gem"
+      "team": "SAS",
+      "tier": "Core"
      },
      {
-      "fair": 0.571,
-      "game": "MIN @ UTA",
+      "fair": 0.548,
+      "game": "SAS @ CLE",
       "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Ace Bailey",
-      "price": "+110",
-      "stat": "REB",
-      "team": "UTA",
+      "line": "o10.5",
+      "oppDef": "🛡️#3",
+      "player": "Sam Merrill",
+      "price": "+119",
+      "stat": "PTS",
+      "team": "CLE",
       "tier": "Gem"
      },
-     {
-      "fair": 0.531,
-      "game": "MIN @ UTA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "",
-      "player": "Jaden McDaniels",
-      "price": "+126",
-      "stat": "PTS",
-      "team": "MIN",
-      "tier": "Gem"
-     }
-    ]
-   },
-   {
-    "g": "NOP @ LAL",
-    "rows": [
      {
       "fair": 0.538,
-      "game": "NOP @ LAL",
+      "game": "SAS @ CLE",
+      "light": "RED",
+      "line": "o20.5",
+      "oppDef": "🛡️#3",
+      "player": "James Harden",
+      "price": "+123",
+      "stat": "PTS",
+      "team": "CLE",
+      "tier": "Core"
+     }
+    ]
+   },
+   {
+    "g": "DEN @ POR",
+    "rows": [
+     {
+      "fair": 0.569,
+      "game": "DEN @ POR",
       "light": "RED",
       "line": "o3.5",
       "oppDef": "",
-      "player": "Jake LaRavia",
-      "price": "+123",
+      "player": "Jamal Murray",
+      "price": "+111",
       "stat": "REB",
-      "team": "LAL",
+      "team": "DEN",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.545,
+      "game": "DEN @ POR",
+      "light": "RED",
+      "line": "o2.5",
+      "oppDef": "🛡️#7",
+      "player": "Christian Braun",
+      "price": "+120",
+      "stat": "AST",
+      "team": "DEN",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.539,
+      "game": "DEN @ POR",
+      "light": "RED",
+      "line": "o5.5",
+      "oppDef": "🎯#24",
+      "player": "Deni Avdija",
+      "price": "+123",
+      "stat": "AST",
+      "team": "POR",
+      "tier": "Gem"
+     },
+     {
+      "fair": 0.527,
+      "game": "DEN @ POR",
+      "light": "RED",
+      "line": "o15.5",
+      "oppDef": "🎯#24",
+      "player": "Scoot Henderson",
+      "price": "+128",
+      "stat": "PTS",
+      "team": "POR",
       "tier": "Gem"
      }
     ]
@@ -12415,5 +12169,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-15T10:31:56.362216-05:00"
+ "updatedAt": "2026-12-15T10:46:59.111569-05:00"
 }

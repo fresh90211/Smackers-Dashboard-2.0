@@ -3209,7 +3209,7 @@ const S={sport:SHOW_UPDATE?"football":null,tab:SHOW_UPDATE?"Update / Netlify":"O
  iceTab:"Overview",iceGame:"All",iceMarket:"All",iceLight:"All",iceSearch:"",labSel:new Set(),t10Sel:new Set(),asSel:new Set(),q1Sel:new Set(),edgeSel:new Set(),
  iceHcSel:new Set(),iceTopSel:new Set(),iceBoardSel:new Set(),iceAsSel:new Set(),iceLsSel:new Set(),icePlSel:new Set(),
  spotTnfSel:new Set(),spotMnfSel:new Set(),
- nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),
+ nbaTab:"Overview",nbaGame:"All",nbaSearch:"",nbaSel:new Set(),nbaValueSel:new Set(),nbaLabSel:new Set(),nbaT10Sel:new Set(),nbaLockSel:new Set(),nbaEdgeSel:new Set(),nbaLsSel:new Set(),
  collegeTab:"College Basketball",soccerTab:"Overview",soccerSearch:"",soccerHcSel:new Set(),soccerBttsSel:new Set(),soccerScorerSel:new Set(),soccerGkSel:new Set(),
  archiveTab:"today",archiveOpen:null,reportCardOpen:null,injurySport:null,dnaFilter:"today"};
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -3978,7 +3978,7 @@ function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
  return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
 const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots","Points Leaders"];
-const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Gates & Flags"];
+const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Long Shots","Gates & Flags"];
 const COLLEGE_TABS=["College Basketball","College Football"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
@@ -4772,6 +4772,52 @@ function vNbaEdge(){const nba=DATA.nba;const rows=nba.edge||[];
  '<p class="note">'+esc((nba.meta&&nba.meta.edgeNote)||"")+' Every prop that passes the system tonight — all kept rows after the script gate (Top Props + value boards), across all games. Not only high-conviction or Lab games: the book-gap check, hot form (L15), season hit rate, and cal_p. Tap a row to select it for Gambly (copies at price-needed).</p>'+
  gamblyBarHtml("copyGamblyNbaEdge","gamblyNbaEdgeMsg",S.nbaEdgeSel.size)+
  tbl(["#","Player","Game","Prop","Fair P","Price-needed","Season HR","Also in","Markers"],body)+"</section>"}
+function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],last5:[],altUps:[],meta:{}};
+ const meta=ls.meta||{};
+ const ladderHtml=r=>(r.ladder||[]).map(x=>x.rung+"+ "+x.hits+"/"+x.gp+" ("+Math.round(x.rate*100)+"%, L5 "+x.l5Hits+"/5) "+esc(x.priceNeeded)).join("<br>")||"—";
+ const nameHtml=r=>"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.bothLists?' <span title="On both lists">★</span>':"")+(r.heatingUp?' <span title="L5 rate above season">↗</span>':"");
+ const copyText=r=>r.player+" over "+(r.rung-0.5)+" three-pointers made ("+r.priceNeeded+")";
+ const row=(r,i,main)=>{const text=copyText(r);
+  return "<tr "+copyAttrs(S.nbaLsSel,text,"data-nba-ls-copy")+">"+
+  td("#",i+1)+td("Player",selMark(S.nbaLsSel,text)+nameHtml(r))+
+  td(main?"3PM/g":"L5 3PM/g","<b>"+Number(main?r.rate:r.l5Rate).toFixed(2)+"</b>")+
+  td("Season",r.rate.toFixed(2)+" · GP "+r.gp)+
+  td("L5",esc((r.l5||[]).join("/")))+
+  td("Volume",(r.fg3a?r.fg3a.toFixed(1)+" 3PA/g · "+r.fg3pct.toFixed(1)+"%":"—")+(r.l5Fg3a?"<br>L5 "+r.l5Fg3a.toFixed(1)+" 3PA/g":""))+
+  td("Tonight",esc(r.tonight||r.game))+
+  td("Light",pill(r.light||"RED")+'<br><span class="note">'+esc(r.lightWhy||"")+"</span>")+
+  td("Alt-up ladder",ladderHtml(r))+"</tr>"};
+ const head=["#","Player","3PM/g","Season","L5","Volume","Tonight","Light","Alt-up ladder (season hits · L5 · price-needed)"];
+ const altRows=(ls.altUps||[]).map((r,i)=>{const main=r.rungs[0];const text=r.player+" over "+r.mainLine+" "+nbaMarketName(r.stat);
+  return "<tr "+copyAttrs(S.nbaLsSel,text,"data-nba-ls-copy")+">"+
+  td("#",i+1)+td("Player",selMark(S.nbaLsSel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+
+  td("Prop",r.stat+" o"+r.mainLine+(r.oppDef?" "+esc(r.oppDef):""))+
+  td("Form","L5 "+r.l5Avg+" vs season "+r.seasonAvg+"<br>"+esc((r.l5||[]).join("/")))+
+  td("Rungs",r.rungs.map(x=>esc(x.label)+" o"+x.line+": "+x.hits+"/"+x.gp+" ("+Math.round(x.rate*100)+"%, L5 "+x.l5Hits+"/5) "+esc(x.priceNeeded)).join("<br>"))+
+  td("Game",esc(r.game||""))+"</tr>"}).join("");
+ const empty=!(ls.season||[]).length&&!(ls.last5||[]).length;
+ return '<section class="panel"><h2>🎯 Long Shots — 3PT Shooters</h2>'+
+ '<p class="note">Hockey Long Shots shape for threes (Fresh, Dec 15): <b>top 12 season 3PM/game</b> and <b>top 12 last-5 3PM/game</b>, tonight\'s slate only, verified OUT/held excluded. <b>★</b> both lists, <b>↗</b> heating up. Lights are uncalibrated priors: <b>GREEN</b> = ≥6.5 3PA/g + form up (L5 makes or attempts) + opportunity (teammate OUT, high total/pace, soft opp defense); <b>YELLOW</b> = ≥5.0 3PA/g with form up, or elite volume holding form with opportunity. Alt-up ladder shows every rung he has hit this season with season + L5 hit rate and price-needed (+20% edge) — <b>no book 3PT prices attached; book lines pending the 11 AM pull</b>. Tap a row to select the headline rung for Gambly.</p>'+
+ (meta.note?'<p class="note">'+esc(meta.note)+'</p>':"")+
+ gamblyBarHtml("copyGamblyNbaLs","gamblyNbaLsMsg",S.nbaLsSel.size)+
+ (empty?'<p class="warn"><b>Empty by design.</b> No shooters qualified tonight — nothing carried from yesterday.</p>':
+ '<h3>Season Leaders — 3PM/game (top 12)</h3>'+tbl(head,(ls.season||[]).map((r,i)=>row(r,i,true)).join(""))+
+ '<h3>Last-5 Form — 3PM/game (top 12)</h3>'+tbl(head,(ls.last5||[]).map((r,i)=>row(r,i,false)).join("")))+
+ '<h3>⏭️ Up Next — due to bounce back</h3>'+
+ '<p class="note">Season top-12 <b>and</b> last-10 top-12 shooters whose most recent game dipped under a hot L10 baseline — 4, 4, 3, 4, then a 2. Cold 3+ straight is a slump, not due, and is excluded. The "due" logic is an uncalibrated prior to grade forward, not a promise. Dip game in <b>bold</b>.</p>'+
+ ((ls.upNext||[]).length?tbl(["#","Player","L10 tally","Season / L10","Volume","Tonight","Light","Alt-up ladder"],(ls.upNext||[]).map((r,i)=>{const text=copyText(r);
+  const tally=(r.l10||[]).map((v,j)=>j===(r.l10.length-1)?"<b>"+v+"</b>":v).join("/");
+  return "<tr "+copyAttrs(S.nbaLsSel,text,"data-nba-ls-copy")+">"+
+  td("#",i+1)+td("Player",selMark(S.nbaLsSel,text)+nameHtml(r))+
+  td("L10 tally",tally)+td("Season / L10",r.rate.toFixed(2)+" / <b>"+Number(r.l10Rate).toFixed(2)+"</b>")+
+  td("Volume",(r.fg3a?r.fg3a.toFixed(1)+" 3PA/g":"—")+(r.l5Fg3a?"<br>L5 "+r.l5Fg3a.toFixed(1):""))+
+  td("Tonight",esc(r.tonight||r.game))+
+  td("Light",pill(r.light||"RED")+'<br><span class="note">'+esc(r.lightWhy||"")+"</span>")+
+  td("Alt-up ladder",ladderHtml(r))+"</tr>"}).join("")):'<p class="warn"><b>Nobody is due tonight</b> — no season+L10 leader dipped last game off a hot baseline. Empty by design, never padded.</p>')+
+ '<h3>⬆️ Alt-Ups — hot form across categories</h3>'+
+ '<p class="note">Scout rows (PTS/REB/AST/PRA) where L5 average beats the season average and the main rung is hitting or the matchup is soft — main rung, two alt-ups, and his season ceiling rung, each with season + L5 hit rate and price-needed. Never padded; empty is honest.</p>'+
+ (altRows?tbl(["#","Player","Prop","Form","Rungs (hits · L5 · price-needed)","Game"],altRows):'<p class="warn"><b>No alt-up candidates tonight.</b></p>')+
+ '<p class="note">Source: '+esc(meta.source||"ESPN game log")+(meta.logThrough?" · log through "+esc(meta.logThrough):"")+(meta.date?" · built "+esc(meta.date):"")+'.</p></section>'}
 function vNbaGates(){const nba=DATA.nba;
  return '<section class="panel"><h2>🔒 Availability gate</h2>'+
  '<p class="note">Gate run at scout time: ESPN data ok, rosters checked for 8/8 teams. Excluded players are footer-only — never carded.</p>'+
@@ -4789,7 +4835,7 @@ function vNbaNoGames(){const nba=DATA.nba;
  +"</section>"}
 const NBA_VIEWS={"Overview":vNbaOverview,"High Conviction":vNbaHC,"Lab":vNbaLab,
  "Top 10":vNbaTop10,"Lock Party":vNbaLockParty,
- "Value Boards":vNbaValue,"Smackers Edge":vNbaEdge,"Gates & Flags":vNbaGates};
+ "Value Boards":vNbaValue,"Smackers Edge":vNbaEdge,"Long Shots":vNbaLongShots,"Gates & Flags":vNbaGates};
 
 /* ===== Smackers Soccer sections =====
    Analyst tiers only (🔥 / STRONG / LEAN / COIN FLIP) from DATA.soccer —
@@ -4972,13 +5018,14 @@ function renderBody(){
   const sr=$("#nbaSearch");if(sr)sr.oninput=()=>{S.nbaSearch=sr.value;const pos=sr.selectionStart;renderBody();const n=$("#nbaSearch");n.focus();n.setSelectionRange(pos,pos)};
   bindCopyRows("data-nba-copy",S.nbaSel);bindCopyRows("data-nba-value-copy",S.nbaValueSel);
   bindCopyRows("data-nba-lab-copy",S.nbaLabSel);
-  bindCopyRows("data-nba-t10-copy",S.nbaT10Sel);bindCopyRows("data-nba-lock-copy",S.nbaLockSel);bindCopyRows("data-nba-edge-copy",S.nbaEdgeSel);
+  bindCopyRows("data-nba-t10-copy",S.nbaT10Sel);bindCopyRows("data-nba-lock-copy",S.nbaLockSel);bindCopyRows("data-nba-edge-copy",S.nbaEdgeSel);bindCopyRows("data-nba-ls-copy",S.nbaLsSel);
   const cn=$("#copyGamblyNba");if(cn)cn.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaMsg");
   const ch=$("#copyGamblyNbaHC");if(ch)ch.onclick=()=>copyGamblyLines(Array.from(S.nbaSel),"gamblyNbaHCMsg");
   const cv=$("#copyGamblyNbaValue");if(cv)cv.onclick=()=>copyGamblyLines(Array.from(S.nbaValueSel),"gamblyNbaValueMsg");
   const cl=$("#copyGamblyNbaLab");if(cl)cl.onclick=()=>copyGamblyLines(Array.from(S.nbaLabSel),"gamblyNbaLabMsg");
   const ct=$("#copyGamblyNbaT10");if(ct)ct.onclick=()=>copyGamblyLines(Array.from(S.nbaT10Sel),"gamblyNbaT10Msg");
   const ck=$("#copyGamblyNbaLock");if(ck)ck.onclick=()=>copyGamblyLines(Array.from(S.nbaLockSel),"gamblyNbaLockMsg");
+  const cls=$("#copyGamblyNbaLs");if(cls)cls.onclick=()=>copyGamblyLines(Array.from(S.nbaLsSel),"gamblyNbaLsMsg");
   const ccup=$("#copyGamblyNbaCup");if(ccup)ccup.onclick=()=>copyGamblyLines(((DATA.nba.cupCard||{}).slip||{}).copyLines||[],"gamblyNbaCupMsg");
   return}
  if(S.sport==="college"&&DATA.college){$("#main").innerHTML=vCollege();head();bindChrome();return}
