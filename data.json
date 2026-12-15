@@ -3141,7 +3141,7 @@
    ],
    "games": {
     "BUF@OTT": "OFF",
-    "EDM@MTL": "FINAL",
+    "EDM@MTL": "OFF",
     "FLA@PHI": "OFF",
     "UTA@COL": "LIVE",
     "VAN@SJS": "LIVE"
@@ -3710,7 +3710,7 @@
      ],
      "games": 5,
      "goals": 4,
-     "gp": 35,
+     "gp": 36,
      "heatingUp": false,
      "l5Ppg": 2.0,
      "lastGame": "2026-12-12",
@@ -3718,7 +3718,7 @@
      "points": 10,
      "pos": "C",
      "ppg": 2.0,
-     "seasonPpg": 2.114,
+     "seasonPpg": 2.083,
      "tag": "GREEN",
      "tagSources": [
       "Goals board"
@@ -3807,7 +3807,7 @@
      ],
      "games": 5,
      "goals": 2,
-     "gp": 28,
+     "gp": 29,
      "heatingUp": true,
      "l5Ppg": 1.8,
      "lastGame": "2026-12-12",
@@ -3815,7 +3815,7 @@
      "points": 9,
      "pos": "C",
      "ppg": 1.8,
-     "seasonPpg": 1.071,
+     "seasonPpg": 1.069,
      "tag": "YELLOW",
      "tagSources": [
       "Goals board"
@@ -3837,7 +3837,7 @@
      ],
      "games": 5,
      "goals": 3,
-     "gp": 35,
+     "gp": 36,
      "heatingUp": false,
      "l5Ppg": 1.6,
      "lastGame": "2026-12-12",
@@ -3845,7 +3845,7 @@
      "points": 8,
      "pos": "C",
      "ppg": 1.6,
-     "seasonPpg": 1.686,
+     "seasonPpg": 1.667,
      "tag": "YELLOW",
      "tagSources": [
       "Goals board"
@@ -3888,8 +3888,8 @@
      ],
      "games": 5,
      "goals": 3,
-     "gp": 35,
-     "heatingUp": false,
+     "gp": 36,
+     "heatingUp": true,
      "l5Ppg": 0.8,
      "lastGame": "2026-12-12",
      "lsLight": "GREEN",
@@ -3898,7 +3898,7 @@
      "points": 4,
      "pos": "R",
      "ppg": 0.8,
-     "seasonPpg": 0.8,
+     "seasonPpg": 0.778,
      "tag": null,
      "tagSources": [],
      "team": "EDM",
@@ -3939,7 +3939,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-15T03:32:17",
+    "asOf": "2026-12-15T04:01:03",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -3956,16 +3956,16 @@
       "⚠️ trap-game context: model-market gap +0.7",
       "⚠️ Zach Hyman OUT flag"
      ],
-     "goals": 21,
-     "gp": 35,
+     "goals": 22,
+     "gp": 36,
      "heatingUp": false,
      "l5Points": 10,
      "l5Ppg": 2.0,
      "player": "Connor McDavid",
-     "points": 74,
+     "points": 75,
      "pos": "C",
-     "ppg": 2.114,
-     "seasonPpg": 2.114,
+     "ppg": 2.083,
+     "seasonPpg": 2.083,
      "tag": "GREEN",
      "tagSources": [
       "Goals board"
@@ -3979,22 +3979,22 @@
      }
     },
     {
-     "assists": 30,
+     "assists": 31,
      "bothLists": true,
      "cautions": [
       "⚠️ trap-game context: model-market gap +0.7",
       "⚠️ Zach Hyman OUT flag"
      ],
      "goals": 29,
-     "gp": 35,
+     "gp": 36,
      "heatingUp": false,
      "l5Points": 8,
      "l5Ppg": 1.6,
      "player": "Leon Draisaitl",
-     "points": 59,
+     "points": 60,
      "pos": "C",
-     "ppg": 1.686,
-     "seasonPpg": 1.686,
+     "ppg": 1.667,
+     "seasonPpg": 1.667,
      "tag": "YELLOW",
      "tagSources": [
       "Goals board"
@@ -4049,33 +4049,6 @@
      }
     },
     {
-     "assists": 38,
-     "bothLists": false,
-     "cautions": [
-      "⚠️ trap-game context: model-market gap +0.7",
-      "⚠️ Zach Hyman OUT flag"
-     ],
-     "goals": 13,
-     "gp": 35,
-     "heatingUp": false,
-     "l5Points": 5,
-     "l5Ppg": 1.0,
-     "player": "Evan Bouchard",
-     "points": 51,
-     "pos": "D",
-     "ppg": 1.457,
-     "seasonPpg": 1.457,
-     "tag": null,
-     "tagSources": [],
-     "team": "EDM",
-     "tonight": {
-      "ha": "A",
-      "opp": "MTL",
-      "oppGA": 17,
-      "oppSoft": false
-     }
-    },
-    {
      "assists": 32,
      "bothLists": true,
      "goals": 16,
@@ -4092,6 +4065,33 @@
      "tagSources": [],
      "team": "NJD",
      "tonight": null
+    },
+    {
+     "assists": 39,
+     "bothLists": false,
+     "cautions": [
+      "⚠️ trap-game context: model-market gap +0.7",
+      "⚠️ Zach Hyman OUT flag"
+     ],
+     "goals": 13,
+     "gp": 36,
+     "heatingUp": false,
+     "l5Points": 5,
+     "l5Ppg": 1.0,
+     "player": "Evan Bouchard",
+     "points": 52,
+     "pos": "D",
+     "ppg": 1.444,
+     "seasonPpg": 1.444,
+     "tag": null,
+     "tagSources": [],
+     "team": "EDM",
+     "tonight": {
+      "ha": "A",
+      "opp": "MTL",
+      "oppGA": 17,
+      "oppSoft": false
+     }
     },
     {
      "assists": 33,
@@ -5870,7 +5870,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 401,
+  "buildNumber": 402,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5912,7 +5912,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 21 hit, 0 trending up, 10 trending down, 16 off-radar. As of 10:20 PM ET check — JAX 17–9 PIT late Q3, BOS 134–103 WAS final, MTL 4–1 EDM final, NBA Q4s live, PHX/MIN halftime leads",
+  "releaseNotes": "Smackers Live updated — 24 hit, 0 trending up, 9 trending down, 17 off-radar. As of 10:59 PM ET check — JAX 27–9 PIT Q4, MIA/DAL/MEM finals, NYK late Q4, PHX/MIN Q4, UTA 2–1 COL end P2, SJS 2–1 VAN end P1",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12307,12 +12307,12 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 10:20 PM ET check — JAX 17–9 PIT late Q3, BOS 134–103 WAS final, MTL 4–1 EDM final, NBA Q4s live, PHX/MIN halftime leads",
+  "asOfLabel": "As of 10:59 PM ET check — JAX 27–9 PIT Q4, MIA/DAL/MEM finals, NYK late Q4, PHX/MIN Q4, UTA 2–1 COL end P2, SJS 2–1 VAN end P1",
   "counts": {
-   "hit": 21,
-   "offRadar": 16,
-   "overperforming": 4,
-   "trendingDown": 10,
+   "hit": 24,
+   "offRadar": 17,
+   "overperforming": 5,
+   "trendingDown": 9,
    "trendingUp": 0
   },
   "date": "2026-12-14",
@@ -12320,7 +12320,7 @@
    {
     "game": "PIT @ JAX",
     "sport": "football",
-    "state": "JAX 17–9 PIT · Q3 2:46 left — Boswell 54-yd FG cut it to 17–9; JAX driving in PIT territory late Q3"
+    "state": "JAX 27–9 PIT · Q4 4:11 left — Lawrence 5-yd TD to Meyers (Q4 7:31) after Hunter INT; Lawrence INT to Heyward Q4 4:30, PIT ball"
    },
    {
     "game": "TOR @ CHA",
@@ -12345,22 +12345,22 @@
    {
     "game": "MIA @ CHI",
     "sport": "nba",
-    "state": "MIA 118–114 CHI · Q4 4:04 left — Chicago cut a 12-pt end-Q3 deficit to 4"
+    "state": "MIA 125–120 CHI · Final — Chicago cut it to 4 late Q4, Miami held on"
    },
    {
     "game": "GSW @ MEM",
     "sport": "nba",
-    "state": "MEM 119–109 GSW · Q4 6:15 left"
+    "state": "MEM 135–129 GSW · Final"
    },
    {
     "game": "MIL @ DAL",
     "sport": "nba",
-    "state": "DAL 115–97 MIL · Q4 2:03 left"
+    "state": "DAL 119–104 MIL · Final"
    },
    {
     "game": "NYK @ HOU",
     "sport": "nba",
-    "state": "NYK 82–74 HOU · Q3 2:48 left — Knicks flipped halftime deficit"
+    "state": "NYK 109–102 HOU · Q4 0:40 left — Knicks closing out flipped halftime deficit"
    },
    {
     "game": "FLA @ PHI",
@@ -12420,32 +12420,32 @@
    {
     "game": "Winthrop @ Wyoming",
     "sport": "college",
-    "state": "Wyoming 67–61 Winthrop · H2 5:59 left — 128 total pts, carded Over 160.5 needs 33 more"
+    "state": "Wyoming 88–79 Winthrop · Final — 167 total pts, carded Over 160.5 hit"
    },
    {
     "game": "ATL @ PHX",
     "sport": "nba",
-    "state": "PHX 64–58 ATL · Halftime"
+    "state": "PHX 106–87 ATL · Q4 9:32 left"
    },
    {
     "game": "MIN @ UTA",
     "sport": "nba",
-    "state": "MIN 61–42 UTA · Halftime — blowout script"
+    "state": "MIN 89–86 UTA · Q4 9:00 left — Utah cut 19-pt halftime deficit (61–42) to 3"
    },
    {
     "game": "UTA @ COL",
     "sport": "hockey",
-    "state": "UTA 1–0 COL · P2 11:41 left — Simashev goal; MacKinnon/Sergachev OUT"
+    "state": "UTA 2–1 COL · End P2 — Simashev 2nd goal (PPG), Toews replied for COL; MacKinnon/Sergachev OUT"
    },
    {
     "game": "NOP @ LAL",
     "sport": "nba",
-    "state": "LAL 16–11 NOP · Q1 7:04 left"
+    "state": "LAL 52–46 NOP · Q2 2:31 left"
    },
    {
     "game": "VAN @ SJS",
     "sport": "hockey",
-    "state": "SJS 1–0 VAN · P1 ~13:36 left — Cagnoni slap-shot goal (Orlov + Lund assists); Lankinen in net, Toffoli OUT dead leg removed"
+    "state": "SJS 2–1 VAN · End P1 — Cagnoni opener, Schenn tied it, Will Smith late P1 go-ahead; Lankinen in net, Toffoli OUT dead leg removed"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
@@ -12459,7 +12459,7 @@
      "prop": "Rushing TD (carded +162 ref)",
      "section": "Grid Iron MNF props (downgraded)",
      "sport": "football",
-     "stat": "1 rushing TD · 5-yd wildcat, Q2 1:10 left · JAX 17–6 PIT early Q3",
+     "stat": "1 rushing TD · 17 att, 57 yd · JAX 27–9 PIT Q4 4:11 left",
      "team": "JAX"
     },
     {
@@ -12681,6 +12681,39 @@
      "sport": "soccer",
      "stat": "Espanyol 1–1 Celta Vigo · Final, Moriba 84' equalizer",
      "team": ""
+    },
+    {
+     "context": "Late scoring pushed it over — was 128 pts with 5:59 left at 10:20 check; landed with 6.5 to spare.",
+     "game": "Winthrop @ Wyoming",
+     "pct": 100,
+     "player": "Winthrop @ Wyoming",
+     "prop": "Over 160.5",
+     "section": "College Action YELLOW total",
+     "sport": "college",
+     "stat": "167 total pts · Wyoming 88–79 Winthrop, Final vs Over 160.5",
+     "team": ""
+    },
+    {
+     "context": "Carded receptions leg cleared easily (9 vs 4.5); TD set up by Travis Hunter INT return to PIT 7.",
+     "game": "PIT @ JAX",
+     "pct": 100,
+     "player": "Jakobi Meyers",
+     "prop": "Receptions o4.5 / Anytime TD",
+     "section": "Grid Iron MNF props / Gambly copy lines",
+     "sport": "football",
+     "stat": "9 rec, 88 yd, 1 TD · Q4 5-yd TD · JAX 27–9 PIT Q4 4:11 left",
+     "team": "JAX"
+    },
+    {
+     "context": "Carded on Ice goals board (+262 ref); restored Sharks lead after Schenn tied it.",
+     "game": "VAN @ SJS",
+     "pct": 100,
+     "player": "Will Smith",
+     "prop": "Anytime goal / 1+ point",
+     "section": "Ice goals board",
+     "sport": "hockey",
+     "stat": "1 goal · late P1 go-ahead (0:47 left) · SJS 2–1 VAN end P1",
+     "team": "SJS"
     }
    ],
    "offRadar": [
@@ -12692,18 +12725,18 @@
      "prop": "Anytime goal",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "1 goal · P1 slap shot, SJS 1–0 VAN",
+     "stat": "1 goal · P1 slap shot, SJS 2–1 VAN end P1",
      "team": "SJS"
     },
     {
-     "context": "Scored the only goal through P1 in Colorado — verified absent from today's pregame pool in data.json outside this live board.",
+     "context": "Two-goal night from the blue line, not carded pregame; second goal made it 2–0 before Toews replied.",
      "game": "UTA @ COL",
      "pct": 100,
-     "player": "Simashev",
+     "player": "Dmitri Simashev",
      "prop": "Anytime goal",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "1 goal · P1 · UTA 1–0 COL, start P2",
+     "stat": "2 goals · P1 opener + P2 PPG · UTA 2–1 COL end P2",
      "team": "UTA"
     },
     {
@@ -12859,6 +12892,17 @@
      "sport": "hockey",
      "stat": "1 goal · PHI 3–1 FLA, P3 17:19 left",
      "team": "FLA"
+    },
+    {
+     "context": "Veteran defenseman's first of the season per live feed; verified absent from day's data.json pregame pool.",
+     "game": "VAN @ SJS",
+     "pct": 100,
+     "player": "Luke Schenn",
+     "prop": "Anytime goal",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · P1 slap shot tied 1–1 · SJS 2–1 VAN end P1",
+     "team": "VAN"
     }
    ],
    "overperforming": [
@@ -12870,7 +12914,7 @@
      "prop": "Anytime TD — Jaguars debut",
      "section": "MNF lock note — no carded prop",
      "sport": "football",
-     "stat": "1 rushing TD · Q2 6:53 left · 43 yds on first 6 carries",
+     "stat": "1 rushing TD · 9 att, 47 yd · JAX 27–9 PIT Q4 4:11 left",
      "team": "JAX"
     },
     {
@@ -12905,6 +12949,17 @@
      "sport": "soccer",
      "stat": "1 goal · 62' equalizer + assist on Pau Victor 51' · Benfica 3–2 Braga, Final",
      "team": "SC Braga"
+    },
+    {
+     "context": "Excluded pregame from goals board (+450, share 0.26 below 0.30 bar) — scored anyway to cut it to 2–1.",
+     "game": "UTA @ COL",
+     "pct": 100,
+     "player": "Devon Toews",
+     "prop": "Anytime goal",
+     "section": "Ice goals board — excluded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · P2 · UTA 2–1 COL end P2",
+     "team": "COL"
     }
    ],
    "trendingDown": [
@@ -12918,17 +12973,6 @@
      "sport": "college",
      "stat": "Lost 72–65 to Northwestern State · Final",
      "team": "UTM"
-    },
-    {
-     "context": "Carded YELLOW Over 160.5 still pacing under but closing: 128 pts with 5:59 left needs 33 more — possible only with a foul-fest finish.",
-     "game": "Winthrop @ Wyoming",
-     "pct": 80,
-     "player": "Winthrop @ Wyoming",
-     "prop": "Over 160.5",
-     "section": "College Action YELLOW total",
-     "sport": "college",
-     "stat": "128 total pts · Wyoming 67–61, H2 5:59 left vs Over 160.5",
-     "team": ""
     },
     {
      "context": "Final: Monza completed the comeback — Touré equalized at 77', Gatti's own goal at 87' won it 2–1. Both the BTTS-No and Juventus win-by-2 leans are dead; Woltemade's scorer leg already hit.",
@@ -13015,8 +13059,8 @@
    ],
    "trendingUp": []
   },
-  "source": "Live snapshots checked ~10:20 PM ET via Sportradar live feeds: JAX 17-9 PIT Q3 2:46 left (Boswell 54-yd FG Q3), BOS 134-103 WAS Final, CHA 110-99 TOR Final, ORL 133-101 PHI Final, BKN 108-106 DET Final, MIA 118-114 CHI Q4 4:04 left, DAL 115-97 MIL Q4 2:03 left, MEM 119-109 GSW Q4 6:15 left, NYK 82-74 HOU Q3 2:48 left, PHX 64-58 ATL halftime, MIN 61-42 UTA halftime, LAL 16-11 NOP Q1 7:04 left, MTL 4-1 EDM Final, PHI 4-3 FLA Final/SO, UTA 1-0 COL P2 11:41 left, SJS 1-0 VAN P1 ~13:36 left (Cagnoni goal), Wyoming 67-61 Winthrop H2 5:59 left, Northwestern State 72-65 UT Martin Final. Dynamic adjustments + injury watch dated 2026-12-14 applied by builder. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T22:20:59-05:00"
+  "source": "Live snapshots checked ~10:59 PM ET via Sportradar live feeds: JAX 27-9 PIT Q4 4:11 left (Lawrence-to-Meyers 5-yd TD Q4, Hunter INT setup; Lawrence 17/28 175 yd 1 TD 1 INT, Meyers 9 rec 88 yd 1 TD, Tuten 17-57-1, Dobbins 9-47-1), MIA 125-120 CHI Final, DAL 119-104 MIL Final, MEM 135-129 GSW Final, NYK 109-102 HOU Q4 0:40 left, PHX 106-87 ATL Q4 9:32 left, MIN 89-86 UTA Q4 9:00 left (Utah cut 19-pt halftime deficit to 3), LAL 52-46 NOP Q2 2:31 left, UTA 2-1 COL end P2 (Simashev 2nd goal PPG, Toews reply), SJS 2-1 VAN end P1 (Cagnoni, Schenn, Will Smith late P1), Wyoming 88-79 Winthrop Final (167 total, Over 160.5 hit). Earlier finals unchanged: CHA 110-99 TOR, ORL 133-101 PHI, BKN 108-106 DET, BOS 134-103 WAS, PHI 4-3 FLA Final/SO, MTL 4-1 EDM Final, BUF 4-3 OTT Final/OT. Dynamic adjustments + injury watch dated 2026-12-14 applied by builder. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T22:59:46-05:00"
  },
  "soccer": {
   "assists": [
@@ -15541,5 +15585,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T22:31:50.451160-05:00"
+ "updatedAt": "2026-12-14T23:00:35.783931-05:00"
 }
