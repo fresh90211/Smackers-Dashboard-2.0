@@ -1491,37 +1491,14 @@
  ],
  "dna": {
   "date": "2026-12-15",
-  "dateExcluded": [
-   {
-    "game": "EDM@MTL",
-    "line": "",
-    "market": "Vasily Podkolzin anytime goalscorer",
-    "player": "Vasily Podkolzin",
-    "price": 260,
-    "reason": "game dated 2026-12-14 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "EDM"
-   },
-   {
-    "game": "FLA@PHI",
-    "line": "",
-    "market": "Sam Bennett anytime goalscorer",
-    "player": "Sam Bennett",
-    "price": 250,
-    "reason": "game dated 2026-12-14 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "FLA"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
-   "note": "DNA rebuilt 2026-12-15: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
-   "riskLegs": 0,
+   "note": "DNA rebuilt 2026-12-15: Today 0 value slip(s), 0 Bando group(s), 1 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
+   "riskLegs": 1,
    "today": {
     "bandoGroups": 0,
-    "riskLegs": 0,
+    "riskLegs": 1,
     "valueSlips": 0
    },
    "valueSlips": 0,
@@ -1541,16 +1518,35 @@
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
    },
    "risk": {
-    "legs": [],
-    "note": "No risk setups identified today — the model and the book agree everywhere that matters, and no form-and-matchup or long-shot spot cleared the bar. Nothing padded."
+    "legs": [
+     {
+      "book": "Hard Rock",
+      "bookLine": "DEN -1.5 · POR ML +105 (Hard Rock)",
+      "copy": "POR moneyline (+105)",
+      "date": "2026-12-15",
+      "game": "DEN @ POR",
+      "kind": "model-vs-book",
+      "label": "POR moneyline",
+      "modelLine": "POR -4.4 (proj 117–121)",
+      "player": "POR",
+      "price": 105,
+      "reason": "The model projects POR to win 117–121 (by 4.4) while the book has POR as a 1.5-point underdog — POR moneyline is +105. The model's only listed matchup edge leans the away side's way. This is a disagreement, not a lean.",
+      "sport": "nba",
+      "team": "POR"
+     }
+    ],
+    "note": "1 risk setup identified today — model-vs-book disagreements, form-and-matchup spots, and long-shot streak/matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
    },
    "value": {
     "excluded": [
+     "Victor Wembanyama PRA o35.5 @ -1099 (Lock Party, fails -200 cap)",
+     "Nikola Jokić PRA o35.5 @ -699 (Lock Party, fails -200 cap)",
      "Tage Thompson SOG o1.5 (hockey Top Props, no book price)",
      "Dylan Guenther SOG o1.5 (hockey Top Props, no book price)",
      "Connor McDavid Assists o0.5 (hockey Assists, no book price)",
      "Macklin Celebrini Assists o0.5 (hockey Assists, no book price)",
-     "Leon Draisaitl Assists o0.5 (hockey Assists, no book price)"
+     "Leon Draisaitl Assists o0.5 (hockey Assists, no book price)",
+     "Devin Vassell PTS o10.5 @ -185 (Lock Party) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
     "slips": []
@@ -1756,9 +1752,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "g": "EDM @ MTL",
     "ha": "H",
     "l10a": 3,
@@ -1785,7 +1778,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "g": "EDM @ MTL",
@@ -1965,7 +1957,6 @@
    {
     "adj": 1.25,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.723,
@@ -2030,7 +2021,6 @@
    {
     "adj": 1.09,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.654,
@@ -2062,9 +2052,6 @@
    },
    {
     "adj": 1.08,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.647,
     "fire": true,
     "flag": "",
@@ -2095,7 +2082,6 @@
    {
     "adj": 1.03,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.623,
@@ -2127,9 +2113,6 @@
    },
    {
     "adj": 0.99,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.599,
     "fire": true,
     "flag": "",
@@ -2469,7 +2452,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.446,
@@ -2500,7 +2482,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.446,
@@ -2519,9 +2500,6 @@
     "team": "EDM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.36,
     "fire": true,
     "flag": "",
@@ -2549,9 +2527,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.347,
     "fire": true,
     "flag": "",
@@ -2781,7 +2756,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.329,
@@ -2895,9 +2869,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.307,
     "fire": false,
     "flag": "",
@@ -3291,7 +3262,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-15T15:47:58",
+    "asOf": "2026-12-15T16:02:45",
     "date": "2026-12-15",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -3997,9 +3968,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.599,
     "flag": "",
     "g": "EDM @ MTL",
@@ -4030,7 +3998,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Zach Hyman OUT flag"
     ],
     "fair": 0.531,
@@ -5020,7 +4987,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 431,
+  "buildNumber": 432,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Raphinha (injuryWatch)",
@@ -5040,7 +5007,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 13 names being watched today.",
+  "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 1 Risk legs.",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -5058,7 +5025,7 @@
     "floorNote": "",
     "game": "DEN @ POR",
     "gem": true,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -5078,7 +5045,7 @@
     "floorNote": "",
     "game": "SAS @ CLE",
     "gem": true,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -5098,7 +5065,7 @@
     "floorNote": "",
     "game": "SAS @ CLE",
     "gem": false,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -5622,13 +5589,62 @@
    }
   ],
   "lockParty": {
-   "candidates": 0,
-   "dec": 1.0,
+   "candidates": 4,
+   "dec": 1.921,
    "leftOut": [],
-   "legs": [],
-   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
-   "picked": 0,
-   "price": null,
+   "legs": [
+    {
+     "book": "hardrockbet",
+     "edge": -0.14,
+     "fair": 0.789,
+     "game": "SAS @ CLE",
+     "inPlay": false,
+     "l15Avg": 50.07,
+     "l15Hits": 14,
+     "l15N": 15,
+     "line": "o35.5",
+     "player": "Victor Wembanyama",
+     "price": -1099,
+     "stat": "PRA",
+     "team": "SAS",
+     "tip": "8:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": -0.092,
+     "fair": 0.794,
+     "game": "DEN @ POR",
+     "inPlay": false,
+     "l15Avg": 44.07,
+     "l15Hits": 12,
+     "l15N": 15,
+     "line": "o35.5",
+     "player": "Nikola Jokić",
+     "price": -699,
+     "stat": "PRA",
+     "team": "DEN",
+     "tip": "11:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": 0.079,
+     "fair": 0.7,
+     "game": "SAS @ CLE",
+     "inPlay": false,
+     "l15Avg": 11.93,
+     "l15Hits": 9,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Devin Vassell",
+     "price": -185,
+     "stat": "PTS",
+     "team": "SAS",
+     "tip": "8:00 PM"
+    }
+   ],
+   "note": "Lock Party: 3 legs at -109 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "picked": 3,
+   "price": -109,
    "reaches400": false
   },
   "longShots": {
@@ -7782,8 +7798,8 @@
   },
   "meta": {
    "cardStatus": "Dec 15, 2026 deep scout loaded · 2 games",
-   "edgeNote": "15 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
-   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "edgeNote": "15 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 3 also in the Lock Party.",
+   "lockNote": "Lock Party: 3 legs at -109 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
    "sub": "Deep scout · run 2026-12-15 15:35 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 15, 2026 — 2-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 4 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -12169,5 +12185,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-15T10:46:59.111569-05:00"
+ "updatedAt": "2026-12-15T11:01:55.832030-05:00"
 }
