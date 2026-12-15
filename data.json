@@ -3152,7 +3152,7 @@
    ],
    "games": {
     "BUF@OTT": "OFF",
-    "EDM@MTL": "FUT",
+    "EDM@MTL": "PRE",
     "FLA@PHI": "PRE",
     "UTA@COL": "FUT",
     "VAN@SJS": "FUT"
@@ -3757,25 +3757,6 @@
      "tonight": null
     },
     {
-     "assists": 7,
-     "bothLists": false,
-     "games": 5,
-     "goals": 3,
-     "gp": 30,
-     "heatingUp": true,
-     "l5Ppg": 2.0,
-     "lastGame": "2026-12-12",
-     "player": "Luke Evangelista",
-     "points": 10,
-     "pos": "R",
-     "ppg": 2.0,
-     "seasonPpg": 0.8,
-     "tag": null,
-     "tagSources": [],
-     "team": "NJD",
-     "tonight": null
-    },
-    {
      "assists": 9,
      "bothLists": true,
      "games": 5,
@@ -3879,9 +3860,58 @@
       "oppGA": 17,
       "oppSoft": false
      }
+    },
+    {
+     "assists": 4,
+     "bothLists": false,
+     "games": 5,
+     "goals": 4,
+     "gp": 33,
+     "heatingUp": true,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-12-12",
+     "player": "Luke Hughes",
+     "points": 8,
+     "pos": "D",
+     "ppg": 1.6,
+     "seasonPpg": 0.788,
+     "tag": null,
+     "tagSources": [],
+     "team": "NJD",
+     "tonight": null
     }
    ],
    "longshots": [
+    {
+     "assists": 1,
+     "bothLists": false,
+     "cautions": [
+      "⚠️ trap-game context: model-market gap +0.7",
+      "⚠️ Zach Hyman OUT flag"
+     ],
+     "games": 5,
+     "goals": 3,
+     "gp": 35,
+     "heatingUp": false,
+     "l5Ppg": 0.8,
+     "lastGame": "2026-12-12",
+     "lsLight": "GREEN",
+     "lsPrice": 260,
+     "player": "Vasily Podkolzin",
+     "points": 4,
+     "pos": "R",
+     "ppg": 0.8,
+     "seasonPpg": 0.8,
+     "tag": null,
+     "tagSources": [],
+     "team": "EDM",
+     "tonight": {
+      "ha": "A",
+      "opp": "MTL",
+      "oppGA": 17,
+      "oppSoft": false
+     }
+    },
     {
      "assists": 1,
      "bothLists": false,
@@ -3912,7 +3942,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-14T23:33:20",
+    "asOf": "2026-12-15T00:02:38",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5814,7 +5844,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 385,
+  "buildNumber": 386,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -7917,7 +7947,7 @@
      "edge": 0.048,
      "fair": 0.721,
      "game": "TOR @ CHA",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 43.87,
      "l15Hits": 13,
      "l15N": 15,
@@ -7949,7 +7979,7 @@
      "edge": 0.012,
      "fair": 0.759,
      "game": "PHI @ ORL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 19.4,
      "l15Hits": 12,
      "l15N": 15,
@@ -15210,5 +15240,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T18:32:53.543393-05:00"
+ "updatedAt": "2026-12-14T19:02:09.988089-05:00"
 }
