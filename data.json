@@ -65,6 +65,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-15",
+      "games": 11,
+      "label": "Dec 15, 2026",
+      "path": "reports/hockey/scout_2026-12-15.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-15.md"
+     },
+     {
       "date": "2026-12-14",
       "games": 5,
       "label": "Dec 14, 2026",
@@ -3262,7 +3269,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-15T18:07:10",
+    "asOf": "2026-12-15T18:22:31",
     "date": "2026-12-15",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5027,7 +5034,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 439,
+  "buildNumber": 440,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Raphinha (injuryWatch)",
@@ -5050,7 +5057,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 17 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 1 trending up, 3 trending down, 0 off-radar. As of 1:21 PM ET check — Zamora 0–0 Real Betis (~20'), CE Europa 0–0 Málaga (~20'); rest of today's card pending",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -11362,26 +11369,119 @@
   "today": "2026-12-15"
  },
  "smackersLive": {
-  "asOfLabel": "",
+  "asOfLabel": "As of 1:21 PM ET check — Zamora 0–0 Real Betis (~20'), CE Europa 0–0 Málaga (~20'); rest of today's card pending",
   "counts": {
    "hit": 0,
    "offRadar": 0,
    "overperforming": 0,
-   "trendingDown": 0,
-   "trendingUp": 0
+   "trendingDown": 3,
+   "trendingUp": 1
   },
   "date": "2026-12-15",
-  "games": [],
-  "note": "",
+  "games": [
+   {
+    "game": "Zamora CF vs Real Betis",
+    "sport": "soccer",
+    "state": "Zamora 0–0 Real Betis · 1H ~20' — cagey low-block start as scripted; Betis rotated, Zamora holding"
+   },
+   {
+    "game": "CE Europa vs Málaga CF",
+    "sport": "soccer",
+    "state": "CE Europa 0–0 Málaga · 1H ~20' — no early goal yet despite the fast-start script"
+   },
+   {
+    "game": "FC Cartagena vs Sevilla FC",
+    "sport": "soccer",
+    "state": "3:00 PM ET — pending"
+   },
+   {
+    "game": "Real Zaragoza vs FC Barcelona",
+    "sport": "soccer",
+    "state": "3:00 PM ET — pending"
+   },
+   {
+    "game": "Antequera CF vs Villarreal CF",
+    "sport": "soccer",
+    "state": "3:00 PM ET — pending"
+   },
+   {
+    "game": "Manchester City vs Bradford City",
+    "sport": "soccer",
+    "state": "3:00 PM ET — pending"
+   },
+   {
+    "game": "Bologna vs Palermo",
+    "sport": "soccer",
+    "state": "3:00 PM ET — pending"
+   },
+   {
+    "game": "College Action (6 CBB + 2 bowls)",
+    "sport": "college",
+    "state": "First tip 5:00 PM ET (Siena @ Monmouth) — pending"
+   },
+   {
+    "game": "SAS @ CLE",
+    "sport": "nba",
+    "state": "8:00 PM ET — pending"
+   },
+   {
+    "game": "DEN @ POR",
+    "sport": "nba",
+    "state": "11:00 PM ET — pending"
+   }
+  ],
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Early first-half reads are soft — one goal flips them.",
   "sections": {
    "hit": [],
    "offRadar": [],
    "overperforming": [],
-   "trendingDown": [],
-   "trendingUp": []
+   "trendingDown": [
+    {
+     "context": "The open-game script (expected ~2.8, Over 1.5 STRONG / Over 2.5 LEAN, BTTS LEAN YES) is behind pace — no early goal from either side. Still plenty of match left; needs a goal before halftime to get back on script.",
+     "game": "CE Europa vs Málaga CF",
+     "player": "CE Europa vs Málaga CF",
+     "prop": "Over 2.5 (LEAN) / first-half goal likely",
+     "section": "Soccer scout totals ladder / BTTS LEAN YES",
+     "sport": "soccer",
+     "stat": "0–0 · 1H ~20', no goals",
+     "team": ""
+    },
+    {
+     "context": "Tournament top scorer entering the round is scoreless through ~20' in a 0-0 game — the STRONG scorer read needs Europa's attack to wake up. Not dead, just no early return.",
+     "game": "CE Europa vs Málaga CF",
+     "player": "Khalid Noureddine",
+     "prop": "Anytime scorer (STRONG)",
+     "section": "Soccer High Conviction STRONG",
+     "sport": "soccer",
+     "stat": "No goal · 0–0 1H ~20'",
+     "team": "CE Europa"
+    },
+    {
+     "context": "Rotated Betis level away at Zamora through ~20' — the LEAN moneyline is not broken, but the fog/low-block trap script is live and the draw secondary shape gains weight the longer it stays 0-0.",
+     "game": "Zamora CF vs Real Betis",
+     "player": "Real Betis",
+     "prop": "Moneyline (LEAN, ~1.36–1.40 pregame)",
+     "section": "Soccer scout LEAN moneyline",
+     "sport": "soccer",
+     "stat": "Level 0–0 · 1H ~20' at tier-3 Zamora",
+     "team": "Real Betis"
+    }
+   ],
+   "trendingUp": [
+    {
+     "context": "Scoreless through ~20' supports the desk's lowest-total read (expected ~2.3, BTTS LEAN NO, Over 2.5 AGAINST) and the coin-flip-leaning-no first-half goal call. Early — a Betis goal before the break reopens the total.",
+     "game": "Zamora CF vs Real Betis",
+     "player": "Zamora CF vs Real Betis",
+     "prop": "BTTS No (LEAN NO) / Over 2.5 AGAINST",
+     "section": "Soccer scout LEAN BTTS NO / totals ladder",
+     "sport": "soccer",
+     "stat": "0–0 · 1H ~20', no goals",
+     "team": ""
+    }
+   ]
   },
-  "source": "",
-  "updatedAt": null
+  "source": "Live scores checked ~1:21 PM ET via Sportradar live feed: Zamora CF 0-0 Real Betis and CE Europa 0-0 Málaga CF, both ~18-20' elapsed, no goals yet. Pending today: 5 soccer cup ties 3:00 PM ET (Cartagena–Sevilla, Zaragoza–Barcelona, Antequera–Villarreal, Man City–Bradford, Bologna–Palermo), College Action from 5:00 PM ET, NBA SAS @ CLE 8:00 PM and DEN @ POR 11:00 PM ET; NHL scout not yet loaded for today. Dynamic adjustments + injury watch dated 2026-12-15 (1:04 PM ET) applied by builder. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-15T13:21:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -12228,5 +12328,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-15T13:06:37.905331-05:00"
+ "updatedAt": "2026-12-15T13:21:41.094481-05:00"
 }
