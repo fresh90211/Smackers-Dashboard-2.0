@@ -3143,7 +3143,7 @@
     "BUF@OTT": "OFF",
     "EDM@MTL": "LIVE",
     "FLA@PHI": "LIVE",
-    "UTA@COL": "FUT",
+    "UTA@COL": "PRE",
     "VAN@SJS": "FUT"
    },
    "pullBooks": [
@@ -3732,25 +3732,6 @@
      }
     },
     {
-     "assists": 7,
-     "bothLists": false,
-     "games": 5,
-     "goals": 3,
-     "gp": 30,
-     "heatingUp": true,
-     "l5Ppg": 2.0,
-     "lastGame": "2026-12-12",
-     "player": "Luke Evangelista",
-     "points": 10,
-     "pos": "R",
-     "ppg": 2.0,
-     "seasonPpg": 0.8,
-     "tag": null,
-     "tagSources": [],
-     "team": "NJD",
-     "tonight": null
-    },
-    {
      "assists": 9,
      "bothLists": true,
      "cautions": [
@@ -3876,6 +3857,25 @@
      "tagSources": [],
      "team": "NJD",
      "tonight": null
+    },
+    {
+     "assists": 7,
+     "bothLists": false,
+     "games": 5,
+     "goals": 1,
+     "gp": 22,
+     "heatingUp": true,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-11-25",
+     "player": "Patrick Kane",
+     "points": 8,
+     "pos": "R",
+     "ppg": 1.6,
+     "seasonPpg": 0.818,
+     "tag": null,
+     "tagSources": [],
+     "team": "CHI",
+     "tonight": null
     }
    ],
    "longshots": [
@@ -3939,7 +3939,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-15T01:10:56",
+    "asOf": "2026-12-15T01:40:42",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5870,7 +5870,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 390,
+  "buildNumber": 391,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5912,7 +5912,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 14 hit, 1 trending up, 10 trending down, 11 off-radar. As of 8:00 PM ET check — Q2/P1 breaks: CHA 41–36 TOR (Barnes 14 pts), ORL 53–44 PHI, DET 38–32 BKN, BOS 27–14 WAS Q1, PHI 1–0 FLA end P1 (Michkov), MTL 1–0 EDM P1 (Dobson), UT Martin 34–33 at half; afternoon finals carried",
+  "releaseNotes": "Smackers Live updated — 18 hit, 2 trending up, 9 trending down, 13 off-radar. As of 8:40 PM ET check — NBA Q3 (TOR 67–63 CHA, ORL 82–61 PHI), BOS 64–37 WAS Q2, PHI 3–1 FLA P2, MTL 3–1 EDM end P1, PIT 3–0 JAX Q1 MNF, UT Martin trailing 54–48 H2",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -12307,50 +12307,75 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 8:00 PM ET check — Q2/P1 breaks: CHA 41–36 TOR (Barnes 14 pts), ORL 53–44 PHI, DET 38–32 BKN, BOS 27–14 WAS Q1, PHI 1–0 FLA end P1 (Michkov), MTL 1–0 EDM P1 (Dobson), UT Martin 34–33 at half; afternoon finals carried",
+  "asOfLabel": "As of 8:40 PM ET check — NBA Q3 (TOR 67–63 CHA, ORL 82–61 PHI), BOS 64–37 WAS Q2, PHI 3–1 FLA P2, MTL 3–1 EDM end P1, PIT 3–0 JAX Q1 MNF, UT Martin trailing 54–48 H2",
   "counts": {
-   "hit": 14,
-   "offRadar": 11,
+   "hit": 18,
+   "offRadar": 13,
    "overperforming": 3,
-   "trendingDown": 10,
-   "trendingUp": 1
+   "trendingDown": 9,
+   "trendingUp": 2
   },
   "date": "2026-12-14",
   "games": [
    {
+    "game": "PIT @ JAX",
+    "sport": "football",
+    "state": "PIT 3–0 JAX · Q1 7:05 left — Boswell 32-yd FG after Highsmith fumble recovery"
+   },
+   {
     "game": "TOR @ CHA",
     "sport": "nba",
-    "state": "CHA 41–36 TOR · Q2 4:36 left — Barnes 14 pts, 4 reb, 2 ast"
+    "state": "TOR 67–63 CHA · Q3 5:33 left — Barnes 19 pts, 5 reb, 5 ast"
    },
    {
     "game": "PHI @ ORL",
     "sport": "nba",
-    "state": "ORL 53–44 PHI · Q2 3:05 left"
+    "state": "ORL 82–61 PHI · Q3 7:24 left — da Silva 10 pts, 1 reb, 2 ast"
    },
    {
     "game": "BKN @ DET",
     "sport": "nba",
-    "state": "DET 38–32 BKN · Q2 6:10 left"
+    "state": "BKN 55–52 DET · Q3 10:36 left"
    },
    {
     "game": "WAS @ BOS",
     "sport": "nba",
-    "state": "BOS 27–14 WAS · Q1 4:36 left"
+    "state": "BOS 64–37 WAS · Q2 3:50 left"
+   },
+   {
+    "game": "MIA @ CHI",
+    "sport": "nba",
+    "state": "CHI 33–27 MIA · End Q1"
+   },
+   {
+    "game": "GSW @ MEM",
+    "sport": "nba",
+    "state": "MEM 43–34 GSW · End Q1"
+   },
+   {
+    "game": "MIL @ DAL",
+    "sport": "nba",
+    "state": "MIL 28–22 DAL · Q2 11:00 left"
+   },
+   {
+    "game": "NYK @ HOU",
+    "sport": "nba",
+    "state": "Tipping 8:30 PM ET · no score in feed at check"
    },
    {
     "game": "FLA @ PHI",
     "sport": "hockey",
-    "state": "PHI 1–0 FLA · End P1 — Michkov goal"
+    "state": "PHI 3–1 FLA · P2 3:19 left — Michkov 1G+1A, Zegras + Tippett goals, Eller for FLA"
    },
    {
     "game": "EDM @ MTL",
     "sport": "hockey",
-    "state": "MTL 1–0 EDM · P1 9:18 left — Dobson goal"
+    "state": "MTL 3–1 EDM · End P1 — Dobson, Larkin PPG, Slafkovsky PPG; McDavid for EDM"
    },
    {
     "game": "Northwestern State @ UT Martin",
     "sport": "college",
-    "state": "UT Martin 34–33 Northwestern State · Halftime"
+    "state": "Northwestern State 54–48 UT Martin · H2 8:03 left"
    },
    {
     "game": "BUF @ OTT",
@@ -12391,26 +12416,65 @@
     "game": "Benfica vs SC Braga",
     "sport": "soccer",
     "state": "Benfica 3–2 SC Braga · Final, Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62', Palhinha 90+5' winner"
-   },
-   {
-    "game": "PIT @ JAX",
-    "sport": "football",
-    "state": "MNF 8:15 PM ET · not in play"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
   "sections": {
    "hit": [
     {
-     "context": "Carded ice-board scorer cashed in the first period — the only goal through P1 in Philadelphia.",
+     "context": "Carded ice-board scorer cashed in P1 and added an assist in P2 as Philadelphia built a 3–1 lead (Zegras PPG, Tippett goal; Eller replied for Florida).",
      "game": "FLA @ PHI",
      "pct": 100,
      "player": "Matvei Michkov",
      "prop": "Anytime goal / 1+ point",
      "section": "Ice goals/points board",
      "sport": "hockey",
-     "stat": "1 goal · P1 · PHI 1–0 FLA, end P1",
+     "stat": "1 goal + 1 assist · PHI 3–1 FLA, P2 3:19 left",
      "team": "PHI"
+    },
+    {
+     "context": "Carded ice-board name scored a P1 power-play goal and assisted Slafkovsky's PPG as Montreal took a 3–1 lead into the break.",
+     "game": "EDM @ MTL",
+     "pct": 100,
+     "player": "Dylan Larkin",
+     "prop": "Anytime goal / 1+ point",
+     "section": "Ice goals/points board",
+     "sport": "hockey",
+     "stat": "1 PPG + 1 assist · MTL 3–1 EDM, end P1",
+     "team": "MTL"
+    },
+    {
+     "context": "Carded SOG o1.5 already cleared with 3 shots, and his P2 power-play goal helped Philadelphia to 3–1.",
+     "game": "FLA @ PHI",
+     "pct": 100,
+     "player": "Trevor Zegras",
+     "prop": "SOG o1.5",
+     "section": "Ice Top Props SOG",
+     "sport": "hockey",
+     "stat": "1 PPG + 3 SOG · PHI 3–1 FLA, P2 3:19 left",
+     "team": "PHI"
+    },
+    {
+     "context": "YELLOW goals-board row landed as Philadelphia stretched to 3–1 in P2 alongside Michkov and Zegras.",
+     "game": "FLA @ PHI",
+     "pct": 100,
+     "player": "Owen Tippett",
+     "prop": "Anytime goal (YELLOW goals board)",
+     "section": "Ice goals board (YELLOW)",
+     "sport": "hockey",
+     "stat": "1 goal · PHI 3–1 FLA, P2 3:19 left",
+     "team": "PHI"
+    },
+    {
+     "context": "GREEN goals-board name landed Edmonton's only P1 goal (Draisaitl + Bouchard assists) — but Montreal answered with three, two on the power play, to lead 3–1 at the break.",
+     "game": "EDM @ MTL",
+     "pct": 100,
+     "player": "Connor McDavid",
+     "prop": "Anytime goal / 1+ point (GREEN goals board)",
+     "section": "Ice goals board (GREEN)",
+     "sport": "hockey",
+     "stat": "1 goal · P1 · MTL 3–1 EDM, end P1",
+     "team": "EDM"
     },
     {
      "context": "Cleared: 174 total points vs the 167.5 line. A 71-point first half flipped to a 103-point second half (Queens 52, Sacred Heart 51), and Queens closed the upset on the road. Sacred Heart was WATCH only pregame, so no carded side leg died with it.",
@@ -12558,14 +12622,14 @@
    ],
    "offRadar": [
     {
-     "context": "Defenseman opened the scoring vs Edmonton; verified not in any pregame section in today's data.json.",
+     "context": "Defenseman opened the scoring vs Edmonton and Montreal added two PPGs for a 3–1 P1 lead; verified not in any pregame section in today's data.json.",
      "game": "EDM @ MTL",
      "pct": 100,
      "player": "Noah Dobson",
      "prop": "Anytime goal",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "1 goal · P1 9:18 left · MTL 1–0 EDM",
+     "stat": "1 goal · MTL 3–1 EDM, end P1",
      "team": "MTL"
     },
     {
@@ -12677,6 +12741,28 @@
      "sport": "soccer",
      "stat": "1 goal · 90+5' · Benfica 3–2 Braga, Final",
      "team": "Benfica"
+    },
+    {
+     "context": "Scored Montreal's third P1 goal on the power play and assisted Larkin's PPG — he was only in the excluded-below-floor list pregame (price below +250 floor), not carded.",
+     "game": "EDM @ MTL",
+     "pct": 100,
+     "player": "Juraj Slafkovsky",
+     "prop": "Anytime goal (PPG)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 PPG + 1 assist · MTL 3–1 EDM, end P1",
+     "team": "MTL"
+    },
+    {
+     "context": "Florida's only goal through late P2 in Philadelphia — verified absent from the day's pregame pool in data.json.",
+     "game": "FLA @ PHI",
+     "pct": 100,
+     "player": "Lars Eller",
+     "prop": "Anytime goal",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · PHI 3–1 FLA, P2 3:19 left",
+     "team": "FLA"
     }
    ],
    "overperforming": [
@@ -12716,24 +12802,13 @@
    ],
    "trendingDown": [
     {
-     "context": "Recovered from the slow Q1 open (2 pts) to 7 PRA, ~48% of o14.5 near halftime — roughly on pace but still slightly under, needs a normal second half.",
-     "game": "PHI @ ORL",
-     "pct": 48,
-     "player": "Tristan da Silva",
-     "prop": "PRA o14.5",
-     "section": "NBA Top Props / Lock Party leg",
-     "sport": "nba",
-     "stat": "5 pts, 1 reb, 1 ast = 7 PRA in 14:15 · Q2 3:05 left, ORL up 53–44",
-     "team": "ORL"
-    },
-    {
-     "context": "Recovered from the early 14–10 deficit to lead at the half, but a 1-point margin is well under the carded -469 moneyline expectation — still the shaky leg of the college board.",
+     "context": "The shaky college leg got shakier: a 34–33 halftime lead flipped to a 6-point deficit midway through H2 (outscored 21–14 since the break) against the carded -469 moneyline expectation.",
      "game": "Northwestern State @ UT Martin",
      "player": "UT Martin",
      "prop": "Moneyline -469",
      "section": "College Action YELLOW moneyline",
      "sport": "college",
-     "stat": "Up 34–33 · Halftime",
+     "stat": "Trailing 48–54 · H2 8:03 left",
      "team": "UTM"
     },
     {
@@ -12821,20 +12896,31 @@
    ],
    "trendingUp": [
     {
-     "context": "20 PRA is ~58% of the carded o34.5 before halftime — pace still ahead of the line even as Charlotte flipped the lead in Q2 (TOR scored 8 in Q2 so far after 28 in Q1).",
+     "context": "29 PRA is ~84% of the carded o34.5 midway through Q3 — needs 6 more PRA with a quarter and a half to play; Toronto retook the lead in Q3.",
      "game": "TOR @ CHA",
-     "pct": 58,
+     "pct": 84,
      "player": "Scottie Barnes",
      "prop": "PRA o34.5",
      "section": "NBA Top Props / Lock Party leg",
      "sport": "nba",
-     "stat": "14 pts + 4 reb + 2 ast = 20 PRA in 13:38 · Q2 4:36 left, CHA up 41–36",
+     "stat": "19 pts + 5 reb + 5 ast = 29 PRA in 24:41 · Q3 5:33 left, TOR up 67–63",
      "team": "TOR"
+    },
+    {
+     "context": "Flipped from trending down at the 8 PM check: 13 PRA is ~90% of o14.5 early in Q3, needing 2 more — but Orlando's 21-point lead is the blowout-minutes risk.",
+     "game": "PHI @ ORL",
+     "pct": 90,
+     "player": "Tristan da Silva",
+     "prop": "PRA o14.5",
+     "section": "NBA Top Props / Lock Party leg",
+     "sport": "nba",
+     "stat": "10 pts, 1 reb, 2 ast = 13 PRA in 21:50 · Q3 7:24 left, ORL up 82–61",
+     "team": "ORL"
     }
    ]
   },
-  "source": "Live snapshots checked ~7:58–8:00 PM ET via Sportradar live feeds: CHA 41-36 TOR Q2 4:36 left (Barnes 14 pts, 4 reb, 2 ast in 13:38), ORL 53-44 PHI Q2 3:05 left (da Silva 5 pts, 1 reb, 1 ast in 14:15), DET 38-32 BKN Q2 6:10 left, BOS 27-14 WAS Q1 4:36 left, PHI 1-0 FLA end of P1 (Michkov goal), MTL 1-0 EDM P1 9:18 left (Noah Dobson goal), UT Martin 34-33 Northwestern State at halftime. Afternoon finals and sections carried from the 7:22 PM board. Pending/tipping: MIA @ CHI / MIL @ DAL / GSW @ MEM 8:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming / NYK @ HOU 8:30 PM ET, ATL @ PHX / MIN @ UTA 9:00 PM ET, UTA @ COL, NOP @ LAL 10:00 PM ET, VAN @ SJS. Dynamic adjustments + injury watch dated 2026-12-14 (updated 7:31 PM ET, incl. Tyler Toffoli OUT downgrade for VAN @ SJS) applied by builder; known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T20:00:00-05:00"
+  "source": "Live snapshots checked ~8:38–8:40 PM ET via Sportradar live feeds + NHL.com live updates + USA Today MNF live blog: TOR 67-63 CHA Q3 5:33 left (Barnes 19 pts, 5 reb, 5 ast), ORL 82-61 PHI Q3 7:24 left (da Silva 10 pts, 1 reb, 2 ast), BKN 55-52 DET Q3 10:36 left, BOS 64-37 WAS Q2 3:50 left, CHI 33-27 MIA end Q1, MEM 43-34 GSW end Q1, MIL 28-22 DAL Q2 11:00 left, NYK @ HOU tipping 8:30 PM ET (no score in feed at check), PHI 3-1 FLA P2 3:19 left (Michkov 1G+1A, Zegras PPG, Tippett goal, Eller FLA goal), MTL 3-1 EDM end P1 (Dobson, Larkin PPG, Slafkovsky PPG; McDavid EDM goal), PIT 3-0 JAX Q1 7:05 left (Boswell 32-yd FG after Highsmith fumble recovery; Parker Washington OUT inactive, Tuten active), Northwestern State 54-48 UT Martin H2 8:03 left. Afternoon finals/sections carried from the 8:00 PM board. Pending: ATL @ PHX / MIN @ UTA 9:00 PM ET, UTA @ COL, NOP @ LAL 10:00 PM ET, VAN @ SJS. Dynamic adjustments + injury watch dated 2026-12-14 (updated 7:31 PM ET) applied by builder. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T20:40:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15359,5 +15445,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T20:10:38.610718-05:00"
+ "updatedAt": "2026-12-14T20:40:14.077005-05:00"
 }
