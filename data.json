@@ -1355,7 +1355,7 @@
         "game": "VAN @ SJS",
         "line": "o0.5",
         "market": "Assists",
-        "note": "",
+        "note": "⚠️ VAN goalie change at lock — ICE LOCK Dec 14 7:31 PM ET (VAN @ SJS): Merilainen (expected) -> Kevin Lankinen; Toffoli (SJS) OUT: was Scout card vs expected Merilainen, Toffoli in lineup → now Annotate only — light unchanged; Lankinen in net slightly softens SJS expectancy vs Merilainen, Toffoli OUT concentrates SJS action on Celebrini/Smith; net ambiguous, numbers not re-run. Lock pass: VAN goalie Merilainen -> Lankinen; Toffoli OUT. No fair_p invented.",
         "player": "Macklin Celebrini",
         "price": -185,
         "section": "Assists",
@@ -1496,7 +1496,7 @@
   ]
  ],
  "flags": [
-  "🔄 MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed). MNF LOCK Dec 14 6:25 PM ET: PIT @ JAX lock re-run (scout_2026_w14_mnf.md). QBs verified: Mason Rudolph PIT (Rodgers released late Nov; pipeline flag A.Rodgers->Rudolph applied in-run) vs Trevor Lawrence JAX. Tuten: told ESPN Lisa Salters he expects to play, Garafolo likelihood plays, but Coen careful with workload + J.K. Dobbins debut/some carries + Abdullah/Rodriguez — downgrade stands, assumed limited/committee, strong-YELLOW backup at most, not clean slip anchor; pipeline bell-cow 20.3 att/93% carries and SSA Tuten leg not trusted at carded numbers, model not re-run for split, no fair_p invented. Backtest n=2 without Tuten already logged (committee, confounded by Washington out). Parker Washington OUT (3rd straight) already in pipeline next-man-up Meyers. Dowdle still questionable concussion/illness, no clearance news at lock; Warren share swing unresolved until official inactives ~6:45 PM ET. Echols/Sawyer/Kent OUT. Elevations: Trammell/Huzzie JAX, Windmon PIT. Rudolph pass-yds mean 416.1 in report is not credible vs 428 yds across his 2 starts — gate alt-down, do not anchor. Odds fetch skipped quota 139<150, reference lines only. ICE LOCK Dec 14 6:31 PM ET: UTA @ COL lock-verified. Karel Vejmelka (UTA) still EXPECTED/unconfirmed at lock (same name as scout projection, confirmation pending); Scott Wedgewood (COL) not flagged at lock. MacKinnon (COL) + Sergachev (UTA) OUT reconfirmed, already excluded before carding. Brock Nelson (COL) no longer listed day-to-day in lock reasons but no clearance confirmed by pipeline change detection — downgrade/strong-YELLOW cap stands, not cleared on absence. Annotate-only on COL carded props (Kadri/Makar/Necas) facing unconfirmed UTA starter: direction uncertain until starter named (backup would move COL expectancy, quality unknown); no light changed, no slip rebuilt, model not re-run, no fair_p invented. Heat check UTA@COL printed no note.",
+  "🔄 MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed). MNF LOCK Dec 14 6:25 PM ET: PIT @ JAX lock re-run (scout_2026_w14_mnf.md). QBs verified: Mason Rudolph PIT (Rodgers released late Nov; pipeline flag A.Rodgers->Rudolph applied in-run) vs Trevor Lawrence JAX. Tuten: told ESPN Lisa Salters he expects to play, Garafolo likelihood plays, but Coen careful with workload + J.K. Dobbins debut/some carries + Abdullah/Rodriguez — downgrade stands, assumed limited/committee, strong-YELLOW backup at most, not clean slip anchor; pipeline bell-cow 20.3 att/93% carries and SSA Tuten leg not trusted at carded numbers, model not re-run for split, no fair_p invented. Backtest n=2 without Tuten already logged (committee, confounded by Washington out). Parker Washington OUT (3rd straight) already in pipeline next-man-up Meyers. Dowdle still questionable concussion/illness, no clearance news at lock; Warren share swing unresolved until official inactives ~6:45 PM ET. Echols/Sawyer/Kent OUT. Elevations: Trammell/Huzzie JAX, Windmon PIT. Rudolph pass-yds mean 416.1 in report is not credible vs 428 yds across his 2 starts — gate alt-down, do not anchor. Odds fetch skipped quota 139<150, reference lines only. ICE LOCK Dec 14 6:31 PM ET: UTA @ COL lock-verified. Karel Vejmelka (UTA) still EXPECTED/unconfirmed at lock (same name as scout projection, confirmation pending); Scott Wedgewood (COL) not flagged at lock. MacKinnon (COL) + Sergachev (UTA) OUT reconfirmed, already excluded before carding. Brock Nelson (COL) no longer listed day-to-day in lock reasons but no clearance confirmed by pipeline change detection — downgrade/strong-YELLOW cap stands, not cleared on absence. Annotate-only on COL carded props (Kadri/Makar/Necas) facing unconfirmed UTA starter: direction uncertain until starter named (backup would move COL expectancy, quality unknown); no light changed, no slip rebuilt, model not re-run, no fair_p invented. Heat check UTA@COL printed no note. ICE LOCK Dec 14 7:31 PM ET: VAN @ SJS lock-verified. VAN goalie Leevi Merilainen (expected at scout) -> Kevin Lankinen at lock (the scout's projected starter; lock reasons do not flag him still-expected); SJS Tyler Toffoli newly OUT at lock (was carded #3 expected scorer, P(goal) 0.299, goals-board YELLOW) — Toffoli leg DOWNGRADED/dead same push. Jake DeBrusk (VAN) OUT reconfirmed, already excluded. Yaroslav Askarov (SJS) not flagged still-expected at lock. Celebrini/Smith carded props + SJS GREEN ML annotated: Lankinen (0.875 sv% scout projection) vs Merilainen (0.86 oppGoalieSv on card) is a slight upgrade in net vs the scout-pass expected starter, softening SJS expectancy directionally, while Toffoli OUT thins SJS depth but concentrates action on Celebrini/Smith — net ambiguous, lights unchanged, numbers not re-run, no fair_p invented. No without-Toffoli backtest sample pulled this pass (none claimed); no slip rebuilt (no Toffoli leg in a suggested slip found in dashboard data — goals board only), never ON HOLD. Heat check VAN@SJS: CONFIRMED ACTION (coin-flip ~55 shots, expectancy 6.5, market 6.5 pinnacle) — note heat-check print still names scout-pass Merilainen/Toffoli; lock supersedes both.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -1641,6 +1641,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "g": "VAN @ SJS",
     "ha": "H",
     "l10a": 11,
@@ -1655,8 +1658,8 @@
     "note": "🟢 GREEN — both modifiers (Vancouver 1st-worst goals-against defense; San Jose team total ~3.6)",
     "oppDefWorst": 1,
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Macklin Celebrini",
     "sog7": 3.57,
@@ -1822,6 +1825,9 @@
    },
    {
     "adj": 1.21,
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.709,
     "fire": true,
     "flag": "",
@@ -1839,8 +1845,8 @@
     "light": "GREEN",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Macklin Celebrini",
     "price": "-144",
@@ -2210,7 +2216,7 @@
     ],
     "goalies": [
      {
-      "name": "Leevi Merilainen",
+      "name": "Kevin Lankinen",
       "status": "expected",
       "team": "VAN"
      },
@@ -2241,6 +2247,9 @@
   ],
   "goals": [
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.462,
     "fire": true,
     "flag": "",
@@ -2258,8 +2267,8 @@
     "light": "GREEN",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Macklin Celebrini",
     "price": "+160",
@@ -2268,6 +2277,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.462,
     "fire": false,
     "flag": "",
@@ -2276,8 +2288,8 @@
     "light": "GREEN",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "🔥Macklin Celebrini",
     "price": "+160",
@@ -2539,6 +2551,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.332,
     "fire": true,
     "flag": "",
@@ -2556,8 +2571,8 @@
     "light": "YELLOW",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Will Smith",
     "price": "+262",
@@ -2798,33 +2813,6 @@
     "vol": "HIGH"
    },
    {
-    "fair": 0.299,
-    "fire": false,
-    "flag": "",
-    "g": "VAN @ SJS",
-    "ha": "H",
-    "l10a": 2,
-    "l10g": 3,
-    "l5a": 1,
-    "l5aw": 1,
-    "l5g": 2,
-    "l5gw": 1,
-    "l5n": 5,
-    "l5s": 6,
-    "l5s2": 1,
-    "light": "YELLOW",
-    "oppDef": "🎯#32",
-    "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
-    "oppSoft": true,
-    "player": "Tyler Toffoli",
-    "price": "+301",
-    "sog7": 1.43,
-    "team": "SJS",
-    "vol": "MEDIUM"
-   },
-   {
     "fair": 0.284,
     "fire": false,
     "flag": "",
@@ -2853,6 +2841,7 @@
    }
   ],
   "lockNotes": [
+   "12:31 AM ET lock: Tyler Toffoli (SJS) newly OUT — excluded everywhere.",
    "Brock Nelson (COL) returning after the scout had him day-to-day.",
    "Ivan Demidov (MTL) is a game-time decision.",
    "Colten Ellis (BUF), Linus Ullmark (OTT) and Karel Vejmelka (UTA) still expected-only in net — not confirmed."
@@ -2871,7 +2860,7 @@
     "goals": 17,
     "gp": 33,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 5,
     "l10a": 4,
     "l10g": 5,
@@ -2908,7 +2897,7 @@
     "goals": 13,
     "gp": 31,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 6,
     "l10a": 5,
     "l10g": 6,
@@ -3152,8 +3141,8 @@
    ],
    "games": {
     "BUF@OTT": "OFF",
-    "EDM@MTL": "PRE",
-    "FLA@PHI": "PRE",
+    "EDM@MTL": "LIVE",
+    "FLA@PHI": "LIVE",
     "UTA@COL": "FUT",
     "VAN@SJS": "FUT"
    },
@@ -3184,7 +3173,7 @@
      "g": "EDM@MTL",
      "goals": 17,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 5,
      "light": "GREEN",
      "note": "G 17 · GP 33 · scored in 39% of games · L10 5 · 2.00 SOG/gm (≥2 SOG in 61% of games) · sh 25.8% · +260 Hard Rock (Dec 14 pull) · ⚠️ sh% 25.8% — hot shooting, may not hold",
@@ -3226,7 +3215,7 @@
      "g": "FLA@PHI",
      "goals": 13,
      "gp": 31,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 6,
      "light": "GREEN",
      "note": "G 13 · GP 31 · scored in 26% of games · L10 6 · 2.45 SOG/gm (≥2 SOG in 65% of games) · sh 17.1% · +250 Hard Rock (Dec 14 pull)",
@@ -3268,7 +3257,7 @@
      "g": "EDM@MTL",
      "goals": 13,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 1,
      "light": "YELLOW",
      "note": "Defenseman — G 13 · GP 33 · scored in 30% of games · L10 1 · 2.42 SOG/gm (≥2 SOG in 67% of games) · sh 16.2% · +350 Hard Rock (Dec 14 pull)",
@@ -3331,7 +3320,7 @@
      "g": "FLA@PHI",
      "goals": 12,
      "gp": 31,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 12 · GP 31 · scored in 26% of games · L10 2 · 2.32 SOG/gm (≥2 SOG in 65% of games) · sh 16.7% · +260 Hard Rock (Dec 14 pull)",
@@ -3373,7 +3362,7 @@
      "g": "EDM@MTL",
      "goals": 7,
      "gp": 26,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 7 · GP 26 · scored in 23% of games · L10 4 · 1.85 SOG/gm (≥2 SOG in 50% of games) · sh 14.6% · +325 Hard Rock (Dec 14 pull)",
@@ -3415,7 +3404,7 @@
      "g": "FLA@PHI",
      "goals": 5,
      "gp": 25,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 5 · GP 25 · scored in 20% of games · L10 3 · 2.12 SOG/gm (≥2 SOG in 56% of games) · sh 9.4% · +260 Hard Rock (Dec 14 pull)",
@@ -3436,7 +3425,7 @@
      "g": "FLA@PHI",
      "goals": 9,
      "gp": 30,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 9 · GP 30 · scored in 20% of games · L10 2 · 2.17 SOG/gm (≥2 SOG in 53% of games) · sh 13.8% · +300 Hard Rock (Dec 14 pull)",
@@ -3457,7 +3446,7 @@
      "g": "FLA@PHI",
      "goals": 6,
      "gp": 32,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 6 · GP 32 · scored in 19% of games · L10 2 · 2.09 SOG/gm (≥2 SOG in 62% of games) · sh 9.0% · +300 Hard Rock (Dec 14 pull)",
@@ -3541,7 +3530,7 @@
      "g": "FLA@PHI",
      "goals": 5,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 5 · GP 33 · scored in 15% of games · L10 2 · 1.52 SOG/gm (≥2 SOG in 42% of games) · sh 10.0% · +325 Hard Rock (Dec 14 pull)",
@@ -3580,7 +3569,7 @@
   "meta": {
    "cardStatus": "Dec 14 deep scout loaded · 5 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 11:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 12:31 AM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Dec 14, 2026 — 5-game slate"
   },
   "outs": [
@@ -3608,6 +3597,11 @@
     "note": "OUT (scout pass)",
     "player": "Jake DeBrusk",
     "team": "VAN"
+   },
+   {
+    "note": "OUT — newly out at the 12:31 AM ET lock",
+    "player": "Tyler Toffoli",
+    "team": "SJS"
    }
   ],
   "pointsLeaders": {
@@ -3759,6 +3753,9 @@
     {
      "assists": 9,
      "bothLists": true,
+     "cautions": [
+      "⚠️ Tyler Toffoli OUT flag"
+     ],
      "games": 5,
      "goals": 1,
      "gp": 34,
@@ -3942,7 +3939,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-15T00:02:38",
+    "asOf": "2026-12-15T01:10:56",
     "date": "2026-12-14",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -4099,6 +4096,9 @@
     {
      "assists": 33,
      "bothLists": true,
+     "cautions": [
+      "⚠️ Tyler Toffoli OUT flag"
+     ],
      "goals": 15,
      "gp": 34,
      "heatingUp": true,
@@ -5077,6 +5077,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.543,
     "flag": "",
     "g": "VAN @ SJS",
@@ -5096,8 +5099,8 @@
     "note": "0.72 adj. assists/game on PP/unit role (team GE 3.6)",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Will Smith",
     "price": "+121",
@@ -5138,6 +5141,9 @@
     "vol": "MEDIUM"
    },
    {
+    "cautions": [
+     "⚠️ Tyler Toffoli OUT flag"
+    ],
     "fair": 0.493,
     "flag": "",
     "g": "VAN @ SJS",
@@ -5157,8 +5163,8 @@
     "note": "0.65 adj. assists/game on PP/unit role (team GE 3.6)",
     "oppDef": "🎯#32",
     "oppGA": 1,
-    "oppGoalie": "Leevi Merilainen",
-    "oppGoalieSv": 0.86,
+    "oppGoalie": "Kevin Lankinen",
+    "oppGoalieSv": 0.875,
     "oppSoft": true,
     "player": "Alexander Wennberg",
     "price": "+143",
@@ -5350,13 +5356,13 @@
       "team": "EDM"
      },
      {
-      "affects": "Goalie edge per scout; annotate. Adjustment applied in this push: Annotate only — goalie edge follows verified starter in scout; opposing props not re-priced beyond scout run.",
-      "answer": "Confirmation pending pre-puck",
-      "changed": "Dec 14 1:20 PM ET scout.",
-      "detail": "Expected starter — unconfirmed",
+      "affects": "SJS carded props/ML annotated — Lankinen slight upgrade in net vs Merilainen; numbers not re-run. Adjustment applied in this push: Annotate only — goalie edge follows verified starter in scout; opposing props not re-priced beyond scout run.",
+      "answer": "Answered — Lankinen starts",
+      "changed": "ICE LOCK Dec 14 7:31 PM ET: VAN goalie Merilainen -> Kevin Lankinen.",
+      "detail": "Expected at scout; lock starter is Kevin Lankinen",
       "game": "VAN @ SJS",
       "player": "Leevi Merilainen",
-      "status": "Expected starter — unconfirmed",
+      "status": "Superseded — not starting",
       "team": "VAN"
      },
      {
@@ -5368,6 +5374,26 @@
       "player": "Karel Vejmelka",
       "status": "Expected starter — unconfirmed",
       "team": "UTA"
+     },
+     {
+      "affects": "Celebrini/Smith props + SJS GREEN ML annotated, lights unchanged; numbers not re-run. Adjustment applied in this push: Lankinen is lock starter for VAN; SJS GREEN ML annotated/softened in direction, tier unchanged.",
+      "answer": "Answered — starts",
+      "changed": "ICE LOCK Dec 14 7:31 PM ET: goalie change vs scout pass.",
+      "detail": "Replaces expected Merilainen (scout projected starter)",
+      "game": "VAN @ SJS",
+      "player": "Kevin Lankinen",
+      "status": "Lock starter",
+      "team": "VAN"
+     },
+     {
+      "affects": "Toffoli leg dead/downgraded same push; SJS depth thins, action concentrates on Celebrini/Smith. Adjustment applied in this push: OUT at lock — leg dead, downgraded in same push; do not use.",
+      "answer": "Answered — out",
+      "changed": "ICE LOCK Dec 14 7:31 PM ET: newly OUT; was carded expected scorer/goals-board YELLOW.",
+      "detail": "Key skater OUT (lock pass) — newly ruled out vs scout",
+      "game": "VAN @ SJS",
+      "player": "Tyler Toffoli",
+      "status": "Out",
+      "team": "SJS"
      }
     ]
    },
@@ -5447,7 +5473,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-14T18:31:00-05:00"
+  "updatedAt": "2026-12-14T19:31:00-05:00"
  },
  "lab": [
   [
@@ -5844,7 +5870,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 386,
+  "buildNumber": 390,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tuten (injuryWatch)",
@@ -5875,15 +5901,18 @@
     "cleared:Clément Lenglet (injuryWatch)",
     "annotate:Karel Vejmelka (injuryWatch)",
     "annotate:Nazem Kadri (daily)",
+    "downgrade:Tyler Toffoli (injuryWatch)",
+    "annotate:Macklin Celebrini (dna)",
+    "annotate:Kevin Lankinen (injuryWatch)",
     "deepDive:PIT @ JAX"
    ],
    "date": "2026-12-14",
-   "summary": "MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed). MNF LOCK Dec 14 6:25 PM ET: PIT @ JAX lock re-run (scout_2026_w14_mnf.md). QBs verified: Mason Rudolph PIT (Rodgers released late Nov; pipeline flag A.Rodgers->Rudolph applied in-run) vs Trevor Lawrence JAX. Tuten: told ESPN Lisa Salters he expects to play, Garafolo likelihood plays, but Coen careful with workload + J.K. Dobbins debut/some carries + Abdullah/Rodriguez — downgrade stands, assumed limited/committee, strong-YELLOW backup at most, not clean slip anchor; pipeline bell-cow 20.3 att/93% carries and SSA Tuten leg not trusted at carded numbers, model not re-run for split, no fair_p invented. Backtest n=2 without Tuten already logged (committee, confounded by Washington out). Parker Washington OUT (3rd straight) already in pipeline next-man-up Meyers. Dowdle still questionable concussion/illness, no clearance news at lock; Warren share swing unresolved until official inactives ~6:45 PM ET. Echols/Sawyer/Kent OUT. Elevations: Trammell/Huzzie JAX, Windmon PIT. Rudolph pass-yds mean 416.1 in report is not credible vs 428 yds across his 2 starts — gate alt-down, do not anchor. Odds fetch skipped quota 139<150, reference lines only. ICE LOCK Dec 14 6:31 PM ET: UTA @ COL lock-verified. Karel Vejmelka (UTA) still EXPECTED/unconfirmed at lock (same name as scout projection, confirmation pending); Scott Wedgewood (COL) not flagged at lock. MacKinnon (COL) + Sergachev (UTA) OUT reconfirmed, already excluded before carding. Brock Nelson (COL) no longer listed day-to-day in lock reasons but no clearance confirmed by pipeline change detection — downgrade/strong-YELLOW cap stands, not cleared on absence. Annotate-only on COL carded props (Kadri/Makar/Necas) facing unconfirmed UTA starter: direction uncertain until starter named (backup would move COL expectancy, quality unknown); no light changed, no slip rebuilt, model not re-run, no fair_p invented. Heat check UTA@COL printed no note.",
-   "updatedAt": "2026-12-14T18:31:00-05:00"
+   "summary": "MNF PRIMER Dec 14 2:35 PM ET: PIT @ JAX primer run (Rudolph verified PIT QB, Lawrence JAX); Tuten upgraded annotate->downgrade (questionable/limited + Dobbins debut, backtest n=2 committee). ICE LOCK Dec 14 2:31 AM ET: no NHL games in 60-150 min window, lock silent, heat check not run (no games lock-verified this pass). Injury pass before builder: no overnight status change found; MNF PIT @ JAX statuses re-verified unchanged from Saturday final report (Meyers cleared/no designation, Parker Washington OUT, Tuten questionable, Dowdle questionable, Echols/Sawyer/Kent OUT) and the Dec 13 MNF Deep Dive adjustment carried forward so the cleared-Meyers conditional does not revert at date rollover. Annotate-only entries; no light changed, no slip rebuilt, model not re-run, no fair_p invented. NOTE: spotlight MNF slip still carries P.Washington (OUT) + B.Tuten (questionable) legs — dynamic adjustments do not reach spotlight; MNF primer/lock must rebuild it best-available before kickoff. SOCCER SCOUT Dec 14 5:05 AM ET: 6-game Monday slate scouted; key absences already reflected in analyst tiers (Vlahovic/Trossard out caps Besiktas LEAN, Roberto Fernandez doubt = XI-conditional LEAN, Varela doubt caps LEAN, Araujo suspended/Lenglet doubtful caps Benfica win-by-2 LEAN). Annotate/downgrade entries appended; no slip rebuilt (no soccer slip carded), analyst numbers not re-run, no fair_p invented. SOCCER LOCK Dec 14 11:04 AM ET: Gaziantep-Besiktas confirmed XI - Vlahovic (13 goals, scouted OUT) and Murillo START, Oh and Miretti BENCHED. LEAN Oh scorer leg downgraded/dead as starter leg, Miretti downgraded; Vlahovic just-returned cap LEAN at most, no fire/STRONG; Besiktas LEAN ML/win-by-2 strengthen in direction, tiers unchanged. Atalanta-Genoa XI not yet official, left projected. Analyst numbers not re-run, no fair_p invented. ICE LOCK Dec 14 11:39 AM ET: BUF @ OTT lock-verified (early puck drop, before 1:20 PM scout — no scout baseline, heat check silent/no scout games parsed). BUF goalie Colten Ellis expected/unconfirmed vs projected Alex Lyon; OTT goalie Linus Ullmark expected/unconfirmed; OTT William Eklund OUT. No BUF/OTT legs carded in current dashboard data, so no slip rebuilt / no light changed in this push; Eklund downgrade entry guards any later carding. Numbers not re-run, no fair_p invented. No without-Eklund backtest claimed (no sample pulled this pass). HOOPS SCOUT Dec 14 1:25 PM ET: 11-game slate, ESPN availability gate (rosters 22/22, watch=23, holds=6). Key OUTs excluded before carding: Luka Doncic, Anthony Edwards, Jayson Tatum/Payton Pritchard/Mitchell Robinson (rest/personal), Cade Cunningham, Jalen Johnson, Jaylen Brown, Paolo Banchero/Franz Wagner, RJ Barrett, Myles Turner, Kon Knueppel/Coby White. Questionable excluded/assumed limited: LaMelo Ball (trending play), Luguentz Dort, Jaren Jackson Jr., Jaylen Clark. Downgrade entries guard any stale leg in DNA/boards; Top10/Lock Party rebuilt from scout pool by builder. No without-star backtest claimed this pass (scout re-ran without OUTs; rotation absorption is in the model pool, sample not pulled). No fair_p invented. ICE SCOUT Dec 14 1:35 PM ET: 5-game slate (BUF@OTT, FLA@PHI, EDM@MTL, UTA@COL, VAN@SJS). OUT excluded before carding: Nathan MacKinnon (COL), Zach Hyman (EDM), Mikhail Sergachev (UTA), Jake DeBrusk (VAN), William Eklund (OTT). Day-to-day dropped/assumed limited: Ivan Demidov (MTL), Brock Nelson (COL) — strong YELLOW at most if cleared. Goalies: Ersson OTT confirmed (supersedes lock Ullmark-expected), Schmid FLA + Woll PHI + Levi EDM confirmed, Ellis BUF + Merilainen VAN expected/unconfirmed, Dobes MTL confirmed, Vejmelka/Wedgewood/Askarov expected. Downgrade entries guard any stale leg across DNA/boards/slips; scout pool already best-available, no ON HOLD, no without-star backtest claimed (sample not pulled), no fair_p invented. SOCCER LOCK Dec 14 2:04 PM ET: Juventus-Monza, Hull-Tottenham, Espanyol-Celta confirmed XIs. Varela STARTS (thigh shaken off) and Roberto Fernandez STARTS (knee doubt all week) — both LEAN scorer legs live as starter legs, just-doubted cap holds, no upgrade to STRONG/fire; BTTS LEAN NO (Juve) softens in direction only. McBurnie + Tzolakis (fire GK saves) start; Belloumi BENCHED — Hull scoring narrows to McBurnie, BTTS LEAN YES softens, low-total/draw-LIVE reinforced. Williams-Barnett over Marmoush, Tel/Kulusevski bench, Gelhardt bench. Benfica-Braga XI not yet official, left projected/unverified (Pavlidis fire leg still XI-pending). No tier created/removed; analyst numbers not re-run, no fair_p invented; no without-star backtest claimed (both doubtful stars start, no rebuild needed). MNF LOCK Dec 14 6:25 PM ET: PIT @ JAX lock re-run (scout_2026_w14_mnf.md). QBs verified: Mason Rudolph PIT (Rodgers released late Nov; pipeline flag A.Rodgers->Rudolph applied in-run) vs Trevor Lawrence JAX. Tuten: told ESPN Lisa Salters he expects to play, Garafolo likelihood plays, but Coen careful with workload + J.K. Dobbins debut/some carries + Abdullah/Rodriguez — downgrade stands, assumed limited/committee, strong-YELLOW backup at most, not clean slip anchor; pipeline bell-cow 20.3 att/93% carries and SSA Tuten leg not trusted at carded numbers, model not re-run for split, no fair_p invented. Backtest n=2 without Tuten already logged (committee, confounded by Washington out). Parker Washington OUT (3rd straight) already in pipeline next-man-up Meyers. Dowdle still questionable concussion/illness, no clearance news at lock; Warren share swing unresolved until official inactives ~6:45 PM ET. Echols/Sawyer/Kent OUT. Elevations: Trammell/Huzzie JAX, Windmon PIT. Rudolph pass-yds mean 416.1 in report is not credible vs 428 yds across his 2 starts — gate alt-down, do not anchor. Odds fetch skipped quota 139<150, reference lines only. ICE LOCK Dec 14 6:31 PM ET: UTA @ COL lock-verified. Karel Vejmelka (UTA) still EXPECTED/unconfirmed at lock (same name as scout projection, confirmation pending); Scott Wedgewood (COL) not flagged at lock. MacKinnon (COL) + Sergachev (UTA) OUT reconfirmed, already excluded before carding. Brock Nelson (COL) no longer listed day-to-day in lock reasons but no clearance confirmed by pipeline change detection — downgrade/strong-YELLOW cap stands, not cleared on absence. Annotate-only on COL carded props (Kadri/Makar/Necas) facing unconfirmed UTA starter: direction uncertain until starter named (backup would move COL expectancy, quality unknown); no light changed, no slip rebuilt, model not re-run, no fair_p invented. Heat check UTA@COL printed no note. ICE LOCK Dec 14 7:31 PM ET: VAN @ SJS lock-verified. VAN goalie Leevi Merilainen (expected at scout) -> Kevin Lankinen at lock (the scout's projected starter; lock reasons do not flag him still-expected); SJS Tyler Toffoli newly OUT at lock (was carded #3 expected scorer, P(goal) 0.299, goals-board YELLOW) — Toffoli leg DOWNGRADED/dead same push. Jake DeBrusk (VAN) OUT reconfirmed, already excluded. Yaroslav Askarov (SJS) not flagged still-expected at lock. Celebrini/Smith carded props + SJS GREEN ML annotated: Lankinen (0.875 sv% scout projection) vs Merilainen (0.86 oppGoalieSv on card) is a slight upgrade in net vs the scout-pass expected starter, softening SJS expectancy directionally, while Toffoli OUT thins SJS depth but concentrates action on Celebrini/Smith — net ambiguous, lights unchanged, numbers not re-run, no fair_p invented. No without-Toffoli backtest sample pulled this pass (none claimed); no slip rebuilt (no Toffoli leg in a suggested slip found in dashboard data — goals board only), never ON HOLD. Heat check VAN@SJS: CONFIRMED ACTION (coin-flip ~55 shots, expectancy 6.5, market 6.5 pinnacle) — note heat-check print still names scout-pass Merilainen/Toffoli; lock supersedes both.",
+   "updatedAt": "2026-12-14T19:31:00-05:00"
   },
   "labRows": 30,
   "qualifying": "0 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 26 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 14 hit, 1 trending up, 10 trending down, 11 off-radar. As of 8:00 PM ET check — Q2/P1 breaks: CHA 41–36 TOR (Barnes 14 pts), ORL 53–44 PHI, DET 38–32 BKN, BOS 27–14 WAS Q1, PHI 1–0 FLA end P1 (Michkov), MTL 1–0 EDM P1 (Dobson), UT Martin 34–33 at half; afternoon finals carried",
   "sub": "1 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -7931,7 +7960,7 @@
      "edge": -0.141,
      "fair": 0.781,
      "game": "MIA @ CHI",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 45.4,
      "l15Hits": 14,
      "l15N": 15,
@@ -8027,7 +8056,7 @@
      "edge": 0.223,
      "fair": 0.77,
      "game": "MIA @ CHI",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 16.67,
      "l15Hits": 9,
      "l15N": 15,
@@ -12278,16 +12307,51 @@
   "today": "2026-12-14"
  },
  "smackersLive": {
-  "asOfLabel": "As of 5:22 PM ET check — Benfica 3–2 Braga Final (Palhinha 90+5' winner), Hull 2–0 Tottenham Final, Espanyol 1–1 Celta Final, BUF 4–3 OTT Final/OT, Monza 2–1 Juventus Final",
+  "asOfLabel": "As of 8:00 PM ET check — Q2/P1 breaks: CHA 41–36 TOR (Barnes 14 pts), ORL 53–44 PHI, DET 38–32 BKN, BOS 27–14 WAS Q1, PHI 1–0 FLA end P1 (Michkov), MTL 1–0 EDM P1 (Dobson), UT Martin 34–33 at half; afternoon finals carried",
   "counts": {
-   "hit": 13,
-   "offRadar": 10,
+   "hit": 14,
+   "offRadar": 11,
    "overperforming": 3,
-   "trendingDown": 8,
-   "trendingUp": 0
+   "trendingDown": 10,
+   "trendingUp": 1
   },
   "date": "2026-12-14",
   "games": [
+   {
+    "game": "TOR @ CHA",
+    "sport": "nba",
+    "state": "CHA 41–36 TOR · Q2 4:36 left — Barnes 14 pts, 4 reb, 2 ast"
+   },
+   {
+    "game": "PHI @ ORL",
+    "sport": "nba",
+    "state": "ORL 53–44 PHI · Q2 3:05 left"
+   },
+   {
+    "game": "BKN @ DET",
+    "sport": "nba",
+    "state": "DET 38–32 BKN · Q2 6:10 left"
+   },
+   {
+    "game": "WAS @ BOS",
+    "sport": "nba",
+    "state": "BOS 27–14 WAS · Q1 4:36 left"
+   },
+   {
+    "game": "FLA @ PHI",
+    "sport": "hockey",
+    "state": "PHI 1–0 FLA · End P1 — Michkov goal"
+   },
+   {
+    "game": "EDM @ MTL",
+    "sport": "hockey",
+    "state": "MTL 1–0 EDM · P1 9:18 left — Dobson goal"
+   },
+   {
+    "game": "Northwestern State @ UT Martin",
+    "sport": "college",
+    "state": "UT Martin 34–33 Northwestern State · Halftime"
+   },
    {
     "game": "BUF @ OTT",
     "sport": "hockey",
@@ -12337,6 +12401,17 @@
   "note": "Market-style live read, analysis only. Trending = pace vs the carded line at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star).",
   "sections": {
    "hit": [
+    {
+     "context": "Carded ice-board scorer cashed in the first period — the only goal through P1 in Philadelphia.",
+     "game": "FLA @ PHI",
+     "pct": 100,
+     "player": "Matvei Michkov",
+     "prop": "Anytime goal / 1+ point",
+     "section": "Ice goals/points board",
+     "sport": "hockey",
+     "stat": "1 goal · P1 · PHI 1–0 FLA, end P1",
+     "team": "PHI"
+    },
     {
      "context": "Cleared: 174 total points vs the 167.5 line. A 71-point first half flipped to a 103-point second half (Queens 52, Sacred Heart 51), and Queens closed the upset on the road. Sacred Heart was WATCH only pregame, so no carded side leg died with it.",
      "game": "Queens @ Sacred Heart",
@@ -12482,6 +12557,17 @@
     }
    ],
    "offRadar": [
+    {
+     "context": "Defenseman opened the scoring vs Edmonton; verified not in any pregame section in today's data.json.",
+     "game": "EDM @ MTL",
+     "pct": 100,
+     "player": "Noah Dobson",
+     "prop": "Anytime goal",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · P1 9:18 left · MTL 1–0 EDM",
+     "team": "MTL"
+    },
     {
      "context": "77' equalizer wiped out Juventus's clean sheet and the carded BTTS-No LEAN — verified absent from the day's pregame pool in data.json. His goal also put Over 2.5 one goal away.",
      "game": "Juventus vs Monza",
@@ -12630,6 +12716,27 @@
    ],
    "trendingDown": [
     {
+     "context": "Recovered from the slow Q1 open (2 pts) to 7 PRA, ~48% of o14.5 near halftime — roughly on pace but still slightly under, needs a normal second half.",
+     "game": "PHI @ ORL",
+     "pct": 48,
+     "player": "Tristan da Silva",
+     "prop": "PRA o14.5",
+     "section": "NBA Top Props / Lock Party leg",
+     "sport": "nba",
+     "stat": "5 pts, 1 reb, 1 ast = 7 PRA in 14:15 · Q2 3:05 left, ORL up 53–44",
+     "team": "ORL"
+    },
+    {
+     "context": "Recovered from the early 14–10 deficit to lead at the half, but a 1-point margin is well under the carded -469 moneyline expectation — still the shaky leg of the college board.",
+     "game": "Northwestern State @ UT Martin",
+     "player": "UT Martin",
+     "prop": "Moneyline -469",
+     "section": "College Action YELLOW moneyline",
+     "sport": "college",
+     "stat": "Up 34–33 · Halftime",
+     "team": "UTM"
+    },
+    {
      "context": "Final: Monza completed the comeback — Touré equalized at 77', Gatti's own goal at 87' won it 2–1. Both the BTTS-No and Juventus win-by-2 leans are dead; Woltemade's scorer leg already hit.",
      "game": "Juventus vs Monza",
      "player": "Juventus vs Monza",
@@ -12712,10 +12819,22 @@
      "team": ""
     }
    ],
-   "trendingUp": []
+   "trendingUp": [
+    {
+     "context": "20 PRA is ~58% of the carded o34.5 before halftime — pace still ahead of the line even as Charlotte flipped the lead in Q2 (TOR scored 8 in Q2 so far after 28 in Q1).",
+     "game": "TOR @ CHA",
+     "pct": 58,
+     "player": "Scottie Barnes",
+     "prop": "PRA o34.5",
+     "section": "NBA Top Props / Lock Party leg",
+     "sport": "nba",
+     "stat": "14 pts + 4 reb + 2 ast = 20 PRA in 13:38 · Q2 4:36 left, CHA up 41–36",
+     "team": "TOR"
+    }
+   ]
   },
-  "source": "Live/final snapshots checked ~5:20–5:22 PM ET: Benfica 3-2 SC Braga Final confirmed via Sportradar final (Winner: SL Benfica, 3-2; periods 1-0 / 2-2) + match report (Schjelderup 23', Pau Victor 51', Echeverri 58', Horta 62', Joao Palhinha 90+5' winner) — supersedes the 5:08 PM board's 2-2 at 89'. Prior finals carried from 5:08 PM check (Hull 2-0 Tottenham, Espanyol 1-1 Celta, BUF 4-3 OTT Final/OT, Monza 2-1 Juventus, Atalanta 3-0 Genoa, Gaziantep 1-3 Besiktas, Queens 89-85 Sacred Heart). Off-radar verified against data.json pregame sections excluding this live board: Palhinha absent (0 hits), as were Helenius/Moriba/Echeverri; Horta was a scout candidate note, not off-radar. Pending: Northwestern State @ UT Martin 7:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming 8:30 PM ET; remaining NBA/NHL evening slates scouted, not in play. Dynamic adjustments + injury watch dated 2026-12-14 (updated 2:50 PM ET) applied by builder; Benfica final kills win-by-2 LEAN and the Pavlidis fire / Prestianni assist reads (known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff). No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-14T17:22:00-05:00"
+  "source": "Live snapshots checked ~7:58–8:00 PM ET via Sportradar live feeds: CHA 41-36 TOR Q2 4:36 left (Barnes 14 pts, 4 reb, 2 ast in 13:38), ORL 53-44 PHI Q2 3:05 left (da Silva 5 pts, 1 reb, 1 ast in 14:15), DET 38-32 BKN Q2 6:10 left, BOS 27-14 WAS Q1 4:36 left, PHI 1-0 FLA end of P1 (Michkov goal), MTL 1-0 EDM P1 9:18 left (Noah Dobson goal), UT Martin 34-33 Northwestern State at halftime. Afternoon finals and sections carried from the 7:22 PM board. Pending/tipping: MIA @ CHI / MIL @ DAL / GSW @ MEM 8:00 PM ET, PIT @ JAX (MNF) 8:15 PM ET, Winthrop @ Wyoming / NYK @ HOU 8:30 PM ET, ATL @ PHX / MIN @ UTA 9:00 PM ET, UTA @ COL, NOP @ LAL 10:00 PM ET, VAN @ SJS. Dynamic adjustments + injury watch dated 2026-12-14 (updated 7:31 PM ET, incl. Tyler Toffoli OUT downgrade for VAN @ SJS) applied by builder; known carried gap: spotlight MNF slip still carries P. Washington OUT + B. Tuten questionable — primer/lock rebuild owns it before kickoff. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-14T20:00:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15240,5 +15359,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-14T19:02:09.988089-05:00"
+ "updatedAt": "2026-12-14T20:10:38.610718-05:00"
 }
