@@ -4218,7 +4218,7 @@
     "goals": 13,
     "gp": 28,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 7,
     "l10a": 2,
     "l10g": 7,
@@ -4788,16 +4788,16 @@
    ],
    "games": {
     "CAR@CBJ": "FINAL",
-    "CGY@BUF": "CRIT",
-    "FLA@BOS": "CRIT",
-    "LAK@DET": "LIVE",
+    "CGY@BUF": "FINAL",
+    "FLA@BOS": "FINAL",
+    "LAK@DET": "CRIT",
     "NYI@UTA": "LIVE",
-    "NYR@NJD": "FINAL",
+    "NYR@NJD": "OFF",
     "SEA@NSH": "LIVE",
-    "TBL@PIT": "CRIT",
+    "TBL@PIT": "FINAL",
     "TOR@MIN": "LIVE",
     "WPG@STL": "LIVE",
-    "WSH@DAL": "PRE"
+    "WSH@DAL": "LIVE"
    },
    "pullBooks": [
     "Hard Rock",
@@ -4826,7 +4826,7 @@
      "g": "WSH@DAL",
      "goals": 13,
      "gp": 28,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 7,
      "light": "GREEN",
      "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +300 Hard Rock (Dec 15 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
@@ -4994,7 +4994,7 @@
      "g": "WSH@DAL",
      "goals": 7,
      "gp": 24,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 7 · GP 24 · scored in 29% of games · L10 4 · 1.75 SOG/gm (≥2 SOG in 50% of games) · sh 16.7% · +350 Hard Rock (Dec 15 pull) · ⚠️ sh% 16.7% vs 6.1% last season — hot shooting, may not hold",
@@ -5036,7 +5036,7 @@
      "g": "TBL@PIT",
      "goals": 11,
      "gp": 31,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 11 · GP 31 · scored in 29% of games · L10 3 · 1.74 SOG/gm (≥2 SOG in 52% of games) · sh 20.4% · +380 Pinnacle (Dec 15 pull)",
@@ -5099,7 +5099,7 @@
      "g": "CGY@BUF",
      "goals": 7,
      "gp": 27,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 7 · GP 27 · scored in 26% of games · L10 4 · 2.41 SOG/gm (≥2 SOG in 78% of games) · sh 10.8% · +300 Hard Rock (Dec 15 pull)",
@@ -5305,7 +5305,7 @@
      "bothLists": true,
      "games": 5,
      "goals": 4,
-     "gp": 33,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 2.4,
      "lastGame": "2026-12-12",
@@ -5313,7 +5313,7 @@
      "points": 12,
      "pos": "C",
      "ppg": 2.4,
-     "seasonPpg": 1.455,
+     "seasonPpg": 1.412,
      "tag": "GREEN",
      "tagSources": [
       "Goals board"
@@ -5331,7 +5331,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 6,
-     "gp": 33,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 2.4,
      "lastGame": "2026-12-12",
@@ -5339,7 +5339,7 @@
      "points": 12,
      "pos": "C",
      "ppg": 2.4,
-     "seasonPpg": 1.0,
+     "seasonPpg": 0.971,
      "tag": "YELLOW",
      "tagSources": [
       "Goals board"
@@ -5413,7 +5413,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 4,
-     "gp": 33,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 2.0,
      "lastGame": "2026-12-12",
@@ -5421,7 +5421,7 @@
      "points": 10,
      "pos": "R",
      "ppg": 2.0,
-     "seasonPpg": 0.909,
+     "seasonPpg": 0.912,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -5437,7 +5437,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 3,
-     "gp": 30,
+     "gp": 31,
      "heatingUp": true,
      "l5Ppg": 2.0,
      "lastGame": "2026-12-12",
@@ -5445,7 +5445,7 @@
      "points": 10,
      "pos": "R",
      "ppg": 2.0,
-     "seasonPpg": 0.8,
+     "seasonPpg": 0.806,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -5555,7 +5555,7 @@
      "bothLists": false,
      "games": 5,
      "goals": 4,
-     "gp": 33,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 1.6,
      "lastGame": "2026-12-12",
@@ -5563,7 +5563,7 @@
      "points": 8,
      "pos": "D",
      "ppg": 1.6,
-     "seasonPpg": 0.788,
+     "seasonPpg": 0.765,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -5600,7 +5600,7 @@
      "bothLists": true,
      "games": 5,
      "goals": 4,
-     "gp": 33,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 1.6,
      "lastGame": "2026-12-12",
@@ -5610,7 +5610,7 @@
      "points": 8,
      "pos": "D",
      "ppg": 1.6,
-     "seasonPpg": 0.788,
+     "seasonPpg": 0.765,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
@@ -5678,7 +5678,7 @@
     }
    ],
    "meta": {
-    "asOf": "2026-12-16T02:46:14",
+    "asOf": "2026-12-16T03:14:57",
     "date": "2026-12-15",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -5769,31 +5769,6 @@
      "tonight": null
     },
     {
-     "assists": 32,
-     "bothLists": true,
-     "goals": 16,
-     "gp": 33,
-     "heatingUp": true,
-     "l5Points": 12,
-     "l5Ppg": 2.4,
-     "player": "Jack Hughes",
-     "points": 48,
-     "pos": "C",
-     "ppg": 1.455,
-     "seasonPpg": 1.455,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "NYR",
-      "oppGA": 18,
-      "oppSoft": false
-     }
-    },
-    {
      "assists": 39,
      "bothLists": false,
      "goals": 13,
@@ -5828,6 +5803,31 @@
      "tagSources": [],
      "team": "SJS",
      "tonight": null
+    },
+    {
+     "assists": 32,
+     "bothLists": true,
+     "goals": 16,
+     "gp": 34,
+     "heatingUp": true,
+     "l5Points": 12,
+     "l5Ppg": 2.4,
+     "player": "Jack Hughes",
+     "points": 48,
+     "pos": "C",
+     "ppg": 1.412,
+     "seasonPpg": 1.412,
+     "tag": "GREEN",
+     "tagSources": [
+      "Goals board"
+     ],
+     "team": "NJD",
+     "tonight": {
+      "ha": "H",
+      "opp": "NYR",
+      "oppGA": 18,
+      "oppSoft": false
+     }
     },
     {
      "assists": 27,
@@ -9222,7 +9222,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 477,
+  "buildNumber": 478,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Raphinha (injuryWatch)",
@@ -16706,5 +16706,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-15T21:45:47.855274-05:00"
+ "updatedAt": "2026-12-15T22:14:30.603714-05:00"
 }
