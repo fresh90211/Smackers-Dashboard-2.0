@@ -7548,7 +7548,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 509,
+  "buildNumber": 510,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Luis Suárez (injuryWatch)",
@@ -7563,7 +7563,7 @@
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 0 hit, 1 trending up, 1 trending down, 0 off-radar. As of ~11:21 AM ET check — PSG 0–0 Mamelodi Sundowns (~21'); Tau off injured 19'",
+  "releaseNotes": "Smackers Live updated — 1 hit, 2 trending up, 1 trending down, 1 off-radar. As of ~11:50 AM ET halftime check — PSG 1–0 Mamelodi Sundowns (Ferran Torres 44')",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -13997,20 +13997,20 @@
   "today": "2026-12-16"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~11:21 AM ET check — PSG 0–0 Mamelodi Sundowns (~21'); Tau off injured 19'",
+  "asOfLabel": "As of ~11:50 AM ET halftime check — PSG 1–0 Mamelodi Sundowns (Ferran Torres 44')",
   "counts": {
-   "hit": 0,
-   "offRadar": 0,
-   "overperforming": 1,
+   "hit": 1,
+   "offRadar": 1,
+   "overperforming": 0,
    "trendingDown": 1,
-   "trendingUp": 1
+   "trendingUp": 2
   },
   "date": "2026-12-16",
   "games": [
    {
     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
     "sport": "soccer",
-    "state": "PSG 0–0 Mamelodi Sundowns · ~21' — scoreless early; Tau off injured 19' (Sales on); Ferran/Dembélé/Mayulu front three confirmed, Williams in goal"
+    "state": "PSG 1–0 Mamelodi Sundowns · HT — Ferran Torres 44' (Nuno Mendes assist); Tau off injured 19' (Sales on); Williams clean sheet ended 44'"
    },
    {
     "game": "Rest of soccer slate (8 matches)",
@@ -14023,49 +14023,71 @@
     "state": "All pending from 7:00 PM ET (San Juan Bowl South Alabama–Fresno State 7:30 PM ET)"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Early scoreless reads can flip on one goal; next natural soccer break is halftime.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Halftime read — second half can flip BTTS/win-by-2/Over 2.5 quickly.",
   "sections": {
-   "hit": [],
-   "offRadar": [],
-   "overperforming": [
+   "hit": [
     {
-     "context": "Sundowns holding PSG scoreless early with Williams in goal as carded — directionally on-script for the 🔥 GK-saves read, but no verified save count at this check, so no pace number is claimed.",
+     "context": "Ferran, confirmed starter at the 10:04 AM lock, scored at 44' off Nuno Mendes' ball across — the LEAN anytime read has hit before halftime.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
-     "player": "Ronwen Williams",
-     "prop": "GK saves HIGH 🔥",
-     "section": "Soccer GK saves HIGH / Smackers Daily",
+     "pct": 100,
+     "player": "Ferran Torres",
+     "prop": "Anytime scorer (LEAN)",
+     "section": "Soccer scout scorer LEAN",
      "sport": "soccer",
-     "stat": "Clean sheet through ~21' · save count not verified",
-     "team": "Mamelodi Sundowns"
+     "stat": "1 goal · 44'",
+     "team": "PSG"
     }
    ],
+   "offRadar": [
+    {
+     "context": "Played the ball across for Ferran's 44' opener. Verified not carded in any pregame section (no mention in today's data.json).",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Nuno Mendes",
+     "prop": "Assist",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 assist · 44'",
+     "team": "PSG"
+    }
+   ],
+   "overperforming": [],
    "trendingDown": [
     {
-     "context": "No goals in the first ~21' — Over 2.5 now needs 3 goals in ~69 minutes and the first-half-goal read is on the clock. Early, not dead: PSG's STRONG moneyline / win-by-2 reads are still pending at 0–0, and Ferran Torres (LEAN anytime, confirmed starter) has not scored yet.",
+     "context": "Only one goal in a scoreless-until-44' first half — Over 2.5 now needs 2 goals in the second half. Alive, not dead, but behind the 3.1 expected-goals pace.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "Over 2.5 (STRONG)",
      "section": "Soccer scout totals ladder (Over 2.5 STRONG)",
      "sport": "soccer",
-     "stat": "0 goals · ~21'",
+     "stat": "1 goal · HT",
      "team": ""
     }
    ],
    "trendingUp": [
     {
-     "context": "Scoreless through ~21' and Sundowns lost lone starting striker Percy Tau to injury at 19' (Arthur Sales on) on top of Rayners benched — the pregame BTTS No lean (PSG clean sheets, Sundowns' best attackers out) is tracking, though one Sundowns goal flips it.",
+     "context": "Sundowns scoreless at halftime and lost lone starting striker Percy Tau to injury at 19' (Arthur Sales on) on top of Rayners benched — BTTS No tracking; one Sundowns goal flips it.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "BTTS No (LEAN NO)",
      "section": "Soccer scout LEAN BTTS NO",
      "sport": "soccer",
-     "stat": "0–0 · ~21'",
+     "stat": "1–0 · HT",
+     "team": ""
+    },
+    {
+     "context": "Halfway there at the break: one more unanswered PSG goal cashes win-by-2; a Sundowns equalizer kills it. PSG moneyline STRONG also leading.",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "prop": "PSG win by 2+ (STRONG)",
+     "section": "Soccer scout win-by-2 STRONG",
+     "sport": "soccer",
+     "stat": "1–0 · HT",
      "team": ""
     }
    ]
   },
-  "source": "Live score checked ~11:21 AM ET via Sportradar live feed (0–0, 21' elapsed; Tau injury sub 19', Arthur Sales on; Vitinha shot off target 12') cross-checked vs USA Today live blog (scoreless at 10'). Only carded game in play: PSG vs Mamelodi Sundowns (11:00 AM ET kickoff). Pending today: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET, Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL games in play at this check; no football today. Dynamic adjustments + injury watch dated 2026-12-16 (10:34 AM ET: Ferran Torres starts, Rayners benched, Boyé OUT) applied by builder; new at this check: Percy Tau (Sundowns' lone starting striker) off injured 19' — no carded leg dead, BTTS No / PSG reads strengthened, not downgraded. No live book lines verified at this check — no live prices shown; GK save count not verified, so no saves pace claimed.",
-  "updatedAt": "2026-12-16T11:21:00-05:00"
+  "source": "Live score checked ~11:50 AM ET via Sportradar live feed (halftime, PSG 1–0; Ferran Torres goal 44' assisted by Nuno Mendes; Tau injury sub 19') cross-checked vs USA Today live blog (Ferran goal 44', 11:45 AM ET). Only carded game in play: PSG vs Mamelodi Sundowns (11:00 AM ET kickoff). Pending today: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET, Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL games in play at this check; no football today. Dynamic adjustments + injury watch dated 2026-12-16 (10:34 AM ET: Ferran Torres starts, Rayners benched, Boyé OUT) applied by builder; Tau off injured 19' — no carded leg dead. No live book lines verified at this check — no live prices shown; Williams GK save count not verified, so no saves pace claimed (clean sheet ended 44').",
+  "updatedAt": "2026-12-16T11:50:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15069,5 +15091,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T11:20:57.115777-05:00"
+ "updatedAt": "2026-12-16T11:50:52.073965-05:00"
 }
