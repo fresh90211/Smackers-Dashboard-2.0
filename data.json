@@ -7081,7 +7081,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 514,
+  "buildNumber": 515,
   "dynamicAdjustments": {
    "applied": [
     "cleared:Luka Sučić (injuryWatch)",
@@ -7098,7 +7098,7 @@
   },
   "labRows": null,
   "qualifying": null,
-  "releaseNotes": "Smackers Live updated — 1 hit, 1 trending up, 3 trending down, 1 off-radar. As of ~12:35 PM ET check — PSG 1–0 Mamelodi Sundowns, 73' (Ferran Torres 44', subbed off 58')",
+  "releaseNotes": "Smackers Live updated — 1 hit, 2 trending up, 2 trending down, 2 off-radar. As of ~12:51 PM ET check — PSG 2–0 Mamelodi Sundowns, 89' (Ndjantou 87' second goal)",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -13532,20 +13532,20 @@
   "today": "2026-12-16"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~12:35 PM ET check — PSG 1–0 Mamelodi Sundowns, 73' (Ferran Torres 44', subbed off 58')",
+  "asOfLabel": "As of ~12:51 PM ET check — PSG 2–0 Mamelodi Sundowns, 89' (Ndjantou 87' second goal)",
   "counts": {
    "hit": 1,
-   "offRadar": 1,
+   "offRadar": 2,
    "overperforming": 1,
-   "trendingDown": 3,
-   "trendingUp": 1
+   "trendingDown": 2,
+   "trendingUp": 2
   },
   "date": "2026-12-16",
   "games": [
    {
     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
     "sport": "soccer",
-    "state": "PSG 1–0 Mamelodi Sundowns · 73' — Ferran Torres 44' (Nuno Mendes assist), off 58'; Dembele off 59' scoreless; Tau off injured 19'; PSG 13 shots / 1 on target, Williams 0 saves"
+    "state": "PSG 2–0 Mamelodi Sundowns · 89' — Ferran Torres 44' (Nuno Mendes assist), off 58'; Ndjantou 87' (Godts assist); Dembele off 59' scoreless; Tau off injured 19'; PSG 19 shots / 5 on target, Williams 3 saves"
    },
    {
     "game": "Rest of soccer slate (8 matches)",
@@ -13558,7 +13558,7 @@
     "state": "All pending from 7:00 PM ET (San Juan Bowl South Alabama–Fresno State 7:30 PM ET)"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Late second-half read — one goal flips BTTS/win-by-2/Over 2.5.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Stoppage-time read — win-by-2/BTTS No now need only hold; Over 2.5 needs one more goal.",
   "sections": {
    "hit": [
     {
@@ -13583,67 +13583,77 @@
      "sport": "soccer",
      "stat": "1 assist · 44'",
      "team": "PSG"
+    },
+    {
+     "context": "Substitute scored the 87' second goal (Godts assist) that put win-by-2 in position. Verified not carded in any pregame section (no mention in today's data.json).",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Quentin Ndjantou",
+     "prop": "Goal (sub)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · 87'",
+     "team": "PSG"
     }
    ],
    "overperforming": [
     {
-     "context": "Against a class-gap final script, Sundowns have held PSG to 1 shot on target from 13 attempts through 73' — the low block is overperforming the pregame rout read.",
+     "context": "Against a class-gap final script, Sundowns held PSG to 1 shot on target through 73' and 1–0 until 87' — the low block overperformed the pregame rout read even as the second finally landed.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Mamelodi Sundowns defense",
-     "prop": "Conceded 1 vs win-by-2 / Over 2.5 script",
+     "prop": "Held 1–0 until 87' vs win-by-2 / Over 2.5 script",
      "section": "Soccer scout script (against)",
      "sport": "soccer",
-     "stat": "1 conceded · PSG 1 shot on target · 73'",
+     "stat": "2 conceded · PSG 5 shots on target · 89'",
      "team": "Mamelodi Sundowns"
     }
    ],
    "trendingDown": [
     {
-     "context": "Still 1–0 at 73' — Over 2.5 now needs 2 goals in the closing stretch, with Ferran and Dembele both off. Alive, but well behind pace.",
+     "context": "Second goal came at 87', too late to pace Over 2.5 — needs one more in stoppage time with Ferran and Dembele both off. Alive, well behind pace.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "Over 2.5 (STRONG)",
      "section": "Soccer scout totals ladder (Over 2.5 STRONG)",
      "sport": "soccer",
-     "stat": "1 goal · 73'",
+     "stat": "2 goals · 89'",
      "team": ""
     },
     {
-     "context": "One more unanswered PSG goal still cashes win-by-2 and the PSG moneyline STRONG is leading, but PSG have put only 1 of 13 shots on target and their two starting forwards are off — time is now the opponent.",
-     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
-     "player": "Paris Saint-Germain vs Mamelodi Sundowns",
-     "prop": "PSG win by 2+ (STRONG)",
-     "section": "Soccer scout win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "1–0 · 73'",
-     "team": ""
-    },
-    {
-     "context": "The fire GK-saves read is not pacing: PSG's 13 shots have produced only 1 on target (the goal), so Williams has 0 saves at 73' and his clean sheet ended at 44'.",
+     "context": "0 saves through 73' as PSG put only 1 of 13 shots on target; late flurry lifted Williams to 3 saves (PSG 5 on target, 2 goals) by 89' — still a low-save script vs the fire read, clean sheet ended 44'.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Ronwen Williams",
      "prop": "GK saves HIGH",
      "section": "Soccer scout fire GK saves",
      "sport": "soccer",
-     "stat": "0 saves · 73'",
+     "stat": "3 saves · 89'",
      "team": "Mamelodi Sundowns"
     }
    ],
    "trendingUp": [
     {
-     "context": "Sundowns still scoreless at 73' with only 2 shots (1 on target), Tau lost to injury at 19' and Rayners benched — BTTS No strengthening; one Sundowns goal still flips it.",
+     "context": "Sundowns still scoreless at 89' with only 2 shots (1 on target), Tau lost to injury at 19' and Rayners benched — BTTS No needs only see out stoppage time.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "BTTS No (LEAN NO)",
      "section": "Soccer scout LEAN BTTS NO",
      "sport": "soccer",
-     "stat": "1–0 · 73'",
+     "stat": "2–0 · 89'",
+     "team": ""
+    },
+    {
+     "context": "Ndjantou's 87' goal finally delivered the second — win-by-2 STRONG (and PSG moneyline) now in position, needs hold through stoppage. Was trending down at 73'.",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "prop": "PSG win by 2+ (STRONG)",
+     "section": "Soccer scout win-by-2 STRONG",
+     "sport": "soccer",
+     "stat": "2–0 · 89'",
      "team": ""
     }
    ]
   },
-  "source": "Live score checked ~12:35 PM ET via Sportradar live feed: PSG 1–0 Mamelodi Sundowns at 73', Ferran Torres goal 44' (Nuno Mendes assist), Ferran off 58' (Akliouche on), Dembele off 59' (Godts on) scoreless, Tau off injured 19'. PSG 13 shots but only 1 on target; Williams 0 saves, Safonov 1 save; Sundowns 2 shots, 1 on target. Only carded game in play. Pending: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET (confirmed XIs in, see dynamic adjustments), Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL/football games in play at this check. Dynamic adjustments + injury watch dated 2026-12-16, updated 12:08 PM ET, applied by builder; no carded slip leg newly dead (Dembele scorer candidate off scoreless 59'). No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-16T12:35:00-05:00"
+  "source": "Live score checked ~12:51 PM ET via ESPN public scoreboard/box score: PSG 2–0 Mamelodi Sundowns at 89' (second half, not final), Ferran Torres 44' (Nuno Mendes assist, off 58'), Quentin Ndjantou 87' (sub, Mika Godts assist per box score), Dembele off 59' scoreless, Tau off injured 19'. PSG 19 shots / 5 on target, Williams 3 saves; Safonov 1 save; Sundowns 2 shots, 1 on target. Only carded game in play. Pending: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET (confirmed XIs in, see dynamic adjustments), Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL/football games in play at this check. Dynamic adjustments + injury watch dated 2026-12-16, updated 12:08 PM ET, applied by builder; no carded slip leg newly dead. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-16T12:51:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -14647,5 +14657,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T12:35:52.679681-05:00"
+ "updatedAt": "2026-12-16T12:50:40.915942-05:00"
 }
