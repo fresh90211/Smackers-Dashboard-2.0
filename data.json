@@ -3590,7 +3590,7 @@
    ],
    "longshots": [],
    "meta": {
-    "asOf": "2026-12-16T05:48:37",
+    "asOf": "2026-12-16T06:29:26",
     "date": "2026-12-16",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
@@ -6885,7 +6885,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 486,
+  "buildNumber": 488,
   "labRows": 30,
   "qualifying": "0 of 0",
   "releaseNotes": "Smackers DNA — no slips qualified today.",
@@ -13107,30 +13107,62 @@
    },
    "2026-12-15": {
     "date": "2026-12-15",
-    "hit": 0,
-    "hitRate": null,
-    "miss": 0,
+    "hit": 1,
+    "hitRate": 0.5,
+    "miss": 1,
     "pending": 0,
     "sports": {
      "dna": {
-      "categories": {},
-      "hit": 0,
-      "hitRate": null,
+      "categories": {
+       "bando": {
+        "hit": 1,
+        "label": "Bando groups (4 legs)",
+        "miss": 1,
+        "pending": 0,
+        "total": 2
+       }
+      },
+      "hit": 1,
+      "hitRate": 0.5,
       "label": "Smackers DNA",
-      "miss": 0,
-      "note": "No DNA combinations today.",
+      "miss": 1,
+      "note": "",
       "pending": 0,
       "props": {
-       "hit": 0,
+       "hit": 1,
        "label": "Props (all)",
-       "miss": 0,
+       "miss": 1,
        "pending": 0,
-       "total": 0
+       "total": 2
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "bando",
+        "detail": "Hit — all 4 legs hit: Brad Marchand recorded 2 SOG (line o1.5) — FLA 3-4 BOS; Quinn Hughes recorded 1 assist (TOR 2-3 MIN); Alex Ovechkin recorded 3 SOG (line o1.5) — WSH 3-1 DAL; Tage Thompson scored (CGY 3-4 BUF)",
+        "game": "FLA @ BOS · TOR @ MIN · WSH @ DAL · CGY @ BUF",
+        "id": "dna-today-bando-1",
+        "label": "DNA Bando Group 1 (Today) (+693) — Brad Marchand SOG o1.5, Quinn Hughes Assists o0.5, Alex Ovechkin SOG o1.5, Tage Thompson anytime goal",
+        "outcome": "hit",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Miss — Matt Boldy (MIN) anytime goal; Jason Robertson (DAL) anytime goal; Jack Hughes (NJD) anytime goal",
+        "game": "TOR @ MIN · WSH @ DAL · CAR @ CBJ · NYR @ NJD",
+        "id": "dna-today-bando-2",
+        "label": "DNA Bando Group 2 (Today) (+2272) — Matt Boldy anytime goal, Jason Robertson anytime goal, Seth Jarvis anytime goal, Jack Hughes anytime goal",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-15.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "none",
-      "total": 0
+      "status": "graded",
+      "total": 2
      },
      "football": {
       "categories": {},
@@ -13213,8 +13245,9 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 2,
+    "verdict": "About even today.",
+    "verified_at": "2026-12-16T06:28:08Z"
    },
    "2026-12-16": {
     "date": "2026-12-16",
@@ -14198,5 +14231,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T00:48:06.859336-05:00"
+ "updatedAt": "2026-12-16T01:28:55.506912-05:00"
 }
