@@ -17,6 +17,20 @@
    {
     "entries": [
      {
+      "date": "2026-12-16",
+      "games": null,
+      "label": "Week 15 — Full week",
+      "path": "reports/football/scout_2026_w15.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w15.md"
+     },
+     {
+      "date": "2026-12-16",
+      "games": null,
+      "label": "Week 14 — Full week",
+      "path": "reports/football/scout_2026_w14.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14.md"
+     },
+     {
       "date": "2026-12-14",
       "games": null,
       "label": "Week 14 — MNF",
@@ -43,13 +57,6 @@
       "label": "Week 14 — SNF",
       "path": "reports/football/scout_2026_w14_snf.md",
       "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14_snf.md"
-     },
-     {
-      "date": "2026-12-13",
-      "games": null,
-      "label": "Week 14 — Full week",
-      "path": "reports/football/scout_2026_w14.md",
-      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w14.md"
      },
      {
       "date": "2026-12-10",
@@ -949,529 +956,7 @@
   ],
   "totalRows": 3
  },
- "deepDives": [
-  {
-   "analysis": [
-    {
-     "label": "Qualification — honest asterisk",
-     "text": "Dec 7 gate lines qualified all sections: CLE -4.0 (Step 1 pass), total 37.0, implied 20.50, Step 2 on defense (ATL rush #24 🎯, pass #23 🎯). Fresh Dec 9 pull moved CLE to -3.5, which would FAIL Gate-1 if re-run. Fresh kept the rows because it was a half-point; tag is carried, not re-earned. Dec 11 books disagree (-3 to -4.5, total ~35.5), so gate status is line-dependent."
-    },
-    {
-     "label": "Form/scripts",
-     "text": "CLE 7-5 off 27-10 over CIN (Sanders 209 pass yds, 2 TD, 75 rush). ATL 3-9, five straight losses, Penix Jr. on IR; Andy Dalton starts. Script CLE-controlled, garbage-time risk 0.71; model total 28.6 vs market 35.5 — low-scoring either way."
-    },
-    {
-     "label": "CLE offense vs ATL defense",
-     "text": "Lab engine. ATL pass def #23 softening, TE targets +0.217 EPA — Fannin's channel (team-high 657 rec yds). Sanders mean 411.1 is inflated +62% vs real starts 297/209; book near-even ~194.5, not Lab 249.5. Concepcion coin-flip, Jeudy yards RED."
-    },
-    {
-     "label": "ATL offense vs CLE defense / Bijan",
-     "text": "ATL run-heavy behind #6 rush attack; Bijan 58 carries last 3. CLE defense is game strength but lost Schwesinger, allows TDs on 66% of RZ trips. Bijan receiving is reliable channel (mean 5.8 rec, fair_p .817); rushing capped (mean 63.0). London volume runs into tight coverage + wind rule."
-    },
-    {
-     "label": "Narrative feeds/starves",
-     "text": "Sanders-vs-Stefanski revenge hype feeds Sanders/Fannin emotionally; actual script (CLE lead, clock-kill, rain/wind) starves late passing, deep shots, TD legs. Analyst scores cluster 20-13 to 23-17 CLE."
-    },
-    {
-     "label": "Injuries",
-     "text": "Judkins concussion, missed Wed/Thu, not cleared — next-up receptions leg unusable unless cleared. Fannin groin DNP Wed → limited Thu. Concepcion/Jeudy/OL limited. ATL Pitts foot DNP Thu. Friday designations pending at build."
-    },
-    {
-     "label": "Weather",
-     "text": "rain 80%, wind S 17 mph — worse than dashboard; wind-13+ WR receptions stay-away applies."
-    },
-    {
-     "label": "Market/sentiment",
-     "text": "opened CLE -1.5/40.5 → -4.5/36.5 on Penix news → back to -3/-3.5, total 35.5 on CLE injuries. Total down 5 is cleanest signal. Public ~72% CLE."
-    },
-    {
-     "label": "Script Gate",
-     "text": "conditional pass, volume-only. Feeds short-area volume; starves TDs/deep WR/Lab 249.5 rung. Fannin inactive/snap limit = slip off."
-    }
-   ],
-   "copyLines": [
-    "H. Fannin over 44.5 receiving yards (-110)",
-    "B. Robinson over 3.5 receptions (-145)",
-    "S. Sanders over 184.5 passing yards (-130)"
-   ],
-   "game": "ATL @ CLE",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "fair_p",
-    "L5"
-   ],
-   "legs": [
-    [
-     "H. Fannin Jr. rec yards o44.5",
-     "-110",
-     "1.54 (de-shifted 68.5)",
-     ".887",
-     "154, 42, 91, 52, 61 (4/5, med 61)"
-    ],
-    [
-     "B. Robinson receptions o3.5",
-     "-145",
-     "1.33 (de-shifted 4.64)",
-     ".817 @4.5 ref",
-     "6, 4, 2, 6 (3/4 logged)"
-    ],
-    [
-     "S. Sanders pass yards o184.5",
-     "-130",
-     "1.37 vs real-start avg 253.0",
-     ".810 @249.5 Lab",
-     "297, 209 (2/2 real starts)"
-    ]
-   ],
-   "notes": [
-    "Why 3 not 4: Judkins protocol-blocked; Concepcion o39.5 3/5 on bad hamstring + third CLE pass leg; Sanders TDs fight total/RZ rate; Bijan TD single-play in low total. Never force.",
-    "Concentration: Fannin 36.1% targets — caution named, volume real (targets 12,2,9,7,9), fair_p>.75 advisory applied; groin makes it conditional.",
-    "Weakest: Sanders (2-start sample, leading script, wind/rain, OL). Correlation: Fannin+Sanders same pass game; Bijan partial offset; all share weather.",
-    "Stay-aways: Q1 TD Yes, WR receptions in wind, Jeudy yards, fair_p<.40, Pitts until cleared.",
-    "Kill: Fannin inactive/doubtful/snap count → off. Wind >20 or Sanders/OL out → re-price/pass. Recheck ~11:30 AM ET Sun."
-   ],
-   "slipTitle": "Suggested Slip (3 legs, conditional on Fannin active) · +471",
-   "tag": "🏷️ Smackers High Conviction Lab — all sections (carried tag, see asterisk)",
-   "title": "ATL @ CLE — Sun Dec 13, 2026 · 1:00 PM ET · Huntington Bank Field"
-  },
-  {
-   "analysis": [
-    {
-     "label": "Qualification",
-     "text": "DET -10.0, total 54.5, implied 32.25; TEN rush def #32, pass #20. Model DET +19.8, total 61.0, DET-controlled, garbage-time risk 0.58. DET 9-3 vs TEN 2-10."
-    },
-    {
-     "label": "Form/scripts",
-     "text": "DET won 20-12 at ATL but Gibbs/Sewell left hurt. TEN upset WAS 27-20; Ward L5 pass 304/231/248/253/285. DET builds early, TEN chases."
-    },
-    {
-     "label": "DET offense vs TEN defense",
-     "text": "core edge. TEN +0.114 EPA/db, softest rush def. Goff mean 311.6 vs 249.5 (.871); Gibbs mean 108.7 rush/1.2 TD; St. Brown mean 76.8. Sewell out (~6 wks) hits lanes/protection; TEN pressure only average."
-    },
-    {
-     "label": "TEN offense vs DET defense",
-     "text": "DET pass def #25 vs rec TDs, missing Hutchinson/Campbell. Tate mean 106.6 rec yds is script-fed chase leg; Dike/Robinson reported IR (scout rows stale). Pollard vs #8 rush def — TEN path is Ward/Tate."
-    },
-    {
-     "label": "Narrative",
-     "text": "feeds early DET passing, Gibbs all-phase touches, TEN chase passing (66% pass rate). Starves late DET passing — Gate-1 clock-kill live at -10; precautionary Gibbs pull likely if blowout."
-    },
-    {
-     "label": "Injuries",
-     "text": "Gibbs questionable low-ankle, DNP Wed/Thu; Fri Dec 11 Campbell says practice Friday, on track no restrictions if goes well — biggest swing. Sewell out. Both QBs clean."
-    },
-    {
-     "label": "Market/sentiment",
-     "text": "lookahead -12.5 → -10.0, total 54.5; move is Gibbs/Sewell pricing. Analysts DET + Over, caveated on injuries."
-    },
-    {
-     "label": "Script Gate",
-     "text": "pass — DET-controlled high-total indoor. Alt-down early-volume legs + one TEN chase leg."
-    }
-   ],
-   "copyLines": [
-    "J. Goff over 249.5 passing yards (-275)",
-    "J. Gibbs over 3.5 receptions (-130)",
-    "C. Tate over 54.5 receiving yards (-300)",
-    "A. St. Brown over 64.5 receiving yards (-250)"
-   ],
-   "game": "TEN @ DET",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "fair_p",
-    "L5"
-   ],
-   "legs": [
-    [
-     "J. Goff pass yards o249.5",
-     "-275",
-     "311.6/249.5",
-     ".871",
-     "170/303/279/313/258 (4/5)"
-    ],
-    [
-     "J. Gibbs receptions o3.5",
-     "-130",
-     "5.6/3.5",
-     ".852 @4.5",
-     "0/7/4/5/5 (4/5)"
-    ],
-    [
-     "C. Tate rec yards o54.5",
-     "-300",
-     "106.6/54.5",
-     ".695",
-     "70/69/58/141/187 (5/5)"
-    ],
-    [
-     "A. St. Brown rec yards o64.5",
-     "-250",
-     "76.8/64.5",
-     ".728 @54.5",
-     "86/98/37/146/61 (4/5)"
-    ]
-   ],
-   "notes": [
-    "Gibbs via receptions: rush main o94.5-96.5 fails book bar (.479), TD -599 shorter than price-needed. St. Brown stepped up from -426 rung, still under median 86.",
-    "Concentration advisory: Gibbs 62.8% carries — reliability healthy, fragility questionable.",
-    "Weakest: Gibbs receptions (ankle/snap management), then Tate spike-game L5. Correlation: 3 DET legs share script; Tate hedge.",
-    "Kill: Gibbs inactive/limited/snap count → slip off, no blind Vaki swap. Recheck Fri report + inactives."
-   ],
-   "slipTitle": "Suggested Slip (4 legs, conditional Gibbs active) · ≈+350",
-   "tag": "🏷️ Smackers High Conviction Lab — all sections",
-   "title": "TEN @ DET — Sun Dec 13, 2026 · 1:00 PM ET · Ford Field (indoor)"
-  },
-  {
-   "analysis": [
-    {
-     "label": "Qualification/stale gate",
-     "text": "Lab CHI -17.5/total 43/implied 30.25. By Dec 11 consensus CHI -15.5/total 40.5/implied ~28; reverse line movement vs public CHI/Over — Willis return possibility + wind."
-    },
-    {
-     "label": "Script",
-     "text": "CHI-controlled, garbage-time 0.62, CHI pass rate 51% vs MIA 67%. CHI 10-2 vs MIA 1-11 (14.9 ppg). Blowout feeds CHI rushing/short-field TDs, starves 2nd-half dropbacks."
-    },
-    {
-     "label": "Weather veto",
-     "text": "forecast ESE 18 mph, PM storms 80% (model 21). Wind-13+ rule: WR/TE receptions step down; Odunze o3.5 already stepped, no o4.5."
-    },
-    {
-     "label": "MIA QB undecided",
-     "text": "Willis IR/limited, must activate, shared reps; McCord 54.6%, 691 yds, 2 TD/3 INT in 4 starts. Cache posts no MIA props except TD. Willis return tightens script slightly only."
-    },
-    {
-     "label": "Injuries",
-     "text": "Swift questionable knee limited; Loveland out; Caleb mallet finger full/off report. MIA Gordon questionable DNP Thu, Jackson DNP."
-    },
-    {
-     "label": "Caleb",
-     "text": "model 322.7 (+27% L3) vs book main 231.5, L5 247/279/181/345/234 — Lab 249.5 doesn't survive wind/finger/clock-kill. Pass TDs survive: mean 2.0, L5 1/2/2/2/3, MIA RZ TD allowed 61%."
-    },
-    {
-     "label": "Odunze",
-     "text": "MIA pass def #24 soft, delivery risk wind. Yards mean 72.8 vs book 51.5, L5 87/60/45/87/129; receptions 4/4/4/6/5 but wind + shrinking pass rate."
-    },
-    {
-     "label": "Monangai",
-     "text": "yards RED never; attempts/goal-line only. TD +100 vs model .346 no edge. L5 carries 10/30/8/8/12."
-    },
-    {
-     "label": "Script Gate",
-     "text": "pass only for script-surviving volume at stepped-down rungs; reject Dulcich/Gordon SSA artifacts."
-    }
-   ],
-   "copyLines": [
-    "Caleb Williams Over 200.5 Passing Yards",
-    "Caleb Williams Over 1.5 Passing Touchdowns",
-    "Rome Odunze Over 44.5 Receiving Yards",
-    "Kyle Monangai Over 10.5 Rushing Attempts"
-   ],
-   "game": "CHI @ MIA",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "L5"
-   ],
-   "legs": [
-    [
-     "Caleb Williams pass yards o200.5 (stepped from 249.5)",
-     "-260",
-     "322.7/200.5, book main 231.5",
-     "247,279,181,345,234"
-    ],
-    [
-     "Caleb Williams pass TDs o1.5",
-     "-135",
-     "2.0/1.5",
-     "1,2,2,2,3"
-    ],
-    [
-     "Rome Odunze rec yards o44.5 (stepped from 54.5)",
-     "-170",
-     "72.8/44.5, book main 51.5",
-     "87,60,45,87,129"
-    ],
-    [
-     "Kyle Monangai rush attempts o10.5",
-     "-125",
-     "8.7/10.5 book/script leg",
-     "10,30,8,8,12"
-    ]
-   ],
-   "notes": [
-    "Excluded Odunze receptions o3.5 (wind rule, fair .834 not credible vs -130) and Monangai TD (no edge).",
-    "Weakest Monangai attempts: needs Swift limited + clock-kill. Swift full Friday → drop to 3-leg +398, don't force.",
-    "Correlation: Williams/Odunze early pass script; Monangai hedge.",
-    "Kill: Swift full-go (leg4), wind 20+/storm, Caleb/Odunze inactive."
-   ],
-   "slipTitle": "Suggested Slip (4 legs) · +589",
-   "tag": "🏷️ Smackers High Conviction Lab — all sections",
-   "title": "CHI @ MIA — Sun Dec 13, 2026 · 1:00 PM ET · Hard Rock Stadium"
-  },
-  {
-   "analysis": [
-    {
-     "label": "Qualification",
-     "text": "SEA -7.0, total 40.5, implied 23.75; Step1 ✓, Step2 pass-only via NYG pass def #29. Low-total pass-matchup ticket, not shootout."
-    },
-    {
-     "label": "Honest thin pool",
-     "text": "6 Lab rows, only Smith-Njigba rec yards clears .40 floor at Lab rung. Darnold yards/TDs RED, Kupp yards RED, both TD legs sub-.40 stay-away. Charbonnet TD rejected (book -150 vs model .513, L5 TDs 0/0/0/0/2); rushing volume is supported wider-pool leg."
-    },
-    {
-     "label": "Smith-Njigba",
-     "text": "mean 74.5 vs 54.5, fair .590, book -800 rung, main 99.5; concentration 29.7%; L5 118/51/171/138/32."
-    },
-    {
-     "label": "Darnold",
-     "text": "mean 224.4 below Lab 249.5 RED; book main 217.5; L5 280/257/190/211/137. Alt-down only."
-    },
-    {
-     "label": "QBs/injuries",
-     "text": "Darnold vs McCarthy verified. SEA Lucas/Nelson DNP Thu, Wilson limited (Charbonnet share swing). NYG Nabers/Skattebo/Carter/Hood/Nubin limited."
-    },
-    {
-     "label": "Weather/market",
-     "text": "light rain 80%, wind ~9 rising 13 night. SEA -7 to -7.5, total 39.5-40.5 drifting under. Model SEA +17.3/total 51.1 far hotter than market — trust gate, clock-kill risk live."
-    },
-    {
-     "label": "Script Gate",
-     "text": "marginal pass, 3 legs only; no fourth without breaking floor/correlation rules."
-    }
-   ],
-   "copyLines": [
-    "Sam Darnold over 189.5 passing yards (-250)",
-    "Jaxon Smith-Njigba over 54.5 receiving yards (-800)",
-    "Zach Charbonnet over 64.5 rushing yards (-170)"
-   ],
-   "game": "NYG @ SEA",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "fair_p",
-    "L5"
-   ],
-   "legs": [
-    [
-     "Sam Darnold pass yards o189.5 (alt-down)",
-     "-250",
-     "224.4/189.5",
-     ".698 repriced",
-     "280,257,190,211,137 (4/5)"
-    ],
-    [
-     "Jaxon Smith-Njigba rec yards o54.5",
-     "-800",
-     "74.5/54.5",
-     ".590",
-     "118,51,171,138,32 (3/5)"
-    ],
-    [
-     "Zach Charbonnet rush yards o64.5 (wider pool)",
-     "-170",
-     "88.7/64.5",
-     ".750 capped",
-     "23,77,94,58,111 (3/5)"
-    ]
-   ],
-   "notes": [
-    "Probability slip not value: joint fair ≈.309, price-needed ≈+289 vs book +150.",
-    "Weakest Smith-Njigba (-800 carrying .590, concentration, W13 dud). Correlation Darnold+JSN positive; Charbonnet hedge, concentration 57.3% carries.",
-    "Kill: SEA low-attempt win script, Wilson split, total dropping through 39.5. Recheck inactives."
-   ],
-   "slipTitle": "Suggested Slip (3 legs — only 3 clear) · +150",
-   "tag": "🏷️ Smackers High Conviction Lab — QB/Receiver only",
-   "title": "NYG @ SEA — Sun Dec 13, 2026 · 4:25 PM ET · Lumen Field"
-  },
-  {
-   "analysis": [
-    {
-     "label": "Qualification",
-     "text": "SF -5.0, total 47, implied 26.0; Step2 only via implied points into LA rush #1/pass #2 — hardest Lab draw."
-    },
-    {
-     "label": "Market/sentiment",
-     "text": "cache SF -5.5/total 46.5, Pinnacle -6; opened -3.5/47.5 moved SF, total fell. Public SF 61-79%; under handle signal split. Model SF +6.6 total 50.2."
-    },
-    {
-     "label": "Weather neutral",
-     "text": "sunny 59F wind 7."
-    },
-    {
-     "label": "QBs",
-     "text": "Purdy healthy, W13 308/4 TD return, SF 11-1; indicator dark is profile gap. Stafford full Thu, not limited."
-    },
-    {
-     "label": "LA stars",
-     "text": "Nacua/Adams IR — dead legs. Kyren turf toe limited, workload collapsing (4 carries W13), book prices backup; Corum lead."
-    },
-    {
-     "label": "SF injuries",
-     "text": "Deebo limited non-contact, Evans/Puni DNP, McCaffrey/Allen full Thu, Mustapha/West out. LA Garrett DNP Wed/Thu expected play — biggest Purdy swing."
-    },
-    {
-     "label": "SF vs LA",
-     "text": "LA lockdown/stonewall, RZ TD 55%; crack is TE targets +0.200 EPA — Kittle/McCaffrey underneath path."
-    },
-    {
-     "label": "LA vs SF",
-     "text": "SF pass def #31 softest, but Stafford L5 157/228/249/140/126 without receivers; no Stafford leg. Corum ground vs SF rush #4 is live path."
-    },
-    {
-     "label": "Lab board",
-     "text": "McCaffrey TD model .299 excluded, streak-only Top10, fails price bar vs #1 rush; value receiving. Purdy yards mean345.8 fair.921 book o249.5 -150, TDs .712 book -180. Kittle yards RED de-shifted, TD .548 +115 Top-TD, concentration 25.2%. Allen pass."
-    },
-    {
-     "label": "Script Gate",
-     "text": "caution pass — pass-heavy favorite into #1/#2 defense; underneath volume + Corum hedge."
-    }
-   ],
-   "copyLines": [
-    "Brock Purdy over 249.5 passing yards",
-    "Christian McCaffrey over 3.5 receptions",
-    "Blake Corum over 64.5 rushing yards",
-    "George Kittle anytime touchdown"
-   ],
-   "game": "LA @ SF",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "fair_p",
-    "L5"
-   ],
-   "legs": [
-    [
-     "Brock Purdy pass yards o249.5 (step down from 262.5)",
-     "-150",
-     "345.8/249.5",
-     ".921",
-     "288,232,391,255,308"
-    ],
-    [
-     "Christian McCaffrey receptions o3.5",
-     "-155",
-     "~5.0 de-shifted/3.5",
-     "~.86",
-     "2,4,2,5,5"
-    ],
-    [
-     "Blake Corum rush yards o64.5 (step down from 78.5)",
-     "-200",
-     "144.8 inflated/64.5, trust med100",
-     ".750 capped",
-     "73,58,100,184,107"
-    ],
-    [
-     "George Kittle anytime TD",
-     "+115",
-     "1.1/0.5",
-     ".548",
-     "TDs 0,0,2,1,1"
-    ]
-   ],
-   "notes": [
-    "Concentration Kittle 25.2% targets, Corum 79.9% carries — caution, not barred; Corum rests on L5/step-down not inflated mean.",
-    "Weakest Kittle TD. Correlation 3 SF pass legs positive; Corum hedge. Don't add McCaffrey rush/TD.",
-    "Kill: Purdy/Kittle inactive; Garrett full + Evans/Deebo full; Kyren full split; prices past Purdy -190/Corum -240."
-   ],
-   "slipTitle": "Suggested Slip (4 legs) · +784",
-   "tag": "🏷️ Smackers High Conviction Lab — all sections",
-   "title": "LA @ SF — Sun Dec 13, 2026 · 4:25 PM ET · Levi's Stadium"
-  },
-  {
-   "analysis": [
-    {
-     "label": "Qualification — honest label",
-     "text": "NOT a Lab game. Gate-1 pass (JAX -6.5) but Step 2 fail — implied 23.5 under the 26.0 bar and PIT defense is hard both ways (rush #3, pass #5). Deep Dive built early Dec 11 on Fresh's call so Monday has the full treatment; tag is spotlight, not High Conviction Lab."
-    },
-    {
-     "label": "Script/weather — wet track",
-     "text": "total 38.5, down from a 41 open; model total 31.6, coin-flip script, garbage-time risk 0.22. Weather.com Dec 11: thunderstorms, 90-100% rain Monday night in Jacksonville — much worse than the scout's 43%. Rain feeds run volume and short-area completions, starves deep shots and TD legs. Analyst scores cluster JAX 23-17; common leans PIT +6.5 and Under."
-    },
-    {
-     "label": "PIT offense vs JAX defense",
-     "text": "Aaron Rodgers was benched Nov 24 and released Nov 25 — Mason Rudolph is the starter (2-0, first road start Monday). Pipeline QB is stale and the model mean (416.1 pass yds) is inflated; ignore it, direction only. JAX pass rush is the soft spot (27th in sacks) so Rudolph should see cleaner pockets, and PIT throws short 73% of attempts — the underneath TE channel is live (JAX allows +0.217 EPA on TE targets; Freiermuth leads PIT with 6 TD catches). Darnell Washington DNP Thursday (knee) thins PIT TE room further toward Freiermuth."
-    },
-    {
-     "label": "JAX offense vs PIT defense",
-     "text": "PIT run defense is NFL-best (80.9 rush yds/g allowed) — Tuten's ground path is starved even if he plays. Lawrence is volatile (6 INT last 5; 18-of-38 for 149 yds and 3 INT in the rain at Chicago without his top weapons) and PIT pass defense is the softer side (16th, 222 yds/g). Meyers is the leading receiver with Washington limited — 80+ yards in 2 of last 3. Strange is cleared and practiced full Thursday."
-    },
-    {
-     "label": "Injuries",
-     "text": "Tuten (ankle/foot) and Parker Washington (shoulder) limited Thursday after missing two games — designations Saturday, neither a lock; JAX signed J.K. Dobbins for backfield depth. Meyers (ankle) limited. JAX down LT Walker Little and CB Jarrian Jones (IR), possibly to a fourth left tackle. PIT: Dowdle in concussion protocol (Warren share swing), Metcalf/Warren/Freiermuth clean."
-    },
-    {
-     "label": "Market/sentiment/stakes",
-     "text": "JAX -6.5 everywhere, moneyline -300/+240 Hard Rock; win probability JAX 66-73%. Both 8-4 division leaders — JAX AFC No. 3 seed, PIT No. 4 — winner takes the head-to-head seeding edge. JAX 5-1 at home; PIT 2-4 on the road and defense-carried (15 points allowed last two games, both at home)."
-    },
-    {
-     "label": "Script Gate",
-     "text": "pass, volume-only wet-weather build. Feeds RB attempts, short completions, TE underneath, Meyers target share. Starves Lawrence yardage ceiling, Metcalf deep shots (fails L5 test anyway), and every TD leg in a 38.5 total. Stay-aways: Q1 TD Yes, Lawrence pass yards (mean/line 0.97 fails the ratio gate), Tuten rush legs into the #1 run defense on a bad ankle."
-    }
-   ],
-   "copyLines": [
-    "Pat Freiermuth over 20.5 receiving yards (-115)",
-    "Jaylen Warren over 13.5 rushing attempts",
-    "Jakobi Meyers over 4.5 receptions",
-    "Mason Rudolph over 16.5 completions (-200)"
-   ],
-   "game": "PIT @ JAX",
-   "headers": [
-    "Leg",
-    "Book",
-    "Mean/line",
-    "fair_p",
-    "L5"
-   ],
-   "legs": [
-    [
-     "Pat Freiermuth rec yards o20.5",
-     "-115 book",
-     "28.3 de-shifted/20.5 (1.38)",
-     ".552",
-     "35,35,39,1,28 (4/5, med 35)"
-    ],
-    [
-     "Jaylen Warren rush attempts o13.5",
-     "-167 price-needed, no book line in cache",
-     "16.5/13.5 (1.22)",
-     ".750 capped, advisory",
-     "17,7,9,20,18 (3/5, med 17)"
-    ],
-    [
-     "Jakobi Meyers receptions o4.5",
-     "-102 price-needed, no book line in cache",
-     "~5.4 de-shifted/4.5 (1.21)",
-     ".605",
-     "4,3,4,6,9 (med 4, last two 6/9)"
-    ],
-    [
-     "Mason Rudolph completions o16.5",
-     "-200 book",
-     "20 in W13 start/16.5 (1.21, n=1 start)",
-     "~.70 prior, uncalibrated",
-     "20 comp in lone full start"
-    ]
-   ],
-   "notes": [
-    "Price honesty: two legs have no Hard Rock line in the Dec 10 cache (Warren attempts, Meyers receptions) and copy at price-needed (+20% edge) — combined +788 is illustrative until real lines post; re-price at lineup lock. Book legs are cached Dec 10 Hard Rock prices.",
-    "Concentration: Warren 58.6% of team carries — reliability marker under the Dec 11 flip, but fair_p .750 is capped and the 0.75+ bucket historically hits ~53%, not 75%. Advisory named, leg kept for rain-script volume.",
-    "Weakest: Meyers — ankle limited Thursday, price-needed, L5 median (4) sits under the line, and a full Parker Washington return cuts his share. The leg rests on the last two games (6, 9 catches) with Washington out and the short-area rain script.",
-    "Correlation: Freiermuth + Rudolph completions are the same PIT short-pass game (positive); Warren attempts mildly offsets (run volume vs pass volume); Meyers is the JAX-side leg and needs the game to stay within reach. One-game slip — shared script, said plainly.",
-    "Kill: Meyers inactive or on a snap count → slip off (do not swap in a TD leg). Washington full-go plus Meyers limited → drop Meyers, 3-leg version only. Dowdle clears protocol with a real share → re-price Warren. Weather clears dry → rain script is load-bearing, rebuild. Prices past Freiermuth -140 / Rudolph completions -240 → pass."
-   ],
-   "slipTitle": "Suggested Slip (4 legs, conditional on Meyers active) · +788 illustrative",
-   "tag": "🏷️ Monday Night Football spotlight — Deep Dive built early by request (not a Lab qualifier)",
-   "title": "PIT @ JAX — Mon Dec 14, 2026 · 8:15 PM ET · EverBank Stadium"
-  }
- ],
+ "deepDives": [],
  "dna": {
   "date": "2026-12-16",
   "dateExcluded": [],
@@ -1538,131 +1023,172 @@
    "CLE",
    "TE",
    "receptions",
-   3.5,
-   "book",
+   4.5,
+   "scout",
    0.75,
-   5,
-   "✗✓✓✗✓✓✓",
-   "1, 6, 10, 2, 7, 6, 5",
+   6,
+   "✓✓✗✓✓✓✓",
+   "6, 10, 2, 7, 6, 5, 6",
    6.0,
-   "tgt 7.8/g",
-   "ATL",
-   23,
-   24,
-   28,
-   "YELLOW",
-   "1 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push.",
-   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 6.0 vs line 3.5 · tgt 7.8/g · opp ATL pass #23 (season #24 → L5 #28, softening) · line: Hard Rock book line (Dec 13 pull)",
-   "ATL @ CLE",
+   "tgt 6.8/g",
+   "NYG",
+   32,
+   32,
+   32,
+   "GREEN",
+   0,
+   "L7 6/7 (✓✓✗✓✓✓✓) · L5 med 6.0 vs line 4.5 · tgt 6.8/g · opp NYG pass #32 (season #32 → L5 #32, flat) · line: scout ref — no book line in Dec 14 cache",
+   "CLE @ NYG",
    "Early"
   ],
   [
-   "P.Bryant",
+   "B.Corum",
+   "LA",
+   "RB",
+   "rush yards",
+   64.5,
+   "scout",
+   0.746,
+   6,
+   "✓✓✗✓✓✓✓",
+   "93, 73, 58, 100, 184, 107, 93",
+   100.0,
+   "car 18.0/g, 55% share",
+   "DAL",
+   31,
+   30,
+   31,
+   "GREEN",
+   1,
+   "L7 6/7 (✓✓✗✓✓✓✓) · L5 med 100.0 vs line 64.5 · car 18.0/g, 55% share · opp DAL rush #31 (season #30 → L5 #31, softening) · line: scout ref — no book line in Dec 14 cache",
+   "DAL @ LA",
+   "Late"
+  ],
+  [
+   "B.Bowers",
+   "LV",
+   "TE",
+   "rec yards",
+   54.5,
+   "scout",
+   0.715,
+   6,
+   "✓✓✓✓✓✗✓",
+   "110, 70, 73, 92, 111, 18, 55",
+   73.0,
+   "tgt 7.2/g",
    "DEN",
+   22,
+   18,
+   25,
+   "GREEN",
+   0,
+   "L7 6/7 (✓✓✓✓✓✗✓) · L5 med 73.0 vs line 54.5 · tgt 7.2/g · opp DEN pass #22 (season #18 → L5 #25, softening) · line: scout ref — no book line in Dec 14 cache",
+   "DEN @ LV",
+   "Late"
+  ],
+  [
+   "J.Smith-Njigba",
+   "SEA",
+   "WR",
+   "receptions",
+   4.5,
+   "scout",
+   0.329,
+   6,
+   "✓✓✓✓✓✗✓",
+   "9, 6, 7, 8, 7, 2, 7",
+   7.0,
+   "tgt 8.0/g",
+   "PHI",
+   29,
+   23,
+   28,
+   "GREEN",
+   0,
+   "L7 6/7 (✓✓✓✓✓✗✓) · L5 med 7.0 vs line 4.5 · tgt 8.0/g · opp PHI pass #29 (season #23 → L5 #28, softening) · line: scout ref — no book line in Dec 14 cache",
+   "SEA @ PHI",
+   "Mon"
+  ],
+  [
+   "K.Concepcion",
+   "CLE",
    "WR",
    "rec yards",
-   36.5,
-   "book",
-   0.362,
+   54.5,
+   "scout",
+   0.643,
    5,
-   "✗✓✓✓✗✓✓",
-   "0, 46, 47, 56, 32, 42, 115",
-   47.0,
-   "tgt 5.4/g",
-   "NYJ",
-   27,
-   22,
-   23,
-   "YELLOW",
-   1,
-   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 47.0 vs line 36.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
-   "DEN @ NYJ",
-   "Early"
-  ],
-  [
-   "B.Nix",
-   "DEN",
-   "QB",
-   "pass yards",
-   207.5,
-   "book",
-   0.299,
-   5,
-   "✗✓✓✓✓✗✓",
-   "107, 222, 224, 237, 225, 169, 258",
-   225.0,
-   "starter",
-   "NYJ",
-   27,
-   22,
-   23,
+   "✓✗✓✗✓✓✓",
+   "129, 37, 85, 21, 62, 84, 79",
+   79.0,
+   "tgt 7.0/g",
+   "NYG",
+   32,
+   32,
+   32,
    "RED",
    0,
-   "L7 5/7 (✗✓✓✓✓✗✓) · L5 med 225.0 vs line 207.5 · starter · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
-   "DEN @ NYJ",
+   "L7 5/7 (✓✗✓✗✓✓✓) · L5 med 79.0 vs line 54.5 · tgt 7.0/g · opp NYG pass #32 (season #32 → L5 #32, flat) · line: scout ref — no book line in Dec 14 cache",
+   "CLE @ NYG",
    "Early"
   ],
   [
-   "J.Waddle",
-   "DEN",
+   "E.Egbuka",
+   "TB",
    "WR",
-   "rec yards",
-   37.5,
-   "book",
-   0.288,
+   "receptions",
+   4.5,
+   "scout",
+   0.524,
    5,
-   "✗✓✓✗✓✓✓",
-   "24, 48, 41, 22, 61, 53, 44",
-   44.0,
-   "tgt 5.4/g",
-   "NYJ",
-   27,
-   22,
-   23,
+   "✓✓✗✗✓✓✓",
+   "6, 7, 3, 2, 7, 5, 5",
+   5.0,
+   "tgt 6.4/g",
+   "NO",
+   26,
+   25,
+   29,
    "YELLOW",
    0,
-   "L7 5/7 (✗✓✓✗✓✓✓) · L5 med 44.0 vs line 37.5 · tgt 5.4/g · opp NYJ pass #27 (season #22 → L5 #23, softening) · line: Hard Rock book line (Dec 13 pull)",
-   "DEN @ NYJ",
+   "L7 5/7 (✓✓✗✗✓✓✓) · L5 med 5.0 vs line 4.5 · tgt 6.4/g · opp NO pass #26 (season #25 → L5 #29, softening) · line: scout ref — no book line in Dec 14 cache",
+   "NO @ TB",
    "Early"
+  ],
+  [
+   "J.Smith-Njigba",
+   "SEA",
+   "WR",
+   "rec yards",
+   54.5,
+   "scout",
+   0.508,
+   5,
+   "✓✓✗✓✓✗✓",
+   "150, 118, 51, 171, 138, 32, 171",
+   138.0,
+   "tgt 8.0/g",
+   "PHI",
+   29,
+   23,
+   28,
+   "YELLOW",
+   0,
+   "L7 5/7 (✓✓✗✓✓✗✓) · L5 med 138.0 vs line 54.5 · tgt 8.0/g · opp PHI pass #29 (season #23 → L5 #28, softening) · line: scout ref — no book line in Dec 14 cache",
+   "SEA @ PHI",
+   "Mon"
   ]
  ],
  "flags": [
-  "🔄 SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
-  "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
-  "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
-  "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
+  "🔄 NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
+  "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
-  "Sat primer: all 26 Sunday starting QBs verified vs pipeline (incl. McCord MIA confirmed Sat, Willis OUT; Dalton ATL, Sanders CLE, Richardson IND, Milton PHI, Brissett BAL, Herbert LAC).",
-  "TEN @ DET: Gibbs (ankle) true game-time decision — optimistic quotes vs Pacheco IR activation Sat; if Gibbs sits, Vaki reported lead. Sewell to IR Sat.",
-  "TB @ BAL: Bateman DOUBTFUL (illness, DNP all week) — pipeline had questionable. Godwin Q optimistic.",
-  "NO @ CAR: Ekwonu effectively OUT (not activated Sat) — pipeline had questionable. Waller Q uncertain.",
-  "IND @ PHI: Tank Bigsby activated from IR Sat — IN (was questionable). Goedert OUT confirmed.",
-  "KC @ CIN: Tee Higgins cleared IN (CIN zero designations); pipeline rows were short-window low. Burrow/Mahomes confirmed.",
-  "LAC @ LV: Bowers Q trending IN (expected to play). NYG @ SEA: Tracy activated from IR Sat, expected in. LA @ SF: Evans likely in, Deebo expected in, Garrett expected in.",
-  "HOU @ WAS: Tank Dell Q trending IN. CHI @ MIA: Swift Q optimistic but workload/rest risk. ATL @ CLE: Pitts Q uncertain, Fannin cleared IN, Judkins OUT.",
-  "EARLY LOCK 11:28 AM ET: all 18 early QBs verified vs pipeline, no mismatch. Pitts expected in (YELLOW cap), Godwin iffy, Bateman doubtful, Ollie Gordon doubtful, Ekwonu out. Official inactives 11:30 AM ET.",
-  "SUN LATE LOCK 2:32 PM ET: all 6 late QBs verified (Herbert/Mendoza, McCarthy/Darnold, Stafford/Purdy); LAC flag Uiagalelei→Herbert applied in-pipeline. Bowers/Harris/Evans/Deebo expected in (just-injured cap), Tracy activated, Reed/Wallace doubtful. Official inactives pending.",
-  "SNF LOCK Dec 13 6:25 PM ET: Allen vs Love verified, no QB mismatch. Rousseau out (in pipeline), Moore/Oliver out, Banks/Rhyan/Monk Q, Watson/Golden/Parsons clear. Official inactives ~6:50 PM ET pending.",
-  "PIT: pipeline QB A.Rodgers → verified starter Mason Rudolph (Rodgers released late Nov)."
+  "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
+  "IND: pipeline QB D. Jones → verified starter Anthony Richardson."
  ],
- "gameDates": {
-  "ATL @ CLE": "2026-12-13",
-  "BUF @ GB": "2026-12-13",
-  "CHI @ MIA": "2026-12-13",
-  "DEN @ NYJ": "2026-12-13",
-  "HOU @ WAS": "2026-12-13",
-  "IND @ PHI": "2026-12-13",
-  "KC @ CIN": "2026-12-13",
-  "LA @ SF": "2026-12-13",
-  "LAC @ LV": "2026-12-13",
-  "MIN @ NE": "2026-12-10",
-  "NO @ CAR": "2026-12-13",
-  "NYG @ SEA": "2026-12-13",
-  "PIT @ JAX": "2026-12-14",
-  "TB @ BAL": "2026-12-13",
-  "TEN @ DET": "2026-12-13"
- },
+ "gameDates": {},
  "gates": [
   [
    "PIT @ JAX",
@@ -1678,13 +1204,7 @@
  "header": {
   "keyNotes": [],
   "weather": [
-   "ATL @ CLE — rain likely 48% · run-lean shift, catch-rate dip",
-   "KC @ CIN — rain likely 75% · run-lean shift, catch-rate dip",
-   "PIT @ JAX — rain likely 43% · run-lean shift, catch-rate dip",
-   "CHI @ MIA — wind 16 mph",
-   "ATL @ CLE — wind 15 mph",
-   "Indoor: TEN @ DET, LAC @ LV",
-   "All other games: wind 3–11 mph, neutral"
+   "Indoor: SF @ LAC, JAX @ HOU, NYJ @ ARI, DAL @ LA, DEN @ LV, DET @ MIN"
   ]
  },
  "ice": {
@@ -7151,7 +6671,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-16T10:34:00-05:00"
+  "updatedAt": "2026-12-16T12:15:00-05:00"
  },
  "lab": [
   [
@@ -7548,9 +7068,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 510,
+  "buildNumber": 511,
   "dynamicAdjustments": {
    "applied": [
+    "downgrade:Bucky Irving (top10)",
     "annotate:Luis Suárez (injuryWatch)",
     "annotate:Jean-Philippe Mateta (injuryWatch)",
     "annotate:Alexander Isak (injuryWatch)",
@@ -7558,15 +7079,15 @@
     "downgrade:Lucas Boyé (injuryWatch)"
    ],
    "date": "2026-12-16",
-   "summary": "SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
-   "updatedAt": "2026-12-16T10:34:00-05:00"
+   "summary": "NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
+   "updatedAt": "2026-12-16T12:15:00-05:00"
   },
-  "labRows": 30,
-  "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 1 hit, 2 trending up, 1 trending down, 1 off-radar. As of ~11:50 AM ET halftime check — PSG 1–0 Mamelodi Sundowns (Ferran Torres 44')",
-  "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
-  "title": "Week 14 — December 10–14, 2026",
-  "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
+  "labRows": null,
+  "qualifying": null,
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 7 names being watched today.",
+  "sub": null,
+  "title": "Week 15",
+  "top10Pool": null
  },
  "nba": {
   "cupCard": null,
@@ -15022,8 +14543,8 @@
    0.484,
    1.0,
    27,
-   false,
-   "TD in 5/5 (1/2/1/2/1) · model fair_p 0.484 fails book bar — streak leg only"
+   true,
+   "TD in 5/5 (1/2/1/2/1) · model fair_p 0.484 fails book bar — streak leg only · ⚠️ EXPECTED OUT Dec 16 12:15 PM ET — Bucs preparing without him (ankle); props/SSA leg void, Tucker lead: was rush_att o13.5 fair_p 0.896 pass + SSA leg → now void/downgraded; Sean Tucker expected lead RB; numbers not re-run. Palmer/Schefter Dec 15-16; not officially ruled out, fluid."
   ],
   [
    4,
@@ -15091,5 +14612,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T11:50:52.073965-05:00"
+ "updatedAt": "2026-12-16T12:01:57.071791-05:00"
 }
