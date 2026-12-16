@@ -7081,7 +7081,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 513,
+  "buildNumber": 514,
   "dynamicAdjustments": {
    "applied": [
     "cleared:Luka Sučić (injuryWatch)",
@@ -7098,7 +7098,7 @@
   },
   "labRows": null,
   "qualifying": null,
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 8 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 1 hit, 1 trending up, 3 trending down, 1 off-radar. As of ~12:35 PM ET check — PSG 1–0 Mamelodi Sundowns, 73' (Ferran Torres 44', subbed off 58')",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -13532,25 +13532,25 @@
   "today": "2026-12-16"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~11:50 AM ET halftime check — PSG 1–0 Mamelodi Sundowns (Ferran Torres 44')",
+  "asOfLabel": "As of ~12:35 PM ET check — PSG 1–0 Mamelodi Sundowns, 73' (Ferran Torres 44', subbed off 58')",
   "counts": {
    "hit": 1,
    "offRadar": 1,
-   "overperforming": 0,
-   "trendingDown": 1,
-   "trendingUp": 2
+   "overperforming": 1,
+   "trendingDown": 3,
+   "trendingUp": 1
   },
   "date": "2026-12-16",
   "games": [
    {
     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
     "sport": "soccer",
-    "state": "PSG 1–0 Mamelodi Sundowns · HT — Ferran Torres 44' (Nuno Mendes assist); Tau off injured 19' (Sales on); Williams clean sheet ended 44'"
+    "state": "PSG 1–0 Mamelodi Sundowns · 73' — Ferran Torres 44' (Nuno Mendes assist), off 58'; Dembele off 59' scoreless; Tau off injured 19'; PSG 13 shots / 1 on target, Williams 0 saves"
    },
    {
     "game": "Rest of soccer slate (8 matches)",
     "sport": "soccer",
-    "state": "Girona–Alavés + Reus–Real Sociedad 1:00 PM ET · Crystal Palace–Sunderland 2:30 PM · Liverpool–Bournemouth, Arosa–Atlético Madrid, Sant Andreu–Valencia, Napoli–Fiorentina 3:00 PM · Sporting CP–Atlético CP 3:45 PM — all pending, confirmed XIs due ~1 hr pre-kickoff"
+    "state": "Girona–Alavés + Reus–Real Sociedad 1:00 PM ET (XIs confirmed, adjustments applied) · Crystal Palace–Sunderland 2:30 PM · Liverpool–Bournemouth, Arosa–Atlético Madrid, Sant Andreu–Valencia, Napoli–Fiorentina 3:00 PM · Sporting CP–Atlético CP 3:45 PM — all pending"
    },
    {
     "game": "College Action (6 CBB + 1 bowl)",
@@ -13558,24 +13558,24 @@
     "state": "All pending from 7:00 PM ET (San Juan Bowl South Alabama–Fresno State 7:30 PM ET)"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Halftime read — second half can flip BTTS/win-by-2/Over 2.5 quickly.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction). Late second-half read — one goal flips BTTS/win-by-2/Over 2.5.",
   "sections": {
    "hit": [
     {
-     "context": "Ferran, confirmed starter at the 10:04 AM lock, scored at 44' off Nuno Mendes' ball across — the LEAN anytime read has hit before halftime.",
+     "context": "Ferran, confirmed starter at the 10:04 AM lock, scored at 44' off Nuno Mendes' ball across and was subbed off at 58' — the LEAN anytime read hit.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "pct": 100,
      "player": "Ferran Torres",
      "prop": "Anytime scorer (LEAN)",
      "section": "Soccer scout scorer LEAN",
      "sport": "soccer",
-     "stat": "1 goal · 44'",
+     "stat": "1 goal · 44' · off 58'",
      "team": "PSG"
     }
    ],
    "offRadar": [
     {
-     "context": "Played the ball across for Ferran's 44' opener. Verified not carded in any pregame section (no mention in today's data.json).",
+     "context": "Played the ball across for Ferran's 44' opener. Verified not carded in any pregame section (no mention in today's data.json outside the live board).",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Nuno Mendes",
      "prop": "Assist",
@@ -13585,44 +13585,65 @@
      "team": "PSG"
     }
    ],
-   "overperforming": [],
+   "overperforming": [
+    {
+     "context": "Against a class-gap final script, Sundowns have held PSG to 1 shot on target from 13 attempts through 73' — the low block is overperforming the pregame rout read.",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Mamelodi Sundowns defense",
+     "prop": "Conceded 1 vs win-by-2 / Over 2.5 script",
+     "section": "Soccer scout script (against)",
+     "sport": "soccer",
+     "stat": "1 conceded · PSG 1 shot on target · 73'",
+     "team": "Mamelodi Sundowns"
+    }
+   ],
    "trendingDown": [
     {
-     "context": "Only one goal in a scoreless-until-44' first half — Over 2.5 now needs 2 goals in the second half. Alive, not dead, but behind the 3.1 expected-goals pace.",
+     "context": "Still 1–0 at 73' — Over 2.5 now needs 2 goals in the closing stretch, with Ferran and Dembele both off. Alive, but well behind pace.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "Over 2.5 (STRONG)",
      "section": "Soccer scout totals ladder (Over 2.5 STRONG)",
      "sport": "soccer",
-     "stat": "1 goal · HT",
-     "team": ""
-    }
-   ],
-   "trendingUp": [
-    {
-     "context": "Sundowns scoreless at halftime and lost lone starting striker Percy Tau to injury at 19' (Arthur Sales on) on top of Rayners benched — BTTS No tracking; one Sundowns goal flips it.",
-     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
-     "player": "Paris Saint-Germain vs Mamelodi Sundowns",
-     "prop": "BTTS No (LEAN NO)",
-     "section": "Soccer scout LEAN BTTS NO",
-     "sport": "soccer",
-     "stat": "1–0 · HT",
+     "stat": "1 goal · 73'",
      "team": ""
     },
     {
-     "context": "Halfway there at the break: one more unanswered PSG goal cashes win-by-2; a Sundowns equalizer kills it. PSG moneyline STRONG also leading.",
+     "context": "One more unanswered PSG goal still cashes win-by-2 and the PSG moneyline STRONG is leading, but PSG have put only 1 of 13 shots on target and their two starting forwards are off — time is now the opponent.",
      "game": "Paris Saint-Germain vs Mamelodi Sundowns",
      "player": "Paris Saint-Germain vs Mamelodi Sundowns",
      "prop": "PSG win by 2+ (STRONG)",
      "section": "Soccer scout win-by-2 STRONG",
      "sport": "soccer",
-     "stat": "1–0 · HT",
+     "stat": "1–0 · 73'",
+     "team": ""
+    },
+    {
+     "context": "The fire GK-saves read is not pacing: PSG's 13 shots have produced only 1 on target (the goal), so Williams has 0 saves at 73' and his clean sheet ended at 44'.",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Ronwen Williams",
+     "prop": "GK saves HIGH",
+     "section": "Soccer scout fire GK saves",
+     "sport": "soccer",
+     "stat": "0 saves · 73'",
+     "team": "Mamelodi Sundowns"
+    }
+   ],
+   "trendingUp": [
+    {
+     "context": "Sundowns still scoreless at 73' with only 2 shots (1 on target), Tau lost to injury at 19' and Rayners benched — BTTS No strengthening; one Sundowns goal still flips it.",
+     "game": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "player": "Paris Saint-Germain vs Mamelodi Sundowns",
+     "prop": "BTTS No (LEAN NO)",
+     "section": "Soccer scout LEAN BTTS NO",
+     "sport": "soccer",
+     "stat": "1–0 · 73'",
      "team": ""
     }
    ]
   },
-  "source": "Live score checked ~11:50 AM ET via Sportradar live feed (halftime, PSG 1–0; Ferran Torres goal 44' assisted by Nuno Mendes; Tau injury sub 19') cross-checked vs USA Today live blog (Ferran goal 44', 11:45 AM ET). Only carded game in play: PSG vs Mamelodi Sundowns (11:00 AM ET kickoff). Pending today: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET, Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL games in play at this check; no football today. Dynamic adjustments + injury watch dated 2026-12-16 (10:34 AM ET: Ferran Torres starts, Rayners benched, Boyé OUT) applied by builder; Tau off injured 19' — no carded leg dead. No live book lines verified at this check — no live prices shown; Williams GK save count not verified, so no saves pace claimed (clean sheet ended 44').",
-  "updatedAt": "2026-12-16T11:50:00-05:00"
+  "source": "Live score checked ~12:35 PM ET via Sportradar live feed: PSG 1–0 Mamelodi Sundowns at 73', Ferran Torres goal 44' (Nuno Mendes assist), Ferran off 58' (Akliouche on), Dembele off 59' (Godts on) scoreless, Tau off injured 19'. PSG 13 shots but only 1 on target; Williams 0 saves, Safonov 1 save; Sundowns 2 shots, 1 on target. Only carded game in play. Pending: soccer Girona–Alavés + Reus–Real Sociedad 1:00 PM ET (confirmed XIs in, see dynamic adjustments), Crystal Palace–Sunderland 2:30 PM, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL/football games in play at this check. Dynamic adjustments + injury watch dated 2026-12-16, updated 12:08 PM ET, applied by builder; no carded slip leg newly dead (Dembele scorer candidate off scoreless 59'). No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-16T12:35:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -14626,5 +14647,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T12:09:57.165471-05:00"
+ "updatedAt": "2026-12-16T12:35:52.679681-05:00"
 }
