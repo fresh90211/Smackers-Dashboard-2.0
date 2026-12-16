@@ -72,6 +72,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-16",
+      "games": 4,
+      "label": "Dec 16, 2026",
+      "path": "reports/hockey/scout_2026-12-16.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-16.md"
+     },
+     {
       "date": "2026-12-15",
       "games": 11,
       "label": "Dec 15, 2026",
@@ -7081,7 +7088,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 516,
+  "buildNumber": 517,
   "dynamicAdjustments": {
    "applied": [
     "cleared:Luka Sučić (injuryWatch)",
@@ -7098,7 +7105,7 @@
   },
   "labRows": null,
   "qualifying": null,
-  "releaseNotes": "Smackers Live updated — 3 hit, 0 trending up, 2 trending down, 2 off-radar. As of ~1:05 PM ET check — PSG 2–0 Mamelodi Sundowns FINAL; Girona–Alavés + Reus–Real Sociedad just kicked off 0–0",
+  "releaseNotes": "Smackers Live updated — 3 hit, 1 trending up, 2 trending down, 3 off-radar. As of ~1:22 PM ET check — Alavés 1–0 at Girona (Miguel Rodríguez 6'), Reus–Real Sociedad 0–0 ~20'; PSG 2–0 final earlier",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -13532,13 +13539,13 @@
   "today": "2026-12-16"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:05 PM ET check — PSG 2–0 Mamelodi Sundowns FINAL; Girona–Alavés + Reus–Real Sociedad just kicked off 0–0",
+  "asOfLabel": "As of ~1:22 PM ET check — Alavés 1–0 at Girona (Miguel Rodríguez 6'), Reus–Real Sociedad 0–0 ~20'; PSG 2–0 final earlier",
   "counts": {
    "hit": 3,
-   "offRadar": 2,
+   "offRadar": 3,
    "overperforming": 1,
    "trendingDown": 2,
-   "trendingUp": 0
+   "trendingUp": 1
   },
   "date": "2026-12-16",
   "games": [
@@ -13550,12 +13557,12 @@
    {
     "game": "Girona FC vs Deportivo Alavés",
     "sport": "soccer",
-    "state": "0–0 · ~2' — just kicked off 1:00 PM ET; confirmed XIs: Girona heavy rotation (Vanat/Asprilla not starting), Alavés Toni Martínez starts, Boyé out; Over 2.5/BTTS downgraded to COIN FLIP pregame"
+    "state": "0–1 · ~20' — Miguel Rodríguez 6' for Alavés; confirmed XIs: Girona heavy rotation (Vanat/Asprilla not starting), Alavés Toni Martínez starts, Boyé out; Over 2.5/BTTS were COIN FLIP pregame, Alavés side LEAN trending up, Draw LIVE trending down"
    },
    {
     "game": "Reus Reddis vs Real Sociedad",
     "sport": "soccer",
-    "state": "0–0 · ~1' — just kicked off 1:00 PM ET; Sučić starts (LEAN anytime live), Oyarzabal/Kubo/Guedes benched; Sociedad win-by-2 LEAN, Over 2.5 STRONG, BTTS LEAN YES"
+    "state": "0–0 · ~20' — Sučić starts (LEAN anytime live), Oyarzabal/Kubo/Guedes benched; Sociedad win-by-2 LEAN, Over 2.5 STRONG, BTTS LEAN YES all still need goals"
    },
    {
     "game": "Rest of soccer slate (6 matches)",
@@ -13623,6 +13630,16 @@
      "sport": "soccer",
      "stat": "1 goal · 87'",
      "team": "PSG"
+    },
+    {
+     "context": "Opened the scoring at 6' at Girona. Verified not carded in any pregame section (0 mentions in today's data.json).",
+     "game": "Girona FC vs Deportivo Alavés",
+     "player": "Miguel Rodríguez",
+     "prop": "Goal",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · 6'",
+     "team": "Deportivo Alavés"
     }
    ],
    "overperforming": [
@@ -13659,10 +13676,21 @@
      "team": "Mamelodi Sundowns"
     }
    ],
-   "trendingUp": []
+   "trendingUp": [
+    {
+     "context": "Miguel Rodríguez scored at 6' against Girona's rotated youth back line — the Alavés side LEAN is in front early; Draw LIVE read is trending the other way.",
+     "game": "Girona FC vs Deportivo Alavés",
+     "player": "Girona FC vs Deportivo Alavés",
+     "prop": "Alavés side (LEAN)",
+     "section": "Soccer scout Alavés side LEAN",
+     "sport": "soccer",
+     "stat": "0–1 · ~20'",
+     "team": ""
+    }
+   ]
   },
-  "source": "Live scores checked ~1:05 PM ET via public live score feeds/reports: PSG 2–0 Mamelodi Sundowns FINAL (Ferran Torres 44' Nuno Mendes assist, Quentin Ndjantou 87' Mika Godts assist; Dembele off 59' scoreless, Tau off injured 19'; at 89' check PSG 19 shots/5 on target, Williams 3 saves, Safonov 1 save). Girona–Alavés 0–0 ~2' and Reus–Real Sociedad 0–0 ~1' (1:00 PM ET kickoffs, confirmed XIs in, see dynamic adjustments) — too early for pace rows. Pending: Crystal Palace–Sunderland 2:30 PM ET, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL/football games in play at this check. Dynamic adjustments + injury watch dated 2026-12-16, updated 12:08 PM ET, applied by builder; no carded slip leg newly dead. No live book lines verified at this check — no live prices shown.",
-  "updatedAt": "2026-12-16T13:05:00-05:00"
+  "source": "Live scores checked ~1:22 PM ET via public live score feeds (Sportradar): Girona 0–1 Alavés ~20' (Miguel Rodríguez 6'), Reus–Real Sociedad 0–0 ~20'. PSG 2–0 Mamelodi Sundowns FINAL earlier. Pending: Crystal Palace–Sunderland 2:30 PM ET, Liverpool–Bournemouth / Arosa–Atlético Madrid / Sant Andreu–Valencia / Napoli–Fiorentina 3:00 PM, Sporting CP–Atlético CP 3:45 PM; College Action from 7:00 PM ET; NBA/Ice scouts due ~1:20 PM ET, no carded NBA/NHL/football games in play at this check. Dynamic adjustments + injury watch dated 2026-12-16, updated 12:08 PM ET, applied by builder; no carded slip leg newly dead. No live book lines verified at this check — no live prices shown.",
+  "updatedAt": "2026-12-16T13:22:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -14666,5 +14694,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T13:07:46.472138-05:00"
+ "updatedAt": "2026-12-16T13:20:43.291281-05:00"
 }
