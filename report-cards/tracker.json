@@ -136,12 +136,46 @@
     "PROPOSAL (watch): hockey assist-vs-goal leg conversion in DNA construction (Dec 12-14 evidence building)",
     "PROPOSAL (watch): soccer totals ladder vs moneyline tiers \u2014 totals perfect two nights, MLs weak four straight"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "spotlightSport": "hockey",
+   "built": "catch-up Dec 16, 2026 (3:30 AM run)",
+   "dna": {
+    "combosHit": 1,
+    "combosTotal": 2,
+    "cashed": "Bando 1 (+693) 4/4: Marchand SOG o1.5 (2), Quinn Hughes assist (1), Ovechkin SOG o1.5 (3), Tage Thompson goal",
+    "hiddenMisses": [
+     "Bando 2 (+2272) 1/4: four GREEN anytime-goal legs, only Jarvis scored; Boldy/Robertson/Jack Hughes blanked with volume (4/5/3 shots)",
+     "Long Shots 0/3 and All-Star GREEN 0/2 (Boldy, Stamkos) \u2014 GREEN goal legs 2/6 on goals board",
+     "Soccer Over 2.5 LEANs 0/4 after perfect totals Dec 13-14; STRONG overs 2/2",
+     "NBA script-gate drop Jokic PRA o35.5 would have hit (41); Cameron Johnson drop saved (14 vs o14.5)"
+    ]
+   },
+   "working": [
+    "DNA volume-leg construction cashed again (2 SOG floors + assist + 1 goal) \u2014 same shape as Dec 12-13 cashes",
+    "Hockey GREEN top props 3/3, Inside Info SOG 12/14, moneyline leans 3/3 (BUF/CAR/MIN)",
+    "NBA top props 3/3, Wembanyama GREEN/Gem 52 PRA; form slip 3/3 (below +400 floor)",
+    "Soccer high-conviction scorers 3/3 graded (Khalid STRONG, Ribeiro + Cherki LEAN); STRONG ML/win-by-2/totals all hit; XI-conditional reads died correctly at lock",
+    "College leans 6/7 (CBB GREEN/YELLOW 5/5 incl. Delaware +8.5 outright win)"
+   ],
+   "notWorking": [
+    "GREEN anytime-goal legs as combo material: Bando 2 1/4, goals GREEN 2/6, Long Shots 0/3, All-Star GREEN 0/2",
+    "Hockey assists board cooled: 5/10 (YELLOW 4/9) after three strong nights",
+    "Soccer rotated-cup favourite MLs/totals LEANs: LEAN ML 1/4 (three draws), LEAN overs 0/4",
+    "NBA model side leans 0/2 (Dec 14: 3/11) \u2014 prop floors hold, side reads don't"
+   ],
+   "frameworkNotes": [
+    "PROPOSAL (watch): cap anytime-goal legs per Bando / require volume-leg majority \u2014 every DNA cash Dec 12-15 is volume-constructed, all-goal Bando 2 went 1/4; Fresh decides",
+    "PROPOSAL (watch): hockey GREEN goal bar vs SOG/assist GREEN conversion (top-props GREEN 3/3 vs goals GREEN 2/6 tonight)",
+    "PROPOSAL (watch): soccer cup-rotation discount on LEAN totals/ML tiers \u2014 STRONG held, LEAN collapsed on rotated ties"
+   ]
   }
  ],
  "purpose": "Running what's-working / what's-not-working read across nights for the Smackers Report Card. The nightly job appends one entry per carded night, reads the recent entries back into the card's trend section, and records framework-tightening ideas as PROPOSALS ONLY \u2014 never auto-applied; one night never carries a formula change. Fresh decides.",
  "runningRead": {
-  "asOf": "2026-12-14",
-  "summary": "Five carded nights (Dec 10-14). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1 \u2014 cashes and near-cashes are volume-leg constructions (receptions/assists/PRA floors); TD/goal streak legs and single shared legs keep killing tickets (Larsson Dec 14 killed DNA + Lock Party). Strengths: reception/PRA floors, hockey assist legs, dynamic rebuilds, Deep Dive script reads (3 cashed Dec 13, 3/4 Dec 14), NBA GREEN, soccer totals ladder (perfect Dec 13-14), college totals. Weaknesses: soccer favourite MLs + BTTS NO, hockey Long Shots on small slates / goals-board volume, Lab QB high rungs in combos, NBA model side leans (3/11 Dec 14), Game Firsts framework vs naive. No framework change from this sample \u2014 proposals tracked for Fresh."
+  "asOf": "2026-12-15",
+  "summary": "Six carded nights (Dec 10-15). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1, 1/2 \u2014 every cash is a volume-leg construction (receptions/assists/SOG/PRA floors + at most one goal/TD leg); all-goal Bando 2 on Dec 15 went 1/4 and shared/TD-streak legs keep killing tickets. Strengths: hockey SOG/assist floors + ML leans, NBA GREEN/top-prop floors, soccer STRONG tiers + high-conviction scorers, college leans, dynamic rebuilds. Weaknesses: GREEN anytime-goal legs (board/Long Shots/All-Star), soccer LEAN favourite MLs + rotated-cup totals LEANs, NBA model side leans, Lab QB high rungs in combos. No framework change from this sample \u2014 proposals tracked for Fresh."
  },
  "template": "report-cards/2026-12-12.html (the Dec 12 dynamic card Fresh approved)"
 }
