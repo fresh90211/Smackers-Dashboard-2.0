@@ -1181,7 +1181,7 @@
   ]
  ],
  "flags": [
-  "🔄 NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
+  "🔄 SOCCER LOCK Dec 16 12:08 PM ET (Girona-Alaves + Reus-Real Sociedad confirmed XIs, 1:00 PM ET kickoffs): Girona heavy rotation - Krapyvtsov GK, youth back line, Vanat/Asprilla NOT starting, Ruiz/Pyshchur front two; Alaves Sivera GK, Toni Martinez starts, Mariano/Angel Perez benched (Boye already out 10:34). Girona-Alaves Over 2.5 LEAN -> COIN FLIP, BTTS LEAN YES -> COIN FLIP; Draw LIVE + Alaves side LEAN unchanged. Reus-Sociedad: Sucic STARTS - LEAN anytime condition cleared, stands live; Oskarsson leads line; Oyarzabal/Kubo/Guedes benched, Oyarzabal candidate dead; Marrero GK; Reus Vaz/Camara start, Calcagno out. Sociedad win-by-2 LEAN, Over 2.5 STRONG, BTTS LEAN YES stand verbatim. Palace-Sunderland 2:30 PM ET in window, XI not out (~1:30 PM), Sarr/Isidor/Talbi out, Mateta projected benched - no tier change pre-XI. Analyst tiers, numbers not re-run. | NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -6632,13 +6632,13 @@
       "team": "Sporting CP"
      },
      {
-      "affects": "Coin-flip side, Draw LIVE, BTTS LEAN capped Adjustment applied in this push: ~30% if he starts; Strand Larsen projected to lead line.",
+      "affects": "Coin-flip side, Draw LIVE, BTTS LEAN capped — no tier change pre-XI Adjustment applied in this push: ~30% if he starts; Strand Larsen projected to lead line.",
       "answer": "Official XI ~1:30 PM ET",
-      "changed": "Rotation ahead of Sunday league rematch; Sunderland missing Xhaka/Le Fée/Ballard, Isidor/Talbi doubts",
-      "detail": "Mateta projected benched; Sarr groin doubt",
+      "changed": "12:08 PM ET check: XI not out yet (~1:30 PM ET sheets); Sarr out, Sunderland Isidor/Talbi/Sadiki/Alderete out on top of Xhaka/Le Fée/Ballard",
+      "detail": "Sarr out (groin, targeting Sunday); Mateta projected benched for Strand Larsen",
       "game": "Crystal Palace vs Sunderland 2:30 PM ET",
       "player": "Mateta / Sarr",
-      "status": "Doubtful",
+      "status": "Out / projected benched",
       "team": "Crystal Palace"
      },
      {
@@ -6662,19 +6662,29 @@
       "team": "Napoli"
      },
      {
-      "affects": "Girona-Alavés goals STRONG → LEAN (scout conditional); Boyé scorer candidate dead; Toni Martínez/Mariano absorb attack (n=1 without Boyé: 3-3 at Levante) Adjustment applied in this push: LEAN goals; no Boyé leg; Toni Martínez/Mariano lead Alavés attack.",
-      "answer": "Official XI ~12:00 PM ET",
-      "changed": "10:34 AM ET: Boyé ruled out vs Girona (renewed thigh discomfort, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports). Confirmed XIs not yet out (~12:00 PM ET); Reus-Sociedad XIs still projected only.",
+      "affects": "Girona-Alavés Over 2.5 LEAN → COIN FLIP, BTTS LEAN YES → COIN FLIP; Draw LIVE + Alavés side LEAN unchanged; Vanat/Asprilla/Mariano scorer candidates dead Adjustment applied in this push: LEAN goals; no Boyé leg; Toni Martínez/Mariano lead Alavés attack.",
+      "answer": "Confirmed XI in — kickoff 1:00 PM ET",
+      "changed": "Confirmed XIs 12:08 PM ET: Boyé out (10:34 pass); Girona heavy rotation (Krapyvtsov GK, Vanat/Asprilla not starting, Ruiz/Pyshchur front two); Alavés Sivera GK, Toni Martínez starts, Mariano/Ángel Pérez benched",
       "detail": "Thigh — out of travelling squad",
       "game": "Girona FC vs Deportivo Alavés 1:00 PM ET",
       "player": "Boyé",
       "status": "Out",
       "team": "Deportivo Alavés"
+     },
+     {
+      "affects": "Sučić LEAN anytime live (condition cleared); Oyarzabal candidate dead; Sociedad win-by-2 LEAN, Over 2.5 STRONG, BTTS LEAN YES stand Adjustment applied in this push: LEAN anytime stands; Óskarsson leads line, Dani Díaz/Pablo Marín supply.",
+      "answer": "Confirmed XI in — kickoff 1:00 PM ET",
+      "changed": "12:08 PM ET confirmed XI: Sučić behind Óskarsson, Zubeldia/Pacheco CBs, Herrera starts; Reus Vaz/Camara start, Parra GK, Calcagno out",
+      "detail": "Sučić starts; Oyarzabal/Kubo/Guedes benched; Marrero GK",
+      "game": "Reus Reddis vs Real Sociedad 1:00 PM ET",
+      "player": "Sučić / Oyarzabal",
+      "status": "Confirmed XI",
+      "team": "Real Sociedad"
      }
     ]
    }
   },
-  "updatedAt": "2026-12-16T12:15:00-05:00"
+  "updatedAt": "2026-12-16T12:08:00-05:00"
  },
  "lab": [
   [
@@ -7071,9 +7081,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 512,
+  "buildNumber": 513,
   "dynamicAdjustments": {
    "applied": [
+    "cleared:Luka Sučić (injuryWatch)",
     "downgrade:Bucky Irving (top10)",
     "annotate:Luis Suárez (injuryWatch)",
     "annotate:Jean-Philippe Mateta (injuryWatch)",
@@ -7082,12 +7093,12 @@
     "downgrade:Lucas Boyé (injuryWatch)"
    ],
    "date": "2026-12-16",
-   "summary": "NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
-   "updatedAt": "2026-12-16T12:15:00-05:00"
+   "summary": "SOCCER LOCK Dec 16 12:08 PM ET (Girona-Alaves + Reus-Real Sociedad confirmed XIs, 1:00 PM ET kickoffs): Girona heavy rotation - Krapyvtsov GK, youth back line, Vanat/Asprilla NOT starting, Ruiz/Pyshchur front two; Alaves Sivera GK, Toni Martinez starts, Mariano/Angel Perez benched (Boye already out 10:34). Girona-Alaves Over 2.5 LEAN -> COIN FLIP, BTTS LEAN YES -> COIN FLIP; Draw LIVE + Alaves side LEAN unchanged. Reus-Sociedad: Sucic STARTS - LEAN anytime condition cleared, stands live; Oskarsson leads line; Oyarzabal/Kubo/Guedes benched, Oyarzabal candidate dead; Marrero GK; Reus Vaz/Camara start, Calcagno out. Sociedad win-by-2 LEAN, Over 2.5 STRONG, BTTS LEAN YES stand verbatim. Palace-Sunderland 2:30 PM ET in window, XI not out (~1:30 PM), Sarr/Isidor/Talbi out, Mateta projected benched - no tier change pre-XI. Analyst tiers, numbers not re-run. | NFL W15 WED SCOUT Dec 16 12:15 PM ET: Lawrence concussion protocol (Ewers contingency) — JAX props downgraded; Bucky Irving expected out — TB props/SSA void, Tucker lead; Gibbs Q returning — just-injured YELLOW cap; ARI QB Beck-vs-Slovis unsettled + Love return hits Allgeier; Lamb Q expected in, YELLOW cap; DeVito ribs/Mahomes hamstring expected in. Numbers not re-run where noted. | SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
+   "updatedAt": "2026-12-16T12:08:00-05:00"
   },
   "labRows": null,
   "qualifying": null,
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 7 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 8 names being watched today.",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -14615,5 +14626,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T12:05:35.836599-05:00"
+ "updatedAt": "2026-12-16T12:09:57.165471-05:00"
 }
