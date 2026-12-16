@@ -1474,41 +1474,7 @@
  ],
  "dna": {
   "date": "2026-12-16",
-  "dateExcluded": [
-   {
-    "game": "WSH@DAL",
-    "line": "",
-    "market": "Boone Jenner anytime goalscorer",
-    "player": "Boone Jenner",
-    "price": 300,
-    "reason": "game dated 2026-12-15 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "NYR@NJD",
-    "line": "",
-    "market": "Luke Hughes anytime goalscorer",
-    "player": "Luke Hughes",
-    "price": 300,
-    "reason": "game dated 2026-12-15 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NJD"
-   },
-   {
-    "game": "CAR@CBJ",
-    "line": "",
-    "market": "Zach Werenski anytime goalscorer",
-    "player": "Zach Werenski",
-    "price": 275,
-    "reason": "game dated 2026-12-15 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "CBJ"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
    "note": "DNA rebuilt 2026-12-16: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -1540,9 +1506,6 @@
    },
    "value": {
     "excluded": [
-     "Victor Wembanyama PRA o35.5 @ -1099 (Lock Party, fails -200 cap)",
-     "Donovan Clingan PTS o9.5 @ -275 (Lock Party, fails -200 cap)",
-     "Devin Vassell PTS o9.5 @ -240 (Lock Party, fails -200 cap)",
      "Brad Marchand SOG o1.5 (hockey Top Props, no book price)",
      "Quinn Hughes Assists o0.5 (hockey Top Props, no book price)",
      "Alex Ovechkin SOG o1.5 (hockey Top Props, no book price)",
@@ -1664,7 +1627,7 @@
   ]
  ],
  "flags": [
-  "🔄 SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
+  "🔄 SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "IND: pipeline QB D. Jones → verified starter Anthony Richardson.",
@@ -1835,9 +1798,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "g": "TOR @ MIN",
     "ha": "H",
     "l10a": 8,
@@ -1892,7 +1852,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Brandon Hagel OUT flag"
     ],
     "g": "TBL @ PIT",
@@ -1921,7 +1880,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "g": "TOR @ MIN",
@@ -1978,7 +1936,6 @@
    {
     "adj": 1.38,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.757,
@@ -2011,7 +1968,6 @@
    {
     "adj": 0.75,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.561,
@@ -2105,9 +2061,6 @@
    },
    {
     "adj": 0.77,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.559,
     "fire": true,
     "flag": "",
@@ -2138,7 +2091,6 @@
    {
     "adj": 0.78,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.558,
@@ -2686,7 +2638,6 @@
   "goals": [
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.475,
@@ -2998,9 +2949,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.336,
     "fire": false,
     "flag": "",
@@ -3120,9 +3068,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.335,
     "fire": false,
     "flag": "",
@@ -3235,7 +3180,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.334,
@@ -3407,7 +3351,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.331,
@@ -3438,7 +3381,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.331,
@@ -3469,7 +3411,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.33,
@@ -3500,7 +3441,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.33,
@@ -3783,9 +3723,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.308,
     "fire": false,
     "flag": "",
@@ -5240,9 +5177,6 @@
     "vol": "MEDIUM"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.559,
     "flag": "",
     "g": "TBL @ PIT",
@@ -5273,7 +5207,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.561,
@@ -5305,9 +5238,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.528,
     "flag": "",
     "g": "TBL @ PIT",
@@ -5338,7 +5268,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.465,
@@ -5370,9 +5299,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5"
-    ],
     "fair": 0.513,
     "flag": "",
     "g": "TBL @ PIT",
@@ -5403,7 +5329,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Nikita Kucherov, Brandon Hagel OUT flag"
     ],
     "fair": 0.443,
@@ -6379,7 +6304,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.757,
@@ -6412,7 +6336,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.745,
@@ -6445,7 +6368,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.558,
@@ -6478,7 +6400,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.525,
@@ -6511,7 +6432,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.485,
@@ -6544,7 +6464,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.53,
@@ -6577,7 +6496,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ vs confirmed Jesper Wallstedt (0.916 sv%)"
     ],
     "fair": 0.457,
@@ -6610,7 +6528,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.5",
      "⚠️ Kirill Kaprizov OUT flag"
     ],
     "fair": 0.476,
@@ -7162,9 +7079,9 @@
     "label": "Soccer",
     "rows": [
      {
-      "affects": "PSG scorers capped LEAN XI-conditional, no fire; win-by-2 STRONG",
-      "answer": "Official XI ~10:00 AM ET",
-      "changed": "Both out for Intercontinental final; Dembélé building fitness, Fabián Ruiz late test",
+      "affects": "Ferran LEAN anytime live (condition cleared); Rayners scorer dead; PSG win-by-2 STRONG + BTTS LEAN NO strengthened; Williams 🔥 GK saves stands",
+      "answer": "Confirmed XI in — kickoff 11:00 AM ET",
+      "changed": "Kvaratskhelia/Doué out; confirmed XI 10:04 AM ET: Ferran/Dembélé/Mayulu front three, Fabián Ruiz benched, Safonov in goal; Sundowns Rayners benched, Tau alone up top, Williams in goal",
       "detail": "Cruciate/ACL",
       "game": "PSG vs Mamelodi Sundowns 11:00 AM ET",
       "player": "Kvaratskhelia / Doué",
@@ -7222,19 +7139,19 @@
       "team": "Napoli"
      },
      {
-      "affects": "Goals STRONG drops to LEAN if he sits Adjustment applied in this push: ~35% if he starts; goals STRONG conditional on XI.",
+      "affects": "Girona-Alavés goals STRONG → LEAN (scout conditional); Boyé scorer candidate dead; Toni Martínez/Mariano absorb attack (n=1 without Boyé: 3-3 at Levante) Adjustment applied in this push: LEAN goals; no Boyé leg; Toni Martínez/Mariano lead Alavés attack.",
       "answer": "Official XI ~12:00 PM ET",
-      "changed": "Limped off vs Espanyol; previews conflict",
-      "detail": "Groin doubt vs available conflict",
+      "changed": "10:34 AM ET: Boyé ruled out vs Girona (renewed thigh discomfort, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports). Confirmed XIs not yet out (~12:00 PM ET); Reus-Sociedad XIs still projected only.",
+      "detail": "Thigh — out of travelling squad",
       "game": "Girona FC vs Deportivo Alavés 1:00 PM ET",
       "player": "Boyé",
-      "status": "Questionable",
+      "status": "Out",
       "team": "Deportivo Alavés"
      }
     ]
    }
   },
-  "updatedAt": "2026-12-16T05:03:00-05:00"
+  "updatedAt": "2026-12-16T10:34:00-05:00"
  },
  "lab": [
   [
@@ -7631,22 +7548,22 @@
   ]
  ],
  "meta": {
-  "buildNumber": 505,
+  "buildNumber": 508,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Luis Suárez (injuryWatch)",
     "annotate:Jean-Philippe Mateta (injuryWatch)",
     "annotate:Alexander Isak (injuryWatch)",
     "annotate:Kevin De Bruyne (injuryWatch)",
-    "annotate:Lucas Boyé (injuryWatch)"
+    "downgrade:Lucas Boyé (injuryWatch)"
    ],
    "date": "2026-12-16",
-   "summary": "SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
-   "updatedAt": "2026-12-16T05:03:00-05:00"
+   "summary": "SOCCER LOCK Dec 16 10:34 AM ET (Girona vs Alaves + Reus vs Real Sociedad, 1:00 PM ET kickoffs): no confirmed XIs yet (official sheets ~12:00 PM ET), but Lucas Boye is OUT of the Alaves squad (thigh setback, stayed in Vitoria; Rotowire/El Correo + Spanish squad reports) - scout swing item resolved against him. Girona-Alaves Over 2.5 + BTTS Yes STRONG -> LEAN per scout conditional; Boye scorer candidate dead. Alaves without Boye: n=1 league game (3-3 at Levante Dec 12, Toni Martinez hat-trick) - tiny sample, goals did not dry up, labeled as such. Reus-Sociedad: XIs still projected only (Sucic/Kubo in possible XI, Marrero in goal, Oyarzabal not in possible XI) - no tier change pre-XI. SOCCER LOCK Dec 16 10:04 AM ET (PSG vs Mamelodi Sundowns, 11:00 AM ET kickoff): confirmed XIs in. Ferran Torres STARTS - LEAN anytime condition satisfied, stands live. Rayners benched - Sundowns scorer candidate dead. Fabian Ruiz benched (Zaire-Emery starts). Safonov + Ronwen Williams confirmed in goal; Williams fire GK-saves stands. PSG win-by-2 STRONG + BTTS LEAN NO strengthened, tiers unchanged. SOCCER SCOUT Dec 16 5:03 AM ET: cup-rotation/injury pass applied inside the scout tiers before the push — no fire/STRONG tier stands on a questionable or unconfirmed player; numbers are analyst estimates, not re-run model numbers. ICE LOCK 4:43 AM ET: no NHL games in window, no adjustment.",
+   "updatedAt": "2026-12-16T10:34:00-05:00"
   },
   "labRows": 30,
   "qualifying": "0 of 0",
-  "releaseNotes": "College Action updated — 7 high-conviction college games today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "sub": "0 games left · Sun Dec 13 (1 PM + 4:05/4:25 PM + SNF 8:20 PM) + MNF Dec 14 · Hard Rock lines Dec 9, 3:42 PM ET pull · Thursday props removed after the final",
   "title": "Week 14 — December 10–14, 2026",
   "top10Pool": "660 → 95 alive → 0 (Thursday props removed after the final)"
@@ -7664,7 +7581,7 @@
     "floorNote": "",
     "game": "SAS @ CLE",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -7684,7 +7601,7 @@
     "floorNote": "",
     "game": "SAS @ CLE",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -7704,7 +7621,7 @@
     "floorNote": "",
     "game": "DEN @ POR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -8249,62 +8166,13 @@
    }
   ],
   "lockParty": {
-   "candidates": 4,
-   "dec": 2.108,
+   "candidates": 0,
+   "dec": 1.0,
    "leftOut": [],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.14,
-     "fair": 0.789,
-     "game": "SAS @ CLE",
-     "inPlay": false,
-     "l15Avg": 50.07,
-     "l15Hits": 14,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Victor Wembanyama",
-     "price": -1099,
-     "stat": "PRA",
-     "team": "SAS",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.044,
-     "fair": 0.766,
-     "game": "DEN @ POR",
-     "inPlay": false,
-     "l15Avg": 11.2,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Donovan Clingan",
-     "price": -275,
-     "stat": "PTS",
-     "team": "POR",
-     "tip": "11:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.106,
-     "fair": 0.781,
-     "game": "SAS @ CLE",
-     "inPlay": false,
-     "l15Avg": 11.93,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Devin Vassell",
-     "price": -240,
-     "stat": "PTS",
-     "team": "SAS",
-     "tip": "8:00 PM"
-    }
-   ],
-   "note": "Lock Party: 3 legs at +111 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "picked": 3,
-   "price": 111,
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
    "reaches400": false
   },
   "longShots": {
@@ -10458,8 +10326,8 @@
   },
   "meta": {
    "cardStatus": "Dec 15, 2026 deep scout loaded · 2 games",
-   "edgeNote": "14 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 3 also in the Lock Party.",
-   "lockNote": "Lock Party: 3 legs at +111 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "edgeNote": "14 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-15 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 15, 2026 — 2-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 4 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -15152,5 +15020,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-16T09:04:56.161924-05:00"
+ "updatedAt": "2026-12-16T11:01:51.632822-05:00"
 }
