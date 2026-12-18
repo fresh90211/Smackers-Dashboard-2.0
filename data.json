@@ -7367,7 +7367,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 602,
+  "buildNumber": 603,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -7391,7 +7391,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Smackers Live updated — 2 hit, 1 trending up, 3 trending down, 2 off-radar. As of ~1:52 PM ET check — Lazio 4–0 at Frosinone ~60' (Rovella brace 46'/55' — STRONG Over 2.5 in); Nice 2–1 Toulouse 90+2' (BTTS in); Kasımpaşa 0–0 Fenerbahçe 90'; no other carded games started yet",
+  "releaseNotes": "Smackers Live updated — 3 hit, 1 trending up, 3 trending down, 4 off-radar. As of ~2:12 PM ET check — Lazio 6–0 at Frosinone ~81' (Zaccagni 63', Frattesi 64' added); Nice 3–1 Toulouse FINAL (Ngoumou 90+3'); Kasımpaşa 0–0 Fenerbahçe FINAL (draw-live read hit, BTTS dead); Telstar 0–0 Willem II ~9-14'",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -17671,11 +17671,11 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:52 PM ET check — Lazio 4–0 at Frosinone ~60' (Rovella brace 46'/55' — STRONG Over 2.5 in); Nice 2–1 Toulouse 90+2' (BTTS in); Kasımpaşa 0–0 Fenerbahçe 90'; no other carded games started yet",
+  "asOfLabel": "As of ~2:12 PM ET check — Lazio 6–0 at Frosinone ~81' (Zaccagni 63', Frattesi 64' added); Nice 3–1 Toulouse FINAL (Ngoumou 90+3'); Kasımpaşa 0–0 Fenerbahçe FINAL (draw-live read hit, BTTS dead); Telstar 0–0 Willem II ~9-14'",
   "counts": {
-   "hit": 2,
-   "offRadar": 2,
-   "overperforming": 4,
+   "hit": 3,
+   "offRadar": 4,
+   "overperforming": 5,
    "trendingDown": 3,
    "trendingUp": 1
   },
@@ -17684,20 +17684,25 @@
    {
     "game": "Frosinone vs Lazio",
     "sport": "soccer",
-    "state": "0–4 · ~60' — Dele-Bashiru 29', Isaksen 44', Rovella 46'/55'; STRONG Over 2.5 is in, BTTS still needs a Frosinone goal; Dele-Bashiru off injured 48'"
+    "state": "0–6 · ~81' — Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Zaccagni 63', Frattesi 64'; STRONG Over 2.5 in, BTTS still needs a Frosinone goal; Dele-Bashiru off injured 48'"
    },
    {
     "game": "OGC Nice vs Toulouse FC",
     "sport": "soccer",
-    "state": "2–1 · 90+2' (Coupe de France) — Diop 41', Oppong 69', Abdi 71'; BTTS LEAN YES is in, 1-1 draw read dead; not verified final at check"
+    "state": "3–1 · FINAL (Coupe de France) — Diop 41', Oppong 69', Abdi 71', Ngoumou 90+3'; BTTS LEAN YES hit, 1-1 draw read dead"
    },
    {
     "game": "Kasımpaşa vs Fenerbahçe",
     "sport": "soccer",
-    "state": "0–0 · 90' — BTTS LEAN YES effectively dead late; draw-live flag on script; Greenwood yellow 27', scoreless; not verified final at check"
+    "state": "0–0 · FINAL — draw-live read hit; BTTS LEAN YES dead; Greenwood scoreless, yellow 27'"
+   },
+   {
+    "game": "Telstar vs Willem II",
+    "sport": "soccer",
+    "state": "0–0 · ~9-14' — BTTS LEAN YES needs both to score, early"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Abdi, Oppong: 0 mentions; Rovella mentioned only in team-news context, not carded as a scorer). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only in likely-XI context, not carded as a scorer; Rovella/Dele-Bashiru only team-news context). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
   "sections": {
    "hit": [
     {
@@ -17712,15 +17717,26 @@
      "team": "Nice / Toulouse"
     },
     {
-     "context": "Rovella's 46' goal cashed the STRONG Over 2.5 right after HT; his 55' second made it 4–0.",
+     "context": "Rovella's 46' goal cashed the STRONG Over 2.5 right after HT; Lazio kept scoring (Rovella 55', Zaccagni 63', Frattesi 64').",
      "game": "Frosinone vs Lazio",
      "pct": 100,
      "player": "Over 2.5",
      "prop": "Over 2.5 STRONG read",
      "section": "Soccer STRONG read",
      "sport": "soccer",
-     "stat": "4 goals by ~60' (Lazio 0–4)",
+     "stat": "6 goals by ~81' (Lazio 0–6)",
      "team": "Frosinone / Lazio"
+    },
+    {
+     "context": "Pregame draw-live flag on script landed scoreless at full time.",
+     "game": "Kasımpaşa vs Fenerbahçe",
+     "pct": 100,
+     "player": "Draw",
+     "prop": "Draw LIVE read",
+     "section": "Soccer draw watch",
+     "sport": "soccer",
+     "stat": "0–0 FINAL",
+     "team": "Kasımpaşa / Fenerbahçe"
     }
    ],
    "offRadar": [
@@ -17743,6 +17759,26 @@
      "sport": "soccer",
      "stat": "1 goal off the bench (on 60')",
      "team": "Toulouse FC"
+    },
+    {
+     "context": "Substitute stabbed home the sixth a minute after Zaccagni — verified 0 mentions in today's data.json, not carded pregame.",
+     "game": "Frosinone vs Lazio",
+     "player": "Davide Frattesi",
+     "prop": "Goal 64'",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal off the bench (0–6), ~16 min after coming on",
+     "team": "Lazio"
+    },
+    {
+     "context": "Stoppage-time third sealed it — mentioned pregame only in likely-XI context, not carded as a scorer in any section.",
+     "game": "OGC Nice vs Toulouse FC",
+     "player": "Nathan Ngoumou",
+     "prop": "Goal 90+3'",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal, sealed 3–1 FINAL",
+     "team": "OGC Nice"
     }
    ],
    "overperforming": [
@@ -17785,58 +17821,68 @@
      "sport": "soccer",
      "stat": "1 goal, 2 shots on target",
      "team": "OGC Nice"
+    },
+    {
+     "context": "Scored the fifth despite pregame knock/minutes cap (25–30% scorer candidate, downgraded in injury watch; Noslin was the LEAN leg).",
+     "game": "Frosinone vs Lazio",
+     "player": "Mattia Zaccagni",
+     "prop": "Goal 63'",
+     "section": "Soccer Deep Dive scorer candidate / injury watch",
+     "sport": "soccer",
+     "stat": "1 goal by ~81' (0–5)",
+     "team": "Lazio"
     }
    ],
    "trendingDown": [
     {
-     "context": "Carded LEAN scorer scoreless at 90' with a booking.",
+     "context": "Carded LEAN scorer scoreless at full time with a booking.",
      "game": "Kasımpaşa vs Fenerbahçe",
      "pct": 0,
      "player": "Mason Greenwood",
      "prop": "Anytime scorer LEAN",
      "section": "Soccer High Conviction LEAN",
      "sport": "soccer",
-     "stat": "0 goals at 90', yellow card 27'",
+     "stat": "0 goals, FINAL 0–0, yellow card 27'",
      "team": "Fenerbahçe"
     },
     {
-     "context": "BTTS LEAN YES needs both teams to score in stoppage time — effectively dead.",
+     "context": "BTTS LEAN YES dead at full time — neither team scored.",
      "game": "Kasımpaşa vs Fenerbahçe",
      "pct": 0,
      "player": "BTTS",
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS board",
      "sport": "soccer",
-     "stat": "0–0 at 90'",
+     "stat": "0–0 FINAL",
      "team": "Kasımpaşa / Fenerbahçe"
     },
     {
-     "context": "1-1 modal was live at 69' but Abdi's 71' goal puts Nice back in front late.",
+     "context": "1-1 modal was live at 69' but Abdi 71' and Ngoumou 90+3' killed it.",
      "game": "OGC Nice vs Toulouse FC",
      "pct": 0,
      "player": "Draw / 1-1 modal",
      "prop": "1-1 draw read",
      "section": "Soccer draw watch",
      "sport": "soccer",
-     "stat": "Nice 2–1 at 90+2' (Abdi 71')",
+     "stat": "Nice 3–1 FINAL (Abdi 71', Ngoumou 90+3')",
      "team": "Nice / Toulouse"
     }
    ],
    "trendingUp": [
     {
-     "context": "Pregame draw-live flag on script at the death — scoreless; not verified final at check.",
-     "game": "Kasımpaşa vs Fenerbahçe",
-     "player": "Draw watch",
-     "prop": "Draw LIVE read",
-     "section": "Soccer draw watch",
+     "context": "Just kicked off — no pace signal yet; LEAN YES on Telstar conceding streak + Willem II away scoring.",
+     "game": "Telstar vs Willem II",
+     "player": "BTTS",
+     "prop": "BTTS LEAN YES",
+     "section": "Soccer BTTS board",
      "sport": "soccer",
-     "stat": "0–0 at 90'",
-     "team": "Kasımpaşa / Fenerbahçe"
+     "stat": "0–0 early (~9-14')",
+     "team": "Telstar / Willem II"
     }
    ]
   },
-  "source": "Live scores via Sportradar public feed at ~1:52 PM ET check (Frosinone 0–4 Lazio 60', Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Dele-Bashiru off injured 48'; Nice 2–1 Toulouse 90+2', Diop 41', Oppong 69', Abdi 71'; Kasımpaşa 0–0 Fenerbahçe 90', Greenwood yellow 27' scoreless). Neither late game verified final at this check — shown live, not final. Pending today: Telstar–Willem II 2:00 PM, Bayern–Werder 2:30 PM, Lecce–Inter + Antwerp–OH Leuven 2:45 PM, West Brom–Sheffield Utd 3:00 PM, Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 1:34 PM ET soccer lock + 1:26 PM ET Hoops scout (Dončić questionable downgraded to strong-YELLOW max; Bayern XI: Urbig in goal, Olise starts capped, Pavlovic OUT); no stale GREEN/dead leg left in a slip at this check.",
-  "updatedAt": "2026-12-18T13:52:00-05:00"
+  "source": "Live scores via Sportradar public feed at ~2:12 PM ET check (Frosinone 0–6 Lazio 81', Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Zaccagni 63', Frattesi 64', Dele-Bashiru off injured 48'; Nice 3–1 Toulouse FINAL, Diop 41', Oppong 69', Abdi 71', Ngoumou 90+3'; Kasımpaşa 0–0 Fenerbahçe FINAL, Greenwood yellow 27' scoreless; Telstar 0–0 Willem II 9' at feed check). Pending today: Bayern–Werder 2:30 PM, Lecce–Inter + Antwerp–OH Leuven 2:45 PM, West Brom–Sheffield Utd 3:00 PM, Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 1:34 PM ET soccer lock + 1:26 PM ET Hoops scout (Dončić questionable downgraded to strong-YELLOW max; Bayern XI: Urbig in goal, Olise starts capped, Pavlovic OUT); no stale GREEN/dead leg left in a slip at this check.",
+  "updatedAt": "2026-12-18T14:12:31-05:00"
  },
  "soccer": {
   "assists": [
@@ -20502,5 +20548,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T13:52:37.212022-05:00"
+ "updatedAt": "2026-12-18T14:12:38.024740-05:00"
 }
