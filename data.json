@@ -6119,7 +6119,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 594,
+  "buildNumber": 595,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -6134,7 +6134,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 2 trending up, 3 trending down, 0 off-radar. As of ~12:38 PM ET check — 3 soccer games live, all 0–0: Kasımpaşa–Fenerbahçe ~34', Nice–Toulouse ~34', Frosinone–Lazio ~5'; no other carded games started yet",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -13224,26 +13224,97 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "",
+  "asOfLabel": "As of ~12:38 PM ET check — 3 soccer games live, all 0–0: Kasımpaşa–Fenerbahçe ~34', Nice–Toulouse ~34', Frosinone–Lazio ~5'; no other carded games started yet",
   "counts": {
    "hit": 0,
    "offRadar": 0,
    "overperforming": 0,
-   "trendingDown": 0,
-   "trendingUp": 0
+   "trendingDown": 3,
+   "trendingUp": 2
   },
   "date": "2026-12-18",
-  "games": [],
-  "note": "",
+  "games": [
+   {
+    "game": "Kasımpaşa vs Fenerbahçe",
+    "sport": "soccer",
+    "state": "0–0 · ~34' — Fenerbahçe 67% possession but 0 shots on target; Greenwood yellow 27'; BTTS LEAN YES / first-half-goal read cooling"
+   },
+   {
+    "game": "OGC Nice vs Toulouse FC",
+    "sport": "soccer",
+    "state": "0–0 · ~34' (Coupe de France) — BTTS LEAN YES cooling, draw-live read (1-1 modal) on script so far"
+   },
+   {
+    "game": "Frosinone vs Lazio",
+    "sport": "soccer",
+    "state": "0–0 · ~5' — just kicked; STRONG Over 2.5 read untested this early"
+   }
+  ],
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json; none flagged yet this early. Win-by-2 / moneyline / BTTS reads are not 'hit' until full time.",
   "sections": {
    "hit": [],
    "offRadar": [],
    "overperforming": [],
-   "trendingDown": [],
-   "trendingUp": []
+   "trendingDown": [
+    {
+     "context": "Carded LEAN scorer (10G/5A) scoreless with a booking at ~34'; Fenerbahçe have 0 shots on target as a team despite 67% possession.",
+     "game": "Kasımpaşa vs Fenerbahçe",
+     "pct": 0,
+     "player": "Mason Greenwood",
+     "prop": "Anytime scorer LEAN",
+     "section": "Soccer High Conviction LEAN",
+     "sport": "soccer",
+     "stat": "0 goals, 1 shot off target, yellow card 27'",
+     "team": "Fenerbahçe"
+    },
+    {
+     "context": "Both goals reads cooling — only shot on target so far is Kasımpaşa's (Baldursson 31', saved).",
+     "game": "Kasımpaşa vs Fenerbahçe",
+     "pct": 0,
+     "player": "BTTS / first-half goal",
+     "prop": "BTTS LEAN YES + first-half goal likely",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "0–0 at ~34'",
+     "team": "Kasımpaşa / Fenerbahçe"
+    },
+    {
+     "context": "Scoreless first half so far against the BTTS lean; rotated GKs both sides have not been beaten yet.",
+     "game": "OGC Nice vs Toulouse FC",
+     "pct": 0,
+     "player": "BTTS",
+     "prop": "BTTS LEAN YES",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "0–0 at ~34'",
+     "team": "Nice / Toulouse"
+    }
+   ],
+   "trendingUp": [
+    {
+     "context": "Pregame draw-live flag (Kasımpaşa home D5 of 7, last two H2H 1-1) is on script — Fenerbahçe dominating possession without a shot on target.",
+     "game": "Kasımpaşa vs Fenerbahçe",
+     "player": "Draw watch",
+     "prop": "Draw LIVE read (1-1 live alternative)",
+     "section": "Soccer draw watch",
+     "sport": "soccer",
+     "stat": "0–0 at ~34'",
+     "team": "Kasımpaşa / Fenerbahçe"
+    },
+    {
+     "context": "Scoreless deep into the first half fits the pregame 1-1 modal / Toulouse away-draw profile; level after 90 goes to penalties in the cup tie.",
+     "game": "OGC Nice vs Toulouse FC",
+     "player": "Draw watch",
+     "prop": "Draw LIVE read (1-1 modal)",
+     "section": "Soccer draw watch",
+     "sport": "soccer",
+     "stat": "0–0 at ~34'",
+     "team": "Nice / Toulouse"
+    }
+   ]
   },
-  "source": "",
-  "updatedAt": null
+  "source": "Live scores via Sportradar/SportKorner public feeds at ~12:35 PM ET check (Kasımpaşa 0–0 Fenerbahçe 33–34', Nice 0–0 Toulouse 34', Frosinone 0–0 Lazio ~3–5'). Pending today: Telstar–Willem II 2:00 PM, Bayern–Werder 2:30 PM, Lecce–Inter + Antwerp–OH Leuven 2:45 PM, West Brom–Sheffield Utd 3:00 PM, Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 10:40 AM ET (Bedard/Kane/Eklund OUT, Commesso confirmed CHI); no stale GREEN/dead leg left in a slip at this check.",
+  "updatedAt": "2026-12-18T12:38:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -15909,5 +15980,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T11:01:49.950702-05:00"
+ "updatedAt": "2026-12-18T12:36:18.670624-05:00"
 }
