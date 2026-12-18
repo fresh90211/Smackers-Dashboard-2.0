@@ -287,460 +287,18 @@
   "start": "2026-12-09"
  },
  "college": {
-  "analystNote": null,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:06:24.761988-05:00",
-  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
+  "date": "2026-12-18",
+  "generatedAt": null,
   "sports": {
    "cbb": {
-    "empty_note": null,
-    "games": [
-     {
-      "analysis": "Script: MVC opener, Murray State -9.5 at home (8 straight home wins, 11-1, L5 5-0/+21.0) supposed to lead, but this is a quality dog, not a mismatch walkover — Illinois State 7-5, margin +14.7, L5 4-1/+13.0. Matchup both ways: Murray 87.8 ppg vs Illinois State allowing 68.8; Illinois State 83.5 ppg vs Murray allowing 68.0 — both offenses real, both defenses stingy, season margin gap only +19.8 vs +14.7. Availability (checked Dec 17 AM, no official college report): Murray no listed injuries (Shon Tupuola out long-term, minor role); Illinois State leading rebounder Noah Cleveland missed the last game with a head injury, status for tonight unverified, Demarion Burch out long-term, Louie Semona III listed questionable by one source — a questionable/limited Cleveland is assumed not at full strength for lean construction, which helps Murray on the glass. Market: -9.5 open to -9.5, neutral. Roman Domon 23.7 ppg is the Murray engine.",
-      "angles": [
-       {
-        "reason": "Murray State Racers favored by 9.5 — supposed to have a lead, inside the control band",
-        "tag": "CONTROL"
-       },
-       {
-        "reason": "record gap Murray State Racers (11-1) vs Illinois State Redbirds (7-5)",
-        "tag": "MISMATCH"
-       }
-      ],
-      "away": {
-       "abbr": "ILST",
-       "form": {
-        "games": 12,
-        "l5": "4-1",
-        "l5_margin": 13.0,
-        "margin": 14.7,
-        "opp_ppg": 68.8,
-        "ppg": 83.5
-       },
-       "id": "2287",
-       "name": "Illinois State Redbirds",
-       "rank": null,
-       "record": "7-5",
-       "win_pct": 0.5833333333333334
-      },
-      "book": "Draft Kings",
-      "dog": "Illinois State Redbirds",
-      "favorite": "Murray State Racers",
-      "group": "50",
-      "home": {
-       "abbr": "MUR",
-       "form": {
-        "games": 12,
-        "l5": "5-0",
-        "l5_margin": 21.0,
-        "margin": 19.8,
-        "opp_ppg": 68.0,
-        "ppg": 87.8
-       },
-       "id": "93",
-       "name": "Murray State Racers",
-       "rank": null,
-       "record": "11-1",
-       "win_pct": 0.9166666666666666
-      },
-      "id": "401922513",
-      "kill": "Noah Cleveland confirmed full-go AND Murray money steaming back through -8, or a verified Murray starter absence (esp. Domon) → ML lean downgrades to WATCH in the same push. Total steaming down through 148 on lineup news → Over downgrades.",
-      "leans": [
-       {
-        "light": "YELLOW",
-        "market": "Moneyline",
-        "pick": "Murray State Racers -436",
-        "why": "Control script at home with the better margin/form and Illinois State's top rebounder questionable after a head injury — but -436 is a heavy price against a +14.7-margin dog, so YELLOW not GREEN."
-       },
-       {
-        "light": "YELLOW",
-        "market": "Total",
-        "pick": "Over 152.5",
-        "why": "Both offenses verify (87.8 and 83.5 ppg); implied scoring from ppg vs points-allowed sits just above the number. Conference-opener grind risk caps it at YELLOW. Correlated with the Murray lean if combined — same Murray scoring script."
-       }
-      ],
-      "matchup_notes": [
-       "Murray State Racers 87.8 ppg vs Illinois State Redbirds allowing 68.8",
-       "Illinois State Redbirds 83.5 ppg vs Murray State Racers allowing 68.0",
-       "season margin Murray State Racers +19.8 vs Illinois State Redbirds +14.7"
-      ],
-      "ml_away": "+341",
-      "ml_home": "-436",
-      "neutral": false,
-      "notes": [],
-      "screen_score": 23,
-      "spread": 9.5,
-      "spread_home": -9.5,
-      "spread_open_home": -9.5,
-      "status": "STATUS_SCHEDULED",
-      "tip_et": "6:00 PM ET",
-      "tip_iso": "2026-12-17T18:00:00-05:00",
-      "total": 152.5,
-      "venue": "CFSB Center"
-     },
-     {
-      "analysis": "UPSET ALERT script: Howard -6.5 at home, but the dog owns the better profile — North Carolina A&T 7-4, margin +9.4, L5 3-2/+7.4, 6 days rest; Howard 6-6, margin -0.4, L5 2-3/-6.6, coming off a 49-78 home loss to Towson on Dec 14. Matchup both ways favors the dog: NC A&T 77.5 ppg vs Howard allowing 72.2; Howard 71.8 ppg vs NC A&T allowing 68.1. Availability (checked Dec 17 AM, unverified beyond listings): NC A&T no reported absences; Howard's James Brown listed out (foot) by one source, other checks return no designations — labeled unverified. Market warning: spread moved -5.5 → -6.5 toward Howard, against the upset read, and schedule strength behind NC A&T's margin is unverified — that combination caps this at YELLOW, not a GREEN upset.",
-      "angles": [
-       {
-        "reason": "Howard Bison favored by 6.5 — supposed to have a lead, inside the control band",
-        "tag": "CONTROL"
-       },
-       {
-        "reason": "North Carolina A&T Aggies +6.5 live dog: dog record 7-4 vs fav 6-6",
-        "tag": "UPSET_ALERT"
-       }
-      ],
-      "away": {
-       "abbr": "NCAT",
-       "form": {
-        "games": 11,
-        "l5": "3-2",
-        "l5_margin": 7.4,
-        "margin": 9.4,
-        "opp_ppg": 68.1,
-        "ppg": 77.5
-       },
-       "id": "2448",
-       "name": "North Carolina A&T Aggies",
-       "rank": null,
-       "record": "7-4",
-       "win_pct": 0.6363636363636364
-      },
-      "book": "Draft Kings",
-      "dog": "North Carolina A&T Aggies",
-      "favorite": "Howard Bison",
-      "group": "50",
-      "home": {
-       "abbr": "HOW",
-       "form": {
-        "games": 12,
-        "l5": "2-3",
-        "l5_margin": -6.6,
-        "margin": -0.4,
-        "opp_ppg": 72.2,
-        "ppg": 71.8
-       },
-       "id": "47",
-       "name": "Howard Bison",
-       "rank": null,
-       "record": "6-6",
-       "win_pct": 0.5
-      },
-      "id": "401921163",
-      "kill": "Verified NC A&T starter absence, or Howard steaming through -8 on lineup news → upset lean downgrades to WATCH in the same push. James Brown confirmed out plus money flipping toward NC A&T → recheck for upgrade (still not GREEN same-day on late news alone).",
-      "leans": [
-       {
-        "light": "YELLOW",
-        "market": "Moneyline",
-        "pick": "North Carolina A&T Aggies +219 upset",
-        "why": "UPSET ALERT: dog has better record, margin (+9.4 vs -0.4), offense, defense and rest edge vs a favorite off a 29-point home loss. Market moving toward Howard and unverified schedule strength cap it at YELLOW; +6.5 spread is the safer expression of the same read."
-       },
-       {
-        "light": "WATCH",
-        "market": "Moneyline",
-        "pick": "Howard Bison -271 — no lean",
-        "why": "Control band price without a control profile: negative season margin, negative L5 margin. Pass, shown for audit."
-       }
-      ],
-      "matchup_notes": [
-       "Howard Bison 71.8 ppg vs North Carolina A&T Aggies allowing 68.1",
-       "North Carolina A&T Aggies 77.5 ppg vs Howard Bison allowing 72.2",
-       "season margin Howard Bison -0.4 vs North Carolina A&T Aggies +9.4"
-      ],
-      "ml_away": "+219",
-      "ml_home": "-271",
-      "neutral": false,
-      "notes": [],
-      "screen_score": 23,
-      "spread": 6.5,
-      "spread_home": -6.5,
-      "spread_open_home": -5.5,
-      "status": "STATUS_SCHEDULED",
-      "tip_et": "8:00 PM ET",
-      "tip_iso": "2026-12-17T20:00:00-05:00",
-      "total": 145.5,
-      "venue": "Burr Gymnasium"
-     },
-     {
-      "analysis": "Script: Houston Christian -9.5 at home vs a Nicholls team in freefall — 2-9, 0-5 road, L5 0-5/-15.2 margin. Matchup both ways: HCU 83.7 ppg vs Nicholls allowing 76.2; Nicholls 68.4 ppg vs HCU allowing 70.9; season margin +12.8 vs -7.8. Form caveats on the favorite: HCU is 0-2 in the Southland, lost its last two (Dec 5 at McNeese, Dec 7 at SE Louisiana), L5 margin only +3.8, and returns from a 10-day break — rust risk. Availability (checked Dec 17 AM): neither team carries a reported injury designation; HCU rotation absences earlier this month (Keinys/Simmons) were unexplained by the school and status tonight is unverified, so no GREEN. Market agrees: -8.5 → -9.5 toward HCU.",
-      "angles": [
-       {
-        "reason": "Houston Christian Huskies favored by 9.5 — supposed to have a lead, inside the control band",
-        "tag": "CONTROL"
-       },
-       {
-        "reason": "record gap Houston Christian Huskies (7-3) vs Nicholls Colonels (2-9)",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "season margin gap Houston Christian Huskies +12.8 vs Nicholls Colonels -7.8",
-        "tag": "MISMATCH"
-       }
-      ],
-      "away": {
-       "abbr": "NICH",
-       "form": {
-        "games": 11,
-        "l5": "0-5",
-        "l5_margin": -15.2,
-        "margin": -7.8,
-        "opp_ppg": 76.2,
-        "ppg": 68.4
-       },
-       "id": "2447",
-       "name": "Nicholls Colonels",
-       "rank": null,
-       "record": "2-9",
-       "win_pct": 0.18181818181818182
-      },
-      "book": "Draft Kings",
-      "dog": "Nicholls Colonels",
-      "favorite": "Houston Christian Huskies",
-      "group": "50",
-      "home": {
-       "abbr": "HCU",
-       "form": {
-        "games": 10,
-        "l5": "3-2",
-        "l5_margin": 3.8,
-        "margin": 12.8,
-        "opp_ppg": 70.9,
-        "ppg": 83.7
-       },
-       "id": "2277",
-       "name": "Houston Christian Huskies",
-       "rank": null,
-       "record": "7-3",
-       "win_pct": 0.7
-      },
-      "id": "401924957",
-      "kill": "Verified HCU starter absence (esp. Max Alexander) or Nicholls money steaming the spread back through -7 → ML lean downgrades to WATCH in the same push. Total steaming down through 139 → Over downgrades.",
-      "leans": [
-       {
-        "light": "YELLOW",
-        "market": "Moneyline",
-        "pick": "Houston Christian Huskies -470",
-        "why": "Clearest control script on the board — margin gap over 20 points vs an 0-5-road, 0-5-L5 dog, market moving with it. HCU's 0-2 conference start, 10-day layoff and unverified rotation cap it at YELLOW at a -470 price."
-       },
-       {
-        "light": "YELLOW",
-        "market": "Total",
-        "pick": "Over 143.5",
-        "why": "Implied scoring from ppg vs points-allowed sits above the number and a blowout script brings garbage-time scoring; Nicholls reaching the mid-60s is the swing leg, so YELLOW only. Correlated with the HCU lean if combined."
-       }
-      ],
-      "matchup_notes": [
-       "Houston Christian Huskies 83.7 ppg vs Nicholls Colonels allowing 76.2",
-       "Nicholls Colonels 68.4 ppg vs Houston Christian Huskies allowing 70.9",
-       "season margin Houston Christian Huskies +12.8 vs Nicholls Colonels -7.8"
-      ],
-      "ml_away": "+365",
-      "ml_home": "-470",
-      "neutral": false,
-      "notes": [],
-      "screen_score": 23,
-      "spread": 9.5,
-      "spread_home": -9.5,
-      "spread_open_home": -8.5,
-      "status": "STATUS_SCHEDULED",
-      "tip_et": "8:30 PM ET",
-      "tip_iso": "2026-12-17T20:30:00-05:00",
-      "total": 143.5,
-      "venue": "Sharp Gymnasium"
-     },
-     {
-      "analysis": "Blowout watch, script dies for a lean: #23 Texas A&M -41.5, total 161.5, ML off the board. Matchup is a chasm — A&M 95.1 ppg (top-five nationally, 12.6 steals) vs Holy Cross allowing 74.5; Holy Cross 67.7 ppg vs A&M allowing 72.5; margin +22.6 vs -6.8; Holy Cross 360th in NET, its two straight wins came vs non-Division I opponents. The over-productivity angle FAILS verification: Holy Cross at 67.7 ppg is well under the 78 ppg both-offenses bar, so the total rests entirely on A&M scoring ~100 and garbage-time pace — exactly the unpriceable part. Availability (checked Dec 17 AM): no injury designations either side; A&M's PJ Haggerty returned from a broken finger last game (21 pts), Holy Cross's Joe Nugent just debuted off Achilles rehab (18 pts in 14 min vs a DIII team — small sample, not a full role). Market flat at -41.5.",
-      "angles": [
-       {
-        "reason": "Texas A&M Aggies -41.5 — past the control band; garbage-time/clock risk, totals-only look",
-        "tag": "BLOWOUT_WATCH"
-       },
-       {
-        "reason": "record gap Texas A&M Aggies (10-1) vs Holy Cross Crusaders (3-9)",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "season margin gap Texas A&M Aggies +22.6 vs Holy Cross Crusaders -6.8",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "#23 Texas A&M Aggies vs unranked Holy Cross Crusaders",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "total 161.5 — high-over productivity candidate (verify both offenses)",
-        "tag": "OVER_PRODUCTIVITY"
-       }
-      ],
-      "away": {
-       "abbr": "HC",
-       "form": {
-        "games": 12,
-        "l5": "2-3",
-        "l5_margin": 5.4,
-        "margin": -6.8,
-        "opp_ppg": 74.5,
-        "ppg": 67.7
-       },
-       "id": "107",
-       "name": "Holy Cross Crusaders",
-       "rank": null,
-       "record": "3-9",
-       "win_pct": 0.25
-      },
-      "book": "Draft Kings",
-      "dog": "Holy Cross Crusaders",
-      "favorite": "Texas A&M Aggies",
-      "group": "50",
-      "home": {
-       "abbr": "TA&M",
-       "form": {
-        "games": 11,
-        "l5": "4-1",
-        "l5_margin": 16.6,
-        "margin": 22.6,
-        "opp_ppg": 72.5,
-        "ppg": 95.1
-       },
-       "id": "245",
-       "name": "Texas A&M Aggies",
-       "rank": 23,
-       "record": "10-1",
-       "win_pct": 0.9090909090909091
-      },
-      "id": "401920813",
-      "kill": "Nothing upgrades this to a lean today short of a verified A&M mass-rest announcement, which would flip interest to the Holy Cross side/total under — recheck only on that news.",
-      "leans": [
-       {
-        "light": "WATCH",
-        "market": "Total",
-        "pick": "Over 161.5 — no lean",
-        "why": "Over angle fails the framework verify: Holy Cross 67.7 ppg < 78 bar. A&M could hang 100 or empty the bench early — garbage time owns this number. Pass, shown for audit."
-       },
-       {
-        "light": "WATCH",
-        "market": "Moneyline",
-        "pick": "Texas A&M Aggies — no lean (ML off board)",
-        "why": "-41.5 is past the control band; no usable moneyline. Totals-only look and the total does not verify."
-       }
-      ],
-      "matchup_notes": [
-       "Texas A&M Aggies 95.1 ppg vs Holy Cross Crusaders allowing 74.5",
-       "Holy Cross Crusaders 67.7 ppg vs Texas A&M Aggies allowing 72.5",
-       "season margin Texas A&M Aggies +22.6 vs Holy Cross Crusaders -6.8"
-      ],
-      "ml_away": "+10000",
-      "ml_home": "OFF",
-      "neutral": false,
-      "notes": [],
-      "screen_score": 20,
-      "spread": 41.5,
-      "spread_home": -41.5,
-      "spread_open_home": -41.5,
-      "status": "STATUS_SCHEDULED",
-      "tip_et": "7:00 PM ET",
-      "tip_iso": "2026-12-17T19:00:00-05:00",
-      "total": 161.5,
-      "venue": "Reed Arena"
-     },
-     {
-      "analysis": "Blowout watch, script dies for a lean: Oregon State -22.5 at home, 12-0 (best start since 1980-81, 9-0 home), total 157.5. Matchup: Oregon State 92.0 ppg vs Cleveland State allowing 75.0; Cleveland State 74.0 ppg vs Oregon State allowing 74.2; margin +17.8 vs -1.0. The over-productivity angle FAILS verification: Cleveland State 74.0 ppg is under the 78 both-offenses bar, and implied scoring lands right on 157.5 — no edge in the number. Letdown spot is real: Oregon State survived Arizona State 83-81 on Monday on a last-seconds basket; Cleveland State L5 3-2/+9.4 is inflated by an 89-56 win over Penn State-Altoona. Availability (checked Dec 17 AM): neither team carries a reported injury designation — unverified beyond that. Market drifted -23.5 → -22.5 toward the dog, a mild warning against laying the big number; ML -4500 is unusable.",
-      "angles": [
-       {
-        "reason": "Oregon State Beavers -22.5 — past the control band; garbage-time/clock risk, totals-only look",
-        "tag": "BLOWOUT_WATCH"
-       },
-       {
-        "reason": "record gap Oregon State Beavers (12-0) vs Cleveland State Vikings (6-5)",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "season margin gap Oregon State Beavers +17.8 vs Cleveland State Vikings -1.0",
-        "tag": "MISMATCH"
-       },
-       {
-        "reason": "total 157.5 — high-over productivity candidate (verify both offenses)",
-        "tag": "OVER_PRODUCTIVITY"
-       }
-      ],
-      "away": {
-       "abbr": "CLE",
-       "form": {
-        "games": 11,
-        "l5": "3-2",
-        "l5_margin": 9.4,
-        "margin": -1.0,
-        "opp_ppg": 75.0,
-        "ppg": 74.0
-       },
-       "id": "325",
-       "name": "Cleveland State Vikings",
-       "rank": null,
-       "record": "6-5",
-       "win_pct": 0.5454545454545454
-      },
-      "book": "Draft Kings",
-      "dog": "Cleveland State Vikings",
-      "favorite": "Oregon State Beavers",
-      "group": "50",
-      "home": {
-       "abbr": "ORST",
-       "form": {
-        "games": 12,
-        "l5": "5-0",
-        "l5_margin": 13.2,
-        "margin": 17.8,
-        "opp_ppg": 74.2,
-        "ppg": 92.0
-       },
-       "id": "204",
-       "name": "Oregon State Beavers",
-       "rank": null,
-       "record": "12-0",
-       "win_pct": 1.0
-      },
-      "id": "401921172",
-      "kill": "Verified Oregon State starter absence would make Cleveland State +22.5 interesting — recheck only on that news; nothing else upgrades this today.",
-      "leans": [
-       {
-        "light": "WATCH",
-        "market": "Total",
-        "pick": "Over 157.5 — no lean",
-        "why": "Over fails the both-offenses verify (Cleveland State 74.0 ppg < 78) and implied scoring sits on the number. Pass, shown for audit."
-       },
-       {
-        "light": "WATCH",
-        "market": "Moneyline",
-        "pick": "Oregon State Beavers -4500 — no lean",
-        "why": "Past the control band at an unusable price, with a letdown spot after Monday's 83-81 escape and the market drifting toward the dog."
-       }
-      ],
-      "matchup_notes": [
-       "Oregon State Beavers 92.0 ppg vs Cleveland State Vikings allowing 75.0",
-       "Cleveland State Vikings 74.0 ppg vs Oregon State Beavers allowing 74.2",
-       "season margin Oregon State Beavers +17.8 vs Cleveland State Vikings -1.0"
-      ],
-      "ml_away": "+2000",
-      "ml_home": "-4500",
-      "neutral": false,
-      "notes": [],
-      "screen_score": 20,
-      "spread": 22.5,
-      "spread_home": -22.5,
-      "spread_open_home": -23.5,
-      "status": "STATUS_SCHEDULED",
-      "tip_et": "9:30 PM ET",
-      "tip_iso": "2026-12-17T21:30:00-05:00",
-      "total": 157.5,
-      "venue": "Gill Coliseum"
-     }
-    ],
+    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
+    "games": [],
     "label": "College Basketball",
-    "qualified": 5,
-    "screened": 18
+    "qualified": 0,
+    "screened": 0
    },
    "cfb": {
-    "empty_note": "No college football games today.",
+    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
     "games": [],
     "label": "College Football",
     "qualified": 0,
@@ -749,135 +307,127 @@
   }
  },
  "daily": {
-  "date": "Dec 17, 2026",
+  "date": "Dec 18, 2026",
   "groups": [
    {
-    "emptyNote": "No Top 10 rows qualify today.",
+    "emptyNote": "No football games today.",
     "label": "Football",
     "rows": [],
     "sport": "football"
    },
    {
-    "emptyNote": "No Top-prop or board rows qualify today.",
+    "emptyNote": "No hockey games today.",
     "label": "Hockey",
-    "rows": [
-     {
-      "copy": "Alex Ovechkin over 1.5 shots on goal (-186)",
-      "fair": 0.78,
-      "game": "DET @ WSH",
-      "light": "GREEN",
-      "line": "o1.5",
-      "market": "SOG",
-      "note": "3.0 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.570]",
-      "player": "Alex Ovechkin",
-      "price": "-186",
-      "sport": "hockey",
-      "team": "WSH",
-      "tier": ""
-     },
-     {
-      "copy": "Kirill Marchenko over 1.5 shots on goal (-171)",
-      "fair": 0.756,
-      "game": "TOR @ NJD",
-      "light": "GREEN",
-      "line": "o1.5",
-      "market": "SOG",
-      "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.536]",
-      "player": "Kirill Marchenko",
-      "price": "-171",
-      "sport": "hockey",
-      "team": "TOR",
-      "tier": ""
-     },
-     {
-      "copy": "Evgeni Malkin over 1.5 shots on goal (-145)",
-      "fair": 0.711,
-      "game": "LAK @ PIT",
-      "light": "YELLOW",
-      "line": "o1.5",
-      "market": "SOG",
-      "note": "2.6 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.477]",
-      "player": "Evgeni Malkin",
-      "price": "-145",
-      "sport": "hockey",
-      "team": "PIT",
-      "tier": ""
-     }
-    ],
+    "rows": [],
     "sport": "hockey"
    },
    {
-    "emptyNote": "No Top 10 rows qualified tonight — all 6 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
+    "emptyNote": "No NBA games scouted for today.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
    },
    {
-    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
+    "emptyNote": "No soccer games today.",
     "label": "Soccer",
-    "rows": [
-     {
-      "copy": "Folarin Balogun anytime goalscorer (AS Monaco vs Lincoln Red Imps) — 🔥 tier",
-      "fair": null,
-      "game": "AS Monaco vs Lincoln Red Imps",
-      "light": "",
-      "line": "",
-      "market": "anytime goalscorer",
-      "note": "Analyst est. ~55% — highest-conviction tier",
-      "player": "Folarin Balogun",
-      "price": "",
-      "sport": "soccer",
-      "team": "AS Monaco",
-      "tier": "🔥"
-     },
-     {
-      "copy": "none BTTS Yes (STRONG)",
-      "fair": null,
-      "game": "none",
-      "light": "",
-      "line": "",
-      "market": "BTTS Yes",
-      "note": "STRONG BTTS — highest-conviction tier",
-      "player": "",
-      "price": "",
-      "sport": "soccer",
-      "team": "",
-      "tier": "STRONG"
-     },
-     {
-      "copy": "Jaylan Hankins GK saves HIGH (AS Monaco vs Lincoln Red Imps) — 🔥 tier",
-      "fair": null,
-      "game": "AS Monaco vs Lincoln Red Imps",
-      "light": "",
-      "line": "",
-      "market": "GK saves HIGH",
-      "note": "GK saves HIGH — highest-conviction tier",
-      "player": "Jaylan Hankins",
-      "price": "",
-      "sport": "soccer",
-      "team": "Lincoln Red Imps",
-      "tier": "🔥"
-     }
-    ],
+    "rows": [],
     "sport": "soccer"
    }
   ],
-  "totalRows": 6
+  "totalRows": 0
  },
  "deepDives": [],
  "dna": {
-  "date": "2026-12-17",
-  "dateExcluded": [],
+  "date": "2026-12-18",
+  "dateExcluded": [
+   {
+    "game": "DAL @ PHI",
+    "line": "o25.5",
+    "market": "PTS",
+    "player": "Cooper Flagg",
+    "price": -160,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Lock Party",
+    "sport": "nba",
+    "team": "DAL"
+   },
+   {
+    "game": "DAL @ PHI",
+    "line": "o10.5",
+    "market": "PRA",
+    "player": "Kentavious Caldwell-Pope",
+    "price": 130,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Lock Party",
+    "sport": "nba",
+    "team": "PHI"
+   },
+   {
+    "game": "DET@WSH",
+    "line": "",
+    "market": "Boone Jenner anytime goalscorer",
+    "player": "Boone Jenner",
+    "price": 275,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Risk",
+    "sport": "hockey",
+    "team": "WSH"
+   },
+   {
+    "game": "LAK@PIT",
+    "line": "",
+    "market": "Trevor Moore anytime goalscorer",
+    "player": "Trevor Moore",
+    "price": 350,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Risk",
+    "sport": "hockey",
+    "team": "LAK"
+   },
+   {
+    "game": "TOR@NJD",
+    "line": "",
+    "market": "Luke Hughes anytime goalscorer",
+    "player": "Luke Hughes",
+    "price": 350,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Risk",
+    "sport": "hockey",
+    "team": "NJD"
+   },
+   {
+    "game": "SEA@CBJ",
+    "line": "",
+    "market": "Brandon Montour anytime goalscorer",
+    "player": "Brandon Montour",
+    "price": 325,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Risk",
+    "sport": "hockey",
+    "team": "SEA"
+   },
+   {
+    "game": "DAL@EDM",
+    "line": "",
+    "market": "Vasily Podkolzin anytime goalscorer",
+    "player": "Vasily Podkolzin",
+    "price": 300,
+    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
+    "section": "Risk",
+    "sport": "hockey",
+    "team": "EDM"
+   }
+  ],
   "meta": {
    "bandoGroups": 0,
-   "note": "DNA rebuilt 2026-12-17: Today 1 value slip(s), 0 Bando group(s), 8 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
-   "riskLegs": 8,
+   "note": "DNA rebuilt 2026-12-18: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
+   "riskLegs": 0,
    "today": {
     "bandoGroups": 0,
-    "riskLegs": 8,
-    "valueSlips": 1
+    "riskLegs": 0,
+    "valueSlips": 0
    },
-   "valueSlips": 1,
+   "valueSlips": 0,
    "week": {
     "bandoGroups": 0,
     "riskLegs": 0,
@@ -887,211 +437,26 @@
   "today": {
    "bando": {
     "excluded": [
-     "1 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
-     "4 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "Jack Hughes anytime goal @ +110 (Goals) — independence check: same game as Kirill Marchenko (TOR @ NJD) — shared game script",
-     "Auston Matthews anytime goal @ +165 (Goals) — independence check: teammates with Kirill Marchenko in TOR @ NJD — same team, same game",
-     "Connor McDavid anytime goal @ +120 (Goals) — independence check: same game as Jason Robertson (DAL @ EDM) — shared game script",
-     "Timo Meier anytime goal @ +150 (Goals) — independence check: same game as Kirill Marchenko (TOR @ NJD) — shared game script",
-     "Alex DeBrincat anytime goal @ +150 (Goals) — independence check: same game as Alex Ovechkin (DET @ WSH) — shared game script",
-     "Wyatt Johnston anytime goal @ +185 (All-Star) — independence check: teammates with Jason Robertson in DAL @ EDM — same team, same game",
-     "Alex Ovechkin SOG o1.5 @ -175 (Top Props) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
-     "Kirill Marchenko SOG o1.5 @ -140 (Top Props) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
-     "Jason Robertson anytime goal @ +135 (Goals) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "11 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
+     "4 STRONG / fire soccer reads have no book price and are excluded from the Bando"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
    },
    "risk": {
-    "legs": [
-     {
-      "book": "Hard Rock",
-      "bookLine": "DEN -4.5 · ATL ML +155 (Hard Rock)",
-      "copy": "ATL moneyline (+155)",
-      "date": "2026-12-17",
-      "game": "ATL @ DEN",
-      "kind": "model-vs-book",
-      "label": "ATL moneyline",
-      "modelLine": "DEN +7.2 (proj 124–116)",
-      "player": "ATL",
-      "price": 155,
-      "reason": "The model projects ATL to win 124–116 (by 7.2) while the book has ATL as a 4.5-point underdog — ATL moneyline is +155. The model's only listed matchup edge leans the home side's way. Out tonight: Jalen Johnson (ATL, out); CJ McCollum (ATL, out); Aaron Gordon (DEN, out); Bruce Brown (DEN, out). This is a disagreement, not a lean.",
-      "sport": "nba",
-      "team": "ATL"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "PHI -7.5 · DAL ML +250 (Hard Rock)",
-      "copy": "DAL moneyline (+250)",
-      "date": "2026-12-17",
-      "game": "DAL @ PHI",
-      "kind": "model-vs-book",
-      "label": "DAL moneyline",
-      "modelLine": "PHI +7.1 (proj 118–111)",
-      "player": "DAL",
-      "price": 250,
-      "reason": "The model projects DAL to win 118–111 (by 7.1) while the book has DAL as a 7.5-point underdog — DAL moneyline is +250. The model's only listed matchup edge leans the home side's way. This is a disagreement, not a lean.",
-      "sport": "nba",
-      "team": "DAL"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "POR -2.5 · IND ML +110 (Hard Rock)",
-      "copy": "IND moneyline (+110)",
-      "date": "2026-12-17",
-      "game": "POR @ IND",
-      "kind": "model-vs-book",
-      "label": "IND moneyline",
-      "modelLine": "IND -2.8 (proj 113–116)",
-      "player": "IND",
-      "price": 110,
-      "reason": "The model projects IND to win 113–116 (by 2.8) while the book has IND as a 2.5-point underdog — IND moneyline is +110. The model's own matchup edges all lean the away side's way. This is a disagreement, not a lean.",
-      "sport": "nba",
-      "team": "IND"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "anytime goal @ +275 (Hard Rock)",
-      "copy": "Boone Jenner anytime goalscorer (+275)",
-      "date": "2026-12-17",
-      "game": "DET@WSH",
-      "kind": "form-matchup",
-      "label": "Boone Jenner anytime goalscorer",
-      "modelLine": "Long Shots · share 0.429 · L10 7 goals · 2.71 SOG/g · opp GA 14 (soft)",
-      "player": "Boone Jenner",
-      "price": 275,
-      "reason": "Long Shot anytime goal at +275 — 7 goals in his last 10 (5 in last 5); facing the 14th-worst goals-against defense; scoring in 42.9% of his games, 2.71 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 20.3% vs 9.8% last season — hot shooting, may not hold.",
-      "sport": "hockey",
-      "team": "WSH"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "anytime goal @ +350 (Hard Rock)",
-      "copy": "Trevor Moore anytime goalscorer (+350)",
-      "date": "2026-12-17",
-      "game": "LAK@PIT",
-      "kind": "form-matchup",
-      "label": "Trevor Moore anytime goalscorer",
-      "modelLine": "Long Shots · share 0.280 · L10 5 goals · 2.14 SOG/g · opp GA 9 (soft)",
-      "player": "Trevor Moore",
-      "price": 350,
-      "reason": "Long Shot anytime goal at +350 — 5 goals in his last 10 (3 in last 5); facing the 9th-worst goals-against defense; scoring in 28% of his games, 2.14 shots/game. High risk by design: the section hits about 1 in 4.",
-      "sport": "hockey",
-      "team": "LAK"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "anytime goal @ +350 (Hard Rock)",
-      "copy": "Luke Hughes anytime goalscorer (+350)",
-      "date": "2026-12-17",
-      "game": "TOR@NJD",
-      "kind": "form-matchup",
-      "label": "Luke Hughes anytime goalscorer",
-      "modelLine": "Long Shots · share 0.258 · L10 5 goals · 2.0 SOG/g · opp GA 2 (soft)",
-      "player": "Luke Hughes",
-      "price": 350,
-      "reason": "Long Shot anytime goal at +350 — 5 goals in his last 10 (2 in last 5); facing the 2nd-worst goals-against defense; scoring in 25.8% of his games, 2.00 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 15.9% vs 4.0% last season — hot shooting, may not hold.",
-      "sport": "hockey",
-      "team": "NJD"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "anytime goal @ +325 (Hard Rock)",
-      "copy": "Brandon Montour anytime goalscorer (+325)",
-      "date": "2026-12-17",
-      "game": "SEA@CBJ",
-      "kind": "form-matchup",
-      "label": "Brandon Montour anytime goalscorer",
-      "modelLine": "Long Shots · share 0.250 · L10 5 goals · 1.71 SOG/g · opp GA 16 (soft)",
-      "player": "Brandon Montour",
-      "price": 325,
-      "reason": "Long Shot anytime goal at +325 — 5 goals in his last 10 (5 in last 5); facing the 16th-worst goals-against defense; scoring in 25% of his games, 1.71 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 15.4% vs 6.3% last season — hot shooting, may not hold.",
-      "sport": "hockey",
-      "team": "SEA"
-     },
-     {
-      "book": "Hard Rock",
-      "bookLine": "anytime goal @ +300 (Hard Rock)",
-      "copy": "Vasily Podkolzin anytime goalscorer (+300)",
-      "date": "2026-12-17",
-      "game": "DAL@EDM",
-      "kind": "form-matchup",
-      "label": "Vasily Podkolzin anytime goalscorer",
-      "modelLine": "Long Shots · share 0.394 · L10 5 goals · 2.14 SOG/g · opp GA 31",
-      "player": "Vasily Podkolzin",
-      "price": 300,
-      "reason": "Long Shot anytime goal at +300 — 5 goals in his last 10 (3 in last 5); scoring in 39.4% of his games, 2.14 shots/game. High risk by design: the section hits about 1 in 4. Note: sh% 25.8% — hot shooting, may not hold.",
-      "sport": "hockey",
-      "team": "EDM"
-     }
-    ],
-    "note": "8 risk setups identified today — model-vs-book disagreements, form-and-matchup spots, and long-shot streak/matchup spots. These are NOT leans and NOT picks we endorse. Higher risk, bigger reward — read the reason on each one and judge it yourself."
+    "legs": [],
+    "note": "No risk setups identified today — the model and the book agree everywhere that matters, and no form-and-matchup or long-shot spot cleared the bar. Nothing padded."
    },
    "value": {
     "excluded": [
      "Nikola Jokić PRA o35.5 @ -1000 (Lock Party, fails -200 cap)",
      "Donovan Clingan PTS o9.5 @ -210 (Lock Party, fails -200 cap)",
      "Ivica Zubac PTS o10.5 @ -300 (Lock Party, fails -200 cap)",
-     "Kentavious Caldwell-Pope PRA o10.5 @ +130 (Lock Party) — independence check: same game as Cooper Flagg (DAL @ PHI) — shared game script"
+     "Alex Ovechkin SOG o1.5 (hockey Top Props, no book price)",
+     "Kirill Marchenko SOG o1.5 (hockey Top Props, no book price)"
     ],
-    "note": "1 value slip built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
-    "slips": [
-     {
-      "dec": 4.378,
-      "label": "DNA Value Slip 1",
-      "legs": [
-       {
-        "anchor": "Lock Party · fair_p 0.382 · L15 8/15 (avg 27.27)",
-        "book": "Hard Rock",
-        "copy": "Cooper Flagg over 25.5 points (-160)",
-        "date": "2026-12-17",
-        "fair": 0.382,
-        "game": "DAL @ PHI",
-        "line": "o25.5",
-        "market": "PTS",
-        "note": "L15 avg 27.27, 8/15 over the line",
-        "player": "Cooper Flagg",
-        "price": -160,
-        "section": "Lock Party",
-        "sport": "nba",
-        "team": "DAL"
-       },
-       {
-        "anchor": "Top Props GREEN · fair 0.780 · L10 1 goals · 0.57 SOG/g · opp GA #14 (soft)",
-        "book": "Hard Rock",
-        "copy": "Alex Ovechkin over 1.5 shots on goal (-175)",
-        "date": "2026-12-17",
-        "fair": 0.78,
-        "game": "DET @ WSH",
-        "line": "o1.5",
-        "market": "SOG",
-        "note": "3.0 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.570]",
-        "player": "Alex Ovechkin",
-        "price": -175,
-        "section": "Top Props",
-        "sport": "hockey",
-        "team": "WSH"
-       },
-       {
-        "anchor": "Top Props GREEN · fair 0.756 · L10 2 goals · 2.00 SOG/g · opp GA #15 (soft)",
-        "book": "Hard Rock",
-        "copy": "Kirill Marchenko over 1.5 shots on goal (-140)",
-        "date": "2026-12-17",
-        "fair": 0.756,
-        "game": "TOR @ NJD",
-        "line": "o1.5",
-        "market": "SOG",
-        "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.536]",
-        "player": "Kirill Marchenko",
-        "price": -140,
-        "section": "Top Props",
-        "sport": "hockey",
-        "team": "TOR"
-       }
-      ],
-      "price": 338
-     }
-    ]
+    "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
+    "slips": []
    }
   },
   "week": {
@@ -1275,7 +640,6 @@
   ]
  ],
  "flags": [
-  "🔄 TNF INACTIVES Dec 17 ~6:45 PM ET (SF @ LAC 8:15 PM): Samuel, Evans, Greenlaw, Puni all ACTIVE for SF (Lenoir inactive) — Samuel slip leg stands, no longer conditional, just-injured caution, no GREEN upgrade. LAC: Tre' Harris INACTIVE (reverses 'expects to play'), Vidal/Henley inactive as known, Derwin James Jr. active off IR — SF short-area caution stands. Numbers not re-run. | ICE LOCK Dec 17 6:31 PM ET (CAR@UTA): CAR goalie change — Brandon Bussi starts, replacing scout-expected Pyotr Kochetkov; back to model-projected starter, uncertainty removed, numbers not re-run. Vejmelka (UTA) confirmed unchanged; Sergachev OUT already known at scout. Heat check: no flag. | TNF LOCK Dec 17 6:21 PM ET (SF @ LAC 8:15 PM): pipeline re-run with --refresh-injuries — Vidal OUT now in model, Hampton 16.1→18.8 att / 64.8→75.8 yds, 77.1% carries, concentration caution; SSA slip now Hampton rush_yds o64.5 + Kittle anytime TD, price-needed +165 (model-only, odds quota skipped). QBs verified Purdy vs Herbert (pipeline Uiagalelei→Herbert flag applied). Evans/Samuel anticipated to suit up (Rapoport 6 PM) but QUESTIONABLE until official inactives ~6:45 PM; Derwin James activated from IR, still questionable; Tre' Harris expects to play. | LIVE BOARD Dec 17 ~6:22 PM ET: College Illinois State @ Murray State live H1 (Murray 21-18, 11:38 left at check); Kucherov expected to return for TBL vs CGY after 7 missed (NHL.com projected L1) - just-injured cap, no GREEN, no Kucherov leg carded (excluded at scout), TBL teammate context up / CGY matchup tougher, numbers not re-run; Samuel + Evans anticipated to suit up per Rapoport 6:00 PM ET but still QUESTIONABLE until official inactives ~6:45 PM ET, Samuel leg stays conditional. | ICE LOCK Dec 17 5:01 PM ET (TOR@NJD): both starters still expected/unconfirmed — Stolarz (TOR) and Hellebuyck (NJD, differs from projected Jake Allen); goalie edges provisional, numbers not re-run. Heat check: no flag. | ICE LOCK Dec 17 4:31 PM ET (5 games 7 PM: STL@BOS, CGY@TBL, LAK@PIT, DET@WSH, SEA@CBJ): Pastrnak ACTIVATED off IR, expected back top line/PP1 with managed TOI (supersedes scout OUT; just-injured cap - at most strong YELLOW, no GREEN, numbers not re-run); McCann activated from IR / NHL projected L1 could return after 21 missed (lock feed still lists OUT - treat as possible return, capped, no clean leg); Hofer (STL) + Grubauer (SEA) still expected/unconfirmed at lock; other 3 games confirmed no changes. Heat check: no flags. | TNF LOCK Dec 17 ~4 PM ET (SF @ LAC 8:15 PM): Lenoir OUT; Evans/Samuel/Puni/Greenlaw QUESTIONABLE (Samuel slip leg conditional, inactives ~6:45 PM); Vidal/Henley OUT (Hampton concentrated); Derwin James QUESTIONABLE IR-return. TNF tab preview replaced with full special analysis + authored slip. Numbers not re-run beyond book-line repricing. | SOCCER LOCK Dec 17 2:04 PM ET (official XIs, 18 UECL games 3:00 PM ET): Krstovic BENCH (Scamacca starts) - LEAN scorer dead, De Ketelaere bench; Gloukh BENCH - assist anchor dead, Arokodare STRONG starts/firms; Kostoulas BENCH (Rutter starts); Sensi OUT of XI (Solet starts); Billing BENCH. Confirmed starters stand: Balogun fire, Adel STRONG, Pau Victor LEAN (Barisic bench), Lele, Castro; von Ballmoos STARTS (illness resolved), Baiaram STARTS. Earlier 12:34 Terrats/Salah/Fabinho/Golovin/Fati already applied. Analyst tiers, numbers not re-run. | SOCCER LOCK Dec 17 12:34 PM ET (UECL MD6, 18 games 3:00 PM ET, official XIs ~2:00 PM ET not yet out): Terrats OUT confirmed (did not travel, Getafe; Mangala also out) - cap removed from Arokodare STRONG, Ajax reads firmer, BTTS shades no, Soria saves HIGH stands; Salah AND Fabinho OUT club-confirmed (Trabzonspor) - Zvezda weak LEAN + draw LIVE firmer, BTTS LEAN YES capped; Golovin not fit / Vanderson out / Fati ineligible (Monaco) - Fati scorer candidate dead, Balogun fire stands XI-conditional; Atalanta probable XIs lean Scamacca over Krstovic - Krstovic LEAN stays XI-conditional, unresolved. Earlier scout pass stands: Matanovic OUT, Weghorst+7 out, Cornelius OUT, Brunner out, Pennanen suspended, Cedidla doubtful, von Ballmoos illness. Analyst tiers, numbers not re-run. | HOOPS SCOUT Dec 17 1:20 PM ET (3 games): availability gate excluded all OUT/questionable names before carding (Jaylen Brown + Dean Wade questionable PHI held out by gate, Jrue Holiday doubtful POR out, Jalen Johnson + CJ McCollum out ATL, P.J. Washington out DAL, Shaedon Sharpe out POR, Spencer Jones out DEN) - no carded prop sits on an affected player, so no light downgrade/rebuild needed; Jokić GREEN stands. Numbers are scout-run with gate applied. | ICE SCOUT Dec 17 1:22 PM ET (8 games): availability gate excluded OUT/DTD key skaters before carding (Pastrnak, Hagel, Chychrun, McCann, Duchene, Hyman, Sergachev OUT; Robert Thomas + Kucherov day-to-day gametime) - no carded Ice prop sits on them; downgrade entries added so any stale DNA/Daily leg on those names cannot present clean. Goalie changes vs projection flagged per game (Hildeby, Murashov, Postava, Talbot, DeSmith, Levi confirmed; Grubauer, Hellebuyck, Kochetkov expected). Numbers are scout-run with gate applied; no re-priced fair_p fabricated.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -3200,986 +2564,8 @@
    "Nikita Kucherov (TBL) is a game-time decision.",
    "Joel Hofer (STL), Philipp Grubauer (SEA), Anthony Stolarz (TOR) and C. Hellebuyck (NJD) still expected-only in net — not confirmed."
   ],
-  "longshots": [
-   {
-    "book": "Hard Rock",
-    "cautions": [
-     "⚠️ Jakob Chychrun OUT flag"
-    ],
-    "fire": 1,
-    "flag": "",
-    "frac2": 0.75,
-    "g": "DET@WSH",
-    "goals": 13,
-    "gp": 28,
-    "ha": "H",
-    "inPlay": false,
-    "l10": 7,
-    "l10a": 2,
-    "l10g": 7,
-    "l5a": 0,
-    "l5aw": 0,
-    "l5g": 5,
-    "l5gw": 4,
-    "l5n": 5,
-    "l5s": 13,
-    "l5s2": 5,
-    "light": "GREEN",
-    "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +275 Hard Rock (Dec 17 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-    "oppGA": 14,
-    "oppGoalie": "Michal Postava",
-    "oppGoalieSv": null,
-    "oppSoft": true,
-    "player": "Boone Jenner",
-    "pos": "C",
-    "price": 275,
-    "sh": 0.203,
-    "shFlag": "sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-    "share": 0.429,
-    "sog7": 2.71,
-    "sog_g": 2.29,
-    "team": "WSH",
-    "vol": "HIGH"
-   },
-   {
-    "book": "Hard Rock",
-    "cautions": [
-     "⚠️ Zach Hyman OUT flag"
-    ],
-    "fire": 1,
-    "flag": "",
-    "frac2": 0.606,
-    "g": "DAL@EDM",
-    "goals": 17,
-    "gp": 33,
-    "ha": "H",
-    "inPlay": false,
-    "l10": 5,
-    "l10a": 4,
-    "l10g": 5,
-    "l5a": 1,
-    "l5aw": 1,
-    "l5g": 3,
-    "l5gw": 2,
-    "l5n": 5,
-    "l5s": 13,
-    "l5s2": 4,
-    "light": "GREEN",
-    "note": "G 17 · GP 33 · scored in 39% of games · L10 5 · 2.00 SOG/gm (≥2 SOG in 61% of games) · sh 25.8% · +300 Hard Rock (Dec 17 pull) · ⚠️ sh% 25.8% — hot shooting, may not hold",
-    "oppGA": 31,
-    "oppGoalie": "Casey DeSmith",
-    "oppGoalieSv": 0.907,
-    "oppSoft": false,
-    "player": "Vasily Podkolzin",
-    "pos": "R",
-    "price": 300,
-    "sh": 0.258,
-    "shFlag": "sh% 25.8% — hot shooting, may not hold",
-    "share": 0.394,
-    "sog7": 2.14,
-    "sog_g": 2.0,
-    "team": "EDM",
-    "vol": "HIGH"
-   },
-   {
-    "book": "Hard Rock",
-    "fire": 1,
-    "flag": "",
-    "frac2": 0.64,
-    "g": "LAK@PIT",
-    "goals": 7,
-    "gp": 25,
-    "ha": "A",
-    "inPlay": false,
-    "l10": 5,
-    "l10a": 1,
-    "l10g": 5,
-    "l5a": 1,
-    "l5aw": 1,
-    "l5g": 3,
-    "l5gw": 3,
-    "l5n": 5,
-    "l5s": 8,
-    "l5s2": 3,
-    "light": "GREEN",
-    "note": "G 7 · GP 25 · scored in 28% of games · L10 5 · 2.08 SOG/gm (≥2 SOG in 64% of games) · sh 13.5% · +350 Hard Rock (Dec 17 pull)",
-    "oppGA": 9,
-    "oppGoalie": "Sergei Murashov",
-    "oppGoalieSv": null,
-    "oppSoft": true,
-    "player": "Trevor Moore",
-    "pos": "L",
-    "price": 350,
-    "sh": 0.135,
-    "shFlag": "",
-    "share": 0.28,
-    "sog7": 2.14,
-    "sog_g": 2.08,
-    "team": "LAK",
-    "vol": "HIGH"
-   },
-   {
-    "book": "Hard Rock",
-    "fire": 1,
-    "flag": "",
-    "frac2": 0.677,
-    "g": "TOR@NJD",
-    "goals": 11,
-    "gp": 31,
-    "ha": "H",
-    "inPlay": false,
-    "l10": 5,
-    "l10a": 2,
-    "l10g": 5,
-    "l5a": 2,
-    "l5aw": 2,
-    "l5g": 2,
-    "l5gw": 1,
-    "l5n": 5,
-    "l5s": 11,
-    "l5s2": 4,
-    "light": "GREEN",
-    "note": "Defenseman — G 11 · GP 31 · scored in 26% of games · L10 5 · 2.23 SOG/gm (≥2 SOG in 68% of games) · sh 15.9% · +350 Hard Rock (Dec 17 pull) · ⚠️ sh% 15.9% vs 4.0% last season — hot shooting, may not hold",
-    "oppGA": 2,
-    "oppGoalie": "Anthony Stolarz",
-    "oppGoalieSv": 0.893,
-    "oppSoft": true,
-    "player": "Luke Hughes",
-    "pos": "D",
-    "price": 350,
-    "sh": 0.159,
-    "shFlag": "sh% 15.9% vs 4.0% last season — hot shooting, may not hold",
-    "share": 0.258,
-    "sog7": 2.0,
-    "sog_g": 2.23,
-    "team": "NJD",
-    "vol": "HIGH"
-   },
-   {
-    "book": "Hard Rock",
-    "cautions": [
-     "⚠️ Jared McCann OUT flag"
-    ],
-    "fire": 1,
-    "flag": "",
-    "frac2": 0.643,
-    "g": "SEA@CBJ",
-    "goals": 8,
-    "gp": 28,
-    "ha": "A",
-    "inPlay": false,
-    "l10": 5,
-    "l10a": 6,
-    "l10g": 5,
-    "l5a": 4,
-    "l5aw": 4,
-    "l5g": 5,
-    "l5gw": 4,
-    "l5n": 5,
-    "l5s": 8,
-    "l5s2": 3,
-    "light": "GREEN",
-    "note": "Defenseman — G 8 · GP 28 · scored in 25% of games · L10 5 · 1.86 SOG/gm (≥2 SOG in 64% of games) · sh 15.4% · +325 Hard Rock (Dec 17 pull) · ⚠️ sh% 15.4% vs 6.3% last season — hot shooting, may not hold",
-    "oppGA": 16,
-    "oppGoalie": "Cam Talbot",
-    "oppGoalieSv": 0.883,
-    "oppSoft": true,
-    "player": "Brandon Montour",
-    "pos": "D",
-    "price": 325,
-    "sh": 0.154,
-    "shFlag": "sh% 15.4% vs 6.3% last season — hot shooting, may not hold",
-    "share": 0.25,
-    "sog7": 1.71,
-    "sog_g": 1.86,
-    "team": "SEA",
-    "vol": "HIGH"
-   }
-  ],
-  "longshotsMeta": {
-   "criteria": "Tightened Dec 14 (Fresh): GREEN (share>=35% or L10>=5) AND (SOG/g>=2.0 or defenseman), from the Wide pool. Dec 10-13: tightened 4/17 (23.5%) vs Wide 6/72 played (8.1%). Small sample; grading to 20 slates. Empty is honest, never padded.",
-   "date": "2026-12-17",
-   "dropped": [
-    {
-     "player": "Evgeni Malkin",
-     "reason": "price +185 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Kris Letang",
-     "reason": "+475 needs share >= 0.30 (has 0.10)"
-    },
-    {
-     "player": "Sidney Crosby",
-     "reason": "price +175 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Jordan Eberle",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Charlie Coyle",
-     "reason": "price +195 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Zach Hyman",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Bryan Rust",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Nikita Kucherov",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Rickard Rakell",
-     "reason": "price +150 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Colton Parayko",
-     "reason": "+575 needs share >= 0.30 (has 0.10)"
-    },
-    {
-     "player": "Connor Brown",
-     "reason": "price +225 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Nick Paul",
-     "reason": "+425 needs share >= 0.30 (has 0.13)"
-    },
-    {
-     "player": "Jake Guentzel",
-     "reason": "price +-120 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Pavel Buchnevich",
-     "reason": "price +230 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "J.T. Compher",
-     "reason": "+500 needs share >= 0.30 (has 0.23)"
-    },
-    {
-     "player": "Elias Lindholm",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Leon Draisaitl",
-     "reason": "price +130 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Nikolaj Ehlers",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Nick Schmaltz",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Alex Tuch",
-     "reason": "price +165 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "David Pastrnak",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Jared McCann",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Adrian Kempe",
-     "reason": "price +155 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Pavel Zacha",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Connor McDavid",
-     "reason": "price +120 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Timo Meier",
-     "reason": "price +150 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Mikko Rantanen",
-     "reason": "price +190 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Sebastian Aho",
-     "reason": "price +135 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Zach Werenski",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Artemi Panarin",
-     "reason": "price +150 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Auston Matthews",
-     "reason": "price +165 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Alex DeBrincat",
-     "reason": "price +150 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Clayton Keller",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Pierre-Luc Dubois",
-     "reason": "price +240 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Mikhail Sergachev",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Brandon Hagel",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Nico Hischier",
-     "reason": "price +165 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Jason Robertson",
-     "reason": "price +135 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Miro Heiskanen",
-     "reason": "+475 needs share >= 0.30 (has 0.29)"
-    },
-    {
-     "player": "Sean Walker",
-     "reason": "+475 needs share >= 0.30 (has 0.20)"
-    },
-    {
-     "player": "Joel Farabee",
-     "reason": "price +195 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Andrei Svechnikov",
-     "reason": "price +135 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Pontus Holmberg",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Martin Pospisil",
-     "reason": "+425 needs share >= 0.30 (has 0.17)"
-    },
-    {
-     "player": "Jack Hughes",
-     "reason": "price +110 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Nick Robertson",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Ilya Mikheyev",
-     "reason": "price +230 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Arseny Gritsyuk",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Dylan Holloway",
-     "reason": "price +195 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Lucas Raymond",
-     "reason": "price +220 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Jake Neighbours",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Justin Barron",
-     "reason": "+475 needs share >= 0.30 (has 0.18)"
-    },
-    {
-     "player": "Quinton Byfield",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "JJ Peterka",
-     "reason": "price +195 below +250 floor (Pinnacle)"
-    },
-    {
-     "player": "Luke Evangelista",
-     "reason": "price +230 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Alex Laferriere",
-     "reason": "price +185 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Kent Johnson",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Matty Beniers",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Dylan Guenther",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Logan Stankoven",
-     "reason": "price +190 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Mackie Samoskevich",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Matt Coronato",
-     "reason": "price +200 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Matthew Knies",
-     "reason": "price +175 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Mason McTavish",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Wyatt Johnston",
-     "reason": "price +185 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Jackson Blake",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Conor Geekie",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Logan Cooley",
-     "reason": "price +170 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Simon Nemec",
-     "reason": "+500 needs share >= 0.30 (has 0.09)"
-    },
-    {
-     "player": "Fraser Minten",
-     "reason": "price +210 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Jimmy Snuggerud",
-     "reason": "price +145 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Adam Fantilli",
-     "reason": "price +180 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Dalibor Dvorsky",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Ryan Leonard",
-     "reason": "price +195 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Cole Hutson",
-     "reason": "price +220 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "James Hagens",
-     "reason": "price +240 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Ben Kindel",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Robert Thomas",
-     "reason": "no anytime-goal line in pull"
-    },
-    {
-     "player": "Vince Dunn",
-     "reason": "+400 needs share >= 0.30 (has 0.21)"
-    },
-    {
-     "player": "Jakob Chychrun",
-     "reason": "OUT (scout pass)"
-    },
-    {
-     "player": "Viktor Arvidsson",
-     "reason": "price +230 below +250 floor (Hard Rock)"
-    },
-    {
-     "player": "Morgan Geekie",
-     "reason": "price +160 below +250 floor (Hard Rock)"
-    }
-   ],
-   "games": {
-    "CAR@UTA": "FUT",
-    "CGY@TBL": "PRE",
-    "DAL@EDM": "FUT",
-    "DET@WSH": "PRE",
-    "LAK@PIT": "PRE",
-    "SEA@CBJ": "PRE",
-    "STL@BOS": "PRE",
-    "TOR@NJD": "PRE"
-   },
-   "pullBooks": [
-    "Hard Rock",
-    "Pinnacle"
-   ],
-   "pullDate": "2026-12-17",
-   "stages": {
-    "below_floor": 57,
-    "ceiling": 10,
-    "fails_m1": 205,
-    "fails_m2": 52,
-    "fails_m3": 36,
-    "no_price": 9,
-    "out": 6,
-    "pass": 33,
-    "pool": 408,
-    "tightened": 5,
-    "wide": 20
-   },
-   "wideRows": [
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.75,
-     "g": "DET@WSH",
-     "goals": 13,
-     "gp": 28,
-     "inPlay": false,
-     "l10": 7,
-     "light": "GREEN",
-     "note": "G 13 · GP 28 · scored in 43% of games · L10 7 · 2.29 SOG/gm (≥2 SOG in 75% of games) · sh 20.3% · +275 Hard Rock (Dec 17 pull) · ⚠️ sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-     "player": "Boone Jenner",
-     "pos": "C",
-     "price": 275,
-     "sh": 0.203,
-     "shFlag": "sh% 20.3% vs 9.8% last season — hot shooting, may not hold",
-     "share": 0.429,
-     "sog_g": 2.29,
-     "team": "WSH"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.606,
-     "g": "DAL@EDM",
-     "goals": 17,
-     "gp": 33,
-     "inPlay": false,
-     "l10": 5,
-     "light": "GREEN",
-     "note": "G 17 · GP 33 · scored in 39% of games · L10 5 · 2.00 SOG/gm (≥2 SOG in 61% of games) · sh 25.8% · +300 Hard Rock (Dec 17 pull) · ⚠️ sh% 25.8% — hot shooting, may not hold",
-     "player": "Vasily Podkolzin",
-     "pos": "R",
-     "price": 300,
-     "sh": 0.258,
-     "shFlag": "sh% 25.8% — hot shooting, may not hold",
-     "share": 0.394,
-     "sog_g": 2.0,
-     "team": "EDM"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.615,
-     "g": "CAR@UTA",
-     "goals": 11,
-     "gp": 26,
-     "inPlay": false,
-     "l10": 3,
-     "light": "GREEN",
-     "note": "G 11 · GP 26 · scored in 38% of games · L10 3 · 1.85 SOG/gm (≥2 SOG in 62% of games) · sh 22.9% · +350 Hard Rock (Dec 17 pull)",
-     "player": "Mark Jankowski",
-     "pos": "L",
-     "price": 350,
-     "sh": 0.229,
-     "shFlag": "",
-     "share": 0.385,
-     "sog_g": 1.85,
-     "team": "CAR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.64,
-     "g": "LAK@PIT",
-     "goals": 7,
-     "gp": 25,
-     "inPlay": false,
-     "l10": 5,
-     "light": "GREEN",
-     "note": "G 7 · GP 25 · scored in 28% of games · L10 5 · 2.08 SOG/gm (≥2 SOG in 64% of games) · sh 13.5% · +350 Hard Rock (Dec 17 pull)",
-     "player": "Trevor Moore",
-     "pos": "L",
-     "price": 350,
-     "sh": 0.135,
-     "shFlag": "",
-     "share": 0.28,
-     "sog_g": 2.08,
-     "team": "LAK"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.677,
-     "g": "TOR@NJD",
-     "goals": 11,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 5,
-     "light": "GREEN",
-     "note": "Defenseman — G 11 · GP 31 · scored in 26% of games · L10 5 · 2.23 SOG/gm (≥2 SOG in 68% of games) · sh 15.9% · +350 Hard Rock (Dec 17 pull) · ⚠️ sh% 15.9% vs 4.0% last season — hot shooting, may not hold",
-     "player": "Luke Hughes",
-     "pos": "D",
-     "price": 350,
-     "sh": 0.159,
-     "shFlag": "sh% 15.9% vs 4.0% last season — hot shooting, may not hold",
-     "share": 0.258,
-     "sog_g": 2.23,
-     "team": "NJD"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.643,
-     "g": "SEA@CBJ",
-     "goals": 8,
-     "gp": 28,
-     "inPlay": false,
-     "l10": 5,
-     "light": "GREEN",
-     "note": "Defenseman — G 8 · GP 28 · scored in 25% of games · L10 5 · 1.86 SOG/gm (≥2 SOG in 64% of games) · sh 15.4% · +325 Hard Rock (Dec 17 pull) · ⚠️ sh% 15.4% vs 6.3% last season — hot shooting, may not hold",
-     "player": "Brandon Montour",
-     "pos": "D",
-     "price": 325,
-     "sh": 0.154,
-     "shFlag": "sh% 15.4% vs 6.3% last season — hot shooting, may not hold",
-     "share": 0.25,
-     "sog_g": 1.86,
-     "team": "SEA"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.594,
-     "g": "CAR@UTA",
-     "goals": 9,
-     "gp": 32,
-     "inPlay": false,
-     "l10": 5,
-     "light": "GREEN",
-     "note": "G 9 · GP 32 · scored in 25% of games · L10 5 · 1.97 SOG/gm (≥2 SOG in 59% of games) · sh 14.3% · +260 Hard Rock (Dec 17 pull)",
-     "player": "Vincent Trocheck",
-     "pos": "C",
-     "price": 260,
-     "sh": 0.143,
-     "shFlag": "",
-     "share": 0.25,
-     "sog_g": 1.97,
-     "team": "UTA"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.655,
-     "g": "DET@WSH",
-     "goals": 11,
-     "gp": 29,
-     "inPlay": false,
-     "l10": 4,
-     "light": "YELLOW",
-     "note": "G 11 · GP 29 · scored in 34% of games · L10 4 · 2.07 SOG/gm (≥2 SOG in 66% of games) · sh 18.3% · +300 Hard Rock (Dec 17 pull)",
-     "player": "Emmitt Finnie",
-     "pos": "C",
-     "price": 300,
-     "sh": 0.183,
-     "shFlag": "",
-     "share": 0.345,
-     "sog_g": 2.07,
-     "team": "DET"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.714,
-     "g": "TOR@NJD",
-     "goals": 10,
-     "gp": 28,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 10 · GP 28 · scored in 32% of games · L10 2 · 2.54 SOG/gm (≥2 SOG in 71% of games) · sh 14.1% · +325 Hard Rock (Dec 17 pull)",
-     "player": "Jack Roslovic",
-     "pos": "C",
-     "price": 325,
-     "sh": 0.141,
-     "shFlag": "",
-     "share": 0.321,
-     "sog_g": 2.54,
-     "team": "TOR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.586,
-     "g": "DAL@EDM",
-     "goals": 10,
-     "gp": 29,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 10 · GP 29 · scored in 31% of games · L10 2 · 1.83 SOG/gm (≥2 SOG in 59% of games) · sh 18.9% · +275 Hard Rock (Dec 17 pull)",
-     "player": "Roope Hintz",
-     "pos": "C",
-     "price": 275,
-     "sh": 0.189,
-     "shFlag": "",
-     "share": 0.31,
-     "sog_g": 1.83,
-     "team": "DAL"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.667,
-     "g": "DAL@EDM",
-     "goals": 13,
-     "gp": 33,
-     "inPlay": false,
-     "l10": 1,
-     "light": "YELLOW",
-     "note": "Defenseman — G 13 · GP 33 · scored in 30% of games · L10 1 · 2.42 SOG/gm (≥2 SOG in 67% of games) · sh 16.2% · +325 Hard Rock (Dec 17 pull)",
-     "player": "Evan Bouchard",
-     "pos": "D",
-     "price": 325,
-     "sh": 0.163,
-     "shFlag": "",
-     "share": 0.303,
-     "sog_g": 2.42,
-     "team": "EDM"
-    },
-    {
-     "book": "Pinnacle",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.516,
-     "g": "LAK@PIT",
-     "goals": 11,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 3,
-     "light": "YELLOW",
-     "note": "G 11 · GP 31 · scored in 29% of games · L10 3 · 1.74 SOG/gm (≥2 SOG in 52% of games) · sh 20.4% · +300 Pinnacle (Dec 17 pull)",
-     "player": "Tommy Novak",
-     "pos": "C",
-     "price": 300,
-     "sh": 0.204,
-     "shFlag": "",
-     "share": 0.29,
-     "sog_g": 1.74,
-     "team": "PIT"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.581,
-     "g": "TOR@NJD",
-     "goals": 9,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 9 · GP 31 · scored in 29% of games · L10 2 · 1.87 SOG/gm (≥2 SOG in 58% of games) · sh 15.5% · +375 Hard Rock (Dec 17 pull)",
-     "player": "Easton Cowan",
-     "pos": "R",
-     "price": 375,
-     "sh": 0.155,
-     "shFlag": "",
-     "share": 0.29,
-     "sog_g": 1.87,
-     "team": "TOR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.452,
-     "g": "STL@BOS",
-     "goals": 8,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 3,
-     "light": "YELLOW",
-     "note": "Defenseman — G 8 · GP 31 · scored in 26% of games · L10 3 · 1.94 SOG/gm (≥2 SOG in 45% of games) · sh 13.3% · +375 Hard Rock (Dec 17 pull) · ⚠️ sh% 13.3% vs 6.1% last season — hot shooting, may not hold",
-     "player": "Philip Broberg",
-     "pos": "D",
-     "price": 375,
-     "sh": 0.133,
-     "shFlag": "sh% 13.3% vs 6.1% last season — hot shooting, may not hold",
-     "share": 0.258,
-     "sog_g": 1.94,
-     "team": "STL"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.645,
-     "g": "TOR@NJD",
-     "goals": 11,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 0,
-     "light": "YELLOW",
-     "note": "G 11 · GP 31 · scored in 26% of games · L10 0 · 2.39 SOG/gm (≥2 SOG in 65% of games) · sh 14.9% · +260 Hard Rock (Dec 17 pull)",
-     "player": "William Nylander",
-     "pos": "R",
-     "price": 260,
-     "sh": 0.149,
-     "shFlag": "",
-     "share": 0.258,
-     "sog_g": 2.39,
-     "team": "TOR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.619,
-     "g": "TOR@NJD",
-     "goals": 5,
-     "gp": 21,
-     "inPlay": false,
-     "l10": 3,
-     "light": "YELLOW",
-     "note": "G 5 · GP 21 · scored in 24% of games · L10 3 · 2.19 SOG/gm (≥2 SOG in 62% of games) · sh 10.9% · +250 Hard Rock (Dec 17 pull)",
-     "player": "John Tavares",
-     "pos": "C",
-     "price": 250,
-     "sh": 0.109,
-     "shFlag": "",
-     "share": 0.238,
-     "sog_g": 2.19,
-     "team": "TOR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.433,
-     "g": "TOR@NJD",
-     "goals": 8,
-     "gp": 30,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 8 · GP 30 · scored in 23% of games · L10 2 · 1.60 SOG/gm (≥2 SOG in 43% of games) · sh 16.7% · +325 Hard Rock (Dec 17 pull)",
-     "player": "Gavin McKenna",
-     "pos": "L",
-     "price": 325,
-     "sh": 0.167,
-     "shFlag": "",
-     "share": 0.233,
-     "sog_g": 1.6,
-     "team": "TOR"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 1,
-     "flag": "",
-     "frac2": 0.5,
-     "g": "DAL@EDM",
-     "goals": 7,
-     "gp": 26,
-     "inPlay": false,
-     "l10": 4,
-     "light": "YELLOW",
-     "note": "G 7 · GP 26 · scored in 23% of games · L10 4 · 1.85 SOG/gm (≥2 SOG in 50% of games) · sh 14.6% · +375 Hard Rock (Dec 17 pull)",
-     "player": "Colton Dach",
-     "pos": "C",
-     "price": 375,
-     "sh": 0.146,
-     "shFlag": "",
-     "share": 0.231,
-     "sog_g": 1.85,
-     "team": "EDM"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.484,
-     "g": "TOR@NJD",
-     "goals": 8,
-     "gp": 31,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 8 · GP 31 · scored in 23% of games · L10 2 · 1.58 SOG/gm (≥2 SOG in 48% of games) · sh 16.3% · +300 Hard Rock (Dec 17 pull) · ⚠️ sh% 16.3% vs 6.9% last season — hot shooting, may not hold",
-     "player": "Evan Rodrigues",
-     "pos": "C",
-     "price": 300,
-     "sh": 0.163,
-     "shFlag": "sh% 16.3% vs 6.9% last season — hot shooting, may not hold",
-     "share": 0.226,
-     "sog_g": 1.58,
-     "team": "NJD"
-    },
-    {
-     "book": "Hard Rock",
-     "fire": 0,
-     "flag": "",
-     "frac2": 0.789,
-     "g": "TOR@NJD",
-     "goals": 6,
-     "gp": 19,
-     "inPlay": false,
-     "l10": 2,
-     "light": "YELLOW",
-     "note": "G 6 · GP 19 · scored in 21% of games · L10 2 · 2.47 SOG/gm (≥2 SOG in 79% of games) · sh 12.8% · +300 Hard Rock (Dec 17 pull)",
-     "player": "Kirill Marchenko",
-     "pos": "R",
-     "price": 300,
-     "sh": 0.128,
-     "shFlag": "",
-     "share": 0.211,
-     "sog_g": 2.47,
-     "team": "TOR"
-    }
-   ]
-  },
+  "longshots": [],
+  "longshotsMeta": null,
   "meta": {
    "cardStatus": "Dec 17 deep scout loaded · 8 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
@@ -4226,535 +2612,295 @@
   "pointsLeaders": {
    "last5": [
     {
-     "assists": 11,
+     "assists": 10,
      "bothLists": true,
      "games": 5,
      "goals": 0,
-     "gp": 36,
+     "gp": 32,
      "heatingUp": true,
-     "l5Ppg": 2.2,
-     "lastGame": "2026-12-14",
+     "l5Ppg": 2.0,
+     "lastGame": "2026-12-16",
      "player": "Macklin Celebrini",
-     "points": 11,
+     "points": 10,
      "pos": "C",
-     "ppg": 2.2,
-     "seasonPpg": 1.417,
+     "ppg": 2.0,
+     "seasonPpg": 1.375,
      "tag": null,
      "tagSources": [],
      "team": "SJS",
      "tonight": null
     },
     {
-     "assists": 6,
+     "assists": 4,
      "bothLists": false,
      "games": 5,
-     "goals": 5,
-     "gp": 34,
+     "goals": 6,
+     "gp": 31,
      "heatingUp": true,
-     "l5Ppg": 2.2,
-     "lastGame": "2026-12-15",
+     "l5Ppg": 2.0,
+     "lastGame": "2026-12-17",
      "player": "Nico Hischier",
-     "points": 11,
-     "pos": "C",
-     "ppg": 2.2,
-     "seasonPpg": 0.971,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 6,
-     "bothLists": false,
-     "cautions": [
-      "⚠️ Jakob Chychrun OUT flag"
-     ],
-     "games": 5,
-     "goals": 4,
-     "gp": 31,
-     "heatingUp": true,
-     "l5Ppg": 2.0,
-     "lastGame": "2026-12-15",
-     "player": "Cole Hutson",
      "points": 10,
-     "pos": "D",
+     "pos": "C",
      "ppg": 2.0,
-     "seasonPpg": 1.032,
+     "seasonPpg": 0.935,
      "tag": null,
      "tagSources": [],
-     "team": "WSH",
-     "tonight": {
-      "ha": "H",
-      "opp": "DET",
-      "oppGA": 14,
-      "oppSoft": true
-     }
+     "team": "NJD",
+     "tonight": null
     },
     {
-     "assists": 7,
+     "assists": 3,
      "bothLists": true,
      "games": 5,
-     "goals": 3,
-     "gp": 34,
-     "heatingUp": true,
-     "l5Ppg": 2.0,
-     "lastGame": "2026-12-15",
-     "player": "Jack Hughes",
-     "points": 10,
-     "pos": "C",
-     "ppg": 2.0,
-     "seasonPpg": 1.412,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 7,
-     "bothLists": false,
-     "games": 5,
-     "goals": 3,
-     "gp": 31,
-     "heatingUp": true,
-     "l5Ppg": 2.0,
-     "lastGame": "2026-12-15",
-     "player": "Luke Evangelista",
-     "points": 10,
-     "pos": "R",
-     "ppg": 2.0,
-     "seasonPpg": 0.806,
-     "tag": null,
-     "tagSources": [],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 5,
-     "bothLists": false,
-     "games": 5,
-     "goals": 4,
-     "gp": 34,
-     "heatingUp": true,
-     "l5Ppg": 1.8,
-     "lastGame": "2026-12-15",
-     "player": "Arseny Gritsyuk",
-     "points": 9,
-     "pos": "R",
-     "ppg": 1.8,
-     "seasonPpg": 0.912,
-     "tag": null,
-     "tagSources": [],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 4,
-     "bothLists": false,
-     "games": 5,
-     "goals": 5,
+     "goals": 6,
      "gp": 33,
-     "heatingUp": true,
-     "l5Ppg": 1.8,
-     "lastGame": "2026-12-15",
-     "player": "Jackson Blake",
-     "points": 9,
-     "pos": "R",
-     "ppg": 1.8,
-     "seasonPpg": 1.091,
-     "tag": null,
-     "tagSources": [],
-     "team": "CAR",
-     "tonight": {
-      "ha": "A",
-      "opp": "UTA",
-      "oppGA": 22,
-      "oppSoft": false
-     }
-    },
-    {
-     "assists": 4,
-     "bothLists": true,
-     "cautions": [
-      "⚠️ Matt Duchene OUT flag"
-     ],
-     "games": 5,
-     "goals": 5,
-     "gp": 32,
-     "heatingUp": true,
-     "l5Ppg": 1.8,
-     "lastGame": "2026-12-15",
-     "player": "Mikko Rantanen",
-     "points": 9,
-     "pos": "R",
-     "ppg": 1.8,
-     "seasonPpg": 1.312,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "DAL",
-     "tonight": {
-      "ha": "A",
-      "opp": "EDM",
-      "oppGA": 8,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 6,
-     "bothLists": true,
-     "games": 5,
-     "goals": 3,
-     "gp": 33,
-     "heatingUp": true,
-     "l5Ppg": 1.8,
-     "lastGame": "2026-12-15",
-     "player": "Sebastian Aho",
-     "points": 9,
-     "pos": "C",
-     "ppg": 1.8,
-     "seasonPpg": 1.364,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "CAR",
-     "tonight": {
-      "ha": "A",
-      "opp": "UTA",
-      "oppGA": 22,
-      "oppSoft": false
-     }
-    },
-    {
-     "assists": 4,
-     "bothLists": true,
-     "cautions": [
-      "⚠️ Zach Hyman OUT flag"
-     ],
-     "games": 5,
-     "goals": 4,
-     "gp": 36,
      "heatingUp": false,
-     "l5Ppg": 1.6,
-     "lastGame": "2026-12-14",
+     "l5Ppg": 1.8,
+     "lastGame": "2026-12-17",
      "player": "Connor McDavid",
-     "points": 8,
+     "points": 9,
      "pos": "C",
-     "ppg": 1.6,
-     "seasonPpg": 2.083,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board"
-     ],
+     "ppg": 1.8,
+     "seasonPpg": 2.121,
+     "tag": null,
+     "tagSources": [],
      "team": "EDM",
-     "tonight": {
-      "ha": "H",
-      "opp": "DAL",
-      "oppGA": 31,
-      "oppSoft": false
-     }
+     "tonight": null
     },
     {
-     "assists": 5,
-     "bothLists": true,
-     "cautions": [
-      "⚠️ Matt Duchene OUT flag"
-     ],
+     "assists": 8,
+     "bothLists": false,
      "games": 5,
-     "goals": 3,
-     "gp": 32,
+     "goals": 1,
+     "gp": 28,
+     "heatingUp": true,
+     "l5Ppg": 1.8,
+     "lastGame": "2026-12-17",
+     "player": "Luke Evangelista",
+     "points": 9,
+     "pos": "R",
+     "ppg": 1.8,
+     "seasonPpg": 0.821,
+     "tag": null,
+     "tagSources": [],
+     "team": "NJD",
+     "tonight": null
+    },
+    {
+     "assists": 4,
+     "bothLists": false,
+     "games": 5,
+     "goals": 4,
+     "gp": 34,
      "heatingUp": true,
      "l5Ppg": 1.6,
-     "lastGame": "2026-12-15",
-     "player": "Jason Robertson",
+     "lastGame": "2026-12-16",
+     "player": "Ivar Stenberg",
      "points": 8,
      "pos": "L",
      "ppg": 1.6,
-     "seasonPpg": 1.281,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board",
-      "All-Star Picks"
-     ],
-     "team": "DAL",
-     "tonight": {
-      "ha": "A",
-      "opp": "EDM",
-      "oppGA": 8,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 4,
-     "bothLists": false,
-     "games": 5,
-     "goals": 4,
-     "gp": 34,
-     "heatingUp": true,
-     "l5Ppg": 1.6,
-     "lastGame": "2026-12-15",
-     "player": "Luke Hughes",
-     "points": 8,
-     "pos": "D",
-     "ppg": 1.6,
-     "seasonPpg": 0.765,
+     "seasonPpg": 0.706,
      "tag": null,
      "tagSources": [],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    }
-   ],
-   "longshots": [
+     "team": "SJS",
+     "tonight": null
+    },
     {
-     "assists": 4,
+     "assists": 5,
      "bothLists": true,
      "games": 5,
+     "goals": 3,
+     "gp": 33,
+     "heatingUp": false,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-12-17",
+     "player": "Leon Draisaitl",
+     "points": 8,
+     "pos": "C",
+     "ppg": 1.6,
+     "seasonPpg": 1.727,
+     "tag": null,
+     "tagSources": [],
+     "team": "EDM",
+     "tonight": null
+    },
+    {
+     "assists": 4,
+     "bothLists": false,
+     "games": 5,
      "goals": 4,
-     "gp": 34,
+     "gp": 31,
      "heatingUp": true,
      "l5Ppg": 1.6,
-     "lastGame": "2026-12-15",
-     "lsLight": "GREEN",
-     "lsPrice": 350,
+     "lastGame": "2026-12-17",
      "player": "Luke Hughes",
      "points": 8,
      "pos": "D",
      "ppg": 1.6,
-     "seasonPpg": 0.765,
+     "seasonPpg": 0.677,
      "tag": null,
      "tagSources": [],
      "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
+     "tonight": null
     },
     {
-     "assists": 1,
+     "assists": 4,
      "bothLists": false,
-     "cautions": [
-      "⚠️ Jakob Chychrun OUT flag"
-     ],
      "games": 5,
-     "goals": 5,
-     "gp": 31,
+     "goals": 4,
+     "gp": 29,
      "heatingUp": true,
-     "l5Ppg": 1.2,
-     "lastGame": "2026-12-15",
-     "lsLight": "GREEN",
-     "lsPrice": 275,
-     "player": "Boone Jenner",
-     "points": 6,
-     "pos": "C",
-     "ppg": 1.2,
-     "seasonPpg": 0.645,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-12-17",
+     "player": "Mikko Rantanen",
+     "points": 8,
+     "pos": "R",
+     "ppg": 1.6,
+     "seasonPpg": 1.276,
      "tag": null,
      "tagSources": [],
-     "team": "WSH",
-     "tonight": {
-      "ha": "H",
-      "opp": "DET",
-      "oppGA": 14,
-      "oppSoft": true
-     }
+     "team": "DAL",
+     "tonight": null
+    },
+    {
+     "assists": 7,
+     "bothLists": false,
+     "games": 5,
+     "goals": 1,
+     "gp": 26,
+     "heatingUp": true,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-12-14",
+     "player": "Nick Suzuki",
+     "points": 8,
+     "pos": "C",
+     "ppg": 1.6,
+     "seasonPpg": 1.0,
+     "tag": null,
+     "tagSources": [],
+     "team": "MTL",
+     "tonight": null
+    },
+    {
+     "assists": 7,
+     "bothLists": false,
+     "games": 5,
+     "goals": 1,
+     "gp": 22,
+     "heatingUp": true,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-11-25",
+     "player": "Patrick Kane",
+     "points": 8,
+     "pos": "R",
+     "ppg": 1.6,
+     "seasonPpg": 0.818,
+     "tag": null,
+     "tagSources": [],
+     "team": "CHI",
+     "tonight": null
     },
     {
      "assists": 3,
      "bothLists": false,
-     "cautions": [
-      "⚠️ Jared McCann OUT flag"
-     ],
      "games": 5,
-     "goals": 2,
-     "gp": 31,
+     "goals": 5,
+     "gp": 34,
      "heatingUp": true,
-     "l5Ppg": 1.0,
-     "lastGame": "2026-12-15",
-     "lsLight": "GREEN",
-     "lsPrice": 325,
-     "player": "Brandon Montour",
-     "points": 5,
-     "pos": "D",
-     "ppg": 1.0,
-     "seasonPpg": 0.839,
+     "l5Ppg": 1.6,
+     "lastGame": "2026-12-16",
+     "player": "Will Smith",
+     "points": 8,
+     "pos": "C",
+     "ppg": 1.6,
+     "seasonPpg": 0.706,
      "tag": null,
      "tagSources": [],
-     "team": "SEA",
-     "tonight": {
-      "ha": "A",
-      "opp": "CBJ",
-      "oppGA": 16,
-      "oppSoft": true
-     }
+     "team": "SJS",
+     "tonight": null
     },
     {
-     "assists": 0,
+     "assists": 3,
      "bothLists": false,
      "games": 5,
-     "goals": 1,
-     "gp": 29,
-     "heatingUp": false,
-     "l5Ppg": 0.2,
-     "lastGame": "2026-12-15",
-     "lsLight": "GREEN",
-     "lsPrice": 350,
-     "player": "Trevor Moore",
-     "points": 1,
-     "pos": "L",
-     "ppg": 0.2,
-     "seasonPpg": 0.379,
-     "tag": null,
-     "tagSources": [],
-     "team": "LAK",
-     "tonight": {
-      "ha": "A",
-      "opp": "PIT",
-      "oppGA": 9,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 0,
-     "bothLists": false,
-     "cautions": [
-      "⚠️ Zach Hyman OUT flag"
-     ],
-     "games": 5,
-     "goals": 1,
-     "gp": 36,
-     "heatingUp": false,
-     "l5Ppg": 0.2,
-     "lastGame": "2026-12-14",
-     "lsLight": "GREEN",
-     "lsPrice": 300,
-     "player": "Vasily Podkolzin",
-     "points": 1,
+     "goals": 4,
+     "gp": 27,
+     "heatingUp": true,
+     "l5Ppg": 1.4,
+     "lastGame": "2026-12-17",
+     "player": "Alex Laferriere",
+     "points": 7,
      "pos": "R",
-     "ppg": 0.2,
+     "ppg": 1.4,
      "seasonPpg": 0.778,
      "tag": null,
      "tagSources": [],
-     "team": "EDM",
-     "tonight": {
-      "ha": "H",
-      "opp": "DAL",
-      "oppGA": 31,
-      "oppSoft": false
-     }
+     "team": "LAK",
+     "tonight": null
     }
    ],
+   "longshots": [],
    "meta": {
-    "asOf": "2026-12-17T18:30:26",
-    "date": "2026-12-17",
+    "asOf": "2026-12-18T06:02:48",
+    "date": "2026-12-18",
     "gpFloor": 10,
     "l5PoolPointsFloor": 15,
-    "longshotsPool": 5,
-    "source": "NHL API skater summary (same-day cache)",
-    "tagNote": "Tags are today's lights from the anytime-goals board and All-Star Picks only (green wins over yellow); no tag means neither board lights him today.",
-    "tagsFrom": "2026-12-17"
+    "longshotsPool": 0,
+    "source": "desk backtest summary cache (NHL API unreachable)",
+    "tagNote": "No tags yet — tags come from today's anytime-goals board and All-Star Picks once today's Ice scout loads; yesterday's lights are never carried.",
+    "tagsFrom": null
    },
    "season": [
     {
-     "assists": 53,
+     "assists": 51,
      "bothLists": true,
-     "cautions": [
-      "⚠️ Zach Hyman OUT flag"
-     ],
-     "goals": 22,
-     "gp": 36,
+     "goals": 19,
+     "gp": 33,
+     "heatingUp": false,
+     "l5Points": 9,
+     "l5Ppg": 1.8,
+     "player": "Connor McDavid",
+     "points": 70,
+     "pos": "C",
+     "ppg": 2.121,
+     "seasonPpg": 2.121,
+     "tag": null,
+     "tagSources": [],
+     "team": "EDM",
+     "tonight": null
+    },
+    {
+     "assists": 29,
+     "bothLists": true,
+     "goals": 28,
+     "gp": 33,
      "heatingUp": false,
      "l5Points": 8,
      "l5Ppg": 1.6,
-     "player": "Connor McDavid",
-     "points": 75,
-     "pos": "C",
-     "ppg": 2.083,
-     "seasonPpg": 2.083,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "EDM",
-     "tonight": {
-      "ha": "H",
-      "opp": "DAL",
-      "oppGA": 31,
-      "oppSoft": false
-     }
-    },
-    {
-     "assists": 31,
-     "bothLists": false,
-     "cautions": [
-      "⚠️ Zach Hyman OUT flag"
-     ],
-     "goals": 29,
-     "gp": 36,
-     "heatingUp": false,
-     "l5Points": 7,
-     "l5Ppg": 1.4,
      "player": "Leon Draisaitl",
-     "points": 60,
+     "points": 57,
      "pos": "C",
-     "ppg": 1.667,
-     "seasonPpg": 1.667,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
+     "ppg": 1.727,
+     "seasonPpg": 1.727,
+     "tag": null,
+     "tagSources": [],
      "team": "EDM",
-     "tonight": {
-      "ha": "H",
-      "opp": "DAL",
-      "oppGA": 31,
-      "oppSoft": false
-     }
+     "tonight": null
     },
     {
      "assists": 31,
      "bothLists": false,
-     "goals": 21,
-     "gp": 34,
+     "goals": 20,
+     "gp": 33,
      "heatingUp": false,
      "l5Points": 3,
      "l5Ppg": 0.6,
      "player": "Kirill Kaprizov",
-     "points": 52,
+     "points": 51,
      "pos": "L",
-     "ppg": 1.529,
-     "seasonPpg": 1.529,
+     "ppg": 1.545,
+     "seasonPpg": 1.545,
      "tag": null,
      "tagSources": [],
      "team": "MIN",
@@ -4779,198 +2925,147 @@
      "tonight": null
     },
     {
-     "assists": 39,
+     "assists": 36,
      "bothLists": false,
-     "cautions": [
-      "⚠️ Zach Hyman OUT flag"
-     ],
      "goals": 13,
-     "gp": 36,
+     "gp": 33,
      "heatingUp": false,
-     "l5Points": 4,
-     "l5Ppg": 0.8,
+     "l5Points": 5,
+     "l5Ppg": 1.0,
      "player": "Evan Bouchard",
-     "points": 52,
+     "points": 49,
      "pos": "D",
-     "ppg": 1.444,
-     "seasonPpg": 1.444,
+     "ppg": 1.485,
+     "seasonPpg": 1.485,
      "tag": null,
      "tagSources": [],
      "team": "EDM",
-     "tonight": {
-      "ha": "H",
-      "opp": "DAL",
-      "oppGA": 31,
-      "oppSoft": false
-     }
+     "tonight": null
     },
     {
-     "assists": 36,
+     "assists": 29,
+     "bothLists": false,
+     "goals": 15,
+     "gp": 31,
+     "heatingUp": false,
+     "l5Points": 6,
+     "l5Ppg": 1.2,
+     "player": "Jack Hughes",
+     "points": 44,
+     "pos": "C",
+     "ppg": 1.419,
+     "seasonPpg": 1.419,
+     "tag": null,
+     "tagSources": [],
+     "team": "NJD",
+     "tonight": null
+    },
+    {
+     "assists": 29,
      "bothLists": true,
      "goals": 15,
-     "gp": 36,
+     "gp": 32,
      "heatingUp": true,
-     "l5Points": 11,
-     "l5Ppg": 2.2,
+     "l5Points": 10,
+     "l5Ppg": 2.0,
      "player": "Macklin Celebrini",
-     "points": 51,
+     "points": 44,
      "pos": "C",
-     "ppg": 1.417,
-     "seasonPpg": 1.417,
+     "ppg": 1.375,
+     "seasonPpg": 1.375,
      "tag": null,
      "tagSources": [],
      "team": "SJS",
      "tonight": null
     },
     {
-     "assists": 32,
-     "bothLists": true,
-     "goals": 16,
-     "gp": 34,
-     "heatingUp": true,
-     "l5Points": 10,
-     "l5Ppg": 2.0,
-     "player": "Jack Hughes",
-     "points": 48,
-     "pos": "C",
-     "ppg": 1.412,
-     "seasonPpg": 1.412,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "NJD",
-     "tonight": {
-      "ha": "H",
-      "opp": "TOR",
-      "oppGA": 2,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 27,
-     "bothLists": true,
-     "goals": 18,
-     "gp": 33,
-     "heatingUp": true,
-     "l5Points": 9,
-     "l5Ppg": 1.8,
-     "player": "Sebastian Aho",
-     "points": 45,
-     "pos": "C",
-     "ppg": 1.364,
-     "seasonPpg": 1.364,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "CAR",
-     "tonight": {
-      "ha": "A",
-      "opp": "UTA",
-      "oppGA": 22,
-      "oppSoft": false
-     }
-    },
-    {
      "assists": 25,
-     "bothLists": true,
-     "cautions": [
-      "⚠️ Matt Duchene OUT flag"
-     ],
-     "goals": 17,
-     "gp": 32,
-     "heatingUp": true,
-     "l5Points": 9,
-     "l5Ppg": 1.8,
-     "player": "Mikko Rantanen",
-     "points": 42,
-     "pos": "R",
-     "ppg": 1.312,
-     "seasonPpg": 1.312,
-     "tag": "YELLOW",
-     "tagSources": [
-      "Goals board"
-     ],
-     "team": "DAL",
-     "tonight": {
-      "ha": "A",
-      "opp": "EDM",
-      "oppGA": 8,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 24,
-     "bothLists": true,
-     "cautions": [
-      "⚠️ Matt Duchene OUT flag"
-     ],
-     "goals": 17,
-     "gp": 32,
-     "heatingUp": true,
-     "l5Points": 8,
-     "l5Ppg": 1.6,
-     "player": "Jason Robertson",
-     "points": 41,
-     "pos": "L",
-     "ppg": 1.281,
-     "seasonPpg": 1.281,
-     "tag": "GREEN",
-     "tagSources": [
-      "Goals board",
-      "All-Star Picks"
-     ],
-     "team": "DAL",
-     "tonight": {
-      "ha": "A",
-      "opp": "EDM",
-      "oppGA": 8,
-      "oppSoft": true
-     }
-    },
-    {
-     "assists": 23,
      "bothLists": false,
-     "cautions": [
-      "⚠️ Brandon Hagel OUT flag"
-     ],
-     "goals": 10,
-     "gp": 26,
-     "heatingUp": false,
-     "l5Points": 3,
-     "l5Ppg": 0.6,
-     "player": "Nikita Kucherov",
-     "points": 33,
-     "pos": "R",
-     "ppg": 1.269,
-     "seasonPpg": 1.269,
+     "goals": 16,
+     "gp": 30,
+     "heatingUp": true,
+     "l5Points": 7,
+     "l5Ppg": 1.4,
+     "player": "Sebastian Aho",
+     "points": 41,
+     "pos": "C",
+     "ppg": 1.367,
+     "seasonPpg": 1.367,
      "tag": null,
      "tagSources": [],
-     "team": "TBL",
-     "tonight": {
-      "ha": "H",
-      "opp": "CGY",
-      "oppGA": 12,
-      "oppSoft": true
-     }
+     "team": "CAR",
+     "tonight": null
     },
     {
-     "assists": 30,
+     "assists": 28,
      "bothLists": false,
      "goals": 8,
-     "gp": 30,
+     "gp": 27,
      "heatingUp": false,
      "l5Points": 3,
      "l5Ppg": 0.6,
      "player": "Quinn Hughes",
-     "points": 38,
+     "points": 36,
      "pos": "D",
-     "ppg": 1.267,
-     "seasonPpg": 1.267,
+     "ppg": 1.333,
+     "seasonPpg": 1.333,
      "tag": null,
      "tagSources": [],
      "team": "MIN",
+     "tonight": null
+    },
+    {
+     "assists": 32,
+     "bothLists": false,
+     "goals": 8,
+     "gp": 31,
+     "heatingUp": false,
+     "l5Points": 4,
+     "l5Ppg": 0.8,
+     "player": "Matthew Tkachuk",
+     "points": 40,
+     "pos": "L",
+     "ppg": 1.29,
+     "seasonPpg": 1.29,
+     "tag": null,
+     "tagSources": [],
+     "team": "FLA",
+     "tonight": null
+    },
+    {
+     "assists": 28,
+     "bothLists": false,
+     "goals": 13,
+     "gp": 32,
+     "heatingUp": false,
+     "l5Points": 4,
+     "l5Ppg": 0.8,
+     "player": "Jack Eichel",
+     "points": 41,
+     "pos": "C",
+     "ppg": 1.281,
+     "seasonPpg": 1.281,
+     "tag": null,
+     "tagSources": [],
+     "team": "VGK",
+     "tonight": null
+    },
+    {
+     "assists": 22,
+     "bothLists": false,
+     "goals": 15,
+     "gp": 29,
+     "heatingUp": true,
+     "l5Points": 7,
+     "l5Ppg": 1.4,
+     "player": "Jason Robertson",
+     "points": 37,
+     "pos": "L",
+     "ppg": 1.276,
+     "seasonPpg": 1.276,
+     "tag": null,
+     "tagSources": [],
+     "team": "DAL",
      "tonight": null
     }
    ]
@@ -6925,315 +5020,9 @@
   ]
  },
  "injuryWatch": {
-  "date": "2026-12-17",
-  "sports": {
-   "football": {
-    "label": "Football",
-    "rows": [
-     {
-      "affects": "Samuel rec-yds slip leg stands (conditional tag removed); limited-week caution, no GREEN upgrade Adjustment applied in this push: Samuel rec yards o40.5 slip leg stands (no longer conditional); just-injured caution caps conviction.",
-      "answer": "Live-board check ~6:52 PM ET Dec 17",
-      "changed": "Official inactives ~6:45 PM ET Dec 17 confirm all four questionable 49ers active",
-      "detail": "Samuel (shoulder), Evans (Achilles), Greenlaw (neck), Puni (knee) all officially ACTIVE; Lenoir inactive",
-      "game": "SF @ LAC Thu 8:15 PM ET",
-      "player": "Deebo Samuel / Mike Evans",
-      "status": "Active",
-      "team": "SF"
-     },
-     {
-      "affects": "No Harris leg (none carded); Hampton concentration stands; SF short-area caution with James active Adjustment applied in this push: Hampton 18.8 att / 75.8 yds proj, 77.1% of LAC carries (was 16.1/64.8, 66% at 3:53 PM pass); rush_att o13.5 fair_p 0.895, rush_yds o64.5 fair_p 0.621 — concentration caution, fair_p is ranker only.",
-      "answer": "Live-board check ~6:52 PM ET Dec 17",
-      "changed": "Official inactives ~6:46 PM ET: Harris out (reverses expects-to-play), James active",
-      "detail": "Vidal knee + Henley knee inactive as known; Tre' Harris (back) INACTIVE; Derwin James Jr. active off IR",
-      "game": "SF @ LAC Thu 8:15 PM ET",
-      "player": "Kimani Vidal / Daiyan Henley",
-      "status": "Out",
-      "team": "LAC"
-     }
-    ]
-   },
-   "hockey": {
-    "label": "Hockey",
-    "rows": [
-     {
-      "affects": "Starter uncertainty removed for CAR/UTA scoring reads; numbers not re-run; Sergachev (UTA) OUT already known Adjustment applied in this push: Brandon Bussi is the starter, back in line with the model projection (0.895 sv%); starter uncertainty removed, numbers not re-run.",
-      "answer": "Lock pass Dec 17 6:31 PM ET",
-      "changed": "CAR starter back to model projection (Bussi, 0.895 sv%)",
-      "detail": "Bussi replaces scout-expected Pyotr Kochetkov at 6:31 PM lock; Vejmelka (UTA) confirmed unchanged",
-      "game": "CAR @ UTA",
-      "player": "Brandon Bussi",
-      "status": "Starting goalie (change at lock)",
-      "team": "CAR"
-     },
-     {
-      "affects": "Goalie edges provisional for both sides; scoring-prop reads carry starter uncertainty Adjustment applied in this push: TOR goalie edge provisional until confirmed; numbers not re-run.",
-      "answer": "Lock pass Dec 17 5:01 PM ET",
-      "changed": "No goalie change vs scout, but neither confirmed",
-      "detail": "Both still expected at 5:01 PM lock; Hellebuyck differs from projected Jake Allen",
-      "game": "TOR @ NJD",
-      "player": "Anthony Stolarz / C. Hellebuyck",
-      "status": "Unconfirmed starter",
-      "team": "TOR / NJD"
-     },
-     {
-      "affects": "Goalie edges provisional Adjustment applied in this push: SEA goalie edge provisional until confirmed.",
-      "answer": "Warmup confirmation",
-      "changed": "No goalie identity change vs scout",
-      "detail": "Both still expected at 4:31 PM lock",
-      "game": "STL @ BOS, SEA @ CBJ",
-      "player": "Joel Hofer / Philipp Grubauer",
-      "status": "Expected — unconfirmed",
-      "team": "STL / SEA"
-     },
-     {
-      "affects": "BOS offense up; just-injured cap, no GREEN; numbers not re-run Adjustment applied in this push: BOS offense/PP up vs scout read; McAvoy/Zacha assist context improves, STL props/Hofer face tougher matchup; no Pastrnak leg carded, numbers not re-run.",
-      "answer": "Lock check 4:31 PM ET Dec 17",
-      "changed": "Scout OUT superseded at lock",
-      "detail": "Expected top line/PP1 Dec 17, TOI managed, missed past 4",
-      "game": "STL @ BOS",
-      "player": "David Pastrnak",
-      "status": "Returning (activated off IR)",
-      "team": "BOS"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "CGY @ TBL",
-      "player": "Brandon Hagel",
-      "status": "OUT",
-      "team": "TBL"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "DET @ WSH",
-      "player": "Jakob Chychrun",
-      "status": "OUT",
-      "team": "WSH"
-     },
-     {
-      "affects": "SEA top line up if dresses; capped, no clean leg; verify warmups Adjustment applied in this push: If he dresses SEA top line/Beniers-Eberle context improves, CBJ props face tougher matchup; no McCann leg carded, numbers not re-run.",
-      "answer": "Lock check 4:31 PM ET Dec 17",
-      "changed": "Scout OUT now uncertain",
-      "detail": "NHL projects L1, could return after 21 missed; lock feed still OUT",
-      "game": "SEA @ CBJ",
-      "player": "Jared McCann",
-      "status": "Possible return (activated from IR)",
-      "team": "SEA"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "DAL @ EDM",
-      "player": "Matt Duchene",
-      "status": "OUT",
-      "team": "DAL"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "DAL @ EDM",
-      "player": "Zach Hyman",
-      "status": "OUT",
-      "team": "EDM"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "CAR @ UTA",
-      "player": "Mikhail Sergachev",
-      "status": "OUT",
-      "team": "UTA"
-     },
-     {
-      "affects": "No carded prop on this player; teammates' roles up Adjustment applied in this push: No Ice prop carded; any stale leg downgraded, not clean.",
-      "answer": "Lock refresh 60-150 min pre-puck",
-      "changed": "Excluded from Ice prop carding",
-      "detail": "Scout-pass verification Dec 17 1:22 PM ET",
-      "game": "STL @ BOS",
-      "player": "Robert Thomas",
-      "status": "day-to-day gametime",
-      "team": "STL"
-     },
-     {
-      "affects": "TBL offense up; just-injured cap, no GREEN, no Kucherov leg carded; numbers not re-run Adjustment applied in this push: TBL offense/PP up vs scout read; Point/Guentzel context improves, CGY props face tougher matchup; no Kucherov leg carded, numbers not re-run.",
-      "answer": "Live-board check ~6:22 PM ET Dec 17",
-      "changed": "Scout day-to-day/excluded superseded pre-puck",
-      "detail": "NHL.com projects Kucherov L1 vs CGY, expected back after missing 7; Hagel + Vasilevskiy out, Hildeby starts",
-      "game": "CGY @ TBL",
-      "player": "Nikita Kucherov",
-      "status": "Returning (expected)",
-      "team": "TBL"
-     },
-     {
-      "affects": "Goalie edge follows verified starter where named; expected = labeled projected",
-      "answer": "Lock refresh",
-      "changed": "Starter differs from foundation projection",
-      "detail": "Hildeby (TBL), Murashov (PIT), Postava (DET), Talbot (CBJ), DeSmith (DAL), Levi (EDM) confirmed; Grubauer (SEA), Hellebuyck (NJD), Kochetkov (CAR) expected",
-      "game": "8-game slate",
-      "player": "Goalie changes vs projection",
-      "status": "Confirmed/expected",
-      "team": "Multiple"
-     }
-    ]
-   },
-   "soccer": {
-    "label": "Soccer",
-    "rows": [
-     {
-      "affects": "No Matanović leg; Suzuki LEAN scorer; win-by-2 STRONG capped; total shaded down Adjustment applied in this push: No Matanović leg; Suzuki LEAN scorer; Freiburg win-by-2 STRONG capped below 🔥; total ~2.8.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "8 league/14 all-comp goals removed; Scherhant/Muslija also out",
-      "detail": "Ruled out Wed by Schuster, targeting Sunday",
-      "game": "Kauno Žalgiris vs SC Freiburg 3:00 PM ET",
-      "player": "Igor Matanović",
-      "status": "Out",
-      "team": "SC Freiburg"
-     },
-     {
-      "affects": "Win-by-2 STRONG→LEAN; Over 2.5 STRONG capped; no Weghorst leg Adjustment applied in this push: No Weghorst leg; Vennegoor leads line; win-by-2 LEAN; Over 2.5 STRONG capped.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Vennegoor (2 in 19) leads line; Drommel in goal",
-      "detail": "Weghorst, both full-backs, GK Unnerstall among 8 absentees",
-      "game": "FC Twente vs Kairat Almaty 3:00 PM ET",
-      "player": "Wout Weghorst + 7 others",
-      "status": "Out",
-      "team": "FC Twente"
-     },
-     {
-      "affects": "Zvezda ML weak LEAN firmer; BTTS LEAN YES capped; draw LIVE Adjustment applied in this push: No Salah leg; Fabinho also out (was doubt); Zvezda ML weak LEAN firmer; BTTS LEAN YES capped; draw LIVE.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "11 league goals + 4 UECL assists removed; Fabinho doubt resolved to out",
-      "detail": "Salah + Fabinho club-confirmed out Dec 16; Batagov not travelling",
-      "game": "Crvena Zvezda vs Trabzonspor 3:00 PM ET",
-      "player": "Mohamed Salah",
-      "status": "Out",
-      "team": "Trabzonspor"
-     },
-     {
-      "affects": "Over 2.5 AGAINST; 1-1 corridor; draw LIVE Adjustment applied in this push: No Cornelius leg; Dadason leads line; Craiova-Copenhagen low-total 1-1 corridor.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Dadason leads line; Craiova both CBs suspended, Baiaram cold doubt",
-      "detail": "Coach-confirmed out; Mattsson/Sørensen/Markgráf/Ramaj also out",
-      "game": "Universitatea Craiova vs FC Copenhagen 3:00 PM ET",
-      "player": "Andreas Cornelius",
-      "status": "Out",
-      "team": "FC Copenhagen"
-     },
-     {
-      "affects": "Balogun fire stands confirmed; win-by-2 STRONG stands Adjustment applied in this push: Fati scorer candidate dead; attack concentrated on Balogun 🔥 ~55% if he starts (expected to start); Monaco win-by-2 STRONG stands.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Attack concentrates on Balogun/Abline",
-      "detail": "Brunner/Golovin/Vanderson out, Fati ineligible; Balogun+Abline START",
-      "game": "AS Monaco vs Lincoln Red Imps 3:00 PM ET",
-      "player": "Paris Brunner / Aleksandr Golovin",
-      "status": "Out",
-      "team": "AS Monaco"
-     },
-     {
-      "affects": "Draw LIVE / BTTS LEAN capped stand; Bazdar starts Adjustment applied in this push: GK saves MID either keeper; BTTS LEAN YES capped; Behrens/Grgić out noted.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Gebhardt bench; Ajeti bench, Dos Santos/Steffen start",
-      "detail": "Illness call resolved — von Ballmoos STARTS vs Sint-Truidense; Behrens/Grgic out",
-      "game": "FC Lugano vs Sint-Truidense 3:00 PM ET",
-      "player": "David von Ballmoos",
-      "status": "Starts",
-      "team": "FC Lugano"
-     },
-     {
-      "affects": "Nordsjælland win-by-2 STRONG; Adel STRONG scorer",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "KuPS scoreless in 4 UECL games",
-      "detail": "Captain/creator suspended; KuPS eliminated",
-      "game": "FC Nordsjælland vs KuPS 3:00 PM ET",
-      "player": "Petteri Pennanen",
-      "status": "Suspended",
-      "team": "KuPS"
-     },
-     {
-      "affects": "Win-by-2 LEAN capped stands",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Nine absentees as scouted",
-      "detail": "Cedidla absent from XI; Jawo starts, Mihelak GK",
-      "game": "FK Jablonec vs FC Iberia 1999 3:00 PM ET",
-      "player": "Martin Cedidla",
-      "status": "Out",
-      "team": "FK Jablonec"
-     },
-     {
-      "affects": "Arokodare STRONG cap removed; Ajax reads firmer; BTTS shades no; Soria saves HIGH Adjustment applied in this push: Terrats + Mangala out of squad; Arokodare STRONG stands firmer (XI-conditional); Ajax LEAN/win-by-2 LEAN firmer; BTTS shades no; Soria saves HIGH stands.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Getafe top UECL scorer / transition outlet removed",
-      "detail": "Did not travel (hamstring); Mangala also out of squad; Femenia back",
-      "game": "Ajax vs Getafe 3:00 PM ET",
-      "player": "Ramón Terrats",
-      "status": "Out",
-      "team": "Getafe"
-     },
-     {
-      "affects": "Win-by-2 STRONG + Lundin saves HIGH stand Adjustment applied in this push: Leg dead; Scamacca uncarded replacement name, no tier invented; Atalanta win-by-2 STRONG + Lundin saves HIGH stand.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "LEAN scorer + assist note dead",
-      "detail": "Scamacca starts; Krstovic + De Ketelaere bench",
-      "game": "Atalanta vs Mjällby 3:00 PM ET",
-      "player": "Nikola Krstović / Charles De Ketelaere",
-      "status": "Bench",
-      "team": "Atalanta"
-     },
-     {
-      "affects": "Arokodare STRONG stands/firms; Soria saves HIGH Adjustment applied in this push: No Gloukh leg; Arokodare STRONG stands/firms (Terrats out).",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Assist anchor dead",
-      "detail": "Ouazane starts; Arokodare starts, Paes GK",
-      "game": "Ajax vs Getafe 3:00 PM ET",
-      "player": "Oscar Gloukh",
-      "status": "Bench",
-      "team": "Ajax"
-     },
-     {
-      "affects": "Brighton LEAN ML / draw LIVE unchanged Adjustment applied in this push: No Kostoulas starter leg; Brighton LEAN ML / draw LIVE unchanged.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Scorer candidate dead as starter",
-      "detail": "Rutter starts; Osman + Taborda start",
-      "game": "Panathinaikos vs Brighton 3:00 PM ET",
-      "player": "Charalampos Kostoulas",
-      "status": "Bench",
-      "team": "Brighton"
-     },
-     {
-      "affects": "Godoy candidate stands Adjustment applied in this push: No Sensi leg; Godoy/Pittas start.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Assist supply note dead",
-      "detail": "Not in XI; Solet starts, Godoy/Pittas start",
-      "game": "CSKA Sofia vs FC Thun 3:00 PM ET",
-      "player": "Stefano Sensi",
-      "status": "Out",
-      "team": "CSKA Sofia"
-     },
-     {
-      "affects": "Win-by-2 LEAN stands Adjustment applied in this push: No Billing leg; Etim/Rajovic start, win-by-2 LEAN stands.",
-      "answer": "Official XIs checked 2:04 PM ET Dec 17",
-      "changed": "Assist supply note dead",
-      "detail": "Etim + Rajovic start; Silic Hajduk GK",
-      "game": "FC Midtjylland vs HNK Hajduk Split 3:00 PM ET",
-      "player": "Philip Billing",
-      "status": "Bench",
-      "team": "FC Midtjylland"
-     }
-    ]
-   }
-  },
-  "updatedAt": "2026-12-17T18:52:00-05:00"
+  "date": "2026-12-18",
+  "sports": {},
+  "updatedAt": null
  },
  "lab": [
   [
@@ -7630,43 +5419,10 @@
   ]
  ],
  "meta": {
-  "buildNumber": 567,
-  "dynamicAdjustments": {
-   "applied": [
-    "annotate:Brandon Bussi (injuryWatch)",
-    "annotate:Anthony Stolarz (injuryWatch)",
-    "annotate:Philipp Grubauer (injuryWatch)",
-    "annotate:Deebo Samuel (injuryWatch)",
-    "annotate:Kimani Vidal (injuryWatch)",
-    "downgrade:Igor Matanović (injuryWatch)",
-    "downgrade:Wout Weghorst (injuryWatch)",
-    "downgrade:Mohamed Salah (injuryWatch)",
-    "downgrade:Andreas Cornelius (injuryWatch)",
-    "annotate:Paris Brunner / Aleksandr Golovin (injuryWatch)",
-    "annotate:David von Ballmoos (injuryWatch)",
-    "annotate:Ramón Terrats (injuryWatch)",
-    "annotate:David Pastrnak (injuryWatch)",
-    "downgrade:Brandon Hagel (injuryWatch)",
-    "downgrade:Jakob Chychrun (injuryWatch)",
-    "annotate:Jared McCann (injuryWatch)",
-    "downgrade:Matt Duchene (injuryWatch)",
-    "downgrade:Zach Hyman (injuryWatch)",
-    "downgrade:Mikhail Sergachev (injuryWatch)",
-    "downgrade:Robert Thomas (injuryWatch)",
-    "annotate:Nikita Kucherov (injuryWatch)",
-    "downgrade:Nikola Krstović (injuryWatch)",
-    "downgrade:Oscar Gloukh (injuryWatch)",
-    "downgrade:Charalampos Kostoulas (injuryWatch)",
-    "downgrade:Stefano Sensi (injuryWatch)",
-    "downgrade:Philip Billing (injuryWatch)"
-   ],
-   "date": "2026-12-17",
-   "summary": "TNF INACTIVES Dec 17 ~6:45 PM ET (SF @ LAC 8:15 PM): Samuel, Evans, Greenlaw, Puni all ACTIVE for SF (Lenoir inactive) — Samuel slip leg stands, no longer conditional, just-injured caution, no GREEN upgrade. LAC: Tre' Harris INACTIVE (reverses 'expects to play'), Vidal/Henley inactive as known, Derwin James Jr. active off IR — SF short-area caution stands. Numbers not re-run. | ICE LOCK Dec 17 6:31 PM ET (CAR@UTA): CAR goalie change — Brandon Bussi starts, replacing scout-expected Pyotr Kochetkov; back to model-projected starter, uncertainty removed, numbers not re-run. Vejmelka (UTA) confirmed unchanged; Sergachev OUT already known at scout. Heat check: no flag. | TNF LOCK Dec 17 6:21 PM ET (SF @ LAC 8:15 PM): pipeline re-run with --refresh-injuries — Vidal OUT now in model, Hampton 16.1→18.8 att / 64.8→75.8 yds, 77.1% carries, concentration caution; SSA slip now Hampton rush_yds o64.5 + Kittle anytime TD, price-needed +165 (model-only, odds quota skipped). QBs verified Purdy vs Herbert (pipeline Uiagalelei→Herbert flag applied). Evans/Samuel anticipated to suit up (Rapoport 6 PM) but QUESTIONABLE until official inactives ~6:45 PM; Derwin James activated from IR, still questionable; Tre' Harris expects to play. | LIVE BOARD Dec 17 ~6:22 PM ET: College Illinois State @ Murray State live H1 (Murray 21-18, 11:38 left at check); Kucherov expected to return for TBL vs CGY after 7 missed (NHL.com projected L1) - just-injured cap, no GREEN, no Kucherov leg carded (excluded at scout), TBL teammate context up / CGY matchup tougher, numbers not re-run; Samuel + Evans anticipated to suit up per Rapoport 6:00 PM ET but still QUESTIONABLE until official inactives ~6:45 PM ET, Samuel leg stays conditional. | ICE LOCK Dec 17 5:01 PM ET (TOR@NJD): both starters still expected/unconfirmed — Stolarz (TOR) and Hellebuyck (NJD, differs from projected Jake Allen); goalie edges provisional, numbers not re-run. Heat check: no flag. | ICE LOCK Dec 17 4:31 PM ET (5 games 7 PM: STL@BOS, CGY@TBL, LAK@PIT, DET@WSH, SEA@CBJ): Pastrnak ACTIVATED off IR, expected back top line/PP1 with managed TOI (supersedes scout OUT; just-injured cap - at most strong YELLOW, no GREEN, numbers not re-run); McCann activated from IR / NHL projected L1 could return after 21 missed (lock feed still lists OUT - treat as possible return, capped, no clean leg); Hofer (STL) + Grubauer (SEA) still expected/unconfirmed at lock; other 3 games confirmed no changes. Heat check: no flags. | TNF LOCK Dec 17 ~4 PM ET (SF @ LAC 8:15 PM): Lenoir OUT; Evans/Samuel/Puni/Greenlaw QUESTIONABLE (Samuel slip leg conditional, inactives ~6:45 PM); Vidal/Henley OUT (Hampton concentrated); Derwin James QUESTIONABLE IR-return. TNF tab preview replaced with full special analysis + authored slip. Numbers not re-run beyond book-line repricing. | SOCCER LOCK Dec 17 2:04 PM ET (official XIs, 18 UECL games 3:00 PM ET): Krstovic BENCH (Scamacca starts) - LEAN scorer dead, De Ketelaere bench; Gloukh BENCH - assist anchor dead, Arokodare STRONG starts/firms; Kostoulas BENCH (Rutter starts); Sensi OUT of XI (Solet starts); Billing BENCH. Confirmed starters stand: Balogun fire, Adel STRONG, Pau Victor LEAN (Barisic bench), Lele, Castro; von Ballmoos STARTS (illness resolved), Baiaram STARTS. Earlier 12:34 Terrats/Salah/Fabinho/Golovin/Fati already applied. Analyst tiers, numbers not re-run. | SOCCER LOCK Dec 17 12:34 PM ET (UECL MD6, 18 games 3:00 PM ET, official XIs ~2:00 PM ET not yet out): Terrats OUT confirmed (did not travel, Getafe; Mangala also out) - cap removed from Arokodare STRONG, Ajax reads firmer, BTTS shades no, Soria saves HIGH stands; Salah AND Fabinho OUT club-confirmed (Trabzonspor) - Zvezda weak LEAN + draw LIVE firmer, BTTS LEAN YES capped; Golovin not fit / Vanderson out / Fati ineligible (Monaco) - Fati scorer candidate dead, Balogun fire stands XI-conditional; Atalanta probable XIs lean Scamacca over Krstovic - Krstovic LEAN stays XI-conditional, unresolved. Earlier scout pass stands: Matanovic OUT, Weghorst+7 out, Cornelius OUT, Brunner out, Pennanen suspended, Cedidla doubtful, von Ballmoos illness. Analyst tiers, numbers not re-run. | HOOPS SCOUT Dec 17 1:20 PM ET (3 games): availability gate excluded all OUT/questionable names before carding (Jaylen Brown + Dean Wade questionable PHI held out by gate, Jrue Holiday doubtful POR out, Jalen Johnson + CJ McCollum out ATL, P.J. Washington out DAL, Shaedon Sharpe out POR, Spencer Jones out DEN) - no carded prop sits on an affected player, so no light downgrade/rebuild needed; Jokić GREEN stands. Numbers are scout-run with gate applied. | ICE SCOUT Dec 17 1:22 PM ET (8 games): availability gate excluded OUT/DTD key skaters before carding (Pastrnak, Hagel, Chychrun, McCann, Duchene, Hyman, Sergachev OUT; Robert Thomas + Kucherov day-to-day gametime) - no carded Ice prop sits on them; downgrade entries added so any stale DNA/Daily leg on those names cannot present clean. Goalie changes vs projection flagged per game (Hildeby, Murashov, Postava, Talbot, DeSmith, Levi confirmed; Grubauer, Hellebuyck, Kochetkov expected). Numbers are scout-run with gate applied; no re-priced fair_p fabricated.",
-   "updatedAt": "2026-12-17T18:52:00-05:00"
-  },
+  "buildNumber": 584,
   "labRows": null,
-  "qualifying": null,
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 29 names being watched today.",
+  "qualifying": "0 of 0",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -8465,7 +6221,7 @@
      "edge": 0.153,
      "fair": 0.781,
      "game": "POR @ IND",
-     "inPlay": true,
+     "inPlay": false,
      "l15Avg": 11.73,
      "l15Hits": 12,
      "l15N": 15,
@@ -8481,7 +6237,7 @@
      "edge": -0.09,
      "fair": 0.683,
      "game": "POR @ IND",
-     "inPlay": true,
+     "inPlay": false,
      "l15Avg": 12.67,
      "l15Hits": 9,
      "l15N": 15,
@@ -8497,7 +6253,7 @@
      "edge": -0.379,
      "fair": 0.382,
      "game": "DAL @ PHI",
-     "inPlay": true,
+     "inPlay": false,
      "l15Avg": 27.27,
      "l15Hits": 8,
      "l15N": 15,
@@ -8513,7 +6269,7 @@
      "edge": 0.113,
      "fair": 0.484,
      "game": "DAL @ PHI",
-     "inPlay": true,
+     "inPlay": false,
      "l15Avg": 11.27,
      "l15Hits": 7,
      "l15N": 15,
@@ -8898,7 +6654,7 @@
       2,
       8
      ],
-     "l5Fg3a": 6.6,
+     "l5Fg3a": 7.4,
      "l5Rate": 3.4,
      "ladder": [
       {
@@ -8952,7 +6708,7 @@
      ],
      "lastGame": "2026-12-16",
      "light": "RED",
-     "lightWhy": "4.7 3PA/g; form up (L5 3.4 3PM / 6.6 3PA vs season 1.8 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "4.7 3PA/g; form up (L5 3.4 3PM / 7.4 3PA vs season 1.8 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Kelly Oubre Jr.",
      "priceNeeded": "+476",
      "rate": 1.75,
@@ -8991,7 +6747,7 @@
       5,
       2
      ],
-     "l5Fg3a": 7.0,
+     "l5Fg3a": 7.6,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -9084,7 +6840,7 @@
       4,
       3
      ],
-     "l5Fg3a": 8.8,
+     "l5Fg3a": 9.4,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -9122,7 +6878,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "GREEN",
-     "lightWhy": "7.2 3PA/g; form up (L5 3.2 3PM / 8.8 3PA vs season 2.6 / 7.2); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "7.2 3PA/g; form up (L5 3.2 3PM / 9.4 3PA vs season 2.6 / 7.2); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+123",
      "rate": 2.65,
@@ -9236,7 +6992,7 @@
       6,
       3
      ],
-     "l5Fg3a": 5.8,
+     "l5Fg3a": 5.6,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -9274,7 +7030,7 @@
      ],
      "lastGame": "2026-12-16",
      "light": "YELLOW",
-     "lightWhy": "5.3 3PA/g; form up (L5 3.0 3PM / 5.8 3PA vs season 1.7 / 5.3); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "5.3 3PA/g; form up (L5 3.0 3PM / 5.6 3PA vs season 1.7 / 5.3); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Aaron Nesmith",
      "priceNeeded": "+360",
      "rate": 1.7,
@@ -9313,7 +7069,7 @@
       2,
       4
      ],
-     "l5Fg3a": 8.0,
+     "l5Fg3a": 6.8,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -9342,8 +7098,8 @@
       }
      ],
      "lastGame": "2026-12-14",
-     "light": "GREEN",
-     "lightWhy": "7.0 3PA/g; form up (L5 3.0 3PM / 8.0 3PA vs season 2.8 / 7.0); teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
+     "light": "YELLOW",
+     "lightWhy": "7.0 3PA/g; teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
      "player": "Aaron Wiggins",
      "priceNeeded": "−100",
      "rate": 2.8,
@@ -9382,7 +7138,7 @@
       5,
       2
      ],
-     "l5Fg3a": 7.2,
+     "l5Fg3a": 7.4,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -9412,7 +7168,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "YELLOW",
-     "lightWhy": "5.3 3PA/g; form up (L5 3.0 3PM / 7.2 3PA vs season 1.5 / 5.3); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "5.3 3PA/g; form up (L5 3.0 3PM / 7.4 3PA vs season 1.5 / 5.3); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Scoot Henderson",
      "priceNeeded": "+420",
      "rate": 1.54,
@@ -9453,7 +7209,7 @@
       3,
       1
      ],
-     "l5Fg3a": 6.8,
+     "l5Fg3a": 7.2,
      "l5Rate": 2.8,
      "ladder": [
       {
@@ -9483,7 +7239,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "YELLOW",
-     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 6.8 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 7.2 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Deni Avdija",
      "priceNeeded": "+188",
      "rate": 2.21,
@@ -9522,7 +7278,7 @@
       3,
       2
      ],
-     "l5Fg3a": 5.0,
+     "l5Fg3a": 5.2,
      "l5Rate": 2.6,
      "ladder": [
       {
@@ -9552,7 +7308,7 @@
      ],
      "lastGame": "2026-12-14",
      "light": "RED",
-     "lightWhy": "4.2 3PA/g; form up (L5 2.6 3PM / 5.0 3PA vs season 1.6 / 4.2); teammate OUT: Jaylen Brown, Dean Wade",
+     "lightWhy": "4.2 3PA/g; form up (L5 2.6 3PM / 5.2 3PA vs season 1.6 / 4.2); teammate OUT: Jaylen Brown, Dean Wade",
      "player": "LeBron James",
      "priceNeeded": "+404",
      "rate": 1.62,
@@ -9662,7 +7418,7 @@
       2,
       4
      ],
-     "l5Fg3a": 6.8,
+     "l5Fg3a": 7.6,
      "l5Rate": 2.4,
      "ladder": [
       {
@@ -9692,7 +7448,7 @@
      ],
      "lastGame": "2026-12-14",
      "light": "YELLOW",
-     "lightWhy": "5.8 3PA/g; form up (L5 2.4 3PM / 6.8 3PA vs season 1.8 / 5.8); teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.4 3PM / 7.6 3PA vs season 1.8 / 5.8); teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
      "player": "Onyeka Okongwu",
      "priceNeeded": "+500",
      "rate": 1.84,
@@ -9731,7 +7487,7 @@
       2,
       1
      ],
-     "l5Fg3a": 5.6,
+     "l5Fg3a": 5.2,
      "l5Rate": 2.0,
      "ladder": [
       {
@@ -9802,7 +7558,7 @@
       3,
       3
      ],
-     "l5Fg3a": 7.2,
+     "l5Fg3a": 8.4,
      "l5Rate": 2.0,
      "ladder": [
       {
@@ -9895,7 +7651,7 @@
       5,
       2
      ],
-     "l5Fg3a": 7.0,
+     "l5Fg3a": 7.6,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -9988,7 +7744,7 @@
       2,
       4
      ],
-     "l5Fg3a": 8.0,
+     "l5Fg3a": 6.8,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -10017,8 +7773,8 @@
       }
      ],
      "lastGame": "2026-12-14",
-     "light": "GREEN",
-     "lightWhy": "7.0 3PA/g; form up (L5 3.0 3PM / 8.0 3PA vs season 2.8 / 7.0); teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
+     "light": "YELLOW",
+     "lightWhy": "7.0 3PA/g; teammate OUT: Jalen Johnson, CJ McCollum; high total 239.9 / pace 100.6",
      "player": "Aaron Wiggins",
      "priceNeeded": "−100",
      "rate": 2.8,
@@ -10132,7 +7888,7 @@
       4,
       3
      ],
-     "l5Fg3a": 8.8,
+     "l5Fg3a": 9.4,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -10170,7 +7926,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "GREEN",
-     "lightWhy": "7.2 3PA/g; form up (L5 3.2 3PM / 8.8 3PA vs season 2.6 / 7.2); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "7.2 3PA/g; form up (L5 3.2 3PM / 9.4 3PA vs season 2.6 / 7.2); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+123",
      "rate": 2.65,
@@ -10296,7 +8052,7 @@
       3,
       1
      ],
-     "l5Fg3a": 6.8,
+     "l5Fg3a": 7.2,
      "l5Rate": 2.8,
      "ladder": [
       {
@@ -10326,7 +8082,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "YELLOW",
-     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 6.8 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 7.2 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Deni Avdija",
      "priceNeeded": "+188",
      "rate": 2.21,
@@ -10365,7 +8121,7 @@
       3,
       2
      ],
-     "l5Fg3a": 5.8,
+     "l5Fg3a": 5.2,
      "l5Rate": 1.6,
      "ladder": [
       {
@@ -10442,7 +8198,7 @@
       0,
       1
      ],
-     "l5Fg3a": 5.2,
+     "l5Fg3a": 5.6,
      "l5Rate": 0.4,
      "ladder": [
       {
@@ -10511,7 +8267,7 @@
       2,
       1
      ],
-     "l5Fg3a": 5.6,
+     "l5Fg3a": 5.2,
      "l5Rate": 2.0,
      "ladder": [
       {
@@ -10643,7 +8399,7 @@
       3,
       0
      ],
-     "l5Fg3a": 4.8,
+     "l5Fg3a": 3.8,
      "l5Rate": 1.2,
      "ladder": [
       {
@@ -10716,7 +8472,7 @@
       3,
       1
      ],
-     "l5Fg3a": 6.8,
+     "l5Fg3a": 7.2,
      "l5Rate": 2.8,
      "ladder": [
       {
@@ -10746,7 +8502,7 @@
      ],
      "lastGame": "2026-12-15",
      "light": "YELLOW",
-     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 6.8 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
+     "lightWhy": "5.8 3PA/g; form up (L5 2.8 3PM / 7.2 3PA vs season 2.2 / 5.8); teammate OUT: Shaedon Sharpe, Jrue Holiday, Vít Krejčí",
      "player": "Deni Avdija",
      "priceNeeded": "+188",
      "rate": 2.21,
@@ -11293,7 +9049,8 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "days": {
    "2026-12-08": {
@@ -14592,6 +12349,140 @@
    "2026-12-17": {
     "date": "2026-12-17",
     "hit": 0,
+    "hitRate": 0.0,
+    "miss": 1,
+    "pending": 0,
+    "sports": {
+     "dna": {
+      "categories": {
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 1,
+        "pending": 0,
+        "total": 1
+       }
+      },
+      "hit": 0,
+      "hitRate": 0.0,
+      "label": "Smackers DNA",
+      "miss": 1,
+      "note": "",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 1,
+       "pending": 0,
+       "total": 1
+      },
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Miss — Cooper Flagg (DAL) PTS",
+        "game": "DAL @ PHI · DET @ WSH · TOR @ NJD",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+338) — Cooper Flagg PTS o25.5, Alex Ovechkin SOG o1.5, Kirill Marchenko SOG o1.5",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-17.json (published combinations)"
+      ],
+      "sport": "dna",
+      "status": "graded",
+      "total": 1
+     },
+     "football": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Football",
+      "miss": 0,
+      "note": "No football games today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "football",
+      "status": "none",
+      "total": 0
+     },
+     "hockey": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Hockey",
+      "miss": 0,
+      "note": "No hockey games today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "hockey",
+      "status": "none",
+      "total": 0
+     },
+     "nba": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "NBA",
+      "miss": 0,
+      "note": "No NBA scout ran for today — nothing graded.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "nba",
+      "status": "none",
+      "total": 0
+     },
+     "soccer": {
+      "categories": {},
+      "hit": 0,
+      "hitRate": null,
+      "label": "Soccer",
+      "miss": 0,
+      "note": "No soccer games scouted for today.",
+      "pending": 0,
+      "props": {
+       "hit": 0,
+       "label": "Props (all)",
+       "miss": 0,
+       "pending": 0,
+       "total": 0
+      },
+      "rows": [],
+      "sport": "soccer",
+      "status": "none",
+      "total": 0
+     }
+    },
+    "total": 1,
+    "verdict": "The model was off today.",
+    "verified_at": "2026-12-18T06:28:17Z"
+   },
+   "2026-12-18": {
+    "date": "2026-12-18",
+    "hit": 0,
     "hitRate": null,
     "miss": 0,
     "pending": 0,
@@ -14702,475 +12593,29 @@
    }
   },
   "firstDate": "2026-12-08",
-  "today": "2026-12-17"
+  "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~6:52 PM ET — College: Murray State 39–32 Illinois State, H1 0:41 left at check (Over pace cooled, Murray ML lean +7); TNF inactives in: Samuel/Evans ACTIVE, Tre' Harris INACTIVE; soccer FT; NBA/Ice from 7:00 PM ET",
+  "asOfLabel": "",
   "counts": {
-   "hit": 12,
-   "offRadar": 8,
-   "overperforming": 5,
-   "trendingDown": 7,
-   "trendingUp": 1
+   "hit": 0,
+   "offRadar": 0,
+   "overperforming": 0,
+   "trendingDown": 0,
+   "trendingUp": 0
   },
-  "date": "2026-12-17",
-  "games": [
-   {
-    "game": "AS Monaco vs Lincoln Red Imps",
-    "sport": "soccer",
-    "state": "FT Monaco 6–0 Lincoln — 🔥 Balogun anytime IN, Over 2.5 STRONG in, win-by-2 STRONG in"
-   },
-   {
-    "game": "Atalanta vs Mjällby",
-    "sport": "soccer",
-    "state": "FT Atalanta 4–0 Mjällby — win-by-2 STRONG + Over 2.5 STRONG in; Krstović LEAN scorer dead pregame (bench)"
-   },
-   {
-    "game": "Ajax vs Getafe",
-    "sport": "soccer",
-    "state": "FT Ajax 1–2 Getafe — Arokodare RED CARD 5' STRONG anytime DEAD, Ajax ML LEAN / win-by-2 LEAN lost after leading 1–0"
-   },
-   {
-    "game": "Braga vs Egnatia",
-    "sport": "soccer",
-    "state": "FT Braga 4–2 Egnatia — Pau Víctor LEAN anytime IN, Over 2.5 LEAN in, win-by-2 STRONG in"
-   },
-   {
-    "game": "FC Nordsjælland vs KuPS",
-    "sport": "soccer",
-    "state": "FT Nordsjælland 5–1 KuPS — late KuPS consolation; Adel STRONG anytime IN, win-by-2 STRONG in"
-   },
-   {
-    "game": "Pafos FC vs Heart of Midlothian",
-    "sport": "soccer",
-    "state": "FT Pafos 0–2 Hearts — Over 2.5/BTTS goals read lost, Lelê LEAN scoreless"
-   },
-   {
-    "game": "KAA Gent vs SK Brann",
-    "sport": "soccer",
-    "state": "FT Gent 2–0 Brann — Castro LEAN anytime scoreless/lost"
-   },
-   {
-    "game": "Kauno Žalgiris vs SC Freiburg",
-    "sport": "soccer",
-    "state": "FT Kauno 0–3 Freiburg — late third goal; Freiburg ML/win-by-2 STRONG in"
-   },
-   {
-    "game": "FC Twente vs Kairat Almaty",
-    "sport": "soccer",
-    "state": "FT Twente 1–0 Kairat — ML STRONG in, win-by-2 LEAN lost (needed one more)"
-   },
-   {
-    "game": "CSKA Sofia vs FC Thun",
-    "sport": "soccer",
-    "state": "FT CSKA Sofia 4–1 Thun — BTTS LEAN YES in"
-   },
-   {
-    "game": "FC Lugano vs Sint-Truidense",
-    "sport": "soccer",
-    "state": "FT Lugano 2–0 Sint-Truidense — Baždar scorer candidate scoreless, BTTS LEAN lost"
-   },
-   {
-    "game": "Panathinaikos vs Brighton & Hove Albion",
-    "sport": "soccer",
-    "state": "FT Panathinaikos 1–1 Brighton — Pellistri 62' equalised Kostoulas 32', Ayari goal disallowed; Brighton LEAN ML lost (draw)"
-   },
-   {
-    "game": "Universitatea Craiova vs FC Copenhagen",
-    "sport": "soccer",
-    "state": "FT Craiova 0–3 Copenhagen — draw LIVE read dead, Over 2.5 AGAINST dead"
-   },
-   {
-    "game": "Borac Banja Luka vs Riga FC",
-    "sport": "soccer",
-    "state": "FT Borac 0–6 Riga — Borac side/BTTS LEAN YES dead"
-   },
-   {
-    "game": "Low-scoring group (4)",
-    "sport": "soccer",
-    "state": "FT Zvezda 2–1 Trabzonspor · Midtjylland 0–0 Hajduk · Jablonec 1–0 Iberia · Inter d'Escaldes 0–0 AGF"
-   },
-   {
-    "game": "College Action CBB (5)",
-    "sport": "college",
-    "state": "LIVE Illinois State @ Murray State: Murray 39–32, H1 0:41 left at ~6:52 PM check (Domon 12 pts, Messina-Moore 13) — Over 152.5 pace cooled (71 pts, needs ~82 in H2), Murray ML YELLOW lean +7, closer to the -9.5 card · Pending: Holy Cross @ Texas A&M 7:00 PM, NC A&T @ Howard 8:00 PM, Nicholls @ Houston Christian 8:30 PM, Cleveland State @ Oregon State 9:30 PM ET"
-   },
-   {
-    "game": "NBA (3 games)",
-    "sport": "nba",
-    "state": "Pending — POR @ IND + DAL @ PHI 7:00 PM ET, ATL @ DEN 9:00 PM ET; Top 10 honestly empty, Lock Party + Jokić GREEN carded pregame"
-   },
-   {
-    "game": "Ice (8 games)",
-    "sport": "hockey",
-    "state": "Pending evening slate from 7:00 PM ET — STL@BOS, CGY@TBL, LAK@PIT, DET@WSH, SEA@CBJ 7:00, TOR@NJD 7:30, DAL@EDM 8:00, CAR@UTA 9:00; Pastrnak activated (capped strong YELLOW max), Kucherov expected return vs CGY (capped, no leg carded), McCann possible return capped, Hofer/Grubauer/Stolarz/Hellebuyck still expected at last lock"
-   },
-   {
-    "game": "SF @ LAC (TNF 8:15 PM ET)",
-    "sport": "football",
-    "state": "Pending 8:15 PM ET — official inactives in: Samuel/Evans/Greenlaw/Puni ACTIVE (Samuel leg stands, limited-week caution), Lenoir inactive; LAC Tre' Harris INACTIVE, Vidal/Henley out, Derwin James Jr. active"
-   }
-  ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (🔥/STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section (Favorites, Top 10, Lab/Deep Dives, Lock Party, DNA, Edge, Q1, All-Star, High Conviction) — checked against today's data.json. Win-by-2 / moneyline reads are not 'hit' until full time.",
+  "date": "2026-12-18",
+  "games": [],
+  "note": "",
   "sections": {
-   "hit": [
-    {
-     "context": "The slate's only 🔥 scorer leg is in before halftime; attack concentrated on Balogun/Abline with Brunner/Golovin/Fati out, exactly as carded.",
-     "game": "AS Monaco vs Lincoln Red Imps",
-     "pct": 100,
-     "player": "Folarin Balogun",
-     "prop": "Anytime scorer 🔥",
-     "section": "Soccer High Conviction 🔥",
-     "sport": "soccer",
-     "stat": "Goal 27' + assist, Monaco 6–0 FT",
-     "team": "AS Monaco"
-    },
-    {
-     "context": "LEAN scorer leg in inside 10 minutes despite the CB crisis/rain caps.",
-     "game": "Braga vs Egnatia",
-     "pct": 100,
-     "player": "Pau Víctor",
-     "prop": "Anytime scorer LEAN",
-     "section": "Soccer High Conviction LEAN",
-     "sport": "soccer",
-     "stat": "Goal 9', Braga 4–2 FT",
-     "team": "Braga"
-    },
-    {
-     "context": "Over 1.5 and Over 2.5 both already in; win-by-2 STRONG in at FT.",
-     "game": "AS Monaco vs Lincoln Red Imps",
-     "pct": 100,
-     "player": "AS Monaco",
-     "prop": "Over 2.5 STRONG (expected 3.6)",
-     "section": "Soccer Totals STRONG",
-     "sport": "soccer",
-     "stat": "6 goals, FT 6–0",
-     "team": "AS Monaco"
-    },
-    {
-     "context": "Egnatia's fast-start script showed up — BTTS LEAN NO is dead, the over cashed early.",
-     "game": "Braga vs Egnatia",
-     "pct": 100,
-     "player": "Braga / Egnatia",
-     "prop": "Over 2.5 LEAN (expected 2.9)",
-     "section": "Soccer Totals LEAN",
-     "sport": "soccer",
-     "stat": "4–2 FT (6 goals)",
-     "team": "Braga"
-    },
-    {
-     "context": "Over 1.5 and Over 2.5 both in before halftime.",
-     "game": "Atalanta vs Mjällby",
-     "pct": 100,
-     "player": "Atalanta / Mjällby",
-     "prop": "Over 2.5 STRONG (expected 3.2)",
-     "section": "Soccer Totals STRONG",
-     "sport": "soccer",
-     "stat": "Atalanta 4–0 FT",
-     "team": "Atalanta"
-    },
-    {
-     "context": "Two goals in seven minutes before the break, rout extended to five, late KuPS consolation — STRONG leg + win-by-2 STRONG in at FT.",
-     "game": "FC Nordsjælland vs KuPS",
-     "pct": 100,
-     "player": "Ibrahim Adel",
-     "prop": "Anytime scorer STRONG",
-     "section": "Soccer High Conviction STRONG",
-     "sport": "soccer",
-     "stat": "Brace 37' + 44', Nordsjælland 5–1 FT",
-     "team": "FC Nordsjælland"
-    },
-    {
-     "context": "Exactly on the carded script — win-by-2 STRONG in at FT.",
-     "game": "Atalanta vs Mjällby",
-     "pct": 100,
-     "player": "Atalanta",
-     "prop": "Win by 2+ STRONG",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "4–0 FT",
-     "team": "Atalanta"
-    },
-    {
-     "context": "Rout on schedule; margin held to FT.",
-     "game": "AS Monaco vs Lincoln Red Imps",
-     "pct": 100,
-     "player": "AS Monaco",
-     "prop": "Win by 2+ STRONG 🔥 / ML STRONG",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "6–0 FT",
-     "team": "AS Monaco"
-    },
-    {
-     "context": "ML STRONG in at FT; win-by-2 LEAN lost — needed one more goal.",
-     "game": "FC Twente vs Kairat Almaty",
-     "pct": 100,
-     "player": "FC Twente",
-     "prop": "Moneyline STRONG",
-     "section": "Soccer Moneyline STRONG",
-     "sport": "soccer",
-     "stat": "1–0 FT",
-     "team": "FC Twente"
-    },
-    {
-     "context": "Two late first-half goals plus a late third — ML/win-by-2 STRONG in at FT.",
-     "game": "Kauno Žalgiris vs SC Freiburg",
-     "pct": 100,
-     "player": "SC Freiburg",
-     "prop": "Win by 2+ STRONG / ML STRONG",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "FT 3–0",
-     "team": "SC Freiburg"
-    },
-    {
-     "context": "Late first-half brace broke it open, three more after the break — win-by-2 STRONG all but done in at FT.",
-     "game": "FC Nordsjælland vs KuPS",
-     "pct": 100,
-     "player": "FC Nordsjælland",
-     "prop": "Win by 2+ STRONG",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "5–1 FT (Adel brace)",
-     "team": "FC Nordsjælland"
-    },
-    {
-     "context": "Gabriel Silva 54' + Ricardo Horta 68' restored the two-goal margin the STRONG leg needed; in at FT.",
-     "game": "Braga vs Egnatia",
-     "pct": 100,
-     "player": "Braga",
-     "prop": "Win by 2+ STRONG",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "4–2 FT after leading 2–0 then 2–2",
-     "team": "Braga"
-    }
-   ],
-   "offRadar": [
-    {
-     "context": "Keeping the quality dog in it almost single-handedly; verified absent from today's data.json pregame pool (College Action carded game leans only).",
-     "game": "Illinois State @ Murray State",
-     "player": "Malik Messina-Moore",
-     "prop": "Points (not carded)",
-     "section": "Not carded pregame",
-     "sport": "college",
-     "stat": "13 pts on 5/6 FG, 3/4 from three near halftime",
-     "team": "Illinois State"
-    },
-    {
-     "context": "First European goal per live text; verified not in any pregame section in today's data.json.",
-     "game": "Pafos FC vs Heart of Midlothian",
-     "player": "Cláudio Braga",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Penalty goal 7', Hearts 2–0 FT",
-     "team": "Heart of Midlothian"
-    },
-    {
-     "context": "Opened the rout before the carded Balogun leg landed; not in the pregame pool.",
-     "game": "AS Monaco vs Lincoln Red Imps",
-     "player": "Edan Diop",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Opening goal 10', Monaco 6–0 FT",
-     "team": "AS Monaco"
-    },
-    {
-     "context": "Scored the goal the carded Arokodare leg was supposed to deliver, after Arokodare's red card.",
-     "game": "Ajax vs Getafe",
-     "player": "A. Bouwman",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Goal 21', Ajax lost 1–2 FT",
-     "team": "Ajax"
-    },
-    {
-     "context": "Defender opened the scoring; Kokubo OG made it 2–0. Not carded pregame.",
-     "game": "FC Lugano vs Sint-Truidense",
-     "player": "Antonios Papadopoulos",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Goal 23', Lugano 2–0 FT",
-     "team": "FC Lugano"
-    },
-    {
-     "context": "Fast-break strike from outside the box; not in the pregame pool.",
-     "game": "Borac Banja Luka vs Riga FC",
-     "player": "Orlando Galo",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Goal 5', Riga 6–0 away FT",
-     "team": "Riga FC"
-    },
-    {
-     "context": "Left-back with the away goal against the draw read; not carded pregame.",
-     "game": "Universitatea Craiova vs FC Copenhagen",
-     "player": "Thapelo Maseko",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Goal 26', Copenhagen 3–0 away FT",
-     "team": "FC Copenhagen"
-    },
-    {
-     "context": "Goal that pegged back and killed the Brighton LEAN ML; verified not in any pregame section in today's data.json (name absent).",
-     "game": "Panathinaikos vs Brighton & Hove Albion",
-     "player": "Facundo Pellistri",
-     "prop": "Anytime scorer (not carded)",
-     "section": "Not carded pregame",
-     "sport": "soccer",
-     "stat": "Equaliser 62', FT 1–1",
-     "team": "Panathinaikos"
-    }
-   ],
-   "overperforming": [
-    {
-     "context": "Six goals FT — well past the 3.6 expected total, Balogun 🔥 leg in early.",
-     "game": "AS Monaco vs Lincoln Red Imps",
-     "player": "AS Monaco attack",
-     "prop": "Team goals vs 3.6 expected total",
-     "section": "Soccer Totals / Win-by-2",
-     "sport": "soccer",
-     "stat": "6–0 FT",
-     "team": "AS Monaco"
-    },
-    {
-     "context": "Hearts grabbed the must-win script and won 2–0 away FT despite missing four defenders.",
-     "game": "Pafos FC vs Heart of Midlothian",
-     "player": "Heart of Midlothian",
-     "prop": "Away lead in win-or-out game",
-     "section": "Soccer High Conviction (goals read)",
-     "sport": "soccer",
-     "stat": "2–0 away FT (pen 7' + late second)",
-     "team": "Hearts"
-    },
-    {
-     "context": "Cornelius + 4 others out and still three up away (Maseko 26', Robert Silva 50', Elyounoussi 71'); Craiova draw corridor dead.",
-     "game": "Universitatea Craiova vs FC Copenhagen",
-     "player": "FC Copenhagen",
-     "prop": "Away lead vs draw LIVE read",
-     "section": "Soccer Draw watch",
-     "sport": "soccer",
-     "stat": "3–0 away FT",
-     "team": "FC Copenhagen"
-    },
-    {
-     "context": "Rout away from home FT 6–0; BTTS LEAN YES dead without a Borac goal.",
-     "game": "Borac Banja Luka vs Riga FC",
-     "player": "Riga FC",
-     "prop": "Away lead",
-     "section": "Soccer BTTS board",
-     "sport": "soccer",
-     "stat": "6–0 away FT (Galo 5')",
-     "team": "Riga FC"
-    },
-    {
-     "context": "Adel brace before HT, FT 5–1 — margin well past the win-by-2 STRONG card.",
-     "game": "FC Nordsjælland vs KuPS",
-     "player": "FC Nordsjælland",
-     "prop": "Team goals / win margin",
-     "section": "Soccer Win-by-2 STRONG",
-     "sport": "soccer",
-     "stat": "5–1 FT",
-     "team": "FC Nordsjælland"
-    }
-   ],
-   "trendingDown": [
-    {
-     "context": "Early hot pace cooled hard: 39 pts in first 8:22, only 32 since; needs ~82 second-half points vs a 71-point first half. YELLOW cap (conference-opener grind) reading right so far.",
-     "game": "Illinois State @ Murray State",
-     "pct": 47,
-     "player": "Illinois State / Murray State",
-     "prop": "Over 152.5 YELLOW",
-     "section": "College Action YELLOW",
-     "sport": "college",
-     "stat": "71 pts near halftime — Murray 39–32, H1 0:41 left",
-     "team": "Murray State"
-    },
-    {
-     "context": "STRONG scorer leg died five minutes in (red card); 10-man Ajax flipped 1–0 up to 1–2 FT loss — ML LEAN / win-by-2 LEAN lost.",
-     "game": "Ajax vs Getafe",
-     "pct": 0,
-     "player": "Tolu Arokodare",
-     "prop": "Anytime scorer STRONG — DEAD",
-     "section": "Soccer High Conviction STRONG",
-     "sport": "soccer",
-     "stat": "RED CARD 5', Ajax lost 1–2 FT",
-     "team": "Ajax"
-    },
-    {
-     "context": "Scoreless in a 0–2 FT loss — LEAN scorer leg lost.",
-     "game": "KAA Gent vs SK Brann",
-     "player": "Niklas Castro",
-     "prop": "Anytime scorer LEAN",
-     "section": "Soccer High Conviction LEAN",
-     "sport": "soccer",
-     "stat": "Brann lost 0–2 FT, scoreless",
-     "team": "SK Brann"
-    },
-    {
-     "context": "FT 0–2: Over 2.5/BTTS goals read lost, Lelê LEAN scoreless.",
-     "game": "Pafos FC vs Heart of Midlothian",
-     "player": "Lelê + Pafos–Hearts goals",
-     "prop": "Anytime LEAN + Over 2.5/BTTS STRONG goals read",
-     "section": "Soccer High Conviction",
-     "sport": "soccer",
-     "stat": "Pafos 0–2 Hearts FT — lost",
-     "team": "Pafos FC"
-    },
-    {
-     "context": "XI-conditional leg died at team news, already applied in dynamic adjustments; Atalanta 3–0 HT without him (Scamacca scored). De Ketelaere assist note also dead (bench).",
-     "game": "Atalanta vs Mjällby",
-     "pct": 0,
-     "player": "Nikola Krstović",
-     "prop": "Anytime scorer LEAN — DEAD pregame",
-     "section": "Soccer High Conviction LEAN",
-     "sport": "soccer",
-     "stat": "Bench; Scamacca started (2:04 PM XI lock)",
-     "team": "Atalanta"
-    },
-    {
-     "context": "Led 1–0 at 77' despite the red card, then conceded twice — ML LEAN lost at FT.",
-     "game": "Ajax vs Getafe",
-     "player": "Ajax",
-     "prop": "Moneyline LEAN / Win by 2 LEAN",
-     "section": "Soccer Moneyline LEAN",
-     "sport": "soccer",
-     "stat": "Lost 1–2 FT, 10 men since 5'",
-     "team": "Ajax"
-    },
-    {
-     "context": "Pellistri 62' equaliser + disallowed Ayari winner — LEAN ML lost — draw at FT.",
-     "game": "Panathinaikos vs Brighton & Hove Albion",
-     "player": "Brighton & Hove Albion",
-     "prop": "Moneyline LEAN",
-     "section": "Soccer Moneyline LEAN",
-     "sport": "soccer",
-     "stat": "Drew 1–1 FT (led 1–0, Ayari goal disallowed 86')",
-     "team": "Brighton"
-    }
-   ],
-   "trendingUp": [
-    {
-     "context": "+7 near the half, closing on the -9.5 card after leading by only 3 early; Domon 12 pts, Illinois State 8 turnovers. Not a hit until final.",
-     "game": "Illinois State @ Murray State",
-     "player": "Murray State Racers",
-     "prop": "Moneyline YELLOW (-436 carded)",
-     "section": "College Action YELLOW",
-     "sport": "college",
-     "stat": "Leading 39–32, H1 0:41 left",
-     "team": "Murray State"
-    }
-   ]
+   "hit": [],
+   "offRadar": [],
+   "overperforming": [],
+   "trendingDown": [],
+   "trendingUp": []
   },
-  "source": "Live score/box via Sportradar at ~6:52 PM ET check: Murray State 39, Illinois State 32, H1 0:41 left (Domon 12 pts, Messina-Moore 13). TNF official inactives ~6:45 PM ET: SF Samuel/Evans/Greenlaw/Puni active, Lenoir inactive; LAC Harris/Vidal/Henley inactive, Derwin James Jr. active. Soccer full-time scores verified ~5:12 PM ET (all 18 Conference League games final, see games). Pending tonight: College Holy Cross @ Texas A&M 7:00 PM, NC A&T @ Howard 8:00 PM, Nicholls @ Houston Christian 8:30 PM, Cleveland State @ Oregon State 9:30 PM ET; NBA POR@IND + DAL@PHI 7:00 PM / ATL@DEN 9:00 PM ET; Ice 8 games from 7:00 PM ET (TOR@NJD 7:30, DAL@EDM 8:00, CAR@UTA 9:00); TNF SF@LAC 8:15 PM ET. Dynamic adjustments + injury watch updated ~6:52 PM ET for TNF inactives. No live book lines verified — no live prices shown.",
-  "updatedAt": "2026-12-17T18:52:00-05:00"
+  "source": "",
+  "updatedAt": null
  },
  "soccer": {
   "assists": [
@@ -18421,1703 +15866,7 @@
    "venue": "GEHA Field at Arrowhead Stadium (Kansas City, MO); weather unavailable — venue layer only. No precipitation signal in the EPF line.",
    "weather": "GEHA Field at Arrowhead Stadium (Kansas City, MO); weather unavailable — venue layer only. No precipitation signal in the EPF line."
   },
-  "tnf": {
-   "analysis": [
-    "SCRIPT GATE FIRST: SF-controlled script (garbage-time risk 0.37, flagged). Market (Hard Rock Dec 17 pull): SF -10.5, total 51.0, ML SF -752 / LAC +500. Expected pass rates: SF 52% (leading/clock), LAC 66% (trailing volume). Every leg below is judged against that script before form — SF passing volume is front-loaded, LAC volume is back-loaded, and Hampton carries fight the script.",
-    "Matchup: SF 12-1 (clinched NFC West Sunday, beat Rams 27-12; Purdy 20/28, 217 yds, 2 TD; McCaffrey 106 scrimmage yds, TD streak snapped) at LAC 2-11 — but LAC just hung 41 on Las Vegas (41-18) in Shane Day's first game calling plays: Herbert 18/26, 272 yds, 3 pass TD + 57 rush yds + rush TD, Johnston 5/136/1. The preview's '1-11 playing out the string' is stale — this is a live offense on a one-game sample (n=1, weak).",
-    "Comparable opponents (season splits thru Week 13 cache): SF vs opponents with 4 or fewer wins: 2-1, 30.3 PF / 24.0 PA, margin only +6.3 — SF does NOT bury bad teams (36-30 ARI, 23-17 WAS); vs 8+ win teams margin +17.5. LAC vs 8+ win teams: 0-3, 13.0 PF, margin -10.0; as a 7+ point dog (n=1) lost by 12. Read: SF win is the likeliest outcome, but the -10.5 cover is exactly where SF's soft-opponent margin (+6.3) fights the number — blowout/rest script is a risk to SF volume legs, not a given.",
-    "Injuries (final report Wed; official inactives ~6:45 PM ET, not out at build): SF — CB Deommodore Lenoir OUT (knee); WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), RG Dominick Puni (knee), LB Dre Greenlaw (neck) all QUESTIONABLE, limited all week. LAC — LB Daiyan Henley OUT (5th straight), RB Kimani Vidal OUT (2nd straight — Hampton workload concentrates); S Derwin James Jr. QUESTIONABLE, designated to return from IR Monday (out since Week 3) — if he plays, SF short-area passing (Kittle/Samuel) gets harder; WR Tre' Harris (back) and OT Travis Burke (shoulder) questionable. Herbert off the report.",
-    "Exploitable: (1) Lenoir out + SF coverage neutral (+0.033 EPA/db allowed) vs a trailing-script Herbert — McConkey target share 25%, Johnston just went 136; LAC pass volume is the script's gift. (2) Vidal out — Hampton proj 16.1 carries, 66% of team carries, L5 attempts 22/14/22/16/16; the only functional LAC leg early. (3) SF red-zone defense allows TDs on 61% of trips (soft) vs LAC's 49% (tight) — LAC TD equity (Njoku/McConkey/Hampton goal-line) is better than SF's per trip. (4) SF short-area passing vs LAC tight coverage (-0.007 EPA/db): Kittle underneath is the mechanism, Evans deep is capped (SF deep rate 9.8%, LAC allows 8.1% explosive passes); LAC deep is capped the other way (SF allows 6.9%).",
-    "QB reads: Purdy — model mean 299.8 pass yds vs book 270.5 (fair_p 0.703 at book), but L5 median is 255 and a leading script cuts second-half attempts; front-loaded over or nothing. Herbert — mean 236.0 vs book 227.5 (0.544), L5 median 189 with Sunday's 272 the outlier; trailing volume + Lenoir out is the case, SF pressure (18.2%) vs a decimated LAC line is the counter. Herbert rushing is real: L5 7/51/32/14/57, book o26.5.",
-    "Weakest leg: Hampton rush attempts o15.5 — Poisson fair at the BOOK line is ~0.54 (the 0.737 in the table is at the 13.5 reference line), and a two-score SF lead deletes LAC rushing. Correlation: Purdy+Samuel positively correlated (same passing tree); Herbert+Hampton negatively correlated by script — the slip hedges itself on game flow but caps its own ceiling. Kill conditions: Samuel inactive or snap-limited (rebuild without him — McCaffrey receptions o3.5 is the swap); SF up 17+ by halftime (Purdy attempts + Hampton carries both die); Derwin James active and full-go (Samuel/Kittle short area squeezed).",
-    "Q1 lens (neutral prior, no fair_p): Q1 is ~25% of full-game means — Purdy ~75 Q1 pass yds, Hampton ~4 Q1 carries; SF-controlled script usually builds after halftime, so Q1 SF team total is the cleaner early expression than full-game SF volume."
-   ],
-   "away": "SF",
-   "date": "2026-12-17",
-   "game": "SF @ LAC",
-   "home": "LAC",
-   "key": "tnf",
-   "kickoff": "Thu 8:15 PM ET",
-   "market": {
-    "book": "Hard Rock",
-    "ml": {
-     "LAC": 500,
-     "SF": -752
-    },
-    "pull": "Dec 17",
-    "spread": "SF −10.5",
-    "total": 51.0
-   },
-   "ou": {
-    "case": "No strong case either way at o/u 51.0. The mechanisms point both directions and the total already prices the game shape — nothing to lean on.",
-    "reasons": [
-     "deep passing capped both ways (explosive plays held down)",
-     "a red-zone defense allowing TDs on 58%+ of trips"
-    ],
-    "strength": "none",
-    "total": 51.0,
-    "verdict": "NEUTRAL"
-   },
-   "props": [
-    {
-     "bookLine": 15.5,
-     "bookPrice": -105,
-     "copy": "O.Hampton over 15.5 rush attempts (−105)",
-     "display": "rush attempts",
-     "fairBasis": "ref",
-     "fairEff": 0.737,
-     "fairP": 0.737,
-     "fairPRef": 0.737,
-     "l5Med": 16.0,
-     "l5N": 5,
-     "l5Vals": [
-      22.0,
-      14.0,
-      22.0,
-      16.0,
-      16.0
-     ],
-     "light": "GREEN",
-     "market": "rush_att",
-     "mean": 16.1,
-     "meanDeshifted": 16.1,
-     "note": "opp run D neutral · L5 med 16.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "O.Hampton",
-     "pos": "RB",
-     "priceNeeded": -159,
-     "refLine": 13.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 40.5,
-     "bookPrice": -110,
-     "copy": "D.Samuel over 40.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.731,
-     "fairP": 0.731,
-     "fairPRef": 0.524,
-     "l5Med": 31.0,
-     "l5N": 5,
-     "l5Vals": [
-      21.0,
-      31.0,
-      20.0,
-      87.0,
-      80.0
-     ],
-     "light": "GREEN",
-     "market": "rec_yds",
-     "mean": 62.6,
-     "meanDeshifted": 69.6,
-     "note": "de-shifted (scout mean 62.6 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 31.0 · ⚠️ QUESTIONABLE shoulder — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "D.Samuel",
-     "pos": "WR",
-     "priceNeeded": -156,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 270.5,
-     "bookPrice": -110,
-     "copy": "B.Purdy over 270.5 passing yards (−110)",
-     "display": "pass yards",
-     "fairBasis": "book",
-     "fairEff": 0.703,
-     "fairP": 0.703,
-     "fairPRef": 0.82,
-     "l5Med": 255.0,
-     "l5N": 5,
-     "l5Vals": [
-      232.0,
-      391.0,
-      255.0,
-      308.0,
-      217.0
-     ],
-     "light": "GREEN",
-     "market": "pass_yds",
-     "mean": 299.8,
-     "meanDeshifted": 299.8,
-     "note": "opp coverage tight 🛡️ hard · L5 med 255.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "B.Purdy",
-     "pos": "QB",
-     "priceNeeded": -141,
-     "refLine": 249.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 1.5,
-     "bookPrice": 145,
-     "copy": "J.Herbert passing touchdowns (+145)",
-     "display": "pass TDs",
-     "fairBasis": "ref",
-     "fairEff": 0.669,
-     "fairP": 0.669,
-     "fairPRef": 0.669,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      0.0,
-      2.0,
-      0.0,
-      3.0
-     ],
-     "light": "GREEN",
-     "market": "pass_tds",
-     "mean": 2.3,
-     "meanDeshifted": 2.3,
-     "note": "opp coverage neutral · L5 med 1.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "J.Herbert",
-     "pos": "QB",
-     "priceNeeded": -126,
-     "refLine": 1.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 3.5,
-     "bookPrice": -150,
-     "copy": "C.McCaffrey over 3.5 receptions (−150)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.64,
-     "fairP": 0.64,
-     "fairPRef": 0.64,
-     "l5Med": 4.0,
-     "l5N": 5,
-     "l5Vals": [
-      4.0,
-      2.0,
-      5.0,
-      5.0,
-      3.0
-     ],
-     "light": "YELLOW",
-     "market": "receptions",
-     "mean": 4.9,
-     "meanDeshifted": 3.9,
-     "note": "de-shifted (scout mean 4.9 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 4.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "C.McCaffrey",
-     "pos": "RB",
-     "priceNeeded": -114,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 2.5,
-     "bookPrice": 125,
-     "copy": "B.Purdy passing touchdowns (+125)",
-     "display": "pass TDs",
-     "fairBasis": "ref",
-     "fairEff": 0.636,
-     "fairP": 0.636,
-     "fairPRef": 0.636,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      2.0,
-      3.0,
-      3.0,
-      4.0,
-      2.0
-     ],
-     "light": "GREEN",
-     "market": "pass_tds",
-     "mean": 2.2,
-     "meanDeshifted": 2.2,
-     "note": "opp coverage tight 🛡️ hard · L5 med 3.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "B.Purdy",
-     "pos": "QB",
-     "priceNeeded": -113,
-     "refLine": 1.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "G.Kittle receiving touchdown (−112)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.633,
-     "fairP": 0.633,
-     "fairPRef": 0.633,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      2.0,
-      1.0,
-      1.0,
-      1.0
-     ],
-     "light": "GREEN",
-     "market": "rec_tds",
-     "mean": 1.0,
-     "meanDeshifted": 1.0,
-     "note": "opp coverage tight 🛡️ hard · L5 med 1.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "G.Kittle",
-     "pos": "TE",
-     "priceNeeded": -112,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 5.5,
-     "bookPrice": 115,
-     "copy": "L.McConkey over 5.5 receptions (+115)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.62,
-     "fairP": 0.62,
-     "fairPRef": 0.62,
-     "l5Med": 5.0,
-     "l5N": 5,
-     "l5Vals": [
-      4.0,
-      5.0,
-      2.0,
-      6.0,
-      6.0
-     ],
-     "light": "YELLOW",
-     "market": "receptions",
-     "mean": 4.9,
-     "meanDeshifted": 5.4,
-     "note": "de-shifted (scout mean 4.9 was WR-shifted) · opp coverage neutral · L5 med 5.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "L.McConkey",
-     "pos": "WR",
-     "priceNeeded": -107,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 31.5,
-     "bookPrice": -110,
-     "copy": "T.Harris over 31.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.561,
-     "fairP": 0.561,
-     "fairPRef": 0.201,
-     "l5Med": 28.0,
-     "l5N": 5,
-     "l5Vals": [
-      6.0,
-      86.0,
-      28.0,
-      57.0,
-      9.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 35.3,
-     "meanDeshifted": 39.2,
-     "note": "de-shifted (scout mean 35.3 was WR-shifted) · opp coverage neutral · L5 med 28.0 · ⚠️ QUESTIONABLE back",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "T.Harris",
-     "pos": "WR",
-     "priceNeeded": 114,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 227.5,
-     "bookPrice": -110,
-     "copy": "J.Herbert over 227.5 passing yards (−110)",
-     "display": "pass yards",
-     "fairBasis": "book",
-     "fairEff": 0.544,
-     "fairP": 0.544,
-     "fairPRef": 0.421,
-     "l5Med": 189.0,
-     "l5N": 5,
-     "l5Vals": [
-      193.0,
-      129.0,
-      131.0,
-      189.0,
-      272.0
-     ],
-     "light": "YELLOW",
-     "market": "pass_yds",
-     "mean": 236.0,
-     "meanDeshifted": 236.0,
-     "note": "opp coverage neutral · L5 med 189.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "J.Herbert",
-     "pos": "QB",
-     "priceNeeded": 121,
-     "refLine": 249.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 57.5,
-     "bookPrice": -110,
-     "copy": "O.Hampton over 57.5 rushing yards (−110)",
-     "display": "rush yards",
-     "fairBasis": "book",
-     "fairEff": 0.542,
-     "fairP": 0.542,
-     "fairPRef": 0.443,
-     "l5Med": 89.0,
-     "l5N": 5,
-     "l5Vals": [
-      105.0,
-      89.0,
-      100.0,
-      49.0,
-      52.0
-     ],
-     "light": "YELLOW",
-     "market": "rush_yds",
-     "mean": 64.8,
-     "meanDeshifted": 64.8,
-     "note": "opp run D neutral · L5 med 89.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "O.Hampton",
-     "pos": "RB",
-     "priceNeeded": 121,
-     "refLine": 64.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 23.5,
-     "bookPrice": -115,
-     "copy": "D.Njoku over 23.5 receiving yards (−115)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.505,
-     "fairP": 0.505,
-     "fairPRef": 0.218,
-     "l5Med": 21.0,
-     "l5N": 5,
-     "l5Vals": [
-      9.0,
-      21.0,
-      0.0,
-      38.0,
-      24.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 37.5,
-     "meanDeshifted": 27.8,
-     "note": "de-shifted (scout mean 37.5 was check-down-shifted) · opp coverage neutral · L5 med 21.0 · shoulder on report, no designation expected",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "D.Njoku",
-     "pos": "TE",
-     "priceNeeded": 138,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 3.5,
-     "bookPrice": -110,
-     "copy": "D.Samuel over 3.5 receptions (−110)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.505,
-     "fairP": 0.505,
-     "fairPRef": 0.505,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      2.0,
-      3.0,
-      3.0,
-      6.0,
-      6.0
-     ],
-     "light": "YELLOW",
-     "market": "receptions",
-     "mean": 4.5,
-     "meanDeshifted": 5.0,
-     "note": "de-shifted (scout mean 4.5 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 3.0 · ⚠️ QUESTIONABLE shoulder — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "D.Samuel",
-     "pos": "WR",
-     "priceNeeded": 138,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 8.5,
-     "bookPrice": -110,
-     "copy": "O.Hampton over 8.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.486,
-     "fairP": 0.486,
-     "fairPRef": 0.051,
-     "l5Med": 4.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      4.0,
-      19.0,
-      0.0,
-      7.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 9.9,
-     "meanDeshifted": 7.9,
-     "note": "de-shifted (scout mean 9.9 was check-down-shifted) · opp coverage neutral · L5 med 4.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "O.Hampton",
-     "pos": "RB",
-     "priceNeeded": 147,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 47.5,
-     "bookPrice": -110,
-     "copy": "Q.Johnston over 47.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.477,
-     "fairP": 0.477,
-     "fairPRef": 0.384,
-     "l5Med": 19.0,
-     "l5N": 5,
-     "l5Vals": [
-      6.0,
-      9.0,
-      22.0,
-      19.0,
-      136.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 57.4,
-     "meanDeshifted": 63.8,
-     "note": "de-shifted (scout mean 57.4 was WR-shifted) · opp coverage neutral · L5 med 19.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "Q.Johnston",
-     "pos": "WR",
-     "priceNeeded": 152,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 67.5,
-     "bookPrice": -110,
-     "copy": "L.McConkey over 67.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.456,
-     "fairP": 0.456,
-     "fairPRef": 0.533,
-     "l5Med": 60.0,
-     "l5N": 5,
-     "l5Vals": [
-      86.0,
-      37.0,
-      38.0,
-      112.0,
-      60.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 62.2,
-     "meanDeshifted": 69.1,
-     "note": "de-shifted (scout mean 62.2 was WR-shifted) · opp coverage neutral · L5 med 60.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "L.McConkey",
-     "pos": "WR",
-     "priceNeeded": 163,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 36.5,
-     "bookPrice": -110,
-     "copy": "K.Allen over 36.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.453,
-     "fairP": 0.453,
-     "fairPRef": 0.265,
-     "l5Med": 38.0,
-     "l5N": 5,
-     "l5Vals": [
-      61.0,
-      38.0,
-      13.0,
-      99.0,
-      29.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 41.2,
-     "meanDeshifted": 45.8,
-     "note": "de-shifted (scout mean 41.2 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 38.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "K.Allen",
-     "pos": "WR",
-     "priceNeeded": 165,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 14.5,
-     "bookPrice": -115,
-     "copy": "C.McCaffrey over 14.5 rush attempts (−115)",
-     "display": "rush attempts",
-     "fairBasis": "ref",
-     "fairEff": 0.43,
-     "fairP": 0.43,
-     "fairPRef": 0.43,
-     "l5Med": 13.0,
-     "l5N": 5,
-     "l5Vals": [
-      13.0,
-      12.0,
-      13.0,
-      15.0,
-      16.0
-     ],
-     "light": "RED",
-     "market": "rush_att",
-     "mean": 13.1,
-     "meanDeshifted": 13.1,
-     "note": "opp run D neutral · L5 med 13.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "C.McCaffrey",
-     "pos": "RB",
-     "priceNeeded": 179,
-     "refLine": 13.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 35.5,
-     "bookPrice": -110,
-     "copy": "C.McCaffrey over 35.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.426,
-     "fairP": 0.426,
-     "fairPRef": 0.285,
-     "l5Med": 37.0,
-     "l5N": 5,
-     "l5Vals": [
-      163.0,
-      13.0,
-      26.0,
-      43.0,
-      37.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 43.8,
-     "meanDeshifted": 35.0,
-     "note": "de-shifted (scout mean 43.8 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 37.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "C.McCaffrey",
-     "pos": "RB",
-     "priceNeeded": 182,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "L.McConkey receiving touchdown (+184)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.422,
-     "fairP": 0.422,
-     "fairPRef": 0.422,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      2.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_tds",
-     "mean": 0.5,
-     "meanDeshifted": 0.5,
-     "note": "opp coverage neutral · L5 med 0.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "L.McConkey",
-     "pos": "WR",
-     "priceNeeded": 184,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "O.Hampton rushing touchdown (+188)",
-     "display": "rush TD",
-     "fairBasis": "ref",
-     "fairEff": 0.417,
-     "fairP": 0.417,
-     "fairPRef": 0.417,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      0.0,
-      1.0,
-      0.0,
-      1.0
-     ],
-     "light": "YELLOW",
-     "market": "rush_tds",
-     "mean": 0.5,
-     "meanDeshifted": 0.5,
-     "note": "opp run D neutral · L5 med 1.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "O.Hampton",
-     "pos": "RB",
-     "priceNeeded": 188,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 30.5,
-     "bookPrice": -115,
-     "copy": "K.Black over 30.5 rushing yards (−115)",
-     "display": "rush yards",
-     "fairBasis": "book",
-     "fairEff": 0.414,
-     "fairP": 0.414,
-     "fairPRef": 0.081,
-     "l5Med": 25.0,
-     "l5N": 5,
-     "l5Vals": [
-      53.0,
-      8.0,
-      6.0,
-      25.0,
-      54.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 23.9,
-     "meanDeshifted": 23.9,
-     "note": "opp run D neutral · L5 med 25.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Black",
-     "pos": "RB",
-     "priceNeeded": 190,
-     "refLine": 64.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 4.5,
-     "bookPrice": 120,
-     "copy": "G.Kittle over 4.5 receptions (+120)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.383,
-     "fairP": 0.383,
-     "fairPRef": 0.383,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      6.0,
-      3.0,
-      2.0,
-      3.0,
-      3.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 4.1,
-     "meanDeshifted": 3.0,
-     "note": "de-shifted (scout mean 4.1 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 3.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "G.Kittle",
-     "pos": "TE",
-     "priceNeeded": 213,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 65.5,
-     "bookPrice": -110,
-     "copy": "C.McCaffrey over 65.5 rushing yards (−110)",
-     "display": "rush yards",
-     "fairBasis": "book",
-     "fairEff": 0.345,
-     "fairP": 0.345,
-     "fairPRef": 0.359,
-     "l5Med": 62.0,
-     "l5N": 5,
-     "l5Vals": [
-      62.0,
-      49.0,
-      55.0,
-      95.0,
-      69.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 58.7,
-     "meanDeshifted": 58.7,
-     "note": "opp run D neutral · L5 med 62.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "C.McCaffrey",
-     "pos": "RB",
-     "priceNeeded": 248,
-     "refLine": 64.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 2.5,
-     "bookPrice": -155,
-     "copy": "D.Njoku over 2.5 receptions (−155)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.329,
-     "fairP": 0.329,
-     "fairPRef": 0.329,
-     "l5Med": 2.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      2.0,
-      0.0,
-      5.0,
-      2.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 3.9,
-     "meanDeshifted": 2.9,
-     "note": "de-shifted (scout mean 3.9 was check-down-shifted) · opp coverage neutral · L5 med 2.0 · shoulder on report, no designation expected",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "D.Njoku",
-     "pos": "TE",
-     "priceNeeded": 265,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "Q.Johnston receiving touchdown (+268)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.326,
-     "fairP": 0.326,
-     "fairPRef": 0.326,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_tds",
-     "mean": 0.4,
-     "meanDeshifted": 0.4,
-     "note": "opp coverage neutral · L5 med 0.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "Q.Johnston",
-     "pos": "WR",
-     "priceNeeded": 268,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 57.5,
-     "bookPrice": -110,
-     "copy": "M.Evans over 57.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.296,
-     "fairP": 0.296,
-     "fairPRef": 0.278,
-     "l5Med": 54.0,
-     "l5N": 5,
-     "l5Vals": [
-      94.0,
-      109.0,
-      39.0,
-      54.0,
-      18.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 42.6,
-     "meanDeshifted": 47.3,
-     "note": "de-shifted (scout mean 42.6 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 54.0 · ⚠️ QUESTIONABLE Achilles — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Evans",
-     "pos": "WR",
-     "priceNeeded": 305,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Allen receiving touchdown (+426)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.228,
-     "fairP": 0.228,
-     "fairPRef": 0.228,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rec_tds",
-     "mean": 0.3,
-     "meanDeshifted": 0.3,
-     "note": "opp coverage tight 🛡️ hard · L5 med 0.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "K.Allen",
-     "pos": "WR",
-     "priceNeeded": 426,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Vidal over 4.5 receptions (+426)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.228,
-     "fairP": 0.228,
-     "fairPRef": 0.228,
-     "l5Med": 2.0,
-     "l5N": 5,
-     "l5Vals": [
-      2.0,
-      1.0,
-      2.0,
-      2.0,
-      3.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 3.7,
-     "meanDeshifted": 3.0,
-     "note": "de-shifted (scout mean 3.7 was check-down-shifted) · thin sample (2 logged games) · opp coverage neutral · L5 med 2.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "K.Vidal",
-     "pos": "RB",
-     "priceNeeded": 426,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Black rushing touchdown (+431)",
-     "display": "rush TD",
-     "fairBasis": "ref",
-     "fairEff": 0.226,
-     "fairP": 0.226,
-     "fairPRef": 0.226,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      0.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "light": "RED",
-     "market": "rush_tds",
-     "mean": 0.3,
-     "meanDeshifted": 0.3,
-     "note": "opp run D neutral · L5 med 0.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Black",
-     "pos": "RB",
-     "priceNeeded": 431,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "C.McCaffrey rushing touchdown (+458)",
-     "display": "rush TD",
-     "fairBasis": "ref",
-     "fairEff": 0.215,
-     "fairP": 0.215,
-     "fairPRef": 0.215,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      1.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rush_tds",
-     "mean": 0.2,
-     "meanDeshifted": 0.2,
-     "note": "opp run D neutral · L5 med 0.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "C.McCaffrey",
-     "pos": "RB",
-     "priceNeeded": 458,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 57.5,
-     "bookPrice": -110,
-     "copy": "G.Kittle over 57.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.211,
-     "fairP": 0.211,
-     "fairPRef": 0.445,
-     "l5Med": 55.0,
-     "l5N": 5,
-     "l5Vals": [
-      74.0,
-      34.0,
-      55.0,
-      58.0,
-      20.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 55.5,
-     "meanDeshifted": 41.1,
-     "note": "de-shifted (scout mean 55.5 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 55.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "G.Kittle",
-     "pos": "TE",
-     "priceNeeded": 469,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Vidal over 54.5 receiving yards (+535)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.189,
-     "fairP": 0.189,
-     "fairPRef": 0.189,
-     "l5Med": 14.0,
-     "l5N": 5,
-     "l5Vals": [
-      7.0,
-      6.0,
-      14.0,
-      18.0,
-      20.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 31.7,
-     "meanDeshifted": 25.4,
-     "note": "de-shifted (scout mean 31.7 was check-down-shifted) · thin sample (2 logged games) · opp coverage neutral · L5 med 14.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "K.Vidal",
-     "pos": "RB",
-     "priceNeeded": 535,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "D.Samuel receiving touchdown (+545)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.186,
-     "fairP": 0.186,
-     "fairPRef": 0.186,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      1.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rec_tds",
-     "mean": 0.2,
-     "meanDeshifted": 0.2,
-     "note": "opp coverage tight 🛡️ hard · L5 med 0.0 · ⚠️ QUESTIONABLE shoulder — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "D.Samuel",
-     "pos": "WR",
-     "priceNeeded": 545,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 2.5,
-     "bookPrice": -170,
-     "copy": "Q.Johnston over 2.5 receptions (−170)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.17,
-     "fairP": 0.17,
-     "fairPRef": 0.17,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      1.0,
-      1.0,
-      2.0,
-      5.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 3.3,
-     "meanDeshifted": 3.7,
-     "note": "de-shifted (scout mean 3.3 was WR-shifted) · opp coverage neutral · L5 med 1.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "Q.Johnston",
-     "pos": "WR",
-     "priceNeeded": 606,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "M.Evans receiving touchdown (+610)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.169,
-     "fairP": 0.169,
-     "fairPRef": 0.169,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      1.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rec_tds",
-     "mean": 0.2,
-     "meanDeshifted": 0.2,
-     "note": "opp coverage tight 🛡️ hard · L5 med 0.0 · ⚠️ QUESTIONABLE Achilles — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Evans",
-     "pos": "WR",
-     "priceNeeded": 610,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "D.Njoku receiving touchdown (+689)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.152,
-     "fairP": 0.152,
-     "fairPRef": 0.152,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rec_tds",
-     "mean": 0.2,
-     "meanDeshifted": 0.2,
-     "note": "opp coverage neutral · L5 med 0.0 · shoulder on report, no designation expected",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "D.Njoku",
-     "pos": "TE",
-     "priceNeeded": 689,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "T.Harris receiving touchdown (+745)",
-     "display": "rec TD",
-     "fairBasis": "ref",
-     "fairEff": 0.142,
-     "fairP": 0.142,
-     "fairPRef": 0.142,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rec_tds",
-     "mean": 0.2,
-     "meanDeshifted": 0.2,
-     "note": "opp coverage neutral · L5 med 0.0 · ⚠️ QUESTIONABLE back",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "T.Harris",
-     "pos": "WR",
-     "priceNeeded": 745,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 2.5,
-     "bookPrice": -165,
-     "copy": "T.Harris over 2.5 receptions (−165)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.107,
-     "fairP": 0.107,
-     "fairPRef": 0.107,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      3.0,
-      5.0,
-      2.0,
-      6.0,
-      2.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 3.2,
-     "meanDeshifted": 3.6,
-     "note": "de-shifted (scout mean 3.2 was WR-shifted) · opp coverage neutral · L5 med 3.0 · ⚠️ QUESTIONABLE back",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "T.Harris",
-     "pos": "WR",
-     "priceNeeded": 1021,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Vidal rushing touchdown (+1137)",
-     "display": "rush TD",
-     "fairBasis": "ref",
-     "fairEff": 0.097,
-     "fairP": 0.097,
-     "fairPRef": 0.097,
-     "l5Med": 0.0,
-     "l5N": 5,
-     "l5Vals": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-     ],
-     "light": "RED",
-     "market": "rush_tds",
-     "mean": 0.1,
-     "meanDeshifted": 0.1,
-     "note": "thin sample (2 logged games) · opp run D neutral · L5 med 0.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Vidal",
-     "pos": "RB",
-     "priceNeeded": 1137,
-     "refLine": 0.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Vidal over 64.5 rushing yards (+1346)",
-     "display": "rush yards",
-     "fairBasis": "ref",
-     "fairEff": 0.083,
-     "fairP": 0.083,
-     "fairPRef": 0.083,
-     "l5Med": 23.0,
-     "l5N": 5,
-     "l5Vals": [
-      23.0,
-      30.0,
-      0.0,
-      36.0,
-      19.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 21.3,
-     "meanDeshifted": 21.3,
-     "note": "thin sample (2 logged games) · opp run D neutral · L5 med 23.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Vidal",
-     "pos": "RB",
-     "priceNeeded": 1346,
-     "refLine": 64.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 3.5,
-     "bookPrice": -135,
-     "copy": "M.Evans over 3.5 receptions (−135)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.04,
-     "fairP": 0.04,
-     "fairPRef": 0.04,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      3.0,
-      6.0,
-      2.0,
-      4.0,
-      1.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 2.6,
-     "meanDeshifted": 2.9,
-     "note": "de-shifted (scout mean 2.6 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 3.0 · ⚠️ QUESTIONABLE Achilles — inactives 6:45 PM ET",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Evans",
-     "pos": "WR",
-     "priceNeeded": 2900,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Black over 54.5 receiving yards (+3233)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.036,
-     "fairP": 0.036,
-     "fairPRef": 0.036,
-     "l5Med": 6.0,
-     "l5N": 5,
-     "l5Vals": [
-      13.0,
-      7.0,
-      0.0,
-      6.0,
-      6.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 7.1,
-     "meanDeshifted": 5.7,
-     "note": "de-shifted (scout mean 7.1 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 6.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "K.Black",
-     "pos": "RB",
-     "priceNeeded": 3233,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 3.5,
-     "bookPrice": 110,
-     "copy": "K.Allen over 3.5 receptions (+110)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.0,
-     "fairP": 0.0,
-     "fairPRef": 0.0,
-     "l5Med": 3.0,
-     "l5N": 5,
-     "l5Vals": [
-      5.0,
-      3.0,
-      2.0,
-      7.0,
-      3.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 2.9,
-     "meanDeshifted": 3.2,
-     "note": "de-shifted (scout mean 2.9 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 3.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "K.Allen",
-     "pos": "WR",
-     "priceNeeded": null,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": 7.5,
-     "bookPrice": -125,
-     "copy": "K.Black over 7.5 rush attempts (−125)",
-     "display": "rush attempts",
-     "fairBasis": "ref",
-     "fairEff": 0.0,
-     "fairP": 0.0,
-     "fairPRef": 0.0,
-     "l5Med": 6.0,
-     "l5N": 5,
-     "l5Vals": [
-      11.0,
-      6.0,
-      3.0,
-      6.0,
-      6.0
-     ],
-     "light": "RED",
-     "market": "rush_att",
-     "mean": 4.8,
-     "meanDeshifted": 4.8,
-     "note": "opp run D neutral · L5 med 6.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Black",
-     "pos": "RB",
-     "priceNeeded": null,
-     "refLine": 13.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Black over 4.5 receptions (—)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.0,
-     "fairP": 0.0,
-     "fairPRef": 0.0,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      2.0,
-      1.0,
-      0.0,
-      1.0,
-      1.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 0.7,
-     "meanDeshifted": 0.6,
-     "note": "de-shifted (scout mean 0.7 was check-down-shifted) · opp coverage tight 🛡️ hard · L5 med 1.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "K.Black",
-     "pos": "RB",
-     "priceNeeded": null,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "SF"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "K.Vidal over 13.5 rush attempts (—)",
-     "display": "rush attempts",
-     "fairBasis": "ref",
-     "fairEff": 0.0,
-     "fairP": 0.0,
-     "fairPRef": 0.0,
-     "l5Med": 7.0,
-     "l5N": 5,
-     "l5Vals": [
-      8.0,
-      7.0,
-      2.0,
-      7.0,
-      5.0
-     ],
-     "light": "RED",
-     "market": "rush_att",
-     "mean": 4.9,
-     "meanDeshifted": 4.9,
-     "note": "thin sample (2 logged games) · opp run D neutral · L5 med 7.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "K.Vidal",
-     "pos": "RB",
-     "priceNeeded": null,
-     "refLine": 13.5,
-     "slipNote": null,
-     "team": "LAC"
-    },
-    {
-     "bookLine": 1.5,
-     "bookPrice": -115,
-     "copy": "O.Hampton over 1.5 receptions (−115)",
-     "display": "receptions",
-     "fairBasis": "ref",
-     "fairEff": 0.0,
-     "fairP": 0.0,
-     "fairPRef": 0.0,
-     "l5Med": 1.0,
-     "l5N": 5,
-     "l5Vals": [
-      1.0,
-      1.0,
-      2.0,
-      0.0,
-      1.0
-     ],
-     "light": "RED",
-     "market": "receptions",
-     "mean": 0.8,
-     "meanDeshifted": 0.6,
-     "note": "de-shifted (scout mean 0.8 was check-down-shifted) · opp coverage neutral · L5 med 1.0",
-     "oppDef": "coverage neutral",
-     "oppDefTag": null,
-     "player": "O.Hampton",
-     "pos": "RB",
-     "priceNeeded": null,
-     "refLine": 4.5,
-     "slipNote": null,
-     "team": "LAC"
-    }
-   ],
-   "qbs": [
-    {
-     "name": "Justin Herbert",
-     "note": "[mobile-creator] ⚠️ Model input flag: QB1 volume share from D.Uiagalelei — model mean is inflated; direction only",
-     "passTds": {
-      "fairP": 0.669,
-      "mean": 2.3,
-      "refLine": 1.5,
-      "verdict": "2+ passing TDs: lean yes. 1 passing TD is the expectation (mean 2.3)"
-     },
-     "passYds": {
-      "bookLine": 227.5,
-      "bookPrice": -110,
-      "fairP": 0.544,
-      "fairPRef": 0.421,
-      "mean": 236.0,
-      "refLine": 249.5,
-      "verdict": "Neutral"
-     },
-     "rush": {
-      "bookLine": 26.5,
-      "bookPrice": -115,
-      "l5Avg": 32.2,
-      "l5Vals": [
-       7.0,
-       51.0,
-       32.0,
-       14.0,
-       57.0
-      ],
-      "verdict": "a real part of his game — 32.2 rush yards/game over his last 5"
-     },
-     "team": "LAC"
-    },
-    {
-     "name": "Brock Purdy",
-     "note": "[balanced] (REPLACEMENT PRIOR)",
-     "passTds": {
-      "fairP": 0.636,
-      "mean": 2.2,
-      "refLine": 1.5,
-      "verdict": "2+ passing TDs: lean yes. 1 passing TD is the expectation (mean 2.2)"
-     },
-     "passYds": {
-      "bookLine": 270.5,
-      "bookPrice": -110,
-      "fairP": 0.703,
-      "fairPRef": 0.82,
-      "mean": 299.8,
-      "refLine": 249.5,
-      "verdict": "Over lean"
-     },
-     "rush": {
-      "bookLine": 19.5,
-      "bookPrice": -110,
-      "l5Avg": 19.8,
-      "l5Vals": [
-       40.0,
-       21.0,
-       0.0,
-       10.0,
-       28.0
-      ],
-      "verdict": "a real part of his game — 19.8 rush yards/game over his last 5"
-     },
-     "team": "SF"
-    }
-   ],
-   "script": null,
-   "slip": {
-    "combined": 1260,
-    "legs": [
-     {
-      "basis": "book",
-      "copy": "B.Purdy over 270.5 passing yards (−110)",
-      "fairP": 0.703,
-      "line": 270.5,
-      "note": "mean 299.8; L5 med 255 — front-loaded, leading-script risk",
-      "player": "B.Purdy",
-      "price": -110,
-      "prop": "pass yards",
-      "team": "SF"
-     },
-     {
-      "basis": "book",
-      "copy": "D.Samuel over 40.5 receiving yards (−110)",
-      "fairP": 0.731,
-      "line": 40.5,
-      "note": "⚠️ QUESTIONABLE (shoulder, limited all week) — check inactives 6:45 PM ET; L5 med 31.0, bimodal 87/80 last two",
-      "player": "D.Samuel",
-      "price": -110,
-      "prop": "rec yards",
-      "team": "SF"
-     },
-     {
-      "basis": "book",
-      "copy": "O.Hampton over 15.5 rush attempts (−105)",
-      "fairP": 0.54,
-      "line": 15.5,
-      "note": "WEAKEST LEG — fair ~0.54 at book line (0.737 is ref 13.5); Vidal OUT concentrates carries; trailing script fights it",
-      "player": "O.Hampton",
-      "price": -105,
-      "prop": "rush attempts",
-      "team": "LAC"
-     },
-     {
-      "basis": "book",
-      "copy": "J.Herbert over 227.5 passing yards (−110)",
-      "fairP": 0.544,
-      "line": 227.5,
-      "note": "trailing-script volume (66% pass rate); Lenoir OUT; L5 med 189, Sunday 272",
-      "player": "J.Herbert",
-      "price": -110,
-      "prop": "pass yards",
-      "team": "LAC"
-     }
-    ],
-    "note": "Deep Dive suggested slip (volume legs only, no TD leg) — authored Dec 17 ~4 PM ET, NOT the auto bar-clearing slip: Hampton/Herbert legs sit below the fair_p 0.55 / price-needed bar and are included for script balance, labeled as such. Weakest leg Hampton attempts. Kill: Samuel inactive, SF 17+ at half, Derwin James full-go. Prices are the Dec 17 Hard Rock pull — re-price before use. Analysis only."
-   },
-   "venue": "SoFi Stadium (Inglewood, CA); indoor (SoFi Stadium) — weather layer skipped. No precipitation signal in the EPF line.",
-   "weather": "SoFi Stadium (Inglewood, CA); indoor (SoFi Stadium) — weather layer skipped. No precipitation signal in the EPF line."
-  }
+  "tnf": null
  },
  "top10": [
   [
@@ -20225,5 +15974,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-17T19:01:56.630559-05:00"
+ "updatedAt": "2026-12-18T01:32:40.272600-05:00"
 }
