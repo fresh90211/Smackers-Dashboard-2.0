@@ -998,85 +998,7 @@
  "deepDives": [],
  "dna": {
   "date": "2026-12-18",
-  "dateExcluded": [
-   {
-    "game": "DAL @ PHI",
-    "line": "o25.5",
-    "market": "PTS",
-    "player": "Cooper Flagg",
-    "price": -160,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "DAL"
-   },
-   {
-    "game": "DAL @ PHI",
-    "line": "o10.5",
-    "market": "PRA",
-    "player": "Kentavious Caldwell-Pope",
-    "price": 130,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "PHI"
-   },
-   {
-    "game": "DET@WSH",
-    "line": "",
-    "market": "Boone Jenner anytime goalscorer",
-    "player": "Boone Jenner",
-    "price": 275,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "LAK@PIT",
-    "line": "",
-    "market": "Trevor Moore anytime goalscorer",
-    "player": "Trevor Moore",
-    "price": 350,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "LAK"
-   },
-   {
-    "game": "TOR@NJD",
-    "line": "",
-    "market": "Luke Hughes anytime goalscorer",
-    "player": "Luke Hughes",
-    "price": 350,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NJD"
-   },
-   {
-    "game": "SEA@CBJ",
-    "line": "",
-    "market": "Brandon Montour anytime goalscorer",
-    "player": "Brandon Montour",
-    "price": 325,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "SEA"
-   },
-   {
-    "game": "DAL@EDM",
-    "line": "",
-    "market": "Vasily Podkolzin anytime goalscorer",
-    "player": "Vasily Podkolzin",
-    "price": 300,
-    "reason": "game dated 2026-12-17 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "EDM"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
    "note": "DNA rebuilt 2026-12-18: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -1108,9 +1030,6 @@
    },
    "value": {
     "excluded": [
-     "Nikola Jokić PRA o35.5 @ -1000 (Lock Party, fails -200 cap)",
-     "Donovan Clingan PTS o9.5 @ -210 (Lock Party, fails -200 cap)",
-     "Ivica Zubac PTS o10.5 @ -300 (Lock Party, fails -200 cap)",
      "Alex Ovechkin SOG o1.5 (hockey Top Props, no book price)",
      "Kirill Marchenko SOG o1.5 (hockey Top Props, no book price)"
     ],
@@ -1299,7 +1218,7 @@
   ]
  ],
  "flags": [
-  "🔄 SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run.",
+  "🔄 SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -5682,6 +5601,31 @@
  "injuryWatch": {
   "date": "2026-12-18",
   "sports": {
+   "hockey": {
+    "label": "Hockey",
+    "rows": [
+     {
+      "affects": "No Bedard/Kane props or legs; any CHI lean downgraded; OTT props get softer goalie matchup (uncalibrated, not re-priced) Adjustment applied in this push: OUT vs OTT — any Bedard prop/leg is dead, do not card; numbers not re-run (no Dec 18 scout yet).",
+      "answer": "1:20 PM ET scout for the rest of today's slate; this game locks pre-scout",
+      "changed": "CHI top-end scoring removed and backup goalie confirmed — CHI expectancy down, OTT expectancy up directionally; numbers not re-run, no Dec 18 scout carded yet",
+      "detail": "Both key skaters OUT per RotoWire at 10:36 AM ET lock; Drew Commesso confirmed in net vs projected Spencer Knight; Linus Ullmark for OTT",
+      "game": "CHI @ OTT Dec 18 (early puck drop)",
+      "player": "Connor Bedard / Patrick Kane",
+      "status": "Out (lock pass)",
+      "team": "Chicago Blackhawks"
+     },
+     {
+      "affects": "No Eklund props or legs; OTT absorption not modeled — numbers not re-run Adjustment applied in this push: OUT vs CHI — any Eklund prop/leg is dead, do not card; numbers not re-run.",
+      "answer": "Confirmed lineups at puck drop",
+      "changed": "OTT loses a key skater, partially offsetting CHI's losses + backup goalie",
+      "detail": "Key skater OUT per RotoWire at 10:36 AM ET lock",
+      "game": "CHI @ OTT Dec 18 (early puck drop)",
+      "player": "William Eklund",
+      "status": "Out (lock pass)",
+      "team": "Ottawa Senators"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -5778,7 +5722,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-18T05:15:00-05:00"
+  "updatedAt": "2026-12-18T10:40:00-05:00"
  },
  "lab": [
   [
@@ -6175,20 +6119,22 @@
   ]
  ],
  "meta": {
-  "buildNumber": 592,
+  "buildNumber": 594,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
     "downgrade:Wahi (injuryWatch)",
-    "downgrade:Bamford (injuryWatch)"
+    "downgrade:Bamford (injuryWatch)",
+    "downgrade:Connor Bedard (injuryWatch)",
+    "downgrade:William Eklund (injuryWatch)"
    ],
    "date": "2026-12-18",
-   "summary": "SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run.",
-   "updatedAt": "2026-12-18T05:15:00-05:00"
+   "summary": "SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run.",
+   "updatedAt": "2026-12-18T10:40:00-05:00"
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 9 names being watched today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -6206,7 +6152,7 @@
     "floorNote": "",
     "game": "ATL @ DEN",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -6226,7 +6172,7 @@
     "floorNote": "",
     "game": "POR @ IND",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -6266,7 +6212,7 @@
     "floorNote": "the book offers the main line o10.5; o10.5 is where he's actually performing well — we'd take it lower to lock it in, but this is the lowest offered, and that's why it's a good play",
     "game": "DAL @ PHI",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -6286,7 +6232,7 @@
     "floorNote": "",
     "game": "POR @ IND",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -6953,104 +6899,14 @@
    }
   ],
   "lockParty": {
-   "candidates": 6,
-   "dec": 8.092,
-   "leftOut": [
-    {
-     "l15Avg": 9.53,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Naji Marshall",
-     "stat": "PTS"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.125,
-     "fair": 0.796,
-     "game": "ATL @ DEN",
-     "inPlay": false,
-     "l15Avg": 43.47,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Nikola Jokić",
-     "price": -1000,
-     "stat": "PRA",
-     "team": "DEN",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.153,
-     "fair": 0.781,
-     "game": "POR @ IND",
-     "inPlay": false,
-     "l15Avg": 11.73,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Donovan Clingan",
-     "price": -210,
-     "stat": "PTS",
-     "team": "POR",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.09,
-     "fair": 0.683,
-     "game": "POR @ IND",
-     "inPlay": false,
-     "l15Avg": 12.67,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Ivica Zubac",
-     "price": -300,
-     "stat": "PTS",
-     "team": "IND",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.379,
-     "fair": 0.382,
-     "game": "DAL @ PHI",
-     "inPlay": false,
-     "l15Avg": 27.27,
-     "l15Hits": 8,
-     "l15N": 15,
-     "line": "o25.5",
-     "player": "Cooper Flagg",
-     "price": -160,
-     "stat": "PTS",
-     "team": "DAL",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.113,
-     "fair": 0.484,
-     "game": "DAL @ PHI",
-     "inPlay": false,
-     "l15Avg": 11.27,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Kentavious Caldwell-Pope",
-     "price": 130,
-     "stat": "PRA",
-     "team": "PHI",
-     "tip": "7:00 PM"
-    }
-   ],
-   "note": "Lock Party: 5 legs at +709 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 6,
-   "price": 709,
-   "reaches400": true
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "longShots": {
    "altUps": [
@@ -9354,8 +9210,8 @@
   },
   "meta": {
    "cardStatus": "Dec 17, 2026 deep scout loaded · 3 games",
-   "edgeNote": "17 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 4 also in the Lock Party.",
-   "lockNote": "Lock Party: 5 legs at +709 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "17 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-17 18:21 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 17, 2026 — 3-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 6 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -16053,5 +15909,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T07:04:50.380600-05:00"
+ "updatedAt": "2026-12-18T11:01:49.950702-05:00"
 }
