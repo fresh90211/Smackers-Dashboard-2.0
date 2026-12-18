@@ -1289,7 +1289,7 @@
   ]
  ],
  "flags": [
-  "🔄 SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run.",
+  "🔄 SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run. ICE SCOUT Dec 18 ~12:41 PM ET (8 games): additional key skaters OUT — Dorofeyev (NYR), McCann (SEA), Demidov (MTL), Terry (ANA), Kaprizov (MIN), MacKinnon (COL), all excluded from scout cards/boards; goalie changes vs projection — Korpisalo confirmed NYR, Woll confirmed PHI, Tarasov/Ellis/Husso/Kochetkov/Hart expected. Entries below guard DNA/Daily/points-leader rows; numbers not re-run.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -6696,6 +6696,46 @@
       "player": "William Eklund",
       "status": "Out (lock pass)",
       "team": "Ottawa Senators"
+     },
+     {
+      "affects": "No MacKinnon props/legs incl. points-leader rows; COL lean directionally down, numbers not re-run Adjustment applied in this push: OUT (CAR @ COL) — excluded from scout cards/boards; any Nathan MacKinnon prop/leg is dead, do not card; numbers not re-run.",
+      "answer": "Lock pass 60-150 min pre-puck",
+      "changed": "COL top-end scoring removed; excluded from scout cards/boards and Long Shots dropped list",
+      "detail": "Key skater OUT per RotoWire at Dec 18 ~12:41 PM ET scout; Pyotr Kochetkov expected for CAR vs projected Brandon Bussi",
+      "game": "CAR @ COL Dec 18",
+      "player": "Nathan MacKinnon",
+      "status": "Out (scout pass)",
+      "team": "Colorado Avalanche"
+     },
+     {
+      "affects": "No Kaprizov/Terry props/legs incl. points-leader rows; absorption not modeled, numbers not re-run Adjustment applied in this push: OUT (ANA @ MIN) — excluded from scout cards/boards; any Troy Terry prop/leg is dead, do not card; numbers not re-run.",
+      "answer": "Lock pass 60-150 min pre-puck",
+      "changed": "Both teams lose a key skater; excluded from scout cards/boards",
+      "detail": "Both key skaters OUT per RotoWire at scout; Ville Husso expected for ANA vs projected Lukas Dostal",
+      "game": "ANA @ MIN Dec 18",
+      "player": "Kirill Kaprizov / Troy Terry",
+      "status": "Out (scout pass)",
+      "team": "Minnesota Wild / Anaheim Ducks"
+     },
+     {
+      "affects": "No Dorofeyev/McCann/Demidov props/legs; numbers not re-run Adjustment applied in this push: OUT (NSH @ NYR) — excluded from scout cards/boards; any Pavel Dorofeyev prop/leg is dead, do not card; numbers not re-run.",
+      "answer": "Lock passes 60-150 min pre-puck",
+      "changed": "Excluded from scout cards/boards; NYR backup-goalie confirmation directionally lifts NSH expectancy",
+      "detail": "Key skaters OUT per RotoWire at scout; Joonas Korpisalo confirmed for NYR vs projected Igor Shesterkin; Colten Ellis expected for BUF vs projected Alex Lyon",
+      "game": "NSH @ NYR, SEA @ PIT, MTL @ BUF Dec 18",
+      "player": "Pavel Dorofeyev / Jared McCann / Ivan Demidov",
+      "status": "Out (scout pass)",
+      "team": "NY Rangers / Seattle Kraken / Montreal Canadiens"
+     },
+     {
+      "affects": "Opposing prop expectancy directionally vs named starter; goalie edge follows verified starter where confirmed, numbers not re-run",
+      "answer": "Lock passes 60-150 min pre-puck",
+      "changed": "Starter identity differs from foundation projection in three nets",
+      "detail": "Joseph Woll confirmed for PHI vs projected Dan Vladar; Daniil Tarasov expected for DET vs projected John Gibson; Carter Hart expected for VGK vs projected Adin Hill",
+      "game": "DET @ PHI, NYI @ VGK Dec 18",
+      "player": "Goalie changes vs projection",
+      "status": "Confirmed/expected (scout pass)",
+      "team": "DET / PHI / VGK"
      }
     ]
    },
@@ -6795,7 +6835,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-18T10:40:00-05:00"
+  "updatedAt": "2026-12-18T12:59:47-05:00"
  },
  "lab": [
   [
@@ -7192,22 +7232,25 @@
   ]
  ],
  "meta": {
-  "buildNumber": 596,
+  "buildNumber": 597,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
     "downgrade:Wahi (injuryWatch)",
     "downgrade:Bamford (injuryWatch)",
     "downgrade:Connor Bedard (injuryWatch)",
-    "downgrade:William Eklund (injuryWatch)"
+    "downgrade:William Eklund (injuryWatch)",
+    "downgrade:Pavel Dorofeyev (injuryWatch)",
+    "downgrade:Troy Terry (injuryWatch)",
+    "downgrade:Nathan MacKinnon (injuryWatch)"
    ],
    "date": "2026-12-18",
-   "summary": "SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run.",
-   "updatedAt": "2026-12-18T10:40:00-05:00"
+   "summary": "SOCCER SCOUT Dec 18 ~5:15 AM ET (9 games): no 🔥 scorer, no STRONG BTTS (Frosinone-Lazio fails gate by one blank), no STRONG 90-min ML — Bayern (Kane/Neuer/Musiala out, Kimmich suspended, Olise doubt), Inter (rotation/Supercoppa, Thuram bench), Fenerbahçe (Kasımpaşa home draw trap) all LEAN only. STRONG reads: Frosinone-Lazio Over 2.5 (priced ~1.33), Vancouver to lift MLS Cup, White + Lautaro (XI-conditional) scorers, Falcone + Turner GK saves HIGH. Olise/Wahi/Tengstedt/Bamford unrated until XIs. Analyst desk, numbers not re-run. ICE LOCK Dec 18 ~10:36 AM ET (CHI @ OTT, early puck drop, pre-scout): Connor Bedard OUT, Patrick Kane OUT, William Eklund OUT, Drew Commesso confirmed in net for CHI (vs projected Spencer Knight), Linus Ullmark for OTT. No Dec 18 Ice scout/props carded yet, so no lights/slips to downgrade or rebuild; entries below guard any CHI/OTT rows the builder carries. Numbers not re-run. ICE SCOUT Dec 18 ~12:41 PM ET (8 games): additional key skaters OUT — Dorofeyev (NYR), McCann (SEA), Demidov (MTL), Terry (ANA), Kaprizov (MIN), MacKinnon (COL), all excluded from scout cards/boards; goalie changes vs projection — Korpisalo confirmed NYR, Woll confirmed PHI, Tarasov/Ellis/Husso/Kochetkov/Hart expected. Entries below guard DNA/Daily/points-leader rows; numbers not re-run.",
+   "updatedAt": "2026-12-18T12:59:47-05:00"
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 0 hit, 2 trending up, 3 trending down, 0 off-radar. As of ~12:53 PM ET check — halftime: Nice 1–0 Toulouse, Kasımpaşa 0–0 Fenerbahçe; Frosinone 0–0 Lazio ~17–20'; no other carded games started yet Smackers DNA updated — 0 Value slips, 0 Bando groups, 1 Risk legs.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 15 names being watched today.",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -17065,5 +17108,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T12:51:04.926789-05:00"
+ "updatedAt": "2026-12-18T12:59:52.080562-05:00"
 }
