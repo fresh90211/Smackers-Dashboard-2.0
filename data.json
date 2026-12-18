@@ -3706,7 +3706,7 @@
    "games": {
     "ANA@MIN": "FUT",
     "CAR@COL": "FUT",
-    "CHI@OTT": "LIVE",
+    "CHI@OTT": "CRIT",
     "DET@PHI": "FUT",
     "MTL@BUF": "FUT",
     "NSH@NYR": "FUT",
@@ -7387,7 +7387,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 606,
+  "buildNumber": 607,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -7412,7 +7412,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 4 hit, 6 trending up, 3 trending down, 7 off-radar. As of ~3:07 PM ET check — Inter 2–0 at Lecce early (Esposito 15', Barella 17', Lautaro assist); Bayern 1–0 Werder ~34' (Díaz 13'); Telstar 2–0 Willem II early 2H; Antwerp–OH Leuven 0–0 ~19', West Brom–Sheffield Utd 0–0 early; Lazio 6–2, Nice 3–1, Kasımpaşa 0–0 FINAL",
+  "releaseNotes": "Smackers Live updated — 4 hit, 6 trending up, 5 trending down, 9 off-radar. As of ~3:46 PM ET check — Inter 3–0 at Lecce HT (Barella brace 17'/43', Esposito 15'); Antwerp 1–0 OH Leuven HT (Narh 39'); West Brom 1–0 Sheffield Utd late 1H (Whitwell 6'); Bayern 1–0 Werder ~55' (Díaz 13'); Telstar 2–0 Willem II ~88'; Lazio 6–2, Nice 3–1, Kasımpaşa 0–0 FINAL",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -17692,12 +17692,12 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:07 PM ET check — Inter 2–0 at Lecce early (Esposito 15', Barella 17', Lautaro assist); Bayern 1–0 Werder ~34' (Díaz 13'); Telstar 2–0 Willem II early 2H; Antwerp–OH Leuven 0–0 ~19', West Brom–Sheffield Utd 0–0 early; Lazio 6–2, Nice 3–1, Kasımpaşa 0–0 FINAL",
+  "asOfLabel": "As of ~3:46 PM ET check — Inter 3–0 at Lecce HT (Barella brace 17'/43', Esposito 15'); Antwerp 1–0 OH Leuven HT (Narh 39'); West Brom 1–0 Sheffield Utd late 1H (Whitwell 6'); Bayern 1–0 Werder ~55' (Díaz 13'); Telstar 2–0 Willem II ~88'; Lazio 6–2, Nice 3–1, Kasımpaşa 0–0 FINAL",
   "counts": {
    "hit": 4,
-   "offRadar": 7,
+   "offRadar": 9,
    "overperforming": 10,
-   "trendingDown": 3,
+   "trendingDown": 5,
    "trendingUp": 6
   },
   "date": "2026-12-18",
@@ -17710,22 +17710,22 @@
    {
     "game": "SC Telstar vs Willem II",
     "sport": "soccer",
-    "state": "2–0 · early 2H (~48') — Mendes 20', Peersman 23', both assisted by Brouwer; BTTS LEAN YES half in, needs a Willem II goal"
+    "state": "2–0 · ~88' — Mendes 20', Peersman 23', both assisted by Brouwer; BTTS LEAN YES dying late, still needs a Willem II goal"
    },
    {
     "game": "Bayern Munich vs Werder Bremen",
     "sport": "soccer",
-    "state": "1–0 · ~34' — Luis Díaz 13' (Davies assist); Bayern LEAN / win-by-2 LEAN on pace, BTTS LEAN YES needs a Werder goal; Olise started capped, Urbig in goal"
+    "state": "1–0 · ~55' — Luis Díaz 13' (Davies assist); Bayern LEAN on pace, win-by-2 LEAN still needs a second, BTTS LEAN YES needs a Werder goal; Olise started capped, Urbig in goal"
    },
    {
     "game": "Lecce vs Inter",
     "sport": "soccer",
-    "state": "0–2 · ~18' — Esposito 15' (Lautaro assist), Barella 17' (Dimarco assist) in two minutes; Inter LEAN / win-by-2 LEAN on pace, Lautaro STRONG scorer still needs his goal, BTTS LEAN YES needs a Lecce goal; Lecce had hit the bar at 6' before the blitz"
+    "state": "0–3 · HT — Esposito 15' (Lautaro assist), Barella 17' + 43' brace; Inter LEAN / win-by-2 LEAN well on pace, Lautaro STRONG scorer still needs his goal (sub risk rising), BTTS LEAN YES needs a Lecce goal"
    },
    {
     "game": "Royal Antwerp vs OH Leuven",
     "sport": "soccer",
-    "state": "0–0 · ~19' — Frey benched, Foulon OUT per 2:34 PM lock; BTTS/Over LEANs softened pregame, no pace signal yet"
+    "state": "1–0 · HT — Luis Narh 39'; Frey benched, Foulon OUT per 2:34 PM lock; softened BTTS/Over LEANs half in, need an OH Leuven goal / two more total"
    },
    {
     "game": "OGC Nice vs Toulouse FC",
@@ -17740,10 +17740,10 @@
    {
     "game": "West Bromwich Albion vs Sheffield United",
     "sport": "soccer",
-    "state": "0–0 · early (3:00 PM kickoff) — Heggebø benched, Bamford bench per 2:34 PM lock; West Brom LEAN softened, Under 2.5 LEAN / BTTS LEAN NO firm a touch, no pace signal yet"
+    "state": "1–0 · late 1H (~42') — Harry Whitwell 6' (Morgan assist); Heggebø benched, Bamford bench per 2:34 PM lock; softened West Brom LEAN, Under 2.5 LEAN and BTTS LEAN NO all on pace"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Barella 0 mentions; Peersman, Schmid, Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only likely-XI context; Díaz/Mendes/Brouwer/Raimondo/Rovella/Dele-Bashiru only Deep Dive candidate or team-news context, not carded legs; Esposito was a carded scorer, Lautaro STRONG scorer). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Barella 0 mentions; Narh/Whitwell only XI/team-news context, not carded legs; Peersman, Schmid, Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only likely-XI context; Díaz/Mendes/Brouwer/Raimondo/Rovella/Dele-Bashiru only Deep Dive candidate or team-news context, not carded legs; Esposito was a carded scorer, Lautaro STRONG scorer). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
   "sections": {
    "hit": [
     {
@@ -17853,14 +17853,34 @@
      "team": "Frosinone"
     },
     {
-     "context": "Second goal two minutes after the opener — verified 0 mentions in today's data.json, not carded pregame.",
+     "context": "Brace by halftime, second just before the break — verified 0 mentions in today's data.json, not carded pregame.",
      "game": "Lecce vs Inter",
      "player": "Nicolò Barella",
-     "prop": "Goal 17'",
+     "prop": "Goals 17' + 43'",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal by ~18' (0–2), assist Dimarco",
+     "stat": "2 goals HT (0–3), assist Dimarco on first",
      "team": "Inter"
+    },
+    {
+     "context": "Scored the opener with Frey benched — mentioned pregame only as Frey substitute/XI context in today's data.json, not carded as a scorer.",
+     "game": "Royal Antwerp vs OH Leuven",
+     "player": "Luis Narh",
+     "prop": "Goal 39'",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal HT (1–0 opener)",
+     "team": "Royal Antwerp"
+    },
+    {
+     "context": "Early headed opener — mentioned pregame only in team-news context (at LB) in today's data.json, not carded as a scorer.",
+     "game": "West Bromwich Albion vs Sheffield United",
+     "player": "Harry Whitwell",
+     "prop": "Goal 6' (header)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal late 1H (1–0 opener), assist Morgan",
+     "team": "West Bromwich Albion"
     }
    ],
    "overperforming": [
@@ -17998,17 +18018,37 @@
      "sport": "soccer",
      "stat": "Nice 3–1 FINAL (Abdi 71', Ngoumou 90+3')",
      "team": "Nice / Toulouse"
+    },
+    {
+     "context": "Half in since 23' but dying late — LEAN YES on Telstar conceding streak + Willem II away scoring needs an away goal in the final minutes.",
+     "game": "SC Telstar vs Willem II",
+     "player": "BTTS",
+     "prop": "BTTS LEAN YES",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "Telstar 2–0 ~88', Willem II yet to score",
+     "team": "Telstar / Willem II"
+    },
+    {
+     "context": "STRONG scorer still goalless at HT while teammates scored three — assist keeps him involved, but a runaway score raises early-sub risk with Supercoppa rotation in the background.",
+     "game": "Lecce vs Inter",
+     "player": "Lautaro Martínez",
+     "prop": "Anytime scorer STRONG (XI-conditional, confirmed starting)",
+     "section": "Soccer STRONG scorer",
+     "sport": "soccer",
+     "stat": "0 goals, 1 assist HT (Esposito 15')",
+     "team": "Inter"
     }
    ],
    "trendingUp": [
     {
-     "context": "Early lead on pace for the capped LEANs (Olise started with just-injured cap, Pavlovic OUT); needs a second goal and a clean-ish second half — not in until FT.",
+     "context": "Lead held into the second half for the capped LEANs (Olise started with just-injured cap, Pavlovic OUT); win-by-2 still needs a second goal — not in until FT.",
      "game": "Bayern Munich vs Werder Bremen",
      "player": "Bayern win-by-2",
      "prop": "Bayern LEAN / win-by-2 LEAN",
      "section": "Soccer LEAN reads",
      "sport": "soccer",
-     "stat": "1–0 ~34' (Díaz 13')",
+     "stat": "1–0 ~55' (Díaz 13')",
      "team": "Bayern Munich"
     },
     {
@@ -18018,53 +18058,53 @@
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS board",
      "sport": "soccer",
-     "stat": "Bayern scored 13', Werder yet to score ~34'",
+     "stat": "Bayern scored 13', Werder yet to score ~55'",
      "team": "Bayern / Werder"
     },
     {
-     "context": "Half in with two quick Telstar goals (20', 23'); LEAN YES on Telstar conceding streak + Willem II away scoring — needs one away goal in the second half.",
-     "game": "SC Telstar vs Willem II",
-     "player": "BTTS",
-     "prop": "BTTS LEAN YES",
-     "section": "Soccer BTTS board",
-     "sport": "soccer",
-     "stat": "Telstar 2–0 early 2H, Willem II yet to score",
-     "team": "Telstar / Willem II"
-    },
-    {
-     "context": "Two goals in two minutes puts the capped LEANs (strongest 90-min ML on the slate, still only LEAN) exactly on the win-by-2 margin early — not in until FT, and a Lecce goal breaks the margin.",
+     "context": "Three up at the break puts the capped LEANs (strongest 90-min ML on the slate, still only LEAN) beyond the win-by-2 margin — not in until FT, but Lecce need two just to break the margin.",
      "game": "Lecce vs Inter",
      "player": "Inter win-by-2",
      "prop": "Inter LEAN / win-by-2 LEAN",
      "section": "Soccer LEAN reads",
      "sport": "soccer",
-     "stat": "2–0 ~18' (Esposito 15', Barella 17')",
+     "stat": "3–0 HT (Esposito 15', Barella 17'/43')",
      "team": "Inter"
     },
     {
-     "context": "Involved in the opener and already forced a Falcone save, so the STRONG scorer read is live — but teammates scored both goals, and a runaway score raises early-sub risk with Supercoppa rotation in the background.",
-     "game": "Lecce vs Inter",
-     "player": "Lautaro Martínez",
-     "prop": "Anytime scorer STRONG (XI-conditional, confirmed starting)",
-     "section": "Soccer STRONG scorer",
-     "sport": "soccer",
-     "stat": "0 goals, 1 assist ~18' (Esposito 15'); shot saved 14'",
-     "team": "Inter"
-    },
-    {
-     "context": "Half in early, but the hard half remains: the capped LEAN rested on Inter's leaks against a Lecce side scoreless in 6 straight H2H vs Inter — Lecce did hit the bar at 6'.",
+     "context": "Half in, hard half remains and getting harder at 0–3: capped LEAN rested on Inter's leaks against a Lecce side scoreless in 6 straight H2H vs Inter — Lecce did hit the bar at 6'.",
      "game": "Lecce vs Inter",
      "player": "BTTS",
      "prop": "BTTS LEAN YES (capped)",
      "section": "Soccer BTTS board",
      "sport": "soccer",
-     "stat": "Inter scored 15'/17', Lecce yet to score ~18'",
+     "stat": "Inter scored 15'/17'/43', Lecce yet to score HT",
      "team": "Lecce / Inter"
+    },
+    {
+     "context": "Early goal with Heggebø benched puts the softened side LEAN and both total/BTTS NO leans on pace at the break — none in until FT.",
+     "game": "West Bromwich Albion vs Sheffield United",
+     "player": "West Brom / Under / BTTS NO",
+     "prop": "West Brom LEAN (softened) / Under 2.5 LEAN / BTTS LEAN NO",
+     "section": "Soccer LEAN reads",
+     "sport": "soccer",
+     "stat": "1–0 late 1H (Whitwell 6')",
+     "team": "West Bromwich Albion"
+    },
+    {
+     "context": "Softened after Frey benched/Foulon OUT, but a first-half goal keeps both leans live — BTTS needs an OH Leuven goal, Over needs two more total.",
+     "game": "Royal Antwerp vs OH Leuven",
+     "player": "BTTS / Over 2.5",
+     "prop": "BTTS / Over 2.5 LEANs (softened pregame)",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "Antwerp 1–0 HT (Narh 39'), OH Leuven yet to score",
+     "team": "Antwerp / OH Leuven"
     }
    ]
   },
-  "source": "Live scores via Sportradar public feed at ~3:07 PM ET check (Lecce 0–2 Inter ~18', Esposito 15' assist Lautaro, Barella 17' assist Dimarco; Bayern 1–0 Werder ~34', Díaz 13'; Telstar 2–0 Willem II ~48', Mendes 20'/Peersman 23' both Brouwer assists; Antwerp 0–0 OH Leuven ~19'; West Brom 0–0 Sheffield Utd early after 3:00 PM kickoff; Frosinone 2–6 Lazio FINAL; Nice 3–1 Toulouse FINAL; Kasımpaşa 0–0 Fenerbahçe FINAL). Pending today: Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 2:34 PM ET soccer lock (Lecce-Inter as projected, Lautaro STRONG lives; Antwerp Frey benched/Foulon OUT, Frey scorer dead; West Brom Heggebø benched, scorer dead) + 1:26 PM ET Hoops scout (Dončić questionable, strong-YELLOW max); no stale GREEN/dead leg left in a slip at this check.",
-  "updatedAt": "2026-12-18T15:07:00-05:00"
+  "source": "Live scores via Sportradar public feed at ~3:46 PM ET check (Lecce 0–3 Inter HT, Esposito 15' assist Lautaro, Barella 17'/43'; Bayern 1–0 Werder ~55', Díaz 13'; Telstar 2–0 Willem II ~88', Mendes 20'/Peersman 23' both Brouwer assists; Antwerp 1–0 OH Leuven HT, Narh 39'; West Brom 1–0 Sheffield Utd ~42', Whitwell 6' assist Morgan; Frosinone 2–6 Lazio FINAL; Nice 3–1 Toulouse FINAL; Kasımpaşa 0–0 Fenerbahçe FINAL). Pending today: Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 2:34 PM ET soccer lock (Lecce-Inter as projected, Lautaro STRONG lives; Antwerp Frey benched/Foulon OUT, Frey scorer dead; West Brom Heggebø benched, scorer dead) + 1:26 PM ET Hoops scout (Dončić questionable, strong-YELLOW max); no stale GREEN/dead leg left in a slip at this check.",
+  "updatedAt": "2026-12-18T15:46:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -20730,5 +20770,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T15:08:03.324646-05:00"
+ "updatedAt": "2026-12-18T15:46:55.283170-05:00"
 }
