@@ -7387,7 +7387,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 604,
+  "buildNumber": 605,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -7412,7 +7412,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 27 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 4 hit, 3 trending up, 3 trending down, 6 off-radar. As of ~2:52 PM ET check — Lazio 6–2 FINAL at Frosinone (Raimondo pen 82', Schmid 86' — BTTS landed late); Telstar 2–0 Willem II at HT (Mendes 20', Peersman 23', both Brouwer assists); Bayern 1–0 Werder ~20' (Luis Díaz 13'); Lecce–Inter + Antwerp–OH Leuven 0–0 early",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -17692,20 +17692,40 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~2:12 PM ET check — Lazio 6–0 at Frosinone ~81' (Zaccagni 63', Frattesi 64' added); Nice 3–1 Toulouse FINAL (Ngoumou 90+3'); Kasımpaşa 0–0 Fenerbahçe FINAL (draw-live read hit, BTTS dead); Telstar 0–0 Willem II ~9-14'",
+  "asOfLabel": "As of ~2:52 PM ET check — Lazio 6–2 FINAL at Frosinone (Raimondo pen 82', Schmid 86' — BTTS landed late); Telstar 2–0 Willem II at HT (Mendes 20', Peersman 23', both Brouwer assists); Bayern 1–0 Werder ~20' (Luis Díaz 13'); Lecce–Inter + Antwerp–OH Leuven 0–0 early",
   "counts": {
-   "hit": 3,
-   "offRadar": 4,
-   "overperforming": 5,
+   "hit": 4,
+   "offRadar": 6,
+   "overperforming": 9,
    "trendingDown": 3,
-   "trendingUp": 1
+   "trendingUp": 3
   },
   "date": "2026-12-18",
   "games": [
    {
     "game": "Frosinone vs Lazio",
     "sport": "soccer",
-    "state": "0–6 · ~81' — Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Zaccagni 63', Frattesi 64'; STRONG Over 2.5 in, BTTS still needs a Frosinone goal; Dele-Bashiru off injured 48'"
+    "state": "2–6 · FINAL — Lazio six by 64' (Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Zaccagni 63', Frattesi 64'), Raimondo pen 82' + Schmid 86' consolation; STRONG Over 2.5 and BTTS LEAN both in; Dele-Bashiru off injured 48'"
+   },
+   {
+    "game": "SC Telstar vs Willem II",
+    "sport": "soccer",
+    "state": "2–0 · HT — Mendes 20', Peersman 23', both assisted by Brouwer; BTTS LEAN YES half in, needs a Willem II goal"
+   },
+   {
+    "game": "Bayern Munich vs Werder Bremen",
+    "sport": "soccer",
+    "state": "1–0 · ~20' — Luis Díaz 13' (Davies assist); Bayern LEAN / win-by-2 LEAN on pace, BTTS LEAN YES needs a Werder goal; Olise started capped, Urbig in goal"
+   },
+   {
+    "game": "Lecce vs Inter",
+    "sport": "soccer",
+    "state": "0–0 · early (~5') — Lautaro/Esposito start as projected, Lautaro STRONG scorer live; no pace signal yet"
+   },
+   {
+    "game": "Royal Antwerp vs OH Leuven",
+    "sport": "soccer",
+    "state": "0–0 · early (~5') — Frey benched, Foulon OUT per 2:34 PM lock; BTTS/Over LEANs softened pregame"
    },
    {
     "game": "OGC Nice vs Toulouse FC",
@@ -17716,14 +17736,9 @@
     "game": "Kasımpaşa vs Fenerbahçe",
     "sport": "soccer",
     "state": "0–0 · FINAL — draw-live read hit; BTTS LEAN YES dead; Greenwood scoreless, yellow 27'"
-   },
-   {
-    "game": "Telstar vs Willem II",
-    "sport": "soccer",
-    "state": "0–0 · ~9-14' — BTTS LEAN YES needs both to score, early"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only in likely-XI context, not carded as a scorer; Rovella/Dele-Bashiru only team-news context). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Peersman, Schmid, Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only likely-XI context; Díaz/Mendes/Brouwer/Raimondo/Rovella/Dele-Bashiru only Deep Dive candidate or team-news context, not carded legs). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time.",
   "sections": {
    "hit": [
     {
@@ -17738,14 +17753,14 @@
      "team": "Nice / Toulouse"
     },
     {
-     "context": "Rovella's 46' goal cashed the STRONG Over 2.5 right after HT; Lazio kept scoring (Rovella 55', Zaccagni 63', Frattesi 64').",
+     "context": "Rovella's 46' goal cashed the STRONG Over 2.5 right after HT; Lazio ran to six by 64', Frosinone added two late consolations.",
      "game": "Frosinone vs Lazio",
      "pct": 100,
      "player": "Over 2.5",
      "prop": "Over 2.5 STRONG read",
      "section": "Soccer STRONG read",
      "sport": "soccer",
-     "stat": "6 goals by ~81' (Lazio 0–6)",
+     "stat": "8 goals, 2–6 FINAL",
      "team": "Frosinone / Lazio"
     },
     {
@@ -17758,6 +17773,17 @@
      "sport": "soccer",
      "stat": "0–0 FINAL",
      "team": "Kasımpaşa / Fenerbahçe"
+    },
+    {
+     "context": "Looked dead at 0–6 through 81', then Raimondo's 82' penalty brought BTTS in; Schmid 86' added a second consolation.",
+     "game": "Frosinone vs Lazio",
+     "pct": 100,
+     "player": "BTTS",
+     "prop": "BTTS LEAN YES",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "Lazio scored 29', Frosinone scored 82' pen — 2–6 FINAL",
+     "team": "Frosinone / Lazio"
     }
    ],
    "offRadar": [
@@ -17800,6 +17826,26 @@
      "sport": "soccer",
      "stat": "1 goal, sealed 3–1 FINAL",
      "team": "OGC Nice"
+    },
+    {
+     "context": "Headed the second three minutes after the opener — verified 0 mentions in today's data.json, not carded pregame.",
+     "game": "SC Telstar vs Willem II",
+     "player": "Marvin Peersman",
+     "prop": "Goal 23' (header)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal by HT (2–0)",
+     "team": "SC Telstar"
+    },
+    {
+     "context": "Late consolation on the counter — verified 0 mentions in today's data.json, not carded pregame.",
+     "game": "Frosinone vs Lazio",
+     "player": "Romano Schmid",
+     "prop": "Goal 86'",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal, sealed 2–6 FINAL",
+     "team": "Frosinone"
     }
    ],
    "overperforming": [
@@ -17852,6 +17898,46 @@
      "sport": "soccer",
      "stat": "1 goal by ~81' (0–5)",
      "team": "Lazio"
+    },
+    {
+     "context": "Opened the scoring off Davies — a 30–35% Deep Dive scorer candidate, not a STRONG/🔥 leg (Olise/Gnabry carried the carded reads).",
+     "game": "Bayern Munich vs Werder Bremen",
+     "player": "Luis Díaz",
+     "prop": "Goal 13'",
+     "section": "Soccer Deep Dive scorer candidate",
+     "sport": "soccer",
+     "stat": "1 goal by ~20' (1–0)",
+     "team": "Bayern Munich"
+    },
+    {
+     "context": "Set up both Telstar goals in three minutes — pregame assist candidate / 25–30% scorer candidate carrying the attack with Owusu out, not a carded leg.",
+     "game": "SC Telstar vs Willem II",
+     "player": "Patrick Brouwer",
+     "prop": "Assists 20' + 23'",
+     "section": "Soccer Deep Dive candidate",
+     "sport": "soccer",
+     "stat": "2 assists by HT (2–0)",
+     "team": "SC Telstar"
+    },
+    {
+     "context": "Opened the scoring — 25–30% Deep Dive scorer candidate leading the line, not a carded STRONG/🔥 leg.",
+     "game": "SC Telstar vs Willem II",
+     "player": "Rui Mendes",
+     "prop": "Goal 20'",
+     "section": "Soccer Deep Dive scorer candidate",
+     "sport": "soccer",
+     "stat": "1 goal by HT (1–0 opener)",
+     "team": "SC Telstar"
+    },
+    {
+     "context": "Converted the late penalty that brought BTTS in — pregame flagged as the name-value scorer trap (benched 3 straight, scoreless since Oct 29), explicitly not carded.",
+     "game": "Frosinone vs Lazio",
+     "player": "Antonio Raimondo",
+     "prop": "Goal 82' (penalty)",
+     "section": "Soccer scout team news (not a carded scorer)",
+     "sport": "soccer",
+     "stat": "1 goal, 2–6 FINAL",
+     "team": "Frosinone"
     }
    ],
    "trendingDown": [
@@ -17891,19 +17977,39 @@
    ],
    "trendingUp": [
     {
-     "context": "Just kicked off — no pace signal yet; LEAN YES on Telstar conceding streak + Willem II away scoring.",
-     "game": "Telstar vs Willem II",
+     "context": "Early lead on pace for the capped LEANs (Olise started with just-injured cap, Pavlovic OUT); needs a second goal and a clean-ish second half — not in until FT.",
+     "game": "Bayern Munich vs Werder Bremen",
+     "player": "Bayern win-by-2",
+     "prop": "Bayern LEAN / win-by-2 LEAN",
+     "section": "Soccer LEAN reads",
+     "sport": "soccer",
+     "stat": "1–0 ~20' (Díaz 13')",
+     "team": "Bayern Munich"
+    },
+    {
+     "context": "Half in early; read rested on Werder scoring away + Bayern leaks/third-choice GK (Urbig confirmed).",
+     "game": "Bayern Munich vs Werder Bremen",
      "player": "BTTS",
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS board",
      "sport": "soccer",
-     "stat": "0–0 early (~9-14')",
+     "stat": "Bayern scored 13', Werder yet to score ~20'",
+     "team": "Bayern / Werder"
+    },
+    {
+     "context": "Half in with two quick Telstar goals (20', 23'); LEAN YES on Telstar conceding streak + Willem II away scoring — needs one away goal in the second half.",
+     "game": "SC Telstar vs Willem II",
+     "player": "BTTS",
+     "prop": "BTTS LEAN YES",
+     "section": "Soccer BTTS board",
+     "sport": "soccer",
+     "stat": "Telstar 2–0 at HT, Willem II yet to score",
      "team": "Telstar / Willem II"
     }
    ]
   },
-  "source": "Live scores via Sportradar public feed at ~2:12 PM ET check (Frosinone 0–6 Lazio 81', Dele-Bashiru 29', Isaksen 44', Rovella 46'/55', Zaccagni 63', Frattesi 64', Dele-Bashiru off injured 48'; Nice 3–1 Toulouse FINAL, Diop 41', Oppong 69', Abdi 71', Ngoumou 90+3'; Kasımpaşa 0–0 Fenerbahçe FINAL, Greenwood yellow 27' scoreless; Telstar 0–0 Willem II 9' at feed check). Pending today: Bayern–Werder 2:30 PM, Lecce–Inter + Antwerp–OH Leuven 2:45 PM, West Brom–Sheffield Utd 3:00 PM, Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 1:34 PM ET soccer lock + 1:26 PM ET Hoops scout (Dončić questionable downgraded to strong-YELLOW max; Bayern XI: Urbig in goal, Olise starts capped, Pavlovic OUT); no stale GREEN/dead leg left in a slip at this check.",
-  "updatedAt": "2026-12-18T14:12:31-05:00"
+  "source": "Live scores via Sportradar public feed at ~2:52 PM ET check (Frosinone 2–6 Lazio FINAL, Raimondo pen 82', Schmid 86' after Lazio's six by 64'; Telstar 2–0 Willem II HT, Mendes 20', Peersman 23', Brouwer 2 assists; Bayern 1–0 Werder ~17-20', Luis Díaz 13' assist Davies; Lecce 0–0 Inter and Antwerp 0–0 OH Leuven just kicked off ~2:45 PM; Nice 3–1 Toulouse FINAL; Kasımpaşa 0–0 Fenerbahçe FINAL). Pending today: West Brom–Sheffield Utd 3:00 PM, Vancouver–New England MLS Cup final 9:00 PM ET; NBA/NHL/college/football carded games not started at this check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 2:34 PM ET soccer lock (Lecce-Inter as projected, Lautaro STRONG lives; Antwerp Frey benched/Foulon OUT, Frey scorer dead; West Brom Heggebø benched, scorer dead) + 1:26 PM ET Hoops scout (Dončić questionable, strong-YELLOW max); no stale GREEN/dead leg left in a slip at this check.",
+  "updatedAt": "2026-12-18T14:52:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -20569,5 +20675,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T14:39:18.235565-05:00"
+ "updatedAt": "2026-12-18T14:49:26.785229-05:00"
 }
