@@ -5300,7 +5300,7 @@
     "SJS@VAN": "FUT",
     "STL@WSH": "FUT",
     "TBL@TOR": "FUT",
-    "UTA@EDM": "PRE"
+    "UTA@EDM": "LIVE"
    },
    "pullBooks": [
     "Hard Rock",
@@ -5413,7 +5413,7 @@
      "g": "UTA@EDM",
      "goals": 9,
      "gp": 32,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 5,
      "light": "GREEN",
      "note": "G 9 · GP 32 · scored in 25% of games · L10 5 · 1.97 SOG/gm (≥2 SOG in 59% of games) · sh 14.3% · +300 Hard Rock (Dec 19 pull)",
@@ -5497,7 +5497,7 @@
      "g": "UTA@EDM",
      "goals": 13,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 1,
      "light": "YELLOW",
      "note": "Defenseman — G 13 · GP 33 · scored in 30% of games · L10 1 · 2.42 SOG/gm (≥2 SOG in 67% of games) · sh 16.2% · +260 Hard Rock (Dec 19 pull)",
@@ -5686,7 +5686,7 @@
      "g": "UTA@EDM",
      "goals": 7,
      "gp": 26,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 7 · GP 26 · scored in 23% of games · L10 4 · 1.85 SOG/gm (≥2 SOG in 50% of games) · sh 14.6% · +325 Hard Rock (Dec 19 pull)",
@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 680,
+  "buildNumber": 681,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers Live updated — 44 hit, 4 trending up, 15 trending down, 29 off-radar. As of ~3:37 PM ET check — Iowa 25–24 Tennessee, Q4 1:44 left at last feed (Hank Brown 17-yd TD run flipped it again); Juventus 2–0 at Roma at halftime (Kolo Muani 18', Woltemade pen 42'); Barcelona 2–0 Real Sociedad ~29' (Raphinha brace)",
+  "releaseNotes": "Smackers Live updated — 47 hit, 1 trending up, 15 trending down, 29 off-radar. As of ~3:56 PM ET check — Iowa 25–24 Tennessee FINAL (Hank Brown go-ahead TD held); Juventus 2–0 at Roma ~49' (2H underway); Barcelona 2–0 Real Sociedad 45+4' at feed (Raphinha brace); Boise State @ Texas 0–0 early Q1 at last feed",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18326,13 +18326,13 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:37 PM ET check — Iowa 25–24 Tennessee, Q4 1:44 left at last feed (Hank Brown 17-yd TD run flipped it again); Juventus 2–0 at Roma at halftime (Kolo Muani 18', Woltemade pen 42'); Barcelona 2–0 Real Sociedad ~29' (Raphinha brace)",
+  "asOfLabel": "As of ~3:56 PM ET check — Iowa 25–24 Tennessee FINAL (Hank Brown go-ahead TD held); Juventus 2–0 at Roma ~49' (2H underway); Barcelona 2–0 Real Sociedad 45+4' at feed (Raphinha brace); Boise State @ Texas 0–0 early Q1 at last feed",
   "counts": {
-   "hit": 44,
+   "hit": 47,
    "offRadar": 29,
    "overperforming": 6,
    "trendingDown": 15,
-   "trendingUp": 4
+   "trendingUp": 1
   },
   "date": "2026-12-19",
   "games": [
@@ -18409,7 +18409,7 @@
    {
     "game": "Iowa @ Tennessee",
     "sport": "college",
-    "state": "IOWA 25–24 TENN · Q4 1:44 left at last feed, Tennessee ball 1st & 10 at TENN 48 · Hank Brown 17-yd TD run (2:44, fumbled at goal line, recovered) flipped it a third time after Staley TD; Under 37.5 dead (49 pts); Bishop doubtful (shoulder), Lee questionable"
+    "state": "IOWA 25–24 TENN · FINAL · Hank Brown 17-yd TD run 2:44 Q4 held; Tennessee stopped on downs late (Staley drop); Under 37.5 dead (49 pts); Staley 9-79-1, Diaz 3-47-1, Phillips 22-109-1"
    },
    {
     "game": "AC Milan vs Como",
@@ -18419,19 +18419,57 @@
    {
     "game": "AS Roma vs Juventus",
     "sport": "soccer",
-    "state": "ROM 0–2 JUV · HT · Kolo Muani 18' (Lucumi assist), Woltemade pen 42'; Dybala/Malen start for Roma, Yildiz out (flu)"
+    "state": "ROM 0–2 JUV · ~49' at feed · Kolo Muani 18' (Lucumi assist), Woltemade pen 42'; Kone on for De Roon 46'; Dybala/Malen start for Roma, Yildiz out (flu)"
    },
    {
     "game": "FC Barcelona vs Real Sociedad",
     "sport": "soccer",
-    "state": "BAR 2–0 RSO · ~29' at feed · Raphinha 1' (Rodri assist) + 5' free-kick brace; Raphinha started at CF, Pedri bench"
+    "state": "BAR 2–0 RSO · 45+4' at feed · Raphinha 1' (Rodri assist) + 5' free-kick brace; Raphinha started at CF, Pedri bench"
+   },
+   {
+    "game": "Boise State @ Texas",
+    "sport": "college",
+    "state": "BOISE 0–0 TEXAS · early Q1 at last feed · kicked off ~3:42 PM ET, Boise ball first; no score posted at check"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Q4 in Knoxville flipped a third time: Hank Brown's 17-yd TD run (2:44, fumbled at the goal line, recovered) put Iowa up 25–24 — Iowa +3.5/ML YELLOW back in front with Tennessee driving, Under 37.5 GREEN long dead at 49 points. Bishop alt-up effectively dead, doubtful (shoulder). Roma LEAN/Malen STRONG scorer in deep trouble 0–2 down at HT (Woltemade pen 42' doubled Kolo Muani's opener); BTTS LEAN needs a Roma goal. Raphinha 🔥 scorer hit inside 5 minutes (brace) and Barcelona STRONG win-by-2/Over STRONG trending up at 2–0 ~29', nothing settled until FT.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Iowa +3.5/ML YELLOW cashed at full time 25–24 — Hank Brown's 17-yd TD run (2:44 Q4) held after Tennessee's late drop/4th-down stop; Under 37.5 GREEN long dead at 49 points, Bishop alt-up dead. Staley 9-79-1 and Diaz 3-47-1 both cleared their carded receiving legs. Roma LEAN/Malen STRONG scorer still in deep trouble 0–2 down early 2H; BTTS LEAN needs a Roma goal. Raphinha 🔥 scorer hit inside 5 minutes (brace) and Barcelona STRONG win-by-2/Over STRONG trending up at 2–0 near HT, nothing settled until FT. Boise State @ Texas scoreless early Q1 at last feed — no read graded yet.",
   "sections": {
    "hit": [
     {
-     "context": "🔥 scorer hit inside five minutes, brace by 5' with Barcelona 2–0 up ~29' — started at CF as locked",
+     "context": "32-yd TD early Q2; 47 yards cleared the carded 40+ receiving leg in Iowa's 25–24 final win",
+     "game": "Iowa @ Tennessee",
+     "pct": 100,
+     "player": "Tony Diaz",
+     "prop": "Receiving yards 40+ (carded)",
+     "section": "Playoff Saturday",
+     "sport": "college",
+     "stat": "3 rec, 47 yd, 1 TD, FINAL",
+     "team": "Iowa"
+    },
+    {
+     "context": "22-yd go-ahead TD Q4 7:39; 79 yards cleared the carded 48+ alt-up leg (and o40.5) despite late drop — Tennessee lost 24–25",
+     "game": "Iowa @ Tennessee",
+     "pct": 100,
+     "player": "Braylon Staley",
+     "prop": "Receiving yards 48+ (alt-up leg)",
+     "section": "Playoff Saturday alt-up",
+     "sport": "college",
+     "stat": "9 rec, 79 yd, 1 TD, FINAL",
+     "team": "Tennessee"
+    },
+    {
+     "context": "Hank Brown 17-yd TD run at 2:44 Q4 flipped it a third time and held — Tennessee stopped on downs late; Iowa +3.5/ML YELLOW cashed at full time",
+     "game": "Iowa @ Tennessee",
+     "pct": 100,
+     "player": "Iowa",
+     "prop": "Iowa +3.5 / ML YELLOW",
+     "section": "Playoff Saturday",
+     "sport": "college",
+     "stat": "Won 25–24, FINAL",
+     "team": "Iowa"
+    },
+    {
+     "context": "🔥 scorer hit inside five minutes, brace by 5' with Barcelona 2–0 up 45+4' at feed — started at CF as locked",
      "game": "FC Barcelona vs Real Sociedad",
      "player": "Raphinha",
      "prop": "Anytime goalscorer 🔥",
@@ -18896,13 +18934,13 @@
    ],
    "offRadar": [
     {
-     "context": "Designed QB draw, fumbled at the goal line and recovered for the TD that put Iowa up 25–24 — named only in the pregame game analysis in today's data.json, no carded prop leg",
+     "context": "Designed QB draw, fumbled at the goal line and recovered for the TD that put Iowa up 25–24 for good — named only in pregame game analysis, no carded prop leg",
      "game": "Iowa @ Tennessee",
      "player": "Hank Brown",
      "prop": "Rushing TD (no carded leg)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "17-yd TD run, Q4 2:44 — go-ahead score",
+     "stat": "17-yd TD run, Q4 2:44 — game-winner, FINAL",
      "team": "Iowa"
     },
     {
@@ -18912,7 +18950,7 @@
      "prop": "Goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 18' — Roma 0–2 Juventus at HT",
+     "stat": "Goal 18' — Roma 0–2 Juventus ~49'",
      "team": "Juventus"
     },
     {
@@ -19176,13 +19214,13 @@
      "team": "Iowa"
     },
     {
-     "context": "Three straight carries after the Phillips fumble put Tennessee ahead 17–16 with Bishop doubtful — named only as a path in the pregame analysis, no carded prop leg in today's data.json",
+     "context": "14-yd TD Q3 put Tennessee ahead 17–16 with Bishop doubtful; finished 114 yards — named only as a path in pregame analysis, no carded prop leg",
      "game": "Iowa @ Tennessee",
      "player": "Javin Gordon",
      "prop": "Rushing TD (no carded leg)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "14-yd TD, Q3 2:52 — go-ahead score",
+     "stat": "23 att, 114 yd, 1 TD, FINAL",
      "team": "Tennessee"
     }
    ],
@@ -19238,13 +19276,13 @@
      "team": "Bayer Leverkusen"
     },
     {
-     "context": "Past the pregame 62.5 reference line by halftime (50-yd run + 15-yd TD), but his Q3 fumbled handoff set up Tennessee's go-ahead TD",
+     "context": "Past the pregame 62.5 reference line by halftime (50-yd run + 15-yd TD), finished 109 yards despite Q3 fumbled handoff that set up Tennessee's go-ahead TD",
      "game": "Iowa @ Tennessee",
      "player": "L.J. Phillips Jr.",
      "prop": "Rushing overdelivery (o62.5 was weakest-leg only pregame)",
      "section": "Playoff Saturday",
      "sport": "college",
-     "stat": "12 att, 85 yd, 1 TD at halftime; fumble lost Q3",
+     "stat": "22 att, 109 yd, 1 TD, FINAL",
      "team": "Iowa"
     }
    ],
@@ -19256,7 +19294,7 @@
      "prop": "Roma LEAN + Malen STRONG scorer",
      "section": "Soccer scout/lock",
      "sport": "soccer",
-     "stat": "Trailing 0–2 at HT",
+     "stat": "Trailing 0–2, ~49' at feed",
      "team": "AS Roma"
     },
     {
@@ -19361,24 +19399,24 @@
      "team": "Manchester City"
     },
     {
-     "context": "Under 37.5 GREEN is dead: Staley TD took it to 43, Hank Brown TD to 49 — shown dead, not live",
+     "context": "Under 37.5 GREEN dead at full time: 25–24 final, 49 points — shown dead, not live",
      "game": "Iowa @ Tennessee",
      "pct": 100,
      "player": "Iowa @ Tennessee",
      "prop": "Under 37.5 GREEN",
      "section": "Playoff Saturday",
      "sport": "college",
-     "stat": "49 points, Q4 1:44 at last feed — dead",
+     "stat": "49 points, FINAL — dead",
      "team": "Iowa / Tennessee"
     },
     {
-     "context": "Shoulder injury Q1, doubtful to return per ESPN broadcast reports — 110+ alt-up effectively dead barring a surprise return; do not treat as live",
+     "context": "Shoulder injury Q1, doubtful to return — 110+ alt-up dead at full time; Gordon (23-114-1) carried the load",
      "game": "Iowa @ Tennessee",
      "player": "DeSean Bishop",
      "prop": "Rushing yards 110+ alt-up (YELLOW max, just back)",
      "section": "Playoff Saturday alt-up",
      "sport": "college",
-     "stat": "Doubtful to return — 3 att, 19 yd",
+     "stat": "Doubtful (shoulder) — 3 att, 19 yd at last verified line, FINAL",
      "team": "Tennessee"
     },
     {
@@ -19404,50 +19442,19 @@
    ],
    "trendingUp": [
     {
-     "context": "Hank Brown 17-yd TD run at 2:44 Q4 (fumbled at the goal line, recovered) flipped it a third time — Iowa +3.5/ML YELLOW back in front, but Tennessee has the ball at its 48 with 1:44 left; not settled",
-     "game": "Iowa @ Tennessee",
-     "player": "Iowa",
-     "prop": "Iowa +3.5 / ML YELLOW",
-     "section": "Playoff Saturday",
-     "sport": "college",
-     "stat": "Leading 25–24, Q4 1:44 at last feed",
-     "team": "Iowa"
-    },
-    {
-     "context": "Go-ahead TD from MacIntyre put Tennessee up 24–19, but Hank Brown answered — Tennessee now trails 24–25 late Q4; carded 48+ alt-up leg live, full yardage total not verified at this check",
-     "game": "Iowa @ Tennessee",
-     "player": "Braylon Staley",
-     "prop": "Receiving yards 48+ (alt-up leg)",
-     "section": "Playoff Saturday alt-up",
-     "sport": "college",
-     "stat": "22-yd TD, Q4 7:39",
-     "team": "Tennessee"
-    },
-    {
-     "context": "Raphinha brace (1', 5' FK) — win-by-2 margin already in hand and Over 2.5 needs one more goal; neither settled until FT",
+     "context": "Raphinha brace (1', 5' FK) — win-by-2 margin in hand near HT and Over 2.5 needs one more goal; neither settled until FT",
      "game": "FC Barcelona vs Real Sociedad",
      "player": "FC Barcelona",
      "prop": "STRONG side / win-by-2 + Over 2.5 STRONG",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Leading 2–0 ~29'",
+     "stat": "Leading 2–0, 45+4' at feed",
      "team": "FC Barcelona"
-    },
-    {
-     "context": "32-yd TD catch from Hank Brown at 14:17 Q2 — 8 yards short of the carded 40+ leg on the last verified stat line; Iowa now leads 25–24 late Q4, Tennessee driving",
-     "game": "Iowa @ Tennessee",
-     "pct": 80,
-     "player": "Tony Diaz",
-     "prop": "Receiving yards 40+ (carded)",
-     "section": "Playoff Saturday",
-     "sport": "college",
-     "stat": "1 rec, 32 yd, 1 TD early Q2",
-     "team": "Iowa"
     }
    ]
   },
-  "source": "Live scores via Sportradar live feed + USA Today/Hawk Central CFP live blogs at ~3:37 PM ET check (Iowa 25–24 Tennessee Q4 1:44, Tennessee ball 1st & 10 at TENN 48 after Hank Brown 17-yd TD run 2:44 Q4, fumbled at goal line and recovered; Roma 0–2 Juventus at halftime, Kolo Muani 18' + Woltemade penalty 42'; Barcelona 2–0 Real Sociedad ~29', Raphinha 1' + 5' FK). Pending: NFL SEA @ PHI 5:00 PM ET, CHI @ BUF tonight, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 3:13 PM ET build (Hoops scout 3:11 PM / soccer lock 2:04 PM / Ice scout 1:21 PM) and applied by builder; Bishop doubtful/Lee questionable flagged live, no stale GREEN/dead leg presented as live — Under 37.5 shown dead.",
-  "updatedAt": "2026-12-19T15:37:00-05:00"
+  "source": "Live scores via Sportradar live feed + USA Today/Hawk Central/Longhorns Wire CFP live blogs at ~3:56 PM ET check (Iowa 25–24 Tennessee FINAL, Tennessee stopped on downs late Q4; Roma 0–2 Juventus ~49', Kolo Muani 18' + Woltemade penalty 42', Kone on 46'; Barcelona 2–0 Real Sociedad 45+4', Raphinha 1' + 5' FK; Boise State @ Texas kicked off ~3:42 PM ET, 0–0 early Q1 at last feed, Boise ball first). Pending: NFL SEA @ PHI 5:00 PM ET, CHI @ BUF tonight, Miami vs Texas Tech 7:30 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 3:13 PM ET build (Hoops scout 3:11 PM / soccer lock 2:04 PM / Ice scout 1:21 PM) and applied by builder; Bishop doubtful/Lee questionable flagged, no stale GREEN/dead leg presented as live — Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T15:56:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22962,5 +22969,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T15:38:28.556587-05:00"
+ "updatedAt": "2026-12-19T15:56:07.560799-05:00"
 }
