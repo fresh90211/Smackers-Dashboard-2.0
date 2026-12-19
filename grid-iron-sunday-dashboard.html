@@ -3307,7 +3307,7 @@ function noteHtml(s,line,ctx){const t=cautionNote(s);
 function l5LineHtml(r){const line=r[3]==="anytime TD"?null:r[4];
  const part=cautionNote(r[10]).split(/\s*·\s*/).find(isL5Part);
  return part?'<span class="noteLine">'+styleL5(part,line)+"</span>":""}
-function l5HitHtml(r,label){const line=r[3]==="anytime TD"?null:r[4];
+function l5HitHtml(r,label){if(r[7]==null)return "—";const line=r[3]==="anytime TD"?null:r[4];
  return '<strong class="'+l5Class(l5MedianIn(r[10]),line)+'">'+(label?"L5 ":"")+
   Math.round(r[7]*100)+"%</strong>"}
 /* Soft matchup cue for Lock Party legs: the Top 10 row's defense rank
@@ -3463,7 +3463,7 @@ const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Pro
    date-gates it, so it never shows stale). */
 function footballTabs(){return DATA.playoffSaturday?["Overview","Playoff Saturday"].concat(TABS.slice(1)):TABS}
 const SPORTS=[
-{id:"football",name:"Football",section:"Smackers Gridiron",desc:"Playoff Saturday special, Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
+{id:"football",name:"Football",section:"Smackers Gridiron",desc:"Playoff Saturday special, Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 15 slate loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
 {id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, Smackers Long Shots, and Points Leaders.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"college",name:"College Action",section:"College Basketball · College Football",desc:"Morning screen of the whole college slate, narrowed to high-conviction script games only — moneyline and over/under Edge leans, upset alerts, no player props.",status:"No College Action scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22 L32 12 L56 22 L32 32 Z"/><path d="M18 27 v12 c0 4 28 4 28 0 V27"/><path d="M56 22 v14"/></svg>'},
@@ -4241,22 +4241,22 @@ function vAllStar(){
  if(nonPassing.length)hiddenParts.push((S.asMode==="AND"
   ?"do not pass both modifiers under AND":"pass neither modifier under OR")+": "+nameList(nonPassing));
  const hiddenNote=hiddenParts.length?" Hidden this week (not listed) — "+hiddenParts.join("; ")+".":"";
- return '<section class="panel"><h2>⭐ All-Star Picks</h2><p class="note">Week 14 pre-game verdicts — no results yet. Gate 1 is pure stat form: top 10 season TD scorers (RB/WR/TE). Modifier A: bottom-10 defense matched to position (RB vs rush D, receiver vs pass D) → automatic GREEN. Modifier B: implied team total ≥ threshold. <b>There is no price test here — no book line, no fair_p, no edge gate.</b> Gate 1 and the two modifiers are the only gates; cost does not matter for an All-Star. Passing at least one modifier (≥1, the OR rule) lights a player GREEN. The basis for that rule is the Week 13 backtest (Sunday Dec 6): <b>4/4 passing ≥1 modifier scored, 0/2 passing neither</b> — one Sunday, six players, a demo not proof. AND vs OR is still an open call — flip it and see.'+hiddenNote+'</p>'+
+ return '<section class="panel"><h2>⭐ All-Star Picks</h2><p class="note">Current-week pre-game verdicts — no results yet. Gate 1 is pure stat form: top 10 season TD scorers (RB/WR/TE). Modifier A: bottom-10 defense matched to position (RB vs rush D, receiver vs pass D) → automatic GREEN. Modifier B: implied team total ≥ threshold. <b>There is no price test here — no book line, no fair_p, no edge gate.</b> Gate 1 and the two modifiers are the only gates; cost does not matter for an All-Star. Passing at least one modifier (≥1, the OR rule) lights a player GREEN. The basis for that rule is the Week 13 backtest (Sunday Dec 6): <b>4/4 passing ≥1 modifier scored, 0/2 passing neither</b> — one Sunday, six players, a demo not proof. AND vs OR is still an open call — flip it and see.'+hiddenNote+'</p>'+
  controls(slider("asDef","Modifier A: opp def rank ≥ (bottom-N)",16,32,1,S.asDef,v=>"#"+v+" (bottom "+(33-v)+")")+
  slider("asTotal","Modifier B: implied total ≥",18,32,.5,S.asTotal,v=>v.toFixed(1))+sel("asMode","Combine modifiers",["OR","AND"],S.asMode))+
- '<div class="kpis"><div class="kpi"><b>'+shown.length+'</b><span>GREEN-lit for Week 14 (pre-game)</span></div></div>'+
+ '<div class="kpis"><div class="kpi"><b>'+shown.length+'</b><span>GREEN-lit this week (pre-game)</span></div></div>'+
  '<p class="note">Tap a row to select it for Gambly (copies as an anytime-touchdown leg — All-Star rows have no book line or price).</p>'+
  gamblyBarHtml("copyGamblyAllStar","gamblyAllStarMsg",S.asSel.size)+
- tbl(["#","Player","Season TDs","Game","Opp def rank","A","Implied","B","Verdict","Week 14 note"],shown.map(x=>{const sel=S.asSel.has(x.i);
+ tbl(["#","Player","Season TDs","Game","Opp def rank","A","Implied","B","Verdict","Note"],shown.map(x=>{const sel=S.asSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-as-sel="'+x.i+'">'+td("#",x.i+1)+
   td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r[0])+"</b> "+x.r[1]+" · "+x.r[2])+td("TDs",x.r[3])+td("Game",x.r[4])+td("Def rank",x.r[5]?"#"+x.r[5]:"—")+
   td("A",x.a?"✓":"—")+td("Implied",x.r[6]!=null?x.r[6]:"—")+td("B",x.b?"✓":"—")+
   td("Verdict",x.pass?pill("GREEN"):'<span class="pill YELLOW">NEITHER</span>')+
   td("Note",esc(x.r[8]))+"</tr>"}).join(""))+
- '<p class="warn">Week 13 counterweights behind the ≥1-modifier rule: Smith-Njigba passed <b>both</b> modifiers Monday (DAL pass D #32, implied ~29) and did not score; Walker passed neither Thursday (LA rush D #1) and scored. Do not lock the gates on one Sunday — Week 14 verdicts above are pre-game only.</p></section>'}
+ '<p class="warn">Week 13 counterweights behind the ≥1-modifier rule: Smith-Njigba passed <b>both</b> modifiers Monday (DAL pass D #32, implied ~29) and did not score; Walker passed neither Thursday (LA rush D #1) and scored. Do not lock the gates on one Sunday — Verdicts above are pre-game only.</p></section>'}
 function vTop10(){
- let rows=DATA.top10.filter(r=>(S.t10Market==="All"||r[3]===S.t10Market)&&r[7]>=S.t10L5);
- return '<section class="panel"><h2>🔟 Top 10 Data Driven Props</h2><p class="note"><b>Full slate:</b> the Dec 9, 3:42 PM ET pull carries player props for all 15 fixtures — 9 Sunday rows + 1 TNF row. Book-grounded: real Hard Rock line, price beats price-needed at +20% edge, L5 test passed (line ≤ L5 median; TD legs need a TD in ≥2 of L5). Ranked by L5 hit rate. The three TD legs (Irving, McCaffrey, Cook) pass only on the L5 streak — on model fair_p they fail the book bar. Last-five values are bold with their median shown — green when the median is at/above the book line, red when below; TD legs stay bold with no color. ⚠️ marks a concentration caution — a heavy projected share of team workload; the leg stays ranked, and you decide whether to anchor on it.</p>'+
+ let rows=DATA.top10.filter(r=>(S.t10Market==="All"||r[3]===S.t10Market)&&(r[7]==null||r[7]>=S.t10L5));
+ return '<section class="panel"><h2>🔟 Top 10 Data Driven Props</h2><p class="note">Book-grounded: real Hard Rock line (HR 12/17 pull — verify live), fair_p re-priced at the book line, price beats price-needed at +20% edge, ranked by mean/line ratio then fair_p (Dec 11 gate). ⚠️ marks a concentration caution or injury cap — the leg stays ranked, and you decide whether to anchor on it. L5 hit shows — when no form data is in the slate.</p>'+
  controls(sel("t10Market","Market",["All","anytime TD","receptions","rec yards","rush yards"],S.t10Market)+
  slider("t10L5","Min L5 hit rate",0,1,.2,S.t10L5,v=>Math.round(v*100)+"%"))+
  '<p class="note">Tap a row to select it for Gambly (copies at the book price).</p>'+
@@ -4267,7 +4267,7 @@ function vTop10(){
   td("Fair P",r[6].toFixed(3))+td("L5 hit",l5HitHtml(r))+td("Def","#"+r[8]+(r[8]>=23?" 🎯":r[8]<=10?" 🛡️":""))+td("Note",noteHtml(r[10],r[3]==="anytime TD"?null:r[4],top10Ctx(r)))+"</tr>"}).join(""))+"</section>"}
 function vLock(){
  const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
- const d=legs.reduce((a,r)=>a*dec(r[5]),1), jm=legs.reduce((a,r)=>a*r[6],1), jl=legs.reduce((a,r)=>a*r[7],1);
+ const d=legs.reduce((a,r)=>a*dec(r[5]),1), jm=legs.reduce((a,r)=>a*r[6],1), jl=legs.reduce((a,r)=>a*(r[7]==null?1:r[7]),1);
  const ok=legs.length>=1&&legs.length<=8&&d>=dec(S.target);
  return '<section class="panel"><h2>🎉 Lock Party builder</h2><p class="note">Framework: <b>+' + "400 minimum, max 8 legs (fewer preferred), every leg passes the L5 test.</b> Probability pass, NOT a value screen. Each leg's last-five values are bold with their median — green when the median is at/above the book line, red when below; TD legs stay bold with no color. Legs marked ⚠️ carry a concentration caution — a heavy projected share of their team's workload — but stay selectable, so you decide whether to anchor on one. Tap legs to add/remove.</p>"+
  controls(slider("target","Target price ≥",100,1500,50,S.target,v=>"+"+v))+
