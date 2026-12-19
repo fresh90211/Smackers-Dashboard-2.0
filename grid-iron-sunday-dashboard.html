@@ -3458,6 +3458,10 @@ function cautionText(r){const m=String(r[10]||"").match(/projected for ([\d.]+% 
 function tbl(head,rows){return "<table><thead><tr>"+head.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows+"</tbody></table>"}
 function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
 const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags","Smackers Edge","TNF","MNF"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
+/* Playoff Saturday (Fresh, Dec 19 2026): one-day special tab, present
+   only when data.json carries today's playoffSaturday card (builder
+   date-gates it, so it never shows stale). */
+function footballTabs(){return DATA.playoffSaturday?["Overview","Playoff Saturday"].concat(TABS.slice(1)):TABS}
 const SPORTS=[
 {id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
 {id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, Smackers Long Shots, and Points Leaders.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
@@ -3982,7 +3986,7 @@ const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value 
 const COLLEGE_TABS=["College Basketball","College Football"];
 const SOCCER_TABS=["Overview","High Conviction","BTTS & Totals","Scorers & Assists","GK Saves","Per-Game Tables"];
 function renderTabs(){const nav=$("#tabs");
- const tabs=S.sport==="football"?TABS:S.sport==="hockey"&&DATA.ice?ICE_TABS:
+ const tabs=S.sport==="football"?footballTabs():S.sport==="hockey"&&DATA.ice?ICE_TABS:
   S.sport==="nba"&&DATA.nba&&!nbaNoGamesToday()?NBA_TABS:S.sport==="college"&&DATA.college?COLLEGE_TABS:S.sport==="soccer"&&DATA.soccer?SOCCER_TABS:null;
  nav.style.display=tabs?"":"none";
  if(!tabs){nav.innerHTML="";return}
@@ -4185,7 +4189,7 @@ function vDeepDives(){const dives=DATA.deepDives||[];
    '<span class="note" id="gamblyDeepDiveMsg'+i+'"></span></div></section>'}).join("")}
 function vOverview(){
  const fires=DATA.lab.filter(r=>r[9]).sort((a,b)=>b[7]-a[7]);
- return vDeepDives()+'<section class="panel"><h2>🔥 Fire legs across the Lab</h2><p class="note">Every 🔥 row from the RB / QB / Receiver Lab, sorted by fair_p. Price-needed uses your edge slider in the Lab tab (currently +'+S.edge+'%).</p>'+
+ return vPlayoffJumpCard()+vDeepDives()+'<section class="panel"><h2>🔥 Fire legs across the Lab</h2><p class="note">Every 🔥 row from the RB / QB / Receiver Lab, sorted by fair_p. Price-needed uses your edge slider in the Lab tab (currently +'+S.edge+'%).</p>'+
  tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Book price","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",r[3])+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>How to use this page</h2><div class="grid">'+
  [["🧪 Conviction Lab","Filter RB / QB / Receiver, drag the fair_p floor and edge — lights and price-needed recompute live."],
@@ -4392,6 +4396,61 @@ function vSpotlight(win){
  return h}
 function vSpotlightTnf(){return vSpotlight("tnf")}
 function vSpotlightMnf(){return vSpotlight("mnf")}
+/* ===== Playoff Saturday special (Fresh, Dec 19 2026) =====
+   One-day tab: NFL Saturday games + college playoff games, each with a
+   Deep-Dive-style scouting card, props vs the book, a suggested slip, a
+   Lock Party-type probability spot, and an alt-up high-value slip.
+   Authored sidecar (playoff_saturday.json) merged by the builder and
+   date-gated to today. College cards are analyst-led: tiers only, no
+   fair_p / price-needed / +EV language. */
+function psLegRows(legs){
+ return (legs||[]).map(l=>"<tr>"+
+  td("Leg","<b>"+esc(l.player||l.leg||"")+"</b>"+(l.team?" ("+esc(l.team)+")":"")+(l.light?" "+pill(l.light):""))+
+  td("Prop",esc(l.prop||""))+
+  td("Line",l.line!=null?esc(String(l.line)):"—")+
+  td("Price",l.price!=null?fmtAm(l.price):"—")+
+  td("Note",esc(l.note||""))+"</tr>").join("")}
+function psSlipHtml(g,idx,key,title,emoji){
+ const s=g[key];if(!s||!(s.legs||[]).length)return "";
+ return '<h3>'+emoji+' '+esc(s.title||title)+(s.combined!=null?" · combined "+fmtAm(s.combined):"")+'</h3>'+
+  (s.note?'<p class="note">'+esc(s.note)+'</p>':"")+
+  tbl(["Leg","Prop","Line","Price","Note"],psLegRows(s.legs))+
+  (s.weakest?'<p class="note"><b>Weakest leg:</b> '+esc(s.weakest)+'</p>':"")+
+  (s.correlation?'<p class="note"><b>Correlation:</b> '+esc(s.correlation)+'</p>':"")+
+  gamblyBarHtml("copyGamblyPS"+idx+key,"gamblyPS"+idx+key+"Msg",(s.legs||[]).length)}
+function goPlayoffGame(i){const el=document.getElementById("psgame-"+i);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
+function vPlayoffJumpCard(){
+ const ps=DATA.playoffSaturday;if(!ps||!(ps.games||[]).length)return "";
+ return '<section class="panel"><h2>🏆 Playoff Saturday</h2><p class="note">'+esc(ps.note||"Today's NFL Saturday + college playoff games, deep-dive style.")+'</p>'+
+  ps.games.map((g,i)=>'<div class="card"><b>'+esc(g.league||"")+' · '+esc(g.game)+'</b> <span class="note">'+esc(g.kickoff||"")+'</span><br>'+
+   '<span class="note">'+esc(g.headline||"")+'</span> '+
+   '<button class="btn" type="button" onclick="S.tab=\'Playoff Saturday\';render();goPlayoffGame('+i+')">🏆 Deep Dive</button></div>').join("")+"</section>"}
+function vPlayoffSaturday(){
+ const ps=DATA.playoffSaturday;
+ if(!ps||!(ps.games||[]).length)return '<section class="panel"><h2>🏆 Playoff Saturday</h2><p class="warn"><b>No Playoff Saturday card today.</b> This special section only shows on the day of the games.</p></section>';
+ let h='<section class="panel"><h2>🏆 Playoff Saturday — '+esc(ps.title||"")+'</h2>'+
+  '<p class="note">'+esc(ps.note||"")+'</p>'+
+  ps.games.map((g,i)=>'<div class="card"><b>'+esc(g.league||"")+' · '+esc(g.game)+'</b> <span class="note">'+esc(g.kickoff||"")+'</span><br>'+
+   '<span class="note">'+esc(g.headline||"")+'</span> '+
+   '<button class="btn" type="button" onclick="goPlayoffGame('+i+')">🔎 Deep Dive</button></div>').join("")+"</section>";
+ h+=ps.games.map((g,i)=>{
+  const mk=g.market||{};
+  let c='<section class="panel" id="psgame-'+i+'"><h2>'+esc(g.league||"")+' — '+esc(g.game)+'</h2>'+
+   '<p class="note">'+esc(g.kickoff||"")+(g.venue?" · "+esc(g.venue):"")+(g.status?" · <b>"+esc(g.status)+"</b>":"")+'</p>'+
+   (g.headline?'<p><b>'+esc(g.headline)+'</b></p>':"")+
+   (mk.text?'<p><b>Market:</b> '+esc(mk.text)+'</p>':"")+
+   (g.weather?'<p><b>Weather:</b> '+esc(g.weather)+'</p>':"")+
+   (g.injuries&&g.injuries.length?'<h3>Injuries / availability</h3><ul>'+g.injuries.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>":"")+
+   '<h3>Scouting deep dive</h3><ul>'+(g.analysis||[]).map(x=>"<li>"+(x.label?"<b>"+esc(x.label)+":</b> ":"")+esc(x.text)+"</li>").join("")+"</ul>";
+  if((g.leans||[]).length)c+='<h3>Game leans</h3>'+tbl(["Lean","Tier","Note"],g.leans.map(l=>"<tr>"+td("Lean","<b>"+esc(l.leg||l.player||"")+"</b>")+td("Tier",l.tier?pill(l.tier):"—")+td("Note",esc(l.note||""))+"</tr>").join(""));
+  if((g.props||[]).length)c+='<h3>Props vs the book</h3>'+(g.propsNote?'<p class="note">'+esc(g.propsNote)+'</p>':"")+tbl(["Leg","Prop","Line","Price","Note"],psLegRows(g.props));
+  c+=psSlipHtml(g,i,"slip","Suggested slip","🎟️");
+  c+=psSlipHtml(g,i,"lockParty","Lock Party-type probability spot","🎉");
+  c+=psSlipHtml(g,i,"altUp","Alt-up slip — high value, still realistic","🚀");
+  if((g.killConditions||[]).length)c+='<h3>Kill conditions</h3><ul>'+g.killConditions.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";
+  c+='<p class="note">Analysis only — no bets placed. '+(g.league&&/college|CFP|FCS/i.test(g.league)?"College is analyst-led: tiers are uncalibrated priors, never a fair probability or +EV claim.":"NFL thresholds are uncalibrated priors; price-needed only, never a +EV claim. Game-model lines withheld (model broken).")+' Book prices are from the latest pull and will have moved — re-verify before using any leg.</p></section>';
+  return c}).join("");
+ return h}
 function vUpdate(){
  return '<section class="panel"><h2>Keeping this updated on Netlify</h2>'+
  '<p>This page is one self-contained HTML file — upload it to Netlify as-is. It renders from a <code>DATA</code> object. Two ways to refresh it each week without rebuilding the page:</p>'+
@@ -4975,7 +5034,7 @@ const SOCCER_VIEWS={"Overview":vSoccerOverview,"High Conviction":vSoccerHC,
  "BTTS & Totals":vSoccerBtts,"Scorers & Assists":vSoccerScorers,"GK Saves":vSoccerGk,
  "Per-Game Tables":vSoccerGames};
 const ICE_VIEWS={"Overview":vIceOverview,"High Conviction":vIceHC,"All-Star Picks":vIceAllStar,"Top Props":vIceTopProps,"Assists & Goals":vIceBoards,"Gates & Flags":vIceGates,"Smackers Long Shots":vIceLongShots,"Points Leaders":vIcePointsLeaders};
-const VIEWS={"Overview":vOverview,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"TNF":vSpotlightTnf,"MNF":vSpotlightMnf,"Update / Netlify":vUpdate};
+const VIEWS={"Overview":vOverview,"Playoff Saturday":vPlayoffSaturday,"Conviction Lab":vLab,"All-Star Picks":vAllStar,"Top 10 Data Driven Props":vTop10,"Lock Party":vLock,"Q1 Props":vQ1,"Gates & Flags":vGates,"Smackers Edge":vEdge,"TNF":vSpotlightTnf,"MNF":vSpotlightMnf,"Update / Netlify":vUpdate};
 function bindChrome(){
  document.querySelectorAll("[data-sport]").forEach(b=>b.onclick=()=>{S.sport=b.dataset.sport;if(S.sport==="football")S.tab="Overview";if(S.sport==="hockey")S.iceTab="Overview";if(S.sport==="nba")S.nbaTab="Overview";if(S.sport==="soccer")S.soccerTab="Overview";render()});
  document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>{S.sport=null;render()});
@@ -5074,6 +5133,10 @@ function renderBody(){
  const spotProps=(w,sel)=>(((DATA.spotlight||{})[w]||{}).props||[]).filter((r,i)=>sel.has(i)).map(r=>r.copy);
  const cstp=$("#copyGamblySpotTNFProps");if(cstp)cstp.onclick=()=>copyGamblyLines(spotProps("tnf",S.spotTnfSel),"gamblySpotTNFPropsMsg");
  const csmp=$("#copyGamblySpotMNFProps");if(csmp)csmp.onclick=()=>copyGamblyLines(spotProps("mnf",S.spotMnfSel),"gamblySpotMNFPropsMsg");
+ ((DATA.playoffSaturday||{}).games||[]).forEach((g,i)=>{
+  ["slip","lockParty","altUp"].forEach(key=>{
+   const b=$("#copyGamblyPS"+i+key);
+   if(b)b.onclick=()=>copyGamblyLines(((g[key]||{}).legs||[]).map(l=>l.copy||((l.player||l.leg||"")+" "+(l.prop||"")+" "+(l.line!=null?l.line:"")+(l.price!=null?" ("+(l.price>0?"+":"")+l.price+")":""))),"gamblyPS"+i+key+"Msg")})});
  const cg=$("#copyGambly");if(cg)cg.onclick=()=>{
   const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
   const msg=$("#gamblyMsg");
