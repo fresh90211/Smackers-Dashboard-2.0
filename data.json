@@ -7389,7 +7389,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 633,
+  "buildNumber": 634,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -7415,7 +7415,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 16 hit, 1 trending up, 8 trending down, 29 off-radar. As of ~10:57 PM ET check — MIN 3–2 ANA FINAL, COL 2–1 CAR end P2, NYI 1–0 VGK end P1; MLS Cup VAN 1–0 NE 73' (Laborda 63'); NBA slate + BUF/MTL already final",
+  "releaseNotes": "Smackers Live updated — 18 hit, 1 trending up, 8 trending down, 30 off-radar. As of ~11:35 PM ET check — MLS Cup VAN 1–0 NE FINAL; CAR 3–2 COL in P3 (~7 min left), NYI 1–0 VGK late P2; everything else final",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -17695,10 +17695,10 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~10:57 PM ET check — MIN 3–2 ANA FINAL, COL 2–1 CAR end P2, NYI 1–0 VGK end P1; MLS Cup VAN 1–0 NE 73' (Laborda 63'); NBA slate + BUF/MTL already final",
+  "asOfLabel": "As of ~11:35 PM ET check — MLS Cup VAN 1–0 NE FINAL; CAR 3–2 COL in P3 (~7 min left), NYI 1–0 VGK late P2; everything else final",
   "counts": {
-   "hit": 16,
-   "offRadar": 29,
+   "hit": 18,
+   "offRadar": 30,
    "overperforming": 13,
    "trendingDown": 8,
    "trendingUp": 1
@@ -17833,7 +17833,7 @@
    {
     "game": "New England Revolution @ Vancouver Whitecaps (MLS Cup)",
     "sport": "soccer",
-    "state": "VAN 1–0 · 73' at check — Laborda 63' off bench (on for injured Ocampo 41', Sabbi cross); halftime 0–0, Turner six first-half saves; Feingold/Polster OUT per 8:10 PM lock, Badwal benched — Vancouver STRONG to lift trending, not hit until FT"
+    "state": "VAN 1–0 · FINAL — MLS Cup champions, first title; Laborda 63' off bench (on for injured Ocampo 41', Sabbi cross), halftime 0–0; Vancouver STRONG to lift HIT"
    },
    {
     "game": "PHX @ MIL",
@@ -17858,17 +17858,39 @@
    {
     "game": "CAR @ COL",
     "sport": "hockey",
-    "state": "COL 2–1 · end P2 at check (0–0 end P1) — Toews scored for COL earlier; MacKinnon OUT, Kochetkov CAR starter"
+    "state": "CAR 3–2 · P3 ~7 min left at check — Walker (0:52) + Aho (3:15, Svechnikov assist) flipped a 2–1 COL lead (Toews, Staal, T.J. Hughes in P2); MacKinnon OUT, Kochetkov CAR starter"
    },
    {
     "game": "NYI @ VGK",
     "sport": "hockey",
-    "state": "NYI 1–0 · end P1 at check — Heineman PP goal (Finley/Schaefer assists), not carded pregame (0 mentions in today's data.json)"
+    "state": "NYI 1–0 · late P2 at check (3:26 left on feed) — Heineman PP goal in P1 (Finley/Schaefer assists), not carded pregame; scoreless P2 so far"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Off-radar = verified NOT carded in any pregame section — checked against today's data.json (Upamecano 0 mentions; Geubbels only team-news context (1 goal on ~3.2 xG, no candidate above 20%), not a carded leg; Barella 0 mentions; Narh/Whitwell only XI/team-news context, not carded legs; Peersman, Schmid, Abdi, Oppong, Frattesi: 0 mentions; Ngoumou only likely-XI context; Díaz/Mendes/Brouwer/Raimondo/Rovella/Dele-Bashiru only Deep Dive candidate or team-news context, not carded legs; Esposito was a carded scorer, Lautaro STRONG scorer). BTTS/Over reads are in once the goals are scored; win-by-2 / moneyline reads are not 'hit' until full time. Bonny 0 mentions in today's data.json; Thuram explicitly not carded pregame (expected bench, substitute cameo not carded); Nzingoula 0 mentions in today's data.json. CHI@OTT/college off-radar checked against today's data.json (Oliver Moore, Levshunov, Teravainen, Burakovsky, Perry: 0 mentions; Russell/Tabb only College Action analysis context, no carded props — college desk is game-outcome leans only). Alabama side was explicitly not carded pregame (opt-out conflict); Cincinnati dog capped YELLOW. Zion Johnson verified 0 mentions in today's data.json before off-radar label. Indiana GREEN ML is trending, not hit, until final. Barkey/Wilsby verified 0 mentions in today's data.json before off-radar label; Eberle's second goal updates his existing off-radar row. Florida Over 149.5 is mathematically in at 164 total points; Florida ML not 'hit' until final. 8:45 PM check: Kolesar only live-board context in data.json (0 pregame carded), Dach/Lapierre 0 mentions; Caufield GREEN, Suzuki/Forsberg/Zibanejad YELLOW goal/assist legs and Beniers assists verified carded pregame in today’s data.json before hit labels; McGroarty Long Shots pool, not off-radar. 9:00 PM check: game states only — DET halftime corrected 62→60; no new player rows added without box-score verification. 9:35 PM check: game states only — CHA/WAS/PHI finals and Florida final verified; no new player rows added without box-score verification. 9:55 PM check: game states only — TOR/BOS/NSH/PIT finals verified on live feed clock/status; PHX/SAC/CHI NBA and ANA/CAR NHL games added now live; Brooks 2nd-half OUT noted in game state (RED row dead, not a suggested leg); no new player rows added without box-score verification. 10:40 PM check: game states only — NBA slate and MTL@BUF final verified on live feed clock/status; CAR/COL, ANA/MIN, NYI/VGK and MLS Cup still live; Heineman/Thybulle 0 mentions in today's data.json; no new player rows added without box-score verification. 10:57 PM check: MIN final, COL 2–1 end P2, NYI 1–0 end P1, VAN 1–0 73' (Laborda 63', off-radar verified); no other new player rows without box-score verification.",
   "sections": {
    "hit": [
+    {
+     "context": "STRONG soccer read landed at full time; first MLS Cup title for Vancouver.",
+     "game": "New England Revolution @ Vancouver Whitecaps (MLS Cup)",
+     "pct": 100,
+     "player": "Vancouver Whitecaps to lift MLS Cup (STRONG)",
+     "prop": "To lift trophy STRONG",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "1–0 FINAL — Laborda 63'",
+     "team": "VAN"
+    },
+    {
+     "context": "Carded on Ice goals board (YELLOW, +305 pregame); scored early P3 off Svechnikov to flip the game. Game still live at check.",
+     "game": "CAR @ COL",
+     "pct": 100,
+     "player": "Sebastian Aho",
+     "prop": "Anytime goal YELLOW (goals board)",
+     "section": "Ice goals board",
+     "sport": "hockey",
+     "stat": "Goal 3:15 P3 — go-ahead 3–2 CAR",
+     "team": "CAR"
+    },
     {
      "context": "GREEN goals-board leg landed early P2; Suzuki assist on the play also cashes his assists leg.",
      "game": "MTL @ BUF",
@@ -18047,6 +18069,16 @@
     }
    ],
    "offRadar": [
+    {
+     "context": "Defenseman tied it early P3 unassisted; only a rejected Long Shots candidate pregame (+475, share below floor), not carded.",
+     "game": "CAR @ COL",
+     "player": "Sean Walker",
+     "prop": "Anytime scorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "Goal 0:52 P3 — tied 2–2, CAR now 3–2",
+     "team": "CAR"
+    },
     {
      "context": "One of three PIT scorers through two periods; verified 0 mentions in today’s data.json, not carded pregame.",
      "game": "SEA @ PIT",
@@ -18328,13 +18360,13 @@
      "team": "CIN"
     },
     {
-     "context": "Substitute defender (on 41' for injured Ocampo) opened scoring in MLS Cup final; verified 0 mentions in today's data.json outside live board.",
+     "context": "Substitute defender (on 41' for injured Ocampo) scored the only goal of the MLS Cup final; verified not carded pregame.",
      "game": "New England Revolution @ Vancouver Whitecaps (MLS Cup)",
      "player": "Mathías Laborda",
      "prop": "Anytime scorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 63' — VAN 1–0 at 73' check",
+     "stat": "Goal 63' — MLS Cup winner, VAN 1–0 FINAL",
      "team": "VAN"
     }
    ],
@@ -18573,8 +18605,8 @@
     }
    ]
   },
-  "source": "Live scores via Sportradar public feed at ~10:57 PM ET check (MIN 3–2 ANA final; COL 2–1 CAR, P2 0:00; NYI 1–0 VGK, P1 0:00; MLS Cup Vancouver 1–0 New England at 73', Laborda goal 63' per USA TODAY live updates 10:46 PM ET). NBA slate and MTL@BUF final as of prior 10:40 PM check. No games pending. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 8:10 PM ET and applied by builder; no stale GREEN/dead leg presented as live. Laborda verified 0 mentions in today's data.json outside the live board before off-radar label; other player rows unchanged — no new box-score-verified hit rows at this check.",
-  "updatedAt": "2026-12-18T22:57:00-05:00"
+  "source": "Live scores via Sportradar/NHL.com public feeds at ~11:35 PM ET check (CAR 3–2 COL, P3 ~7:05 left at feed check — Walker 0:52 + Aho 3:15 flipped it; NYI 1–0 VGK, P2 3:26 left; MLS Cup Vancouver 1–0 New England FINAL, Laborda 63'). NBA slate and all other hockey/college/soccer final. No games pending. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 8:10 PM ET and applied by builder; no stale GREEN/dead leg presented as live. Aho was carded pregame (Ice goals board YELLOW); Walker verified only as a rejected Long Shots candidate in today's data.json, Laborda 0 pregame mentions outside live board — both off-radar.",
+  "updatedAt": "2026-12-18T23:35:29-05:00"
  },
  "soccer": {
   "assists": [
@@ -21240,5 +21272,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T23:32:15.944861-05:00"
+ "updatedAt": "2026-12-18T23:38:59.515568-05:00"
 }
