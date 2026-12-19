@@ -6837,7 +6837,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 661,
+  "buildNumber": 662,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Romulo (injuryWatch)",
@@ -6863,7 +6863,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): R. Virgil rec yards o24.5 + C. Otton rec yards o34.5 + M. Mayer rec yards o27.5 + T. Kelce receptions o3.5 = <b>+1306</b>, joint 0.516 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Smackers Live updated — 27 hit, 3 trending up, 9 trending down, 21 off-radar. As of ~11:51 AM ET check — EPL late: Bournemouth 1–1 Coventry 90+2' (Sakamoto 89' equalizer), Man City 2–1 Hull ~87' (Haaland brace, Ansah 86'), Leeds 2–0 Fulham ~86' (Calvert-Lewin 78', James 86'); Valencia 0–2 Espanyol ~72'; Bundesliga FTs as before",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18625,13 +18625,13 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~11:37 AM ET check — Bundesliga FT: Leverkusen 4–1 Frankfurt, Augsburg 3–2 Paderborn, Mainz 2–2 Köln, Elversberg 1–1 Hamburg; EPL 2H: Bournemouth 1–0 Coventry ~77', Man City 1–0 Hull ~71', Leeds 0–0 Fulham ~71' (Fulham 10 men); Valencia 0–2 Espanyol ~57'",
+  "asOfLabel": "As of ~11:51 AM ET check — EPL late: Bournemouth 1–1 Coventry 90+2' (Sakamoto 89' equalizer), Man City 2–1 Hull ~87' (Haaland brace, Ansah 86'), Leeds 2–0 Fulham ~86' (Calvert-Lewin 78', James 86'); Valencia 0–2 Espanyol ~72'; Bundesliga FTs as before",
   "counts": {
-   "hit": 24,
-   "offRadar": 18,
+   "hit": 27,
+   "offRadar": 21,
    "overperforming": 5,
-   "trendingDown": 7,
-   "trendingUp": 4
+   "trendingDown": 9,
+   "trendingUp": 3
   },
   "date": "2026-12-19",
   "games": [
@@ -18673,25 +18673,25 @@
    {
     "game": "AFC Bournemouth vs Coventry City",
     "sport": "soccer",
-    "state": "BOU 1–0 COV · ~77' · Antonio Silva 45+1'"
+    "state": "BOU 1–1 COV · 90+2' · Antonio Silva 45+1', Sakamoto 89'"
    },
    {
     "game": "Leeds United vs Fulham",
     "sport": "soccer",
-    "state": "LEE 0–0 FUL · ~71' · Fulham down to 10 men (Robinson sent off 45+4')"
+    "state": "LEE 2–0 FUL · ~86' · Calvert-Lewin 78', Daniel James 86', Fulham 10 men (Robinson sent off 45+4')"
    },
    {
     "game": "Manchester City vs Hull City",
     "sport": "soccer",
-    "state": "MCI 1–0 HUL · ~71' · Haaland 42'"
+    "state": "MCI 2–1 HUL · ~87' · Haaland 42' + ~76', Ansah 86'"
    },
    {
     "game": "Valencia vs Espanyol",
     "sport": "soccer",
-    "state": "VAL 0–2 ESP · ~57' · Roberto Fernández 9' + 45+1'"
+    "state": "VAL 0–2 ESP · ~72' · Roberto Fernández 9' + 45+1'"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time — Leverkusen 4–1 FT is now verified and graded hit. Carded scorers Haaland, Roberto Fernández (brace), Gregoritsch, Schick, Tietz, El Mala, Barnes, Thorstvedt and Onyeka (game-card candidate) have scored; Pieringer, Pimpong, Tella, Antonio Silva, Esposito and Grønbæk verified not carded scorer candidates in today's data.json (Grønbæk named only as assist candidate).",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Carded scorers Haaland (brace), Roberto Fernández (brace), Calvert-Lewin, Gregoritsch, Schick, Tietz, El Mala, Barnes, Thorstvedt and Onyeka have scored; Sakamoto, Daniel James and Ansah verified not carded scorer candidates in today's data.json.",
   "sections": {
    "hit": [
     {
@@ -18791,13 +18791,13 @@
      "team": "1. FC Köln"
     },
     {
-     "context": "Header crossed the line before Tzolakis clawed it out — the 🔥 scorer leg is in before halftime",
+     "context": "Brace has City 2–1 up late vs Hull — the 🔥 scorer leg overdelivered",
      "game": "Manchester City vs Hull City",
      "player": "Erling Haaland",
      "prop": "Anytime scorer 🔥 (~50–55% pregame)",
      "section": "Soccer scorer candidates",
      "sport": "soccer",
-     "stat": "1 goal, 42'",
+     "stat": "2 goals, 42' + ~76'",
      "team": "Manchester City"
     },
     {
@@ -18947,6 +18947,38 @@
      "sport": "soccer",
      "stat": "4–1 FT",
      "team": "Bayer Leverkusen"
+    },
+    {
+     "context": "Broke the deadlock vs 10-man Fulham — carded candidate in late",
+     "game": "Leeds United vs Fulham",
+     "player": "Dominic Calvert-Lewin",
+     "prop": "Anytime scorer candidate (30–35% pregame)",
+     "section": "Soccer scorer candidates",
+     "sport": "soccer",
+     "stat": "1 goal, 78'",
+     "team": "Leeds United"
+    },
+    {
+     "context": "Antonio Silva 45+1' + Sakamoto 89' equalizer — BTTS is in, Bournemouth ML/win-by-2 reads dying",
+     "game": "AFC Bournemouth vs Coventry City",
+     "pct": 100,
+     "player": "Bournemouth–Coventry",
+     "prop": "BTTS LEAN YES (capped)",
+     "section": "Soccer BTTS",
+     "sport": "soccer",
+     "stat": "Both scored by 89'",
+     "team": "AFC Bournemouth / Coventry City"
+    },
+    {
+     "context": "Haaland brace + Ansah 86' — BTTS and Over 2.5 in, City win-by-2 now needs another",
+     "game": "Manchester City vs Hull City",
+     "pct": 100,
+     "player": "Man City–Hull",
+     "prop": "BTTS LEAN YES (capped)",
+     "section": "Soccer BTTS / Totals",
+     "sport": "soccer",
+     "stat": "Both scored by 86'",
+     "team": "Manchester City / Hull City"
     }
    ],
    "offRadar": [
@@ -19129,6 +19161,36 @@
      "sport": "soccer",
      "stat": "1 goal, 90+3'",
      "team": "Bayer Leverkusen"
+    },
+    {
+     "context": "Late header equalizer — not a carded scorer candidate",
+     "game": "AFC Bournemouth vs Coventry City",
+     "player": "Tatsuhiro Sakamoto",
+     "prop": "Anytime scorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal, 89'",
+     "team": "Coventry City"
+    },
+    {
+     "context": "Sealed 2–0 vs 10-man Fulham — not in pregame pool",
+     "game": "Leeds United vs Fulham",
+     "player": "Daniel James",
+     "prop": "Anytime scorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal, 86'",
+     "team": "Leeds United"
+    },
+    {
+     "context": "Pulled Hull back to 2–1 — named only as late fitness test pregame, not a scorer candidate",
+     "game": "Manchester City vs Hull City",
+     "player": "Ilyas Ansah",
+     "prop": "Anytime scorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal, 86'",
+     "team": "Hull City"
     }
    ],
    "overperforming": [
@@ -19251,55 +19313,65 @@
      "prop": "Draw LIVE",
      "section": "Soccer Draws",
      "sport": "soccer",
-     "stat": "Espanyol leading 2–0, ~48'",
+     "stat": "Espanyol leading 2–0, ~72'",
      "team": "Valencia / Espanyol"
+    },
+    {
+     "context": "Sakamoto 89' equalizer kills win-by-2 and leaves ML/Over 2.5 needing a stoppage-time winner + goal",
+     "game": "AFC Bournemouth vs Coventry City",
+     "player": "AFC Bournemouth",
+     "prop": "Moneyline LEAN / win-by-2 LEAN / Over 2.5 LEAN",
+     "section": "Soccer Moneylines / Totals",
+     "sport": "soccer",
+     "stat": "Drew level 1–1, 90+2'",
+     "team": "AFC Bournemouth"
+    },
+    {
+     "context": "Ansah 86' cut the margin — win-by-2 needs a late third",
+     "game": "Manchester City vs Hull City",
+     "player": "Manchester City",
+     "prop": "Win-by-2 LEAN",
+     "section": "Soccer Win-by-2",
+     "sport": "soccer",
+     "stat": "Leading 2–1, ~87'",
+     "team": "Manchester City"
     }
    ],
    "trendingUp": [
     {
-     "context": "Haaland 42' has City on script; win-by-2 and Over 2.5 LEAN still need second-half goals",
-     "game": "Manchester City vs Hull City",
-     "player": "Manchester City",
-     "prop": "Moneyline LEAN / win-by-2 LEAN",
-     "section": "Soccer Moneylines",
-     "sport": "soccer",
-     "stat": "Leading 1–0, ~62'",
-     "team": "Manchester City"
-    },
-    {
-     "context": "Antonio Silva 45+1' still the difference; Evanilson scoreless, win-by-2 needs another",
-     "game": "AFC Bournemouth vs Coventry City",
-     "player": "AFC Bournemouth",
-     "prop": "Moneyline LEAN / win-by-2 LEAN",
-     "section": "Soccer Moneylines",
-     "sport": "soccer",
-     "stat": "Leading 1–0, ~67'",
-     "team": "AFC Bournemouth"
-    },
-    {
-     "context": "Robinson sent off 45+4' — BTTS NO firmer, ML LEAN still needs a Leeds goal vs 10 men; Calvert-Lewin scoreless",
+     "context": "Calvert-Lewin 78' + James 86' — modal 2-0 scoreline landing, not hit until FT",
      "game": "Leeds United vs Fulham",
      "player": "Leeds United",
      "prop": "Moneyline LEAN / BTTS LEAN NO",
-     "section": "Soccer Moneylines",
+     "section": "Soccer Moneylines / BTTS",
      "sport": "soccer",
-     "stat": "0–0, ~61', Fulham 10 men",
+     "stat": "Leading 2–0, ~86', Fulham 10 men",
      "team": "Leeds United"
     },
     {
-     "context": "Roberto Fernández brace — BTTS NO alive (Valencia blank); draw LIVE now needs a 2–2 finish",
+     "context": "Haaland brace, Ansah pulled one back 86' — ML holding, win-by-2 now trending down",
+     "game": "Manchester City vs Hull City",
+     "player": "Manchester City",
+     "prop": "Moneyline LEAN",
+     "section": "Soccer Moneylines",
+     "sport": "soccer",
+     "stat": "Leading 2–1, ~87'",
+     "team": "Manchester City"
+    },
+    {
+     "context": "Roberto Fernández brace, Valencia still scoreless at home",
      "game": "Valencia vs Espanyol",
      "player": "Valencia–Espanyol",
      "prop": "BTTS LEAN NO",
-     "section": "Soccer Draws",
+     "section": "Soccer BTTS",
      "sport": "soccer",
-     "stat": "Espanyol leading 2–0, ~48'",
+     "stat": "Espanyol leading 2–0, ~72'",
      "team": "Valencia / Espanyol"
     }
    ]
   },
-  "source": "Live scores via Sportradar/live-score feeds at ~11:37 AM ET check (Leverkusen 4–1 Frankfurt FT confirmed — Moreira 11'+88', Schick pen 83', Pimpong 90', Tella 90+3', Baum red 63'; Augsburg 3–2 Paderborn FT; Mainz 2–2 Köln FT; Elversberg 1–1 Hamburg FT; Bournemouth 1–0 Coventry ~77' Antonio Silva 45+1'; Man City 1–0 Hull ~71' Haaland 42'; Leeds 0–0 Fulham ~71', Robinson sent off 45+4'; Valencia 0–2 Espanyol ~57'). Pending: rest of 17-match soccer slate through 3:00 PM ET; college/NFL/NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 10:37 AM ET Ice lock and applied by builder; no stale GREEN/dead leg presented as live.",
-  "updatedAt": "2026-12-19T11:37:00-05:00"
+  "source": "Live scores via Sportradar/live-score feeds at ~11:51 AM ET check (Bournemouth 1–1 Coventry 90+2', Sakamoto header 89'; Man City 2–1 Hull ~87', Haaland 42'+~76', Ansah 86'; Leeds 2–0 Fulham ~86', Calvert-Lewin 78', Daniel James 86', Fulham 10 men; Valencia 0–2 Espanyol ~72', Roberto Fernández brace). Pending: rest of 17-match soccer slate from 12:30 PM ET; college/NFL/NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 11:34 AM ET soccer lock and applied by builder; no stale GREEN/dead leg presented as live.",
+  "updatedAt": "2026-12-19T11:51:17-05:00"
  },
  "soccer": {
   "assists": [
@@ -22814,5 +22886,5 @@
    "mean 67.2 vs book o36.5 (ratio 1.84) · fair_p re-priced at HR 12/17 line · price-needed −210 (+20% edge) · faces #17 rush D · ⚠️ Caution: projected for 36.0% of team carries — heavy workload concentration"
   ]
  ],
- "updatedAt": "2026-12-19T11:46:08.978478-05:00"
+ "updatedAt": "2026-12-19T11:54:41.015346-05:00"
 }
