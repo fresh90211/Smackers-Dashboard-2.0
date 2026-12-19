@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 685,
+  "buildNumber": 686,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers Live updated — 48 hit, 2 trending up, 15 trending down, 32 off-radar. As of ~4:50 PM ET check — Roma 0–3 Juventus FT (Conceição 79'); Barcelona 3–0 Real Sociedad 83' (10 men); Texas 14–0 Boise State Q2 (Wingo 2 TDs, Madsen injury tent); South Dakota State 21–0 South Dakota Q2; Iowa 25–24 Tennessee FINAL",
+  "releaseNotes": "Smackers Live updated — 49 hit, 1 trending up, 15 trending down, 32 off-radar. As of ~5:07 PM ET check — Barcelona 3–0 Real Sociedad FT; Texas 14–0 Boise State late Q2; South Dakota State 21–6 South Dakota Q2; SEA @ PHI kicked off 0–0 Q1",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18326,13 +18326,13 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~4:50 PM ET check — Roma 0–3 Juventus FT (Conceição 79'); Barcelona 3–0 Real Sociedad 83' (10 men); Texas 14–0 Boise State Q2 (Wingo 2 TDs, Madsen injury tent); South Dakota State 21–0 South Dakota Q2; Iowa 25–24 Tennessee FINAL",
+  "asOfLabel": "As of ~5:07 PM ET check — Barcelona 3–0 Real Sociedad FT; Texas 14–0 Boise State late Q2; South Dakota State 21–6 South Dakota Q2; SEA @ PHI kicked off 0–0 Q1",
   "counts": {
-   "hit": 48,
+   "hit": 49,
    "offRadar": 32,
    "overperforming": 6,
    "trendingDown": 15,
-   "trendingUp": 2
+   "trendingUp": 1
   },
   "date": "2026-12-19",
   "games": [
@@ -18424,22 +18424,38 @@
    {
     "game": "FC Barcelona vs Real Sociedad",
     "sport": "soccer",
-    "state": "BAR 3–0 RSO · 83' · Raphinha 1' + 5' FK brace, Cancelo 51' (Raphinha assist); Gerard Martín RED 38' — Barca 10 men; Over 2.5 in"
+    "state": "BAR 3–0 RSO · FT · Raphinha 1' + 5' FK brace, Cancelo 51' (Raphinha assist); Gerard Martín RED 38' — Barca 10 men; Over 2.5 + win-by-2 in, BTTS dead"
    },
    {
     "game": "Boise State @ Texas",
     "sport": "college",
-    "state": "BOISE 0–14 TEXAS · Q2 5:22 left · Manning→Wingo TDs 22 yd (Q1) + 26 yd (Q2 10:06); Boise QB Maddux Madsen to injury tent Q2"
+    "state": "BOISE 0–14 TEXAS · Q2 1:23 left · Manning→Wingo TDs 22 yd (Q1) + 26 yd (Q2 10:06); Boise QB Maddux Madsen to injury tent Q2"
    },
    {
     "game": "South Dakota @ South Dakota State",
     "sport": "college",
-    "state": "USD 0–21 SDSU · Q2 11:43 left · FCS semifinal; McShane 35-yd fumble-return TD + Basinger TD in Q1 (14–0), third SDSU TD early Q2"
+    "state": "USD 6–21 SDSU · Q2 6:20 left · FCS semifinal; SDSU 21–0 early Q2 (McShane fumble-return TD + Basinger TD + Dresie TD), South Dakota on the board in Q2"
+   },
+   {
+    "game": "SEA @ PHI",
+    "sport": "football",
+    "state": "SEA 0–0 PHI · Q1 ~14:02 left · PHI ball early; Saturday NFL kicked off 5:00 PM ET"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Roma LEAN, Malen STRONG scorer and BTTS LEAN all dead at FT (0–3, Conceição 79' third). Barcelona 3–0 at 83' despite 10 men: Over 2.5 STRONG and Raphinha 🔥 scorer (brace + assist) in, win-by-2 margin 3 late, BTTS LEAN still needs a Sociedad goal — ML/win-by-2 not settled until FT. Texas 14–0 Boise State Q2 (Wingo both TDs; Madsen injury tent) and SDSU 21–0 South Dakota Q2 (SDSU ML GREEN on script; Over 55.5 at 21 pts needs pace) — nothing graded yet in either. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Barcelona 3–0 FT despite 10 men: Over 2.5 STRONG, Raphinha 🔥 scorer and win-by-2 all in, BTTS LEAN dead (Sociedad scoreless). Roma LEAN, Malen STRONG scorer and BTTS LEAN dead at FT (0–3). Texas 14–0 Boise State late Q2 (Wingo both TDs; Madsen injury tent) and SDSU 21–6 South Dakota Q2 (SDSU ML GREEN on script; Over 55.5 at 27 pts) — nothing graded yet in either. SEA @ PHI just kicked off, 0–0 Q1. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
   "sections": {
    "hit": [
+    {
+     "context": "Full time 3–0 — win-by-2 margin held with 10 men; Over 2.5 STRONG and Raphinha 🔥 scorer also in. BTTS LEAN dead (Sociedad scoreless)",
+     "game": "FC Barcelona vs Real Sociedad",
+     "pct": 100,
+     "player": "FC Barcelona",
+     "prop": "STRONG side / win-by-2",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Won 3–0, FT (10 men, Martín red 38')",
+     "team": "FC Barcelona"
+    },
     {
      "context": "32-yd TD early Q2; 47 yards cleared the carded 40+ receiving leg in Iowa's 25–24 final win",
      "game": "Iowa @ Tennessee",
@@ -18474,7 +18490,7 @@
      "team": "Iowa"
     },
     {
-     "context": "🔥 scorer hit inside five minutes, brace by 5', then assisted Cancelo 51' for 3–0 — Barcelona 10 men after Martín red 38' yet cruising at 53'",
+     "context": "🔥 scorer hit inside five minutes, brace by 5', then assisted Cancelo 51' for 3–0 — Barcelona 10 men after Martín red 38', won 3–0 FT",
      "game": "FC Barcelona vs Real Sociedad",
      "player": "Raphinha",
      "prop": "Anytime goalscorer 🔥",
@@ -19256,7 +19272,7 @@
      "prop": "Goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 51' — Barcelona 3–0, 83'",
+     "stat": "Goal 51' — Barcelona won 3–0 FT",
      "team": "FC Barcelona"
     },
     {
@@ -19266,7 +19282,7 @@
      "prop": "Receiving TDs (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "2 TD catches (22 + 26 yd), Texas 14–0 Q2",
+     "stat": "2 TD catches (22 + 26 yd), Texas 14–0 late Q2",
      "team": "Texas"
     }
    ],
@@ -19488,29 +19504,19 @@
    ],
    "trendingUp": [
     {
-     "context": "Still 3–0 at 83' with 10 men — Over 2.5 STRONG cashed, win-by-2 margin 3 late; BTTS LEAN still needs a Sociedad goal. ML/win-by-2 not settled until FT",
-     "game": "FC Barcelona vs Real Sociedad",
-     "player": "FC Barcelona",
-     "prop": "STRONG side / win-by-2 (Over 2.5 STRONG already in)",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Leading 3–0, 83', 10 men (Martín red 38')",
-     "team": "FC Barcelona"
-    },
-    {
-     "context": "SDSU dominating FCS semifinal (McShane fumble-return TD, Basinger TD, 14–0 after Q1, 21–0 early Q2) — ML GREEN on script; Over 55.5 at 21 points needs pace to hold",
+     "context": "SDSU up 21–6 in FCS semifinal (21–0 early Q2, South Dakota answered in Q2) — ML GREEN on script; Over 55.5 at 27 points needs pace to hold",
      "game": "South Dakota @ South Dakota State",
      "player": "South Dakota State",
      "prop": "ML GREEN (-496 carded) + Over 55.5 YELLOW",
      "section": "College Action / Playoff Saturday",
      "sport": "college",
-     "stat": "Leading 21–0, Q2 11:43 left",
+     "stat": "Leading 21–6, Q2 6:20 left",
      "team": "South Dakota State"
     }
    ]
   },
-  "source": "Live scores via Sportradar/USA Today/Argus Leader at ~4:50 PM ET check (Roma 0–3 Juventus FT, Conceição 79'; Barcelona 3–0 Real Sociedad 83'; Texas 14–0 Boise State Q2 5:22 left, Manning→Wingo 22 + 26 yd TDs, Boise QB Maddux Madsen to injury tent Q2; South Dakota State 21–0 South Dakota Q2 11:43 left, McShane fumble-return TD + Basinger TD). Pending: NFL SEA @ PHI 5:00 PM ET, CHI @ BUF 8:20 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State 8:00 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; no stale GREEN/dead leg presented as live — Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
-  "updatedAt": "2026-12-19T16:50:00-05:00"
+  "source": "Live scores via Sportradar at ~5:07 PM ET check (Barcelona 3–0 Real Sociedad FT; Texas 14–0 Boise State Q2 1:23 left; South Dakota State 21–6 South Dakota Q2 6:20 left; SEA @ PHI 0–0 Q1 ~14:02 left). Pending: CHI @ BUF 8:20 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State 8:00 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; no stale GREEN/dead leg presented as live — Barcelona BTTS LEAN dead at FT, Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T17:07:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -23025,5 +23031,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T16:51:12.519849-05:00"
+ "updatedAt": "2026-12-19T17:09:07.354858-05:00"
 }
