@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 687,
+  "buildNumber": 689,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers Live updated — 49 hit, 1 trending up, 15 trending down, 32 off-radar. As of ~5:20 PM ET check — Texas 24–0 Boise State halftime; South Dakota State 21–7 South Dakota late Q2; SEA @ PHI 3–3 Q1",
+  "releaseNotes": "Smackers Live updated — 49 hit, 1 trending up, 15 trending down, 34 off-radar. As of ~5:35 PM ET check — PHI 9–3 SEA Q2 (Milton rushing TD); SDSU 28–7 South Dakota halftime; Texas 24–0 Boise State halftime",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -10333,7 +10333,7 @@
      "edge": 0.246,
      "fair": 0.748,
      "game": "POR @ CHA",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 11.47,
      "l15Hits": 11,
      "l15N": 15,
@@ -18326,10 +18326,10 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~5:20 PM ET check — Texas 24–0 Boise State halftime; South Dakota State 21–7 South Dakota late Q2; SEA @ PHI 3–3 Q1",
+  "asOfLabel": "As of ~5:35 PM ET check — PHI 9–3 SEA Q2 (Milton rushing TD); SDSU 28–7 South Dakota halftime; Texas 24–0 Boise State halftime",
   "counts": {
    "hit": 49,
-   "offRadar": 32,
+   "offRadar": 34,
    "overperforming": 6,
    "trendingDown": 15,
    "trendingUp": 1
@@ -18434,15 +18434,15 @@
    {
     "game": "South Dakota @ South Dakota State",
     "sport": "college",
-    "state": "USD 7–21 SDSU · Q2 1:38 left · FCS semifinal; SDSU 21–0 early Q2 (McShane fumble-return TD + Basinger TD + Dresie TD), Fletcher 6-yd TD for South Dakota; SDSU 1st & goal at USD 6"
+    "state": "USD 7–28 SDSU · Halftime · FCS semifinal; Chase Mason QB sneak capped end-of-half drive for 28–7 (Mason 103 pass yd + TD pass; Modrzewski 90 pass yd, INT, lost fumble); SDSU 21–0 early Q2 before Fletcher TD"
    },
    {
     "game": "SEA @ PHI",
     "sport": "football",
-    "state": "SEA 3–3 PHI · Q1 4:00 left · Elliott 29-yd FG (8:53 Q1) for PHI, Myers 45-yd FG (4:05 Q1) for SEA"
+    "state": "SEA 3–9 PHI · Q2 11:13 left · Elliott 29-yd FG + Myers 45-yd FG in Q1; Joe Milton 16-yd rushing TD 11:22 Q2 (PHI ball at SEA 15 at check)"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Texas 24–0 Boise State at halftime (Wingo both receiving TDs, Terry rushing TD, late FG; Madsen out) and SDSU 21–7 South Dakota late Q2 (SDSU ML GREEN on script; Over 55.5 at 28 pts) — nothing graded yet in either. SEA @ PHI 3–3 Q1, both scores field goals. Barcelona 3–0 FT despite 10 men: Over 2.5 STRONG, Raphinha scorer and win-by-2 in, BTTS LEAN dead. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. PHI leads SEA 9–3 early Q2 on Milton rushing TD — SEA-controlled script softening early. SDSU 28–7 South Dakota at halftime (ML GREEN on script; Over 55.5 at 35 pts). Texas 24–0 Boise State at halftime (Wingo both receiving TDs, Terry rushing TD, late FG; Madsen out) — nothing graded yet. Barcelona 3–0 FT despite 10 men: Over 2.5 STRONG, Raphinha scorer and win-by-2 in, BTTS LEAN dead. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
   "sections": {
    "hit": [
     {
@@ -18965,6 +18965,26 @@
     }
    ],
    "offRadar": [
+    {
+     "context": "Milton run put PHI ahead early Q2 vs SEA; named only in pregame game analysis (Hurts IR, 6th straight start), no carded prop leg in today's data.json",
+     "game": "SEA @ PHI",
+     "player": "Joe Milton III",
+     "prop": "Rushing TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "16-yd rushing TD, Q2 11:22 — PHI 9–3 SEA",
+     "team": "PHI"
+    },
+    {
+     "context": "Mason sneak capped end-of-half drive; named only in pregame game analysis, no carded prop leg in today's data.json",
+     "game": "South Dakota @ South Dakota State",
+     "player": "Chase Mason",
+     "prop": "TD pass + rushing TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "college",
+     "stat": "103 pass yd, 1 TD pass + QB-sneak TD, halftime — SDSU 28–7",
+     "team": "South Dakota State"
+    },
     {
      "context": "Designed QB draw, fumbled at the goal line and recovered for the TD that put Iowa up 25–24 for good — named only in pregame game analysis, no carded prop leg",
      "game": "Iowa @ Tennessee",
@@ -19504,20 +19524,20 @@
    ],
    "trendingUp": [
     {
-     "context": "SDSU up 21–7 in FCS semifinal (21–0 early Q2, Fletcher TD answered) and threatening again late Q2 — ML GREEN on script; Over 55.5 at 28 points",
+     "context": "SDSU up 28–7 at halftime in FCS semifinal (21–0 early Q2, Fletcher TD answered, Mason sneak late Q2) — ML GREEN on script; Over 55.5 at 35 points",
      "game": "South Dakota @ South Dakota State",
-     "pct": 50,
+     "pct": 63,
      "player": "South Dakota State",
      "prop": "ML GREEN (-496 carded) + Over 55.5 YELLOW",
      "section": "College Action / Playoff Saturday",
      "sport": "college",
-     "stat": "Leading 21–7, Q2 1:38 left, 1st & goal at USD 6",
+     "stat": "Leading 28–7, halftime",
      "team": "South Dakota State"
     }
    ]
   },
-  "source": "Live scores via Sportradar at ~5:20 PM ET check (Texas 24–0 Boise State, halftime — Terry 11-yd TD 1:18 Q2 + Spetic 21-yd FG 0:11 Q2; South Dakota State 21–7 South Dakota Q2 1:38 left, SDSU 1st & goal at the 6; SEA @ PHI 3–3 Q1 4:00 left — Elliott 29-yd FG, Myers 45-yd FG). Pending: CHI @ BUF 8:20 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State 8:00 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; Boise QB Maddux Madsen out (head injury, Cutforth in) — no carded Boise leg affected. Barcelona BTTS LEAN dead at FT, Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
-  "updatedAt": "2026-12-19T17:20:00-05:00"
+  "source": "Live scores via Sportradar at ~5:35 PM ET check (PHI 9–3 SEA Q2 11:13 left — Joe Milton 16-yd rushing TD 11:22 Q2 after Elliott/Myers FGs; South Dakota State 28–7 South Dakota halftime — Chase Mason QB sneak late Q2, Mason 103 pass yd + TD pass, Modrzewski 90 pass yd, INT + lost fumble; Texas 24–0 Boise State halftime). Pending: CHI @ BUF 8:20 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State 8:00 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; Boise QB Maddux Madsen out (head injury, Cutforth in) — no carded Boise leg affected. Barcelona BTTS LEAN dead at FT, Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T17:35:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -23032,5 +23052,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T17:31:50.979257-05:00"
+ "updatedAt": "2026-12-19T18:02:11.068688-05:00"
 }
