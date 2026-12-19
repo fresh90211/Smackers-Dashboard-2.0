@@ -6397,7 +6397,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 656,
+  "buildNumber": 658,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Dustin Wolf (injuryWatch)",
@@ -12925,6 +12925,1083 @@
     ]
    }
   ]
+ },
+ "playoffSaturday": {
+  "date": "2026-12-19",
+  "games": [
+   {
+    "altUp": {
+     "combined": 702,
+     "legs": [
+      {
+       "copy": "DeSean Bishop rushing yards 110+ (+109)",
+       "light": "YELLOW",
+       "line": "110+",
+       "note": "DK ladder; averages 110.5/g and Tennessee must feed him. ⚠️ Just back — YELLOW max.",
+       "player": "DeSean Bishop",
+       "price": 109,
+       "prop": "rushing yards",
+       "team": "Tennessee"
+      },
+      {
+       "copy": "Braylon Staley receiving yards 48+ (-110)",
+       "line": "48+",
+       "note": "Only proven target left, 9-77 last game.",
+       "player": "Braylon Staley",
+       "price": -110,
+       "prop": "receiving yards",
+       "team": "Tennessee"
+      },
+      {
+       "copy": "Hank Brown passing yards 160+ (+101)",
+       "line": "160+",
+       "note": "Cleared 160 in finale (173); trailing script forces volume.",
+       "player": "Hank Brown",
+       "price": 101,
+       "prop": "passing yards",
+       "team": "Iowa"
+      }
+     ],
+     "note": "This fights the under lean by design — it is the 'Tennessee run game works / game opens up' script. Bishop leg strong YELLOW max (just back).",
+     "title": "Alt-up slip — alternate-script (game opens up), 3 legs shrunk honestly",
+     "weakest": "Bishop 110+ — his season average, but first game back into the #3 run defense."
+    },
+    "analysis": [
+     {
+      "label": "Script",
+      "text": "Both defenses top-4 nationally (Iowa #1, 11.8 ppg; Tennessee #4, 14.0), both pass games bottom-tier. Tennessee's one path is Bishop/Gordon/Baker into Iowa's #3 run defense (80.9 ypg allowed, 2.6 ypc, 3 rush TDs all season) behind two backup guards. Iowa's path: Hank Brown's legs + Tony Diaz chain-moving + field goals."
+     },
+     {
+      "label": "Season / style",
+      "text": "Iowa won last 5 by a combined 147-41, no second-half TD allowed in final 3; only Ohio State pulled away (31-14). Tennessee rush offense 214.5 ypg (11th) vs pass 165.4 (124th) — and that was WITH Brandon/Matthews. Tennessee held Alabama to 10, LSU 13, Texas 20; Iowa's offense (28.6 ppg, 127th explosiveness) is a step below those. Tennessee third-down offense 35.8% (102nd) vs Iowa third-down defense 31.3% (13th)."
+     },
+     {
+      "label": "Recent form",
+      "text": "Hank Brown 69.5% last five, 5 TD/1 INT + 6 rush TDs; finale 173 pass yds + 48 rush + 3 rush TDs. Tony Diaz 40+ rec yds in 10 of 12, last six straight. Braylon Staley is Tennessee's de facto WR1 (9-77-1 finale). MacIntyre 109.6 pass ypg on the season."
+     },
+     {
+      "label": "Angles",
+      "text": "MacIntyre throwing to a WR room missing its yardage leader vs a defense that doesn't give up second-half TDs; Iowa red-zone defense turning drives into FG attempts; Brown designed runs (7 rush TDs) vs a front missing Weathersby."
+     }
+    ],
+    "game": "Iowa @ Tennessee",
+    "headline": "Field-position grind: #1 vs #4 scoring defenses, Tennessee down its QB/WR1/TE/two guards. First to 17 probably wins.",
+    "id": "iowa-tennessee",
+    "injuries": [
+     "Tennessee OUT: QB Faizon Brandon (season) — George MacIntyre starts; WR1 Mike Matthews (608 yds); TE Ethan Davis; guards Nic Moore + Wendell Moe Jr.; RB Daune Morris; DL Tyree Weathersby.",
+     "⚠️ Tennessee RB DeSean Bishop full go after missing finale (just-back — strong YELLOW max, workload unconfirmed); RB Justin Baker available after questionable week.",
+     "Iowa OUT: RB Kamari Moulton (surgery), WR KJ Parker, DB Tyler Brown. QB Hank Brown starts."
+    ],
+    "kickoff": "12:00 PM ET",
+    "killConditions": [
+     "Early defensive/special-teams TD kills the under's margin.",
+     "Bishop clearly limited early upgrades Iowa +3.5/ML and the under further.",
+     "Tennessee establishing 4.5+ ypc in Q1 flips script to Tennessee control."
+    ],
+    "league": "College Football Playoff",
+    "leans": [
+     {
+      "leg": "Under 37.5",
+      "note": "-120 DK (U 36.5 -103 BetRivers). Scout GREEN holds, number improved from 36.5.",
+      "tier": "GREEN"
+     },
+     {
+      "leg": "Iowa +3.5 / ML +154 to +165",
+      "note": "Upset alert holds; steadier QB, healthier roster. Neyland + Bishop/Baker available keeps it YELLOW.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": {
+     "combined": 1106,
+     "legs": [
+      {
+       "copy": "DJ Vonnahme receiving yards 26+ (-117)",
+       "line": "26+",
+       "note": "DK ladder.",
+       "player": "DJ Vonnahme",
+       "price": -117,
+       "prop": "receiving yards",
+       "team": "Iowa"
+      },
+      {
+       "copy": "Xavier Williams rushing yards 25+ (-105)",
+       "line": "25+",
+       "note": "",
+       "player": "Xavier Williams",
+       "price": -105,
+       "prop": "rushing yards",
+       "team": "Iowa"
+      },
+      {
+       "copy": "Tony Diaz receiving yards 40+ (-106)",
+       "line": "40+",
+       "note": "DK ladder.",
+       "player": "Tony Diaz",
+       "price": -106,
+       "prop": "receiving yards",
+       "team": "Iowa"
+      },
+      {
+       "copy": "Caden Buhr field goals 2+ (-140)",
+       "line": "2+",
+       "note": "",
+       "player": "Caden Buhr",
+       "price": -140,
+       "prop": "field goals",
+       "team": "Iowa"
+      }
+     ],
+     "note": "Low rungs, juiced prices, built to hit together in the grind script — that is the point of the spot, not price. Alt-down rungs below these were not verified; check the book.",
+     "title": "Lock Party-type probability spot — probability pass, NOT a value screen"
+    },
+    "market": {
+     "text": "Tennessee -3.5 (-112 DK) · total 37.5 (U -120 DK; U 36.5 -103 BetRivers) · ML Iowa +154 / Tennessee -185 (best Iowa +165). Market moved toward Iowa all week from -6.0 open. No Hard Rock lines in today's pull — DK/Caesars/BetRivers shown."
+    },
+    "props": [
+     {
+      "copy": "Tony Diaz receiving yards o39.5 (-114)",
+      "light": "YELLOW",
+      "line": "o39.5",
+      "note": "Caesars; 40+ -106 DK ladder. 40+ in 10 of 12, last six straight. Strongest volume leg in the game.",
+      "player": "Tony Diaz",
+      "price": -114,
+      "prop": "receiving yards",
+      "team": "Iowa"
+     },
+     {
+      "copy": "Braylon Staley receiving yards o40.5 (-115)",
+      "light": "YELLOW",
+      "line": "o40.5",
+      "note": "Caesars. 6/10; WR1 by default, 9-77-1 last game. MacIntyre volume caps him.",
+      "player": "Braylon Staley",
+      "price": -115,
+      "prop": "receiving yards",
+      "team": "Tennessee"
+     },
+     {
+      "copy": "Hank Brown rushing yards o13.5 (-112)",
+      "light": "YELLOW",
+      "line": "o13.5",
+      "note": "Caesars. 48 yds + 3 TDs finale, designed runs growing; NCAA sack yardage vs 51-sack defense is the risk.",
+      "player": "Hank Brown",
+      "price": -112,
+      "prop": "rushing yards",
+      "team": "Iowa"
+     },
+     {
+      "copy": "DJ Vonnahme receiving yards o30.5 (-112)",
+      "light": "YELLOW",
+      "line": "o30.5",
+      "note": "26+ -117 DK ladder. 6/10, 61 yds + TD in finale.",
+      "player": "DJ Vonnahme",
+      "price": -112,
+      "prop": "receiving yards",
+      "team": "Iowa"
+     }
+    ],
+    "propsNote": "Analyst estimates on real book lines (Caesars/DK ladders) — analyst tiers only. Dead rows: Bishop o95.5 rush -115 featured (just-back into 80.9 ypg allowed), MacIntyre o144.5 pass -114 (3/10 hit rate), Phillips o62.5 rush -115 weakest-leg only.",
+    "slip": {
+     "combined": 1161,
+     "correlation": "Under + two receiving overs is the tension; thresholds are low enough to coexist in the grind script.",
+     "legs": [
+      {
+       "copy": "Iowa @ Tennessee under 37.5 (-120)",
+       "light": "GREEN",
+       "line": "U37.5",
+       "note": "DK. GREEN lean.",
+       "player": "Under 37.5",
+       "price": -120,
+       "prop": "total",
+       "team": "Iowa @ Tennessee"
+      },
+      {
+       "copy": "Tony Diaz receiving yards 40+ (-106)",
+       "light": "YELLOW",
+       "line": "40+",
+       "note": "DK ladder.",
+       "player": "Tony Diaz",
+       "price": -106,
+       "prop": "receiving yards",
+       "team": "Iowa"
+      },
+      {
+       "copy": "Braylon Staley receiving yards o40.5 (-115)",
+       "light": "YELLOW",
+       "line": "o40.5",
+       "note": "Caesars.",
+       "player": "Braylon Staley",
+       "price": -115,
+       "prop": "receiving yards",
+       "team": "Tennessee"
+      },
+      {
+       "copy": "Hank Brown rushing yards o13.5 (-112)",
+       "light": "YELLOW",
+       "line": "o13.5",
+       "note": "Caesars.",
+       "player": "Hank Brown",
+       "price": -112,
+       "prop": "rushing yards",
+       "team": "Iowa"
+      }
+     ],
+     "note": "Analyst slip on real lines. Diaz + Brown mildly positive correlation; receiving legs mildly fight the under but fit a 17-16 game.",
+     "title": "Suggested slip — 4 legs, volume-first",
+     "weakest": "Hank Brown rush — sack yardage vs Tennessee's pass rush can erase it on two plays."
+    },
+    "status": "Kicking off at noon — check live board once underway",
+    "venue": "Neyland Stadium",
+    "weather": "40°F, mostly sunny, wind NNE 2 mph, dry. Cold but clean — the under case is personnel, not conditions."
+   },
+   {
+    "altUp": null,
+    "analysis": [
+     {
+      "label": "Script",
+      "text": "SDSU controls the line, leans Johnson/Basinger (1,485/19 TDs and 1,108/14 — first SDSU tandem both 1,000+), forces USD to chase into a defense that sacked Modrzewski five times in October. USD's path: score first or stay within one score into the second half."
+     },
+     {
+      "label": "Season / style",
+      "text": "SDSU FCS-best ~263 rush ypg; quarterfinal 322 team rushing yards in 33-23 win. USD won 8 of 9, upset #2 Tarleton State 38-31 OT; Modrzewski 3,089 yds/37 TDs but 2 INTs in quarterfinal. October template: SDSU led 28-0 through three, outrushed USD 227-19, USD scored 3 late TDs (31-21 final). SDSU 14 straight home playoff wins."
+     },
+     {
+      "label": "Angles",
+      "text": "RUN MISMATCH (FCS-best run game vs front that gave up 227 in October) · BACKDOOR POINTS (Modrzewski's arm keeps total live even in control script)."
+     }
+    ],
+    "game": "South Dakota @ South Dakota State",
+    "headline": "SDSU control script: FCS-best run game vs a Pierre-less USD that must chase through the air. GREEN favorite, honest thin prop market.",
+    "id": "usd-sdsu",
+    "injuries": [
+     "South Dakota RB1 Charles Pierre Jr. OUT for season (shoulder); committee Rivers/Fletcher/Jones-Logan since.",
+     "QBs expected: Austyn Modrzewski (USD), Chase Mason (SDSU — September knee, healthier per reports, unconfirmed beyond playing last week). SDSU no major injuries reported."
+    ],
+    "kickoff": "4:00 PM ET",
+    "killConditions": [
+     "USD jumping ahead early downgrades ML to YELLOW live.",
+     "Mason clearly limited/ruled out kills the GREEN.",
+     "USD 100+ team rushing yards by halftime flips the run-mismatch read."
+    ],
+    "league": "FCS Semifinal",
+    "leans": [
+     {
+      "leg": "South Dakota State ML -496",
+      "note": "Script read, not a price claim. Spread -11.5/-12.5 carries rivalry backdoor risk — ML cleaner.",
+      "tier": "GREEN"
+     },
+     {
+      "leg": "Over 55.5",
+      "note": "Weakest leg on card: SDSU clock-kill + total already ticked up 1-2 points.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": null,
+    "market": {
+     "text": "SDSU -11.5, total 55.5, ML South Dakota +353 / SDSU -496 (scout/DraftKings; some books -12.5/-450). Market moved toward SDSU from -404 open. No FCS lines in today's OddsPapi pull — no player props or alt ladders exist in cache/search; game-outcome only, never padded."
+    },
+    "props": [],
+    "propsNote": "No real player-prop lines found — honestly empty, not padded.",
+    "slip": {
+     "combined": null,
+     "correlation": "Both legs prefer SDSU scoring freely.",
+     "legs": [
+      {
+       "copy": "South Dakota State moneyline (-496)",
+       "light": "GREEN",
+       "line": "ML",
+       "note": "DraftKings/scout line.",
+       "player": "South Dakota State ML",
+       "price": -496,
+       "prop": "moneyline",
+       "team": "SDSU"
+      },
+      {
+       "copy": "South Dakota @ South Dakota State over 55.5",
+       "light": "YELLOW",
+       "line": "O55.5",
+       "note": "Price unverified — check book.",
+       "player": "Over 55.5",
+       "price": null,
+       "prop": "total",
+       "team": "USD @ SDSU"
+      }
+     ],
+     "note": "Over price not verified in cache — combined not shown rather than invented. If shrinking to one leg, keep the ML.",
+     "title": "Suggested slip — 2 legs, game-outcome only (shrunk, thin FCS market)",
+     "weakest": "Over 55.5 — SDSU grind-it-out 27-13 type win kills it."
+    },
+    "venue": "Dana J. Dykhouse Stadium, Brookings · ABC",
+    "weather": "~44°F at kickoff, mostly sunny, dry, W wind ~12 mph gusting 19, falling into 30s. Mild drag on deep passing/kicking."
+   },
+   {
+    "altUp": {
+     "combined": 940,
+     "legs": [
+      {
+       "copy": "Jaxon Smith-Njigba receiving yards o109.5 (+110)",
+       "line": "o109.5",
+       "note": "Season avg 119.1.",
+       "player": "Jaxon Smith-Njigba",
+       "price": 110,
+       "prop": "receiving yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Zach Charbonnet rushing yards o84.5 (+125)",
+       "light": "YELLOW",
+       "line": "o84.5",
+       "note": "⚠️ Q-knee — YELLOW max.",
+       "player": "Zach Charbonnet",
+       "price": 125,
+       "prop": "rushing yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Sam Darnold passing yards o229.5 (+120)",
+       "line": "o229.5",
+       "note": "",
+       "player": "Sam Darnold",
+       "price": 120,
+       "prop": "passing yards",
+       "team": "SEA"
+      }
+     ],
+     "note": "Playoff-intensity step-ups within normal range: JSN L5 has 171/138/171; Charbonnet L5 94/111 clear 84.5 (Q-caveat double). Kill: SEA blowout by halftime benches passing legs.",
+     "title": "Alt-up slip — high value, realistic, 3 legs shrunk",
+     "weakest": "Charbonnet o84.5 — questionable knee at an alt-up rung."
+    },
+    "analysis": [
+     {
+      "label": "Script (gate first)",
+      "text": "SEA-controlled, garbage-time flag: -11.5 on a 39.5 total = SEA clock control, PHI trailing pass volume. Book-gap rule: SEA props alt-down (clock-kill risk), PHI pass-catcher volume is the garbage-time side. PHI pass defense 🎯#29 soft for JSN; SEA pass defense 🛡️#2 for DeVonta."
+     },
+     {
+      "label": "Season / stakes",
+      "text": "SEA 8-5, last NFC wild card — win lifts playoff odds ~76%, loss ~53% (sims). PHI 4-9, effectively eliminated, home with nothing to protect. Both 6 days' rest. Milton: 10/18, 69 yds, 1 INT in 27-0 loss last week; 19 sacks in 5 starts is the SEA-cover engine."
+     },
+     {
+      "label": "Model honesty",
+      "text": "Scout underprojects JSN badly (mean 74.1 vs book 103.5, season avg 119.1, L5 112.6) — his fair_p at main is a model miss, not a fade. Carded YELLOW alt-down on form. Same family as Cook in CHI@BUF."
+     },
+     {
+      "label": "Angles",
+      "text": "JSN vs two-out + two-questionable CB room (alt-down only, main priced); SEA backfield hedge pair Charbonnet+Wilson; PHI trailing receptions volume (Lemon) at alt-down rungs."
+     }
+    ],
+    "game": "SEA @ PHI",
+    "headline": "SEA-controlled script vs Milton's Eagles; Charbonnet questionable caps the scout's top GREEN at strong YELLOW. Inactives ~3:30 PM ET settle it.",
+    "id": "sea-phi",
+    "injuries": [
+     "⚠️ SEA RB Zach Charbonnet QUESTIONABLE (knee), expected to play — strong YELLOW max everywhere, despite scout top GREEN.",
+     "PHI QB Joe Milton III starts 6th straight (Hurts IR). PHI OUT: Goedert, Woolen, Ringo, Cooper. Questionable: C Kendall, CBs Jones + McWilliams — thin coverage in front of JSN.",
+     "SEA OUT: Lawrence, Okada, Pritchett. Reed questionable; Lucas back. Inactives ~3:30 PM ET are authority."
+    ],
+    "kickoff": "5:00 PM ET",
+    "killConditions": [
+     "Charbonnet inactive/snap count kills his legs, upgrades Wilson.",
+     "PHI scores first / Milton avoids sacks early softens SEA control.",
+     "SEA up 3 scores by halftime, JSN/Darnold sit 4th — kills alt-up."
+    ],
+    "league": "NFL Saturday",
+    "leans": [
+     {
+      "leg": "SEA control script (alt-down SEA props)",
+      "note": "No model ML/spread claim — game model broken/withheld. Market -11.5 is the read.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": {
+     "combined": 593,
+     "legs": [
+      {
+       "copy": "Jaxon Smith-Njigba receiving yards o89.5 (-175)",
+       "line": "o89.5",
+       "note": "L15 avg 119.1.",
+       "player": "Jaxon Smith-Njigba",
+       "price": -175,
+       "prop": "receiving yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Zach Charbonnet rushing yards o64.5 (-190)",
+       "light": "YELLOW",
+       "line": "o64.5",
+       "note": "⚠️ Q-knee, L15 avg 71.3.",
+       "player": "Zach Charbonnet",
+       "price": -190,
+       "prop": "rushing yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Emanuel Wilson rushing yards o34.5 (-110)",
+       "line": "o34.5",
+       "note": "L15 avg 62.4 (as lead back — role-dependent).",
+       "player": "Emanuel Wilson",
+       "price": -110,
+       "prop": "rushing yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Makhi Lemon receptions o2.5 (-195)",
+       "line": "o2.5",
+       "note": "L15 avg 3.8.",
+       "player": "Makhi Lemon",
+       "price": -195,
+       "prop": "receptions",
+       "team": "PHI"
+      }
+     ],
+     "note": "All four pass L15 test (line ≤ last-15 avg). Same Charbonnet-Q caveat. HR 12/17 prices, verify live.",
+     "title": "Lock Party spot — probability pass, NOT a value screen"
+    },
+    "market": {
+     "text": "SEA -11.5, total 39.5, ML SEA ~-575/-714 / PHI +425/+500 (this morning, web). ⚠️ Today's 11 AM OddsPapi pull has NO NFL leg — prop prices below are the Hard Rock Dec 17 snapshot, labeled HR 12/17, NOT live. Re-verify every leg; Charbonnet's main already moved ~5 yards (76.5 → ~70.5-72.5)."
+    },
+    "props": [
+     {
+      "copy": "Zach Charbonnet rushing yards o76.5 (-110)",
+      "light": "YELLOW",
+      "line": "o76.5",
+      "note": "HR 12/17 (now ~70.5-72.5). Mean 92.5, fair_p 0.711, pn -145 — price passes, ⚠️ Q-knee caps YELLOW max. Alt-down o64.5 -190, L15 pass.",
+      "player": "Zach Charbonnet",
+      "price": -110,
+      "prop": "rushing yards",
+      "team": "SEA"
+     },
+     {
+      "copy": "Jaxon Smith-Njigba receiving yards o103.5 (-110)",
+      "light": "YELLOW",
+      "line": "o103.5",
+      "note": "HR 12/17. Scout mean 74.1 is the miss (season 119.1). Alt-down o89.5 -175 hit 10/13, L15 pass.",
+      "player": "Jaxon Smith-Njigba",
+      "price": -110,
+      "prop": "receiving yards",
+      "team": "SEA"
+     },
+     {
+      "copy": "Emanuel Wilson rushing attempts o8.5 (-140)",
+      "light": "YELLOW",
+      "line": "o8.5",
+      "note": "Mean 11.1, fair_p 0.773, pn -181. Hedge leg if Charbonnet limited.",
+      "player": "Emanuel Wilson",
+      "price": -140,
+      "prop": "rushing attempts",
+      "team": "SEA"
+     },
+     {
+      "copy": "Makhi Lemon receptions o2.5 (-195)",
+      "light": "YELLOW",
+      "line": "o2.5",
+      "note": "Mean 3.2, fair_p 0.748, pn -166. Hit 11/13, garbage-time volume.",
+      "player": "Makhi Lemon",
+      "price": -195,
+      "prop": "receptions",
+      "team": "PHI"
+     },
+     {
+      "copy": "Sam Darnold passing yards o217.5 (-110)",
+      "light": "YELLOW",
+      "line": "o217.5",
+      "note": "Mean 232.1, fair_p 0.605, pn -102 — near-miss on price, script caps volume.",
+      "player": "Sam Darnold",
+      "price": -110,
+      "prop": "passing yards",
+      "team": "SEA"
+     }
+    ],
+    "propsNote": "HR 12/17 snapshot prices; fair_p re-priced at book line, price-needed at +20% edge, uncalibrated priors. Dead rows: Charbonnet rush att o18.5 main, JSN TD -140, DeVonta mains, Barkley mains, Charbonnet TD -155. No book line: Ertz props (only TD +1400) despite Goedert out — check Gambly.",
+    "slip": {
+     "combined": 522,
+     "correlation": "Charbonnet/Wilson hedge pair (one gets clock-killing volume); JSN/Lemon opposite-script volume.",
+     "legs": [
+      {
+       "copy": "Jaxon Smith-Njigba receiving yards o89.5 (-175)",
+       "light": "YELLOW",
+       "line": "o89.5",
+       "note": "Alt-down, hit 10/13.",
+       "player": "Jaxon Smith-Njigba",
+       "price": -175,
+       "prop": "receiving yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Zach Charbonnet rushing yards o64.5 (-190)",
+       "light": "YELLOW",
+       "line": "o64.5",
+       "note": "⚠️ Questionable knee — YELLOW max, drop on bad inactives news.",
+       "player": "Zach Charbonnet",
+       "price": -190,
+       "prop": "rushing yards",
+       "team": "SEA"
+      },
+      {
+       "copy": "Emanuel Wilson rushing attempts o8.5 (-140)",
+       "light": "YELLOW",
+       "line": "o8.5",
+       "note": "Hedge leg.",
+       "player": "Emanuel Wilson",
+       "price": -140,
+       "prop": "rushing attempts",
+       "team": "SEA"
+      },
+      {
+       "copy": "Makhi Lemon receptions o2.5 (-195)",
+       "light": "YELLOW",
+       "line": "o2.5",
+       "note": "Garbage-time volume.",
+       "player": "Makhi Lemon",
+       "price": -195,
+       "prop": "receptions",
+       "team": "PHI"
+      }
+     ],
+     "note": "Naive combined from HR 12/17 prices — SGP will shade, verify live. Drop Charbonnet leg if inactives/workload news is bad.",
+     "title": "Suggested slip — 4 legs, volume-first alt-downs",
+     "weakest": "Wilson attempts — if Charbonnet is full-go and SEA leads early, Wilson's carries squeeze; he's the Charbonnet hedge, negatively correlated by design."
+    },
+    "venue": "Lincoln Financial Field",
+    "weather": "Partly sunny, ~39°F, wind ~5 mph, dry. Non-factor."
+   },
+   {
+    "altUp": {
+     "combined": 717,
+     "legs": [
+      {
+       "copy": "Malachi Toney receiving yards o122.5 (-112)",
+       "line": "o122.5",
+       "note": "DK.",
+       "player": "Malachi Toney",
+       "price": -112,
+       "prop": "receiving yards",
+       "team": "Miami"
+      },
+      {
+       "copy": "Thomas Castellanos rushing yards 70+ (+120)",
+       "line": "70+",
+       "note": "",
+       "player": "Thomas Castellanos",
+       "price": 120,
+       "prop": "rushing yards",
+       "team": "Texas Tech"
+      },
+      {
+       "copy": "Kenny Johnson receiving yards o65.5 (-104)",
+       "line": "o65.5",
+       "note": "",
+       "player": "Kenny Johnson",
+       "price": -104,
+       "prop": "receiving yards",
+       "team": "Texas Tech"
+      }
+     ],
+     "note": "Toney 152 in return, averages 131/g — 122.5 is normal range, not ceiling. Castellanos 77+ rush in four of six. Johnson at his season average as clear WR1.",
+     "title": "Alt-up slip — realistic step-ups, 3 legs shrunk",
+     "weakest": "Johnson o65.5 — needs Tech passing volume with depleted room."
+    },
+    "analysis": [
+     {
+      "label": "Script",
+      "text": "Miami through the air — Mensah (3,970 yds, 36 TD/4 INT, 76.1%) + Toney (89-1,179-13 in 9 games) vs Tech pass defense allowing 287.3 ypg (300 vs Power 4). Tech answers via Castellanos legs (72.5 rush ypg in six starts) vs Miami's QB-run soft spot, exposed by Wake Forest's mobile QB two weeks ago."
+     },
+     {
+      "label": "Season / style",
+      "text": "Miami 41.9 ppg, run defense #2 (73.8 allowed) vs Tech run game 197.2 — strength on strength; if Miami wins it, Tech is one-dimensional with a depleted WR room. Utah's Dampier just threw 401 + 4 TD on Tech; Mensah is that class with a better WR1. Tech pass rush real: 45 sacks. Miami third-down 52.8% (2nd)."
+     },
+     {
+      "label": "Recent form",
+      "text": "Both 11-2, both lost conference title games by ≤3, two weeks' rest. J'Koby Williams only 48 rush yards total last two games. Kenny Johnson 53-888-7 is Tech's WR1 by elimination."
+     },
+     {
+      "label": "Angles",
+      "text": "Toney target share (17 targets in return) vs defense allowing most WR receptions; Castellanos rushing; Fletcher/Mallory (25 combined rush TDs) red zone vs Tech allowing 89% red-zone scores."
+     }
+    ],
+    "game": "Texas Tech @ Miami",
+    "headline": "Miami control through the air: Mensah/Toney vs a 287.3-ypg pass defense; Castellanos's legs are Tech's counter. Final availability ~6:00 PM ET.",
+    "id": "texas-tech-miami",
+    "injuries": [
+     "Texas Tech QB Thomas Castellanos cleared and starts (TRO stands; late court reversal is named tail risk — Hammond would start). Tech split practice reps all week.",
+     "Texas Tech OUT: WRs Jalen Jones + Donte Lee Jr., LB Kaegan Ash, OL Hunter Zambrano. ⚠️ WR Malcolm Simmons questionable, expected to play — YELLOW max, do not feature.",
+     "Miami OUT: RB CharMar Brown (season), WR Joshua Moore, DB OJ Frederique Jr. Malachi Toney back at full workload (16 catches, 152 yds in ACC title return)."
+    ],
+    "kickoff": "7:30 PM ET",
+    "killConditions": [
+     "Late court reversal on Castellanos kills over, strengthens Miami.",
+     "Simmons ruled out downgrades Tech passing ceiling + over.",
+     "Tech pass rush 3+ first-half sacks flips Miami dink-and-dunk, threatens cover."
+    ],
+    "league": "College Football Playoff",
+    "leans": [
+     {
+      "leg": "Miami ML -325 (Hard Rock) / -305 DK",
+      "note": "Home control, Toney full workload, Tech missing two WRs + starting OL, split-rep week. Note: several previews take Tech +7.5 — ML and spread are different claims.",
+      "tier": "GREEN"
+     },
+     {
+      "leg": "Over 62.5 (-115 Hard Rock)",
+      "note": "Point cheaper than scout 63.5; depleted Tech WR room + wind are the drag.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": {
+     "combined": 579,
+     "legs": [
+      {
+       "copy": "Malcolm Simmons receptions o1.5 (-188)",
+       "light": "YELLOW",
+       "line": "o1.5",
+       "note": "⚠️ Questionable — YELLOW max.",
+       "player": "Malcolm Simmons",
+       "price": -188,
+       "prop": "receptions",
+       "team": "Texas Tech"
+      },
+      {
+       "copy": "Coy Eakin receptions o1.5 (-173)",
+       "line": "o1.5",
+       "note": "",
+       "player": "Coy Eakin",
+       "price": -173,
+       "prop": "receptions",
+       "team": "Texas Tech"
+      },
+      {
+       "copy": "Mark Fletcher Jr. receptions o1.5 (-148)",
+       "line": "o1.5",
+       "note": "",
+       "player": "Mark Fletcher Jr.",
+       "price": -148,
+       "prop": "receptions",
+       "team": "Miami"
+      },
+      {
+       "copy": "Terrance Carter Jr. receptions o2.5 (-148)",
+       "line": "o2.5",
+       "note": "",
+       "player": "Terrance Carter Jr.",
+       "price": -148,
+       "prop": "receptions",
+       "team": "Texas Tech"
+      }
+     ],
+     "note": "Low reception rungs built to hit together in a 62.5-total game; juiced because that is what probability costs. ⚠️ Simmons questionable — if ruled out at 6 PM report, rebuild without him.",
+     "title": "Lock Party-type probability spot — probability pass, NOT a value screen"
+    },
+    "market": {
+     "text": "Miami -7.5 (Hard Rock -7.5 -105, ML -325/+260, total 62.5 O -115 — Fresh's book, web board). Scout total 63.5 came down a point. No college lines in OddsPapi cache; prop lines labeled by book (FanDuel/Caesars/theScore/DK)."
+    },
+    "props": [
+     {
+      "copy": "Malachi Toney receptions o9.5 (-138)",
+      "light": "YELLOW",
+      "line": "o9.5",
+      "note": "FanDuel. 16 catches last game, 9.9/g season. Volume leg, juiced — label both.",
+      "player": "Malachi Toney",
+      "price": -138,
+      "prop": "receptions",
+      "team": "Miami"
+     },
+     {
+      "copy": "Darian Mensah passing yards o287.5 (-114)",
+      "light": "YELLOW",
+      "line": "o287.5",
+      "note": "FanDuel. 305 ypg avg, Tech allows 287.3.",
+      "player": "Darian Mensah",
+      "price": -114,
+      "prop": "passing yards",
+      "team": "Miami"
+     },
+     {
+      "copy": "Thomas Castellanos rushing yards o59.5 (-120)",
+      "light": "YELLOW",
+      "line": "o59.5",
+      "note": "theScore. 72.5/g in six starts, 77+ in four of six.",
+      "player": "Thomas Castellanos",
+      "price": -120,
+      "prop": "rushing yards",
+      "team": "Texas Tech"
+     },
+     {
+      "copy": "Cooper Barkate receptions o4.5 (+109)",
+      "light": "YELLOW",
+      "line": "o4.5",
+      "note": "4.85 catches/g, benefits from Toney attention.",
+      "player": "Cooper Barkate",
+      "price": 109,
+      "prop": "receptions",
+      "team": "Miami"
+     },
+     {
+      "copy": "Kenny Johnson receiving yards o65.5 (-104)",
+      "light": "YELLOW",
+      "line": "o65.5",
+      "note": "Tech WR1 with Jones/Lee out, 68.3 ypg avg.",
+      "player": "Kenny Johnson",
+      "price": -104,
+      "prop": "receiving yards",
+      "team": "Texas Tech"
+     }
+    ],
+    "propsNote": "Analyst estimates on real lines. Dead rows: J'Koby Williams o67.5 rush (48 yds last two into #2 run defense; his receiving o24.5 +108 is live version), Toney TD -225/-280 juiced, Simmons featured (questionable), Fletcher o76.5-80.5 steamed vs 55 avg.",
+    "slip": {
+     "combined": 1140,
+     "correlation": "Three legs one Miami passing script; Castellanos leg is the hedge.",
+     "legs": [
+      {
+       "copy": "Malachi Toney receptions o9.5 (-138)",
+       "light": "YELLOW",
+       "line": "o9.5",
+       "note": "FanDuel.",
+       "player": "Malachi Toney",
+       "price": -138,
+       "prop": "receptions",
+       "team": "Miami"
+      },
+      {
+       "copy": "Darian Mensah passing yards o287.5 (-114)",
+       "light": "YELLOW",
+       "line": "o287.5",
+       "note": "FanDuel.",
+       "player": "Darian Mensah",
+       "price": -114,
+       "prop": "passing yards",
+       "team": "Miami"
+      },
+      {
+       "copy": "Thomas Castellanos rushing yards o59.5 (-120)",
+       "light": "YELLOW",
+       "line": "o59.5",
+       "note": "theScore.",
+       "player": "Thomas Castellanos",
+       "price": -120,
+       "prop": "rushing yards",
+       "team": "Texas Tech"
+      },
+      {
+       "copy": "Cooper Barkate receptions o4.5 (+109)",
+       "light": "YELLOW",
+       "line": "o4.5",
+       "note": "",
+       "player": "Cooper Barkate",
+       "price": 109,
+       "prop": "receptions",
+       "team": "Miami"
+      }
+     ],
+     "note": "Toney+Mensah+Barkate are one Miami passing script — named; Castellanos rush diversifies and pays in a Tech-chasing script. Swap option: Kenny Johnson o4.5 receptions +134 for Barkate to cut correlation.",
+     "title": "Suggested slip — 4 legs, volume-first",
+     "weakest": "Barkate receptions — 4.85/g sits right on the number; Toney funnel can starve him."
+    },
+    "venue": "Hard Rock Stadium",
+    "weather": "~65°F falling to low 60s, mostly cloudy, rain 2%, wind NNW 8-9 mph. Light drag on deep shots."
+   },
+   {
+    "altUp": null,
+    "analysis": [
+     {
+      "label": "Script",
+      "text": "Montana State leans Jones/White + Lamson efficiency, makes SFA chase in cold rain on the road. SFA counter is the best any visitor brought to Bozeman: 49-sack pass rush, two 850+ yard receivers, Mortimer special-teams wild card. If SFA slows the run, one-score game late; Montana State 250+ rushing and home script rolls."
+     },
+     {
+      "label": "Season / style",
+      "text": "SFA leads FCS in scoring offense (43.6) and defense (14.1 allowed); Rutherford 2,991/32 TDs, quarterfinal 360 yds/5 TDs. Montana State 40.8 ppg, 45+ both playoff games, longest active FCS home win streak; quarterfinal 45-3 with 286 rushing yards (caveat: Mercer QB concussed pre-halftime). Last year in Bozeman: Montana State 44-28 after leading 24-0 — SFA sturdier now, hence market drift."
+     },
+     {
+      "label": "Angles",
+      "text": "UPSET ALERT (best profile in FCS as dog) · WET-BALL DRAG (rain vs 58.5 total) · CONTROL (home favorite)."
+     }
+    ],
+    "game": "Stephen F. Austin @ Montana State",
+    "headline": "YELLOW favorite with a live upset alert: 13-1 SFA brings FCS-best scoring offense AND defense into cold rain at Bozeman. Over downgraded on weather.",
+    "id": "sfa-montana-state",
+    "injuries": [
+     "No major injuries reported either team — FCS reporting thin, availability unverified beyond that; check team accounts pre-kick.",
+     "QBs: Justin Lamson (Montana State, won 26 straight starts; earlier leg injury, played quarterfinal) vs Gavin Rutherford (SFA, career game in quarterfinal)."
+    ],
+    "kickoff": "8:00 PM ET",
+    "killConditions": [
+     "Rain intensifying kills any over interest.",
+     "Early Mortimer return score / SFA defensive TD flips to coin-flip.",
+     "Lamson aggravating leg injury kills ML lean; SFA holding Montana State under ~100 rush yds first half upgrades upset alert."
+    ],
+    "league": "FCS Semifinal",
+    "leans": [
+     {
+      "leg": "Montana State ML -292",
+      "note": "Home, defending champ, Lamson unbeaten in this run — held YELLOW by SFA defense, market drift, live upset alert. No GREEN.",
+      "tier": "YELLOW"
+     },
+     {
+      "leg": "Over 58.5 — WATCH, downgraded from scout YELLOW",
+      "note": "Pass at 58.5 unless rain clears: wet forecast + two elite defenses. Scout weather read superseded, flagged explicitly.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": null,
+    "market": {
+     "text": "Montana State -7.5, total 58.5, ML SFA +225 / Montana State -292 (scout/DraftKings; spread -6.5 to -7.5 by book, drifted toward dog from -8.5/-366 open). No FCS lines in OddsPapi pull — no props/ladders, game-outcome only."
+    },
+    "props": [],
+    "propsNote": "No real player-prop lines found — honestly empty.",
+    "slip": {
+     "combined": -292,
+     "legs": [
+      {
+       "copy": "Montana State moneyline (-292)",
+       "light": "YELLOW",
+       "line": "ML",
+       "note": "DraftKings/scout line.",
+       "player": "Montana State ML",
+       "price": -292,
+       "prop": "moneyline",
+       "team": "Montana State"
+      }
+     ],
+     "note": "No second leg clears the bar in this weather. Conditional add only if pre-kick reports show rain moved out: Over 58.5, labeled weakest leg.",
+     "title": "Suggested slip — 1 leg, honestly shrunk (do not pad)",
+     "weakest": "Single-leg slip by design — SFA upset script is the risk."
+    },
+    "venue": "Bobcat Stadium, Bozeman · ESPN2",
+    "weather": "⚠️ Updated forecast supersedes scout 'mostly dry': ~38°F, rain likely at kickoff (92% weather.com), W wind ~8 mph. Wet-ball game — passing efficiency + total downgraded."
+   },
+   {
+    "altUp": {
+     "combined": 1142,
+     "legs": [
+      {
+       "copy": "James Cook rushing yards o100.5 (+125)",
+       "line": "o100.5",
+       "note": "Season/L5 avg ~102.",
+       "player": "James Cook",
+       "price": 125,
+       "prop": "rushing yards",
+       "team": "BUF"
+      },
+      {
+       "copy": "Rome Odunze receiving yards o76.5 (+130)",
+       "line": "o76.5",
+       "note": "L5 avg 76.8.",
+       "player": "Rome Odunze",
+       "price": 130,
+       "prop": "receiving yards",
+       "team": "CHI"
+      },
+      {
+       "copy": "Josh Allen passing yards o274.5 (+140)",
+       "line": "o274.5",
+       "note": "Weather risk named.",
+       "player": "Josh Allen",
+       "price": 140,
+       "prop": "passing yards",
+       "team": "BUF"
+      }
+     ],
+     "note": "Cook o100.5 is his median neighborhood (avg ~102), Odunze L5 avg 76.8. 4-leg version adding Shakir o65.5 +135 needs BUF passing to fully fire in gusts — left off unless weather clears.",
+     "title": "Alt-up slip — playoff intensity step-ups, 3 legs shrunk",
+     "weakest": "Allen o274.5 — gusts/snow kill deep volume first."
+    },
+    "analysis": [
+     {
+      "label": "Script (gate first)",
+      "text": "Coin-flip, high-total. BUF deep passing is scout's strongest DNA edge and CHI back seven thinner than scout knew (Lewis/Phillips out, Bush IR). Small spread = no alt-down mandate, but 56.5 total in 27°F gusts is where market may be long — pass-volume legs carry weather risk scout didn't price."
+     },
+     {
+      "label": "Season / stakes",
+      "text": "Both 11-2, 6 days' rest, full intensity: BUF clinches AFC East with win/tie; CHI clinches playoff berth with win/tie. Cook season/L5 avg ~102 rush yds (scout mean 66.2 is a model miss — card alt-down on form, never RED fade). Shakir/Kincaid receptions are the only clean GREEN price-passes, with scout target optimism noted."
+     },
+     {
+      "label": "Angles",
+      "text": "BUF underneath volume (Shakir/Kincaid) vs thin back seven; Cook alt-down rush yards; Odunze alt-down (Loveland out concentrates targets, Rousseau Q helps Caleb); Allen volume version is rush alt-down, not TD -190."
+     }
+    ],
+    "game": "CHI @ BUF",
+    "headline": "Coin-flip track meet priced in (total 56.5), both 11-2 with clinch stakes. BUF underneath volume vs thin CHI back seven is the cleanest angle. Inactives ~6:50 PM ET.",
+    "id": "chi-buf",
+    "injuries": [
+     "CHI RB D'Andre Swift back, no designation — cuts Monangai volume; scout carries for both backs are stale, do not carry both.",
+     "CHI OUT: Loveland, Cam Lewis, Clark Phillips III, Trapilo; Devin Bush IR. Questionable: Booker, Bryant, Large.",
+     "⚠️ BUF Greg Rousseau questionable (knee, 12 sacks, limited all week) — swing availability for Caleb pressure. DJ Moore cleared. Inactives ~6:50 PM ET."
+    ],
+    "kickoff": "8:20 PM ET",
+    "killConditions": [
+     "Rousseau active + effective pressures Caleb (Trapilo already out).",
+     "Gusts/snow heavier than forecast — deep legs + total die first.",
+     "Swift full lead-back share kills Monangai legs; BUF big early lead flips Allen/Shakir overs to clock mode."
+    ],
+    "league": "NFL Saturday",
+    "leans": [
+     {
+      "leg": "BUF underneath volume script",
+      "note": "No model ML/spread claim (model broken). Market BUF -3.5 / total 56.5 is the read; weather is the total risk.",
+      "tier": "YELLOW"
+     }
+    ],
+    "lockParty": {
+     "combined": 431,
+     "legs": [
+      {
+       "copy": "James Cook rushing yards o74.5 (-230)",
+       "line": "o74.5",
+       "note": "L15 avg 102.0.",
+       "player": "James Cook",
+       "price": -230,
+       "prop": "rushing yards",
+       "team": "BUF"
+      },
+      {
+       "copy": "Rome Odunze receiving yards o54.5 (-180)",
+       "line": "o54.5",
+       "note": "L15 avg 66.5.",
+       "player": "Rome Odunze",
+       "price": -180,
+       "prop": "receiving yards",
+       "team": "CHI"
+      },
+      {
+       "copy": "Khalil Shakir receptions o3.5 (-195)",
+       "light": "GREEN",
+       "line": "o3.5",
+       "note": "L15 avg 4.2.",
+       "player": "Khalil Shakir",
+       "price": -195,
+       "prop": "receptions",
+       "team": "BUF"
+      },
+      {
+       "copy": "D'Andre Swift rushing yards o39.5 (-175)",
+       "light": "YELLOW",
+       "line": "o39.5",
+       "note": "L15 avg 60.6; first game back.",
+       "player": "D'Andre Swift",
+       "price": -175,
+       "prop": "rushing yards",
+       "team": "CHI"
+      }
+     ],
+     "note": "All L15-pass. Caveat: Swift first game back, split with Monangai unconfirmed. HR 12/17 prices.",
+     "title": "Lock Party spot — probability pass, NOT a value screen"
+    },
+    "market": {
+     "text": "BUF -3.5 most books, ML BUF ~-173/-185 / CHI +140/+155, total 55.5-56.5 (this morning, web). ⚠️ Prop prices HR 12/17 snapshot (today's pull has no NFL) — verify live; mains close to snapshot this morning."
+    },
+    "props": [
+     {
+      "copy": "Khalil Shakir receptions o3.5 (-195)",
+      "light": "GREEN",
+      "line": "o3.5",
+      "note": "Mean 6.0, fair_p 0.958, pn -397 — GREEN price pass; scout target count may overstate, still clears. L5 rec avg 4.8.",
+      "player": "Khalil Shakir",
+      "price": -195,
+      "prop": "receptions",
+      "team": "BUF"
+     },
+     {
+      "copy": "Dalton Kincaid receptions o3.5 (-105)",
+      "light": "GREEN",
+      "line": "o3.5",
+      "note": "Mean 5.2, fair_p 0.893, pn -291 — GREEN; floor exactly 2 is the risk (L5 3/2/2/4/4).",
+      "player": "Dalton Kincaid",
+      "price": -105,
+      "prop": "receptions",
+      "team": "BUF"
+     },
+     {
+      "copy": "James Cook rushing yards o92.5 (-110)",
+      "light": "YELLOW",
+      "line": "o92.5",
+      "note": "Scout mean 66.2 is the miss (avg ~102). Alt-down o84.5 -150 hit 9/13, L15 pass.",
+      "player": "James Cook",
+      "price": -110,
+      "prop": "rushing yards",
+      "team": "BUF"
+     },
+     {
+      "copy": "Rome Odunze receiving yards o66.5 (-110)",
+      "light": "YELLOW",
+      "line": "o66.5",
+      "note": "Now ~64.5. Mean 76.6, fair_p 0.616, pn -106 near-miss; alt-down o54.5 -180.",
+      "player": "Rome Odunze",
+      "price": -110,
+      "prop": "receiving yards",
+      "team": "CHI"
+     },
+     {
+      "copy": "Caleb Williams passing yards o255.5 (-110)",
+      "light": "YELLOW",
+      "line": "o255.5",
+      "note": "Mean 264.2, fair_p 0.549, pn +118 near-miss; Rousseau Q is swing. Alt-down o229.5 -195.",
+      "player": "Caleb Williams",
+      "price": -110,
+      "prop": "passing yards",
+      "team": "CHI"
+     },
+     {
+      "copy": "Josh Allen passing yards o257.5 (-110)",
+      "light": "YELLOW",
+      "line": "o257.5",
+      "note": "Mean 279.1, fair_p 0.566, pn +112 near-miss; weather haircut.",
+      "player": "Josh Allen",
+      "price": -110,
+      "prop": "passing yards",
+      "team": "BUF"
+     }
+    ],
+    "propsNote": "HR 12/17 prices; fair_p re-priced at book, pn +20% edge, uncalibrated priors. Dead rows: Cook TD -220, Moore rec yds main, Odunze receptions main, Burden main, Swift/Monangai TDs. Shakir/Kincaid TD prices pass test but volume-over-TD shape keeps them off slips (Risk-only).",
+    "slip": {
+     "combined": 493,
+     "correlation": "Cook/Shakir BUF ballast; Odunze/Caleb both need CHI passing to work.",
+     "legs": [
+      {
+       "copy": "James Cook rushing yards o84.5 (-150)",
+       "light": "YELLOW",
+       "line": "o84.5",
+       "note": "Alt-down, hit 9/13.",
+       "player": "James Cook",
+       "price": -150,
+       "prop": "rushing yards",
+       "team": "BUF"
+      },
+      {
+       "copy": "Rome Odunze receiving yards o54.5 (-180)",
+       "light": "YELLOW",
+       "line": "o54.5",
+       "note": "Alt-down.",
+       "player": "Rome Odunze",
+       "price": -180,
+       "prop": "receiving yards",
+       "team": "CHI"
+      },
+      {
+       "copy": "Khalil Shakir receptions o3.5 (-195)",
+       "light": "GREEN",
+       "line": "o3.5",
+       "note": "GREEN price pass.",
+       "player": "Khalil Shakir",
+       "price": -195,
+       "prop": "receptions",
+       "team": "BUF"
+      },
+      {
+       "copy": "Caleb Williams passing yards o229.5 (-195)",
+       "light": "YELLOW",
+       "line": "o229.5",
+       "note": "Alt-down; Rousseau/weather risk.",
+       "player": "Caleb Williams",
+       "price": -195,
+       "prop": "passing yards",
+       "team": "CHI"
+      }
+     ],
+     "note": "Naive combined HR 12/17 — verify live. If Rousseau confirmed active/effective, swap Caleb leg for Kincaid receptions o3.5 -105 (GREEN) at lower price.",
+     "title": "Suggested slip — 4 legs, volume",
+     "weakest": "Caleb pass yards — Rousseau active + gusts is the exact kill combo; Odunze leg positively correlated with it."
+    },
+    "venue": "Highmark Stadium",
+    "weather": "27-31°F, feels ~24°F, snow showers possible (<1 inch, reports conflict — unconfirmed), wind SW 3-12 mph gusts ~22-25 late. Cold + gust risk to deep passing/kicking, not a blizzard. Total bet up from 51.5 despite forecast."
+   }
+  ],
+  "note": "Fresh commissioned Dec 19: NBA-Cup/TNF-style deep dives for today's football — CFP first round, FCS semifinals, NFL Saturday. Each game: scouting deep dive, props vs the book, suggested slip, Lock Party-type probability spot, alt-up slip. College analyst-led (tiers, no fair_p/+EV); NFL price-needed only. ⚠️ Today's 11 AM OddsPapi pull has no NFL/college leg — NFL prop prices are Hard Rock Dec 17 snapshot and college lines are labeled by book; re-verify every leg before use. Analysis only, no bets placed.",
+  "title": "Sat Dec 19, 2026 — NFL Saturday + College Playoff"
  },
  "q1": [
   [
@@ -20859,5 +21936,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-19T11:27:06.769641-05:00"
+ "updatedAt": "2026-12-19T11:32:20.248933-05:00"
 }

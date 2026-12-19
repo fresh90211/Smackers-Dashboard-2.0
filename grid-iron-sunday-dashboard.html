@@ -3463,7 +3463,7 @@ const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Pro
    date-gates it, so it never shows stale). */
 function footballTabs(){return DATA.playoffSaturday?["Overview","Playoff Saturday"].concat(TABS.slice(1)):TABS}
 const SPORTS=[
-{id:"football",name:"Football",section:"Gridiron Sunday",desc:"Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
+{id:"football",name:"Football",section:"Smackers Gridiron",desc:"Playoff Saturday special, Conviction Lab, All-Star Picks, Top 10, Lock Party builder, Q1 props, Smackers Edge, and the TNF / MNF spotlight cards.",status:"Week 14 snapshot loaded",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="16" transform="rotate(-35 32 32)"/><path d="M23 41 L41 23 M27 35 l4 4 M32 30 l4 4 M37 25 l4 4"/></svg>'},
 {id:"hockey",name:"Hockey",section:"Smackers Ice",desc:"High Conviction moneyline leans, All-Star Picks, per-game top props, the assists & anytime-goals cheat-sheet boards, Smackers Long Shots, and Points Leaders.",status:"No Ice scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M44 6 L30 38"/><path d="M30 38 l-14 10 h22"/><ellipse cx="40" cy="52" rx="15" ry="6"/><path d="M25 52 v-6 M55 52 v-6 M25 46 a15 6 0 0 0 30 0"/></svg>'},
 {id:"nba",name:"NBA",section:"Smackers Hoops",desc:"High Conviction leans, Lab, value boards, per-game PTS / REB / AST props, Top 10 and the Lock Party.",status:"No Hoops scout loaded in this snapshot yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M6 32 h52 M32 6 v52 M14 14 a34 34 0 0 1 0 36 M50 14 a34 34 0 0 0 0 36"/></svg>'},
 {id:"college",name:"College Action",section:"College Basketball · College Football",desc:"Morning screen of the whole college slate, narrowed to high-conviction script games only — moneyline and over/under Edge leans, upset alerts, no player props.",status:"No College Action scout loaded yet",icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22 L32 12 L56 22 L32 32 Z"/><path d="M18 27 v12 c0 4 28 4 28 0 V27"/><path d="M56 22 v14"/></svg>'},
@@ -3980,7 +3980,7 @@ function bindArchive(){
     if(el)el.innerHTML='<p class="warn">Could not load the report text here. <a href="'+esc(open.href)+'" target="_blank" rel="noopener">Open the raw report</a> instead.</p>'})}}
 function vSport(){
  const sp=SPORTS.find(x=>x.id===S.sport);
- return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Gridiron Sunday.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
+ return '<section class="panel"><h2>'+sp.section+'</h2><p class="note">'+sp.desc+'</p><p>'+sp.status+'. When the next '+sp.name+' scout is published to the dashboard data, its sections will appear here — the football sections stay exactly as they are under Smackers Gridiron.</p><p><button class="btn2" data-home="1">← Back to all sports</button></p></section>'}
 const ICE_TABS=["Overview","High Conviction","All-Star Picks","Top Props","Assists & Goals","Gates & Flags","Smackers Long Shots","Points Leaders"];
 const NBA_TABS=["Overview","High Conviction","Lab","Top 10","Lock Party","Value Boards","Smackers Edge","Long Shots","Gates & Flags"];
 const COLLEGE_TABS=["College Basketball","College Football"];
@@ -4161,7 +4161,7 @@ function head(){$("#pageTitle").textContent="Smackers Dashboard";renderLatestUpd
    .map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("");return}
  if(S.sport!=="football"){$("#metaLine").textContent=sp.name+" · "+sp.section;
   $("#kpis").innerHTML="";$("#kpis").style.display="none";$("#dataStatus").textContent="";return}
- $("#metaLine").textContent="Gridiron Sunday · "+DATA.meta.title+" · "+DATA.meta.sub;
+ $("#metaLine").textContent="Smackers Gridiron · "+DATA.meta.title+" · "+DATA.meta.sub;
  $("#kpis").style.display="";
  $("#dataStatus").textContent="Using the data baked into this file. On Netlify, drop a data.json next to this page and it loads that instead — no HTML rebuild.";
  $("#kpis").innerHTML=[[DATA.meta.qualifying,"games qualify for the Lab"],[DATA.meta.labRows,"Lab players (RB 2 · QB 5 · Rec 8)"],[DATA.meta.top10Pool,"Top 10 pool"],[S.slip.size+" legs","in your Lock Party builder"]].map(k=>'<div class="kpi"><b>'+esc(k[0])+"</b><span>"+esc(k[1])+"</span></div>").join("")}
