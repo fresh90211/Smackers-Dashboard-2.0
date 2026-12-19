@@ -3710,7 +3710,7 @@
     "CAR@COL": "FUT",
     "CHI@OTT": "OFF",
     "DET@PHI": "PRE",
-    "MTL@BUF": "FUT",
+    "MTL@BUF": "PRE",
     "NSH@NYR": "PRE",
     "NYI@VGK": "FUT",
     "SEA@PIT": "PRE"
@@ -7389,7 +7389,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 616,
+  "buildNumber": 618,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Zaccagni (injuryWatch)",
@@ -7414,7 +7414,7 @@
   },
   "labRows": null,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 27 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 9 hit, 1 trending up, 9 trending down, 20 off-radar. As of ~6:52 PM ET check — Indiana 70–39 Missouri 2H (GREEN ML routing, halftime 46–20); Grand Canyon 35–32 Florida late 1H (Florida YELLOW ML still trailing, Over pace recovered); Alabama 37–27, CHI 5–1 OTT and West Brom 2–0 FINAL earlier",
   "sub": null,
   "title": "Week 15",
   "top10Pool": null
@@ -9841,7 +9841,7 @@
      "edge": -0.039,
      "fair": 0.748,
      "game": "OKC @ CHA",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 41.87,
      "l15Hits": 15,
      "l15N": 15,
@@ -9921,7 +9921,7 @@
      "edge": -0.03,
      "fair": 0.727,
      "game": "GSW @ TOR",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 12.13,
      "l15Hits": 11,
      "l15N": 15,
@@ -9937,7 +9937,7 @@
      "edge": -0.262,
      "fair": 0.664,
      "game": "GSW @ TOR",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 16.4,
      "l15Hits": 10,
      "l15N": 15,
@@ -17694,7 +17694,7 @@
   "today": "2026-12-18"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~6:15 PM ET check — Alabama 37–27 Cincinnati FINAL (Cincinnati +16.5 YELLOW cover hits, Zion Johnson 64-yd TD late); Indiana 43–16 Missouri late 1H (GREEN ML routing); Grand Canyon 10–5 Florida early 1H; CHI 5–1 OTT and West Brom 2–0 FINAL earlier",
+  "asOfLabel": "As of ~6:52 PM ET check — Indiana 70–39 Missouri 2H (GREEN ML routing, halftime 46–20); Grand Canyon 35–32 Florida late 1H (Florida YELLOW ML still trailing, Over pace recovered); Alabama 37–27, CHI 5–1 OTT and West Brom 2–0 FINAL earlier",
   "counts": {
    "hit": 9,
    "offRadar": 20,
@@ -17717,12 +17717,12 @@
    {
     "game": "Missouri Tigers @ Indiana Hoosiers",
     "sport": "college",
-    "state": "Indiana 43–16 · 1H ~2:56 left at check — GREEN ML control script routing (Mitchell out for Missouri); not hit until final"
+    "state": "Indiana 70–39 · 2H 11:41 left at check (halftime 46–20) — GREEN ML control script routing (Mitchell out for Missouri); not hit until final"
    },
    {
     "game": "Grand Canyon Lopes @ Florida Gators",
     "sport": "college",
-    "state": "Grand Canyon 10–5 · 1H ~15:05 left at check — Florida YELLOW ML (-630) trailing early; Over 149.5 YELLOW below pace early (15 pts in ~5 min)"
+    "state": "Grand Canyon 35–32 · 1H 1:49 left at check — Florida YELLOW ML (-630) still trailing after briefly leading 27–25; Over 149.5 YELLOW pace recovered (67 pts late 1H)"
    },
    {
     "game": "Frosinone vs Lazio",
@@ -18282,31 +18282,31 @@
      "team": "OTT"
     },
     {
-     "context": "Early only (~5 min in): heavy-price YELLOW trailing and total below pace. Fland absence was the named open question pregame; far too early to call dead.",
+     "context": "Heavy-price YELLOW still trailing late 1H after briefly leading 27–25; Over 149.5 pace has recovered (67 pts). Fland absence was the named open question pregame; not dead with a half to play.",
      "game": "Grand Canyon Lopes @ Florida Gators",
      "player": "Florida Gators ML (YELLOW)",
      "prop": "Moneyline -630 YELLOW + Over 149.5 YELLOW",
      "section": "College Action",
      "sport": "college",
-     "stat": "Down 10–5, 1H ~15:05 left at check",
+     "stat": "Down 35–32, 1H 1:49 left at check",
      "team": "FLA"
     }
    ],
    "trendingUp": [
     {
-     "context": "Control script routing: unbeaten home favorite, Mitchell out for Missouri, 27-pt lead before halftime. Not hit until final — garbage-time/second-half still to play.",
+     "context": "Control script routing: unbeaten home favorite, Mitchell out for Missouri, 31-pt lead midway through 2H. Not hit until final.",
      "game": "Missouri Tigers @ Indiana Hoosiers",
      "player": "Indiana Hoosiers ML (GREEN)",
      "prop": "Moneyline -439 GREEN",
      "section": "College Action",
      "sport": "college",
-     "stat": "43–16, 1H ~2:56 left at check",
+     "stat": "70–39, 2H 11:41 left at check (halftime 46–20)",
      "team": "IND"
     }
    ]
   },
-  "source": "Live/final scores via Sportradar public feed + USA TODAY/Cincinnati.com/IndyStar live updates at ~6:15 PM ET check (Alabama 37–27 FINAL, Russell 4 TD passes, Talty FG 37–20 at 1:43 Q4, Zion Johnson 64-yd TD at 1:00 Q4, onside recovery + kneel-out; Indiana 43–16 Missouri, 1H 2:56 left at feed check, Mark Mitchell out; Grand Canyon 10–5 Florida, 1H 15:05 left at feed check). Pending today: NBA/NHL evening slates from 7:00 PM ET, Vancouver–New England MLS Cup final 9:00 PM ET, later college tips. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 5:01 PM ET; no stale GREEN/dead leg presented as live.",
-  "updatedAt": "2026-12-18T18:15:00-05:00"
+  "source": "Live/final scores via Sportradar public feed + IndyStar/Columbia Tribune and Gators Wire live updates at ~6:52 PM ET check (Indiana 70–39 Missouri, 2H 11:41 left at feed check, halftime 46–20, Mark Mitchell out; Grand Canyon 35–32 Florida, 1H 1:49 left at feed check, Florida briefly led 27–25). Pending today: NBA/NHL evening slates from 7:00 PM ET, Vancouver–New England MLS Cup final 9:00 PM ET, later college tips. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 6:39 PM ET; no stale GREEN/dead leg presented as live.",
+  "updatedAt": "2026-12-18T18:52:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -20972,5 +20972,5 @@
    "L5 154/42/91/52/61 · med 61 · ✅ CONDITIONAL REMOVED — cleared Dec 13 1:35 AM ET: was Conditional on Fannin active → now Cleared, no designation — leg live, no condition. Fannin cleared Saturday, off the injury report. Conditional language removed from the ATL @ CLE Deep Dive slip in this push."
   ]
  ],
- "updatedAt": "2026-12-18T18:40:51.223780-05:00"
+ "updatedAt": "2026-12-18T19:01:52.815120-05:00"
 }
