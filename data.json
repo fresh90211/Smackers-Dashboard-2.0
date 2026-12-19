@@ -5293,7 +5293,7 @@
    ],
    "games": {
     "BOS@NJD": "OFF",
-    "CGY@FLA": "FINAL",
+    "CGY@FLA": "OFF",
     "DAL@WPG": "FUT",
     "LAK@CBJ": "FUT",
     "MTL@MIN": "FUT",
@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 681,
+  "buildNumber": 682,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers Live updated — 47 hit, 1 trending up, 15 trending down, 29 off-radar. As of ~3:56 PM ET check — Iowa 25–24 Tennessee FINAL (Hank Brown go-ahead TD held); Juventus 2–0 at Roma ~49' (2H underway); Barcelona 2–0 Real Sociedad 45+4' at feed (Raphinha brace); Boise State @ Texas 0–0 early Q1 at last feed",
+  "releaseNotes": "Smackers Live updated — 47 hit, 1 trending up, 15 trending down, 29 off-radar. As of ~4:15 PM ET check — Barcelona 2–0 Real Sociedad at HT but down to 10 men (Gerard Martín red 38'); Juventus still 2–0 at Roma 66'; Boise State @ Texas 0–0 Q1 (5:50 left at NCAA feed); South Dakota @ South Dakota State 0–0 Q1 11:14; Iowa 25–24 Tennessee FINAL",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18326,7 +18326,7 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:56 PM ET check — Iowa 25–24 Tennessee FINAL (Hank Brown go-ahead TD held); Juventus 2–0 at Roma ~49' (2H underway); Barcelona 2–0 Real Sociedad 45+4' at feed (Raphinha brace); Boise State @ Texas 0–0 early Q1 at last feed",
+  "asOfLabel": "As of ~4:15 PM ET check — Barcelona 2–0 Real Sociedad at HT but down to 10 men (Gerard Martín red 38'); Juventus still 2–0 at Roma 66'; Boise State @ Texas 0–0 Q1 (5:50 left at NCAA feed); South Dakota @ South Dakota State 0–0 Q1 11:14; Iowa 25–24 Tennessee FINAL",
   "counts": {
    "hit": 47,
    "offRadar": 29,
@@ -18419,20 +18419,25 @@
    {
     "game": "AS Roma vs Juventus",
     "sport": "soccer",
-    "state": "ROM 0–2 JUV · ~49' at feed · Kolo Muani 18' (Lucumi assist), Woltemade pen 42'; Kone on for De Roon 46'; Dybala/Malen start for Roma, Yildiz out (flu)"
+    "state": "ROM 0–2 JUV · 66' · Kolo Muani 18', Woltemade pen 42'; Roma pressure 2H — Kone bar 64', Cristante header saved 65'; Conceicao on for Nico Gonzalez 66'"
    },
    {
     "game": "FC Barcelona vs Real Sociedad",
     "sport": "soccer",
-    "state": "BAR 2–0 RSO · 45+4' at feed · Raphinha 1' (Rodri assist) + 5' free-kick brace; Raphinha started at CF, Pedri bench"
+    "state": "BAR 2–0 RSO · HT · Raphinha 1' + 5' FK brace; Gerard Martín RED 38' (VAR upgrade) — Barca 10 men for 2H; Kubo goal ruled offside 15'"
    },
    {
     "game": "Boise State @ Texas",
     "sport": "college",
-    "state": "BOISE 0–0 TEXAS · early Q1 at last feed · kicked off ~3:42 PM ET, Boise ball first; no score posted at check"
+    "state": "BOISE 0–0 TEXAS · Q1 5:50 left at NCAA feed · Boise dropped sure TD (Riley) + missed 50-yd FG; Manning overthrew Terry, Texas punted"
+   },
+   {
+    "game": "South Dakota @ South Dakota State",
+    "sport": "college",
+    "state": "USD 0–0 SDSU · Q1 11:14 · FCS semifinal; SDSU three-and-out on first drive, USD ball"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Iowa +3.5/ML YELLOW cashed at full time 25–24 — Hank Brown's 17-yd TD run (2:44 Q4) held after Tennessee's late drop/4th-down stop; Under 37.5 GREEN long dead at 49 points, Bishop alt-up dead. Staley 9-79-1 and Diaz 3-47-1 both cleared their carded receiving legs. Roma LEAN/Malen STRONG scorer still in deep trouble 0–2 down early 2H; BTTS LEAN needs a Roma goal. Raphinha 🔥 scorer hit inside 5 minutes (brace) and Barcelona STRONG win-by-2/Over STRONG trending up at 2–0 near HT, nothing settled until FT. Boise State @ Texas scoreless early Q1 at last feed — no read graded yet.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Iowa +3.5/ML YELLOW cashed at full time 25–24 — Hank Brown's 17-yd TD run (2:44 Q4) held after Tennessee's late drop/4th-down stop; Under 37.5 GREEN long dead at 49 points, Bishop alt-up dead. Staley 9-79-1 and Diaz 3-47-1 both cleared their carded receiving legs. Roma LEAN/Malen STRONG scorer still in deep trouble 0–2 down at 66' despite Kone off the bar and a Cristante header saved; BTTS LEAN needs a Roma goal. Raphinha 🔥 scorer hit inside 5 minutes (brace), Barcelona 2–0 at HT — BUT Gerard Martín was sent off 38' (VAR-upgraded red), so Barca play the whole 2H with 10 men: win-by-2 margin is in hand yet exposed, Over 2.5 STRONG needs one more goal either way, BTTS LEAN now likelier via Sociedad. Nothing settled until FT. Boise State @ Texas 0–0 Q1 (Boise dropped a sure TD and missed a 50-yd FG; Manning overthrew Terry, Texas punted) and South Dakota @ South Dakota State 0–0 early Q1 — no reads graded yet in either.",
   "sections": {
    "hit": [
     {
@@ -18469,7 +18474,7 @@
      "team": "Iowa"
     },
     {
-     "context": "🔥 scorer hit inside five minutes, brace by 5' with Barcelona 2–0 up 45+4' at feed — started at CF as locked",
+     "context": "🔥 scorer hit inside five minutes, brace by 5' with Barcelona 2–0 up at HT (10 men after Martín red 38') — started at CF as locked",
      "game": "FC Barcelona vs Real Sociedad",
      "player": "Raphinha",
      "prop": "Anytime goalscorer 🔥",
@@ -18950,7 +18955,7 @@
      "prop": "Goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 18' — Roma 0–2 Juventus ~49'",
+     "stat": "Goal 18' — Roma 0–2 Juventus 66'",
      "team": "Juventus"
     },
     {
@@ -19288,13 +19293,13 @@
    ],
    "trendingDown": [
     {
-     "context": "Kolo Muani 18' + Woltemade penalty 42' — Roma LEAN and Malen STRONG scorer both need a two-goal Roma second half; BTTS LEAN needs one Roma goal",
+     "context": "Kolo Muani 18' + Woltemade penalty 42' — Roma LEAN and Malen STRONG scorer need two Roma goals in ~24 minutes; BTTS LEAN needs one. Roma knocking (Kone bar 64', Cristante header saved 65') but Vicario holding",
      "game": "AS Roma vs Juventus",
      "player": "AS Roma / Donyell Malen",
      "prop": "Roma LEAN + Malen STRONG scorer",
      "section": "Soccer scout/lock",
      "sport": "soccer",
-     "stat": "Trailing 0–2, ~49' at feed",
+     "stat": "Trailing 0–2, 66'",
      "team": "AS Roma"
     },
     {
@@ -19442,19 +19447,19 @@
    ],
    "trendingUp": [
     {
-     "context": "Raphinha brace (1', 5' FK) — win-by-2 margin in hand near HT and Over 2.5 needs one more goal; neither settled until FT",
+     "context": "Raphinha brace (1', 5' FK) — win-by-2 margin in hand at HT and Over 2.5 needs one more goal, BUT Gerard Martín's 38' red (VAR upgrade) leaves Barca a man down for the whole 2H; Sociedad goal now kills win-by-2 while cashing Over/BTTS. Neither settled until FT",
      "game": "FC Barcelona vs Real Sociedad",
      "player": "FC Barcelona",
      "prop": "STRONG side / win-by-2 + Over 2.5 STRONG",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Leading 2–0, 45+4' at feed",
+     "stat": "Leading 2–0 at HT, 10 men (Martín red 38')",
      "team": "FC Barcelona"
     }
    ]
   },
-  "source": "Live scores via Sportradar live feed + USA Today/Hawk Central/Longhorns Wire CFP live blogs at ~3:56 PM ET check (Iowa 25–24 Tennessee FINAL, Tennessee stopped on downs late Q4; Roma 0–2 Juventus ~49', Kolo Muani 18' + Woltemade penalty 42', Kone on 46'; Barcelona 2–0 Real Sociedad 45+4', Raphinha 1' + 5' FK; Boise State @ Texas kicked off ~3:42 PM ET, 0–0 early Q1 at last feed, Boise ball first). Pending: NFL SEA @ PHI 5:00 PM ET, CHI @ BUF tonight, Miami vs Texas Tech 7:30 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 3:13 PM ET build (Hoops scout 3:11 PM / soccer lock 2:04 PM / Ice scout 1:21 PM) and applied by builder; Bishop doubtful/Lee questionable flagged, no stale GREEN/dead leg presented as live — Under 37.5 shown dead.",
-  "updatedAt": "2026-12-19T15:56:00-05:00"
+  "source": "Live scores via Sportradar/Football Italia (Roma 0–2 Juventus 66', Roma chances Kone bar 64' + Cristante header saved 65'), TNT Sports (Barcelona 2–0 Real Sociedad HT, Raphinha 1'+5', Gerard Martín red card 38' after VAR upgrade — Barca 10 men for 2H), NCAA/Longhorns Wire (Boise State @ Texas 0–0, Q1 5:50 left at feed; Boise dropped sure TD + missed 50-yd FG, Texas punted after Manning overthrow), Sportradar/Argus Leader (South Dakota @ South Dakota State 0–0 Q1 11:14, SDSU three-and-out first) at ~4:15 PM ET check. Pending: NFL SEA @ PHI 5:00 PM ET, CHI @ BUF 8:20 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State 8:00 PM ET, NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 3:13 PM ET build (Hoops scout 3:11 PM / soccer lock 2:04 PM / Ice scout 1:21 PM) and applied by builder; no stale GREEN/dead leg presented as live — Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T16:15:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22969,5 +22974,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T15:56:07.560799-05:00"
+ "updatedAt": "2026-12-19T16:13:26.275732-05:00"
 }
