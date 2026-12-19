@@ -5300,7 +5300,7 @@
     "SJS@VAN": "FUT",
     "STL@WSH": "PRE",
     "TBL@TOR": "PRE",
-    "UTA@EDM": "FINAL"
+    "UTA@EDM": "OFF"
    },
    "pullBooks": [
     "Hard Rock",
@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 691,
+  "buildNumber": 692,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Smackers Live updated — 49 hit, 1 trending up, 15 trending down, 35 off-radar. As of ~6:15 PM ET check — PHI 10–6 SEA late Q2; Texas 27–6 Boise State Q3; SDSU 31–7 South Dakota Q3; UTA–EDM 2–2 late P3; POR @ CHA tipped",
+  "releaseNotes": "Smackers Live updated — 50 hit, 1 trending up, 15 trending down, 37 off-radar. As of ~6:52 PM ET check — PHI 17–9 SEA Q3; Texas 41–12 Boise State Q4; SDSU 38–14 South Dakota Q4; EDM 3–2 UTA FINAL/OT; CHA 38–37 POR Q2",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18326,10 +18326,10 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~6:15 PM ET check — PHI 10–6 SEA late Q2; Texas 27–6 Boise State Q3; SDSU 31–7 South Dakota Q3; UTA–EDM 2–2 late P3; POR @ CHA tipped",
+  "asOfLabel": "As of ~6:52 PM ET check — PHI 17–9 SEA Q3; Texas 41–12 Boise State Q4; SDSU 38–14 South Dakota Q4; EDM 3–2 UTA FINAL/OT; CHA 38–37 POR Q2",
   "counts": {
-   "hit": 49,
-   "offRadar": 35,
+   "hit": 50,
+   "offRadar": 37,
    "overperforming": 6,
    "trendingDown": 15,
    "trendingUp": 1
@@ -18429,17 +18429,17 @@
    {
     "game": "Boise State @ Texas",
     "sport": "college",
-    "state": "BOISE 6–27 TEXAS · Q3 · Manning→Wingo TDs 22 yd (Q1) + 26 yd (Q2), Terry 11-yd TD run, Spetic FGs 21 yd (Q2) + 53 yd (8:12 Q3); Cutforth→Browne 18-yd TD 11:07 Q3 (2-pt failed); Boise QB Maddux Madsen out (head injury)"
+    "state": "BOISE 12–41 TEXAS · Q4 ~9:48 left · Manning→Wingo TDs 22 yd (Q1) + 26 yd (Q2), Terry 11-yd TD run, Spetic FGs 21 + 53 yd; Cutforth→Browne 18-yd TD Q3, Boise reached 12 in Q3; Texas added Q3 + Q4 TDs; Boise QB Maddux Madsen out (head injury)"
    },
    {
     "game": "South Dakota @ South Dakota State",
     "sport": "college",
-    "state": "USD 7–31 SDSU · Q3 6:41 left · FCS semifinal; SDSU 28–7 halftime, Alvano 45-yd FG 7:57 Q3; Mason 103 pass yd + TD pass at half, Modrzewski INT + lost fumble"
+    "state": "USD 14–38 SDSU · Q4 ~5:45 left · FCS semifinal; SDSU 28–7 halftime, 38–7 end Q3 (Alvano 45-yd FG, Mason 49-yd TD run Q3); Modrzewski→Miller 2-yd TD early Q4"
    },
    {
     "game": "SEA @ PHI",
     "sport": "football",
-    "state": "SEA 6–10 PHI · Q2 0:05 left at last feed · Elliott 29-yd FG + Myers 45-yd FG Q1; Joe Milton 16-yd rushing TD 11:22 Q2; Myers 27-yd FG 6:44 Q2; Nolan Smith questionable (elbow)"
+    "state": "SEA 9–17 PHI · Q3 ~4:04 left · Elliott 29-yd FG + Myers 45-yd FG Q1; Joe Milton 16-yd rushing TD Q2; Myers 27-yd FG Q2 + 44-yd FG 8:06 Q3 (10–9); Milton→DeVonta Smith 73-yd TD 7:14 Q3; Nolan Smith questionable (elbow)"
    },
    {
     "game": "BOS @ NJD",
@@ -18454,17 +18454,28 @@
    {
     "game": "UTA @ EDM",
     "sport": "hockey",
-    "state": "UTA 2–2 EDM · P3, ~0:36 left at last feed · EDM led 2–0 after P2, Utah scored twice in P3"
+    "state": "UTA 2–3 EDM · FINAL/OT · Joseph P1, Bouchard PPG P2 (McDavid, Draisaitl assists); Marino scored twice in P3 to tie 2–2; McDavid OT winner 0:47 into OT (Draisaitl, Jarry assists) — 1,300 career points"
    },
    {
     "game": "POR @ CHA",
     "sport": "nba",
-    "state": "POR 5–2 CHA · Q1 10:32 left at last feed"
+    "state": "POR 37–38 CHA · Q2 ~5:56 left · POR led 26–20 after Q1, CHA 18–11 so far in Q2"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. PHI leads SEA 10–6 late Q2 — SEA-controlled script still softening, nothing graded. Texas 27–6 Boise State in Q3 (Wingo both receiving TDs; Boise on board via Cutforth→Browne, Madsen out). SDSU 31–7 South Dakota in Q3 (ML GREEN on script; Over 55.5 at 38 pts, 68%). Utah erased a 2–0 deficit in P3 at Edmonton, 2–2 late. Barcelona 3–0 FT despite 10 men: Over 2.5 STRONG, Raphinha scorer and win-by-2 in, BTTS LEAN dead. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. PHI leads SEA 17–9 in Q3 — Milton→DeVonta 73-yd TD answered Myers' third FG; SEA still without a TD. Texas 41–12 Boise State in Q4 (Wingo both Manning receiving TDs; Madsen out). SDSU 38–14 South Dakota in Q4 (ML GREEN on script; Over 55.5 at 52 pts, 94%). Edmonton 3–2 OT FINAL over Utah: McDavid assist + OT winner — assists GREEN/Bando leg and goals GREEN hit; Marino's two P3 goals forced OT. Charlotte 38–37 Portland in Q2. Barcelona 3–0 FT despite 10 men: Over 2.5 STRONG, Raphinha scorer and win-by-2 in, BTTS LEAN dead. Iowa +3.5/ML YELLOW cashed 25–24 FINAL; Under 37.5 GREEN long dead.",
   "sections": {
    "hit": [
+    {
+     "context": "Assist on Bouchard PPG in P2 cashed assists GREEN and the DNA Bando Group 1 leg; OT winner 0:47 into OT cashed goals GREEN — 1,300 career points",
+     "game": "UTA @ EDM",
+     "pct": 100,
+     "player": "Connor McDavid",
+     "prop": "Assists o0.5 GREEN + Goals GREEN",
+     "section": "Ice Assists/Goals GREEN + DNA Bando",
+     "sport": "hockey",
+     "stat": "1 goal (OT winner) + 1 assist, FINAL/OT — EDM 3–2 UTA",
+     "team": "EDM"
+    },
     {
      "context": "Full time 3–0 — win-by-2 margin held with 10 men; Over 2.5 STRONG and Raphinha 🔥 scorer also in. BTTS LEAN dead (Sociedad scoreless)",
      "game": "FC Barcelona vs Real Sociedad",
@@ -18986,23 +18997,43 @@
    ],
    "offRadar": [
     {
-     "context": "Milton run put PHI ahead early Q2 vs SEA; named only in pregame game analysis (Hurts IR, 6th straight start), no carded prop leg in today's data.json",
+     "context": "Explosive answer two plays after Myers' FG cut it to 10–9; verified not in pregame pool in today's data.json",
      "game": "SEA @ PHI",
-     "player": "Joe Milton III",
-     "prop": "Rushing TD (not carded)",
+     "player": "DeVonta Smith",
+     "prop": "Receiving TD (not carded)",
      "section": "Not carded pregame",
      "sport": "football",
-     "stat": "16-yd rushing TD, Q2 11:22 — PHI 10–6 SEA late Q2",
+     "stat": "73-yd TD catch from Milton, 7:14 Q3 — PHI 17–9 SEA",
      "team": "PHI"
     },
     {
-     "context": "Mason sneak capped end-of-half drive; named only in pregame game analysis, no carded prop leg in today's data.json",
+     "context": "Erased Edmonton's 2–0 lead single-handedly in P3 to force OT; verified not in pregame pool in today's data.json",
+     "game": "UTA @ EDM",
+     "player": "John Marino",
+     "prop": "2 goals (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "Both Utah goals in P3, FINAL/OT — EDM 3–2 UTA",
+     "team": "UTA"
+    },
+    {
+     "context": "Milton run put PHI ahead Q2 and his 73-yd strike to DeVonta answered Seattle's third FG; named only in pregame game analysis (Hurts IR, 6th straight start), no carded prop leg in today's data.json",
+     "game": "SEA @ PHI",
+     "player": "Joe Milton III",
+     "prop": "Rushing TD + 73-yd TD pass (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "16-yd rushing TD Q2 + 73-yd TD pass to DeVonta Smith 7:14 Q3 — PHI 17–9 SEA Q3",
+     "team": "PHI"
+    },
+    {
+     "context": "Mason sneak capped end-of-half drive and 49-yd TD run Q3 put SDSU up 38–7; named only in pregame game analysis, no carded prop leg in today's data.json",
      "game": "South Dakota @ South Dakota State",
      "player": "Chase Mason",
      "prop": "TD pass + rushing TD (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "103 pass yd, 1 TD pass + QB-sneak TD at halftime — SDSU 31–7 Q3",
+     "stat": "TD pass + 2 TD runs incl. 49-yd TD run Q3 — SDSU 38–14 Q4",
      "team": "South Dakota State"
     },
     {
@@ -19316,13 +19347,13 @@
      "team": "FC Barcelona"
     },
     {
-     "context": "Both Manning TD passes in CFP first round; Texas 27–6 in Q3 after Terry TD + Spetic FGs. No Wingo/Texas prop carded pregame in today's data.json (live board aside)",
+     "context": "Both Manning TD passes in CFP first round; Texas 41–12 in Q4. No Wingo/Texas prop carded pregame in today's data.json (live board aside)",
      "game": "Boise State @ Texas",
      "player": "Ryan Wingo",
      "prop": "Receiving TDs (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "2 TD catches (22 + 26 yd), Texas 27–6 Q3",
+     "stat": "2 TD catches (22 + 26 yd), Texas 41–12 Q4",
      "team": "Texas"
     },
     {
@@ -19332,7 +19363,7 @@
      "prop": "Receiving TD (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "18-yd TD catch from Cutforth, 11:07 Q3 — Texas 27–6",
+     "stat": "18-yd TD catch from Cutforth, 11:07 Q3 — Texas 41–12 Q4",
      "team": "Boise State"
     }
    ],
@@ -19554,20 +19585,20 @@
    ],
    "trendingUp": [
     {
-     "context": "SDSU up 31–7 in Q3 of FCS semifinal (28–7 halftime, Alvano 45-yd FG in Q3) — ML GREEN on script; Over 55.5 at 38 points (68%)",
+     "context": "SDSU up 38–14 in Q4 of FCS semifinal (38–7 end Q3, Mason 49-yd TD run) — ML GREEN on script; Over 55.5 at 52 points (94%)",
      "game": "South Dakota @ South Dakota State",
-     "pct": 68,
+     "pct": 94,
      "player": "South Dakota State",
      "prop": "ML GREEN (-496 carded) + Over 55.5 YELLOW",
      "section": "College Action / Playoff Saturday",
      "sport": "college",
-     "stat": "Leading 31–7, Q3",
+     "stat": "Leading 38–14, Q4",
      "team": "South Dakota State"
     }
    ]
   },
-  "source": "Live scores via Sportradar/USA Today live updates at ~6:15 PM ET check (PHI 10–6 SEA, Q2 0:05 left at last feed — Milton 16-yd rushing TD, Myers 27-yd FG cut it to 10–6; Texas 27–6 Boise State Q3 — Cutforth→Browne 18-yd TD 11:07 Q3, Spetic 53-yd FG 8:12 Q3; South Dakota State 31–7 South Dakota Q3 6:41 — Alvano 45-yd FG; Utah–Edmonton 2–2 late P3 after Utah scored twice in P3; NJD 5–2 BOS FINAL, FLA 4–1 CGY FINAL; Portland 5–2 Charlotte early Q1). Pending: NHL 7:00 PM ET slate (TBL@TOR, STL@WSH, LAK@CBJ, MTL@MIN, DAL@WPG), ORL @ ATL 7:00 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State + CHI @ DAL 8:00 PM ET, CHI @ BUF 8:20 PM ET, LAL @ DEN 9:00 PM ET, SJS @ VAN 10:00 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; Boise QB Maddux Madsen out (head injury, Cutforth in), PHI OLB Nolan Smith questionable to return (elbow) — no carded leg affected. Barcelona BTTS LEAN dead at FT, Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
-  "updatedAt": "2026-12-19T18:15:00-05:00"
+  "source": "Live scores via Sportradar/USA Today/NHL.com live updates at ~6:52 PM ET check (PHI 17–9 SEA Q3 ~4:04 left — Myers 44-yd FG cut it to 10–9, Milton→DeVonta Smith 73-yd TD 7:14 Q3; Texas 41–12 Boise State Q4 ~9:48 left; South Dakota State 38–14 South Dakota Q4 ~5:45 left — Mason 49-yd TD run Q3, Modrzewski→Miller 2-yd TD early Q4; Edmonton 3–2 Utah FINAL/OT — McDavid OT winner 0:47 into OT, 1G+1A, 1,300 career points; Marino both Utah goals in P3; Charlotte 38–37 Portland Q2 ~5:56 left, POR led 26–20 after Q1; NJD 5–2 BOS FINAL, FLA 4–1 CGY FINAL). Pending: NHL 7:00 PM ET slate (TBL@TOR, STL@WSH, LAK@CBJ, MTL@MIN, DAL@WPG), ORL @ ATL 7:00 PM ET, Texas Tech @ Miami 7:30 PM ET, Stephen F. Austin @ Montana State + CHI @ DAL 8:00 PM ET, CHI @ BUF 8:20 PM ET, LAL @ DEN 9:00 PM ET, SJS @ VAN 10:00 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 4:33 PM ET build and applied by builder; Boise QB Maddux Madsen out (head injury, Cutforth in), PHI OLB Nolan Smith questionable to return (elbow) — no carded leg affected. McDavid assists GREEN + Bando leg and goals GREEN both hit at final. Barcelona BTTS LEAN dead at FT, Roma LEAN/Malen/BTTS and Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T18:52:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -23082,5 +23113,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T18:31:53.739136-05:00"
+ "updatedAt": "2026-12-19T18:52:33.521923-05:00"
 }
