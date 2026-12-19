@@ -5292,7 +5292,7 @@
     }
    ],
    "games": {
-    "BOS@NJD": "FINAL",
+    "BOS@NJD": "OFF",
     "CGY@FLA": "LIVE",
     "DAL@WPG": "FUT",
     "LAK@CBJ": "FUT",
@@ -9314,7 +9314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 677,
+  "buildNumber": 678,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jrue Holiday (injuryWatch)",
@@ -9349,7 +9349,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + C. Otton rec yards o33.5 + J. Meyers rec yards o32.5 = <b>+1581</b>, joint 0.653 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 30 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 43 hit, 3 trending up, 16 trending down, 28 off-radar. As of ~3:22 PM ET check — Tennessee 24–19 Iowa, Q4 7:39 left at last feed (MacIntyre 22-yd TD to Staley flipped it back; Under 37.5 GREEN dead at 43 points); Juventus 1–0 at Roma ~35' (Kolo Muani 18'); Barcelona 2–0 Real Sociedad ~20' (Raphinha 1' + 5' FK)",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -18326,13 +18326,13 @@
   "today": "2026-12-19"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:01 PM ET check — Tennessee 17–16 Iowa in Q4 (Ranvier missed 49-yd FG early Q4; Iowa 4th & 9 at Tennessee 26, 11:22 Q4 at last feed); Roma–Juventus 0–0 ~14'; Barcelona–Real Sociedad 3:00 PM ET kickoff, no score verified yet",
+  "asOfLabel": "As of ~3:22 PM ET check — Tennessee 24–19 Iowa, Q4 7:39 left at last feed (MacIntyre 22-yd TD to Staley flipped it back; Under 37.5 GREEN dead at 43 points); Juventus 1–0 at Roma ~35' (Kolo Muani 18'); Barcelona 2–0 Real Sociedad ~20' (Raphinha 1' + 5' FK)",
   "counts": {
-   "hit": 42,
-   "offRadar": 27,
+   "hit": 43,
+   "offRadar": 28,
    "overperforming": 6,
-   "trendingDown": 15,
-   "trendingUp": 1
+   "trendingDown": 16,
+   "trendingUp": 3
   },
   "date": "2026-12-19",
   "games": [
@@ -18409,7 +18409,7 @@
    {
     "game": "Iowa @ Tennessee",
     "sport": "college",
-    "state": "TENN 17–16 IOWA · Q4 11:22 left at last feed · Iowa ball 4th & 9 at TENN 26; Ranvier missed 49-yd FG early Q4 (14:10 left); Lane INT late Q3; Bishop doubtful (shoulder)"
+    "state": "TENN 24–19 IOWA · Q4 7:39 left at last feed · MacIntyre 22-yd TD to Staley flipped it back after Buhr 45-yd FG (11:05) had Iowa up 19–17; Under 37.5 dead (43 pts); Bishop doubtful (shoulder), Lee questionable"
    },
    {
     "game": "AC Milan vs Como",
@@ -18419,17 +18419,27 @@
    {
     "game": "AS Roma vs Juventus",
     "sport": "soccer",
-    "state": "ROM 0–0 JUV · ~14' at check · Kolo Muani missed open goal 8'; Balerdi injury noted 14'; Dybala/Malen start for Roma, Woltemade/Kolo Muani for Juve, Yildiz out"
+    "state": "ROM 0–1 JUV · ~35' at feed · Kolo Muani 18' (after missing open goal 8'); Balerdi injury noted 14'; Dybala/Malen start for Roma, Woltemade/Kolo Muani for Juve, Yildiz out"
    },
    {
     "game": "FC Barcelona vs Real Sociedad",
     "sport": "soccer",
-    "state": "3:00 PM ET kickoff · no score verified at ~3:01 PM ET check (feed still showed scheduled)"
+    "state": "BAR 2–0 RSO · ~20' at feed · Raphinha 1' (Rodri assist) + 5' free-kick brace; Raphinha started at CF, Pedri bench"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Tennessee flipped the CFP game in Q3 — 10 unanswered after the blocked FG, Phillips fumble and Brown INT — and Ranvier's missed 49-yd FG early Q4 kept it 17–16, so Iowa ML YELLOW trails by 1 with the ball in Tennessee territory while +3.5 still covers by 2.5; Under 37.5 GREEN has 4.5 points of room (a FG keeps it alive at 36, a TD kills it) with Iowa facing 4th & 9 at the Tennessee 26. Bishop alt-up effectively dead, doubtful (shoulder). Milan–Como 1–1 FT cashed BTTS LEAN (capped) + Draw LIVE and both Pulisic/Paz scorer candidates, Over 2.5 LEAN missed. Roma–Juventus scoreless ~14', nothing settled.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. BTTS/Over reads are in only once the goals are scored; moneyline/win-by-2 reads are not 'hit' until full time. Q4 in Knoxville flipped twice: Buhr 45-yd FG put Iowa up 19–17 (11:05), MacIntyre-to-Staley 22-yd TD put Tennessee back up 24–19 (7:39) — Under 37.5 GREEN is dead at 43 points, Iowa +3.5/ML now trails by 5 and needs a score. Bishop alt-up effectively dead, doubtful (shoulder); Lee questionable to return. Raphinha 🔥 scorer hit inside 5 minutes (brace) and Barcelona STRONG win-by-2/Over STRONG both trending up at 2–0 ~20', nothing settled until FT. Roma LEAN/Malen STRONG scorer trending down trailing Juventus 0–1 (Kolo Muani 18', not carded) ~35'.",
   "sections": {
    "hit": [
+    {
+     "context": "🔥 scorer hit inside five minutes, brace by 5' with Barcelona 2–0 up ~20' — started at CF as locked",
+     "game": "FC Barcelona vs Real Sociedad",
+     "player": "Raphinha",
+     "prop": "Anytime goalscorer 🔥",
+     "section": "Soccer scout 🔥 / Daily",
+     "sport": "soccer",
+     "stat": "2 goals — 1' + 5' free kick",
+     "team": "FC Barcelona"
+    },
     {
      "context": "Gakpo 37' + Maddison 55' — BTTS LEAN is in",
      "game": "Liverpool vs Tottenham Hotspur",
@@ -18876,6 +18886,16 @@
    ],
    "offRadar": [
     {
+     "context": "Missed an open goal 8', scored 18' — named only as a Juventus starter in today's data.json, no carded scorer leg",
+     "game": "AS Roma vs Juventus",
+     "player": "Randal Kolo Muani",
+     "prop": "Goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "Goal 18' — Roma 0–1 Juventus",
+     "team": "Juventus"
+    },
+    {
      "context": "Scored the opener (Thiago assist); no carded scorer leg",
      "game": "Brentford vs Newcastle United",
      "player": "Dango Ouattara",
@@ -19210,13 +19230,23 @@
    ],
    "trendingDown": [
     {
-     "context": "Tennessee 10–0 in Q3 flipped it and Ranvier's missed 49-yd FG early Q4 kept it 17–16 — ML YELLOW trails by 1 but Iowa has the ball 4th & 9 at the Tennessee 26; +3.5 still covers by 2.5",
+     "context": "Kolo Muani 18' put Juventus ahead — Roma LEAN and Malen STRONG scorer both need Roma goals; BTTS LEAN needs a Roma goal only",
+     "game": "AS Roma vs Juventus",
+     "player": "AS Roma / Donyell Malen",
+     "prop": "Roma LEAN + Malen STRONG scorer",
+     "section": "Soccer scout/lock",
+     "sport": "soccer",
+     "stat": "Trailing 0–1 ~35'",
+     "team": "AS Roma"
+    },
+    {
+     "context": "Buhr 45-yd FG put Iowa up 19–17 (11:05 Q4), MacIntyre-to-Staley 22-yd TD flipped it back 24–19 (7:39) — ML YELLOW trails by 5, +3.5 no longer covers; Iowa needs a score",
      "game": "Iowa @ Tennessee",
      "player": "Iowa",
      "prop": "Iowa +3.5 / ML YELLOW",
      "section": "Playoff Saturday",
      "sport": "college",
-     "stat": "Trailing 16–17, Q4 11:22 at last feed",
+     "stat": "Trailing 19–24, Q4 7:39 at last feed",
      "team": "Iowa"
     },
     {
@@ -19321,14 +19351,14 @@
      "team": "Manchester City"
     },
     {
-     "context": "Ranvier missed 49-yd FG early Q4 kept the total at 33 — Under 37.5 GREEN has 4.5 points of room: a FG keeps it alive (36), a TD kills it (40+); Iowa 4th & 9 at Tennessee 26 at last feed",
+     "context": "Under 37.5 GREEN is dead: Buhr FG (36 pts) kept it alive, Staley TD + PAT took it to 43 with 7:39 left — shown dead, not live",
      "game": "Iowa @ Tennessee",
-     "pct": 88,
+     "pct": 100,
      "player": "Iowa @ Tennessee",
      "prop": "Under 37.5 GREEN",
      "section": "Playoff Saturday",
      "sport": "college",
-     "stat": "33 points, Q4 11:22 at last feed",
+     "stat": "43 points, Q4 7:39 at last feed — dead",
      "team": "Iowa / Tennessee"
     },
     {
@@ -19364,7 +19394,27 @@
    ],
    "trendingUp": [
     {
-     "context": "32-yd TD catch from Hank Brown at 14:17 Q2 — 8 yards short of the carded 40+ leg on the last verified stat line; game now in Q4, Iowa driving in Tennessee territory",
+     "context": "Go-ahead TD from MacIntyre put Tennessee up 24–19 — carded 48+ alt-up leg live late Q4, full yardage total not verified at this check",
+     "game": "Iowa @ Tennessee",
+     "player": "Braylon Staley",
+     "prop": "Receiving yards 48+ (alt-up leg)",
+     "section": "Playoff Saturday alt-up",
+     "sport": "college",
+     "stat": "22-yd TD, Q4 7:39",
+     "team": "Tennessee"
+    },
+    {
+     "context": "Raphinha brace (1', 5' FK) — win-by-2 margin already in hand and Over 2.5 needs one more goal; neither settled until FT",
+     "game": "FC Barcelona vs Real Sociedad",
+     "player": "FC Barcelona",
+     "prop": "STRONG side / win-by-2 + Over 2.5 STRONG",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Leading 2–0 ~20'",
+     "team": "FC Barcelona"
+    },
+    {
+     "context": "32-yd TD catch from Hank Brown at 14:17 Q2 — 8 yards short of the carded 40+ leg on the last verified stat line; Tennessee now leads 24–19 late Q4, Iowa chasing",
      "game": "Iowa @ Tennessee",
      "pct": 80,
      "player": "Tony Diaz",
@@ -19376,8 +19426,8 @@
     }
    ]
   },
-  "source": "Live scores via Sportradar/live-score feeds + CFP live reports at ~3:01 PM ET check (Tennessee 17–16 Iowa, Q4 11:22 left at last feed, Iowa ball 4th & 9 at Tennessee 26 after Hank Brown incompletion; Cooper Ranvier missed 49-yd FG wide right early Q4 with 14:10 left, preserving 17–16; Dejuan Lane INT of Brown late Q3 set up that attempt; Bishop doubtful to return, shoulder. Roma–Juventus 0–0 ~14', Kolo Muani missed open goal 8', Balerdi injury noted 14'. Barcelona–Real Sociedad 3:00 PM ET kickoff — feed still showed scheduled at check, no score verified). Pending: college/NFL/NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 2:04 PM ET soccer lock / 1:21 PM ET Ice scout and applied by builder; Bishop flagged doubtful live, no stale GREEN/dead leg presented as live.",
-  "updatedAt": "2026-12-19T15:01:00-05:00"
+  "source": "Live scores via USA Today/Hawk Central CFP live blogs + Sportradar/live-score feeds at ~3:22 PM ET check (Iowa retook lead 19–17 on Buhr 45-yd FG 11:05 Q4, Tennessee answered MacIntyre-to-Staley 22-yd TD 7:39 Q4, PAT good, 24–19; Deshaun Lee questionable to return; Bishop doubtful, shoulder. Roma 0–1 Juventus, Kolo Muani 18' after missing open goal 8', ~35' at feed. Barcelona 2–0 Real Sociedad, Raphinha 1' (Rodri assist) + 5' free kick, ~20' at feed). Pending: college/NFL (SEA @ PHI 5:00 PM ET)/NHL/NBA later today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current as of 3:12 PM ET build (Hoops scout 3:11 PM / soccer lock 2:04 PM / Ice scout 1:21 PM) and applied by builder; Bishop/Lee flagged live, no stale GREEN/dead leg presented as live — Under 37.5 shown dead.",
+  "updatedAt": "2026-12-19T15:22:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22892,5 +22942,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/19 line · price-needed −115 (+20% edge) · faces #17 pass D"
   ]
  ],
- "updatedAt": "2026-12-19T15:12:16.740982-05:00"
+ "updatedAt": "2026-12-19T15:21:51.402093-05:00"
 }
