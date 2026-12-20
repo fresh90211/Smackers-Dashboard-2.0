@@ -9602,7 +9602,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 753,
+  "buildNumber": 754,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lucas Boyé (injuryWatch)",
@@ -9668,7 +9668,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Smackers Live updated — 25 hit, 6 trending up, 8 trending down, 37 off-radar. As of ~2:54 PM ET check — NFL Q3 wave: CAR 31–13 CIN HALFTIME (Tremble TD 0:07 Q2), JAX 13–3 HOU HALFTIME (Fairbairn 59-yd FG), ATL 7–7 WAS Q3 (Pitts TD; London out concussion, Daniels back in, Croskey-Merritt cleared), TB 10–6 NO Q3 (Smyth 47-yd FG after Mayfield INT), GB 14–7 MIA Q3, PIT 10–7 BAL Q3, CLE 10–0 NYG Q3, TEN 20–7 IND Q3; PHI 3–1 BOS end P2; Schalke 1–1 Gladbach ~65'",
+  "releaseNotes": "Smackers Live updated — 27 hit, 6 trending up, 8 trending down, 42 off-radar. As of ~3:21 PM ET check — NO 18–17 TB late Q3 (Olave 65-yd TD + Estimé 46-yd TD flip it), NYG 14–10 CLE Q4 (Tracy TD), ATL 14–14 WAS Q4 (Dotson TD ties), CAR 38–13 CIN Q3 (Hubbard 2nd TD), GB 21–7 MIA Q4 (Jacobs TD), TEN 20–14 IND Q3 (McGowan 57-yd TD), JAX 13–3 HOU Q3, PIT 10–7 BAL late Q3; PHI 3–1 BOS P3 ~9:45 left; Real Madrid 1–0 at Deportivo ~20' (Mbappé pen — 🔥 scorer hit), Napoli 1–0 at Atalanta ~34' (Højlund), Schalke 1–1 Gladbach 90+1'",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 4 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20584,11 +20584,11 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~2:54 PM ET check — NFL Q3 wave: CAR 31–13 CIN HALFTIME (Tremble TD 0:07 Q2), JAX 13–3 HOU HALFTIME (Fairbairn 59-yd FG), ATL 7–7 WAS Q3 (Pitts TD; London out concussion, Daniels back in, Croskey-Merritt cleared), TB 10–6 NO Q3 (Smyth 47-yd FG after Mayfield INT), GB 14–7 MIA Q3, PIT 10–7 BAL Q3, CLE 10–0 NYG Q3, TEN 20–7 IND Q3; PHI 3–1 BOS end P2; Schalke 1–1 Gladbach ~65'",
+  "asOfLabel": "As of ~3:21 PM ET check — NO 18–17 TB late Q3 (Olave 65-yd TD + Estimé 46-yd TD flip it), NYG 14–10 CLE Q4 (Tracy TD), ATL 14–14 WAS Q4 (Dotson TD ties), CAR 38–13 CIN Q3 (Hubbard 2nd TD), GB 21–7 MIA Q4 (Jacobs TD), TEN 20–14 IND Q3 (McGowan 57-yd TD), JAX 13–3 HOU Q3, PIT 10–7 BAL late Q3; PHI 3–1 BOS P3 ~9:45 left; Real Madrid 1–0 at Deportivo ~20' (Mbappé pen — 🔥 scorer hit), Napoli 1–0 at Atalanta ~34' (Højlund), Schalke 1–1 Gladbach 90+1'",
   "counts": {
-   "hit": 25,
-   "offRadar": 37,
-   "overperforming": 8,
+   "hit": 27,
+   "offRadar": 42,
+   "overperforming": 12,
    "trendingDown": 8,
    "trendingUp": 6
   },
@@ -20672,57 +20672,89 @@
    {
     "game": "CIN @ CAR",
     "sport": "football",
-    "state": "CAR 31–13 CIN · HALFTIME · McMillan 2 TDs · Hubbard TD · Tremble 5-yd TD Q2 0:07 · Higgins TD · McPherson 2 FGs"
+    "state": "CAR 38–13 CIN · Q3 4:04 feed · Hubbard 2 TDs (14-yd Q3 8:37) · McMillan 2 TDs · Tremble TD · Higgins TD"
    },
    {
     "game": "MIA @ GB",
     "sport": "football",
-    "state": "GB 14–7 MIA · Q3 8:57 feed · Love 12-yd rush TD · Coleman Jr. 38-yd TD · Brooks 11-yd receiving TD"
+    "state": "GB 21–7 MIA · Q4 13:35 feed · Jacobs 1-yd rush TD Q4 13:41 · Love 12-yd rush TD · Coleman Jr. 38-yd TD · Brooks 11-yd TD"
    },
    {
     "game": "JAX @ HOU",
     "sport": "football",
-    "state": "JAX 13–3 HOU · HALFTIME · Little 2 FGs · Tuten 4-yd rush TD · Fairbairn 59-yd FG Q2 0:11"
+    "state": "JAX 13–3 HOU · Q3 4:30 feed · Little 2 FGs · Tuten 4-yd rush TD · Fairbairn 59-yd FG Q2 0:11"
    },
    {
     "game": "CLE @ NYG",
     "sport": "football",
-    "state": "CLE 10–0 NYG · Q3 6:40 feed, NYG 4th & 2 at CLE 16 · Rocket Sanders TD · Tytus Howard questionable (knee)"
+    "state": "NYG 14–10 CLE · Q4 12:48 feed · Tracy 13-yd rush TD Q4 12:55 · Skattebo TD Q3 · Rocket Sanders TD · Campbell questionable (ankle), Howard out — neither carded"
    },
    {
     "game": "BAL @ PIT",
     "sport": "football",
-    "state": "PIT 10–7 BAL · Q3 10:57 feed · Rudolph 6-yd rush TD · Henry 12-yd rush TD · Badgley 29-yd FG"
+    "state": "PIT 10–7 BAL · Q3 1:17 feed · Rudolph 6-yd rush TD · Henry 12-yd rush TD · Dowdle fumble recovered by BAL late Q3"
    },
    {
     "game": "NO @ TB",
     "sport": "football",
-    "state": "TB 10–6 NO · Q3 9:36 feed · Sean Tucker TD · Smyth 47-yd FG Q3 after Mayfield INT"
+    "state": "NO 18–17 TB · Q3 1:13 feed · Olave 65-yd TD Q3 1:24 · Estimé 46-yd rush TD Q3 4:09 · Tucker 2 TDs · both NO 2-pt tries failed"
    },
    {
     "game": "IND @ TEN",
     "sport": "football",
-    "state": "TEN 20–7 IND · Q3 13:20 feed · Ayomanor TD + Helm TD + Slye 2 FGs · Richardson 2-yd rush TD"
+    "state": "TEN 20–14 IND · Q3 2:12 feed · McGowan 57-yd rush TD Q3 2:26 · Ayomanor + Helm TDs · Richardson 2-yd rush TD · Tate OUT ankle (not carded)"
    },
    {
     "game": "ATL @ WAS",
     "sport": "football",
-    "state": "ATL 7–7 WAS · Q3 ~5:54 feed · Burks 13-yd TD · Pitts 7-yd TD Q3 · London OUT (concussion, not carded) · Daniels back in"
+    "state": "ATL 14–14 WAS · Q4 13:51 feed · Dotson 15-yd TD Q3 1:05 ties it · Styles 57-yd fumble-return TD · Pitts TD · Dalton INT early Q4 · London OUT (concussion, not carded)"
    },
    {
     "game": "PHI @ BOS",
     "sport": "hockey",
-    "state": "PHI 3–1 BOS · end P2 · Cates 2 goals · McAvoy BOS goal · PHI P2 scorer unverified"
+    "state": "PHI 3–1 BOS · P3 9:45 left feed · Cates 2 goals · Dvorak P2 goal · McAvoy BOS goal"
    },
    {
     "game": "Schalke vs Borussia Mönchengladbach",
     "sport": "soccer",
-    "state": "Schalke 1–1 Gladbach · ~65' feed · Hwang Hee-chan 30' · Kleindienst 50'"
+    "state": "Schalke 1–1 Gladbach · 90+1' feed (not final) · Hwang Hee-chan 30' · Kleindienst 50'"
+   },
+   {
+    "game": "Atalanta vs Napoli",
+    "sport": "soccer",
+    "state": "Napoli 1–0 Atalanta · ~34' feed · Højlund 14'"
+   },
+   {
+    "game": "Deportivo La Coruña vs Real Madrid",
+    "sport": "soccer",
+    "state": "Real Madrid 1–0 Deportivo · ~20' feed · Mbappé penalty goal 20' (🔥 anytime scorer hit)"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
   "sections": {
    "hit": [
+    {
+     "context": "Daily 🔥 anytime scorer hits early from the spot; Real STRONG read live and on track. Analyst tier, uncalibrated.",
+     "game": "Deportivo La Coruña vs Real Madrid",
+     "pct": 100,
+     "player": "Kylian Mbappé",
+     "prop": "Anytime goalscorer 🔥",
+     "section": "Smackers Daily / Soccer 🔥",
+     "sport": "soccer",
+     "stat": "Penalty goal 20' · Real Madrid 1–0 Deportivo ~20'",
+     "team": "Real Madrid"
+    },
+    {
+     "context": "Carded scorer candidate on the soccer board (25–30% analyst estimate) scores the opener at Atalanta — hit, not off-radar. Krstović STRONG Atalanta read now chasing.",
+     "game": "Atalanta vs Napoli",
+     "pct": 100,
+     "player": "Rasmus Højlund",
+     "prop": "Anytime goalscorer (carded candidate 25–30%)",
+     "section": "Soccer scorer board",
+     "sport": "soccer",
+     "stat": "Goal 14' · Napoli 1–0 Atalanta ~19'",
+     "team": "Napoli"
+    },
     {
      "context": "Ünal was downgraded pregame (bench, scorer dead as starter) yet came on and won it with a stoppage-time penalty — carded scorer, not off-radar.",
      "game": "Getafe vs Levante",
@@ -21000,6 +21032,66 @@
    ],
    "offRadar": [
     {
+     "context": "Go-ahead fourth-quarter score caps the Giants' second-half flip; verified NOT in data.json pregame pool.",
+     "game": "CLE @ NYG",
+     "player": "Tyrone Tracy Jr.",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "13-yd rush TD Q4 12:55 · NYG 14–10 CLE Q4",
+     "team": "NYG"
+    },
+    {
+     "context": "Game-tying touchdown from Dalton late Q3 after London's concussion exit; verified NOT in data.json pregame pool.",
+     "game": "ATL @ WAS",
+     "player": "Jahan Dotson",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "15-yd TD catch Q3 1:05 · ATL 14–14 WAS Q4",
+     "team": "ATL"
+    },
+    {
+     "context": "Backup RB breaks the Saints back into it with a 46-yard score (51 rush yd on 2 carries per live blog); verified NOT in data.json pregame pool.",
+     "game": "NO @ TB",
+     "player": "Audric Estimé",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "46-yd rush TD Q3 4:09 · NO 18–17 TB late Q3",
+     "team": "NO"
+    },
+    {
+     "context": "Styles scoops Bijan Robinson fumble (forced by Amik Robertson) and returns it 57 yards — verified NOT in data.json pregame pool. Bijan leg not dead, fumble only.",
+     "game": "ATL @ WAS",
+     "player": "Sonny Styles",
+     "prop": "Defensive TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "57-yd fumble-return TD Q3 · WAS 14–7 ATL late Q3",
+     "team": "WAS"
+    },
+    {
+     "context": "Skattebo finishes the NYG opening second-half drive — verified NOT in data.json pregame pool.",
+     "game": "CLE @ NYG",
+     "player": "Cam Skattebo",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "Rush TD Q3 5:52 · CLE 10–7 NYG Q3",
+     "team": "NYG"
+    },
+    {
+     "context": "Dvorak verified as the PHI P2 scorer (unverified at prior check) — NOT in data.json pregame pool.",
+     "game": "PHI @ BOS",
+     "player": "Christian Dvorak",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "P2 goal · PHI 3–1 BOS early P3",
+     "team": "PHI"
+    },
+    {
      "context": "From Andy Dalton, tied it after London (concussion, out) exited — verified NOT in data.json pregame pool",
      "game": "ATL @ WAS",
      "player": "Kyle Pitts Sr.",
@@ -21100,13 +21192,13 @@
      "team": "CIN"
     },
     {
-     "context": "Cates scored both PHI P1 goals — verified NOT in data.json pregame pool. PHI added a P2 goal (scorer unverified in feed); McAvoy scored for BOS.",
+     "context": "Cates scored both PHI P1 goals — verified NOT in data.json pregame pool. Dvorak added the P2 goal; McAvoy scored for BOS.",
      "game": "PHI @ BOS",
      "player": "Noah Cates",
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "2 goals P1 · PHI 3–1 BOS end P2",
+     "stat": "2 goals P1 · PHI 3–1 BOS early P3",
      "team": "PHI"
     },
     {
@@ -21367,16 +21459,6 @@
      "team": "WAS"
     },
     {
-     "context": "Late-Q2 score extending Carolina's lead, then the 32-yard run that set up Tremble's TD before the half; verified not in data.json pregame pool",
-     "game": "CIN @ CAR",
-     "player": "Chuba Hubbard",
-     "prop": "Anytime TD (not carded)",
-     "section": "Not carded pregame",
-     "sport": "football",
-     "stat": "3-yd rushing TD Q2 2:37 + 32-yd run to CIN 5 · CAR 31–13 CIN HALFTIME",
-     "team": "CAR"
-    },
-    {
      "context": "Go-ahead late-Q2 score from Jordan Love; verified not in data.json pregame pool",
      "game": "MIA @ GB",
      "player": "Chris Brooks",
@@ -21389,13 +21471,53 @@
    ],
    "overperforming": [
     {
+     "context": "Explosive 57-yard score cuts a 20–7 deficit to one possession; Edge pool player, not off-radar.",
+     "game": "IND @ TEN",
+     "player": "Seth McGowan",
+     "prop": "Rushing (Edge)",
+     "section": "Edge",
+     "sport": "football",
+     "stat": "57-yd rush TD Q3 2:26 · TEN 20–14 IND late Q3",
+     "team": "IND"
+    },
+    {
+     "context": "Lab rushing leg finds the end zone early Q4 to make it a two-score game; TD itself was not a carded prop line claimed here.",
+     "game": "MIA @ GB",
+     "player": "Josh Jacobs",
+     "prop": "Rushing (Lab)",
+     "section": "Lab",
+     "sport": "football",
+     "stat": "1-yd rush TD Q4 13:41 · GB 21–7 MIA Q4",
+     "team": "GB"
+    },
+    {
+     "context": "Second TD stretches the rout; All-Star/Q1 pool player (moved out of off-radar this check after pool re-verification).",
+     "game": "CIN @ CAR",
+     "player": "Chuba Hubbard",
+     "prop": "Rushing / Anytime TD",
+     "section": "All-Star / Q1",
+     "sport": "football",
+     "stat": "2 rushing TDs (3 yd Q2 + 14 yd Q3 8:37) · CAR 38–13 CIN Q3",
+     "team": "CAR"
+    },
+    {
+     "context": "Go-ahead 65-yard touchdown from Rattler flips a 17–6 deficit; Q1-carded receiver now the Saints' live standout. No full-game carded line claimed.",
+     "game": "NO @ TB",
+     "player": "Chris Olave",
+     "prop": "Receiving (Q1-carded rec yards)",
+     "section": "Q1",
+     "sport": "football",
+     "stat": "65-yd TD catch Q3 1:24 · NO 18–17 TB late Q3",
+     "team": "NO"
+    },
+    {
      "context": "McMillan again — second Q1 touchdown (36 yd) after the 56-yarder; 171 receiving yards by halftime. Higgins answered for CIN, Tremble added a late-Q2 TD. Projection-only pregame, now the early slate's standout.",
      "game": "CIN @ CAR",
      "player": "Tetairoa McMillan",
      "prop": "Receiving (projection only pregame)",
      "section": "Q1 projection table (not a carded prop)",
      "sport": "football",
-     "stat": "2 TDs Q1 (56 yd + 36 yd) · 5 rec/171 yd at half · CAR 31–13 CIN HALFTIME",
+     "stat": "2 TDs Q1 (56 yd + 36 yd) · 5 rec/171 yd at half · CAR 38–13 CIN Q3",
      "team": "CAR"
     },
     {
@@ -21465,13 +21587,13 @@
      "team": "Monza"
     },
     {
-     "context": "Started with Bucky Irving inactive (dynamic-adjustment note); no carded prop line claimed",
+     "context": "Started with Bucky Irving inactive (dynamic-adjustment note) and has both TB TDs — overperforming vs starter-note status; Saints have since flipped the game with Estimé + Olave TDs. No carded prop line claimed.",
      "game": "NO @ TB",
      "player": "Sean Tucker",
      "prop": "Anytime TD",
      "section": "Starter note — Irving inactive",
      "sport": "football",
-     "stat": "TD Q2 · TB 10–6 NO Q3",
+     "stat": "2 TDs (2nd Q3 7:02) · TB now trails NO 18–17 late Q3",
      "team": "TB"
     }
    ],
@@ -21610,19 +21732,19 @@
      "team": "Crystal Palace"
     },
     {
-     "context": "PHI 3–1 BOS through two periods; McAvoy was in pregame pool (injury-watch downgrade), not off-radar",
+     "context": "PHI 3–1 BOS into P3; McAvoy was in pregame pool (injury-watch downgrade), not off-radar.",
      "game": "PHI @ BOS",
      "player": "Charlie McAvoy",
      "prop": "Goal (P1)",
      "section": "Ice pregame pool",
      "sport": "hockey",
-     "stat": "BOS goal P1 · PHI 3–1 BOS end P2",
+     "stat": "BOS goal P1 · PHI 3–1 BOS early P3",
      "team": "BOS"
     }
    ]
   },
-  "source": "Live score/events via Sportradar at the ~2:54 PM ET check: NFL — CAR 31–13 CIN HALFTIME (Bryce Young 5-yd TD to Tommy Tremble Q2 0:07; McMillan 2 TDs/171 rec yd per halftime report; Hubbard TD + 32-yd run to set it up), JAX 13–3 HOU HALFTIME (Ka'imi Fairbairn 59-yd FG Q2 0:11; Tuten TD), ATL 7–7 WAS Q3 ~5:54 (Kyle Pitts Sr. 7-yd TD from Andy Dalton Q3 6:00; Drake London ruled OUT concussion — verified NOT in data.json pregame pool; Jayden Daniels briefly out then returned, Jacory Croskey-Merritt concussion check cleared to return — no carded leg dead), TB 10–6 NO Q3 ~9:36 (Charlie Smyth 47-yd FG Q3 12:01 after Quincy Riley INT of Baker Mayfield), GB 14–7 MIA Q3 8:57, PIT 10–7 BAL Q3 10:57, CLE 10–0 NYG Q3 6:40 (NYG driving, 4th & 2 at CLE 16 at feed), TEN 20–7 IND Q3 13:20. PHI 3–1 BOS end of P2 (Cates 2 P1 goals, McAvoy BOS goal; PHI P2 scorer still unverified, not named). Schalke 1–1 Gladbach ~65' (Hwang Hee-chan 30', Tim Kleindienst 50'). Earlier soccer/hockey finals unchanged. NBA/college and Atalanta–Napoli / Deportivo–Real Madrid later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Pitts and Tremble verified NOT in data.json pregame pool (off-radar); Tuten, Henry likewise; Ünal was a downgraded carded scorer (bench) who scored the winner; Rudolph/Richardson appear only as verified-starter notes, no carded prop row; Hwang/Kleindienst analysis mentions only, no carded scorer row (off-radar).",
-  "updatedAt": "2026-12-20T14:54:00-05:00"
+  "source": "Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~3:21 PM ET check: NFL — NO 18–17 TB Q3 1:13 feed (Audric Estimé 46-yd rush TD Q3 4:09, 2-pt failed; Chris Olave 65-yd TD from Spencer Rattler Q3 1:24, 2-pt failed — Saints flip 17–6 deficit; Sean Tucker 2 TDs for TB), NYG 14–10 CLE Q4 12:48 (Tyrone Tracy Jr. 13-yd rush TD Q4 12:55; Skattebo TD Q3; Tyson Campbell questionable ankle, Tytus Howard out — neither carded), ATL 14–14 WAS Q4 13:51 (Jahan Dotson 15-yd TD from Andy Dalton Q3 1:05 ties it; Dalton then intercepted by Amik Robertson early Q4; Styles fumble-return TD + Pitts TD earlier; London OUT concussion, not carded), CAR 38–13 CIN Q3 4:04 feed (Chuba Hubbard 14-yd rush TD Q3 8:37, his 2nd TD; McMillan 2 TDs/171 rec yd at half), GB 21–7 MIA Q4 13:35 (Josh Jacobs 1-yd rush TD Q4 13:41; Love rush TD + Brooks TD earlier), TEN 20–14 IND Q3 2:12 (Seth McGowan 57-yd rush TD Q3 2:26; Richardson rush TD earlier; Tate OUT ankle, not carded), JAX 13–3 HOU Q3 4:30 (Tuten TD, Fairbairn 59-yd FG), PIT 10–7 BAL Q3 1:17 (Rudolph + Henry rush TDs; Rico Dowdle fumble recovered by BAL late Q3). PHI 3–1 BOS P3 9:45 left feed (Cates 2 P1 goals, Dvorak P2 goal, McAvoy BOS goal). Soccer: Real Madrid 1–0 at Deportivo ~20' (Kylian Mbappé penalty goal 20' — 🔥 anytime scorer HIT), Napoli 1–0 at Atalanta ~34' (Rasmus Højlund 14'), Schalke 1–1 Gladbach 90+1' (Hwang 30', Kleindienst 50' — not called final, clock still running at feed). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Estimé, Dotson, Tracy verified NOT in data.json pregame pool (off-radar); Olave was Q1-carded, Hubbard All-Star/Q1, Jacobs Lab, McGowan Edge, Mbappé Daily 🔥 — none of those labeled off-radar (Hubbard moved out of off-radar on this check). || Prior 3:06 PM check: Live score/events via Sportradar + team/NBC live blogs at the ~3:06 PM ET check: NFL — WAS 14–7 ATL Q3 1:45 feed (Sonny Styles 57-yd fumble-return TD after Amik Robertson forced Bijan Robinson fumble; Pitts TD tied it earlier Q3; London OUT concussion, not carded), TB 17–6 NO Q3 ~4:20 (Sean Tucker 1-yd rush TD Q3 7:02, his 2nd TD; Smyth FG after Mayfield INT), CLE 10–7 NYG Q3 (Cam Skattebo rush TD Q3 5:52 after McCarthy 4th-down conversion), CAR 31–13 CIN Q3 11:01, JAX 13–3 HOU Q3 11:26, GB 14–7 MIA Q3 4:54, PIT 10–7 BAL Q3 4:14, TEN 20–7 IND Q3 8:30 (Carnell Tate ruled OUT ankle — verified NOT in data.json pregame pool, no carded leg dead). PHI 3–1 BOS P3 17:16 feed (Cates 2 P1 goals, McAvoy BOS goal, Christian Dvorak P2 goal — scorer now verified). Soccer: Napoli 1–0 at Atalanta ~19' (Rasmus Højlund goal 14' — carded scorer candidate 25–30%, hit), Deportivo 0–0 Real Madrid ~4' (Mbappé shot saved 1'), Schalke 1–1 Gladbach ~77' (Hwang 30', Kleindienst 50'). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Styles, Skattebo, Dvorak verified NOT in data.json pregame pool (off-radar); Højlund was a carded scorer candidate (hit, not off-radar); Pitts/Tremble/Tuten/Henry likewise off-radar; Ünal downgraded carded scorer (bench) who scored the winner.",
+  "updatedAt": "2026-12-20T15:21:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -25205,5 +25327,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T14:54:33.393477-05:00"
+ "updatedAt": "2026-12-20T15:22:03.886005-05:00"
 }
