@@ -9561,7 +9561,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 745,
+  "buildNumber": 746,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lucas Boyé (injuryWatch)",
@@ -9622,7 +9622,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Smackers Live updated — 24 hit, 4 trending up, 9 trending down, 23 off-radar. As of ~1:41 PM ET check — Arsenal 3–2 Man Utd FINAL, Union 1–5 Hoffenheim FINAL, Genoa 0–2 Udinese ~82', Alavés 0–0 Elche ~51', Getafe 0–0 Levante ~48', Schalke 0–0 Gladbach ~9'; NFL end-Q1: CAR 14–7 CIN, TEN 14–0 IND, NO 3–0 TB, CLE 3–0 NYG, JAX 3–0 HOU; PHI 2–1 BOS P1 late",
+  "releaseNotes": "Smackers Live updated — 24 hit, 5 trending up, 9 trending down, 27 off-radar. As of ~2:00 PM ET check — NFL Q2: CAR 17–7 CIN, CLE 10–0 NYG, TB 7–3 NO, MIA 7–7 GB, WAS 7–0 ATL, TEN 14–0 IND, JAX 3–0 HOU, BAL 0–0 PIT; PHI 2–1 BOS end P1; Genoa 0–2 Udinese FINAL, Alavés 1–0 Elche ~68', Getafe 0–0 Levante ~65', Schalke 0–0 Gladbach ~26'",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 4 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20537,13 +20537,13 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:41 PM ET check — Arsenal 3–2 Man Utd FINAL, Union 1–5 Hoffenheim FINAL, Genoa 0–2 Udinese ~82', Alavés 0–0 Elche ~51', Getafe 0–0 Levante ~48', Schalke 0–0 Gladbach ~9'; NFL end-Q1: CAR 14–7 CIN, TEN 14–0 IND, NO 3–0 TB, CLE 3–0 NYG, JAX 3–0 HOU; PHI 2–1 BOS P1 late",
+  "asOfLabel": "As of ~2:00 PM ET check — NFL Q2: CAR 17–7 CIN, CLE 10–0 NYG, TB 7–3 NO, MIA 7–7 GB, WAS 7–0 ATL, TEN 14–0 IND, JAX 3–0 HOU, BAL 0–0 PIT; PHI 2–1 BOS end P1; Genoa 0–2 Udinese FINAL, Alavés 1–0 Elche ~68', Getafe 0–0 Levante ~65', Schalke 0–0 Gladbach ~26'",
   "counts": {
    "hit": 24,
-   "offRadar": 23,
-   "overperforming": 7,
+   "offRadar": 27,
+   "overperforming": 8,
    "trendingDown": 9,
-   "trendingUp": 4
+   "trendingUp": 5
   },
   "date": "2026-12-20",
   "games": [
@@ -20610,67 +20610,67 @@
    {
     "game": "Genoa vs Udinese",
     "sport": "soccer",
-    "state": "Genoa 0–2 Udinese · ~82' · Zarraga 68', Idrissa Gueye 77'"
+    "state": "Genoa 0–2 Udinese · FINAL · Zarraga 68', Idrissa Gueye 77'"
    },
    {
     "game": "Alavés vs Elche",
     "sport": "soccer",
-    "state": "Alavés 0–0 Elche · ~51' · disallowed-goal correction stands"
+    "state": "Alavés 1–0 Elche · ~68' · scorer unverified in feed"
    },
    {
     "game": "Getafe vs Levante",
     "sport": "soccer",
-    "state": "Getafe 0–0 Levante · ~48' · no goals yet"
+    "state": "Getafe 0–0 Levante · ~65' · no goals yet"
    },
    {
     "game": "CIN @ CAR",
     "sport": "football",
-    "state": "CAR 14–7 CIN · Q1 late · McMillan 56-yd + 36-yd TDs · Higgins TD"
+    "state": "CAR 17–7 CIN · Q2 ~11:07 · McMillan 2 TDs · Higgins TD · CAR FG"
    },
    {
     "game": "MIA @ GB",
     "sport": "football",
-    "state": "0–0 · Q1 late (~0:27 left at check)"
+    "state": "MIA 7–7 GB · Q2 ~9:18 · Love 12-yd rush TD · Coleman Jr. 38-yd TD"
    },
    {
     "game": "JAX @ HOU",
     "sport": "football",
-    "state": "JAX 3–0 HOU · Q1 late · Little 47-yd FG"
+    "state": "JAX 3–0 HOU · Q2 ~11:59 · Little 47-yd FG"
    },
    {
     "game": "CLE @ NYG",
     "sport": "football",
-    "state": "CLE 3–0 NYG · end Q1 · Szmyt 27-yd FG · Fannin 57-yd catch"
+    "state": "CLE 10–0 NYG · Q2 ~8:33 · Rocket Sanders TD · Fannin 57-yd catch · Tytus Howard knee re-injury"
    },
    {
     "game": "BAL @ PIT",
     "sport": "football",
-    "state": "0–0 · Q1 · ~3:51 left at check"
+    "state": "0–0 · Q2 early"
    },
    {
     "game": "NO @ TB",
     "sport": "football",
-    "state": "NO 3–0 TB · end Q1 · Smyth 27-yd FG"
+    "state": "TB 7–3 NO · Q2 ~10:19 · Sean Tucker TD · Smyth FG"
    },
    {
     "game": "IND @ TEN",
     "sport": "football",
-    "state": "TEN 14–0 IND · Q1 · Ayomanor TD + Helm 9-yd TD · Tate to locker room (ankle/limp)"
+    "state": "TEN 14–0 IND · Q2 start · Ayomanor TD + Helm TD · Tate to locker room (limp)"
    },
    {
     "game": "ATL @ WAS",
     "sport": "football",
-    "state": "0–0 · Q1 late (~0:50 left at check)"
+    "state": "WAS 7–0 ATL · Q2 ~5:15 · Burks 13-yd TD"
    },
    {
     "game": "PHI @ BOS",
     "sport": "hockey",
-    "state": "PHI 2–1 BOS · P1 · ~3:16 left · Cates 2 goals"
+    "state": "PHI 2–1 BOS · end P1 · Cates 2 goals · McAvoy BOS goal"
    },
    {
     "game": "Schalke vs Borussia Mönchengladbach",
     "sport": "soccer",
-    "state": "0–0 · ~9' · Kleindienst starts (limited), Machino bench"
+    "state": "0–0 · ~26'"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
@@ -21188,6 +21188,46 @@
      "sport": "soccer",
      "stat": "1 goal (90+4' winner) · Freiburg 2–1 FINAL",
      "team": "Freiburg"
+    },
+    {
+     "context": "CLE 10–0 NYG Q2; verified not in data.json pregame pool",
+     "game": "CLE @ NYG",
+     "player": "Raheim Sanders",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "Rushing TD Q2",
+     "team": "CLE"
+    },
+    {
+     "context": "GB tied 7–7 Q2; verified not in data.json pregame pool",
+     "game": "MIA @ GB",
+     "player": "Jordan Love",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "12-yd rushing TD Q2",
+     "team": "GB"
+    },
+    {
+     "context": "From Malik Willis, tied 7–7; verified not in data.json pregame pool",
+     "game": "MIA @ GB",
+     "player": "Kevin Coleman Jr.",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "38-yd receiving TD Q2",
+     "team": "MIA"
+    },
+    {
+     "context": "From Jayden Daniels, WAS 7–0; verified not in data.json pregame pool",
+     "game": "ATL @ WAS",
+     "player": "Treylon Burks",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "13-yd receiving TD Q2",
+     "team": "WAS"
     }
    ],
    "overperforming": [
@@ -21266,6 +21306,16 @@
      "sport": "soccer",
      "stat": "1 goal (28') · Monza 2–1 FINAL",
      "team": "Monza"
+    },
+    {
+     "context": "Started with Bucky Irving inactive (dynamic-adjustment note); no carded prop line claimed",
+     "game": "NO @ TB",
+     "player": "Sean Tucker",
+     "prop": "Anytime TD",
+     "section": "Starter note — Irving inactive",
+     "sport": "football",
+     "stat": "TD Q2, TB leads 7–3",
+     "team": "TB"
     }
    ],
    "trendingDown": [
@@ -21401,11 +21451,21 @@
      "sport": "soccer",
      "stat": "1 assist (18') · Palace 2–2 FINAL",
      "team": "Crystal Palace"
+    },
+    {
+     "context": "PHI 2–1 BOS at intermission; McAvoy was in pregame pool (injury-watch downgrade), not off-radar",
+     "game": "PHI @ BOS",
+     "player": "Charlie McAvoy",
+     "prop": "Goal (P1)",
+     "section": "Ice pregame pool",
+     "sport": "hockey",
+     "stat": "BOS goal, 3:16 left P1",
+     "team": "BOS"
     }
    ]
   },
-  "source": "Live score/events via Sportradar, Bleacher Report scoreboard, NESN (PHI@BOS) and Football Italia (Genoa) at the ~1:41 PM ET check: Arsenal 3–2 Man Utd FINAL (Tzolis 7', Hincapié 32', Havertz 49'; Bruno Fernandes pen 45+4'/53'); Union Berlin 1–5 Hoffenheim FINAL; Genoa 0–2 Udinese ~82' (Zarraga 68', Idrissa Gueye 77'); Alavés 0–0 Elche ~51' (26'/30' goal disallowed, HT correction stands); Getafe 0–0 Levante ~48'; Schalke 0–0 Gladbach ~9'. NFL Q1/end-Q1: CAR 14–7 CIN (McMillan 56-yd + 36-yd TDs, Higgins TD reply), TEN 14–0 IND (Ayomanor + Helm TDs; Carnell Tate to locker room limping ~1:35 PM ET, return unknown — projection-table name only, no carded prop found), NO 3–0 TB end Q1 (Smyth 27-yd FG), CLE 3–0 NYG end Q1 (Szmyt 27-yd FG, Fannin 57-yd catch), JAX 3–0 HOU Q1 late, MIA 0–0 GB, ATL 0–0 WAS, BAL 0–0 PIT all scoreless late Q1. PHI 2–1 BOS P1 ~3:16 left (Noah Cates both PHI goals; BOS scorer not verified in feed, not named). Earlier finals unchanged. NBA and college later today; Atalanta–Napoli / Deportivo–Real Madrid later. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:29 PM ET update; no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-20T13:41:31-05:00"
+  "source": "Live score/events via Sportradar, USA Today Wire live blogs, NESN/Boston Hockey Insider (PHI@BOS) at the ~2:00 PM ET check: NFL Q2 — CAR 17–7 CIN (~11:07 left, Panthers FG added), CLE 10–0 NYG (~8:33, Raheim 'Rocket' Sanders TD; Tytus Howard re-injured knee ~1:53 PM ET), TB 7–3 NO (~10:19, Sean Tucker TD), MIA 7–7 GB (~9:18, Jordan Love 12-yd rush TD, Kevin Coleman Jr. 38-yd TD from Malik Willis), WAS 7–0 ATL (~5:15, Treylon Burks 13-yd TD from Jayden Daniels), TEN 14–0 IND (Q2 start), JAX 3–0 HOU (~11:59), BAL 0–0 PIT (Q2 early). PHI 2–1 BOS end P1/intermission (Cates 2 goals; Charlie McAvoy BOS goal at 3:16 left P1). Genoa 0–2 Udinese FINAL (Zarraga 68', Idrissa Gueye 77'); Alavés 1–0 Elche ~68' (scorer not verified in feed, not named); Getafe 0–0 Levante ~65'; Schalke 0–0 Gladbach ~26'. Earlier finals unchanged. NBA/college and Atalanta–Napoli / Deportivo–Real Madrid later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:29 PM ET update; no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-20T14:00:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -24988,5 +25048,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T13:46:10.978963-05:00"
+ "updatedAt": "2026-12-20T13:57:38.743076-05:00"
 }
