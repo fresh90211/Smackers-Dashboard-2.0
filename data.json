@@ -7617,7 +7617,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 724,
+  "buildNumber": 725,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Igor Matanović (injuryWatch)",
@@ -7668,7 +7668,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + J. Meyers rec yards o32.5 + C. Otton rec yards o33.5 = <b>+1581</b>, joint 0.682 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Smackers Live updated — 5 hit, 3 trending up, 4 trending down, 4 off-radar. As of ~9:14 AM ET check — Rayo 3–1 Málaga (52'; Pedrosa 50', De Frutos 52'), OTT 2–0 CHI end P1, 9 AM soccer wave all 0–0 (~11'), Bologna 3–1 Fiorentina FINAL",
+  "releaseNotes": "Smackers Live updated — 8 hit, 4 trending up, 7 trending down, 6 off-radar. As of ~9:54 AM ET check — Rayo 3–2 Málaga (90+2'; Niño brace 3'/82'), OTT 3–0 CHI late P2 (Amadio), 9 AM soccer wave at halftime (Palace 2–0 at Sunderland, Brighton 1–0, Forest 1–0, Torino 1–0, Venezia 1–1 Monza), Freiburg 1–0 Stuttgart (~22')",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -16421,30 +16421,45 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~9:14 AM ET check — Rayo 3–1 Málaga (52'; Pedrosa 50', De Frutos 52'), OTT 2–0 CHI end P1, 9 AM soccer wave all 0–0 (~11'), Bologna 3–1 Fiorentina FINAL",
+  "asOfLabel": "As of ~9:54 AM ET check — Rayo 3–2 Málaga (90+2'; Niño brace 3'/82'), OTT 3–0 CHI late P2 (Amadio), 9 AM soccer wave at halftime (Palace 2–0 at Sunderland, Brighton 1–0, Forest 1–0, Torino 1–0, Venezia 1–1 Monza), Freiburg 1–0 Stuttgart (~22')",
   "counts": {
-   "hit": 5,
-   "offRadar": 4,
-   "overperforming": 2,
-   "trendingDown": 4,
-   "trendingUp": 3
+   "hit": 8,
+   "offRadar": 6,
+   "overperforming": 6,
+   "trendingDown": 7,
+   "trendingUp": 4
   },
   "date": "2026-12-20",
   "games": [
    {
     "game": "Rayo Vallecano vs Málaga",
     "sport": "soccer",
-    "state": "Rayo 3–1 Málaga · 52' · Niño 3', Herrero OG 23', Pedrosa 50', De Frutos 52'"
+    "state": "Rayo 3–2 Málaga · 90+2' · Niño 3'/82', Herrero OG 23', Pedrosa 50', De Frutos 52'"
    },
    {
     "game": "OTT @ CHI",
     "sport": "hockey",
-    "state": "OTT 2–0 CHI · end P1 (Düsseldorf) · Spence + Batherson (PP) · SOG 8–6 OTT · Bedard/Kane/Eklund OUT"
+    "state": "OTT 3–0 CHI · late P2 (Düsseldorf) · Spence, Batherson (PP), Amadio · Ullmark 10/10 · Bedard/Kane/Eklund OUT"
    },
    {
-    "game": "9:00 AM ET wave",
+    "game": "Sunderland vs Crystal Palace",
     "sport": "soccer",
-    "state": "All 0–0 ~11' · Sunderland–Palace, Brighton–Ipswich, Forest–Everton, Torino–Cagliari, Venezia–Monza"
+    "state": "Sunderland 0–2 Palace · HT · Osorio 18' + 45+3'"
+   },
+   {
+    "game": "Brighton vs Ipswich / Forest vs Everton",
+    "sport": "soccer",
+    "state": "Brighton 1–0 Ipswich HT (Gomez 35') · Forest 1–0 Everton HT (Ndoye)"
+   },
+   {
+    "game": "Torino vs Cagliari / Venezia vs Monza",
+    "sport": "soccer",
+    "state": "Torino 1–0 Cagliari HT (Mandragora) · Venezia 1–1 Monza HT (Adams 21', Akinsanmiro 28')"
+   },
+   {
+    "game": "Freiburg vs Stuttgart",
+    "sport": "soccer",
+    "state": "Freiburg 1–0 Stuttgart · ~22' · Suzuki 16' · Matanović bench"
    },
    {
     "game": "Fiorentina vs Bologna",
@@ -16452,7 +16467,7 @@
     "state": "BOL 3–1 FIO · FINAL · Pellegrino 12', Darmian 51', Piccoli pen 66', Odgaard 87' · FIO 10 men"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Rayo scored twice in two minutes after halftime to flip the win-by-2 read live; Ottawa carries a 2–0 lead into the first intermission.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Niño's late second goal put Rayo's win-by-2 read on the ropes at 3–2; Osorio has both Palace goals at Sunderland; Ottawa is cruising 3–0 late in P2.",
   "sections": {
    "hit": [
     {
@@ -16489,18 +16504,18 @@
      "team": "Fiorentina vs Bologna"
     },
     {
-     "context": "Carded LEAN anytime scorer (weakest LEAN on the board, away dog) scored three minutes in — Rayo have since flipped it 3–1 by 52'.",
+     "context": "Carded LEAN anytime scorer (weakest LEAN on the board, away dog) scored three minutes in and again at 82' — brace has Málaga within one at 3–2 late.",
      "game": "Rayo Vallecano vs Málaga",
      "pct": 100,
      "player": "Adrián Niño",
      "prop": "Anytime goalscorer (LEAN)",
      "section": "Soccer high-conviction / scorers board",
      "sport": "soccer",
-     "stat": "1 goal (3')",
+     "stat": "2 goals (3', 82')",
      "team": "Málaga"
     },
     {
-     "context": "Carded scorer candidate at ~25–30% analyst est. scored Rayo's third two minutes after Pedrosa put them ahead — 3–1 at 52'.",
+     "context": "Carded scorer candidate at ~25–30% analyst est. scored Rayo's third at 52'; Niño's 82' second has cut it to 3–2 at 90+2'.",
      "game": "Rayo Vallecano vs Málaga",
      "pct": 100,
      "player": "Jorge De Frutos",
@@ -16509,6 +16524,39 @@
      "sport": "soccer",
      "stat": "1 goal (52')",
      "team": "Rayo Vallecano"
+    },
+    {
+     "context": "Carded scorer candidate at 25–30% analyst est. opened the scoring at 16' (Kübler assist) with Matanović benched — Freiburg 1–0 at ~22'.",
+     "game": "Freiburg vs Stuttgart",
+     "pct": 100,
+     "player": "Yuito Suzuki",
+     "prop": "Anytime goalscorer",
+     "section": "Soccer scorers board",
+     "sport": "soccer",
+     "stat": "1 goal (16')",
+     "team": "Freiburg"
+    },
+    {
+     "context": "Carded scorer candidate at 20–25% analyst est., lone striker after Adorante/Yeboah XI news, scored the 21' opener; Akinsanmiro equalized — 1–1 at HT.",
+     "game": "Venezia vs Monza",
+     "pct": 100,
+     "player": "A. Adams",
+     "prop": "Anytime goalscorer",
+     "section": "Soccer scorers board",
+     "sport": "soccer",
+     "stat": "1 goal (21')",
+     "team": "Venezia"
+    },
+    {
+     "context": "Both teams scored inside 28 minutes — the capped BTTS lean cashed before halftime; draw read also live at 1–1.",
+     "game": "Venezia vs Monza",
+     "pct": 100,
+     "player": "BTTS YES",
+     "prop": "BTTS LEAN YES (capped)",
+     "section": "Soccer BTTS / draw watch",
+     "sport": "soccer",
+     "stat": "1–1 HT · Akinsanmiro 28'",
+     "team": "Venezia vs Monza"
     }
    ],
    "offRadar": [
@@ -16555,6 +16603,28 @@
      "sport": "soccer",
      "stat": "1 goal (50')",
      "team": "Rayo Vallecano"
+    },
+    {
+     "context": "Scored Forest's first-half goal for 1–0 over Everton at HT; verified not in today's pregame pool in data.json.",
+     "game": "Nottingham Forest vs Everton",
+     "pct": 100,
+     "player": "Dan Ndoye",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal · HT",
+     "team": "Nottingham Forest"
+    },
+    {
+     "context": "Scored Ottawa's third late in P2 (assist Zetterlund/Greig) for 3–0 in Düsseldorf. No Dec 20 Ice scout yet, so not carded pregame.",
+     "game": "OTT @ CHI",
+     "pct": 100,
+     "player": "Michael Amadio",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "1 goal · late P2",
+     "team": "OTT"
     }
    ],
    "overperforming": [
@@ -16579,6 +16649,50 @@
      "sport": "soccer",
      "stat": "1 goal (87') · FINAL",
      "team": "Bologna"
+    },
+    {
+     "context": "Carded only as an assist candidate (3 assists); has both Palace goals at Sunderland by halftime — the morning's biggest overperformer.",
+     "game": "Sunderland vs Crystal Palace",
+     "pct": 100,
+     "player": "Darío Osorio",
+     "prop": "Anytime goalscorer (assist candidate carded)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "2 goals (18', 45+3') · HT",
+     "team": "Crystal Palace"
+    },
+    {
+     "context": "Carded as a top assist candidate (4 assists); his 35' volley has Brighton 1–0 up on Ipswich at HT.",
+     "game": "Brighton vs Ipswich Town",
+     "pct": 100,
+     "player": "Gomez",
+     "prop": "Anytime goalscorer (assist candidate carded)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "1 goal (35') · HT",
+     "team": "Brighton"
+    },
+    {
+     "context": "Carded as an assist candidate (2 assists); scored Torino's first-half goal for 1–0 over Cagliari at HT — carded scorers Adams/Simeone still goalless.",
+     "game": "Torino vs Cagliari",
+     "pct": 100,
+     "player": "Rolando Mandragora",
+     "prop": "Anytime goalscorer (assist candidate carded)",
+     "section": "Soccer assists board",
+     "sport": "soccer",
+     "stat": "1 goal · HT",
+     "team": "Torino"
+    },
+    {
+     "context": "In the XI only after Dany Mota dropped out; equalized at 28' (Hainaut assist) — not carded as a scorer pregame.",
+     "game": "Venezia vs Monza",
+     "pct": 100,
+     "player": "Ebenezer Akinsanmiro",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "1 goal (28') · HT",
+     "team": "Monza"
     }
    ],
    "trendingDown": [
@@ -16603,13 +16717,13 @@
      "team": "Bologna"
     },
     {
-     "context": "Carded HIGH saves, but his 23' own goal gifted Rayo the equalizer and Rayo scored twice more right after halftime — 3–1 down at 52'.",
+     "context": "Carded HIGH saves, but his 23' own goal gifted Rayo the equalizer and Rayo scored twice more right after halftime.",
      "game": "Rayo Vallecano vs Málaga",
      "player": "Alfonso Herrero",
      "prop": "Goalkeeper saves (HIGH)",
      "section": "Soccer GK saves",
      "sport": "soccer",
-     "stat": "Own goal 23' · 3 conceded · 3 saves at 52' feed",
+     "stat": "Own goal 23' · 3 conceded · 3–2 at 90+2'",
      "team": "Málaga"
     },
     {
@@ -16621,6 +16735,36 @@
      "sport": "soccer",
      "stat": "No goal · 3 shots (2 on target) at 52' feed",
      "team": "Rayo Vallecano"
+    },
+    {
+     "context": "Was live on the exact margin at 3–1; Niño's 82' second goal cut it to one — needs a late Rayo goal in stoppage time.",
+     "game": "Rayo Vallecano vs Málaga",
+     "player": "Rayo win-by-2",
+     "prop": "Win by 2+ (LEAN)",
+     "section": "Soccer win-by-2 board",
+     "sport": "soccer",
+     "stat": "3–2 at 90+2' · margin 1",
+     "team": "Rayo Vallecano"
+    },
+    {
+     "context": "Carded top scorer candidate (35–40% XI-conditional) goalless at HT — both Palace goals belong to Osorio.",
+     "game": "Sunderland vs Crystal Palace",
+     "player": "Jean-Philippe Mateta",
+     "prop": "Anytime goalscorer",
+     "section": "Soccer scorers board",
+     "sport": "soccer",
+     "stat": "No goal · Palace 2–0 HT",
+     "team": "Crystal Palace"
+    },
+    {
+     "context": "STRONG scorer read (40–45% analyst est.) goalless at HT; Monza's equalizer came from Akinsanmiro instead.",
+     "game": "Venezia vs Monza",
+     "player": "Gustavo Varela",
+     "prop": "Anytime goalscorer (STRONG)",
+     "section": "Soccer high-conviction / scorers board",
+     "sport": "soccer",
+     "stat": "No goal · 1–1 HT",
+     "team": "Monza"
     }
    ],
    "trendingUp": [
@@ -16635,30 +16779,40 @@
      "team": "Bologna"
     },
     {
-     "context": "Assisted Spence's opener, then scored on the power play — Ottawa 2–0 after one period (SOG 8–6 OTT). No Dec 20 Ice scout yet, so not carded pregame.",
+     "context": "Assisted Spence's opener, then scored on the power play — Ottawa now 3–0 late in P2 (Amadio added the third). No Dec 20 Ice scout yet, so not carded pregame.",
      "game": "OTT @ CHI",
      "pct": 100,
      "player": "Drake Batherson",
      "prop": "Goal + assist (not carded)",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "1 goal (PP) · 1 assist · end P1",
+     "stat": "1 goal (PP) · 1 assist · late P2",
      "team": "OTT"
     },
     {
-     "context": "Pedrosa (50') and De Frutos (52') flipped a 1–1 halftime score — the LEAN win-by-2 read is live on the exact margin, needs Rayo to hold or extend.",
-     "game": "Rayo Vallecano vs Málaga",
-     "player": "Rayo win-by-2",
-     "prop": "Win by 2+ (LEAN)",
-     "section": "Soccer win-by-2 board",
+     "context": "Carded scorer candidate (25–30%) and assist candidate set up Osorio's opener; Palace cruising 2–0 at a gutted Sunderland at HT.",
+     "game": "Sunderland vs Crystal Palace",
+     "player": "Yeremy Pino",
+     "prop": "Assist candidate / anytime scorer",
+     "section": "Soccer scorers / assists board",
      "sport": "soccer",
-     "stat": "3–1 at 52' · margin exactly 2",
-     "team": "Rayo Vallecano"
+     "stat": "1 assist (18') · Palace 2–0 HT",
+     "team": "Crystal Palace"
+    },
+    {
+     "context": "Perfect through nearly two periods in Düsseldorf with Ottawa up 3–0. No Dec 20 Ice scout yet, so not carded pregame.",
+     "game": "OTT @ CHI",
+     "player": "Linus Ullmark",
+     "prop": "Shutout pace (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "10 saves on 10 shots · late P2",
+     "team": "OTT"
     }
    ]
   },
-  "source": "Live score/events via Sportradar feed at the ~9:14 AM ET check: Rayo Vallecano 3–1 Málaga at 52' (Niño 3' assist Joaquín Muñoz; Herrero own goal 23'; HT 1–1; Pedrosa 50'; De Frutos 52'; Camello 3 shots, 2 on target, no goal; Herrero 3 GK saves); NHL OTT 2–0 CHI end of P1 (Düsseldorf; Spence 5:18 assist Batherson/Chabot, Batherson PP 7:13 assist Stützle/Sanderson; SOG 8–6 OTT; Bedard/Kane (CHI) and Eklund (OTT) OUT; no Dec 20 Ice scout/card props yet, so OTT scorers are uncarded); 9:00 AM ET soccer wave all 0–0 at ~11' (Sunderland–Crystal Palace, Brighton–Ipswich, Nottingham Forest–Everton, Torino–Cagliari, Venezia–Monza; XIs locked in dynamic adjustments 8:04–9:04 AM ET — Sunderland gutted, Brobbey/Isidor/Le Fee scorer legs dead/downgraded; Freiburg–Stuttgart 9:30 AM next, Matanović bench only); Fiorentina 1–3 Bologna FINAL earlier (Pellegrino 12', Darmian 51', Piccoli pen 66', Odgaard 87'). NFL Sunday slate, NBA and college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current as of 9:04 AM ET; no stale GREEN/dead carded leg left standing.",
-  "updatedAt": "2026-12-20T09:14:00-05:00"
+  "source": "Live score/events via Sportradar feed at the ~9:54 AM ET check: Rayo Vallecano 3–2 Málaga at 90+2' (Niño 3' assist Joaquín Muñoz + 82'; Herrero own goal 23'; Pedrosa 50'; De Frutos 52' assist Isi Palazón); NHL OTT 3–0 CHI late P2 in Düsseldorf (Spence 5:18, Batherson PP 7:13, Amadio late P2 assist Zetterlund/Greig; Ullmark 10/10 saves, Commesso 17/20; Bedard/Kane (CHI) and Eklund (OTT) OUT; no Dec 20 Ice scout/card props yet, so OTT scorers are uncarded); 9:00 AM ET soccer wave at halftime — Sunderland 0–2 Crystal Palace (Osorio 18' assist Pino + 45+3' assist Lerma), Brighton 1–0 Ipswich (Gomez 35'), Nottingham Forest 1–0 Everton (Ndoye), Torino 1–0 Cagliari (Mandragora), Venezia 1–1 Monza (A. Adams 21', Akinsanmiro 28'); Freiburg 1–0 Stuttgart ~22' (Suzuki 16' assist Kübler; Matanović bench only, Seimen starting); Fiorentina 1–3 Bologna FINAL earlier. Celta–Atlético 10:15 AM, Arsenal–Man Utd + Union–Hoffenheim 11:30 AM, NFL Sunday slate, NBA and college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current as of 9:04 AM ET; no stale GREEN/dead carded leg left standing.",
+  "updatedAt": "2026-12-20T09:54:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -20241,5 +20395,5 @@
    "mean 7.1 vs book o3.5 (ratio 2.03) · fair_p re-priced at HR 12/19 line · price-needed −465 (+20% edge) · faces #22 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-20T09:14:21.242602-05:00"
+ "updatedAt": "2026-12-20T09:54:32.007708-05:00"
 }
