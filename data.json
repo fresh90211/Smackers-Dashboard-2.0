@@ -7591,7 +7591,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 738,
+  "buildNumber": 739,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lucas Boyé (injuryWatch)",
@@ -7647,7 +7647,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Smackers Live updated — 20 hit, 5 trending up, 9 trending down, 18 off-radar. As of ~12:21 PM ET check — Arsenal 2–1 Man Utd HT (Bruno Fernandes pen 45+4'), Union 0–3 Hoffenheim HT (Daghim brace 6'/43'), Genoa 0–0 Udinese ~20'",
+  "releaseNotes": "Smackers Live updated — 21 hit, 5 trending up, 9 trending down, 18 off-radar. As of ~12:50 PM ET check — Arsenal 3–2 Man Utd ~60' (Havertz early 2H, Bruno Fernandes brace), Union 0–3 Hoffenheim ~60', Genoa 0–0 Udinese HT, Alavés 0–0 Elche ~18', Getafe 0–0 Levante ~17'",
   "slateFallback": {
    "allstarNote": "All-Star Picks empty: the slate carries no season TD totals, so season TD leaders cannot be generated honestly — prior-week rows dropped, not carried.",
    "counts": {
@@ -16339,9 +16339,9 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~12:21 PM ET check — Arsenal 2–1 Man Utd HT (Bruno Fernandes pen 45+4'), Union 0–3 Hoffenheim HT (Daghim brace 6'/43'), Genoa 0–0 Udinese ~20'",
+  "asOfLabel": "As of ~12:50 PM ET check — Arsenal 3–2 Man Utd ~60' (Havertz early 2H, Bruno Fernandes brace), Union 0–3 Hoffenheim ~60', Genoa 0–0 Udinese HT, Alavés 0–0 Elche ~18', Getafe 0–0 Levante ~17'",
   "counts": {
-   "hit": 20,
+   "hit": 21,
    "offRadar": 18,
    "overperforming": 6,
    "trendingDown": 9,
@@ -16402,20 +16402,30 @@
    {
     "game": "Arsenal vs Manchester United",
     "sport": "soccer",
-    "state": "Arsenal 2–1 Man Utd · HT · Tzolis 7', Hincapié 32' · Bruno Fernandes pen 45+4'"
+    "state": "Arsenal 3–2 Man Utd · ~60' · Tzolis 7', Hincapié 32', Havertz early 2H · Bruno Fernandes pen 45+4' + 2H header"
    },
    {
     "game": "Union Berlin vs Hoffenheim",
     "sport": "soccer",
-    "state": "Union 0–3 Hoffenheim · HT · Daghim 6'/43', Hložek 14'"
+    "state": "Union 0–3 Hoffenheim · ~60' · Daghim 6'/43', Hložek 14'"
    },
    {
     "game": "Genoa vs Udinese",
     "sport": "soccer",
-    "state": "Genoa 0–0 Udinese · ~20' · no goals yet"
+    "state": "Genoa 0–0 Udinese · HT · no goals yet"
+   },
+   {
+    "game": "Alavés vs Elche",
+    "sport": "soccer",
+    "state": "Alavés 0–0 Elche · ~18' · no goals yet"
+   },
+   {
+    "game": "Getafe vs Levante",
+    "sport": "soccer",
+    "state": "Getafe 0–0 Levante · ~17' · no goals yet"
    }
   ],
-  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Hložek and Bruno Fernandes were carded scorer candidates.",
+  "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
   "sections": {
    "hit": [
     {
@@ -16430,14 +16440,14 @@
      "team": "Atlético Madrid"
     },
     {
-     "context": "Bruno Fernandes' stoppage-time penalty is the third goal — Over 2.5 STRONG cashes before halftime, and BTTS LEAN YES cashes with it. Arsenal LEAN side still ahead; win-by-2 margin now needs another Arsenal goal without reply.",
+     "context": "Bruno Fernandes' stoppage-time penalty was the third goal — Over 2.5 STRONG cashed before halftime; Havertz and Fernandes again have it 3–2 around the hour.",
      "game": "Arsenal vs Manchester United",
      "pct": 100,
      "player": "Over 2.5",
      "prop": "Over 2.5 STRONG",
      "section": "Soccer high-conviction / totals ladder",
      "sport": "soccer",
-     "stat": "2–1 HT · Tzolis 7', Hincapié 32', Bruno Fernandes pen 45+4'",
+     "stat": "3–2 ~60' · cashed at HT 2–1",
      "team": "Arsenal vs Manchester United"
     },
     {
@@ -16448,19 +16458,30 @@
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS / draw watch",
      "sport": "soccer",
-     "stat": "2–1 HT · Bruno Fernandes pen 45+4'",
+     "stat": "3–2 ~60' · cashed at HT 2–1",
      "team": "Arsenal vs Manchester United"
     },
     {
-     "context": "Carded scorer candidate at 25–30% analyst est. converted the stoppage-time penalty to halve Arsenal's lead right before HT.",
+     "context": "Carded scorer candidate at 25–30% analyst est. converted the stoppage-time penalty, then headed in Rashford's cross in the second half — brace has United within one at 3–2 and pressing for 3–3.",
      "game": "Arsenal vs Manchester United",
      "pct": 100,
      "player": "Bruno Fernandes",
      "prop": "Anytime goalscorer",
      "section": "Soccer scorers board",
      "sport": "soccer",
-     "stat": "1 goal (pen 45+4') · Arsenal 2–1 Man Utd HT",
+     "stat": "2 goals (pen 45+4', 2H header) · Arsenal 3–2 Man Utd ~60'",
      "team": "Manchester United"
+    },
+    {
+     "context": "Carded LEAN scorer (lock entry: Havertz LEAN stands/firm) slammed home Ben White's header a few minutes into the second half to restore the two-goal lead at 3–1; Fernandes' second has since cut it to 3–2.",
+     "game": "Arsenal vs Manchester United",
+     "pct": 100,
+     "player": "Kai Havertz",
+     "prop": "Anytime goalscorer (LEAN)",
+     "section": "Soccer scorers board",
+     "sport": "soccer",
+     "stat": "1 goal (early 2H) · Arsenal 3–1 at the time, now 3–2 ~60'",
+     "team": "Arsenal"
     },
     {
      "context": "Daghim's 43' second goal is the third of the half — Over 2.5 LEAN cashes before HT alongside the Over 1.5 STRONG.",
@@ -16648,7 +16669,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal (32' header) · Arsenal 2–1 Man Utd HT",
+     "stat": "1 goal (32' header) · Arsenal 3–2 Man Utd ~60'",
      "team": "Arsenal"
     },
     {
@@ -16670,7 +16691,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "2 goals (6', 43') · Union 0–3 Hoffenheim HT",
+     "stat": "2 goals (6', 43') · Union 0–3 Hoffenheim ~60'",
      "team": "Hoffenheim"
     },
     {
@@ -16681,7 +16702,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal (7') · Arsenal 2–1 Man Utd HT",
+     "stat": "1 goal (7') · Arsenal 3–2 Man Utd ~60'",
      "team": "Arsenal"
     },
     {
@@ -16912,7 +16933,7 @@
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS / draw watch",
      "sport": "soccer",
-     "stat": "0–3 HT · Union scoreless",
+     "stat": "0–3 ~60' · Union scoreless",
      "team": "Union Berlin vs Hoffenheim"
     },
     {
@@ -16998,13 +17019,13 @@
    ],
    "trendingUp": [
     {
-     "context": "LEAN side still ahead at HT but the two-goal cushion is gone — win-by-2 margin needs another Arsenal goal without reply. Over 2.5 STRONG and BTTS LEAN YES already cashed; Havertz carded scorer still pending. No verified live price — none shown.",
+     "context": "Arsenal LEAN side still ahead but tightening — Fernandes' second goal made it 3–2 and United just had a big chance for 3–3 blocked by Gabriel. Win-by-2 margin needs another Arsenal goal without reply.",
      "game": "Arsenal vs Manchester United",
      "player": "Arsenal",
      "prop": "Arsenal LEAN side",
      "section": "Soccer high-conviction / script board",
      "sport": "soccer",
-     "stat": "2–1 HT · Tzolis 7', Hincapié 32' · Bruno Fernandes pen 45+4'",
+     "stat": "3–2 ~60' · Tzolis 7', Hincapié 32', Havertz early 2H · Bruno Fernandes brace",
      "team": "Arsenal"
     },
     {
@@ -17014,7 +17035,7 @@
      "prop": "Hoffenheim LEAN side · win-by-2 LEAN",
      "section": "Soccer script board",
      "sport": "soccer",
-     "stat": "Union 0–3 Hoffenheim HT · Daghim 6'/43', Hložek 14'",
+     "stat": "Union 0–3 Hoffenheim ~60' · Daghim 6'/43', Hložek 14'",
      "team": "Hoffenheim"
     },
     {
@@ -17050,8 +17071,8 @@
     }
    ]
   },
-  "source": "Live score/events via Sportradar feed at the ~12:21 PM ET check: Arsenal 2–1 Man Utd HT (Tzolis 7', Hincapié 32', Bruno Fernandes penalty 45+4'); Union Berlin 0–3 Hoffenheim HT (Daghim 6'/43' off Asllani, Hložek 14'); Genoa 0–0 Udinese ~20' (12:00 PM ET kickoff). Earlier finals unchanged: Freiburg 2–1 Stuttgart, Sunderland 2–2 Palace, Brighton 4–0 Ipswich, Forest 2–1 Everton, Torino 1–0 Cagliari, Venezia 1–2 Monza, OTT 5–2 CHI, Celta 0–2 Atlético, Rayo 3–2 Málaga, Fiorentina 1–3 Bologna. Alavés–Elche + Getafe–Levante 12:30 PM ET, PHI @ BOS 1:00 PM ET, NFL Sunday slate, NBA and college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 12:10 PM ET (NFL final inactives + soccer lock entries); no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-20T12:21:32-05:00"
+  "source": "Live score/events via Sportradar + NBC live blog at the ~12:50 PM ET check: Arsenal 3–2 Man Utd ~60' (Tzolis 7', Hincapié 32', Bruno Fernandes pen 45+4' + 2H header off Rashford; Havertz early 2H made it 3–1); Union Berlin 0–3 Hoffenheim ~60' (Daghim 6'/43', Hložek 14'); Genoa 0–0 Udinese HT; Alavés 0–0 Elche ~18'; Getafe 0–0 Levante ~17' (both 12:30 PM ET kickoffs). Earlier finals unchanged: Freiburg 2–1 Stuttgart, Sunderland 2–2 Palace, Brighton 4–0 Ipswich, Forest 2–1 Everton, Torino 1–0 Cagliari, Venezia 1–2 Monza, OTT 5–2 CHI, Celta 0–2 Atlético, Rayo 3–2 Málaga, Fiorentina 1–3 Bologna. PHI @ BOS 1:00 PM ET, NFL Sunday slate, NBA and college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 12:10 PM ET (NFL final inactives + soccer lock entries); no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-20T12:50:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -20634,5 +20655,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T12:21:40.075855-05:00"
+ "updatedAt": "2026-12-20T12:50:50.918443-05:00"
 }
