@@ -9561,7 +9561,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 747,
+  "buildNumber": 748,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lucas Boyé (injuryWatch)",
@@ -9623,7 +9623,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 56 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 24 hit, 6 trending up, 8 trending down, 27 off-radar. As of ~2:18 PM ET check — NFL late Q2: CAR 17–10 CIN, CLE 10–0 NYG, TB 7–3 NO, MIA 7–7 GB, WAS 7–0 ATL (Drake London ruled out, concussion), TEN 17–0 IND, JAX 6–0 HOU, BAL 7–3 PIT; PHI 2–1 BOS P2; Alavés 2–0 Elche ~85', Getafe 0–0 Levante ~82', Schalke 1–0 Gladbach ~43'",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 4 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20538,13 +20538,13 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~2:00 PM ET check — NFL Q2: CAR 17–7 CIN, CLE 10–0 NYG, TB 7–3 NO, MIA 7–7 GB, WAS 7–0 ATL, TEN 14–0 IND, JAX 3–0 HOU, BAL 0–0 PIT; PHI 2–1 BOS end P1; Genoa 0–2 Udinese FINAL, Alavés 1–0 Elche ~68', Getafe 0–0 Levante ~65', Schalke 0–0 Gladbach ~26'",
+  "asOfLabel": "As of ~2:18 PM ET check — NFL late Q2: CAR 17–10 CIN, CLE 10–0 NYG, TB 7–3 NO, MIA 7–7 GB, WAS 7–0 ATL (Drake London ruled out, concussion), TEN 17–0 IND, JAX 6–0 HOU, BAL 7–3 PIT; PHI 2–1 BOS P2; Alavés 2–0 Elche ~85', Getafe 0–0 Levante ~82', Schalke 1–0 Gladbach ~43'",
   "counts": {
    "hit": 24,
    "offRadar": 27,
    "overperforming": 8,
-   "trendingDown": 9,
-   "trendingUp": 5
+   "trendingDown": 8,
+   "trendingUp": 6
   },
   "date": "2026-12-20",
   "games": [
@@ -20616,62 +20616,62 @@
    {
     "game": "Alavés vs Elche",
     "sport": "soccer",
-    "state": "Alavés 1–0 Elche · ~68' · scorer unverified in feed"
+    "state": "Alavés 2–0 Elche · ~85' · T. Martínez ~59' + 2nd goal (scorer unverified)"
    },
    {
     "game": "Getafe vs Levante",
     "sport": "soccer",
-    "state": "Getafe 0–0 Levante · ~65' · no goals yet"
+    "state": "Getafe 0–0 Levante · ~82' · no goals yet"
    },
    {
     "game": "CIN @ CAR",
     "sport": "football",
-    "state": "CAR 17–7 CIN · Q2 ~11:07 · McMillan 2 TDs · Higgins TD · CAR FG"
+    "state": "CAR 17–10 CIN · Q2 ~5:37 · McMillan 2 TDs · Higgins TD · McPherson FG"
    },
    {
     "game": "MIA @ GB",
     "sport": "football",
-    "state": "MIA 7–7 GB · Q2 ~9:18 · Love 12-yd rush TD · Coleman Jr. 38-yd TD"
+    "state": "MIA 7–7 GB · Q2 ~2:00 · Love 12-yd rush TD · Coleman Jr. 38-yd TD · GB ball at MIA 25"
    },
    {
     "game": "JAX @ HOU",
     "sport": "football",
-    "state": "JAX 3–0 HOU · Q2 ~11:59 · Little 47-yd FG"
+    "state": "JAX 6–0 HOU · Q2 ~8:48 · Little 2 FGs · Buster Brown INT"
    },
    {
     "game": "CLE @ NYG",
     "sport": "football",
-    "state": "CLE 10–0 NYG · Q2 ~8:33 · Rocket Sanders TD · Fannin 57-yd catch · Tytus Howard knee re-injury"
+    "state": "CLE 10–0 NYG · Q2 ~3:08 · Rocket Sanders TD · Tytus Howard questionable (knee)"
    },
    {
     "game": "BAL @ PIT",
     "sport": "football",
-    "state": "0–0 · Q2 early"
+    "state": "BAL 7–3 PIT · Q2 ~3:34 · scorers unverified in feed"
    },
    {
     "game": "NO @ TB",
     "sport": "football",
-    "state": "TB 7–3 NO · Q2 ~10:19 · Sean Tucker TD · Smyth FG"
+    "state": "TB 7–3 NO · Q2 ~1:06 · Sean Tucker TD · Smyth FG + missed 38-yd FG · TB ball at NO 17"
    },
    {
     "game": "IND @ TEN",
     "sport": "football",
-    "state": "TEN 14–0 IND · Q2 start · Ayomanor TD + Helm TD · Tate to locker room (limp)"
+    "state": "TEN 17–0 IND · Q2 ~7:25 · Ayomanor TD + Helm TD + Slye FG"
    },
    {
     "game": "ATL @ WAS",
     "sport": "football",
-    "state": "WAS 7–0 ATL · Q2 ~5:15 · Burks 13-yd TD"
+    "state": "WAS 7–0 ATL · Q2 ~0:49 · Burks 13-yd TD · Drake London ruled OUT (concussion, not carded)"
    },
    {
     "game": "PHI @ BOS",
     "sport": "hockey",
-    "state": "PHI 2–1 BOS · end P1 · Cates 2 goals · McAvoy BOS goal"
+    "state": "PHI 2–1 BOS · P2 ~13:02 left · Cates 2 goals · McAvoy BOS goal · no P2 scoring yet"
    },
    {
     "game": "Schalke vs Borussia Mönchengladbach",
     "sport": "soccer",
-    "state": "0–0 · ~26'"
+    "state": "Schalke 1–0 Gladbach · ~43' · scorer unverified"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
@@ -21321,16 +21321,6 @@
    ],
    "trendingDown": [
     {
-     "context": "Feed correction: Sportradar HT line is 0–0, superseding the unverified 26' goal — LEAN side level at HT, win-by-2 needs two second-half goals without reply. No verified live price — none shown.",
-     "game": "Alavés vs Elche",
-     "player": "Alavés",
-     "prop": "Alavés LEAN side · win-by-2 LEAN (weak)",
-     "section": "Soccer script board",
-     "sport": "soccer",
-     "stat": "0–0 HT · earlier goal report corrected",
-     "team": "Alavés"
-    },
-    {
      "context": "Was live at 1-1 (56'); Piccoli's 66' penalty and Odgaard's 87' goal against 10-man Fiorentina killed the draw read for good.",
      "game": "Fiorentina vs Bologna",
      "player": "Draw / 1-1 read",
@@ -21413,6 +21403,16 @@
    ],
    "trendingUp": [
     {
+     "context": "Alavés LEAN side and win-by-2 LEAN both in position late — 2–0 at ~85' after a scoreless first half (earlier 26' goal report was corrected; both goals second half). Not final yet. No verified live price — none shown.",
+     "game": "Alavés vs Elche",
+     "player": "Alavés",
+     "prop": "Alavés LEAN side · win-by-2 LEAN (weak)",
+     "section": "Soccer script board",
+     "sport": "soccer",
+     "stat": "2–0 ~85' · T. Martínez ~59' + second goal (scorer unverified)",
+     "team": "Alavés"
+    },
+    {
      "context": "Weak BTTS LEAN NO still alive late — Udinese's two second-half goals don't hurt it; only a Genoa goal kills it.",
      "game": "Genoa vs Udinese",
      "player": "BTTS NO",
@@ -21465,8 +21465,8 @@
     }
    ]
   },
-  "source": "Live score/events via Sportradar, USA Today Wire live blogs, NESN/Boston Hockey Insider (PHI@BOS) at the ~2:00 PM ET check: NFL Q2 — CAR 17–7 CIN (~11:07 left, Panthers FG added), CLE 10–0 NYG (~8:33, Raheim 'Rocket' Sanders TD; Tytus Howard re-injured knee ~1:53 PM ET), TB 7–3 NO (~10:19, Sean Tucker TD), MIA 7–7 GB (~9:18, Jordan Love 12-yd rush TD, Kevin Coleman Jr. 38-yd TD from Malik Willis), WAS 7–0 ATL (~5:15, Treylon Burks 13-yd TD from Jayden Daniels), TEN 14–0 IND (Q2 start), JAX 3–0 HOU (~11:59), BAL 0–0 PIT (Q2 early). PHI 2–1 BOS end P1/intermission (Cates 2 goals; Charlie McAvoy BOS goal at 3:16 left P1). Genoa 0–2 Udinese FINAL (Zarraga 68', Idrissa Gueye 77'); Alavés 1–0 Elche ~68' (scorer not verified in feed, not named); Getafe 0–0 Levante ~65'; Schalke 0–0 Gladbach ~26'. Earlier finals unchanged. NBA/college and Atalanta–Napoli / Deportivo–Real Madrid later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:29 PM ET update; no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-20T14:00:00-05:00"
+  "source": "Live score/events via Sportradar + USA Today Wire live blogs (Falcons Wire on London) at the ~2:18 PM ET check: NFL late Q2 — CAR 17–10 CIN (McPherson 43-yd FG; Q2 ~5:37 snapshot), CLE 10–0 NYG (Q2 ~3:08; Tytus Howard questionable, knee), TB 7–3 NO (Q2 ~1:06, TB ball at NO 17; Smyth missed 38-yd FG earlier Q2), MIA 7–7 GB (Q2 ~2:00, GB ball at MIA 25; Kyle Louis questionable, rib), WAS 7–0 ATL (Q2 ~0:49; Drake London ruled OUT concussion — verified NOT in data.json pregame pool, no carded leg dead), TEN 17–0 IND (Slye 33-yd FG; Q2 ~7:25 snapshot), JAX 6–0 HOU (Little 23-yd FG after Buster Brown INT; Q2 ~8:48 snapshot), BAL 7–3 PIT (Q2 ~3:34; scorers not verified in feed, not named). PHI 2–1 BOS P2 ~13:02 left, no P2 scoring yet (Cates 2 goals, McAvoy BOS goal). Alavés 2–0 Elche ~85' (T. Martínez ~59'/60' + second goal, scorer unverified); Getafe 0–0 Levante ~82'; Schalke 1–0 Gladbach ~43' (scorer unverified). Earlier finals unchanged. NBA/college and Atalanta–Napoli / Deportivo–Real Madrid later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:04 PM ET update; London out noted here (not carded); no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-20T14:15:17-05:00"
  },
  "soccer": {
   "assists": [
@@ -25049,5 +25049,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T14:04:48.902121-05:00"
+ "updatedAt": "2026-12-20T14:15:25.648301-05:00"
 }
