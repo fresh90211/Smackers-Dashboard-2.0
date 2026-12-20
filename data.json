@@ -9561,7 +9561,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 744,
+  "buildNumber": 745,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lucas Boyé (injuryWatch)",
@@ -9622,7 +9622,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 56 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 24 hit, 4 trending up, 9 trending down, 23 off-radar. As of ~1:41 PM ET check — Arsenal 3–2 Man Utd FINAL, Union 1–5 Hoffenheim FINAL, Genoa 0–2 Udinese ~82', Alavés 0–0 Elche ~51', Getafe 0–0 Levante ~48', Schalke 0–0 Gladbach ~9'; NFL end-Q1: CAR 14–7 CIN, TEN 14–0 IND, NO 3–0 TB, CLE 3–0 NYG, JAX 3–0 HOU; PHI 2–1 BOS P1 late",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 4 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20537,13 +20537,13 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:22 PM ET check — Arsenal 3–2 Man Utd ~89', Union 1–5 Hoffenheim ~90' (BTTS cashed), Genoa 0–0 Udinese ~62', Alavés 0–0 Elche HT (feed correction), Getafe 0–0 Levante HT; NFL Q1: TEN 14–0 IND, CAR 7–0 CIN, JAX 3–0 HOU, CLE 3–0 NYG; PHI @ BOS 0–0 P1",
+  "asOfLabel": "As of ~1:41 PM ET check — Arsenal 3–2 Man Utd FINAL, Union 1–5 Hoffenheim FINAL, Genoa 0–2 Udinese ~82', Alavés 0–0 Elche ~51', Getafe 0–0 Levante ~48', Schalke 0–0 Gladbach ~9'; NFL end-Q1: CAR 14–7 CIN, TEN 14–0 IND, NO 3–0 TB, CLE 3–0 NYG, JAX 3–0 HOU; PHI 2–1 BOS P1 late",
   "counts": {
-   "hit": 22,
-   "offRadar": 20,
+   "hit": 24,
+   "offRadar": 23,
    "overperforming": 7,
    "trendingDown": 9,
-   "trendingUp": 5
+   "trendingUp": 4
   },
   "date": "2026-12-20",
   "games": [
@@ -20600,77 +20600,104 @@
    {
     "game": "Arsenal vs Manchester United",
     "sport": "soccer",
-    "state": "Arsenal 3–2 Man Utd · ~89' · Tzolis 7', Hincapié 32', Havertz 49' · Bruno Fernandes pen 45+4', 53'"
+    "state": "Arsenal 3–2 Man Utd · FINAL · Tzolis 7', Hincapié 32', Havertz 49' · Bruno Fernandes pen 45+4', 53'"
    },
    {
     "game": "Union Berlin vs Hoffenheim",
     "sport": "soccer",
-    "state": "Union 1–5 Hoffenheim · ~90' · Daghim 6'/43', Hložek 14', Coufal 64' + late goals both ways (scorers unverified)"
+    "state": "Union 1–5 Hoffenheim · FINAL · Daghim 6'/43', Hložek 14', Coufal 64' + late goals both ways (scorers unverified)"
    },
    {
     "game": "Genoa vs Udinese",
     "sport": "soccer",
-    "state": "Genoa 0–0 Udinese · ~62' · no goals yet"
+    "state": "Genoa 0–2 Udinese · ~82' · Zarraga 68', Idrissa Gueye 77'"
    },
    {
     "game": "Alavés vs Elche",
     "sport": "soccer",
-    "state": "Alavés 0–0 Elche · HT · earlier 26' goal report corrected in feed"
+    "state": "Alavés 0–0 Elche · ~51' · disallowed-goal correction stands"
    },
    {
     "game": "Getafe vs Levante",
     "sport": "soccer",
-    "state": "Getafe 0–0 Levante · HT · no goals yet"
+    "state": "Getafe 0–0 Levante · ~48' · no goals yet"
    },
    {
     "game": "CIN @ CAR",
     "sport": "football",
-    "state": "CAR 7–0 CIN · Q1 · McMillan 56-yd TD"
+    "state": "CAR 14–7 CIN · Q1 late · McMillan 56-yd + 36-yd TDs · Higgins TD"
    },
    {
     "game": "MIA @ GB",
     "sport": "football",
-    "state": "0–0 · Q1 · ~6:27 left at check"
+    "state": "0–0 · Q1 late (~0:27 left at check)"
    },
    {
     "game": "JAX @ HOU",
     "sport": "football",
-    "state": "JAX 3–0 HOU · Q1 · ~6:10 left at check"
+    "state": "JAX 3–0 HOU · Q1 late · Little 47-yd FG"
    },
    {
     "game": "CLE @ NYG",
     "sport": "football",
-    "state": "CLE 3–0 NYG · Q1 · ~7:47 left at check"
+    "state": "CLE 3–0 NYG · end Q1 · Szmyt 27-yd FG · Fannin 57-yd catch"
    },
    {
     "game": "BAL @ PIT",
     "sport": "football",
-    "state": "0–0 · Q1 · ~11:18 left at check"
+    "state": "0–0 · Q1 · ~3:51 left at check"
    },
    {
     "game": "NO @ TB",
     "sport": "football",
-    "state": "0–0 · Q1 · ~9:03 left · traded turnovers early"
+    "state": "NO 3–0 TB · end Q1 · Smyth 27-yd FG"
    },
    {
     "game": "IND @ TEN",
     "sport": "football",
-    "state": "TEN 14–0 IND · Q1 · Ayomanor TD + Helm 9-yd TD off Warren fumble"
+    "state": "TEN 14–0 IND · Q1 · Ayomanor TD + Helm 9-yd TD · Tate to locker room (ankle/limp)"
    },
    {
     "game": "ATL @ WAS",
     "sport": "football",
-    "state": "0–0 · Q1 · ~8:03 left at check"
+    "state": "0–0 · Q1 late (~0:50 left at check)"
    },
    {
     "game": "PHI @ BOS",
     "sport": "hockey",
-    "state": "0–0 · P1 · ~13:06 left at check"
+    "state": "PHI 2–1 BOS · P1 · ~3:16 left · Cates 2 goals"
+   },
+   {
+    "game": "Schalke vs Borussia Mönchengladbach",
+    "sport": "soccer",
+    "state": "0–0 · ~9' · Kleindienst starts (limited), Machino bench"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
   "sections": {
    "hit": [
+    {
+     "context": "Hoffenheim LEAN side and win-by-2 LEAN both cash in the 5–1 final at Union.",
+     "game": "Union Berlin vs Hoffenheim",
+     "pct": 100,
+     "player": "Hoffenheim",
+     "prop": "Hoffenheim LEAN side · win-by-2 LEAN",
+     "section": "Soccer script board",
+     "sport": "soccer",
+     "stat": "Union 1–5 Hoffenheim FINAL",
+     "team": "Hoffenheim"
+    },
+    {
+     "context": "Arsenal LEAN side cashes 3–2 at full time — Tzolis/Hincapié/Havertz, Bruno Fernandes brace kept it nervy to the end. Win-by-2 does not cash (margin 1).",
+     "game": "Arsenal vs Manchester United",
+     "pct": 100,
+     "player": "Arsenal",
+     "prop": "Arsenal LEAN side",
+     "section": "Soccer high-conviction / script board",
+     "sport": "soccer",
+     "stat": "3–2 FINAL · held on late",
+     "team": "Arsenal"
+    },
     {
      "context": "Union finally scored late (scorer unverified in feed) — BTTS LEAN YES cashes alongside Hoffenheim's fifth goal. Hoffenheim LEAN/win-by-2 long since ahead of pace.",
      "game": "Union Berlin vs Hoffenheim",
@@ -20679,7 +20706,7 @@
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS / draw watch",
      "sport": "soccer",
-     "stat": "1–5 ~90' · Union goal late",
+     "stat": "1–5 FINAL · Union goal late",
      "team": "Union Berlin vs Hoffenheim"
     },
     {
@@ -20701,7 +20728,7 @@
      "prop": "Over 2.5 STRONG",
      "section": "Soccer high-conviction / totals ladder",
      "sport": "soccer",
-     "stat": "3–2 ~60' · cashed at HT 2–1",
+     "stat": "3–2 FINAL · cashed at HT 2–1",
      "team": "Arsenal vs Manchester United"
     },
     {
@@ -20712,7 +20739,7 @@
      "prop": "BTTS LEAN YES",
      "section": "Soccer BTTS / draw watch",
      "sport": "soccer",
-     "stat": "3–2 ~60' · cashed at HT 2–1",
+     "stat": "3–2 FINAL · cashed at HT 2–1",
      "team": "Arsenal vs Manchester United"
     },
     {
@@ -20723,7 +20750,7 @@
      "prop": "Anytime goalscorer",
      "section": "Soccer scorers board",
      "sport": "soccer",
-     "stat": "2 goals (pen 45+4', 2H header) · Arsenal 3–2 Man Utd ~60'",
+     "stat": "2 goals (pen 45+4', 53') · Arsenal 3–2 Man Utd FINAL",
      "team": "Manchester United"
     },
     {
@@ -20734,7 +20761,7 @@
      "prop": "Anytime goalscorer (LEAN)",
      "section": "Soccer scorers board",
      "sport": "soccer",
-     "stat": "1 goal (early 2H) · Arsenal 3–1 at the time, now 3–2 ~60'",
+     "stat": "1 goal (49') · Arsenal 3–2 Man Utd FINAL",
      "team": "Arsenal"
     },
     {
@@ -20916,6 +20943,36 @@
    ],
    "offRadar": [
     {
+     "context": "Both Udinese scorers off the bench — Zarraga on 61', Gueye on 76' and scored a minute later. Neither carded as a scorer pregame (Gueye was a returning/expected-bench note only).",
+     "game": "Genoa vs Udinese",
+     "player": "Oier Zarraga / Idrissa Gueye",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "Zarraga 68', Gueye 77' · Genoa 0–2 Udinese ~82'",
+     "team": "Udinese"
+    },
+    {
+     "context": "Higgins answered McMillan's first TD to tie 7–7 before McMillan's second — verified NOT in data.json pregame pool.",
+     "game": "CIN @ CAR",
+     "player": "Tee Higgins",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "TD Q1 (48/42 yd, reports vary) · CAR 14–7 CIN",
+     "team": "CIN"
+    },
+    {
+     "context": "Cates scored both PHI goals in P1 (second poked in at 1:32 PM ET) — verified NOT in data.json pregame pool. BOS pulled one back, scorer unverified.",
+     "game": "PHI @ BOS",
+     "player": "Noah Cates",
+     "prop": "Anytime goalscorer (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "2 goals P1 · PHI 2–1 BOS",
+     "team": "PHI"
+    },
+    {
      "context": "Titans scored twice inside the first ~7 minutes (second off a Tyler Warren fumble) — neither scorer appears in today's data.json pregame pool. Early Q1 only, no live price verified.",
      "game": "IND @ TEN",
      "pct": 100,
@@ -20923,7 +20980,7 @@
      "prop": "Anytime TD (not carded)",
      "section": "Not carded pregame",
      "sport": "football",
-     "stat": "TEN 14–0 IND Q1 · Ayomanor TD + Helm 9-yd TD",
+     "stat": "TEN 14–0 IND Q1 · Ayomanor TD + Helm 9-yd TD · Tate to locker room limping",
      "team": "TEN"
     },
     {
@@ -20934,7 +20991,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal (64') · Union 0–4 Hoffenheim ~75'",
+     "stat": "1 goal (64') · Union 1–5 Hoffenheim FINAL",
      "team": "Hoffenheim"
     },
     {
@@ -20945,7 +21002,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal (32' header) · Arsenal 3–2 Man Utd ~74'",
+     "stat": "1 goal (32' header) · Arsenal 3–2 Man Utd FINAL",
      "team": "Arsenal"
     },
     {
@@ -20967,7 +21024,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "2 goals (6', 43') · Union 0–4 Hoffenheim ~75'",
+     "stat": "2 goals (6', 43') · Union 1–5 Hoffenheim FINAL",
      "team": "Hoffenheim"
     },
     {
@@ -20978,7 +21035,7 @@
      "prop": "Anytime goalscorer (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "1 goal (7') · Arsenal 3–2 Man Utd ~74'",
+     "stat": "1 goal (7') · Arsenal 3–2 Man Utd FINAL",
      "team": "Arsenal"
     },
     {
@@ -21135,13 +21192,13 @@
    ],
    "overperforming": [
     {
-     "context": "Walk-in 56-yard TD from Bryce Young on busted coverage after CIN failed on 4th down. In data.json only as a Q1 projection line, not a carded prop — no line/pct shown.",
+     "context": "McMillan again — second Q1 touchdown (36 yd) after the 56-yarder; Young 6-for-6, 131 yards, 2 TDs at that point. Higgins answered for CIN. Projection-only pregame, now the early slate's standout.",
      "game": "CIN @ CAR",
      "player": "Tetairoa McMillan",
      "prop": "Receiving (projection only pregame)",
      "section": "Q1 projection table (not a carded prop)",
      "sport": "football",
-     "stat": "56-yd TD Q1 · CAR 7–0 CIN",
+     "stat": "2 TDs Q1 (56 yd + 36 yd) · CAR 14–7 CIN",
      "team": "CAR"
     },
     {
@@ -21305,24 +21362,14 @@
    ],
    "trendingUp": [
     {
-     "context": "Arsenal LEAN side still ahead late at 89'; win-by-2 margin needs another Arsenal goal without reply in stoppage time.",
-     "game": "Arsenal vs Manchester United",
-     "player": "Arsenal",
-     "prop": "Arsenal LEAN side",
-     "section": "Soccer high-conviction / script board",
+     "context": "Weak BTTS LEAN NO still alive late — Udinese's two second-half goals don't hurt it; only a Genoa goal kills it.",
+     "game": "Genoa vs Udinese",
+     "player": "BTTS NO",
+     "prop": "BTTS LEAN NO (weak)",
+     "section": "Soccer BTTS / draw watch",
      "sport": "soccer",
-     "stat": "3–2 ~89' · holding late",
-     "team": "Arsenal"
-    },
-    {
-     "context": "Five-goal outburst puts LEAN side and win-by-2 well ahead of pace; Union's late goal also cashed BTTS LEAN YES. No verified live price — none shown.",
-     "game": "Union Berlin vs Hoffenheim",
-     "player": "Hoffenheim",
-     "prop": "Hoffenheim LEAN side · win-by-2 LEAN",
-     "section": "Soccer script board",
-     "sport": "soccer",
-     "stat": "Union 1–5 Hoffenheim ~90'",
-     "team": "Hoffenheim"
+     "stat": "0–2 ~82' · Genoa yet to score",
+     "team": "Genoa vs Udinese"
     },
     {
      "context": "Save volume already well ahead of a MID tag at the 56' check in a 3–1 Bologna win; no final saves count verified. No verified live saves line — no price shown.",
@@ -21357,8 +21404,8 @@
     }
    ]
   },
-  "source": "Live score/events via Sportradar at the ~1:22 PM ET check: Arsenal 3–2 Man Utd 89'; Union Berlin 1–5 Hoffenheim 90' (Union goal + fifth Hoffenheim goal since 0–4 — scorers not verified in feed, not named); Genoa 0–0 Udinese 62'; Alavés 0–0 Elche halftime and Getafe 0–0 Levante halftime (Sportradar HT line supersedes the earlier unverified 26' Alavés goal report — treated as corrected/disallowed, not counted). NFL Q1: CAR 7–0 CIN (McMillan 56-yd TD, Q1 9:03 left at check), JAX 3–0 HOU (Q1 6:10), MIA 0–0 GB (Q1 6:27), CLE 3–0 NYG (Q1 7:47), BAL 0–0 PIT (Q1 11:18), NO 0–0 TB (Q1 9:03, traded turnovers), TEN 14–0 IND (Ayomanor TD, Helm 9-yd TD after Warren fumble; Q1 8:17), ATL 0–0 WAS (Q1 8:03). PHI @ BOS 0–0 P1 (13:06 left). Earlier finals unchanged. NBA and college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:05 PM ET file update; no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-20T13:22:00-05:00"
+  "source": "Live score/events via Sportradar, Bleacher Report scoreboard, NESN (PHI@BOS) and Football Italia (Genoa) at the ~1:41 PM ET check: Arsenal 3–2 Man Utd FINAL (Tzolis 7', Hincapié 32', Havertz 49'; Bruno Fernandes pen 45+4'/53'); Union Berlin 1–5 Hoffenheim FINAL; Genoa 0–2 Udinese ~82' (Zarraga 68', Idrissa Gueye 77'); Alavés 0–0 Elche ~51' (26'/30' goal disallowed, HT correction stands); Getafe 0–0 Levante ~48'; Schalke 0–0 Gladbach ~9'. NFL Q1/end-Q1: CAR 14–7 CIN (McMillan 56-yd + 36-yd TDs, Higgins TD reply), TEN 14–0 IND (Ayomanor + Helm TDs; Carnell Tate to locker room limping ~1:35 PM ET, return unknown — projection-table name only, no carded prop found), NO 3–0 TB end Q1 (Smyth 27-yd FG), CLE 3–0 NYG end Q1 (Szmyt 27-yd FG, Fannin 57-yd catch), JAX 3–0 HOU Q1 late, MIA 0–0 GB, ATL 0–0 WAS, BAL 0–0 PIT all scoreless late Q1. PHI 2–1 BOS P1 ~3:16 left (Noah Cates both PHI goals; BOS scorer not verified in feed, not named). Earlier finals unchanged. NBA and college later today; Atalanta–Napoli / Deportivo–Real Madrid later. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:29 PM ET update; no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-20T13:41:31-05:00"
  },
  "soccer": {
   "assists": [
@@ -24941,5 +24988,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T13:28:36.855845-05:00"
+ "updatedAt": "2026-12-20T13:46:10.978963-05:00"
 }
