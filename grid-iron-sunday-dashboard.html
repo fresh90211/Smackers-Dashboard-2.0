@@ -4281,9 +4281,18 @@ function vLock(){
  (legs.length?legs.length+" selected leg"+(legs.length===1?"":"s")+" will copy, one per line.":"Select at least one leg to copy.")+"</span></div>"+
  DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
  ((DATA.meta&&DATA.meta.lockNote)?'<p class="note">'+DATA.meta.lockNote+'</p>':"")+'</section>'}
+function vQ1ReceptionBoard(){
+ const b=DATA.q1ReceptionBoard;
+ if(!b||!(b.windows||[]).length)return '<section class="panel"><h2>🎯 Q1 Reception Board</h2><p class="warn"><b>Empty by design.</b> No Q1 Reception Board for the current slate yet — it builds with the weekly scout (season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed). Yesterday\'s board is never carried forward.</p></section>';
+ const rowHtml=r=>'<tr>'+td("#",r.rank)+td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+td("Game",esc(r.game))+td("Season Q1 hit",esc(r.hit))+td("L5",esc(r.l5||"—"))+td("Q1 rec/g",r.recPg==null?"—":r.recPg)+td("QB Q1 share",esc(r.share||"—"))+td("Opp Q1 comp/g",esc(r.opp)+" "+(r.oppComp==null?"—":r.oppComp))+td("Note",esc(r.note||""))+"</tr>";
+ return '<section class="panel"><h2>🎯 '+esc(b.title||"Q1 Reception Board")+'</h2><p class="note">'+esc(b.note||"")+'</p>'+
+ b.windows.map(w=>'<div class="card" style="margin:10px 0"><b>'+esc(w.label)+'</b>'+(w.date?' · '+esc(w.date):"")+
+  tbl(["#","Player","Game","Season Q1 hit","L5","Q1 rec/g","QB Q1 share","Opp Q1 comp/g","Note"],
+   (w.rows||[]).map(rowHtml).join("")+(w.swap?rowHtml(w.swap):""))+"</div>").join("")+
+ ((b.flags&&b.flags.length)?'<ul>'+b.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul>":"")+"</section>"}
 function vQ1(){
  const rows=q1Parsed().filter(x=>S.q1Game==="All"||x.g[0]===S.q1Game);
- return '<section class="panel"><h2>1️⃣ First-Quarter Props</h2><p class="note">Q1 team lines are real Hard Rock lines (Dec 7 pull). Q1 player rows carry <b>no fair_p</b> — the model has no Q1 formula; thresholds are read against a neutral prior (25% of full-game mean by default). No Q1 TD prices exist in this pull for any Week 14 fixture — untested, not absent. App-only Q1 specials were not verified.</p>'+
+ return vQ1ReceptionBoard()+'<section class="panel"><h2>1️⃣ First-Quarter Props</h2><p class="note">Q1 team lines are real Hard Rock lines (Dec 7 pull). Q1 player rows carry <b>no fair_p</b> — the model has no Q1 formula; thresholds are read against a neutral prior (25% of full-game mean by default). No Q1 TD prices exist in this pull for any Week 14 fixture — untested, not absent. App-only Q1 specials were not verified.</p>'+
  controls(sel("q1Game","Game",["All"].concat(DATA.q1.map(g=>g[0])),S.q1Game)+
  slider("q1Prior","Q1 prior = share of full-game mean",10,40,1,S.q1Prior,v=>v+"%"))+
  '<p class="note">Tap a Q1 team-market or early-script player row to select it for Gambly (copies the exact line and price where the row has one; rows without a price copy as plain text).</p>'+

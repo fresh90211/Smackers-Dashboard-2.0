@@ -6587,7 +6587,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 710,
+  "buildNumber": 712,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + R. Virgil rec yards o24.5 + J. Meyers rec yards o32.5 + C. Otton rec yards o33.5 = <b>+1581</b>, joint 0.682 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "6 of 13",
@@ -10695,6 +10695,235 @@
    ]
   ]
  ],
+ "q1ReceptionBoard": {
+  "date": "2026-12-20",
+  "flags": [
+   "Puka Nacua excluded — no appearance since Week 9 in the data, status unverified; if active he jumps to the top of the afternoon board.",
+   "Parker Washington excluded — no appearance since Week 11, status unverified.",
+   "Zay Flowers: Brissett at QB, not Lamar — Brissett has targeted him 8 times in Q1 across 4 games, connection holds."
+  ],
+  "note": "Over 0.5 first-quarter receptions. Ranked by cross-referencing season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed per game. Analysis only — no prices. Verify inactives at lock.",
+  "season": 2026,
+  "source": "sidecar",
+  "title": "Q1 Reception Board — Sun Dec 20",
+  "week": 15,
+  "windows": [
+   {
+    "date": "2026-12-20",
+    "label": "Sunday 1 PM",
+    "rows": [
+     {
+      "game": "CIN @ CAR",
+      "hit": "11/13",
+      "l5": "4/5",
+      "note": "Highest QB Q1 target share on the slate. Cleanest leg.",
+      "opp": "CAR",
+      "oppComp": 5.0,
+      "player": "Ja'Marr Chase",
+      "rank": 1,
+      "recPg": 2.15,
+      "share": "37.0%",
+      "team": "CIN"
+     },
+     {
+      "game": "MIA @ GB",
+      "hit": "11/13",
+      "l5": "5/5",
+      "note": "Miami is the second-softest Q1 pass defense on the 1 PM slate.",
+      "opp": "MIA",
+      "oppComp": 5.77,
+      "player": "Christian Watson",
+      "rank": 2,
+      "recPg": 1.23,
+      "share": "21.6%",
+      "team": "GB"
+     },
+     {
+      "game": "CLE @ NYG",
+      "hit": "13/13",
+      "l5": "5/5",
+      "note": "Perfect season record. Cleveland's Q1 defense is the only knock.",
+      "opp": "CLE",
+      "oppComp": 4.46,
+      "player": "Malik Nabers",
+      "rank": 3,
+      "recPg": 1.62,
+      "share": "22.6%",
+      "team": "NYG"
+     },
+     {
+      "game": "CLE @ NYG",
+      "hit": "10/13",
+      "l5": "5/5",
+      "note": "7-for-7 on Q1 targets with Shedeur Sanders. NYG is the stingiest Q1 defense on the slate.",
+      "opp": "NYG",
+      "oppComp": 3.77,
+      "player": "KC Concepcion",
+      "rank": 4,
+      "recPg": null,
+      "share": "23.1%",
+      "team": "CLE"
+     },
+     {
+      "game": "BAL @ PIT",
+      "hit": "10/12",
+      "l5": "4/5",
+      "note": "Brissett, not Lamar — connection holds (8 Q1 targets in 4 games together).",
+      "opp": "PIT",
+      "oppComp": 5.38,
+      "player": "Zay Flowers",
+      "rank": 5,
+      "recPg": 1.5,
+      "share": "24.8%",
+      "team": "BAL"
+     }
+    ],
+    "swap": {
+     "game": "JAX @ HOU",
+     "hit": "9/11",
+     "l5": "4/5",
+     "note": "First swap if you don't trust Brissett. Drops on matchup only.",
+     "opp": "JAX",
+     "oppComp": 3.92,
+     "player": "Nico Collins",
+     "rank": "SWAP",
+     "recPg": 1.73,
+     "share": "23.8%",
+     "team": "HOU"
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Sunday afternoon",
+    "rows": [
+     {
+      "game": "NYJ @ ARI",
+      "hit": "11/13",
+      "l5": "4/5",
+      "note": "QB's first-quarter comfort target.",
+      "opp": "NYJ",
+      "oppComp": 4.62,
+      "player": "Trey McBride",
+      "rank": 1,
+      "recPg": 1.46,
+      "share": "28.6%",
+      "team": "ARI"
+     },
+     {
+      "game": "DAL @ LA",
+      "hit": "10/13",
+      "l5": "4/5",
+      "note": "Softest Q1 pass defense on the afternoon slate.",
+      "opp": "LA",
+      "oppComp": 4.92,
+      "player": "CeeDee Lamb",
+      "rank": 2,
+      "recPg": 1.54,
+      "share": "29.0%",
+      "team": "DAL"
+     },
+     {
+      "game": "NYJ @ ARI",
+      "hit": "9/12",
+      "l5": "4/5",
+      "note": "Highest Q1 target share in the afternoon window.",
+      "opp": "ARI",
+      "oppComp": 4.23,
+      "player": "Garrett Wilson",
+      "rank": 3,
+      "recPg": 1.25,
+      "share": "30.4%",
+      "team": "NYJ"
+     },
+     {
+      "game": "DEN @ LV",
+      "hit": "10/13",
+      "l5": "5/5",
+      "note": "Perfect last five. Cleanest Denver leg.",
+      "opp": "LV",
+      "oppComp": 4.62,
+      "player": "Jaylen Waddle",
+      "rank": 4,
+      "recPg": 1.08,
+      "share": "20.7%",
+      "team": "DEN"
+     },
+     {
+      "game": "DAL @ LA",
+      "hit": "10/13",
+      "l5": "4/5",
+      "note": "Check-down safety leg; same game as Lamb — correlation.",
+      "opp": "DAL",
+      "oppComp": 4.15,
+      "player": "Kyren Williams",
+      "rank": 5,
+      "recPg": 0.92,
+      "share": "14.7%",
+      "team": "LA"
+     }
+    ],
+    "swap": {
+     "game": "DEN @ LV",
+     "hit": "7/8",
+     "l5": "4/5",
+     "note": "Check-down volume is real; Waddle has the bigger sample.",
+     "opp": "LV",
+     "oppComp": 4.62,
+     "player": "Jonah Coleman",
+     "rank": "SWAP",
+     "recPg": 1.63,
+     "share": "11.6%",
+     "team": "DEN"
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Sunday Night Football",
+    "rows": [
+     {
+      "game": "DET @ MIN",
+      "hit": "10/12",
+      "l5": "5/5",
+      "note": "Perfect last five against a soft Q1 defense.",
+      "opp": "DET",
+      "oppComp": 4.77,
+      "player": "Justin Jefferson",
+      "rank": 1,
+      "recPg": 1.5,
+      "share": "28.6%",
+      "team": "MIN"
+     },
+     {
+      "game": "DET @ MIN",
+      "hit": "11/12",
+      "l5": "5/5",
+      "note": "Best hit rate in the late window.",
+      "opp": "DET",
+      "oppComp": 4.77,
+      "player": "T.J. Hockenson",
+      "rank": 2,
+      "recPg": 1.25,
+      "share": "18.4%",
+      "team": "MIN"
+     },
+     {
+      "game": "DET @ MIN",
+      "hit": "10/13",
+      "l5": "4/5",
+      "note": "Elite share, tough Q1 defense.",
+      "opp": "MIN",
+      "oppComp": 3.54,
+      "player": "Amon-Ra St. Brown",
+      "rank": 3,
+      "recPg": 1.85,
+      "share": "31.5%",
+      "team": "DET"
+     }
+    ],
+    "swap": null
+   }
+  ]
+ },
  "reportCards": {
   "cards": [
    {
@@ -14310,72 +14539,171 @@
    },
    "2026-12-19": {
     "date": "2026-12-19",
-    "hit": 0,
-    "hitRate": null,
-    "miss": 0,
-    "pending": 2,
+    "hit": 3,
+    "hitRate": 0.5,
+    "miss": 3,
+    "pending": 4,
     "sports": {
      "dna": {
-      "categories": {},
-      "hit": 0,
-      "hitRate": null,
-      "label": "Smackers DNA",
-      "miss": 0,
-      "note": "No DNA combinations today.",
-      "pending": 0,
-      "props": {
-       "hit": 0,
-       "label": "Props (all)",
-       "miss": 0,
-       "pending": 0,
-       "total": 0
+      "categories": {
+       "bando": {
+        "hit": 1,
+        "label": "Bando groups (4 legs)",
+        "miss": 1,
+        "pending": 1,
+        "total": 3
+       },
+       "value": {
+        "hit": 1,
+        "label": "Value slips (3 legs)",
+        "miss": 1,
+        "pending": 3,
+        "total": 5
+       }
       },
-      "rows": [],
+      "hit": 2,
+      "hitRate": 0.5,
+      "label": "Smackers DNA",
+      "miss": 2,
+      "note": "",
+      "pending": 4,
+      "props": {
+       "hit": 2,
+       "label": "Props (all)",
+       "miss": 2,
+       "pending": 4,
+       "total": 8
+      },
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Miss — Donovan Clingan (POR) PTS",
+        "game": "POR @ CHA · TBL @ TOR · LAL @ DEN",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+408) — Donovan Clingan PTS o9.5, Nikita Kucherov Assists o0.5, Austin Reaves PTS o25.5",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Hit — all 3 legs hit: Alex Ovechkin recorded 4 SOG (line o1.5) — STL 5-2 WSH; Macklin Celebrini recorded 1 assist (SJS 2-1 VAN); Quinn Hughes recorded 2 assists (MTL 4-3 MIN)",
+        "game": "STL @ WSH · SJS @ VAN · MTL @ MIN",
+        "id": "dna-today-value-2",
+        "label": "DNA Value Slip 2 (Today) (+270) — Alex Ovechkin SOG o1.5, Macklin Celebrini Assists o0.5, Quinn Hughes Assists o0.5",
+        "outcome": "hit",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Hit — all 4 legs hit: Nikita Kucherov recorded 1 assist (TBL 5-1 TOR); Alex Ovechkin recorded 4 SOG (line o1.5) — STL 5-2 WSH; Macklin Celebrini recorded 1 assist (SJS 2-1 VAN); Connor McDavid recorded 1 assist (UTA 2-3 EDM)",
+        "game": "TBL @ TOR · STL @ WSH · SJS @ VAN · UTA @ EDM",
+        "id": "dna-today-bando-1",
+        "label": "DNA Bando Group 1 (Today) (+436) — Nikita Kucherov Assists o0.5, Alex Ovechkin SOG o1.5, Macklin Celebrini Assists o0.5, Connor McDavid Assists o0.5",
+        "outcome": "hit",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Miss — Jason Robertson (DAL) anytime goal",
+        "game": "MTL @ MIN · DAL @ WPG · TBL @ TOR · BOS @ NJD",
+        "id": "dna-today-bando-2",
+        "label": "DNA Bando Group 2 (Today) (+1728) — Quinn Hughes Assists o0.5, Jason Robertson anytime goal, Jake Guentzel anytime goal, Jack Hughes anytime goal",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "DET @ MIN · JAX @ HOU · NYJ @ ARI",
+        "id": "dna-week-value-1",
+        "label": "DNA Value Slip 1 (This Week) (+526) — J. Gibbs anytime TD, J. Cameron receptions o1.5, R. Virgil rec yards o24.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "JAX @ HOU · NO @ TB · DEN @ LV",
+        "id": "dna-week-value-2",
+        "label": "DNA Value Slip 2 (This Week) (+603) — J. Meyers rec yards o32.5, C. Otton rec yards o33.5, M. Mayer receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS · NO @ TB · DEN @ LV",
+        "id": "dna-week-value-3",
+        "label": "DNA Value Slip 3 (This Week) (+527) — A. Williams rec yards o35.5, J. Johnson receptions o2.5, A. Jeanty receptions o3.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "DET @ MIN · JAX @ HOU · NYJ @ ARI · NO @ TB",
+        "id": "dna-week-bando-1",
+        "label": "DNA Bando Group 1 (This Week) (+1183) — J. Gibbs anytime TD, J. Cameron receptions o1.5, R. Virgil rec yards o24.5, C. Otton rec yards o33.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-19.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "none",
-      "total": 0
+      "status": "graded",
+      "total": 8
      },
      "football": {
       "categories": {
        "top10": {
-        "hit": 0,
+        "hit": 1,
         "label": "top10",
-        "miss": 0,
-        "pending": 2,
+        "miss": 1,
+        "pending": 0,
         "total": 2
        }
       },
-      "hit": 0,
-      "hitRate": null,
+      "hit": 1,
+      "hitRate": 0.5,
       "label": "Football",
-      "miss": 0,
+      "miss": 1,
       "note": "",
-      "pending": 2,
+      "pending": 0,
       "props": {
-       "hit": 0,
+       "hit": 1,
        "label": "Props (all)",
-       "miss": 0,
-       "pending": 2,
+       "miss": 1,
+       "pending": 0,
        "total": 2
       },
       "rows": [
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "R. Odunze recorded 5 receptions (line o3.5) — CHI 28-34 BUF",
         "game": "CHI @ BUF",
         "id": "nfl-t10-2",
         "label": "R. Odunze (CHI) receptions o3.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219",
         "tier": ""
        },
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "J. Cook did not score (CHI 28-34 BUF)",
         "game": "CHI @ BUF",
         "id": "nfl-t10-5",
         "label": "J. Cook (BUF) anytime TD",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219",
         "tier": ""
        }
@@ -14448,56 +14776,494 @@
       "total": 0
      }
     },
-    "total": 2,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
-    "verified_at": "2026-12-19T06:28:08Z"
+    "total": 10,
+    "verdict": "Still settling — 4 rows pending. About even so far.",
+    "verified_at": "2026-12-20T06:28:16Z"
    },
    "2026-12-20": {
     "date": "2026-12-20",
     "hit": 0,
     "hitRate": null,
     "miss": 0,
-    "pending": 0,
+    "pending": 40,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "bando": {
+        "hit": 0,
+        "label": "Bando groups (4 legs)",
+        "miss": 0,
+        "pending": 1,
+        "total": 1
+       },
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Smackers DNA",
       "miss": 0,
-      "note": "DNA combinations logged — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 4,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 4,
+       "total": 4
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "DET @ MIN · JAX @ HOU · NYJ @ ARI",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+526) — J. Gibbs anytime TD, J. Cameron receptions o1.5, R. Virgil rec yards o24.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "JAX @ HOU · NO @ TB · DEN @ LV",
+        "id": "dna-today-value-2",
+        "label": "DNA Value Slip 2 (Today) (+603) — J. Meyers rec yards o32.5, C. Otton rec yards o33.5, M. Mayer receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS · NO @ TB · DEN @ LV",
+        "id": "dna-today-value-3",
+        "label": "DNA Value Slip 3 (Today) (+527) — A. Williams rec yards o35.5, J. Johnson receptions o2.5, A. Jeanty receptions o3.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "DET @ MIN · JAX @ HOU · NYJ @ ARI · NO @ TB",
+        "id": "dna-today-bando-1",
+        "label": "DNA Bando Group 1 (Today) (+1183) — J. Gibbs anytime TD, J. Cameron receptions o1.5, R. Virgil rec yards o24.5, C. Otton rec yards o33.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-20.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 4
      },
      "football": {
-      "categories": {},
+      "categories": {
+       "lab": {
+        "hit": 0,
+        "label": "lab",
+        "miss": 0,
+        "pending": 27,
+        "total": 27
+       },
+       "top10": {
+        "hit": 0,
+        "label": "top10",
+        "miss": 0,
+        "pending": 9,
+        "total": 9
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Football",
       "miss": 0,
-      "note": "Games today — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 36,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 36,
+       "total": 36
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "DET @ MIN",
+        "id": "nfl-t10-1",
+        "label": "J. Gibbs (DET) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "JAX @ HOU",
+        "id": "nfl-t10-2",
+        "label": "J. Cameron (JAX) receptions o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-t10-3",
+        "label": "R. Virgil (ARI) rec yards o24.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "JAX @ HOU",
+        "id": "nfl-t10-4",
+        "label": "J. Meyers (JAX) rec yards o32.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ TB",
+        "id": "nfl-t10-5",
+        "label": "C. Otton (TB) rec yards o33.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ LV",
+        "id": "nfl-t10-6",
+        "label": "M. Mayer (LV) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-t10-7",
+        "label": "A. Williams (WAS) rec yards o35.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ TB",
+        "id": "nfl-t10-9",
+        "label": "J. Johnson (NO) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ LV",
+        "id": "nfl-t10-10",
+        "label": "A. Jeanty (LV) receptions o3.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-rb-b-corum-rush-yds",
+        "label": "B. Corum (LA) rush yards o64.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "MIA @ GB",
+        "id": "nfl-lab-rb-j-jacobs-rush-att",
+        "label": "J. Jacobs (GB) rush attempts o13.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "MIA @ GB",
+        "id": "nfl-lab-rb-j-jacobs-rush-yds",
+        "label": "J. Jacobs (GB) rush yards o64.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-rb-b-corum-rush-att",
+        "label": "B. Corum (LA) rush attempts o13.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-rb-j-williams-rush-att",
+        "label": "J. Williams (DAL) rush attempts o13.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ LV",
+        "id": "nfl-lab-rb-j-coleman-td",
+        "label": "J. Coleman (DEN) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-rb-j-williams-td",
+        "label": "J. Williams (DAL) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-rb-j-croskey-merritt-td",
+        "label": "J. Croskey-Merritt (WAS) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-rb-t-allgeier-rush-att",
+        "label": "T. Allgeier (ARI) rush attempts o13.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "MIA @ GB",
+        "id": "nfl-lab-qb-j-love-pass-tds",
+        "label": "J. Love (GB) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ LV",
+        "id": "nfl-lab-qb-b-nix-pass-yds",
+        "label": "B. Nix (DEN) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "MIA @ GB",
+        "id": "nfl-lab-qb-j-love-pass-yds",
+        "label": "J. Love (GB) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-qb-a-dalton-pass-tds",
+        "label": "A. Dalton (ATL) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-qb-a-dalton-pass-yds",
+        "label": "A. Dalton (ATL) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-qb-d-prescott-pass-yds",
+        "label": "D. Prescott (DAL) pass yards o249.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-qb-d-prescott-pass-tds",
+        "label": "D. Prescott (DAL) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-receiver-t-mcbride-td",
+        "label": "T. McBride (ARI) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-receiver-d-london-rec-yds",
+        "label": "D. London (ATL) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-receiver-h-wallace-rec",
+        "label": "H. Wallace (ARI) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-receiver-r-virgil-td",
+        "label": "R. Virgil (ARI) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "DAL @ LA",
+        "id": "nfl-lab-receiver-c-lamb-rec-yds",
+        "label": "C. Lamb (DAL) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "MIA @ GB",
+        "id": "nfl-lab-receiver-m-golden-rec-yds",
+        "label": "M. Golden (GB) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-receiver-a-williams-rec-yds",
+        "label": "A. Williams (WAS) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-receiver-d-london-rec",
+        "label": "D. London (ATL) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "ATL @ WAS",
+        "id": "nfl-lab-receiver-a-williams-rec",
+        "label": "A. Williams (WAS) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-receiver-h-wallace-rec-yds",
+        "label": "H. Wallace (ARI) rec yards o54.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "NYJ @ ARI",
+        "id": "nfl-lab-receiver-t-mcbride-rec",
+        "label": "T. McBride (ARI) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "dashboard data.json (football section, as presented)"
+      ],
       "sport": "football",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 36
      },
      "hockey": {
       "categories": {},
@@ -14560,8 +15326,9 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 40,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
+    "verified_at": "2026-12-20T06:28:04Z"
    }
   },
   "firstDate": "2026-12-08",
@@ -18102,5 +18869,5 @@
    "mean 7.1 vs book o3.5 (ratio 2.03) · fair_p re-priced at HR 12/19 line · price-needed −465 (+20% edge) · faces #22 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-20T00:02:14.591743-05:00"
+ "updatedAt": "2026-12-20T01:32:00.930466-05:00"
 }
