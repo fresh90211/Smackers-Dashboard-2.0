@@ -1,6 +1,6 @@
 # Smackers Grid Iron — Sunday late lock
 
-Season 2026, Week 15 | run 2026-12-20T01:59:41 | scope `sun_late`
+Season 2026, Week 15 | run 2026-12-20T19:21:17 | scope `sun_late`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 3 games)
@@ -184,7 +184,7 @@ SSA slips:
 - **NYJ @ ARI** (joint fair p=0.357, fair 2.8): qualifies at >= **3.36 (236)**
   - H.Wallace rec_yds over 54.5 (fair p=0.631)
   - T.Allgeier rush_att over 13.5 (fair p=0.708)
-  - Gate 1 sourced to market spread -5.5 via hardrockbet
+  - Gate 1 sourced to market spread -5.5 via pinnacle
   - Rule 3: slip is +EV (20% edge) at book price >= 3.36 (236). Evaluate against your book at ticket time; books shade SGP prices for correlation.
 
 ### DAL @ LA — Sunday 16:25 ET [LOCKED]
@@ -436,7 +436,7 @@ SSA slips:
 - **DEN @ LV** (joint fair p=0.549, fair 1.82): qualifies at >= **2.18 (118)**
   - J.Coleman rush_att over 13.5 (fair p=0.668)
   - B.Bowers rec_yds over 54.5 (fair p=0.715)
-  - Gate 1 sourced to market spread -7.0 via hardrockbet
+  - Gate 1 sourced to market spread -7.0 via pinnacle
   - Rule 3: slip is +EV (20% edge) at book price >= 2.18 (118). Evaluate against your book at ticket time; books shade SGP prices for correlation.
 
 ## 🧪 Smackers Lab
