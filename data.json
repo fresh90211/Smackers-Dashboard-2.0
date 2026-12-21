@@ -10406,7 +10406,7 @@
     "OTT@CHI": "OFF",
     "PHI@BOS": "OFF",
     "SEA@COL": "LIVE",
-    "TBL@DET": "FINAL"
+    "TBL@DET": "OFF"
    },
    "pullBooks": [
     "Hard Rock",
@@ -14911,7 +14911,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 764,
+  "buildNumber": 765,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Philipp Grubauer (injuryWatch)",
@@ -14990,7 +14990,7 @@
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): J. Cameron receptions o1.5 + J. Meyers rec yards o32.5 + R. Virgil rec yards o25.5 + C. Otton rec yards o33.5 = <b>+1580</b>, joint 0.678 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV. <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX (Lawrence OUT concussion); JAX receiving legs downgraded</b> Lawrence ruled out Fri, Ewers confirmed (Schefter). No JAX-without-Lawrence backtest (30 straight Lawrence starts). <b>⚠️ QB CHANGE Dec 19 9:10 PM ET — Ewers starts for JAX; Cameron receptions leg downgraded</b> Ewers tiny sample; see Meyers entry.",
   "qualifying": "6 of 13",
-  "releaseNotes": "Smackers Live updated — 28 hit, 6 trending up, 8 trending down, 68 off-radar. As of ~7:23 PM ET check — NFL finals NYJ 35–14 ARI, LA 30–23 DAL; DEN 31–30 LV Q4 0:40; NBA MIA 69–61 SAC Q3, CLE 65–62 UTA halftime, OKC/SAS early Q1 leads; NHL DAL 4–2 WPG P3, DET 2–1 TBL P3, LAK 1–1 BUF P2",
+  "releaseNotes": "Smackers Live updated — 29 hit, 6 trending up, 8 trending down, 69 off-radar. As of ~8:15 PM ET check — DEN 31–30 LV FINAL (Franklin go-ahead TD Q4 0:40); NBA UTA 104–103 CLE Q4, MIA 112–104 SAC Q4, OKC/SAS halftime leads, DET@BOS + GSW@MIL early Q1; NHL DAL 5–3 WPG + DET 4–1 TBL FINAL, BUF 3–2 LAK P3, NYR 2–1 NYI / NSH 1–1 NJD / ANA 0–0 EDM P2; SNF DET@MIN 8:20 PM ET kickoff pending verification",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 4 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -25906,10 +25906,10 @@
   "today": "2026-12-20"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~7:23 PM ET check — NFL finals NYJ 35–14 ARI, LA 30–23 DAL; DEN 31–30 LV Q4 0:40; NBA MIA 69–61 SAC Q3, CLE 65–62 UTA halftime, OKC/SAS early Q1 leads; NHL DAL 4–2 WPG P3, DET 2–1 TBL P3, LAK 1–1 BUF P2",
+  "asOfLabel": "As of ~8:15 PM ET check — DEN 31–30 LV FINAL (Franklin go-ahead TD Q4 0:40); NBA UTA 104–103 CLE Q4, MIA 112–104 SAC Q4, OKC/SAS halftime leads, DET@BOS + GSW@MIL early Q1; NHL DAL 5–3 WPG + DET 4–1 TBL FINAL, BUF 3–2 LAK P3, NYR 2–1 NYI / NSH 1–1 NJD / ANA 0–0 EDM P2; SNF DET@MIN 8:20 PM ET kickoff pending verification",
   "counts": {
-   "hit": 28,
-   "offRadar": 68,
+   "hit": 29,
+   "offRadar": 69,
    "overperforming": 20,
    "trendingDown": 8,
    "trendingUp": 6
@@ -26059,7 +26059,7 @@
    {
     "game": "DEN @ LV",
     "sport": "football",
-    "state": "DEN 31–30 LV · Q4 0:40 feed · DEN go-ahead Q4 TD (scorer not verified — game state only) · Gay 53-yd FG Q4"
+    "state": "DEN 31–30 LV · FINAL · Troy Franklin 14-yd go-ahead TD Q4 0:40 · Nix 326 yds/3 TD · Moss INT sealed it"
    },
    {
     "game": "DAL @ LA",
@@ -26084,52 +26084,88 @@
    {
     "game": "DAL @ WPG",
     "sport": "hockey",
-    "state": "DAL 4–2 WPG · P3 8:49 left feed (P3 scorers not verified — game state only)"
+    "state": "DAL 5–3 WPG · FINAL · Jamie Benn 2G+1A"
    },
    {
     "game": "TBL @ DET",
     "sport": "hockey",
-    "state": "DET 2–1 TBL · P3 8:08 left feed"
+    "state": "DET 4–1 TBL · FINAL (scorers not verified — game state only)"
    },
    {
     "game": "LAK @ BUF",
     "sport": "hockey",
-    "state": "LAK 1–1 BUF · P2 11:26 left feed"
+    "state": "BUF 3–2 LAK · P3 10:47 left feed (scorers not verified — game state only)"
    },
    {
     "game": "UTA @ CLE",
     "sport": "nba",
-    "state": "CLE 65–62 UTA · HALFTIME feed"
+    "state": "UTA 104–103 CLE · Q4 4:39 left feed (game state only)"
    },
    {
     "game": "SAC @ MIA",
     "sport": "nba",
-    "state": "MIA 69–61 SAC · Q3 10:15 left feed (game state only)"
+    "state": "MIA 112–104 SAC · Q4 3:43 left feed (game state only)"
    },
    {
     "game": "OKC @ ATL",
     "sport": "nba",
-    "state": "OKC 17–5 ATL · Q1 6:23 left feed (game state only)"
+    "state": "OKC 54–52 ATL · HALFTIME feed (game state only)"
    },
    {
     "game": "SAS @ NOP",
     "sport": "nba",
-    "state": "SAS 15–13 NOP · Q1 6:32 left feed (game state only)"
+    "state": "SAS 53–47 NOP · HALFTIME feed (game state only)"
    },
    {
     "game": "ANA @ EDM",
     "sport": "hockey",
-    "state": "ANA 0–0 EDM · P1 12:17 left feed (game state only)"
+    "state": "ANA 0–0 EDM · P2 12:49 left feed (game state only)"
    },
    {
     "game": "NSH @ NJD",
     "sport": "hockey",
-    "state": "NJD 1–0 NSH · P1 12:07 left feed (scorer not verified — game state only)"
+    "state": "NSH 1–1 NJD · P2 12:37 left feed · Timo Meier P1 goal (carded anytime-goal hit)"
+   },
+   {
+    "game": "NYR @ NYI",
+    "sport": "hockey",
+    "state": "NYR 2–1 NYI · P2 12:51 left feed (scorers not verified — game state only)"
+   },
+   {
+    "game": "DET @ BOS",
+    "sport": "nba",
+    "state": "DET 7–7 BOS · Q1 9:32 left feed (game state only)"
+   },
+   {
+    "game": "GSW @ MIL",
+    "sport": "nba",
+    "state": "MIL 12–10 GSW · Q1 7:33 left feed (game state only)"
+   },
+   {
+    "game": "DET @ MIN",
+    "sport": "football",
+    "state": "DET @ MIN · SNF 8:20 PM ET kickoff pending verification"
+   },
+   {
+    "game": "SEA @ COL",
+    "sport": "hockey",
+    "state": "SEA @ COL · 8:00 PM ET start pending verification"
    }
   ],
   "note": "Market-style live read, analysis only. Trending = pace vs the carded lean at this check, not a live price or a guarantee. Soccer tiers are analyst estimates (STRONG/LEAN), uncalibrated. Tzolis, Daghim and Hincapié verified NOT carded in data.json pregame pool (off-radar); Havertz (LEAN), Hložek and Bruno Fernandes were carded scorer candidates.",
   "sections": {
    "hit": [
+    {
+     "context": "Carded YELLOW anytime-goal (Ice goals board) hit in P1, assisted by Jack Hughes; game tied 1–1 in P2 at check.",
+     "game": "NSH @ NJD",
+     "pct": 100,
+     "player": "Timo Meier",
+     "prop": "Anytime goal",
+     "section": "Ice goals (YELLOW)",
+     "sport": "hockey",
+     "stat": "Goal P1 4:10 · NSH 1–1 NJD P2",
+     "team": "NJD"
+    },
     {
      "context": "STRONG scorer read (dynamic-adjustment note: Krstović STRONG stands at confirmed XI) equalizes at 65' — hit, not off-radar.",
      "game": "Atalanta vs Napoli",
@@ -26440,6 +26476,16 @@
    ],
    "offRadar": [
     {
+     "context": "Game-winning TD from Bo Nix with 40 seconds left per AP/Reuters; verified NOT in data.json pregame pool.",
+     "game": "DEN @ LV",
+     "player": "Troy Franklin",
+     "prop": "Anytime TD (not carded)",
+     "section": "Not carded pregame",
+     "sport": "football",
+     "stat": "14-yd go-ahead TD Q4 0:40 · DEN 31–30 LV FINAL",
+     "team": "DEN"
+    },
+    {
      "context": "Off-radar overperformer in Poeltl absence; verified not in pregame pool",
      "game": "HOU @ TOR",
      "player": "Collin Murray-Boyles",
@@ -26550,13 +26596,13 @@
      "team": "DAL"
     },
     {
-     "context": "Opening goal, wrist shot assisted by Harley/Capobianco per feed; verified NOT in data.json pregame pool.",
+     "context": "Two goals + assist in Dallas final win at Winnipeg per AP/Reuters; verified NOT in data.json pregame pool (only prior live-board row).",
      "game": "DAL @ WPG",
      "player": "Jamie Benn",
      "prop": "Anytime goal (not carded)",
      "section": "Not carded pregame",
      "sport": "hockey",
-     "stat": "Goal P1 · DAL 1–0 WPG P1",
+     "stat": "2 goals + 1 assist · DAL 5–3 WPG FINAL",
      "team": "DAL"
     },
     {
@@ -27491,8 +27537,8 @@
     }
    ]
   },
-  "source": "Live score/events via Sportradar + team live blogs at the ~7:23 PM ET check: NYJ 35–14 ARI FINAL (7:14 PM ET live blog), LA 30–23 DAL FINAL (Sportradar); DEN 31–30 LV Q4 0:40 feed (DEN Q4 go-ahead TD scorer not verified — game state only). NBA feeds: MIA 69–61 SAC Q3 10:15, CLE 65–62 UTA halftime, OKC 17–5 ATL Q1 6:23, SAS 15–13 NOP Q1 6:32 (game states only, no player rows without verified box-score lines); later NBA + SNF DET@MIN 8:20 PM ET pending. NHL feeds: DAL 4–2 WPG P3 8:49, DET 2–1 TBL P3 8:08, LAK 1–1 BUF P2 11:26, ANA 0–0 EDM P1 12:17, NJD 1–0 NSH P1 12:07 (new scorers not verified — game states only). No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. No new player rows added this check (scorers/box lines unverified). || Prior check: Live score/events via Sportradar play-by-play + team/live blogs at the ~7:10 PM ET check: NYJ 35–14 ARI Q4 2:00 feed (Braelon Allen 1-yd TD + 2-pt Q4 12:19, Geno Smith returned after injury tent; Reggie Virgil 2-yd TD from Carson Beck Q4 6:44, Beck 2 TD passes in relief); LV 30–24 DEN Q4 6:37 feed (Matt Gay 53-yd FG Q4); LA 30–23 DAL Q4 3:57 feed (Xavier Smith jet-sweep TD Q3, Kyren Williams 7-yd TD Q3, Konata Mumpfield 3-yd TD Q4 5:13 — 6 rec/45 yds; Dak Prescott 4-yd rush TD Q4, his 3rd rush TD; latest DAL score to 23 scorer not verified — game state only). NBA halftime feeds: CLE 65–62 UTA, MIA 66–57 SAC (game states only, no player rows without verified box-score lines); 7 PM ET tips OKC@ATL, SAS@NOP pending verification. NHL feeds: DAL 3–1 WPG P3 ~16:00 left, DET 2–1 TBL P3 ~14:30 left, LAK 1–1 BUF P2 ~19:16 left (P2/P3 goal scorers not verified — game states only); later NHL/NBA + SNF DET@MIN 8:20 PM ET pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. Braelon Allen, Reggie Virgil, Konata Mumpfield, Xavier Smith verified NOT in data.json pregame pool (off-radar); Kyren Williams was Q1 Reception Board (overperforming, not off-radar). || Prior check: Live score/events via Sportradar play-by-play + team/NBC/Sportsnet live reports at the ~6:29 PM ET check: NYJ 27–7 ARI late Q3 feed (Garrett Wilson 1-yd TD Q3 from Cade Klubnik after Geno Smith concussion evaluation; Harrison Wallace III 42-yd TD Q3 1:16 for ARI); LV 27–24 DEN Q3 ~7:22 feed (Ian Thomas 19-yd TD Q3 for LV; DEN Q3 scorer not verified on feed — game state only); LA 16–13 DAL Q3 3:35 feed (Rams 9 Q3 points; McManus FG + later score, scorer not verified — game state only). NBA finals verified on live feed/reports: TOR 108–106 HOU FINAL (Collin Murray-Boyles 20 pts/8 reb/6 ast; Sengun 26/10/7; Jabari Smith Jr. left Q2 right ankle, did not return — not carded), PHX 105–96 MEM FINAL. Early NBA Q1 feeds: UTA@CLE, SAC@MIA just tipped (states only). NHL feeds: DAL 2–0 WPG P2 8:53, TBL 1–1 DET P2 8:18, LAK 1–1 BUF P1 10:38 (P2/P1 goal scorers not verified — game states only); later NHL/NBA/SNF DET@MIN pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. Harrison Wallace III, Ian Thomas, Collin Murray-Boyles verified NOT in data.json pregame pool (off-radar); Garrett Wilson/Alperen Sengun were in pregame pool (overperforming). || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~5:52 PM ET check: NYJ 17–0 ARI Q3 12:43 feed (17–0 half, blocked FG); LV 20–17 DEN Q2 0:29 feed (Jeanty 20-yd TD Q2 0:35, Pat Bryant 24-yd TD Q2 3:53); DAL 13–7 LA HALFTIME (Prescott second 1-yd rush TD Q2 0:26). NBA: BKN 105–102 WAS FINAL (Murphy 22 pts), TOR 98–98 HOU Q4 2:09 feed, PHX 82–74 MEM end Q3 feed. NHL end P1: DAL 2–0 WPG (Benn + Sam Steel), TBL 0–0 DET; LAK@BUF 6 PM ET pending, later NBA/SNF pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 5:33 PM ET update; no stale GREEN/dead carded leg left standing on this board. Jeanty, Pat Bryant, Sam Steel verified NOT in data.json pregame pool (off-radar); Murphy not carded for WAS@BKN. || Prior check: Live score/events via Sportradar play-by-play + team/live blogs at the ~5:29 PM ET check: BAL 13–13 PIT FINAL/OT tie (scoreless OT; Rudolph + Henry rush TDs — verified final on live feed/reports, not called early); late NFL Q2 feeds — NYJ 17–0 ARI Q2 0:09 (Kenyon Sadiq 8-yd TD Q2 6:53, Sanders 22-yd FG; Mason Taylor TD earlier), LV 13–10 DEN Q2 5:32 (Tre Tucker 2-yd TD from Mendoza, Gay FGs; Jonah Coleman 2-yd rush TD for DEN), LA 7–6 DAL Q2 2:00 (Blake Corum 1-yd rush TD; Dak Prescott 1-yd rush TD, PAT missed/no PAT on feed score 6). Soccer finals: Atalanta 2–2 Napoli FINAL (Krstović 65' STRONG hit), Real Madrid 3–0 Deportivo FINAL (Mbappé pen 20' + 65' + assist, Bellingham 78'). NBA feeds: BKN 104–100 WAS Q4 0:13, TOR 82–79 HOU Q4 11:14, MEM 59–56 PHX Q3 9:10 — game states only, no player rows added without verified box-score lines. NHL P1 feeds: DAL 1–0 WPG (Jamie Benn wrist shot, ~10:06 left P1), TBL 0–0 DET (8:12 left P1); LAK@BUF 6 PM ET pending, later NBA/NHL/SNF pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 4:39 PM ET update; no stale GREEN/dead carded leg left standing on this board. Sadiq, Tre Tucker, Corum, Prescott, Benn, Bellingham verified NOT in data.json pregame pool (off-radar); Coleman was Q1 Reception Board swap (overperforming, not off-radar); Mbappé/Krstović carded hits. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~4:36 PM ET check: NFL early finals — ATL 22–21 WAS FINAL (Zachariah Branch 29-yd TD Q4 0:25 + Chris Blair 2-pt; Dalton 3 pass TDs; London OUT concussion, Bijan Robinson sidelined late knee per live blog — game final, no live leg standing), NO 32–20 TB FINAL (Audric Estimé 2-yd TD late after Tez Johnson muffed punt; Olave/Etienne TDs earlier), NYG 21–13 CLE FINAL (Nabers TD; Szmyt FG Q4), CAR 45–20 CIN FINAL, JAX 16–10 HOU FINAL, TEN 20–14 IND FINAL, GB 28–7 MIA FINAL; BAL 13–13 PIT OT (feed Q5 ~0:31 — not called final). Late NFL Q1 feeds: NYJ 7–0 ARI (Mason Taylor 4-yd TD from Geno Smith Q1 5:03), DEN 3–0 LV (Wil Lutz 55-yd FG), DAL 0–0 LA (~9:11 Q1 feed; Jake Ferguson inactive, Myles Garrett active per inactives). Soccer: Atalanta 2–2 Napoli ~89' feed (Nikola Krstović 65' equalizer — STRONG scorer hit; Højlund 15', Kessié pen 40', McTominay 45+), Real Madrid 1–0 Deportivo 2H (Mbappé pen 20' hit; no further goal on feed). NBA: BKN 64–58 WAS Q3 6:39 feed, HOU 53–46 TOR Q2 1:42 feed, MEM 20–19 PHX Q1 1:31 feed — game states only, no player rows added without verified box-score lines. NHL evening slate pending (TBL@DET/DAL@WPG 5 PM, LAK@BUF 6 PM ET). No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 3:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Branch and Mason Taylor verified NOT in data.json pregame pool (off-radar); Krstović was carded STRONG — hit, not off-radar. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~3:53 PM ET check: NFL — GB 28–7 MIA FINAL (Christian Watson 4-yd TD Q4 6:09; Jacobs TD Q4; Love 2 pass TDs + rush TD), NO 25–20 TB Q4 ~8:47 feed (Travis Etienne Jr. 2-yd rush TD late Q3 after Chase Young INT return to TB 2; McLaughlin 50-yd FG Q4; Smyth missed 51-yd FG Q4), NYG 21–10 CLE Q4 1:55 feed (Malik Nabers 18-yd TD Q4 3:34), WAS 21–14 ATL Q4 1:26 feed (Antonio Williams 21-yd TD Q4 8:44 after Robertson INT), CAR 45–20 CIN Q4 ~6:40 feed (John Metchie III 36-yd TD Q4, Ja'Marr Chase 27-yd TD Q4), PIT 13–10 BAL Q4 2:44 feed (Badgley 37-yd FG Q4 2:48; Loop 49-yd FG tied it Q4), JAX 16–10 HOU Q4 8:27 feed (Marvin Harrison Jr. 27-yd TD Q3 1:13; Little 42-yd FG Q3; JAX OL Faalele/Van Lanen injured, neither carded), TEN 20–14 IND Q4 ~4:33 feed (no Q4 scoring yet; Tate OUT ankle + Franklin-Myers OUT concussion, neither carded). PHI 4–1 BOS FINAL (Michael Bunting empty-net goal P3 4:06 left; Cates 2G, Dvorak, McAvoy). Soccer: Schalke 2–1 Gladbach FINAL (Mertcan Ayhan 90+4' winner; Hwang 30', Kleindienst 50'), Napoli 2–1 Atalanta HT (Højlund 15', Kessié pen 40', McTominay 45+), Real Madrid 1–0 Deportivo HT (Mbappé pen 20' — 🔥 scorer hit). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 3:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Etienne, Metchie, Harrison Jr., Bunting, Ayhan, McTominay, Kessié verified NOT in data.json pregame pool (off-radar); Nabers, Watson, Chase were Q1 Reception Board, Antonio Williams in injury-watch pool — none labeled off-radar. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~3:21 PM ET check: NFL — NO 18–17 TB Q3 1:13 feed (Audric Estimé 46-yd rush TD Q3 4:09, 2-pt failed; Chris Olave 65-yd TD from Spencer Rattler Q3 1:24, 2-pt failed — Saints flip 17–6 deficit; Sean Tucker 2 TDs for TB), NYG 14–10 CLE Q4 12:48 (Tyrone Tracy Jr. 13-yd rush TD Q4 12:55; Skattebo TD Q3; Tyson Campbell questionable ankle, Tytus Howard out — neither carded), ATL 14–14 WAS Q4 13:51 (Jahan Dotson 15-yd TD from Andy Dalton Q3 1:05 ties it; Dalton then intercepted by Amik Robertson early Q4; Styles fumble-return TD + Pitts TD earlier; London OUT concussion, not carded), CAR 38–13 CIN Q3 4:04 feed (Chuba Hubbard 14-yd rush TD Q3 8:37, his 2nd TD; McMillan 2 TDs/171 rec yd at half), GB 21–7 MIA Q4 13:35 (Josh Jacobs 1-yd rush TD Q4 13:41; Love rush TD + Brooks TD earlier), TEN 20–14 IND Q3 2:12 (Seth McGowan 57-yd rush TD Q3 2:26; Richardson rush TD earlier; Tate OUT ankle, not carded), JAX 13–3 HOU Q3 4:30 (Tuten TD, Fairbairn 59-yd FG), PIT 10–7 BAL Q3 1:17 (Rudolph + Henry rush TDs; Rico Dowdle fumble recovered by BAL late Q3). PHI 3–1 BOS P3 9:45 left feed (Cates 2 P1 goals, Dvorak P2 goal, McAvoy BOS goal). Soccer: Real Madrid 1–0 at Deportivo ~20' (Kylian Mbappé penalty goal 20' — 🔥 anytime scorer HIT), Napoli 1–0 at Atalanta ~34' (Rasmus Højlund 14'), Schalke 1–1 Gladbach 90+1' (Hwang 30', Kleindienst 50' — not called final, clock still running at feed). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Estimé, Dotson, Tracy verified NOT in data.json pregame pool (off-radar); Olave was Q1-carded, Hubbard All-Star/Q1, Jacobs Lab, McGowan Edge, Mbappé Daily 🔥 — none of those labeled off-radar (Hubbard moved out of off-radar on this check). || Prior 3:06 PM check: Live score/events via Sportradar + team/NBC live blogs at the ~3:06 PM ET check: NFL — WAS 14–7 ATL Q3 1:45 feed (Sonny Styles 57-yd fumble-return TD after Amik Robertson forced Bijan Robinson fumble; Pitts TD tied it earlier Q3; London OUT concussion, not carded), TB 17–6 NO Q3 ~4:20 (Sean Tucker 1-yd rush TD Q3 7:02, his 2nd TD; Smyth FG after Mayfield INT), CLE 10–7 NYG Q3 (Cam Skattebo rush TD Q3 5:52 after McCarthy 4th-down conversion), CAR 31–13 CIN Q3 11:01, JAX 13–3 HOU Q3 11:26, GB 14–7 MIA Q3 4:54, PIT 10–7 BAL Q3 4:14, TEN 20–7 IND Q3 8:30 (Carnell Tate ruled OUT ankle — verified NOT in data.json pregame pool, no carded leg dead). PHI 3–1 BOS P3 17:16 feed (Cates 2 P1 goals, McAvoy BOS goal, Christian Dvorak P2 goal — scorer now verified). Soccer: Napoli 1–0 at Atalanta ~19' (Rasmus Højlund goal 14' — carded scorer candidate 25–30%, hit), Deportivo 0–0 Real Madrid ~4' (Mbappé shot saved 1'), Schalke 1–1 Gladbach ~77' (Hwang 30', Kleindienst 50'). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Styles, Skattebo, Dvorak verified NOT in data.json pregame pool (off-radar); Højlund was a carded scorer candidate (hit, not off-radar); Pitts/Tremble/Tuten/Henry likewise off-radar; Ünal downgraded carded scorer (bench) who scored the winner.",
-  "updatedAt": "2026-12-20T19:23:20-05:00"
+  "source": "Live score/events via Sportradar + AP/Reuters/team live reports at the ~8:15 PM ET check: DEN 31–30 LV FINAL (Troy Franklin 14-yd TD Q4 0:40, Riley Moss INT sealed it; Bo Nix 30/42, 326 yds, 3 TD); NBA feeds: UTA 104–103 CLE Q4 4:39, MIA 112–104 SAC Q4 3:43, OKC 54–52 ATL halftime, SAS 53–47 NOP halftime, DET 7–7 BOS Q1 9:32, MIL 12–10 GSW Q1 7:33 (game states only, no player rows without verified box-score lines); IND@LAC 10 PM ET pending. NHL feeds: DAL 5–3 WPG FINAL (Jamie Benn 2G+1A), DET 4–1 TBL FINAL (scorers not verified — game state only), BUF 3–2 LAK P3 10:47, NYR 2–1 NYI P2 12:51, NSH 1–1 NJD P2 12:37 (Timo Meier P1 goal, carded YELLOW anytime-goal — hit), ANA 0–0 EDM P2 12:49; SEA@COL 8 PM ET pending verification. SNF DET@MIN 8:20 PM ET kickoff pending verification. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. Troy Franklin verified NOT in data.json pregame pool (off-radar); Jamie Benn off-radar row updated to final 2G+1A; Timo Meier was carded (hit, not off-radar). || Prior check: Live score/events via Sportradar + team live blogs at the ~7:23 PM ET check: NYJ 35–14 ARI FINAL (7:14 PM ET live blog), LA 30–23 DAL FINAL (Sportradar); DEN 31–30 LV Q4 0:40 feed (DEN Q4 go-ahead TD scorer not verified — game state only). NBA feeds: MIA 69–61 SAC Q3 10:15, CLE 65–62 UTA halftime, OKC 17–5 ATL Q1 6:23, SAS 15–13 NOP Q1 6:32 (game states only, no player rows without verified box-score lines); later NBA + SNF DET@MIN 8:20 PM ET pending. NHL feeds: DAL 4–2 WPG P3 8:49, DET 2–1 TBL P3 8:08, LAK 1–1 BUF P2 11:26, ANA 0–0 EDM P1 12:17, NJD 1–0 NSH P1 12:07 (new scorers not verified — game states only). No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. No new player rows added this check (scorers/box lines unverified). || Prior check: Live score/events via Sportradar play-by-play + team/live blogs at the ~7:10 PM ET check: NYJ 35–14 ARI Q4 2:00 feed (Braelon Allen 1-yd TD + 2-pt Q4 12:19, Geno Smith returned after injury tent; Reggie Virgil 2-yd TD from Carson Beck Q4 6:44, Beck 2 TD passes in relief); LV 30–24 DEN Q4 6:37 feed (Matt Gay 53-yd FG Q4); LA 30–23 DAL Q4 3:57 feed (Xavier Smith jet-sweep TD Q3, Kyren Williams 7-yd TD Q3, Konata Mumpfield 3-yd TD Q4 5:13 — 6 rec/45 yds; Dak Prescott 4-yd rush TD Q4, his 3rd rush TD; latest DAL score to 23 scorer not verified — game state only). NBA halftime feeds: CLE 65–62 UTA, MIA 66–57 SAC (game states only, no player rows without verified box-score lines); 7 PM ET tips OKC@ATL, SAS@NOP pending verification. NHL feeds: DAL 3–1 WPG P3 ~16:00 left, DET 2–1 TBL P3 ~14:30 left, LAK 1–1 BUF P2 ~19:16 left (P2/P3 goal scorers not verified — game states only); later NHL/NBA + SNF DET@MIN 8:20 PM ET pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. Braelon Allen, Reggie Virgil, Konata Mumpfield, Xavier Smith verified NOT in data.json pregame pool (off-radar); Kyren Williams was Q1 Reception Board (overperforming, not off-radar). || Prior check: Live score/events via Sportradar play-by-play + team/NBC/Sportsnet live reports at the ~6:29 PM ET check: NYJ 27–7 ARI late Q3 feed (Garrett Wilson 1-yd TD Q3 from Cade Klubnik after Geno Smith concussion evaluation; Harrison Wallace III 42-yd TD Q3 1:16 for ARI); LV 27–24 DEN Q3 ~7:22 feed (Ian Thomas 19-yd TD Q3 for LV; DEN Q3 scorer not verified on feed — game state only); LA 16–13 DAL Q3 3:35 feed (Rams 9 Q3 points; McManus FG + later score, scorer not verified — game state only). NBA finals verified on live feed/reports: TOR 108–106 HOU FINAL (Collin Murray-Boyles 20 pts/8 reb/6 ast; Sengun 26/10/7; Jabari Smith Jr. left Q2 right ankle, did not return — not carded), PHX 105–96 MEM FINAL. Early NBA Q1 feeds: UTA@CLE, SAC@MIA just tipped (states only). NHL feeds: DAL 2–0 WPG P2 8:53, TBL 1–1 DET P2 8:18, LAK 1–1 BUF P1 10:38 (P2/P1 goal scorers not verified — game states only); later NHL/NBA/SNF DET@MIN pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 6:25 PM ET SNF lock update; no stale GREEN/dead carded leg left standing on this board. Harrison Wallace III, Ian Thomas, Collin Murray-Boyles verified NOT in data.json pregame pool (off-radar); Garrett Wilson/Alperen Sengun were in pregame pool (overperforming). || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~5:52 PM ET check: NYJ 17–0 ARI Q3 12:43 feed (17–0 half, blocked FG); LV 20–17 DEN Q2 0:29 feed (Jeanty 20-yd TD Q2 0:35, Pat Bryant 24-yd TD Q2 3:53); DAL 13–7 LA HALFTIME (Prescott second 1-yd rush TD Q2 0:26). NBA: BKN 105–102 WAS FINAL (Murphy 22 pts), TOR 98–98 HOU Q4 2:09 feed, PHX 82–74 MEM end Q3 feed. NHL end P1: DAL 2–0 WPG (Benn + Sam Steel), TBL 0–0 DET; LAK@BUF 6 PM ET pending, later NBA/SNF pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 5:33 PM ET update; no stale GREEN/dead carded leg left standing on this board. Jeanty, Pat Bryant, Sam Steel verified NOT in data.json pregame pool (off-radar); Murphy not carded for WAS@BKN. || Prior check: Live score/events via Sportradar play-by-play + team/live blogs at the ~5:29 PM ET check: BAL 13–13 PIT FINAL/OT tie (scoreless OT; Rudolph + Henry rush TDs — verified final on live feed/reports, not called early); late NFL Q2 feeds — NYJ 17–0 ARI Q2 0:09 (Kenyon Sadiq 8-yd TD Q2 6:53, Sanders 22-yd FG; Mason Taylor TD earlier), LV 13–10 DEN Q2 5:32 (Tre Tucker 2-yd TD from Mendoza, Gay FGs; Jonah Coleman 2-yd rush TD for DEN), LA 7–6 DAL Q2 2:00 (Blake Corum 1-yd rush TD; Dak Prescott 1-yd rush TD, PAT missed/no PAT on feed score 6). Soccer finals: Atalanta 2–2 Napoli FINAL (Krstović 65' STRONG hit), Real Madrid 3–0 Deportivo FINAL (Mbappé pen 20' + 65' + assist, Bellingham 78'). NBA feeds: BKN 104–100 WAS Q4 0:13, TOR 82–79 HOU Q4 11:14, MEM 59–56 PHX Q3 9:10 — game states only, no player rows added without verified box-score lines. NHL P1 feeds: DAL 1–0 WPG (Jamie Benn wrist shot, ~10:06 left P1), TBL 0–0 DET (8:12 left P1); LAK@BUF 6 PM ET pending, later NBA/NHL/SNF pending. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 4:39 PM ET update; no stale GREEN/dead carded leg left standing on this board. Sadiq, Tre Tucker, Corum, Prescott, Benn, Bellingham verified NOT in data.json pregame pool (off-radar); Coleman was Q1 Reception Board swap (overperforming, not off-radar); Mbappé/Krstović carded hits. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~4:36 PM ET check: NFL early finals — ATL 22–21 WAS FINAL (Zachariah Branch 29-yd TD Q4 0:25 + Chris Blair 2-pt; Dalton 3 pass TDs; London OUT concussion, Bijan Robinson sidelined late knee per live blog — game final, no live leg standing), NO 32–20 TB FINAL (Audric Estimé 2-yd TD late after Tez Johnson muffed punt; Olave/Etienne TDs earlier), NYG 21–13 CLE FINAL (Nabers TD; Szmyt FG Q4), CAR 45–20 CIN FINAL, JAX 16–10 HOU FINAL, TEN 20–14 IND FINAL, GB 28–7 MIA FINAL; BAL 13–13 PIT OT (feed Q5 ~0:31 — not called final). Late NFL Q1 feeds: NYJ 7–0 ARI (Mason Taylor 4-yd TD from Geno Smith Q1 5:03), DEN 3–0 LV (Wil Lutz 55-yd FG), DAL 0–0 LA (~9:11 Q1 feed; Jake Ferguson inactive, Myles Garrett active per inactives). Soccer: Atalanta 2–2 Napoli ~89' feed (Nikola Krstović 65' equalizer — STRONG scorer hit; Højlund 15', Kessié pen 40', McTominay 45+), Real Madrid 1–0 Deportivo 2H (Mbappé pen 20' hit; no further goal on feed). NBA: BKN 64–58 WAS Q3 6:39 feed, HOU 53–46 TOR Q2 1:42 feed, MEM 20–19 PHX Q1 1:31 feed — game states only, no player rows added without verified box-score lines. NHL evening slate pending (TBL@DET/DAL@WPG 5 PM, LAK@BUF 6 PM ET). No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 3:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Branch and Mason Taylor verified NOT in data.json pregame pool (off-radar); Krstović was carded STRONG — hit, not off-radar. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~3:53 PM ET check: NFL — GB 28–7 MIA FINAL (Christian Watson 4-yd TD Q4 6:09; Jacobs TD Q4; Love 2 pass TDs + rush TD), NO 25–20 TB Q4 ~8:47 feed (Travis Etienne Jr. 2-yd rush TD late Q3 after Chase Young INT return to TB 2; McLaughlin 50-yd FG Q4; Smyth missed 51-yd FG Q4), NYG 21–10 CLE Q4 1:55 feed (Malik Nabers 18-yd TD Q4 3:34), WAS 21–14 ATL Q4 1:26 feed (Antonio Williams 21-yd TD Q4 8:44 after Robertson INT), CAR 45–20 CIN Q4 ~6:40 feed (John Metchie III 36-yd TD Q4, Ja'Marr Chase 27-yd TD Q4), PIT 13–10 BAL Q4 2:44 feed (Badgley 37-yd FG Q4 2:48; Loop 49-yd FG tied it Q4), JAX 16–10 HOU Q4 8:27 feed (Marvin Harrison Jr. 27-yd TD Q3 1:13; Little 42-yd FG Q3; JAX OL Faalele/Van Lanen injured, neither carded), TEN 20–14 IND Q4 ~4:33 feed (no Q4 scoring yet; Tate OUT ankle + Franklin-Myers OUT concussion, neither carded). PHI 4–1 BOS FINAL (Michael Bunting empty-net goal P3 4:06 left; Cates 2G, Dvorak, McAvoy). Soccer: Schalke 2–1 Gladbach FINAL (Mertcan Ayhan 90+4' winner; Hwang 30', Kleindienst 50'), Napoli 2–1 Atalanta HT (Højlund 15', Kessié pen 40', McTominay 45+), Real Madrid 1–0 Deportivo HT (Mbappé pen 20' — 🔥 scorer hit). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 3:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Etienne, Metchie, Harrison Jr., Bunting, Ayhan, McTominay, Kessié verified NOT in data.json pregame pool (off-radar); Nabers, Watson, Chase were Q1 Reception Board, Antonio Williams in injury-watch pool — none labeled off-radar. || Prior check: Live score/events via Sportradar play-by-play + team/NBC live blogs at the ~3:21 PM ET check: NFL — NO 18–17 TB Q3 1:13 feed (Audric Estimé 46-yd rush TD Q3 4:09, 2-pt failed; Chris Olave 65-yd TD from Spencer Rattler Q3 1:24, 2-pt failed — Saints flip 17–6 deficit; Sean Tucker 2 TDs for TB), NYG 14–10 CLE Q4 12:48 (Tyrone Tracy Jr. 13-yd rush TD Q4 12:55; Skattebo TD Q3; Tyson Campbell questionable ankle, Tytus Howard out — neither carded), ATL 14–14 WAS Q4 13:51 (Jahan Dotson 15-yd TD from Andy Dalton Q3 1:05 ties it; Dalton then intercepted by Amik Robertson early Q4; Styles fumble-return TD + Pitts TD earlier; London OUT concussion, not carded), CAR 38–13 CIN Q3 4:04 feed (Chuba Hubbard 14-yd rush TD Q3 8:37, his 2nd TD; McMillan 2 TDs/171 rec yd at half), GB 21–7 MIA Q4 13:35 (Josh Jacobs 1-yd rush TD Q4 13:41; Love rush TD + Brooks TD earlier), TEN 20–14 IND Q3 2:12 (Seth McGowan 57-yd rush TD Q3 2:26; Richardson rush TD earlier; Tate OUT ankle, not carded), JAX 13–3 HOU Q3 4:30 (Tuten TD, Fairbairn 59-yd FG), PIT 10–7 BAL Q3 1:17 (Rudolph + Henry rush TDs; Rico Dowdle fumble recovered by BAL late Q3). PHI 3–1 BOS P3 9:45 left feed (Cates 2 P1 goals, Dvorak P2 goal, McAvoy BOS goal). Soccer: Real Madrid 1–0 at Deportivo ~20' (Kylian Mbappé penalty goal 20' — 🔥 anytime scorer HIT), Napoli 1–0 at Atalanta ~34' (Rasmus Højlund 14'), Schalke 1–1 Gladbach 90+1' (Hwang 30', Kleindienst 50' — not called final, clock still running at feed). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Estimé, Dotson, Tracy verified NOT in data.json pregame pool (off-radar); Olave was Q1-carded, Hubbard All-Star/Q1, Jacobs Lab, McGowan Edge, Mbappé Daily 🔥 — none of those labeled off-radar (Hubbard moved out of off-radar on this check). || Prior 3:06 PM check: Live score/events via Sportradar + team/NBC live blogs at the ~3:06 PM ET check: NFL — WAS 14–7 ATL Q3 1:45 feed (Sonny Styles 57-yd fumble-return TD after Amik Robertson forced Bijan Robinson fumble; Pitts TD tied it earlier Q3; London OUT concussion, not carded), TB 17–6 NO Q3 ~4:20 (Sean Tucker 1-yd rush TD Q3 7:02, his 2nd TD; Smyth FG after Mayfield INT), CLE 10–7 NYG Q3 (Cam Skattebo rush TD Q3 5:52 after McCarthy 4th-down conversion), CAR 31–13 CIN Q3 11:01, JAX 13–3 HOU Q3 11:26, GB 14–7 MIA Q3 4:54, PIT 10–7 BAL Q3 4:14, TEN 20–7 IND Q3 8:30 (Carnell Tate ruled OUT ankle — verified NOT in data.json pregame pool, no carded leg dead). PHI 3–1 BOS P3 17:16 feed (Cates 2 P1 goals, McAvoy BOS goal, Christian Dvorak P2 goal — scorer now verified). Soccer: Napoli 1–0 at Atalanta ~19' (Rasmus Højlund goal 14' — carded scorer candidate 25–30%, hit), Deportivo 0–0 Real Madrid ~4' (Mbappé shot saved 1'), Schalke 1–1 Gladbach ~77' (Hwang 30', Kleindienst 50'). Earlier soccer/hockey finals unchanged. NBA/college later today. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:31 PM ET update; no stale GREEN/dead carded leg left standing on this board. Styles, Skattebo, Dvorak verified NOT in data.json pregame pool (off-radar); Højlund was a carded scorer candidate (hit, not off-radar); Pitts/Tremble/Tuten/Henry likewise off-radar; Ünal downgraded carded scorer (bench) who scored the winner.",
+  "updatedAt": "2026-12-20T20:15:56.693212-05:00"
  },
  "soccer": {
   "assists": [
@@ -31075,5 +31121,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T20:10:56.484237-05:00"
+ "updatedAt": "2026-12-20T20:16:00.269509-05:00"
 }
