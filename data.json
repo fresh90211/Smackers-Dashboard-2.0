@@ -11357,7 +11357,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 801,
+  "buildNumber": 803,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Cole Palmer (injuryWatch)",
@@ -11387,7 +11387,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 21 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 4 hit, 2 trending up, 3 trending down, 8 off-radar. As of ~3:00 PM ET check — Texas State 7–0 WMU Q1; Benfica 2–1 Rio Ave 54'; WSH @ TOR 0–0 end P1; Chelsea/Athletic 3:00 PM kickoffs",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21788,13 +21788,13 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~2:20 PM ET check — App State FT 45–10 MTSU; Benfica 2–1 Rio Ave ~33' (Bah 19', Pavlidis pen 32'); WSH @ TOR 0–0 P1",
+  "asOfLabel": "As of ~3:00 PM ET check — Texas State 7–0 WMU Q1; Benfica 2–1 Rio Ave 54'; WSH @ TOR 0–0 end P1; Chelsea/Athletic 3:00 PM kickoffs",
   "counts": {
    "hit": 4,
    "offRadar": 8,
    "overperforming": 0,
    "trendingDown": 3,
-   "trendingUp": 1
+   "trendingUp": 2
   },
   "date": "2026-12-21",
   "games": [
@@ -21806,7 +21806,7 @@
    {
     "game": "Rio Ave vs Benfica",
     "sport": "soccer",
-    "state": "Benfica 2–1 Rio Ave · ~33' (Monteiro 11'; Bah 19'; Pavlidis pen 32')"
+    "state": "Benfica 2–1 Rio Ave · 54' (Monteiro 11'; Bah 19'; Pavlidis pen 32')"
    },
    {
     "game": "App State vs Middle Tennessee (Myrtle Beach Bowl)",
@@ -21816,7 +21816,22 @@
    {
     "game": "WSH @ TOR",
     "sport": "hockey",
-    "state": "0–0 · P1 ~11:29 left at check · no scoring (Thompson vs Bobrovsky)"
+    "state": "0–0 · end P1 · no scoring (Thompson vs Bobrovsky)"
+   },
+   {
+    "game": "Texas State vs Western Michigan (Potato Bowl)",
+    "sport": "college",
+    "state": "Texas State 7–0 WMU · Q1 7:21 left · TXST ball"
+   },
+   {
+    "game": "Chelsea vs Aston Villa",
+    "sport": "soccer",
+    "state": "3:00 PM kickoff · no score verified at check (Palmer benched)"
+   },
+   {
+    "game": "Athletic Club vs Real Betis",
+    "sport": "soccer",
+    "state": "3:00 PM kickoff · no score verified at check (Berenguer benched)"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -21881,7 +21896,7 @@
      "prop": "Opening goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "11' goal — Rio Ave led 1–0, now trails 1–2 ~33'",
+     "stat": "11' goal — Rio Ave led 1–0, trails 1–2 at 54'",
      "team": "Rio Ave"
     },
     {
@@ -21891,7 +21906,7 @@
      "prop": "Equalizing goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "19' goal — made it 1–1 (Benfica now 2–1)",
+     "stat": "19' goal — made it 1–1 (Benfica 2–1 at 54')",
      "team": "Benfica"
     },
     {
@@ -21980,19 +21995,29 @@
    ],
    "trendingUp": [
     {
+     "context": "Carded College Action script (intact QB/RB, 38.1 ppg vs WMU secondary missing four starters, interim HC) playing out early; one score only, over pace not yet established. No verified live price — none shown.",
+     "game": "Texas State vs Western Michigan",
+     "player": "Texas State Bobcats",
+     "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW) · Over 57.5 (YELLOW)",
+     "section": "College Action (CFB)",
+     "sport": "college",
+     "stat": "Up 7–0, Q1 7:21 left, TXST ball — early script on track",
+     "team": "TXST"
+    },
+    {
      "context": "Carded reads (analyst tiers) flipped back live: Bah 19' equalizer, Pavlidis penalty 32'. Sudakov/Lukebakio started on bench per confirmed XI. No verified live price — none shown.",
      "game": "Rio Ave vs Benfica",
      "player": "Benfica win / win by 2+",
      "prop": "Benfica STRONG · win-by-2 LEAN",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Up 2–1 at ~33' after trailing — win-by-2 needs one more net goal",
+     "stat": "Up 2–1 at 54' after trailing — win-by-2 needs one more net goal",
      "team": "Benfica"
     }
    ]
   },
-  "source": "Soccer: Sportradar live Rio Ave 1–2 Benfica, ~33' (Tamble Monteiro 11'; Alexander Bah 19'; Vangelis Pavlidis penalty 32'); Trabzonspor 0–1 Kocaelispor FT (Gulliksen 90+5'). Bowl: Sportradar final App State 45–10 MTSU (total 55). Ice: Sportradar WSH @ TOR 0–0, P1 ~11:29 left at check, no scoring (Thompson vs Bobrovsky confirmed starters per 1:24 PM scout). Pending: Potato Bowl Texas State vs Western Michigan 2:30 PM, Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM (XI confirmed 2:04 PM: Palmer + Berenguer benched, scorer reads dead), UIC CBB 3:00 PM, Famalicão vs FC Porto 3:45 PM; Merrimack @ Maine CBB 2:00 PM was WATCH/no-lean only; MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 2:04 PM ET soccer lock; dead reads labeled dead (Under 51.5, Trabzonspor win, BTTS No Rio Ave-Benfica), no stale GREEN left standing on this board.",
-  "updatedAt": "2026-12-21T14:22:00-05:00"
+  "source": "Sportradar live at check: Texas State 7–0 Western Michigan, Q1 7:21 left, TXST ball at TXST 35 (Potato Bowl); Rio Ave 1–2 Benfica, 54' (Monteiro 11'; Bah 19'; Pavlidis pen 32' — no 2H scoring yet); WSH @ TOR 0–0 end of P1, no scoring (Thompson vs Bobrovsky confirmed starters per 1:24 PM scout); Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending/kicking off: Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM (XI confirmed 2:04 PM: Palmer + Berenguer benched, scorer reads dead — no score verified at this check), UIC CBB 3:00 PM, Famalicão vs FC Porto 3:45 PM (Samu starts, André Silva read dead); MNF NE @ KC tonight. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 2:34 PM ET soccer lock; dead reads labeled dead, no stale GREEN left standing.",
+  "updatedAt": "2026-12-21T15:02:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -24198,5 +24223,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T14:35:26.514399-05:00"
+ "updatedAt": "2026-12-21T15:01:03.956242-05:00"
 }
