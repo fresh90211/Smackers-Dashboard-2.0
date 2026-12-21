@@ -1,6 +1,6 @@
 # Smackers Grid Iron — MNF lock
 
-Season 2026, Week 15 | run 2026-12-21T19:21:51 | scope `mnf`
+Season 2026, Week 15 | run 2026-12-21T23:21:18 | scope `mnf`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 1 games)
