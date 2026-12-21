@@ -6835,7 +6835,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dec 21 11:04 AM ET Soccer lock: Trabzonspor confirmed XI — Salah STARTS (just-returned cap), Onuachu NOT in XI (scorer read dead), Muci out; Rio Ave-Benfica XI not out yet, Pavlidis probable. Analyst tiers only. | Dec 21 11:05 AM ET MNF pass (fresh 11 AM Hard Rock pull): Henderson OUT confirmed (Stevenson split gone, attempts price-dead, receptions live branch); DeVito Q expected start/Morton standby, Maye+Lomu OUT, Douglas Q; Mahomes full-go. Sunday volume discount applied as one-slate caution in MNF Deep Dive re-pricing (Walker o13.5 not offered, anchor fails +20% bar; Kelce o3.5 + Mahomes o233.5 clear).",
+  "🔄 Dec 21 11:04 AM ET Soccer lock: Trabzonspor confirmed XI — Salah STARTS (just-returned cap), Onuachu NOT in XI (scorer read dead), Muci out; Rio Ave-Benfica XI not out yet, Pavlidis probable. Analyst tiers only. | Dec 21 11:05 AM ET MNF pass (fresh 11 AM Hard Rock pull): Henderson OUT confirmed (Stevenson split gone, attempts price-dead, receptions live branch); DeVito Q expected start/Morton standby, Maye+Lomu OUT, Douglas Q; Mahomes full-go. Sunday volume discount applied as one-slate caution in MNF Deep Dive re-pricing (Walker o13.5 not offered, anchor fails +20% bar; Kelce o3.5 + Mahomes o233.5 clear). | Dec 21 11:32 AM ET Ice lock (WSH @ TOR 2:00 PM ET, pre-scout): Jakob Chychrun OUT (new ROSTER FLAG); Logan Thompson (WSH) and Anthony Stolarz (TOR) both still expected/unconfirmed at lock. No Dec 21 Ice scout yet (1:20 PM), no carded Chychrun rows in dashboard, numbers not re-run.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -11649,6 +11649,21 @@
      }
     ]
    },
+   "hockey": {
+    "label": "Hockey — WSH @ TOR",
+    "rows": [
+     {
+      "affects": "TOR offense slight up; no goalie-dependent GREEN until confirmation; Dec 21 scout 1:20 PM ET re-cards Adjustment applied in this push: Any Chychrun prop dead; WSH blue-line/PP trimmed, TOR offense slight up; goalie-dependent reads capped until starters confirm. Numbers not re-run..",
+      "answer": "Scout pass 1:20 PM ET",
+      "changed": "WSH defense/PP trimmed; goalie reads unconfirmed both sides",
+      "detail": "Logan Thompson (WSH) and Anthony Stolarz (TOR) both still expected — unconfirmed starters at lock",
+      "game": "WSH @ TOR 2:00 PM ET",
+      "player": "Jakob Chychrun",
+      "status": "OUT (lock pass, new ROSTER FLAG)",
+      "team": "WSH"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -11705,11 +11720,11 @@
     ]
    }
   },
-  "updatedAt": "2026-12-21T11:05:00-05:00"
+  "updatedAt": "2026-12-21T11:32:00-05:00"
  },
  "lab": [],
  "meta": {
-  "buildNumber": 786,
+  "buildNumber": 788,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Paul Onuachu (injuryWatch)",
@@ -11717,16 +11732,17 @@
     "downgrade:Antony / Pablo Fornals / Dani Ceballos / Giovani Lo Celso / Valentín Gómez (injuryWatch)",
     "annotate:Santiago Giménez (injuryWatch)",
     "annotate:Cezary Miszta (injuryWatch)",
-    "downgrade:Tommy DeVito / Drake Maye (injuryWatch)"
+    "downgrade:Tommy DeVito / Drake Maye (injuryWatch)",
+    "downgrade:Jakob Chychrun (injuryWatch)"
    ],
    "date": "2026-12-21",
-   "summary": "Dec 21 11:04 AM ET Soccer lock: Trabzonspor confirmed XI — Salah STARTS (just-returned cap), Onuachu NOT in XI (scorer read dead), Muci out; Rio Ave-Benfica XI not out yet, Pavlidis probable. Analyst tiers only. | Dec 21 11:05 AM ET MNF pass (fresh 11 AM Hard Rock pull): Henderson OUT confirmed (Stevenson split gone, attempts price-dead, receptions live branch); DeVito Q expected start/Morton standby, Maye+Lomu OUT, Douglas Q; Mahomes full-go. Sunday volume discount applied as one-slate caution in MNF Deep Dive re-pricing (Walker o13.5 not offered, anchor fails +20% bar; Kelce o3.5 + Mahomes o233.5 clear).",
-   "updatedAt": "2026-12-21T11:05:00-05:00"
+   "summary": "Dec 21 11:04 AM ET Soccer lock: Trabzonspor confirmed XI — Salah STARTS (just-returned cap), Onuachu NOT in XI (scorer read dead), Muci out; Rio Ave-Benfica XI not out yet, Pavlidis probable. Analyst tiers only. | Dec 21 11:05 AM ET MNF pass (fresh 11 AM Hard Rock pull): Henderson OUT confirmed (Stevenson split gone, attempts price-dead, receptions live branch); DeVito Q expected start/Morton standby, Maye+Lomu OUT, Douglas Q; Mahomes full-go. Sunday volume discount applied as one-slate caution in MNF Deep Dive re-pricing (Walker o13.5 not offered, anchor fails +20% bar; Kelce o3.5 + Mahomes o233.5 clear). | Dec 21 11:32 AM ET Ice lock (WSH @ TOR 2:00 PM ET, pre-scout): Jakob Chychrun OUT (new ROSTER FLAG); Logan Thompson (WSH) and Anthony Stolarz (TOR) both still expected/unconfirmed at lock. No Dec 21 Ice scout yet (1:20 PM), no carded Chychrun rows in dashboard, numbers not re-run.",
+   "updatedAt": "2026-12-21T11:32:00-05:00"
   },
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 2 trending up, 0 trending down, 1 off-radar. As of ~11:49 AM ET check — Myrtle Beach Bowl App State 10–0 MTSU at end of Q1 (last verified feed); Trabzonspor–Kocaelispor kicks 12:00 PM ET",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -22295,26 +22311,69 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "",
+  "asOfLabel": "As of ~11:49 AM ET check — Myrtle Beach Bowl App State 10–0 MTSU at end of Q1 (last verified feed); Trabzonspor–Kocaelispor kicks 12:00 PM ET",
   "counts": {
    "hit": 0,
-   "offRadar": 0,
+   "offRadar": 1,
    "overperforming": 0,
    "trendingDown": 0,
-   "trendingUp": 0
+   "trendingUp": 2
   },
   "date": "2026-12-21",
-  "games": [],
-  "note": "",
+  "games": [
+   {
+    "game": "App State vs Middle Tennessee (Myrtle Beach Bowl)",
+    "sport": "college",
+    "state": "App State 10–0 MTSU · end Q1 (Lewis 2-yd TD 0:16 Q1; London 46-yd FG) — Q2 clock not verified at check"
+   },
+   {
+    "game": "Trabzonspor vs Kocaelispor",
+    "sport": "soccer",
+    "state": "Kicks 12:00 PM ET · confirmed XI: Salah starts (capped), Onuachu not in XI"
+   }
+  ],
+  "note": "Quarter/period check board. College leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool.",
   "sections": {
    "hit": [],
-   "offRadar": [],
+   "offRadar": [
+    {
+     "context": "Verified NOT in today's data.json pregame pool (0 mentions); App State's running-QB wrinkle produced the Q1 touchdown drive. No carded prop/line — game-state flag only.",
+     "game": "App State vs Middle Tennessee",
+     "player": "Henry Hasselbeck",
+     "prop": "Running QB package (not carded)",
+     "section": "Not carded pregame",
+     "sport": "college",
+     "stat": "Carries of 30 and 19 yds to inside the 5, setting up Lewis TD late Q1",
+     "team": "APP"
+    }
+   ],
    "overperforming": [],
    "trendingDown": [],
-   "trendingUp": []
+   "trendingUp": [
+    {
+     "context": "Carded College Action YELLOW ML on verified QB mismatch (Gagliano portal, Lacy also out; freshman Rocco Williams starting) — script playing out early: MTSU three-and-out pinned at its 1, App State scoring on short fields. Early only, not a hit.",
+     "game": "App State vs Middle Tennessee",
+     "player": "App State Mountaineers",
+     "prop": "Moneyline -270 (YELLOW)",
+     "section": "College Action (CFB)",
+     "sport": "college",
+     "stat": "10–0 end Q1 · Lewis 2-yd TD, London 46-yd FG",
+     "team": "APP"
+    },
+    {
+     "context": "Carded YELLOW under on backup-QB/run-heavy MTSU script; Q1 pace (10 pts, one short-field TD) is inside the number so far, but App State field position is the risk. No verified live total — none shown.",
+     "game": "App State vs Middle Tennessee",
+     "player": "Under 51.5",
+     "prop": "Total Under 51.5 (YELLOW)",
+     "section": "College Action (CFB)",
+     "sport": "college",
+     "stat": "10 points through Q1",
+     "team": "App State vs Middle Tennessee"
+    }
+   ]
   },
-  "source": "",
-  "updatedAt": null
+  "source": "Live updates via Daily News Journal (USA TODAY Network) Myrtle Beach Bowl live blog, crawled ~11:44 AM ET: Jaquari Lewis 2-yd TD run with 0:16 left Q1 made it App State 10–0 MTSU (James London 46-yd FG Q1 3:09; Henry Hasselbeck carries of 30 and 19 yds set up the TD; MTSU freshman QB Rocco Williams started, 0-for-2 on opening drive; Cam Lacy opted out, joining Roman Gagliano). No Q2 clock/score verified at this check — board states end-of-Q1 only, not a current clock. Pending today: soccer Trabzonspor vs Kocaelispor 12:00 PM ET, Rio Ave vs Benfica 1:45 PM, Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM, Famalicão vs FC Porto 3:45 PM; college Potato Bowl 2:30 PM, CBB from 2:00 PM; Ice WSH @ TOR 2:00 PM (scout 1:20 PM); MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 11:32 AM ET (Onuachu out of Trabzonspor XI, Salah starts capped, Chychrun OUT, Henderson/Maye OUT); no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-21T11:49:47-05:00"
  },
  "soccer": {
   "assists": [
@@ -24520,5 +24579,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T11:20:17.044033-05:00"
+ "updatedAt": "2026-12-21T11:51:46.193195-05:00"
 }
