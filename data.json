@@ -11357,7 +11357,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 811,
+  "buildNumber": 812,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Joseph Woll (injuryWatch)",
@@ -11387,7 +11387,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 11 hit, 1 trending up, 6 trending down, 18 off-radar. As of ~5:57 PM ET check — Famalicão 3–4 Porto FT (no goal after Rosario 66'); Texas State 65–17 WMU Q4 4:18 (Sample 77-yd punt-return TD); Athletic 2–1 Betis FT; Chelsea 0–2 Villa FT; WSH 3–0 @ TOR FT",
+  "releaseNotes": "Smackers Live updated — 14 hit, 0 trending up, 6 trending down, 19 off-radar. As of ~6:18 PM ET check — Texas State 65–17 WMU FT; UIC 71–49 @ Missouri State FT (ML + Under 133.5 hit); Merrimack 72–56 @ Maine FT (WATCH pass); no carded game in play — evening NBA/NHL 7:00 PM ET, Utah State CBB 6:30 PM ET, MNF NE @ KC 8:15 PM ET",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21788,13 +21788,13 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~5:57 PM ET check — Famalicão 3–4 Porto FT (no goal after Rosario 66'); Texas State 65–17 WMU Q4 4:18 (Sample 77-yd punt-return TD); Athletic 2–1 Betis FT; Chelsea 0–2 Villa FT; WSH 3–0 @ TOR FT",
+  "asOfLabel": "As of ~6:18 PM ET check — Texas State 65–17 WMU FT; UIC 71–49 @ Missouri State FT (ML + Under 133.5 hit); Merrimack 72–56 @ Maine FT (WATCH pass); no carded game in play — evening NBA/NHL 7:00 PM ET, Utah State CBB 6:30 PM ET, MNF NE @ KC 8:15 PM ET",
   "counts": {
-   "hit": 11,
-   "offRadar": 18,
+   "hit": 14,
+   "offRadar": 19,
    "overperforming": 2,
    "trendingDown": 6,
-   "trendingUp": 1
+   "trendingUp": 0
   },
   "date": "2026-12-21",
   "games": [
@@ -21821,7 +21821,7 @@
    {
     "game": "Texas State vs Western Michigan (Potato Bowl)",
     "sport": "college",
-    "state": "Texas State 65–17 WMU · Q4 4:18 (Sample 77-yd punt-return TD Q4 5:19; Burgess 4 rushing TDs)"
+    "state": "FT · Texas State 65–17 WMU (Burgess 4 rushing TDs; Sample 77-yd punt-return TD Q4 5:19; no scoring after)"
    },
    {
     "game": "Chelsea vs Aston Villa",
@@ -21837,6 +21837,16 @@
     "game": "Famalicão vs FC Porto",
     "sport": "soccer",
     "state": "FT · FC Porto 4–3 Famalicão (Samu 15', 30'; Aranda 26', 50', 60'; Sainz 45+2'; Rosario 66')"
+   },
+   {
+    "game": "UIC @ Missouri State (CBB)",
+    "sport": "college",
+    "state": "FT · UIC 71–49 Missouri State (34–16 half; Gealer 13 pts)"
+   },
+   {
+    "game": "Merrimack @ Maine (CBB)",
+    "sport": "college",
+    "state": "FT · Merrimack 72–56 Maine (Lesburt Jr. 27 pts; WATCH/no lean pregame)"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -21949,11 +21959,51 @@
      "prop": "Over 57.5 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "HIT — 82 total points Q4 4:18 (Texas State 65–17 WMU)",
+     "stat": "HIT — 82 total points FT (Texas State 65–17 WMU)",
      "team": "TXST"
+    },
+    {
+     "context": "Carded College Action: Burgess Jr. 4 rushing TDs, Sample punt-return TD closed scoring Q4. Outcome leans only, no player props carded. Graves stretchered off Q1.",
+     "game": "Texas State vs Western Michigan",
+     "player": "Texas State Bobcats",
+     "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW)",
+     "section": "College Action (CFB)",
+     "sport": "college",
+     "stat": "HIT — FT Texas State 65–17 WMU (48-pt margin; ML -535 GREEN and spread -13.5 YELLOW both covered; Over 57.5 also hit, see Hit)",
+     "team": "TXST"
+    },
+    {
+     "context": "Carded College Action CBB YELLOW control script; capped pregame by unverified Trey Williams Jr. status. Outcome lean only, no player props carded.",
+     "game": "UIC @ Missouri State",
+     "player": "UIC Flames",
+     "prop": "Moneyline -401 (YELLOW)",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "HIT — FT UIC 71–49 @ Missouri State (22-pt margin, led 34–16 at half)",
+     "team": "UIC"
+    },
+    {
+     "context": "Carded College Action CBB YELLOW: Missouri State scoring collapse into UIC defense held (49 pts).",
+     "game": "UIC @ Missouri State",
+     "player": "Under 133.5",
+     "prop": "Under 133.5 (YELLOW)",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "HIT — 120 total points FT (UIC 71–49 Missouri State)",
+     "team": "UIC @ MOST"
     }
    ],
    "offRadar": [
+    {
+     "context": "Off-radar verified: not in today's data.json pregame pool; College Action had this game WATCH/no lean on both markets (128 total vs Under 127.5 no-lean).",
+     "game": "Merrimack @ Maine",
+     "player": "AJ Lesburt Jr.",
+     "prop": "27 pts (no player props carded)",
+     "section": "Not carded pregame",
+     "sport": "college",
+     "stat": "27 pts, career day — FT Merrimack 72–56 @ Maine",
+     "team": "Merrimack"
+    },
     {
      "context": "Off-radar verified: not in today's data.json pregame pool; College Action carded game outcomes only, no player props.",
      "game": "Texas State vs Western Michigan",
@@ -21961,7 +22011,7 @@
      "prop": "77-yd punt-return TD (no player props carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "Punt-return TD Q4 5:19 — Texas State 65–17 WMU Q4 4:18",
+     "stat": "Punt-return TD Q4 5:19 — FT Texas State 65–17 WMU",
      "team": "TXST"
     },
     {
@@ -22021,7 +22071,7 @@
      "prop": "4 rushing TDs (no player props carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "4th TD on 43-yd run Q4 13:27 — Texas State 65–17 WMU Q4 4:18",
+     "stat": "4th TD on 43-yd run Q4 13:27 — FT Texas State 65–17 WMU",
      "team": "TXST"
     },
     {
@@ -22131,7 +22181,7 @@
      "prop": "67-yd TD reception (no player props carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "67-yd TD from Reynolds Q3 3:42 — WMU trail 17–65 Q4 4:18",
+     "stat": "67-yd TD from Reynolds Q3 3:42 — FT WMU 17–65 Texas State",
      "team": "WMU"
     }
    ],
@@ -22219,21 +22269,10 @@
      "team": "Famalicão vs FC Porto"
     }
    ],
-   "trendingUp": [
-    {
-     "context": "Carded College Action: Burgess Jr. 43-yd TD early Q4 was his 4th rushing TD. Outcome leans only, no player props carded. Graves stretchered off Q1.",
-     "game": "Texas State vs Western Michigan",
-     "player": "Texas State Bobcats",
-     "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW)",
-     "section": "College Action (CFB)",
-     "sport": "college",
-     "stat": "Up 65–17 Q4 4:18 — ML/spread -13.5 well covered so far (48-pt margin); Over 57.5 already hit (see Hit)",
-     "team": "TXST"
-    }
-   ]
+   "trendingUp": []
   },
-  "source": "Sportradar/search live at check: Famalicão 3–4 FC Porto FT (Samu 15', 30'; Aranda 26', 50', 60' hat-trick tied 3–3; Borja Sainz 45+2'; Pablo Rosario 66' winner; no goal after 66'); Texas State 65–17 Western Michigan Q4 4:18 (Burgess 43-yd TD Q4 13:27 — his 4th; Zechariah Sample 77-yd punt-return TD Q4 5:19; Over 57.5 already hit; La'Keyleon Graves stretchered off Q1); Athletic Club 2–1 Real Betis FT; Chelsea 0–2 Aston Villa FT; WSH 3–0 @ TOR FT; Rio Ave 2–5 Benfica FT; Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending: UIC CBB, MNF NE @ KC tonight, evening NHL/NBA. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 4:32 PM ET Ice lock; dead reads labeled dead.",
-  "updatedAt": "2026-12-21T17:56:45-05:00"
+  "source": "Sportradar/search live at ~6:18 PM ET check: Texas State 65–17 Western Michigan FT (no scoring after Sample 77-yd punt-return TD Q4 5:19; Burgess 4 rushing TDs; Over 57.5 hit; Graves stretchered off Q1); UIC 71–49 @ Missouri State FT (34–16 half; Gealer 13 pts; 120 total — carded ML -401 and Under 133.5 both hit; game was listed pending on prior board in error, tipped 3:00 PM ET); Merrimack 72–56 @ Maine FT (Lesburt Jr. 27 pts; College Action was WATCH/no lean both markets, 128 total); Famalicão 3–4 Porto FT; Athletic 2–1 Betis FT; Chelsea 0–2 Villa FT; WSH 3–0 @ TOR FT; Rio Ave 2–5 Benfica FT; Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending: Utah State @ George Washington CBB 6:30 PM ET, evening NBA/NHL from 7:00 PM ET, MNF NE @ KC 8:15 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 4:32 PM ET Ice lock; dead reads labeled dead.",
+  "updatedAt": "2026-12-21T18:18:24-05:00"
  },
  "soccer": {
   "assists": [
@@ -24439,5 +24478,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T17:56:51.010741-05:00"
+ "updatedAt": "2026-12-21T18:18:31.101390-05:00"
 }
