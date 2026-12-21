@@ -11357,7 +11357,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 803,
+  "buildNumber": 804,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Cole Palmer (injuryWatch)",
@@ -11387,7 +11387,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 4 hit, 2 trending up, 3 trending down, 8 off-radar. As of ~3:00 PM ET check — Texas State 7–0 WMU Q1; Benfica 2–1 Rio Ave 54'; WSH @ TOR 0–0 end P1; Chelsea/Athletic 3:00 PM kickoffs",
+  "releaseNotes": "Smackers Live updated — 5 hit, 1 trending up, 5 trending down, 10 off-radar. As of ~3:52 PM ET check — Benfica FT 5–2; Chelsea 0–2 Villa HT; WSH 2–0 @ TOR end P2; Texas State 23–7 WMU Q2; Betis 1–0 up at HT",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21788,13 +21788,13 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:00 PM ET check — Texas State 7–0 WMU Q1; Benfica 2–1 Rio Ave 54'; WSH @ TOR 0–0 end P1; Chelsea/Athletic 3:00 PM kickoffs",
+  "asOfLabel": "As of ~3:52 PM ET check — Benfica FT 5–2; Chelsea 0–2 Villa HT; WSH 2–0 @ TOR end P2; Texas State 23–7 WMU Q2; Betis 1–0 up at HT",
   "counts": {
-   "hit": 4,
-   "offRadar": 8,
-   "overperforming": 0,
-   "trendingDown": 3,
-   "trendingUp": 2
+   "hit": 5,
+   "offRadar": 10,
+   "overperforming": 1,
+   "trendingDown": 5,
+   "trendingUp": 1
   },
   "date": "2026-12-21",
   "games": [
@@ -21806,7 +21806,7 @@
    {
     "game": "Rio Ave vs Benfica",
     "sport": "soccer",
-    "state": "Benfica 2–1 Rio Ave · 54' (Monteiro 11'; Bah 19'; Pavlidis pen 32')"
+    "state": "FT · Benfica 5–2 Rio Ave (Pavlidis 32' pen, 58' pen; Echeverri 65'; Sudakov 87')"
    },
    {
     "game": "App State vs Middle Tennessee (Myrtle Beach Bowl)",
@@ -21816,22 +21816,27 @@
    {
     "game": "WSH @ TOR",
     "sport": "hockey",
-    "state": "0–0 · end P1 · no scoring (Thompson vs Bobrovsky)"
+    "state": "WSH 2–0 TOR · end P2 (Leonard, Sourdif P2 goals)"
    },
    {
     "game": "Texas State vs Western Michigan (Potato Bowl)",
     "sport": "college",
-    "state": "Texas State 7–0 WMU · Q1 7:21 left · TXST ball"
+    "state": "Texas State 23–7 WMU · Q2 4:37 left"
    },
    {
     "game": "Chelsea vs Aston Villa",
     "sport": "soccer",
-    "state": "3:00 PM kickoff · no score verified at check (Palmer benched)"
+    "state": "Aston Villa 2–0 Chelsea · HT (Alysson 9', 37')"
    },
    {
     "game": "Athletic Club vs Real Betis",
     "sport": "soccer",
-    "state": "3:00 PM kickoff · no score verified at check (Berenguer benched)"
+    "state": "Real Betis 1–0 Athletic · HT (Deossa 10')"
+   },
+   {
+    "game": "Famalicão vs FC Porto",
+    "sport": "soccer",
+    "state": "0–0 · ~5'"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -21864,7 +21869,7 @@
      "prop": "Over 1.5 STRONG · Over 2.5 LEAN",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "HIT — 3 goals by 32' (Rio Ave 1–2 Benfica)",
+     "stat": "HIT — 7 goals FT (Rio Ave 2–5 Benfica)",
      "team": "Rio Ave vs Benfica"
     },
     {
@@ -21874,11 +21879,41 @@
      "prop": "Anytime scorer 🔥",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "HIT — penalty goal 32', Benfica 2–1",
+     "stat": "HIT — penalty goals 32' & 58', FT 5–2",
+     "team": "Benfica"
+    },
+    {
+     "context": "Carded reads (analyst tiers) flipped back live: Bah 19' equalizer, Pavlidis penalty 32'. Sudakov/Lukebakio started on bench per confirmed XI. No verified live price — none shown.",
+     "game": "Rio Ave vs Benfica",
+     "player": "Benfica win / win by 2+",
+     "prop": "Benfica STRONG · win-by-2 LEAN",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "HIT — FT Rio Ave 2–5 Benfica (win by 3)",
      "team": "Benfica"
     }
    ],
    "offRadar": [
+    {
+     "context": "Verified NOT in today's data.json pregame pool. Leonard opened scoring 7:31 P2.",
+     "game": "WSH @ TOR",
+     "player": "Justin Sourdif",
+     "prop": "Goal (not carded)",
+     "section": "Not carded pregame",
+     "sport": "hockey",
+     "stat": "P2 11:37 goal — WSH 2–0 end P2",
+     "team": "WSH"
+    },
+    {
+     "context": "Verified absent from today's data.json pregame pool.",
+     "game": "Athletic Club vs Real Betis",
+     "player": "Nelson Deossa",
+     "prop": "Opening goal (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "10' goal (assist Ruibal) — Betis 1–0 at Athletic HT",
+     "team": "Real Betis"
+    },
     {
      "context": "Verified NOT in today's data.json pregame pool (0 mentions). Killed the Trabzonspor win LEAN at the death; Under 2.5 / BTTS No still hit.",
      "game": "Trabzonspor vs Kocaelispor",
@@ -21896,7 +21931,7 @@
      "prop": "Opening goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "11' goal — Rio Ave led 1–0, trails 1–2 at 54'",
+     "stat": "11' goal — Rio Ave led 1–0, FT lost 2–5",
      "team": "Rio Ave"
     },
     {
@@ -21906,7 +21941,7 @@
      "prop": "Equalizing goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "19' goal — made it 1–1 (Benfica 2–1 at 54')",
+     "stat": "19' goal — made it 1–1 (FT Rio Ave 2–5 Benfica)",
      "team": "Benfica"
     },
     {
@@ -21960,7 +21995,18 @@
      "team": "MTSU"
     }
    ],
-   "overperforming": [],
+   "overperforming": [
+    {
+     "context": "Was in pregame scorer candidates, so not off-radar; early goal puts Villa ahead.",
+     "game": "Chelsea vs Aston Villa",
+     "player": "Alysson",
+     "prop": "Scorer candidate 25–30% (not a headline lean)",
+     "section": "Soccer scout candidates",
+     "sport": "soccer",
+     "stat": "Brace 9' & 37' — Villa 2–0 at Chelsea HT",
+     "team": "Aston Villa"
+    }
+   ],
    "trendingDown": [
     {
      "context": "Carded BTTS LEAN NO killed early; the Overs side of the same card cashed. Analyst tier only.",
@@ -21991,6 +22037,26 @@
      "sport": "soccer",
      "stat": "DEAD — FT 0–1, Gulliksen 90+5'",
      "team": "Trabzonspor"
+    },
+    {
+     "context": "Carded soccer leans (analyst tiers, not calibrated). Berenguer benched pregame, scorer read already dead.",
+     "game": "Athletic Club vs Real Betis",
+     "player": "Athletic win / BTTS Yes",
+     "prop": "Modal 2–1 Athletic · BTTS LEAN YES · Over 1.5 STRONG",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Down 0–1 at HT (Deossa 10') — needs Athletic goal + comeback; Over 1.5 needs 1 more",
+     "team": "Athletic Club vs Real Betis"
+    },
+    {
+     "context": "Goals-game read still live but behind pace; Palmer benched pregame.",
+     "game": "Chelsea vs Aston Villa",
+     "player": "BTTS Yes / Over 2.5",
+     "prop": "BTTS STRONG YES · Over 1.5/2.5 STRONG",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Chelsea 0–2 Villa HT (Alysson 9', 37') — BTTS needs Chelsea goal; Over 2.5 needs 1 more goal either side",
+     "team": "Chelsea vs Aston Villa"
     }
    ],
    "trendingUp": [
@@ -22001,23 +22067,13 @@
      "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW) · Over 57.5 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "Up 7–0, Q1 7:21 left, TXST ball — early script on track",
+     "stat": "Up 23–7, Q2 4:37 — ML/spread -13.5 currently covered; Over 57.5 at 30 pts needs 28 more",
      "team": "TXST"
-    },
-    {
-     "context": "Carded reads (analyst tiers) flipped back live: Bah 19' equalizer, Pavlidis penalty 32'. Sudakov/Lukebakio started on bench per confirmed XI. No verified live price — none shown.",
-     "game": "Rio Ave vs Benfica",
-     "player": "Benfica win / win by 2+",
-     "prop": "Benfica STRONG · win-by-2 LEAN",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Up 2–1 at 54' after trailing — win-by-2 needs one more net goal",
-     "team": "Benfica"
     }
    ]
   },
-  "source": "Sportradar live at check: Texas State 7–0 Western Michigan, Q1 7:21 left, TXST ball at TXST 35 (Potato Bowl); Rio Ave 1–2 Benfica, 54' (Monteiro 11'; Bah 19'; Pavlidis pen 32' — no 2H scoring yet); WSH @ TOR 0–0 end of P1, no scoring (Thompson vs Bobrovsky confirmed starters per 1:24 PM scout); Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending/kicking off: Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM (XI confirmed 2:04 PM: Palmer + Berenguer benched, scorer reads dead — no score verified at this check), UIC CBB 3:00 PM, Famalicão vs FC Porto 3:45 PM (Samu starts, André Silva read dead); MNF NE @ KC tonight. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 2:34 PM ET soccer lock; dead reads labeled dead, no stale GREEN left standing.",
-  "updatedAt": "2026-12-21T15:02:00-05:00"
+  "source": "Sportradar/search live at check: Rio Ave 2–5 Benfica FT (Sellouki 84'; Sudakov 87'); Chelsea 0–2 Aston Villa HT (Alysson 9', 37', both Manzambi assists); Athletic Club 0–1 Real Betis 45+2' (Deossa 10'); WSH 2–0 @ TOR end P2 (Leonard 7:31 P2, Sourdif 11:37 P2; shots 21–13 WSH); Texas State 23–7 Western Michigan Q2 4:37, WMU ball (Reynolds→Cabana TD 4:40; TXST WR La'Keyleon Graves stretchered off Q1); Famalicão 0–0 FC Porto ~5'; Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending: UIC CBB, MNF NE @ KC tonight. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 2:34 PM ET soccer lock; dead reads labeled dead.",
+  "updatedAt": "2026-12-21T15:52:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -24223,5 +24279,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T15:01:03.956242-05:00"
+ "updatedAt": "2026-12-21T15:50:55.176380-05:00"
 }
