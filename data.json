@@ -11140,7 +11140,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 796,
+  "buildNumber": 797,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Paul Onuachu (injuryWatch)",
@@ -11170,7 +11170,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 21 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 2 trending up, 2 trending down, 5 off-radar. As of ~1:44 PM ET check — Myrtle Beach Bowl App State 45–7 MTSU, Q4 12:40 (Under 51.5 dead at 52); Trabzonspor–Kocaelispor 0–0, 85'",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21571,7 +21571,7 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:22 PM ET check — Myrtle Beach Bowl App State 38–7 MTSU, Q3 3:04; Trabzonspor–Kocaelispor 0–0, 62'",
+  "asOfLabel": "As of ~1:44 PM ET check — Myrtle Beach Bowl App State 45–7 MTSU, Q4 12:40 (Under 51.5 dead at 52); Trabzonspor–Kocaelispor 0–0, 85'",
   "counts": {
    "hit": 0,
    "offRadar": 5,
@@ -21584,12 +21584,12 @@
    {
     "game": "App State vs Middle Tennessee (Myrtle Beach Bowl)",
     "sport": "college",
-    "state": "App State 38–7 MTSU · Q3 3:04 · MTSU ball 1st & 10 at MTU 44"
+    "state": "App State 45–7 MTSU · Q4 12:40 · APP ball 1st & 10 at APP 25"
    },
    {
     "game": "Trabzonspor vs Kocaelispor",
     "sport": "soccer",
-    "state": "0–0 · 62' (Salah starts capped, Onuachu not in XI)"
+    "state": "0–0 · 85' (Salah starts capped, Onuachu not in XI)"
    }
   ],
   "note": "Quarter/period check board. College leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool.",
@@ -21650,51 +21650,51 @@
    "overperforming": [],
    "trendingDown": [
     {
-     "context": "Carded YELLOW under on backup-QB/run-heavy MTSU script; App State Q3 TD leaves almost no margin — any further TD kills it, only a scoreless/FG-only finish saves it. No verified live total — none shown.",
+     "context": "Carded YELLOW under on backup-QB/run-heavy MTSU script — dead: App State kept scoring (Q3 + Q4 TDs) while MTSU stayed scoreless after the half. Labeled dead, not left standing as live.",
      "game": "App State vs Middle Tennessee",
      "player": "Under 51.5",
      "prop": "Total Under 51.5 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "45 points, Q3 3:04 — needs ≤6 the rest of the way",
+     "stat": "DEAD — 52 points, Q4 12:40 (45–7); Q4 TD pushed total past 51.5",
      "team": "App State vs Middle Tennessee"
     },
     {
-     "context": "Carded LEAN already softened at lock (Onuachu not in XI, Salah capped, Muci out); scoreless through 62' vs unbeaten Kocaelispor, draw watch firmer. Analyst tier only.",
+     "context": "Carded LEAN already softened at lock (Onuachu not in XI, Salah capped, Muci out); scoreless through 85' vs unbeaten Kocaelispor, draw now the likeliest result. Analyst tier only.",
      "game": "Trabzonspor vs Kocaelispor",
      "player": "Trabzonspor win",
      "prop": "Trabzonspor LEAN (win / win by 2+ weak)",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "0–0 at 62' — needs a late breakthrough; win-by-2 effectively dead",
+     "stat": "0–0 at 85' — win-by-2 dead, win needs a stoppage-time breakthrough",
      "team": "Trabzonspor"
     }
    ],
    "trendingUp": [
     {
-     "context": "Carded College Action YELLOW ML on verified QB mismatch (Gagliano portal, Lacy out; freshman Rocco Williams starting) — script still playing out into Q3, MTSU scoreless since late-half TD. Not a hit until final.",
+     "context": "Carded College Action YELLOW ML on verified QB mismatch (Gagliano portal, Lacy out; freshman Rocco Williams starting) — script fully playing out, MTSU scoreless since late-half TD. Not a hit until final.",
      "game": "App State vs Middle Tennessee",
      "player": "App State Mountaineers",
      "prop": "Moneyline -270 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "38–7, Q3 3:04 · added Q3 TD after 31–7 half (outgained MTSU 345–131 at half)",
+     "stat": "45–7, Q4 12:40 · added Q3 and Q4 TDs after 31–7 half (outgained MTSU 345–131 at half)",
      "team": "APP"
     },
     {
-     "context": "Carded soccer leans (analyst tiers, not calibrated): scoreless through 62' with Onuachu out of the XI and Salah capped supports both. No verified live price — none shown.",
+     "context": "Carded soccer leans (analyst tiers, not calibrated): scoreless through 85' with Onuachu out of the XI and Salah capped — both leans near the wire. No verified live price — none shown.",
      "game": "Trabzonspor vs Kocaelispor",
      "player": "Under 2.5 / BTTS No",
      "prop": "Under 2.5 LEAN · BTTS LEAN NO",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "0–0 at 62'",
+     "stat": "0–0 at 85'",
      "team": "Trabzonspor vs Kocaelispor"
     }
    ]
   },
-  "source": "Bowl: Sportradar live (just-now crawl at check) App State 38–7 MTSU, Q3 3:04, MTSU ball 1st & 10 at MTU 44; quarters 10/21/7 vs 0/7/0. Soccer: Sportradar live Trabzonspor 0–0 Kocaelispor, 62' elapsed (12:00 PM ET kickoff). Pending today: Rio Ave vs Benfica 1:45 PM (XI confirmed 1:04 PM: Pavlidis/Prestianni start, Blesa benched, Sudakov/Lukebakio bench), Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM, Famalicão vs FC Porto 3:45 PM; college Potato Bowl 2:30 PM, CBB from 2:00 PM; Ice WSH @ TOR 2:00 PM (scout 1:20 PM); MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:04 PM ET soccer lock (plus Onuachu out of Trabzonspor XI, Salah starts capped, Chychrun OUT, Henderson/Maye OUT); no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-21T13:22:00-05:00"
+  "source": "Bowl: Sportradar live (just-now crawl at check) App State 45–7 MTSU, Q4 12:40, APP ball 1st & 10 at APP 25; quarters 10/21/7/7 vs 0/7/0/0 — Q4 TD pushed total to 52, killing carded Under 51.5. Soccer: Sportradar live Trabzonspor 0–0 Kocaelispor, 85' elapsed (12:00 PM ET kickoff). Pending today: Rio Ave vs Benfica 1:45 PM (XI confirmed 1:04 PM: Pavlidis/Prestianni start, Blesa benched, Sudakov/Lukebakio bench), Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM, Famalicão vs FC Porto 3:45 PM; college Potato Bowl 2:30 PM, CBB from 2:00 PM; Ice WSH @ TOR 2:00 PM (scout 1:20 PM); MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:26 PM ET; no stale GREEN/dead carded leg left standing on this board (Under 51.5 now labeled dead).",
+  "updatedAt": "2026-12-21T13:44:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -23900,5 +23900,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T13:34:04.922902-05:00"
+ "updatedAt": "2026-12-21T13:44:45.137889-05:00"
 }
