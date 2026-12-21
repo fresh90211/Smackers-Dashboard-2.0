@@ -9,7 +9,7 @@
    7,
    20.5,
    null,
-   "⚪ Passes NEITHER (MIN rush #7; DET implied 20.50) · season TDs from PBP through 2026-12-17 · ⚠️ QUESTIONABLE — Gibbs NO designation, limited all week, expected back SNF; Pacheco (ankle) + Vaki (concussion) OUT; Sewell/Miller/Cochran/Manu out at OT · ✅ CLEARED Dec 19 9:10 PM ET — Gibbs no designation, returns SNF; Pacheco/Vaki OUT; just-injured cap stays (strong YELLOW max): was Gibbs Q ankle, missed W14, YELLOW cap Wed → now Active expected, volume up with backups out, but limited practice/not full health — not GREEN anchor; pipeline att mean 30.8 degenerate, numbers not re-priced. Final report no designation (AP/NBC). W14 without Gibbs: Pacheco 15 carries, n=1. · ⚠️ SNF LOCK Dec 20 6:25 PM ET — Gibbs returns (no designation), Pacheco/Vaki out; just-injured cap: was Rush att fair_p 1.000 / rush yds 0.858, mean 30.8 carries → now Strong YELLOW max; volume case real, projection degenerate — do not anchor at fair_p 1.0; numbers not re-run. Missed W14 ankle, limited all week; backups out (Saylors/Small behind)"
+   "⚪ Passes NEITHER (MIN rush #7; DET implied 20.50) · ⏰ kicked off 2026-12-20 20:20 ET · season TDs from PBP through 2026-12-17 · ⚠️ QUESTIONABLE — Gibbs NO designation, limited all week, expected back SNF; Pacheco (ankle) + Vaki (concussion) OUT; Sewell/Miller/Cochran/Manu out at OT · ✅ CLEARED Dec 19 9:10 PM ET — Gibbs no designation, returns SNF; Pacheco/Vaki OUT; just-injured cap stays (strong YELLOW max): was Gibbs Q ankle, missed W14, YELLOW cap Wed → now Active expected, volume up with backups out, but limited practice/not full health — not GREEN anchor; pipeline att mean 30.8 degenerate, numbers not re-priced. Final report no designation (AP/NBC). W14 without Gibbs: Pacheco 15 carries, n=1. · ⚠️ SNF LOCK Dec 20 6:25 PM ET — Gibbs returns (no designation), Pacheco/Vaki out; just-injured cap: was Rush att fair_p 1.000 / rush yds 0.858, mean 30.8 carries → now Strong YELLOW max; volume case real, projection degenerate — do not anchor at fair_p 1.0; numbers not re-run. Missed W14 ankle, limited all week; backups out (Saylors/Small behind)"
   ],
   [
    "C.Hubbard",
@@ -9893,7 +9893,7 @@
     "goals": 7,
     "gp": 25,
     "ha": "A",
-    "inPlay": true,
+    "inPlay": false,
     "l10": 5,
     "l10a": 1,
     "l10g": 5,
@@ -10398,11 +10398,11 @@
     }
    ],
    "games": {
-    "ANA@EDM": "LIVE",
+    "ANA@EDM": "CRIT",
     "DAL@WPG": "OFF",
-    "LAK@BUF": "LIVE",
-    "NSH@NJD": "LIVE",
-    "NYR@NYI": "LIVE",
+    "LAK@BUF": "OFF",
+    "NSH@NJD": "CRIT",
+    "NYR@NYI": "CRIT",
     "OTT@CHI": "OFF",
     "PHI@BOS": "OFF",
     "SEA@COL": "LIVE",
@@ -10477,7 +10477,7 @@
      "g": "LAK@BUF",
      "goals": 7,
      "gp": 25,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 5,
      "light": "GREEN",
      "note": "G 7 · GP 25 · scored in 28% of games · L10 5 · 2.08 SOG/gm (≥2 SOG in 64% of games) · sh 13.5% · +375 Hard Rock (Dec 20 pull)",
@@ -10498,7 +10498,7 @@
      "g": "LAK@BUF",
      "goals": 6,
      "gp": 22,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 5,
      "light": "GREEN",
      "note": "G 6 · GP 22 · scored in 27% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 50% of games) · sh 14.3% · +250 Hard Rock (Dec 20 pull)",
@@ -10771,7 +10771,7 @@
      "g": "LAK@BUF",
      "goals": 7,
      "gp": 27,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 7 · GP 27 · scored in 26% of games · L10 4 · 2.41 SOG/gm (≥2 SOG in 78% of games) · sh 10.8% · +300 Hard Rock (Dec 20 pull)",
@@ -14911,7 +14911,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 765,
+  "buildNumber": 767,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Philipp Grubauer (injuryWatch)",
@@ -18023,7 +18023,7 @@
       3,
       4
      ],
-     "l5Fg3a": 8.8,
+     "l5Fg3a": 8.4,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -18116,7 +18116,7 @@
       4,
       3
      ],
-     "l5Fg3a": 7.2,
+     "l5Fg3a": 6.8,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -18146,7 +18146,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "4.9 3PA/g; form up (L5 3.6 3PM / 7.2 3PA vs season 2.0 / 4.9)",
+     "lightWhy": "4.9 3PA/g; form up (L5 3.6 3PM / 6.8 3PA vs season 2.0 / 4.9)",
      "player": "Ryan Conwell",
      "priceNeeded": "+275",
      "rate": 1.96,
@@ -18424,7 +18424,7 @@
       2,
       4
      ],
-     "l5Fg3a": 6.6,
+     "l5Fg3a": 6.8,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -18470,7 +18470,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "GREEN",
-     "lightWhy": "6.9 3PA/g; form up (L5 3.2 3PM / 6.6 3PA vs season 2.3 / 6.9); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
+     "lightWhy": "6.9 3PA/g; form up (L5 3.2 3PM / 6.8 3PA vs season 2.3 / 6.9); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
      "player": "Jared McCain",
      "priceNeeded": "+224",
      "rate": 2.33,
@@ -18782,7 +18782,7 @@
       3,
       4
      ],
-     "l5Fg3a": 8.8,
+     "l5Fg3a": 8.4,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -18875,7 +18875,7 @@
       3,
       3
      ],
-     "l5Fg3a": 8.4,
+     "l5Fg3a": 9.2,
      "l5Rate": 2.6,
      "ladder": [
       {
@@ -19053,7 +19053,7 @@
       5,
       3
      ],
-     "l5Fg3a": 9.2,
+     "l5Fg3a": 9.4,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -19494,7 +19494,7 @@
       4,
       3
      ],
-     "l5Fg3a": 6.4,
+     "l5Fg3a": 6.6,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -19648,7 +19648,7 @@
       4,
       5
      ],
-     "l5Fg3a": 6.6,
+     "l5Fg3a": 7.4,
      "l5Rate": 3.2,
      "ladder": [
       {
@@ -31121,5 +31121,5 @@
    "mean 5.1 vs book o2.5 (ratio 2.04) · fair_p re-priced at HR 12/20 line · price-needed −418 (+20% edge) · faces #12 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ 🚩 OUT/HELD Dec 19 3:13 PM ET — Jalen Johnson excluded by Hoops availability gate (ATL vs ORL)"
   ]
  ],
- "updatedAt": "2026-12-20T20:16:00.269509-05:00"
+ "updatedAt": "2026-12-20T21:31:52.143895-05:00"
 }
