@@ -11357,7 +11357,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 808,
+  "buildNumber": 809,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Joseph Woll (injuryWatch)",
@@ -11387,7 +11387,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 8 hit, 2 trending up, 5 trending down, 15 off-radar. As of ~4:40 PM ET check — WSH 3–0 @ TOR FT; Athletic 2–1 Betis 76' (Nico 66', down to 10); Chelsea 0–2 Villa 81' (Gomes red 55'); Famalicão 1–3 Porto HT; Texas State 37–7 WMU early Q3",
+  "releaseNotes": "Smackers Live updated — 11 hit, 1 trending up, 6 trending down, 17 off-radar. As of ~5:21 PM ET check — Athletic 2–1 Betis FT; Chelsea 0–2 Villa FT; Famalicão 3–4 Porto 72' (Aranda hat-trick, Rosario 66'); Texas State 44–17 WMU late Q3; WSH 3–0 @ TOR FT",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21788,13 +21788,13 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~4:40 PM ET check — WSH 3–0 @ TOR FT; Athletic 2–1 Betis 76' (Nico 66', down to 10); Chelsea 0–2 Villa 81' (Gomes red 55'); Famalicão 1–3 Porto HT; Texas State 37–7 WMU early Q3",
+  "asOfLabel": "As of ~5:21 PM ET check — Athletic 2–1 Betis FT; Chelsea 0–2 Villa FT; Famalicão 3–4 Porto 72' (Aranda hat-trick, Rosario 66'); Texas State 44–17 WMU late Q3; WSH 3–0 @ TOR FT",
   "counts": {
-   "hit": 8,
-   "offRadar": 15,
+   "hit": 11,
+   "offRadar": 17,
    "overperforming": 2,
-   "trendingDown": 5,
-   "trendingUp": 2
+   "trendingDown": 6,
+   "trendingUp": 1
   },
   "date": "2026-12-21",
   "games": [
@@ -21821,22 +21821,22 @@
    {
     "game": "Texas State vs Western Michigan (Potato Bowl)",
     "sport": "college",
-    "state": "Texas State 37–7 WMU · early Q3"
+    "state": "Texas State 44–17 WMU · late Q3 (Burgess 3rd TD Q3; Levicki 67-yd TD)"
    },
    {
     "game": "Chelsea vs Aston Villa",
     "sport": "soccer",
-    "state": "Aston Villa 2–0 Chelsea · 81' (Alysson 9', 37'; Gomes red 55')"
+    "state": "FT · Aston Villa 2–0 Chelsea (Alysson 9', 37'; Gomes red 55')"
    },
    {
     "game": "Athletic Club vs Real Betis",
     "sport": "soccer",
-    "state": "Athletic 2–1 Betis · 76' (Deossa 10'; Navarro 49'; Nico Williams 66'; Iñaki red 44')"
+    "state": "FT · Athletic 2–1 Betis (Deossa 10'; Navarro 49'; Nico Williams 66'; Iñaki red 44')"
    },
    {
     "game": "Famalicão vs FC Porto",
     "sport": "soccer",
-    "state": "Famalicão 1–3 FC Porto · HT (Samu 15', 30'; Aranda 26'; Sainz 45+2')"
+    "state": "Famalicão 3–4 FC Porto · 72' (Samu 15', 30'; Aranda 26', 50', 60'; Sainz 45+2'; Rosario 66')"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -21909,7 +21909,7 @@
      "prop": "Scorer read 25–30% (live at lock)",
      "section": "Soccer scout lock",
      "sport": "soccer",
-     "stat": "HIT — goals 15' & 30', Famalicão 1–3 Porto HT",
+     "stat": "HIT — goals 15' & 30', Famalicão 3–4 Porto 72'",
      "team": "FC Porto"
     },
     {
@@ -21919,11 +21919,51 @@
      "prop": "Over 1.5 STRONG",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "HIT — Villa 2–0 by 37' (Alysson brace), still 0–2 81'",
+     "stat": "HIT — Villa 2–0 by 37' (Alysson brace), FT Chelsea 0–2 Villa",
      "team": "Chelsea vs Aston Villa"
+    },
+    {
+     "context": "Carded modal 2–1 Athletic: down to 10 from 44' (Iñaki red), Navarro 49' + Nico Williams 66' turned it, held on FT.",
+     "game": "Athletic Club vs Real Betis",
+     "player": "Athletic win",
+     "prop": "Modal 2–1 Athletic (win read)",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "HIT — FT Athletic 2–1 Betis (modal 2–1 landed)",
+     "team": "Athletic Club vs Real Betis"
+    },
+    {
+     "context": "Carded totals ladder (analyst tiers, not calibrated): Samu brace + Sainz had Porto 3–1 HT, Aranda hat-trick tied 3–3, Rosario 66' made 4–3 — every rung cashed.",
+     "game": "Famalicão vs FC Porto",
+     "player": "BTTS Yes / Over 1.5 / Over 2.5",
+     "prop": "BTTS LEAN YES (weak) · Over 1.5 STRONG · Over 2.5 LEAN",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "HIT — 7 goals by 66', Famalicão 3–4 Porto 72'",
+     "team": "Famalicão vs FC Porto"
+    },
+    {
+     "context": "Carded College Action YELLOW total cleared in Q3: Burgess 5-yd TD (his 3rd) + Levicki 67-yd TD pushed it over.",
+     "game": "Texas State vs Western Michigan",
+     "player": "Over 57.5",
+     "prop": "Over 57.5 (YELLOW)",
+     "section": "College Action (CFB)",
+     "sport": "college",
+     "stat": "HIT — 61 total points late Q3 (Texas State 44–17 WMU)",
+     "team": "TXST"
     }
    ],
    "offRadar": [
+    {
+     "context": "Verified not in today's pregame pool (data.json sections checked).",
+     "game": "Famalicão vs FC Porto",
+     "player": "Pablo Rosario",
+     "prop": "Go-ahead goal (not carded)",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "66' goal restored Porto lead 4–3 after Aranda hat-trick tied 3–3",
+     "team": "Porto"
+    },
     {
      "context": "Verified not in today's data.json pregame pool.",
      "game": "Athletic Club vs Real Betis",
@@ -21931,7 +21971,7 @@
      "prop": "Go-ahead goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "66' free-kick goal — Athletic 2–1 Betis 76', down to 10",
+     "stat": "66' free-kick winner — FT Athletic 2–1 Betis, down to 10",
      "team": "Athletic Club"
     },
     {
@@ -21951,27 +21991,27 @@
      "prop": "Equalizing goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "49' goal (assist Sancet) — Athletic now 2–1 76', down to 10",
+     "stat": "49' equalizer (assist Sancet) — FT Athletic 2–1 Betis",
      "team": "Athletic Club"
     },
     {
      "context": "Not in today's pregame pool; canceled Samu's 15' opener.",
      "game": "Famalicão vs FC Porto",
      "player": "Oscar Aranda",
-     "prop": "Equalizing goal (not carded)",
+     "prop": "Hat-trick (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "26' equalizer — Famalicão 1–3 Porto HT",
+     "stat": "Goals 26', 50', 60' — hat-trick tied 3–3, Famalicão trail 3–4 Porto 72'",
      "team": "Famalicão"
     },
     {
      "context": "College Action carded outcome leans only; Burgess is driving the rout alongside Brad Jackson.",
      "game": "Texas State vs Western Michigan",
      "player": "Torrance Burgess Jr.",
-     "prop": "2 rushing TDs (no player props carded)",
+     "prop": "3 rushing TDs (no player props carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "6 att, 49 yd, 2 TD by HT — Texas State 37–7 WMU",
+     "stat": "3rd TD on 5-yd run Q3 5:18 — Texas State 44–17 WMU late Q3",
      "team": "TXST"
     },
     {
@@ -21991,7 +22031,7 @@
      "prop": "Opening goal (not carded)",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "10' goal (assist Ruibal) — Betis trail 1–2 76'",
+     "stat": "10' opener (assist Ruibal) — FT Athletic 2–1 Betis",
      "team": "Real Betis"
     },
     {
@@ -22073,6 +22113,16 @@
      "sport": "college",
      "stat": "15-yd TD from Rocco Williams, Q2 0:47 — MTSU's only score, 38–7 Q3",
      "team": "MTSU"
+    },
+    {
+     "context": "Verified not in today's pregame pool (data.json sections checked); college card was outcome-only.",
+     "game": "Texas State vs Western Michigan",
+     "player": "N. Levicki",
+     "prop": "67-yd TD reception (no player props carded)",
+     "section": "Not carded pregame",
+     "sport": "college",
+     "stat": "67-yd TD from Reynolds Q3 3:42 — WMU trail 17–44 late Q3",
+     "team": "WMU"
     }
    ],
    "overperforming": [
@@ -22083,7 +22133,7 @@
      "prop": "Scorer candidate 25–30% (not a headline lean)",
      "section": "Soccer scout candidates",
      "sport": "soccer",
-     "stat": "Brace 9' & 37' — Villa 2–0 at Chelsea 81'",
+     "stat": "Brace 9' & 37' — FT Chelsea 0–2 Villa",
      "team": "Aston Villa"
     },
     {
@@ -22093,7 +22143,7 @@
      "prop": "Goal (in pregame pool)",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "45+2' goal — Famalicão 1–3 Porto HT",
+     "stat": "45+2' goal — Famalicão 3–4 Porto 72'",
      "team": "FC Porto"
     }
    ],
@@ -22129,13 +22179,13 @@
      "team": "Trabzonspor"
     },
     {
-     "context": "Goals-game read still live but behind pace; Palmer benched pregame.",
+     "context": "Carded STRONG BTTS/Over 2.5 (analyst tiers, not calibrated) died at FT despite Villa down to 10 from 55' (Gomes red); Over 1.5 already hit.",
      "game": "Chelsea vs Aston Villa",
      "player": "BTTS Yes / Over 2.5",
-     "prop": "BTTS STRONG YES · Over 1.5/2.5 STRONG",
+     "prop": "BTTS STRONG YES · Over 2.5 STRONG · Over 3.5 LEAN",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Chelsea 0–2 Villa 81' — BTTS needs Chelsea goal late; Over 2.5 needs 1 more; Gomes red 55' (Villa down to 10); Over 1.5 already hit",
+     "stat": "DEAD — FT Chelsea 0–2 Villa (Chelsea blanked, 2 total goals; two Chelsea goals VAR-disallowed)",
      "team": "Chelsea vs Aston Villa"
     },
     {
@@ -22145,8 +22195,18 @@
      "prop": "Scorer candidate 25–30%",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "DEAD — red card 44', Athletic 2–1 Betis 76'",
+     "stat": "DEAD — red card 44', FT Athletic 2–1 Betis",
      "team": "Athletic Club"
+    },
+    {
+     "context": "Carded win-by-2 lean (analyst tier, not calibrated) needs another Porto goal late; Porto win itself still live.",
+     "game": "Famalicão vs FC Porto",
+     "player": "Porto win by 2+",
+     "prop": "Porto win-by-2 LEAN",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Porto lead only 4–3 72' — was 3–1 HT, Aranda hat-trick tied 3–3 before Rosario 66'",
+     "team": "Famalicão vs FC Porto"
     }
    ],
    "trendingUp": [
@@ -22154,26 +22214,16 @@
      "context": "Carded College Action: Jackson (154 pass yd 1 TD, 74 rush yd 1 TD) + Burgess Jr. 2 rush TDs by HT. Outcome leans only, no player props carded. Graves stretchered off Q1.",
      "game": "Texas State vs Western Michigan",
      "player": "Texas State Bobcats",
-     "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW) · Over 57.5 (YELLOW)",
+     "prop": "Moneyline -535 (GREEN) · Spread -13.5 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "Up 37–7 early Q3 — ML/spread -13.5 well covered so far; Over 57.5 at 44 pts needs 14 more",
+     "stat": "Up 44–17 late Q3 — ML/spread -13.5 well covered so far (27-pt margin); Over 57.5 already hit (see Hit)",
      "team": "TXST"
-    },
-    {
-     "context": "Carded soccer read (analyst tiers, not calibrated): comeback started despite red card + Galarreta injury exit; win now needs a 10-man winner.",
-     "game": "Athletic Club vs Real Betis",
-     "player": "Athletic win",
-     "prop": "Modal 2–1 Athletic (win read)",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Leading 2–1 76' despite down to 10 (Iñaki red 44') — Navarro 49', Nico 66'; modal 2–1 live",
-     "team": "Athletic Club vs Real Betis"
     }
    ]
   },
-  "source": "Sportradar/search live at check: WSH 3–0 @ TOR FT (Leonard 7:31 P2, Sourdif 11:37 P2, Ilya Protas 14:01 P3; Logan Thompson 24-save shutout); Athletic Club 2–1 Real Betis 76' (Deossa 10'; Navarro 49', Nico Williams 66' free kick; Iñaki Williams red 44' — Athletic down to 10, Ruiz de Galarreta off injured 1H); Chelsea 0–2 Aston Villa 81' (Alysson 9', 37', both Manzambi assists; João Gomes sent off 55'); Famalicão 1–3 FC Porto HT (Samu Aghehowa 15', 30'; Oscar Aranda 26'; Borja Sainz 45+2'); Texas State 37–7 Western Michigan early Q3 (Q1 14–0, Q2 23–7; Brad Jackson/Torrance Burgess Jr. HT lines as prior check; La'Keyleon Graves stretchered off Q1); Rio Ave 2–5 Benfica FT; Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending: UIC CBB, MNF NE @ KC tonight, evening NHL/NBA. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 4:32 PM ET Ice lock; dead reads labeled dead.",
-  "updatedAt": "2026-12-21T16:40:00-05:00"
+  "source": "Sportradar/search live at check: Athletic Club 2–1 Real Betis FT (Deossa 10'; Navarro 49', Nico Williams 66'; Iñaki Williams red 44' — 10-man Athletic held on); Chelsea 0–2 Aston Villa FT (Alysson 9', 37', both Manzambi assists; João Gomes sent off 55'; two Chelsea goals VAR-disallowed); Famalicão 3–4 FC Porto 72' (Samu 15', 30'; Aranda 26', 50', 60' hat-trick tied 3–3; Borja Sainz 45+2'; Pablo Rosario 66' restored Porto lead); Texas State 44–17 Western Michigan late Q3 (Q3: WMU FG, Burgess 5-yd TD — his 3rd, Levicki 67-yd TD; La'Keyleon Graves stretchered off Q1); WSH 3–0 @ TOR FT (Leonard/Sourdif P2, I. Protas P3; Thompson shutout); Rio Ave 2–5 Benfica FT; Trabzonspor 0–1 Kocaelispor FT; App State 45–10 MTSU FT. Pending: UIC CBB, MNF NE @ KC tonight, evening NHL/NBA. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 4:32 PM ET Ice lock; dead reads labeled dead.",
+  "updatedAt": "2026-12-21T17:21:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -24379,5 +24429,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T17:02:04.067882-05:00"
+ "updatedAt": "2026-12-21T17:22:10.199865-05:00"
 }
