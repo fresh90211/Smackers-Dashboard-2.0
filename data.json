@@ -100,6 +100,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-21",
+      "games": 5,
+      "label": "Dec 21, 2026",
+      "path": "reports/hockey/scout_2026-12-21.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/hockey/scout_2026-12-21.md"
+     },
+     {
       "date": "2026-12-20",
       "games": 9,
       "label": "Dec 20, 2026",
@@ -11724,7 +11731,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 792,
+  "buildNumber": 793,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Paul Onuachu (injuryWatch)",
@@ -11743,7 +11750,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 10 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 2 trending up, 2 trending down, 5 off-radar. As of ~1:22 PM ET check — Myrtle Beach Bowl App State 38–7 MTSU, Q3 3:04; Trabzonspor–Kocaelispor 0–0, 62'",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-17) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -14298,8 +14305,8 @@
      "ceiling": 9,
      "dipGame": 2,
      "dueScore": 7.35,
-     "fg3a": 9.9375,
-     "fg3pct": 48.42767417430878,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "GSW @ MIL",
      "gp": 15,
      "heatingUp": true,
@@ -14376,8 +14383,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "9.9 3PA/g; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 9.9); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 0.0); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Stephen Curry",
      "priceNeeded": "+125",
      "rate": 4.73,
@@ -14391,8 +14398,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.769231,
-     "fg3pct": 35.9649121761322,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 26,
      "heatingUp": true,
@@ -14461,8 +14468,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "8.8 3PA/g; form up (L5 4.6 3PM / 10.8 3PA vs season 3.0 / 8.8); teammate OUT: Devin Carter",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 4.6 3PM / 10.8 3PA vs season 3.0 / 0.0); teammate OUT: Devin Carter",
      "player": "Jayson Tatum",
      "priceNeeded": "+212",
      "rate": 3.0,
@@ -14476,8 +14483,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 6.5833335,
-     "fg3pct": 40.506330132484436,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "WAS @ BKN",
      "gp": 23,
      "heatingUp": true,
@@ -14530,8 +14537,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "6.6 3PA/g; form up (L5 4.2 3PM / 8.6 3PA vs season 2.6 / 6.6); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 4.2 3PM / 8.6 3PA vs season 2.6 / 0.0); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+130",
      "rate": 2.61,
@@ -14545,8 +14552,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 5.928571,
-     "fg3pct": 40.963855385780334,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 27,
      "heatingUp": true,
@@ -14623,8 +14630,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "5.9 3PA/g; form up (L5 3.8 3PM / 8.0 3PA vs season 2.4 / 5.9); teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
+     "light": "RED",
+     "lightWhy": "no volume data; form up (L5 3.8 3PM / 8.0 3PA vs season 2.4 / 0.0); teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
      "player": "Daniss Jenkins",
      "priceNeeded": "+195",
      "rate": 2.37,
@@ -14638,8 +14645,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 8.925926,
-     "fg3pct": 40.24896323680878,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "SAC @ MIA",
      "gp": 26,
      "heatingUp": false,
@@ -14717,7 +14724,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "8.9 3PA/g",
+     "lightWhy": "no volume data",
      "player": "Klay Thompson",
      "priceNeeded": "+160",
      "rate": 3.62,
@@ -14731,8 +14738,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 5.0,
-     "fg3pct": 38.46153914928436,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "SAC @ MIA",
      "gp": 25,
      "heatingUp": true,
@@ -14785,8 +14792,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "5.0 3PA/g; form up (L5 3.6 3PM / 6.8 3PA vs season 2.0 / 5.0)",
+     "light": "RED",
+     "lightWhy": "no volume data; form up (L5 3.6 3PM / 6.8 3PA vs season 2.0 / 0.0)",
      "player": "Ryan Conwell",
      "priceNeeded": "+275",
      "rate": 1.96,
@@ -14800,8 +14807,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.3846154,
-     "fg3pct": 40.10416567325592,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "GSW @ MIL",
      "gp": 26,
      "heatingUp": true,
@@ -14870,8 +14877,8 @@
       }
      ],
      "lastGame": "2026-12-16",
-     "light": "YELLOW",
-     "lightWhy": "7.4 3PA/g; teammate OUT: Kevin Porter Jr., Jaime Jaquez Jr., Myles Turner",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Kevin Porter Jr., Jaime Jaquez Jr., Myles Turner",
      "player": "Tyler Herro",
      "priceNeeded": "−105",
      "rate": 2.96,
@@ -14885,8 +14892,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 5.32,
-     "fg3pct": 33.834585547447205,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "IND @ LAC",
      "gp": 24,
      "heatingUp": true,
@@ -14947,8 +14954,8 @@
       }
      ],
      "lastGame": "2026-12-17",
-     "light": "YELLOW",
-     "lightWhy": "5.3 3PA/g; form up (L5 3.2 3PM / 6.2 3PA vs season 1.8 / 5.3); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "light": "RED",
+     "lightWhy": "no volume data; form up (L5 3.2 3PM / 6.2 3PA vs season 1.8 / 0.0); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Aaron Nesmith",
      "priceNeeded": "+311",
      "rate": 1.75,
@@ -14962,8 +14969,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 6.4827585,
-     "fg3pct": 39.89361822605133,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "PHX @ MEM",
      "gp": 28,
      "heatingUp": true,
@@ -15024,8 +15031,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "6.5 3PA/g; form up (L5 3.2 3PM / 9.8 3PA vs season 2.4 / 6.5); teammate OUT: Tyler Burton, Ty Jerome",
+     "light": "RED",
+     "lightWhy": "no volume data; form up (L5 3.2 3PM / 9.8 3PA vs season 2.4 / 0.0); teammate OUT: Tyler Burton, Ty Jerome",
      "player": "Cedric Coward",
      "priceNeeded": "+180",
      "rate": 2.43,
@@ -15039,8 +15046,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 6.928571,
-     "fg3pct": 35.05154550075531,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "OKC @ ATL",
      "gp": 27,
      "heatingUp": true,
@@ -15109,8 +15116,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "6.9 3PA/g; form up (L5 3.2 3PM / 6.8 3PA vs season 2.3 / 6.9); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
+     "light": "RED",
+     "lightWhy": "no volume data; form up (L5 3.2 3PM / 6.8 3PA vs season 2.3 / 0.0); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
      "player": "Jared McCain",
      "priceNeeded": "+224",
      "rate": 2.33,
@@ -15124,8 +15131,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 4.730769,
-     "fg3pct": 34.959349036216736,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "IND @ LAC",
      "gp": 25,
      "heatingUp": true,
@@ -15203,7 +15210,7 @@
      ],
      "lastGame": "2026-12-17",
      "light": "RED",
-     "lightWhy": "4.7 3PA/g; form up (L5 3.2 3PM / 6.6 3PA vs season 1.7 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "no volume data; form up (L5 3.2 3PM / 6.6 3PA vs season 1.7 / 0.0); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Kelly Oubre Jr.",
      "priceNeeded": "+500",
      "rate": 1.68,
@@ -15304,8 +15311,8 @@
      "ceiling": 9,
      "dipGame": 2,
      "dueScore": 7.35,
-     "fg3a": 9.9375,
-     "fg3pct": 48.42767417430878,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "GSW @ MIL",
      "gp": 15,
      "heatingUp": true,
@@ -15382,8 +15389,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "9.9 3PA/g; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 9.9); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 0.0); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Stephen Curry",
      "priceNeeded": "+125",
      "rate": 4.73,
@@ -15397,8 +15404,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 8.925926,
-     "fg3pct": 40.24896323680878,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "SAC @ MIA",
      "gp": 26,
      "heatingUp": false,
@@ -15476,7 +15483,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "8.9 3PA/g",
+     "lightWhy": "no volume data",
      "player": "Klay Thompson",
      "priceNeeded": "+160",
      "rate": 3.62,
@@ -15490,8 +15497,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 9.0,
-     "fg3pct": 35.71428656578064,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "UTA @ CLE",
      "gp": 13,
      "heatingUp": false,
@@ -15569,7 +15576,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "9.0 3PA/g; teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić; high total 239.0 / pace 101.2",
+     "lightWhy": "no volume data; teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić; high total 239.0 / pace 101.2",
      "player": "Lauri Markkanen",
      "priceNeeded": "+160",
      "rate": 3.23,
@@ -15583,8 +15590,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 8.380953,
-     "fg3pct": 39.20454680919647,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 20,
      "heatingUp": false,
@@ -15654,7 +15661,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "8.4 3PA/g; teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
+     "lightWhy": "no volume data; teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
      "player": "Duncan Robinson",
      "priceNeeded": "+300",
      "rate": 3.2,
@@ -15668,8 +15675,8 @@
     {
      "bothLists": false,
      "ceiling": 9,
-     "fg3a": 9.428572,
-     "fg3pct": 33.71212184429169,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "OKC @ ATL",
      "gp": 27,
      "heatingUp": false,
@@ -15746,8 +15753,8 @@
       }
      ],
      "lastGame": "2026-12-19",
-     "light": "YELLOW",
-     "lightWhy": "9.4 3PA/g; teammate OUT: Jalen Johnson, CJ McCollum, Aaron Wiggins",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Jalen Johnson, CJ McCollum, Aaron Wiggins",
      "player": "Nickeil Alexander-Walker",
      "priceNeeded": "+224",
      "rate": 3.19,
@@ -15761,8 +15768,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.7391305,
-     "fg3pct": 40.449437499046326,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 23,
      "heatingUp": false,
@@ -15832,7 +15839,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "7.7 3PA/g; teammate OUT: Devin Carter",
+     "lightWhy": "no volume data; teammate OUT: Devin Carter",
      "player": "Paul George",
      "priceNeeded": "+245",
      "rate": 3.04,
@@ -15846,8 +15853,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.769231,
-     "fg3pct": 35.9649121761322,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 26,
      "heatingUp": true,
@@ -15916,8 +15923,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "8.8 3PA/g; form up (L5 4.6 3PM / 10.8 3PA vs season 3.0 / 8.8); teammate OUT: Devin Carter",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 4.6 3PM / 10.8 3PA vs season 3.0 / 0.0); teammate OUT: Devin Carter",
      "player": "Jayson Tatum",
      "priceNeeded": "+212",
      "rate": 3.0,
@@ -15931,8 +15938,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.3846154,
-     "fg3pct": 40.10416567325592,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "GSW @ MIL",
      "gp": 26,
      "heatingUp": true,
@@ -16001,8 +16008,8 @@
       }
      ],
      "lastGame": "2026-12-16",
-     "light": "YELLOW",
-     "lightWhy": "7.4 3PA/g; teammate OUT: Kevin Porter Jr., Jaime Jaquez Jr., Myles Turner",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Kevin Porter Jr., Jaime Jaquez Jr., Myles Turner",
      "player": "Tyler Herro",
      "priceNeeded": "−105",
      "rate": 2.96,
@@ -16016,8 +16023,8 @@
     {
      "bothLists": false,
      "ceiling": 9,
-     "fg3a": 8.925926,
-     "fg3pct": 31.95020854473114,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "SAC @ MIA",
      "gp": 26,
      "heatingUp": false,
@@ -16094,8 +16101,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "8.9 3PA/g; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
      "player": "Darius Acuff Jr.",
      "priceNeeded": "+123",
      "rate": 2.88,
@@ -16109,8 +16116,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.0740743,
-     "fg3pct": 40.31413495540619,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "UTA @ CLE",
      "gp": 26,
      "heatingUp": true,
@@ -16179,8 +16186,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "7.1 3PA/g; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 239.0 / pace 101.2",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Lonzo Ball, Nae'Qwan Tomlin; high total 239.0 / pace 101.2",
      "player": "James Harden",
      "priceNeeded": "−120",
      "rate": 2.88,
@@ -16194,8 +16201,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 7.352941,
-     "fg3pct": 36.800000071525574,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "DET @ BOS",
      "gp": 16,
      "heatingUp": false,
@@ -16248,8 +16255,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "YELLOW",
-     "lightWhy": "7.4 3PA/g; teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
+     "light": "RED",
+     "lightWhy": "no volume data; teammate OUT: Cade Cunningham, Taurean Prince, Elijah Harkless",
      "player": "Isaiah Joe",
      "priceNeeded": "−109",
      "rate": 2.88,
@@ -16263,8 +16270,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 6.9,
-     "fg3pct": 41.30434691905975,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "SAC @ MIA",
      "gp": 19,
      "heatingUp": true,
@@ -16326,7 +16333,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "RED",
-     "lightWhy": "6.9 3PA/g; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
+     "lightWhy": "no volume data; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
      "player": "Zach LaVine",
      "priceNeeded": "−111",
      "rate": 2.84,
@@ -16344,8 +16351,8 @@
      "ceiling": 9,
      "dipGame": 2,
      "dueScore": 7.35,
-     "fg3a": 9.9375,
-     "fg3pct": 48.42767417430878,
+     "fg3a": null,
+     "fg3pct": null,
      "game": "GSW @ MIL",
      "gp": 15,
      "heatingUp": true,
@@ -16422,8 +16429,8 @@
       }
      ],
      "lastGame": "2026-12-18",
-     "light": "GREEN",
-     "lightWhy": "9.9 3PA/g; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 9.9); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "light": "YELLOW",
+     "lightWhy": "no volume data; form up (L5 5.6 3PM / 10.6 3PA vs season 4.7 / 0.0); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Stephen Curry",
      "priceNeeded": "+125",
      "rate": 4.73,
@@ -22312,7 +22319,7 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~12:50 PM ET check — Myrtle Beach Bowl App State 31–7 MTSU at halftime (last verified; Q3 clock not verified); Trabzonspor–Kocaelispor 0–0 at halftime",
+  "asOfLabel": "As of ~1:22 PM ET check — Myrtle Beach Bowl App State 38–7 MTSU, Q3 3:04; Trabzonspor–Kocaelispor 0–0, 62'",
   "counts": {
    "hit": 0,
    "offRadar": 5,
@@ -22325,12 +22332,12 @@
    {
     "game": "App State vs Middle Tennessee (Myrtle Beach Bowl)",
     "sport": "college",
-    "state": "App State 31–7 MTSU · halftime last verified (12:36 PM ET crawl) — Q3 clock not verified at check"
+    "state": "App State 38–7 MTSU · Q3 3:04 · MTSU ball 1st & 10 at MTU 44"
    },
    {
     "game": "Trabzonspor vs Kocaelispor",
     "sport": "soccer",
-    "state": "0–0 · halftime (Salah starts capped, Onuachu not in XI)"
+    "state": "0–0 · 62' (Salah starts capped, Onuachu not in XI)"
    }
   ],
   "note": "Quarter/period check board. College leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool.",
@@ -22344,7 +22351,7 @@
      "prop": "52-yd TD run (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "52-yd TD run, Q2 3:52 — made it 31–0 (31–7 at half)",
+     "stat": "52-yd TD run, Q2 3:52 — made it 31–0 (38–7 Q3)",
      "team": "APP"
     },
     {
@@ -22384,58 +22391,58 @@
      "prop": "TD reception (not carded)",
      "section": "Not carded pregame",
      "sport": "college",
-     "stat": "15-yd TD from Rocco Williams, Q2 0:47 — MTSU's only score, 31–7",
+     "stat": "15-yd TD from Rocco Williams, Q2 0:47 — MTSU's only score, 38–7 Q3",
      "team": "MTSU"
     }
    ],
    "overperforming": [],
    "trendingDown": [
     {
-     "context": "Carded YELLOW under on backup-QB/run-heavy MTSU script; App State's Q2 bunch scoring (three TDs incl. two 52-yarders + pick-six) plus MTSU's late TD leave almost no margin. Blowout clock-chewing is the only path. No verified live total — none shown.",
+     "context": "Carded YELLOW under on backup-QB/run-heavy MTSU script; App State Q3 TD leaves almost no margin — any further TD kills it, only a scoreless/FG-only finish saves it. No verified live total — none shown.",
      "game": "App State vs Middle Tennessee",
      "player": "Under 51.5",
      "prop": "Total Under 51.5 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "38 points at halftime — needs ≤13 the rest of the way",
+     "stat": "45 points, Q3 3:04 — needs ≤6 the rest of the way",
      "team": "App State vs Middle Tennessee"
     },
     {
-     "context": "Carded LEAN already softened at lock (Onuachu not in XI, Salah capped, Muci out); scoreless half vs unbeaten Kocaelispor, draw watch firmer. Analyst tier only.",
+     "context": "Carded LEAN already softened at lock (Onuachu not in XI, Salah capped, Muci out); scoreless through 62' vs unbeaten Kocaelispor, draw watch firmer. Analyst tier only.",
      "game": "Trabzonspor vs Kocaelispor",
      "player": "Trabzonspor win",
      "prop": "Trabzonspor LEAN (win / win by 2+ weak)",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "0–0 at halftime — needs a second-half breakthrough",
+     "stat": "0–0 at 62' — needs a late breakthrough; win-by-2 effectively dead",
      "team": "Trabzonspor"
     }
    ],
    "trendingUp": [
     {
-     "context": "Carded College Action YELLOW ML on verified QB mismatch (Gagliano portal, Lacy out; freshman Rocco Williams starting) — script playing out: Williams 6/12 for 80 with a pick-six thrown, MTSU's only score a late-half TD. Not a hit until final.",
+     "context": "Carded College Action YELLOW ML on verified QB mismatch (Gagliano portal, Lacy out; freshman Rocco Williams starting) — script still playing out into Q3, MTSU scoreless since late-half TD. Not a hit until final.",
      "game": "App State vs Middle Tennessee",
      "player": "App State Mountaineers",
      "prop": "Moneyline -270 (YELLOW)",
      "section": "College Action (CFB)",
      "sport": "college",
-     "stat": "31–7 at halftime · outgaining MTSU 345–131; missed 48-yd FG at the gun",
+     "stat": "38–7, Q3 3:04 · added Q3 TD after 31–7 half (outgained MTSU 345–131 at half)",
      "team": "APP"
     },
     {
-     "context": "Carded soccer leans (analyst tiers, not calibrated): scoreless half with Onuachu out of the XI and Salah capped supports both. No verified live price — none shown.",
+     "context": "Carded soccer leans (analyst tiers, not calibrated): scoreless through 62' with Onuachu out of the XI and Salah capped supports both. No verified live price — none shown.",
      "game": "Trabzonspor vs Kocaelispor",
      "player": "Under 2.5 / BTTS No",
      "prop": "Under 2.5 LEAN · BTTS LEAN NO",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "0–0 at halftime",
+     "stat": "0–0 at 62'",
      "team": "Trabzonspor vs Kocaelispor"
     }
    ]
   },
-  "source": "Bowl: Daily News Journal (USA TODAY Network) live blog, page crawled 12:36 PM ET — halftime App State 31, MTSU 7; App State missed 48-yd FG as half expired, outgaining MTSU 345–131; Rocco Williams 6/12, 80 yds, TD + INT in first start; Williams hit AJ Jones 15-yd TD with 0:47 left in half (31–7) after Webb 52-yd TD run Q2 3:52 (31–0), Henderson pick-six, Lofton 52-yd TD. No Q3 clock/score verified at this check — halftime state only, not presented as current clock. Soccer: Sportradar live Trabzonspor 0–0 Kocaelispor, halftime break (crawl <1h at check; 12:00 PM ET kickoff). Pending today: Rio Ave vs Benfica 1:45 PM, Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM, Famalicão vs FC Porto 3:45 PM; college Potato Bowl 2:30 PM, CBB from 2:00 PM; Ice WSH @ TOR 2:00 PM (scout 1:20 PM); MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 11:32 AM ET (Onuachu out of Trabzonspor XI, Salah starts capped, Chychrun OUT, Henderson/Maye OUT); no stale GREEN/dead carded leg left standing on this board.",
-  "updatedAt": "2026-12-21T12:50:30-05:00"
+  "source": "Bowl: Sportradar live (just-now crawl at check) App State 38–7 MTSU, Q3 3:04, MTSU ball 1st & 10 at MTU 44; quarters 10/21/7 vs 0/7/0. Soccer: Sportradar live Trabzonspor 0–0 Kocaelispor, 62' elapsed (12:00 PM ET kickoff). Pending today: Rio Ave vs Benfica 1:45 PM (XI confirmed 1:04 PM: Pavlidis/Prestianni start, Blesa benched, Sudakov/Lukebakio bench), Chelsea vs Aston Villa + Athletic Club vs Real Betis 3:00 PM, Famalicão vs FC Porto 3:45 PM; college Potato Bowl 2:30 PM, CBB from 2:00 PM; Ice WSH @ TOR 2:00 PM (scout 1:20 PM); MNF NE @ KC tonight. No live book lines/prices verified for carded props — none shown. Dynamic adjustments/injury watch current through 1:04 PM ET soccer lock (plus Onuachu out of Trabzonspor XI, Salah starts capped, Chychrun OUT, Henderson/Maye OUT); no stale GREEN/dead carded leg left standing on this board.",
+  "updatedAt": "2026-12-21T13:22:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -24641,5 +24648,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T13:05:54.933926-05:00"
+ "updatedAt": "2026-12-21T13:20:35.469040-05:00"
 }
