@@ -9269,7 +9269,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 836,
+  "buildNumber": 837,
   "labRows": 0,
   "qualifying": "0 of 0",
   "releaseNotes": "Smackers DNA — no slips qualified today.",
@@ -19315,189 +19315,221 @@
    },
    "2026-12-21": {
     "date": "2026-12-21",
-    "hit": 0,
-    "hitRate": null,
-    "miss": 0,
-    "pending": 13,
+    "hit": 9,
+    "hitRate": 0.6428571428571429,
+    "miss": 5,
+    "pending": 1,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 1,
+        "pending": 1,
+        "total": 2
+       }
+      },
       "hit": 0,
-      "hitRate": null,
+      "hitRate": 0.0,
       "label": "Smackers DNA",
-      "miss": 0,
-      "note": "No DNA combinations today.",
-      "pending": 0,
+      "miss": 1,
+      "note": "",
+      "pending": 1,
       "props": {
        "hit": 0,
        "label": "Props (all)",
-       "miss": 0,
-       "pending": 0,
-       "total": 0
+       "miss": 1,
+       "pending": 1,
+       "total": 2
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NE @ KC · MIL @ SAS · WSH @ TOR",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+389) — T. Kelce rec yards o45.5, Kyle Kuzma PTS o9.5, Jordan Kyrou SOG o1.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Miss — Quentin Grimes (LAL) PTS; Clayton Keller (UTA) Assists",
+        "game": "NE @ KC · IND @ LAL · UTA @ VAN",
+        "id": "dna-today-value-2",
+        "label": "DNA Value Slip 2 (Today) (+360) — H. Henry receptions o2.5, Quentin Grimes PTS o9.5, Clayton Keller Assists o0.5",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-21.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "none",
-      "total": 0
+      "status": "graded",
+      "total": 2
      },
      "football": {
       "categories": {
        "lab": {
-        "hit": 0,
+        "hit": 6,
         "label": "lab",
-        "miss": 0,
-        "pending": 9,
+        "miss": 3,
+        "pending": 0,
         "total": 9
        },
        "top10": {
-        "hit": 0,
+        "hit": 3,
         "label": "top10",
-        "miss": 0,
-        "pending": 4,
+        "miss": 1,
+        "pending": 0,
         "total": 4
        }
       },
-      "hit": 0,
-      "hitRate": null,
+      "hit": 9,
+      "hitRate": 0.6923076923076923,
       "label": "Football",
-      "miss": 0,
+      "miss": 4,
       "note": "",
-      "pending": 13,
+      "pending": 0,
       "props": {
-       "hit": 0,
+       "hit": 9,
        "label": "Props (all)",
-       "miss": 0,
-       "pending": 13,
+       "miss": 4,
+       "pending": 0,
        "total": 13
       },
       "rows": [
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "T. Kelce recorded 5 receptions (line o3.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-t10-1",
         "label": "T. Kelce (KC) receptions o3.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "H. Henry recorded 5 receptions (line o2.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-t10-2",
         "label": "H. Henry (NE) receptions o2.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "R. Stevenson recorded 4 receptions (line o3.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-t10-3",
         "label": "R. Stevenson (NE) receptions o3.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "top10",
-        "detail": "Pending — not yet graded",
+        "detail": "P. Mahomes recorded 109 pass yards (line o233.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-t10-4",
         "label": "P. Mahomes (KC) pass yards o233.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "K. Walker recorded 25 rush attempts (line o13.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-rb-k-walker-rush-att",
         "label": "K. Walker (KC) rush attempts o13.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "R. Stevenson recorded 23 rush attempts (line o13.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-rb-r-stevenson-rush-att",
         "label": "R. Stevenson (NE) rush attempts o13.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "R. Stevenson recorded 81 rush yards (line o64.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-rb-r-stevenson-rush-yds",
         "label": "R. Stevenson (NE) rush yards o64.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "K. Walker scored 2 TDs (NE 23-20 KC)",
         "game": "NE @ KC",
         "id": "nfl-lab-rb-k-walker-td",
         "label": "K. Walker (KC) anytime TD",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "P. Mahomes recorded 109 pass yards (line o249.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-qb-p-mahomes-pass-yds",
         "label": "P. Mahomes (KC) pass yards o249.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "T. DeVito recorded 2 pass TDs (line o1.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-qb-t-devito-pass-tds",
         "label": "T. DeVito (NE) pass TDs o1.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "P. Mahomes recorded 0 pass TDs (line o1.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-qb-p-mahomes-pass-tds",
         "label": "P. Mahomes (KC) pass TDs o1.5",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "T. Kelce did not score (NE 23-20 KC)",
         "game": "NE @ KC",
         "id": "nfl-lab-receiver-t-kelce-td",
         "label": "T. Kelce (KC) anytime TD",
-        "outcome": "pending",
+        "outcome": "miss",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        },
        {
         "category": "lab",
-        "detail": "Pending — not yet graded",
+        "detail": "T. Kelce recorded 5 receptions (line o4.5) — NE 23-20 KC",
         "game": "NE @ KC",
         "id": "nfl-lab-receiver-t-kelce-rec",
         "label": "T. Kelce (KC) receptions o4.5",
-        "outcome": "pending",
+        "outcome": "hit",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
         "tier": ""
        }
@@ -19570,9 +19602,9 @@
       "total": 0
      }
     },
-    "total": 13,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
-    "verified_at": "2026-12-21T06:28:01Z"
+    "total": 15,
+    "verdict": "Still settling — 1 row pending. The model is ahead so far.",
+    "verified_at": "2026-12-22T06:28:24Z"
    },
    "2026-12-22": {
     "date": "2026-12-22",
@@ -20166,5 +20198,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T01:01:50.906511-05:00"
+ "updatedAt": "2026-12-22T01:32:10.889772-05:00"
 }
