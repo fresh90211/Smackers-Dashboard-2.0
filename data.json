@@ -14653,7 +14653,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 862,
+  "buildNumber": 863,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Adrian Barisic / Gustaf Lagerbielke (injuryWatch)",
@@ -14667,7 +14667,7 @@
   },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 9 names being watched today.",
+  "releaseNotes": "Smackers Live updated — 10 hit, 0 trending up, 6 trending down, 3 off-radar. As of ~6:24 PM ET check — Sporting 3–1 Estoril FINAL (win STRONG + win-by-2 LEAN hit; Suárez 🔥 scorer dead), Bakersfield lost 72–76 at San Diego FINAL (+8.5 hit, ML dead); NBA/NHL not yet in play (7:00 PM starts)",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -15622,7 +15622,7 @@
     "meta": {
      "date": "2026-12-22",
      "gamesFinal": 435,
-     "generated": "2026-12-22T23:20:18",
+     "generated": "2026-12-22T23:27:06",
      "note": "Season first-basket history from ESPN play-by-play (435 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -22611,13 +22611,13 @@
   "today": "2026-12-22"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~5:46 PM ET check — Sporting 3–1 Estoril at 89' (Ioannidis 75'; win STRONG + win-by-2 LEAN in front, Suárez 🔥 scorer dead subbed 71'), Bakersfield down 62–58 at San Diego H2 7:04 left",
+  "asOfLabel": "As of ~6:24 PM ET check — Sporting 3–1 Estoril FINAL (win STRONG + win-by-2 LEAN hit; Suárez 🔥 scorer dead), Bakersfield lost 72–76 at San Diego FINAL (+8.5 hit, ML dead); NBA/NHL not yet in play (7:00 PM starts)",
   "counts": {
-   "hit": 8,
+   "hit": 10,
    "offRadar": 3,
    "overperforming": 2,
-   "trendingDown": 5,
-   "trendingUp": 2
+   "trendingDown": 6,
+   "trendingUp": 0
   },
   "date": "2026-12-22",
   "games": [
@@ -22654,12 +22654,12 @@
    {
     "game": "Sporting CP vs Estoril",
     "sport": "soccer",
-    "state": "89' · Sporting CP 3–1 Estoril (Begraoui 36'; Zalazar 49', Luis Guilherme 62', Ioannidis 75')"
+    "state": "Final · Sporting CP 3–1 Estoril (Begraoui 36'; Zalazar 49', Luis Guilherme 62', Ioannidis 75')"
    },
    {
     "game": "Cal State Bakersfield @ San Diego (CBB)",
     "sport": "college",
-    "state": "H2 7:04 left · San Diego 62–58 Cal State Bakersfield (42–32 at halftime)"
+    "state": "Final · San Diego 76–72 Cal State Bakersfield (42–32 at halftime)"
    },
    {
     "game": "Mercer @ Tennessee Tech (CBB)",
@@ -22746,14 +22746,34 @@
      "team": "LATECH"
     },
     {
-     "context": "Carded scorer tier cashed four minutes after the restart to level it after Begraoui's 36' opener; Guilherme 62' and Ioannidis 75' have the Sporting win STRONG and win-by-2 LEAN in front late. Analyst tiers, not calibrated.",
+     "context": "Carded scorer tier cashed four minutes after the restart to level it after Begraoui's 36' opener; Guilherme 62' and Ioannidis 75' completed the 3–1 final. Analyst tiers, not calibrated.",
      "game": "Sporting CP vs Estoril",
      "player": "Rodrigo Zalazar anytime scorer",
      "prop": "Anytime scorer (25–30% tier) — HIT",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Equalizer 49' (assist Luis Guilherme) · Sporting lead 3–1 at 89'",
+     "stat": "Equalizer 49' (assist Luis Guilherme) · Sporting won 3–1 final",
      "team": "Sporting CP"
+    },
+    {
+     "context": "Three second-half goals flipped the carded win STRONG and landed win-by-2 LEAN at the final whistle. The Suárez 🔥 scorer tier is dead separately — subbed 71' scoreless. Analyst tiers, not calibrated.",
+     "game": "Sporting CP vs Estoril",
+     "player": "Sporting CP win (STRONG) + win-by-2 (LEAN)",
+     "prop": "Sporting win STRONG; win-by-2 LEAN — HIT",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Final: Sporting CP 3–1 Estoril (Begraoui 36'; Zalazar 49', Luis Guilherme 62', Ioannidis 75')",
+     "team": "Sporting CP"
+    },
+    {
+     "context": "Carded College Action upset alert: Bakersfield covered the +8.5 by 4.5 points at the final; the ML +338 leg is dead separately. Outcome leans only, uncalibrated priors.",
+     "game": "Cal State Bakersfield @ San Diego",
+     "player": "Cal State Bakersfield Roadrunners +8.5",
+     "prop": "Spread +8.5 upset lean — HIT",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "Final: lost 72–76 at San Diego (trailed 32–42 at halftime, won H2 40–34)",
+     "team": "CSUB"
     }
    ],
    "offRadar": [
@@ -22774,7 +22794,7 @@
      "prop": "Anytime scorer — not carded pregame",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 36' (assist João Carvalho) · Sporting now lead 3–1 at 89'",
+     "stat": "Goal 36' (assist João Carvalho) · Sporting won 3–1 final",
      "team": "Estoril"
     },
     {
@@ -22784,7 +22804,7 @@
      "prop": "Anytime scorer + assist — not carded pregame",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Go-ahead goal 62' (assist Luis Suárez), assisted Zalazar 49' · Sporting lead 3–1 at 89'",
+     "stat": "Go-ahead goal 62' (assist Luis Suárez), assisted Zalazar 49' · Sporting won 3–1 final",
      "team": "Sporting CP"
     }
    ],
@@ -22806,7 +22826,7 @@
      "prop": "Anytime scorer — unrated rotation option in scout",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Goal 75', four minutes after replacing Suárez (71') · Sporting lead 3–1 at 89'",
+     "stat": "Goal 75', four minutes after replacing Suárez (71') · Sporting won 3–1 final",
      "team": "Sporting CP"
     }
    ],
@@ -22858,35 +22878,24 @@
      "prop": "Anytime scorer 🔥 tier (~50–55%) — DEAD",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Subbed off 71' scoreless (assist on Guilherme 62') · Sporting lead 3–1 at 89'",
-     "team": "Sporting CP"
-    }
-   ],
-   "trendingUp": [
-    {
-     "context": "Three second-half goals flipped the carded win STRONG in front and put win-by-2 LEAN in position late; not final at check (89'). The Suárez 🔥 scorer tier is dead separately — subbed 71' scoreless. Analyst tiers, not calibrated.",
-     "game": "Sporting CP vs Estoril",
-     "player": "Sporting CP win (STRONG)",
-     "prop": "Sporting win STRONG; win-by-2 LEAN — both in front late",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Leading 3–1 at 89' (Begraoui 36'; Zalazar 49', Luis Guilherme 62', Ioannidis 75')",
+     "stat": "Subbed off 71' scoreless (assist on Guilherme 62') · Sporting won 3–1 final",
      "team": "Sporting CP"
     },
     {
-     "context": "Carded College Action upset alert: Bakersfield cut a 10-point halftime deficit to 4 late in H2, inside the +8.5 with the ML still live. Outcome leans only, uncalibrated priors.",
+     "context": "ML upset lean dead at the final despite the H2 comeback; the +8.5 spread leg hit. Outcome lean only, uncalibrated prior.",
      "game": "Cal State Bakersfield @ San Diego",
-     "player": "Cal State Bakersfield Roadrunners +8.5 / ML",
-     "prop": "Spread +8.5 and ML +338 upset leans — trending up",
+     "player": "Cal State Bakersfield Roadrunners ML +338",
+     "prop": "Moneyline +338 upset lean — DEAD",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "Down 58–62, H2 7:04 left (trailed 32–42 at halftime)",
+     "stat": "Final: lost 72–76 at San Diego",
      "team": "CSUB"
     }
-   ]
+   ],
+   "trendingUp": []
   },
-  "source": "Live check ~5:46 PM ET (Sportradar): Sporting CP 3–1 Estoril at 89' (Yanis Begraoui 36'; Rodrigo Zalazar 49' equalizer assist Luis Guilherme, Luis Guilherme 62' go-ahead assist Luis Suárez, Fotis Ioannidis 75' — carded Zalazar 25–30% scorer tier HIT, Sporting win STRONG and win-by-2 LEAN both in front late, Luis Suárez 🔥 scorer tier DEAD: subbed off 71' for Ioannidis with an assist but no goal; Ioannidis was named only as an unrated rotation option in the scout, so he is overperforming, not off-radar), Cal State Bakersfield @ San Diego 58–62 in H2 with 7:04 left (42–32 San Diego at halftime — carded Bakersfield +8.5 inside the number, ML +338 upset lean still live down 4). Finals: Lazio 2–1 Inter (carded BTTS STRONG and Isaksen scorer tier HIT; Inter win LEAN and Lautaro scorer tier DEAD), SC Braga 3–2 Académico Viseu, Louisiana Tech 65–52 Jackson State (carded LA Tech ML and Under 135.5 HIT), Texas Southern 83–79 Rice OT (carded Rice -15.5 dead), William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 5:01 PM ET Ice lock incl. Fantilli OUT downgrade; no stale GREEN or dead/inactive slip leg left standing; dead rows are College Action/soccer outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool (Guilherme appears only in a Dec 8 report, not today's pool; Zalazar was carded 25–30% and Ioannidis was named unrated in the scout, so neither is off-radar). No verified player box-score lines beyond the soccer scorers, nothing invented; Sporting not yet reported final — 89' at check.",
-  "updatedAt": "2026-12-22T17:46:00-05:00"
+  "source": "Live check ~6:24 PM ET (Sportradar): Sporting CP 3–1 Estoril FINAL (Begraoui 36'; Zalazar 49' assist Luis Guilherme, Luis Guilherme 62' assist Luis Suárez, Ioannidis 75' assist Zalazar — carded Sporting win STRONG, win-by-2 LEAN and Zalazar 25–30% scorer tier HIT; Luis Suárez 🔥 scorer tier DEAD, subbed 71' scoreless with an assist; Ioannidis was named only as an unrated rotation option in the scout, so he is overperforming, not off-radar), San Diego 76–72 Cal State Bakersfield FINAL (42–32 San Diego at halftime, Bakersfield won H2 40–34 — carded Bakersfield +8.5 HIT, ML +338 upset lean DEAD). Earlier finals: Lazio 2–1 Inter (carded BTTS STRONG and Isaksen scorer tier HIT; Inter win LEAN and Lautaro scorer tier DEAD), SC Braga 3–2 Académico Viseu, Louisiana Tech 65–52 Jackson State (carded LA Tech ML and Under 135.5 HIT), Texas Southern 83–79 Rice OT (carded Rice -15.5 dead), William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: NBA 3 games 7:00/8:00/10:30 PM ET, Ice 11 games from 7:00 PM ET, Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET — no NBA/NHL games in play yet at check. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 6:14 PM ET incl. Curry/Draymond/Horford OUT; no stale GREEN or dead/inactive slip leg left standing; dead rows are College Action/soccer outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool (Guilherme appears only in a Dec 8 report, not today's pool; Zalazar was carded 25–30% and Ioannidis was named unrated in the scout, so neither is off-radar). No verified player box-score lines beyond the soccer scorers, nothing invented.",
+  "updatedAt": "2026-12-22T18:24:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -23239,5 +23248,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T18:18:00.027178-05:00"
+ "updatedAt": "2026-12-22T18:25:39.471563-05:00"
 }
