@@ -4863,6 +4863,28 @@ function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],l
   td("Form","L5 "+r.l5Avg+" vs season "+r.seasonAvg+"<br>"+esc((r.l5||[]).join("/")))+
   td("Rungs",r.rungs.map(x=>esc(x.label)+" o"+x.line+": "+x.hits+"/"+x.gp+" ("+Math.round(x.rate*100)+"%, L5 "+x.l5Hits+"/5) "+esc(x.priceNeeded)).join("<br>"))+
   td("Game",esc(r.game||""))+"</tr>"}).join("");
+ const fb=ls.firstBasket||{games:[],meta:{}};
+ const fbRows=(fb.games||[]).flatMap(g=>(g.teams||[]).flatMap(t=>(t.top2||[]).map(c=>{
+  const text=c.player+" first basket scorer";
+  return "<tr "+copyAttrs(S.nbaLsSel,text,"data-nba-ls-copy")+">"+
+  td("Game",esc(g.game)+(g.time?"<br><span class=\"note\">"+esc(g.time)+"</span>":""))+
+  td("Team","<b>"+esc(t.team)+"</b>")+
+  td("#",c.rank)+
+  td("Player",selMark(S.nbaLsSel,text)+"<b>"+esc(c.player)+"</b>"+(c.caution?"<br><span class=\"note\">"+esc(c.caution)+"</span>":""))+
+  td("Season first basket","<b>"+c.count+"/"+c.gp+"</b> ("+Math.round(c.share*100)+"%)")+
+  td("L10",c.l10+"/10")+
+  td("First shot",c.firstShot+"/"+c.gp+(c.firstShotShare!=null?" ("+Math.round(c.firstShotShare*100)+"%)":""))+
+  td("Game-first",c.gameFirst)+"</tr>"}))).join("");
+ const fbNotes=(fb.games||[]).map(g=>{
+  const excl=(g.teams||[]).flatMap(t=>(t.excludedTop||[]).map(e=>esc(e.player)+" ("+esc(t.team)+" "+e.count+"/"+e.gp+") OUT/flagged — excluded"));
+  const nxt=(g.teams||[]).filter(t=>t.nextUp).map(t=>esc(t.team)+" next up: "+esc(t.nextUp));
+  return "<p class=\"note\"><b>"+esc(g.game)+":</b> "+esc(g.note||"")+
+   (excl.length?" · "+excl.join(" · "):"")+(nxt.length?" · "+nxt.join(" · "):"")+"</p>"}).join("");
+ const fbHtml='<h3>🏀 First Basket — top 2 per team</h3>'+
+ '<p class=\"note\">Who scores each team\'s first basket, from season play-by-play history (Fresh, Dec 22). Top 2 available options per team tonight with season count/share, last-10 form, first-shot share (who gets the ball after the tip), and game-first baskets. <b>Descriptive shares on small samples (~25-30 games/team), uncalibrated priors — no book first-basket prices wired yet, no +EV claim.</b> OUT/flagged leaders are excluded with the next man up named; questionable/probable/just-cleared names carry a caution flag. Shares and rankings update every build as new finals land. Tap a row to select it for Gambly.</p>'+
+ ((fb.meta&&fb.meta.note)?'<p class=\"note\">'+esc(fb.meta.note)+'</p>':"")+
+ (fbRows?tbl(["Game","Team","#","Player","Season first basket","L10","First shot","Game-first"],fbRows)+fbNotes
+  :'<p class=\"warn\"><b>No First Basket board tonight</b> — no games or dataset unavailable. Empty by design, never stale.</p>');
  const empty=!(ls.season||[]).length&&!(ls.last5||[]).length;
  return '<section class="panel"><h2>🎯 Long Shots — 3PT Shooters</h2>'+
  '<p class="note">Hockey Long Shots shape for threes (Fresh, Dec 15): <b>top 12 season 3PM/game</b> and <b>top 12 last-5 3PM/game</b>, tonight\'s slate only, verified OUT/held excluded. <b>★</b> both lists, <b>↗</b> heating up. Lights are uncalibrated priors: <b>GREEN</b> = ≥6.5 3PA/g + form up (L5 makes or attempts) + opportunity (teammate OUT, high total/pace, soft opp defense); <b>YELLOW</b> = ≥5.0 3PA/g with form up, or elite volume holding form with opportunity. Alt-up ladder shows every rung he has hit this season with season + L5 hit rate and price-needed (+20% edge) — <b>no book 3PT prices attached; book lines pending the 11 AM pull</b>. Tap a row to select the headline rung for Gambly.</p>'+
@@ -4882,6 +4904,7 @@ function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],l
   td("Tonight",esc(r.tonight||r.game))+
   td("Light",pill(r.light||"RED")+'<br><span class="note">'+esc(r.lightWhy||"")+"</span>")+
   td("Alt-up ladder",ladderHtml(r))+"</tr>"}).join("")):'<p class="warn"><b>Nobody is due tonight</b> — no season+L10 leader dipped last game off a hot baseline. Empty by design, never padded.</p>')+
+ fbHtml+
  '<h3>⬆️ Alt-Ups — hot form across categories</h3>'+
  '<p class="note">Scout rows (PTS/REB/AST/PRA) where L5 average beats the season average and the main rung is hitting or the matchup is soft — main rung, two alt-ups, and his season ceiling rung, each with season + L5 hit rate and price-needed. Never padded; empty is honest.</p>'+
  (altRows?tbl(["#","Player","Prop","Form","Rungs (hits · L5 · price-needed)","Game"],altRows):'<p class="warn"><b>No alt-up candidates tonight.</b></p>')+
