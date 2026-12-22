@@ -9945,10 +9945,10 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 842,
+  "buildNumber": 844,
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Smackers Live updated — 0 hit, 1 trending up, 1 trending down, 0 off-radar. As of ~1:00 PM ET check — both noon College Action CBB games at halftime; soccer kicks off 1:45 PM ET",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20290,26 +20290,99 @@
   "today": "2026-12-22"
  },
  "smackersLive": {
-  "asOfLabel": "",
+  "asOfLabel": "As of ~1:00 PM ET check — both noon College Action CBB games at halftime; soccer kicks off 1:45 PM ET",
   "counts": {
    "hit": 0,
    "offRadar": 0,
    "overperforming": 0,
-   "trendingDown": 0,
-   "trendingUp": 0
+   "trendingDown": 1,
+   "trendingUp": 1
   },
   "date": "2026-12-22",
-  "games": [],
-  "note": "",
+  "games": [
+   {
+    "game": "Coastal Carolina @ William & Mary (CBB)",
+    "sport": "college",
+    "state": "Halftime · Coastal Carolina 40–33 William & Mary"
+   },
+   {
+    "game": "Charleston Southern @ IU Indianapolis (CBB)",
+    "sport": "college",
+    "state": "Halftime · IU Indianapolis 52–36 Charleston Southern"
+   },
+   {
+    "game": "SC Braga vs Académico Viseu",
+    "sport": "soccer",
+    "state": "Pending · 1:45 PM ET kickoff"
+   },
+   {
+    "game": "Texas Southern @ Rice (CBB)",
+    "sport": "college",
+    "state": "Pending · 2:00 PM ET tip"
+   },
+   {
+    "game": "Inter vs Lazio (Supercoppa Italiana final)",
+    "sport": "soccer",
+    "state": "Pending · 3:00 PM ET kickoff"
+   },
+   {
+    "game": "Jackson State @ Louisiana Tech (CBB)",
+    "sport": "college",
+    "state": "Pending · 3:00 PM ET tip"
+   },
+   {
+    "game": "Sporting CP vs Estoril",
+    "sport": "soccer",
+    "state": "Pending · 3:45 PM ET kickoff"
+   },
+   {
+    "game": "Cal State Bakersfield @ San Diego (CBB)",
+    "sport": "college",
+    "state": "Pending · 4:00 PM ET tip"
+   },
+   {
+    "game": "Mercer @ Tennessee Tech (CBB)",
+    "sport": "college",
+    "state": "Pending · 7:30 PM ET tip"
+   },
+   {
+    "game": "Arizona State vs Washington (CFB)",
+    "sport": "college",
+    "state": "Pending · 8:30 PM ET kickoff"
+   }
+  ],
+  "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
   "sections": {
    "hit": [],
    "offRadar": [],
    "overperforming": [],
-   "trendingDown": [],
-   "trendingUp": []
+   "trendingDown": [
+    {
+     "context": "Carded College Action YELLOW under trending down hard at the break: 88 first-half points leaves only 74.5 for H2 to stay under 162.5. Labeled down, not dead — a slow H2 could still save it. Outcome lean only, no player props carded.",
+     "game": "Charleston Southern @ IU Indianapolis",
+     "player": "Under 162.5",
+     "prop": "Total Under 162.5 (YELLOW)",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "88 pts in H1 · IU Indy 52–36 Charleston Southern at halftime",
+     "team": "CHSO @ IUIN"
+    }
+   ],
+   "trendingUp": [
+    {
+     "context": "Carded College Action YELLOW spread + upset alert trending up at the break: the +7.5 dog leads by 7 outright at William & Mary at halftime — form edge (5 straight wins, +16.8 L5 margin) holding through H1. Outcome lean only, no player props carded.",
+     "game": "Coastal Carolina @ William & Mary",
+     "player": "Coastal Carolina Chanticleers +7.5",
+     "prop": "Spread +7.5 (YELLOW, upset alert)",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "Leading 40–33 at halftime",
+     "team": "CCU"
+    }
+   ]
   },
-  "source": "",
-  "updatedAt": null
+  "source": "Sportradar live at ~1:00 PM ET check: Coastal Carolina 40–33 William & Mary (halftime, H1 0:00), IU Indianapolis 52–36 Charleston Southern (halftime, H1 0:00). Pending: soccer SC Braga vs Académico Viseu 1:45 PM ET, Inter vs Lazio (Supercoppa final) 3:00 PM ET, Sporting CP vs Estoril 3:45 PM ET; CBB Texas Southern @ Rice 2:00 PM, Jackson State @ Louisiana Tech 3:00 PM, Cal State Bakersfield @ San Diego 4:00 PM, Mercer @ Tennessee Tech 7:30 PM; CFB Arizona State vs Washington 8:30 PM ET. NBA/Ice scouts not yet run (~1:20 PM ET) — no NBA/NHL rows carded yet today. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (5:00 AM ET soccer pass, no entries); no carded leg newly dead/inactive verified at this check. Hit/overperforming/off-radar empty by design at this check — no verified player box-score lines yet, nothing invented.",
+  "updatedAt": "2026-12-22T13:00:46-05:00"
  },
  "soccer": {
   "assists": [
@@ -20662,5 +20735,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T11:01:52.337721-05:00"
+ "updatedAt": "2026-12-22T13:01:00.976473-05:00"
 }
