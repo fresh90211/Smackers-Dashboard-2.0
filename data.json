@@ -14700,7 +14700,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 855,
+  "buildNumber": 856,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Adrian Barisic / Gustaf Lagerbielke (injuryWatch)",
@@ -14714,7 +14714,7 @@
   },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 4 hit, 2 trending up, 5 trending down, 2 off-radar. As of ~4:30 PM ET check — Lazio 2–0 Inter (Isaksen brace), Estoril 1–0 Sporting, Rice in OT vs Texas Southern, LA Tech cruising",
+  "releaseNotes": "Smackers Live updated — 5 hit, 2 trending up, 5 trending down, 2 off-radar. As of ~4:55 PM ET check — Lazio 2–1 Inter late (Spence 76', BTTS hit), Estoril 1–0 Sporting at halftime, Texas Southern won at Rice in OT, LA Tech cruising late",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -22326,9 +22326,9 @@
   "today": "2026-12-22"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~4:30 PM ET check — Lazio 2–0 Inter (Isaksen brace), Estoril 1–0 Sporting, Rice in OT vs Texas Southern, LA Tech cruising",
+  "asOfLabel": "As of ~4:55 PM ET check — Lazio 2–1 Inter late (Spence 76', BTTS hit), Estoril 1–0 Sporting at halftime, Texas Southern won at Rice in OT, LA Tech cruising late",
   "counts": {
-   "hit": 4,
+   "hit": 5,
    "offRadar": 2,
    "overperforming": 1,
    "trendingDown": 5,
@@ -22344,17 +22344,17 @@
    {
     "game": "Inter vs Lazio (Supercoppa Italiana final)",
     "sport": "soccer",
-    "state": "66' · Lazio 2–0 Inter (Isaksen 29', 56')"
+    "state": "88' · Lazio 2–1 Inter (Isaksen 29', 56'; Spence 76')"
    },
    {
     "game": "Texas Southern @ Rice (CBB)",
     "sport": "college",
-    "state": "OT 1:31 · Texas Southern 76–73 Rice"
+    "state": "Final OT · Texas Southern 83–79 Rice"
    },
    {
     "game": "Jackson State @ Louisiana Tech (CBB)",
     "sport": "college",
-    "state": "H2 9:18 · Louisiana Tech 46–28 Jackson State"
+    "state": "H2 2:04 · Louisiana Tech 60–41 Jackson State"
    },
    {
     "game": "Coastal Carolina @ William & Mary (CBB)",
@@ -22369,12 +22369,12 @@
    {
     "game": "Sporting CP vs Estoril",
     "sport": "soccer",
-    "state": "38' · Estoril 1–0 Sporting CP (Begraoui 36')"
+    "state": "Halftime · Estoril 1–0 Sporting CP (Begraoui 36')"
    },
    {
     "game": "Cal State Bakersfield @ San Diego (CBB)",
     "sport": "college",
-    "state": "H1 8:46 · San Diego 26–12 Cal State Bakersfield"
+    "state": "Halftime · San Diego 42–30 Cal State Bakersfield"
    },
    {
     "game": "Mercer @ Tennessee Tech (CBB)",
@@ -22421,14 +22421,24 @@
      "team": "Braga"
     },
     {
-     "context": "Carded Lazio scorer tier cashed twice — opener chipped past Provedel off Frattesi, second at 56' doubled the lead. The same goals leave the carded BTTS STRONG / Inter win LEAN trailing. Analyst tiers, not calibrated.",
+     "context": "Carded Lazio scorer tier cashed twice — opener chipped past Provedel off Frattesi, second at 56'. Spence's 76' reply cashed the carded BTTS STRONG (row below); Inter win LEAN still trailing late. Analyst tiers, not calibrated.",
      "game": "Inter vs Lazio",
      "player": "Gustav Isaksen anytime scorer",
      "prop": "Anytime scorer (30–35% tier) — HIT (brace)",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Goals 29' + 56' · Lazio 2–0 Inter at 66'",
+     "stat": "Goals 29' + 56' · Lazio 2–1 Inter at 88'",
      "team": "Lazio"
+    },
+    {
+     "context": "Djed Spence (assist Zielinski) pulled one back at 76' after Isaksen's brace, cashing the carded BTTS STRONG. Inter win LEAN / Lautaro scorer tier still need a late comeback. Analyst tiers, not calibrated.",
+     "game": "Inter vs Lazio",
+     "player": "Inter–Lazio BTTS (STRONG)",
+     "prop": "BTTS STRONG — HIT",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Spence 76' · Lazio 2–1 Inter at 88'",
+     "team": "Inter / Lazio"
     }
    ],
    "offRadar": [
@@ -22449,7 +22459,7 @@
      "prop": "Anytime scorer — not carded pregame",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 36' (assist João Carvalho) · Estoril 1–0 at 38'",
+     "stat": "Goal 36' (assist João Carvalho) · Estoril 1–0 at halftime",
      "team": "Estoril"
     }
    ],
@@ -22461,7 +22471,7 @@
      "prop": "Anytime scorer (30–35% tier)",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Brace: 29' + 56' · Lazio 2–0 at 66'",
+     "stat": "Brace: 29' + 56' · Lazio 2–1 at 88'",
      "team": "Lazio"
     }
    ],
@@ -22487,61 +22497,61 @@
      "team": "CHSO @ IUIN"
     },
     {
-     "context": "Texas Southern forced OT and leads late — the -15.5 is dead. College Action outcome lean, uncalibrated prior.",
+     "context": "Texas Southern forced OT (71–71) and won it — the -15.5 is dead at the final. College Action outcome lean, uncalibrated prior.",
      "game": "Texas Southern @ Rice",
      "player": "Rice Owls -15.5",
      "prop": "Spread -15.5 (YELLOW) — DEAD",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "Down 73–76 in OT, 1:31 left (71–71 after regulation)",
+     "stat": "Final OT: lost 79–83 to Texas Southern",
      "team": "RICE"
     },
     {
-     "context": "Isaksen's brace has Lazio cruising — BTTS STRONG needs an Inter goal in the last ~24 minutes, and the Inter win LEAN / Lautaro Martínez scorer tier need a comeback. Analyst tiers, not calibrated.",
-     "game": "Inter vs Lazio",
-     "player": "Inter–Lazio BTTS / goals (STRONG)",
-     "prop": "BTTS STRONG; Inter win LEAN",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Down 0–2 at 66' (Isaksen 29', 56')",
-     "team": "Inter / Lazio"
-    },
-    {
-     "context": "Correction to the 4:05 PM board (early goal was Andersen's, VAR-cancelled — not a Tsoungui OG): Estoril leads through Begraoui, so the win STRONG, win-by-2 LEAN and Suárez scorer tier are all trailing before halftime. Analyst tiers, not calibrated.",
+     "context": "Estoril leads at the break through Begraoui, so the win STRONG, win-by-2 LEAN and Suárez scorer tier all need a second-half comeback. Analyst tiers, not calibrated.",
      "game": "Sporting CP vs Estoril",
      "player": "Sporting CP win (STRONG)",
      "prop": "Sporting win STRONG; win-by-2 LEAN; Luis Suárez scorer 🔥 tier",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Down 0–1 at 38' (Begraoui 36'; Andersen goal cancelled 17')",
+     "stat": "Down 0–1 at halftime (Begraoui 36'; Andersen goal cancelled 17')",
      "team": "Sporting CP"
+    },
+    {
+     "context": "Spence cashed BTTS but Inter still trail late in the Supercoppa final — win LEAN needs an equalizer plus extra time/pens, Lautaro tier needs a late goal. Analyst tiers, not calibrated.",
+     "game": "Inter vs Lazio",
+     "player": "Inter win (LEAN) / Lautaro scorer",
+     "prop": "Inter win LEAN; Lautaro Martínez scorer tier",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Down 1–2 at 88' (Spence 76'; Isaksen brace)",
+     "team": "Inter"
     }
    ],
    "trendingUp": [
     {
-     "context": "Up 18 midway through H2 — ML well on track, paired with the Under pace above. College Action outcome lean, uncalibrated prior.",
+     "context": "101 total points with 2:04 left — Under 135.5 well on pace, paired with the ML. College Action outcome lean, uncalibrated prior.",
      "game": "Jackson State @ Louisiana Tech",
      "player": "Under 135.5 (Jackson State @ Louisiana Tech)",
      "prop": "Total Under 135.5 (YELLOW)",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "Up 46–28, H2 9:18 left",
+     "stat": "Up 60–41, H2 2:04 left",
      "team": "JKST @ LATECH"
     },
     {
-     "context": "Up 18 midway through H2 — ML well on track, paired with the Under pace above. College Action outcome lean, uncalibrated prior.",
+     "context": "Up 19 with 2:04 left — ML well on track, paired with the Under pace. College Action outcome lean, uncalibrated prior.",
      "game": "Jackson State @ Louisiana Tech",
      "player": "Louisiana Tech Bulldogs ML",
      "prop": "Moneyline -1040 (YELLOW)",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "Up 46–28, H2 9:18 left",
+     "stat": "Up 60–41, H2 2:04 left",
      "team": "LATECH"
     }
    ]
   },
-  "source": "Live check ~4:30 PM ET (Sportradar/Football Italia/ESPN): Inter 0–2 Lazio at 66' (Supercoppa final; Gustav Isaksen 29' + 56' brace — carded 30–35% scorer tier hit; carded BTTS STRONG still needs an Inter goal, Inter win LEAN and Lautaro scorer tier trailing badly), Sporting CP 0–1 Estoril at 38' (Yanis Begraoui 36', assist João Carvalho — CORRECTION to the 4:05 PM board: the early Sporting goal was Silas Andersen's, cancelled at 17' on VAR, not a Tsoungui own goal; carded Sporting win STRONG / win-by-2 LEAN / Luis Suárez scorer tier now trailing), Texas Southern 76–73 Rice in OT, 1:31 left (71–71 after regulation; carded Rice -15.5 dead), Jackson State 28–46 Louisiana Tech (H2 9:18 left; carded Louisiana Tech ML and Under 135.5 both well on pace at 74 total points), Cal State Bakersfield 12–26 San Diego (H1 8:46 left). Finals: SC Braga 3–2 Académico Viseu, William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet (ESPN scoreboards). No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 3:04 PM ET; no stale GREEN or dead/inactive slip leg left standing; dead rows below are College Action outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool. Hit/overperforming otherwise empty by design — no verified player box-score lines beyond the soccer scorers, nothing invented.",
-  "updatedAt": "2026-12-22T16:30:00-05:00"
+  "source": "Live check ~4:55 PM ET (Sportradar/ESPN): Inter 1–2 Lazio at 88' (Supercoppa final; Gustav Isaksen 29' + 56' brace, Djed Spence 76' assist Zielinski — carded BTTS STRONG now HIT, Inter win LEAN and Lautaro scorer tier need a late equalizer+), Sporting CP 0–1 Estoril at halftime (Yanis Begraoui 36'; Andersen goal VAR-cancelled 17' — carded Sporting win STRONG / win-by-2 LEAN / Luis Suárez scorer tier trailing at the break), Texas Southern 83–79 Rice FINAL in OT (carded Rice -15.5 dead), Louisiana Tech 60–41 Jackson State (H2 2:04 left; carded LA Tech ML and Under 135.5 both well on pace, 101 total), San Diego 42–30 Cal State Bakersfield at halftime (H1 0:18 at check). Finals: SC Braga 3–2 Académico Viseu, William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 3:04 PM ET; no stale GREEN or dead/inactive slip leg left standing; dead rows are College Action outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool at the prior check. No verified player box-score lines beyond the soccer scorers, nothing invented.",
+  "updatedAt": "2026-12-22T16:55:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22894,5 +22904,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T16:30:17.623113-05:00"
+ "updatedAt": "2026-12-22T16:50:45.648494-05:00"
 }
