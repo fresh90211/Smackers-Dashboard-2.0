@@ -14700,7 +14700,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 853,
+  "buildNumber": 854,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Adrian Barisic / Gustaf Lagerbielke (injuryWatch)",
@@ -14714,7 +14714,7 @@
   },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 2 hit, 2 trending up, 5 trending down, 1 off-radar. As of ~3:30 PM ET check — Braga 2–1 late (Pau Víctor pen, BTTS hit), Inter–Lazio 0–0, Rice still tight in H2",
+  "releaseNotes": "Smackers Live updated — 3 hit, 3 trending up, 4 trending down, 1 off-radar. As of ~4:05 PM ET check — Braga 3–2 final (Horta 90+4 winner), Lazio 1–0 Inter at halftime, Sporting 1–0 early, Rice/LA Tech in H2",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -22326,35 +22326,35 @@
   "today": "2026-12-22"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~3:30 PM ET check — Braga 2–1 late (Pau Víctor pen, BTTS hit), Inter–Lazio 0–0, Rice still tight in H2",
+  "asOfLabel": "As of ~4:05 PM ET check — Braga 3–2 final (Horta 90+4 winner), Lazio 1–0 Inter at halftime, Sporting 1–0 early, Rice/LA Tech in H2",
   "counts": {
-   "hit": 2,
+   "hit": 3,
    "offRadar": 1,
    "overperforming": 0,
-   "trendingDown": 5,
-   "trendingUp": 2
+   "trendingDown": 4,
+   "trendingUp": 3
   },
   "date": "2026-12-22",
   "games": [
    {
     "game": "SC Braga vs Académico Viseu",
     "sport": "soccer",
-    "state": "86' · SC Braga 2–1 Académico Viseu (Gabriel Silva 44', Mortimer 69', Pau Víctor pen 76')"
+    "state": "Final · SC Braga 3–2 Académico Viseu (Gabriel Silva 44', Mortimer 69', Pau Víctor pen 76', Clóvis 90', Horta 90+4')"
    },
    {
     "game": "Inter vs Lazio (Supercoppa Italiana final)",
     "sport": "soccer",
-    "state": "26' · Inter 0–0 Lazio"
+    "state": "Halftime · Lazio 1–0 Inter"
    },
    {
     "game": "Texas Southern @ Rice (CBB)",
     "sport": "college",
-    "state": "H2 15:33 · Rice 45–43 Texas Southern"
+    "state": "H2 4:10 · Rice 65–62 Texas Southern"
    },
    {
     "game": "Jackson State @ Louisiana Tech (CBB)",
     "sport": "college",
-    "state": "H1 6:43 · Jackson State 17–16 Louisiana Tech"
+    "state": "H2 16:55 · Louisiana Tech 31–21 Jackson State"
    },
    {
     "game": "Coastal Carolina @ William & Mary (CBB)",
@@ -22369,12 +22369,12 @@
    {
     "game": "Sporting CP vs Estoril",
     "sport": "soccer",
-    "state": "Pending · 3:45 PM ET kickoff"
+    "state": "14' · Sporting CP 1–0 Estoril (Tsoungui OG 14')"
    },
    {
     "game": "Cal State Bakersfield @ San Diego (CBB)",
     "sport": "college",
-    "state": "Pending · 4:00 PM ET tip"
+    "state": "H1 17:54 · San Diego 5–5 Cal State Bakersfield"
    },
    {
     "game": "Mercer @ Tennessee Tech (CBB)",
@@ -22397,7 +22397,7 @@
      "prop": "Anytime scorer (35–40% tier) — HIT",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Penalty goal 76' · Braga 2–1 at 86'",
+     "stat": "Penalty goal 76' · Braga won 3–2 final",
      "team": "Braga"
     },
     {
@@ -22407,8 +22407,18 @@
      "prop": "BTTS LEAN; Over 1.5 STRONG / Over 2.5 LEAN — HIT",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "2–1 at 86' (3 goals)",
+     "stat": "Final 3–2 (5 goals)",
      "team": "Braga / Viseu"
+    },
+    {
+     "context": "Braga needed a stoppage-time Ricardo Horta winner after André Clóvis leveled at 90. Win LEAN lands; the one-goal margin kills win-by-2. Analyst tiers, not calibrated.",
+     "game": "SC Braga vs Académico Viseu",
+     "player": "SC Braga win (LEAN)",
+     "prop": "Braga win LEAN — HIT; win-by-2 weak LEAN — DEAD",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Final: Braga 3–2 (Horta 90+4 winner after Clóvis 90 equalizer)",
+     "team": "Braga"
     }
    ],
    "offRadar": [
@@ -22419,7 +22429,7 @@
      "prop": "Anytime scorer — not carded pregame",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Equalizer 69' (assist Kahraman) · Braga 2–1 at 86'",
+     "stat": "Equalizer 69' (assist Kahraman) · Braga won 3–2 final",
      "team": "Académico Viseu"
     }
    ],
@@ -22446,61 +22456,61 @@
      "team": "CHSO @ IUIN"
     },
     {
-     "context": "Carded College Action YELLOW favorite is in a one-possession game early in H2 against 1–11 Texas Southern — needs a 14+ point swing the rest of the way to cover. Trending down, not dead. Outcome lean only.",
+     "context": "Only +3 with 4:10 left — the -15.5 needs a 13-point closing run, effectively dead on pace. College Action outcome lean, uncalibrated prior.",
      "game": "Texas Southern @ Rice",
      "player": "Rice Owls -15.5",
      "prop": "Spread -15.5 (YELLOW)",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "Up 45–43, H2 15:33 left (36–35 at halftime)",
+     "stat": "Up 65–62, H2 4:10 left",
      "team": "RICE"
     },
     {
-     "context": "Carded goals read is goalless through the first ~26 minutes of the Supercoppa final — both sides have had looks (Belahyane shot saved 19') but the BTTS STRONG and Inter LEAN need the game to open up. Analyst tiers, not calibrated.",
+     "context": "Lazio leads at the break — BTTS STRONG now needs an Inter equalizer, and the Inter win LEAN / Lautaro Martínez scorer tier are trailing with 45 minutes left. Analyst tiers, not calibrated.",
      "game": "Inter vs Lazio",
      "player": "Inter–Lazio BTTS / goals (STRONG)",
      "prop": "BTTS STRONG; Inter win LEAN",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "0–0 at 26'",
+     "stat": "Down 0–1 at halftime",
      "team": "Inter / Lazio"
-    },
-    {
-     "context": "Carded College Action YELLOW moneyline favorite trails late in the first half at home. Plenty of time left, but the script is off track; the Under 135.5 in the same game is the leg on pace. Outcome lean only.",
-     "game": "Jackson State @ Louisiana Tech",
-     "player": "Louisiana Tech Bulldogs ML",
-     "prop": "Moneyline -1040 (YELLOW)",
-     "section": "College Action (CBB)",
-     "sport": "college",
-     "stat": "Down 16–17, H1 6:43 left",
-     "team": "LATECH"
     }
    ],
    "trendingUp": [
     {
-     "context": "Win LEAN on track late after Pau Víctor's penalty. Win-by-2 weak LEAN is the live risk — needs another Braga goal in the closing minutes. Analyst tiers, not calibrated.",
-     "game": "SC Braga vs Académico Viseu",
-     "player": "SC Braga win (LEAN)",
-     "prop": "Braga win LEAN; win-by-2 weak LEAN",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "2–1 at 86'",
-     "team": "Braga"
-    },
-    {
-     "context": "Carded College Action YELLOW under is well on pace — scoring rate projects far below 135.5 if it holds. Outcome lean only, no player props carded.",
+     "context": "Still a rock fight into the second half — 52 total points with ~17 minutes left leaves huge room under 135.5. College Action outcome lean, uncalibrated prior.",
      "game": "Jackson State @ Louisiana Tech",
      "player": "Under 135.5 (Jackson State @ Louisiana Tech)",
      "prop": "Total Under 135.5 (YELLOW)",
      "section": "College Action (CBB)",
      "sport": "college",
-     "stat": "33 points with H1 6:43 left (Jackson State 17–16)",
+     "stat": "52 points with H2 16:55 left (Louisiana Tech 31–21)",
      "team": "JKST @ LATECH"
+    },
+    {
+     "context": "Early lead via an Antef Tsoungui own goal — win STRONG and clean sheet on track, but the Suárez anytime-scorer tier still needs his own goal. Analyst tiers, not calibrated.",
+     "game": "Sporting CP vs Estoril",
+     "player": "Sporting CP win (STRONG)",
+     "prop": "Sporting win STRONG; win-by-2 LEAN; Luis Suárez scorer 🔥 tier",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "1–0 at 14' (Tsoungui own goal)",
+     "team": "Sporting CP"
+    },
+    {
+     "context": "Flipped the early deficit and leads by 10 early in H2 — ML back on track, paired with the Under pace above. College Action outcome lean, uncalibrated prior.",
+     "game": "Jackson State @ Louisiana Tech",
+     "player": "Louisiana Tech Bulldogs ML",
+     "prop": "Moneyline -1040 (YELLOW)",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "Up 31–21, H2 16:55 left (27–19 at halftime)",
+     "team": "LATECH"
     }
    ]
   },
-  "source": "Live check ~3:30 PM ET (Sportradar): SC Braga 2–1 Académico Viseu at 86' (Gabriel Silva 44', Nils Mortimer 69', Pau Víctor penalty 76' — carded Pau Víctor scorer, BTTS LEAN and Over 1.5/2.5 all hit; Braga win LEAN on track late, win-by-2 weak LEAN needs another goal), Inter 0–0 Lazio at 26' (Supercoppa final; carded BTTS STRONG / Inter LEAN still goalless), Texas Southern 43–45 Rice (H2 15:33 left; carded Rice -15.5 well off pace), Jackson State 17–16 Louisiana Tech (H1 6:43 left; carded Louisiana Tech ML trailing, Under 135.5 well on pace). Finals: William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Sporting CP vs Estoril 3:45 PM ET, Cal State Bakersfield @ San Diego 4:00 PM, Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 3:04 PM ET; confirmed XIs for Braga/Sporting/Inter-Lazio locked, Naji Marshall QUESTIONABLE leg already removed/rebuilt, Curry/Draymond QUESTIONABLE downgraded — no stale GREEN or dead/inactive slip leg left standing; dead rows below are College Action outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool. Hit/overperforming otherwise empty by design — no verified player box-score lines beyond the soccer scorers, nothing invented.",
-  "updatedAt": "2026-12-22T15:30:00-05:00"
+  "source": "Live check ~4:05 PM ET (Sportradar): SC Braga 3–2 Académico Viseu FINAL (Gabriel Silva 44', Mortimer 69', Pau Víctor pen 76', André Clóvis 90', Ricardo Horta 90+4' winner — carded Pau Víctor scorer, BTTS LEAN, Over 1.5/2.5 and Braga win LEAN all hit; win-by-2 weak LEAN dead), Inter 0–1 Lazio at halftime (Supercoppa final; carded BTTS STRONG now needs an Inter goal, Inter win LEAN and Lautaro scorer tier trailing), Sporting CP 1–0 Estoril at 14' (Antef Tsoungui own goal — carded Sporting win STRONG on track, Luis Suárez scorer tier not yet hit), Texas Southern 62–65 Rice (H2 4:10 left; carded Rice -15.5 effectively dead on pace), Jackson State 21–31 Louisiana Tech (H2 16:55 left; carded Louisiana Tech ML back in front, Under 135.5 well on pace at 52 total points), Cal State Bakersfield 5–5 San Diego (H1 17:54 left). Finals: William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 3:04 PM ET; confirmed XIs locked, Naji Marshall QUESTIONABLE leg already removed/rebuilt, Curry/Draymond QUESTIONABLE downgraded — no stale GREEN or dead/inactive slip leg left standing; dead rows below are College Action outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool. Hit/overperforming otherwise empty by design — no verified player box-score lines beyond the soccer scorers, nothing invented.",
+  "updatedAt": "2026-12-22T16:05:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22853,5 +22863,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T15:30:43.431679-05:00"
+ "updatedAt": "2026-12-22T16:06:22.319224-05:00"
 }
