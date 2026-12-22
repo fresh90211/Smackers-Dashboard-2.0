@@ -11303,7 +11303,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 818,
+  "buildNumber": 819,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tommy DeVito / DeMario Douglas (injuryWatch)",
@@ -11334,7 +11334,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 14 hit, 1 trending up, 7 trending down, 19 off-radar. As of ~7:05 PM ET check — George Washington 38–28 Utah State, H1 5:09 left (carded ML flipped down, Over 156.5 still pacing up); 7:00 PM ET NBA/NHL/CBB just tipped; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
+  "releaseNotes": "Smackers Live updated — 14 hit, 1 trending up, 7 trending down, 19 off-radar. As of ~7:20 PM ET check — George Washington 45–36 Utah State at halftime (carded ML down, Over 156.5 pacing up); 7:00 PM ET NBA/NHL/CBB underway Q1/P1/H1; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21760,7 +21760,7 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~7:05 PM ET check — George Washington 38–28 Utah State, H1 5:09 left (carded ML flipped down, Over 156.5 still pacing up); 7:00 PM ET NBA/NHL/CBB just tipped; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
+  "asOfLabel": "As of ~7:20 PM ET check — George Washington 45–36 Utah State at halftime (carded ML down, Over 156.5 pacing up); 7:00 PM ET NBA/NHL/CBB underway Q1/P1/H1; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
   "counts": {
    "hit": 14,
    "offRadar": 19,
@@ -21823,42 +21823,42 @@
    {
     "game": "Utah State @ George Washington (CBB)",
     "sport": "college",
-    "state": "H1 5:09 left · George Washington 38–28 Utah State"
+    "state": "Halftime · George Washington 45–36 Utah State"
    },
    {
     "game": "PHI @ CHA",
     "sport": "nba",
-    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+    "state": "Q1 7:11 left · PHI 18–12 CHA"
    },
    {
     "game": "NYK @ CLE",
     "sport": "nba",
-    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+    "state": "Q1 7:01 left · CLE 19–7 NYK"
    },
    {
     "game": "SAC @ ORL",
     "sport": "nba",
-    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+    "state": "Q1 6:33 left · ORL 21–10 SAC"
    },
    {
     "game": "STL @ FLA",
     "sport": "hockey",
-    "state": "Just dropped 7:00 PM ET · feed 0–0 at check"
+    "state": "P1 12:50 left · STL 1–0 FLA"
    },
    {
     "game": "CBJ @ PHI",
     "sport": "hockey",
-    "state": "Just dropped 7:00 PM ET · feed 0–0 at check"
+    "state": "P1 12:47 left · PHI 1–0 CBJ"
    },
    {
     "game": "Quinnipiac @ Pepperdine (CBB)",
     "sport": "college",
-    "state": "H1 19:26 left · 0–0"
+    "state": "H1 12:27 left · Pepperdine 15–10 Quinnipiac"
    },
    {
     "game": "Bucknell @ Hofstra (CBB)",
     "sport": "college",
-    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+    "state": "H1 11:52 left · Bucknell 11–10 Hofstra"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -22221,13 +22221,13 @@
    ],
    "trendingDown": [
     {
-     "context": "Carded College Action YELLOW ML (upset alert capped the light; GW 11-2) — flipped: led 21–17 at H1 11:59, now down 10 late H1. Upset script live; no final read.",
+     "context": "Carded College Action YELLOW ML (upset alert capped the light; GW 11-2) — down 9 at the half after leading 21–17 early. Upset script live; no final read.",
      "game": "Utah State @ George Washington",
      "player": "Utah State Aggies",
      "prop": "Moneyline -433 (YELLOW)",
      "section": "College Action",
      "sport": "college",
-     "stat": "Trailing 28–38 · H1 5:09 left",
+     "stat": "Trailing 36–45 · halftime",
      "team": "USU"
     },
     {
@@ -22293,20 +22293,20 @@
    ],
    "trendingUp": [
     {
-     "context": "Carded College Action YELLOW over. Pace still well above the line (66 in ~15 min) and GW is not dragging tempo down (the pregame kill condition) — pace only, second half remains.",
+     "context": "Carded College Action YELLOW over. 81 at the half — needs 76 in H2, pace still above the line and GW is not dragging tempo down (the pregame kill condition) — pace only, second half remains.",
      "game": "Utah State @ George Washington",
-     "pct": 42,
+     "pct": 52,
      "player": "Over 156.5",
      "prop": "Total Over 156.5 (YELLOW)",
      "section": "College Action",
      "sport": "college",
-     "stat": "66 pts · H1 5:09 left",
+     "stat": "81 pts · halftime",
      "team": "Utah State @ George Washington"
     }
    ]
   },
-  "source": "Sportradar/search live at ~7:05 PM ET check: George Washington 38–28 Utah State, H1 5:09 left (66 pts — Over 156.5 pace still well above line; ML leader flipped to GW by 10). 7:00 PM ET tips just underway/feed created 0–0: NBA PHI @ CHA, NYK @ CLE, SAC @ ORL; NHL STL @ FLA, CBJ @ PHI; CBB Quinnipiac @ Pepperdine live H1 19:26 0–0, Bucknell @ Hofstra + Queens @ West Georgia at tip. MNF inactives official ~6:58 PM ET: DeVito + Douglas ACTIVE as projected (just-injured cap stands, no GREEN restored), Henderson/Maye out, KC Butker/Moore/Norman-Lott/Eason inactive — no carded leg newly dead. Prior FTs unchanged. Pending: POR @ BKN, CHI @ MIA 7:30 PM ET; PHX @ MIN, MEM @ NOP, MIL @ SAS 8:00 PM ET; MNF 8:15 PM ET; UTA @ VAN 9:00 PM ET; IND @ LAL, CAR @ VGK 10:00 PM ET; DEN @ LAC 10:30 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 6:31 PM ET Ice lock + MNF inactives above; dead reads labeled dead.",
-  "updatedAt": "2026-12-21T19:04:47-05:00"
+  "source": "Sportradar/search live at ~7:20 PM ET check: George Washington 45–36 Utah State, halftime (81 pts — Over 156.5 needs 76 in H2, pace still above line; ML leader GW by 9). NBA Q1: PHI 18–12 CHA (7:11 left), CLE 19–7 NYK (7:01), ORL 21–10 SAC (6:33). NHL P1: STL 1–0 FLA (12:50 left), PHI 1–0 CBJ (12:47). CBB H1: Pepperdine 15–10 Quinnipiac (12:27 left), Bucknell 11–10 Hofstra (11:52); Queens @ West Georgia tipped 7:00 PM ET, no verified score captured this check. MNF inactives official ~6:58 PM ET: DeVito + Douglas ACTIVE as projected (just-injured cap stands, no GREEN restored), Henderson/Maye out, KC Butker/Moore/Norman-Lott/Eason inactive — no carded leg newly dead. Prior FTs unchanged. Pending: POR @ BKN, CHI @ MIA 7:30 PM ET; PHX @ MIN, MEM @ NOP, MIL @ SAS 8:00 PM ET; MNF 8:15 PM ET; UTA @ VAN 9:00 PM ET; IND @ LAL, CAR @ VGK 10:00 PM ET; DEN @ LAC 10:30 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 6:31 PM ET Ice lock + MNF inactives above; dead reads labeled dead.",
+  "updatedAt": "2026-12-21T19:20:56-05:00"
  },
  "soccer": {
   "assists": [
@@ -24512,5 +24512,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T19:09:16.367078-05:00"
+ "updatedAt": "2026-12-21T19:21:05.244956-05:00"
 }
