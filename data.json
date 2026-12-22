@@ -8843,8 +8843,8 @@
    ],
    "games": {
     "CAR@VGK": "FUT",
-    "CBJ@PHI": "PRE",
-    "STL@FLA": "PRE",
+    "CBJ@PHI": "LIVE",
+    "STL@FLA": "LIVE",
     "UTA@VAN": "FUT",
     "WSH@TOR": "OFF"
    },
@@ -8980,7 +8980,7 @@
      "g": "STL@FLA",
      "goals": 12,
      "gp": 37,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 12 · GP 37 · scored in 27% of games · L10 3 · 2.19 SOG/gm (≥2 SOG in 57% of games) · sh 14.8% · +275 Hard Rock (Dec 21 pull)",
@@ -9043,7 +9043,7 @@
      "g": "STL@FLA",
      "goals": 12,
      "gp": 37,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 12 · GP 37 · scored in 24% of games · L10 3 · 2.35 SOG/gm (≥2 SOG in 62% of games) · sh 13.8% · +275 Hard Rock (Dec 21 pull)",
@@ -9106,7 +9106,7 @@
      "g": "STL@FLA",
      "goals": 9,
      "gp": 37,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 9 · GP 37 · scored in 22% of games · L10 4 · 1.68 SOG/gm (≥2 SOG in 46% of games) · sh 14.5% · +300 Hard Rock (Dec 21 pull)",
@@ -9127,7 +9127,7 @@
      "g": "CBJ@PHI",
      "goals": 8,
      "gp": 38,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 8 · GP 38 · scored in 21% of games · L10 3 · 1.58 SOG/gm (≥2 SOG in 45% of games) · sh 13.3% · +325 Hard Rock (Dec 21 pull)",
@@ -9190,7 +9190,7 @@
      "g": "CBJ@PHI",
      "goals": 7,
      "gp": 34,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 7 · GP 34 · scored in 21% of games · L10 2 · 1.29 SOG/gm (≥2 SOG in 41% of games) · sh 15.9% · +375 Hard Rock (Dec 21 pull) · ⚠️ sh% 15.9% vs 5.9% last season — hot shooting, may not hold",
@@ -9211,7 +9211,7 @@
      "g": "STL@FLA",
      "goals": 7,
      "gp": 35,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 7 · GP 35 · scored in 20% of games · L10 2 · 1.29 SOG/gm (≥2 SOG in 46% of games) · sh 15.6% · +275 Hard Rock (Dec 21 pull)",
@@ -9232,7 +9232,7 @@
      "g": "STL@FLA",
      "goals": 10,
      "gp": 35,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 10 · GP 35 · scored in 20% of games · L10 2 · 2.40 SOG/gm (≥2 SOG in 60% of games) · sh 11.9% · +275 Hard Rock (Dec 21 pull)",
@@ -11303,7 +11303,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 817,
+  "buildNumber": 818,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Tommy DeVito / DeMario Douglas (injuryWatch)",
@@ -11334,7 +11334,7 @@
   "labRows": 0,
   "lockNote": "Standing primary (volume legs only, no TD leg): T. Kelce rec yards o45.5 + H. Henry receptions o2.5 + R. Stevenson receptions o3.5 + P. Mahomes pass yards o234.5 = <b>+1432</b>, joint 0.706 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "0 of 1",
-  "releaseNotes": "Smackers Live updated — 14 hit, 2 trending up, 6 trending down, 19 off-radar. As of ~6:49 PM ET check — Utah State 21–17 @ George Washington, H1 11:59 left (ML + Over 156.5 pacing up); all earlier carded games FT; evening NBA/NHL + CBB 7:00 PM ET, MNF NE @ KC 8:15 PM ET",
+  "releaseNotes": "Smackers Live updated — 14 hit, 1 trending up, 7 trending down, 19 off-radar. As of ~7:05 PM ET check — George Washington 38–28 Utah State, H1 5:09 left (carded ML flipped down, Over 156.5 still pacing up); 7:00 PM ET NBA/NHL/CBB just tipped; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -21760,13 +21760,13 @@
   "today": "2026-12-21"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~6:49 PM ET check — Utah State 21–17 @ George Washington, H1 11:59 left (ML + Over 156.5 pacing up); all earlier carded games FT; evening NBA/NHL + CBB 7:00 PM ET, MNF NE @ KC 8:15 PM ET",
+  "asOfLabel": "As of ~7:05 PM ET check — George Washington 38–28 Utah State, H1 5:09 left (carded ML flipped down, Over 156.5 still pacing up); 7:00 PM ET NBA/NHL/CBB just tipped; MNF NE @ KC 8:15 PM ET, DeVito + Douglas officially active",
   "counts": {
    "hit": 14,
    "offRadar": 19,
    "overperforming": 2,
-   "trendingDown": 6,
-   "trendingUp": 2
+   "trendingDown": 7,
+   "trendingUp": 1
   },
   "date": "2026-12-21",
   "games": [
@@ -21823,7 +21823,42 @@
    {
     "game": "Utah State @ George Washington (CBB)",
     "sport": "college",
-    "state": "H1 11:59 left · Utah State 21–17 George Washington"
+    "state": "H1 5:09 left · George Washington 38–28 Utah State"
+   },
+   {
+    "game": "PHI @ CHA",
+    "sport": "nba",
+    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+   },
+   {
+    "game": "NYK @ CLE",
+    "sport": "nba",
+    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+   },
+   {
+    "game": "SAC @ ORL",
+    "sport": "nba",
+    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
+   },
+   {
+    "game": "STL @ FLA",
+    "sport": "hockey",
+    "state": "Just dropped 7:00 PM ET · feed 0–0 at check"
+   },
+   {
+    "game": "CBJ @ PHI",
+    "sport": "hockey",
+    "state": "Just dropped 7:00 PM ET · feed 0–0 at check"
+   },
+   {
+    "game": "Quinnipiac @ Pepperdine (CBB)",
+    "sport": "college",
+    "state": "H1 19:26 left · 0–0"
+   },
+   {
+    "game": "Bucknell @ Hofstra (CBB)",
+    "sport": "college",
+    "state": "Just tipped 7:00 PM ET · feed 0–0 at check"
    }
   ],
   "note": "Quarter/period check board. College/soccer leans are game-outcome only (no player props carded); pct omitted where no carded line applies. Off-radar = verified NOT in today's data.json pregame pool. Soccer tiers are analyst estimates, not calibrated.",
@@ -22186,6 +22221,16 @@
    ],
    "trendingDown": [
     {
+     "context": "Carded College Action YELLOW ML (upset alert capped the light; GW 11-2) — flipped: led 21–17 at H1 11:59, now down 10 late H1. Upset script live; no final read.",
+     "game": "Utah State @ George Washington",
+     "player": "Utah State Aggies",
+     "prop": "Moneyline -433 (YELLOW)",
+     "section": "College Action",
+     "sport": "college",
+     "stat": "Trailing 28–38 · H1 5:09 left",
+     "team": "USU"
+    },
+    {
      "context": "Carded BTTS LEAN NO killed early; the Overs side of the same card cashed. Analyst tier only.",
      "game": "Rio Ave vs Benfica",
      "player": "BTTS No",
@@ -22248,30 +22293,20 @@
    ],
    "trendingUp": [
     {
-     "context": "Carded College Action YELLOW ML (upset alert capped the light; GW 11-2). Early lead only — no final read, dog still within one/two possessions.",
+     "context": "Carded College Action YELLOW over. Pace still well above the line (66 in ~15 min) and GW is not dragging tempo down (the pregame kill condition) — pace only, second half remains.",
      "game": "Utah State @ George Washington",
-     "player": "Utah State Aggies",
-     "prop": "Moneyline -433 (YELLOW)",
-     "section": "College Action",
-     "sport": "college",
-     "stat": "Leading 21–17 · H1 11:59 left",
-     "team": "USU"
-    },
-    {
-     "context": "Carded College Action YELLOW over. Early pace is well above the line and GW is not dragging tempo down so far (the pregame kill condition) — pace only, most of the game remains.",
-     "game": "Utah State @ George Washington",
-     "pct": 24,
+     "pct": 42,
      "player": "Over 156.5",
      "prop": "Total Over 156.5 (YELLOW)",
      "section": "College Action",
      "sport": "college",
-     "stat": "38 pts in ~8 min · H1 11:59 left",
+     "stat": "66 pts · H1 5:09 left",
      "team": "Utah State @ George Washington"
     }
    ]
   },
-  "source": "Sportradar/search live at ~6:49 PM ET check: Utah State 21–17 George Washington, H1 11:59 left (38 pts in ~8 min — Over 156.5 pace well above line; ML leader by 4). Prior FTs unchanged: Texas State 65–17 WMU, UIC 71–49 @ Missouri State, Merrimack 72–56 @ Maine, Famalicão 3–4 Porto, Athletic 2–1 Betis, Chelsea 0–2 Villa, WSH 3–0 @ TOR, Rio Ave 2–5 Benfica, Trabzonspor 0–1 Kocaelispor, App State 45–10 MTSU. Pending: Bucknell @ Hofstra, Queens @ West Georgia, Quinnipiac @ Pepperdine CBB 7:00 PM ET; evening NBA/NHL from 7:00 PM ET; MNF NE @ KC 8:15 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 6:31 PM ET Ice lock; dead reads labeled dead.",
-  "updatedAt": "2026-12-21T18:49:47-05:00"
+  "source": "Sportradar/search live at ~7:05 PM ET check: George Washington 38–28 Utah State, H1 5:09 left (66 pts — Over 156.5 pace still well above line; ML leader flipped to GW by 10). 7:00 PM ET tips just underway/feed created 0–0: NBA PHI @ CHA, NYK @ CLE, SAC @ ORL; NHL STL @ FLA, CBJ @ PHI; CBB Quinnipiac @ Pepperdine live H1 19:26 0–0, Bucknell @ Hofstra + Queens @ West Georgia at tip. MNF inactives official ~6:58 PM ET: DeVito + Douglas ACTIVE as projected (just-injured cap stands, no GREEN restored), Henderson/Maye out, KC Butker/Moore/Norman-Lott/Eason inactive — no carded leg newly dead. Prior FTs unchanged. Pending: POR @ BKN, CHI @ MIA 7:30 PM ET; PHX @ MIN, MEM @ NOP, MIL @ SAS 8:00 PM ET; MNF 8:15 PM ET; UTA @ VAN 9:00 PM ET; IND @ LAL, CAR @ VGK 10:00 PM ET; DEN @ LAC 10:30 PM ET. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current through 6:31 PM ET Ice lock + MNF inactives above; dead reads labeled dead.",
+  "updatedAt": "2026-12-21T19:04:47-05:00"
  },
  "soccer": {
   "assists": [
@@ -24477,5 +24512,5 @@
    "mean 312.3 vs book o234.5 (ratio 1.33) · fair_p re-priced at HR 12/21 line · price-needed −261 (+20% edge) · faces #15 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-21T19:01:53.453304-05:00"
+ "updatedAt": "2026-12-21T19:09:16.367078-05:00"
 }
