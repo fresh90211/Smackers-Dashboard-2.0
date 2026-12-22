@@ -6951,6 +6951,7 @@
   ]
  ],
  "flags": [
+  "🔄 Dec 22 soccer scout injury pass: absences already built into today's analyst tiers at write time — Maxi Araujo suspended (Sporting), Sutalo/Przyborek out + Doekhi major doubt (Lazio defence), Carlos Augusto out (Inter), Garcia/Salazar ACL out (Estoril); just-returned caps on Thuram/Calhanoglu (no GREEN/fire). No prior-day soccer reads carried; no stale STRONG standing. Analyst estimates only, no model re-run (no soccer engine). | 1:04 PM ET lock: Braga confirmed XI — Barisic+Lagerbielke out, Barcia+Bajrami CBs, Navarro starts, Pau Victor+Horta start; Viseu Luis Silva suspended. LEAN BTTS firmer, Braga win-by-2 weak LEAN softer; no STRONG downgraded, analyst tiers verbatim, no model re-run.",
   "LAC: pipeline QB D. Uiagalelei → verified starter Justin Herbert.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "PIT: pipeline QB A. Rodgers → verified starter Mason Rudolph.",
@@ -9899,6 +9900,16 @@
     "label": "Soccer",
     "rows": [
      {
+      "affects": "Braga-Viseu BTTS / win-by-2 / scorer reads Adjustment applied in this push: Confirmed XI: Barcia+Bajrami at CB, Navarro up top, Pau Victor+Horta start; Viseu captain Luis Silva suspended. BTTS LEAN firmer, win LEAN stands, win-by-2 weak LEAN softer.",
+      "answer": "Locked — confirmed XI",
+      "changed": "LEAN BTTS firmer; Braga win LEAN stands; win-by-2 weak LEAN softer",
+      "detail": "Also out: Niakate, Wind, Marques (Braga); Brau (Viseu)",
+      "game": "SC Braga vs Academico Viseu 1:45 PM ET",
+      "player": "Barisic / Lagerbielke (Braga), Luis Silva (Viseu)",
+      "status": "CONFIRMED XI 1:01 PM ET: Braga CB pairing out, Barcia+Bajrami start, Navarro up top, Pau Victor+Horta start; Viseu captain Luis Silva suspended, Clovis+Ewerton start",
+      "team": "SC Braga / Academico Viseu"
+     },
+     {
       "affects": "Sporting STRONG win / win-by-2 LEAN",
       "answer": "Verify XI ~2:45 PM ET",
       "changed": "Suarez fire stands; creator downgrade noted",
@@ -9941,14 +9952,22 @@
     ]
    }
   },
-  "updatedAt": "2026-12-22T05:00:00-05:00"
+  "updatedAt": "2026-12-22T13:04:00-05:00"
  },
  "lab": [],
  "meta": {
-  "buildNumber": 844,
+  "buildNumber": 845,
+  "dynamicAdjustments": {
+   "applied": [
+    "annotate:Adrian Barisic / Gustaf Lagerbielke (injuryWatch)"
+   ],
+   "date": "2026-12-22",
+   "summary": "Dec 22 soccer scout injury pass: absences already built into today's analyst tiers at write time — Maxi Araujo suspended (Sporting), Sutalo/Przyborek out + Doekhi major doubt (Lazio defence), Carlos Augusto out (Inter), Garcia/Salazar ACL out (Estoril); just-returned caps on Thuram/Calhanoglu (no GREEN/fire). No prior-day soccer reads carried; no stale STRONG standing. Analyst estimates only, no model re-run (no soccer engine). | 1:04 PM ET lock: Braga confirmed XI — Barisic+Lagerbielke out, Barcia+Bajrami CBs, Navarro starts, Pau Victor+Horta start; Viseu Luis Silva suspended. LEAN BTTS firmer, Braga win-by-2 weak LEAN softer; no STRONG downgraded, analyst tiers verbatim, no model re-run.",
+   "updatedAt": "2026-12-22T13:04:00-05:00"
+  },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 0 hit, 1 trending up, 1 trending down, 0 off-radar. As of ~1:00 PM ET check — both noon College Action CBB games at halftime; soccer kicks off 1:45 PM ET",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 5 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -20735,5 +20754,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T13:01:00.976473-05:00"
+ "updatedAt": "2026-12-22T13:07:41.646658-05:00"
 }
