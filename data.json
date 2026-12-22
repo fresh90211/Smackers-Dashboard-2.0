@@ -289,6 +289,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-22",
+      "games": 3,
+      "label": "Dec 22, 2026",
+      "path": "reports/soccer/scout_2026-12-22.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/soccer/scout_2026-12-22.md"
+     },
+     {
       "date": "2026-12-21",
       "games": 5,
       "label": "Dec 21, 2026",
@@ -387,22 +394,651 @@
   "start": "2026-12-09"
  },
  "college": {
+  "analystNote": null,
   "date": "2026-12-22",
-  "generatedAt": null,
+  "generatedAt": "2026-12-22T05:07:54.260503-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
   "sports": {
    "cbb": {
-    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Script conflict, not clean control. William & Mary (8-5) is supposed to lead at home — 20 straight home non-conference wins, 96-87 at Richmond Friday, Brian Carter Jr. 15.2 ppg — but form points the other way: Coastal Carolina (8-6, 2-0 Sun Belt) has won five straight with a +16.8 L5 margin, while the Tribe is 2-3 in its last five at -1.8. Matchup both ways: W&M's 83.9 ppg runs into Coastal allowing 71.7; Coastal's 73.1 ppg runs into W&M allowing 79.8 — the dog's offense gets the softer defense. Season margins +4.1 vs +1.4 are close, and the market is flat at -7.5 (open = now), so no confirmation either way. Availability (unverified, no official college report): Coastal guard DaJohn Craig (5.7 ppg) listed out and Tristan Thompson (8.1 ppg), Jaevian Alston and Bryson Sams questionable per Dec 19 unofficial notes; no W&M statuses returned. The over-productivity angle fails verification — Coastal at 73.1 ppg does not clear the 78 both-offenses bar, and combined scoring averages 157.0 against a 158.5 total. 🔺 UPSET ALERT stays live on form, capped by Coastal's questionable depth.",
+      "angles": [
+       {
+        "reason": "William & Mary Tribe favored by 7.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "total 158.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Coastal Carolina Chanticleers +7.5 live dog: dog record 8-6 vs fav 8-5",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "CCU",
+       "form": {
+        "games": 14,
+        "l5": "5-0",
+        "l5_margin": 16.8,
+        "margin": 1.4,
+        "opp_ppg": 71.7,
+        "ppg": 73.1
+       },
+       "id": "324",
+       "name": "Coastal Carolina Chanticleers",
+       "rank": null,
+       "record": "8-6",
+       "win_pct": 0.5714285714285714
+      },
+      "book": "Draft Kings",
+      "dog": "Coastal Carolina Chanticleers",
+      "favorite": "William & Mary Tribe",
+      "group": "50",
+      "home": {
+       "abbr": "W&M",
+       "form": {
+        "games": 13,
+        "l5": "2-3",
+        "l5_margin": -1.8,
+        "margin": 4.1,
+        "opp_ppg": 79.8,
+        "ppg": 83.9
+       },
+       "id": "2729",
+       "name": "William & Mary Tribe",
+       "rank": null,
+       "record": "8-5",
+       "win_pct": 0.6153846153846154
+      },
+      "id": "401918460",
+      "kill": "Thompson plus another questionable Coastal guard ruled out kills the spread lean (thin rotation vs W&M's pace); W&M steaming past -9.5 would say the market knows availability we don't — pass. Verified full-strength Coastal upgrades the upset look.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Coastal Carolina Chanticleers +7.5",
+        "why": "🔺 Upset alert: five straight wins, +16.8 L5 margin vs W&M's -1.8, and Coastal's offense draws the softer defense (79.8 allowed); capped by W&M's 20-game home non-conference streak and Coastal's questionable guards"
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "William & Mary Tribe -301 — no lean",
+        "why": "Control price without a control profile: the favorite is the colder team by L5 form and margin. Pass."
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over 158.5 — no lean",
+        "why": "Over-productivity fails the both-offenses check (Coastal 73.1 ppg) and combined scoring sits below the number. Pass."
+       }
+      ],
+      "matchup_notes": [
+       "William & Mary Tribe 83.9 ppg vs Coastal Carolina Chanticleers allowing 71.7",
+       "Coastal Carolina Chanticleers 73.1 ppg vs William & Mary Tribe allowing 79.8",
+       "season margin William & Mary Tribe +4.1 vs Coastal Carolina Chanticleers +1.4"
+      ],
+      "ml_away": "+242",
+      "ml_home": "-301",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 7.5,
+      "spread_home": -7.5,
+      "spread_open_home": -7.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "12:00 PM ET",
+      "tip_iso": "2026-12-22T12:00:00-05:00",
+      "total": 158.5,
+      "venue": "Kaplan Arena"
+     },
+     {
+      "analysis": "Cleanest CBB script on the board. Tennessee Tech (11-3, 2-0 SoCon, 7-0 at home) has scored 100+ in four straight, won 109-57 at The Citadel Saturday, and carries a +19.9 season margin (+18.2 L5) behind Caleb Sanders (18.9 ppg). Mercer (7-7, 2-0 SoCon) is a real conference opponent — KJ LaMonte 15.6, Shane Cherry 13.9 off the bench — but its profile is break-even (-0.8 margin, -5.8 L5 margin despite 3-2) and it now has to keep up in Cookeville. Matchup both ways: Tech's 100.1 ppg vs Mercer allowing 79.6 is the mismatch; Mercer's 78.8 vs Tech allowing 80.2 says the Bears can score enough to matter for the total, not enough to control the game. Market moved -11.5 to -12.5 toward Tech (1 pt, mild agreement). Availability: no player statuses returned for either team in the latest check — labeled unverified, no landmine reported. Over-productivity verifies on paper (100.1 and 78.8, both clear 78) but 178.5 is an extreme number and Mercer clears the bar by less than a point.",
+      "angles": [
+       {
+        "reason": "Tennessee Tech Golden Eagles favored by 12.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Tennessee Tech Golden Eagles (11-3) vs Mercer Bears (7-7)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Tennessee Tech Golden Eagles +19.9 vs Mercer Bears -0.8",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 178.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       }
+      ],
+      "away": {
+       "abbr": "MER",
+       "form": {
+        "games": 14,
+        "l5": "3-2",
+        "l5_margin": -5.8,
+        "margin": -0.8,
+        "opp_ppg": 79.6,
+        "ppg": 78.8
+       },
+       "id": "2382",
+       "name": "Mercer Bears",
+       "rank": null,
+       "record": "7-7",
+       "win_pct": 0.5
+      },
+      "book": "Draft Kings",
+      "dog": "Mercer Bears",
+      "favorite": "Tennessee Tech Golden Eagles",
+      "group": "50",
+      "home": {
+       "abbr": "TNTC",
+       "form": {
+        "games": 14,
+        "l5": "4-1",
+        "l5_margin": 18.2,
+        "margin": 19.9,
+        "opp_ppg": 80.2,
+        "ppg": 100.1
+       },
+       "id": "2635",
+       "name": "Tennessee Tech Golden Eagles",
+       "rank": null,
+       "record": "11-3",
+       "win_pct": 0.7857142857142857
+      },
+      "id": "401911831",
+      "kill": "Sanders ruled out/limited pregame kills the GREEN (downgrade to YELLOW at best, rebuilt around Green/Mosquera); Mercer slowing tempo and keeping the first 10 minutes in the half-court kills the over. Line steaming past -15.5 leaves the control band — pass the spread.",
+      "leans": [
+       {
+        "light": "GREEN",
+        "market": "Moneyline",
+        "pick": "Tennessee Tech Golden Eagles -890",
+        "why": "Script verified both ways: 100.1 ppg, +19.9 margin, 7-0 at home, four straight 100+ games vs a break-even Mercer profile; market agrees. Price is heavy — conviction light, not a value claim"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Tennessee Tech Golden Eagles -12.5",
+        "why": "Same script at a workable number; capped by Mercer being a live 2-0 SoCon team that can score (78.8 ppg) into Tech's 80.2-allowed defense — backdoor risk"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 178.5",
+        "why": "Both offenses clear 78 and both defenses allow ~80; capped by how extreme 178.5 is and Mercer clearing the productivity bar by under a point"
+       }
+      ],
+      "matchup_notes": [
+       "Tennessee Tech Golden Eagles 100.1 ppg vs Mercer Bears allowing 79.6",
+       "Mercer Bears 78.8 ppg vs Tennessee Tech Golden Eagles allowing 80.2",
+       "season margin Tennessee Tech Golden Eagles +19.9 vs Mercer Bears -0.8"
+      ],
+      "ml_away": "+640",
+      "ml_home": "-890",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 12.5,
+      "spread_home": -12.5,
+      "spread_open_home": -11.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "7:30 PM ET",
+      "tip_iso": "2026-12-22T19:30:00-05:00",
+      "total": 178.5,
+      "venue": "Hooper Eblen Center"
+     },
+     {
+      "analysis": "Over-productivity angle dies in verification; the game is really about one unverified absence. IU Indianapolis (7-6, 6-0 at home) scores 81.8 ppg and Charleston Southern (7-7) 79.5, so both clear 78 on paper — but the efficiency profile says otherwise: Charleston Southern's defense ranks near the top nationally in effective-FG% defense and suppresses three-point rate, while IU Indy shoots 42.0% overall and 31.7% from three on heavy volume. Combined scoring averages 161.3 against a 162.5 total, and both defenses (74.7 / 76.9 allowed) are better than the total implies. Script: IU Indy is the home side with the streak (seven straight home wins reported), Charleston Southern is 1-6/2-6 away from home, and the market moved -3.5 to -4.5 toward IU Indy — the screen's upset alert is weak on the road split. Availability is the open question: IU Indy's top scorer Billy Smith (14.3 ppg) and Peyton Heiss (9.5 ppg) missed Thursday's Judson game and their status for today is unverified in reporting checked this morning; no Charleston Southern statuses listed. Anthony Ruffolo (21.0 ppg) is the Bucs' engine. With Smith unknown, no ML lean — the total is the cleaner expression either way.",
+      "angles": [
+       {
+        "reason": "total 162.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Charleston Southern Buccaneers +4.5 live dog: dog record 7-7 vs fav 7-6",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "CHSO",
+       "form": {
+        "games": 14,
+        "l5": "3-2",
+        "l5_margin": 14.2,
+        "margin": 4.8,
+        "opp_ppg": 74.7,
+        "ppg": 79.5
+       },
+       "id": "2127",
+       "name": "Charleston Southern Buccaneers",
+       "rank": null,
+       "record": "7-7",
+       "win_pct": 0.5
+      },
+      "book": "Draft Kings",
+      "dog": "Charleston Southern Buccaneers",
+      "favorite": "IU Indianapolis Jaguars",
+      "group": "50",
+      "home": {
+       "abbr": "IUIN",
+       "form": {
+        "games": 13,
+        "l5": "3-2",
+        "l5_margin": 9.8,
+        "margin": 4.9,
+        "opp_ppg": 76.9,
+        "ppg": 81.8
+       },
+       "id": "85",
+       "name": "IU Indianapolis Jaguars",
+       "rank": null,
+       "record": "7-6",
+       "win_pct": 0.5384615384615384
+      },
+      "id": "401911387",
+      "kill": "Smith confirmed in and full-go reopens an IU Indy ML look (YELLOW) and softens the under; Smith confirmed out kills any ML thought and strengthens the under. Charleston Southern hitting early threes at volume kills the under — its 11+ threes/game is the variance path.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 162.5",
+        "why": "Over angle fails efficiency verification: Charleston Southern's eFG%/three-point-rate defense vs IU Indy's 42.0%/31.7% shooting, combined scoring below the number; Smith's unverified status only helps the under"
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "IU Indianapolis Jaguars -169 — no lean",
+        "why": "Home script (6-0 at home vs 1-6 road dog) capped by top scorer Billy Smith's unverified status — if he's out, this price is wrong. Shown so the screen is auditable"
+       }
+      ],
+      "matchup_notes": [
+       "IU Indianapolis Jaguars 81.8 ppg vs Charleston Southern Buccaneers allowing 74.7",
+       "Charleston Southern Buccaneers 79.5 ppg vs IU Indianapolis Jaguars allowing 76.9",
+       "season margin IU Indianapolis Jaguars +4.9 vs Charleston Southern Buccaneers +4.8"
+      ],
+      "ml_away": "+139",
+      "ml_home": "-169",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 4.5,
+      "spread_home": -4.5,
+      "spread_open_home": -3.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "12:00 PM ET",
+      "tip_iso": "2026-12-22T12:00:00-05:00",
+      "total": 162.5,
+      "venue": "The Jungle"
+     },
+     {
+      "analysis": "Verified mismatch, unusable moneyline. Rice (9-4) hosts a Texas Southern team that is 1-11, 0-9 on the road, on a nine-game losing streak, and lost 102-55 at Texas State Saturday. Matchup both ways: Rice's 82.9 ppg (Jaxson Thompson 16.4, Jacob Dar 15.2/7.6) vs Texas Southern allowing 89.3 is the game; Texas Southern's 69.3 ppg vs Rice allowing 75.9, with Karris Bilal (19.2 ppg) carrying a thin roster that only recently added mid-December depth. Season margins +7.0 vs -20.0, L5 margins +8.4 vs -23.6. Market moved -14.5 to -15.5 toward Rice. Availability: no player statuses returned for either team — labeled unverified; Dar has played 10 of 13, so his minutes are worth a pregame check. At -1360 the ML is past usefulness even inside the control band; the spread is the honest expression, capped by holiday-week backdoor/garbage-time risk and Bilal's solo scoring. Total 154.5 sits between combined scoring (152.2) and combined allowed (165.2) — no read.",
+      "angles": [
+       {
+        "reason": "Rice Owls favored by 15.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Rice Owls (9-4) vs Texas Southern Tigers (1-11)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Rice Owls +7.0 vs Texas Southern Tigers -20.0",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "TXSO",
+       "form": {
+        "games": 12,
+        "l5": "0-5",
+        "l5_margin": -23.6,
+        "margin": -20.0,
+        "opp_ppg": 89.3,
+        "ppg": 69.3
+       },
+       "id": "2640",
+       "name": "Texas Southern Tigers",
+       "rank": null,
+       "record": "1-11",
+       "win_pct": 0.08333333333333333
+      },
+      "book": "Draft Kings",
+      "dog": "Texas Southern Tigers",
+      "favorite": "Rice Owls",
+      "group": "50",
+      "home": {
+       "abbr": "RICE",
+       "form": {
+        "games": 13,
+        "l5": "3-2",
+        "l5_margin": 8.4,
+        "margin": 7.0,
+        "opp_ppg": 75.9,
+        "ppg": 82.9
+       },
+       "id": "242",
+       "name": "Rice Owls",
+       "rank": null,
+       "record": "9-4",
+       "win_pct": 0.6923076923076923
+      },
+      "id": "401921103",
+      "kill": "Dar or Thompson ruled out/limited kills the spread lean; Texas Southern's new depth pieces (Freeman/Farmer/Gorecki) showing real rotation competence early downgrades it. Rice coasting with a big first-half lead is the backdoor path — live pass, not a pregame add.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Rice Owls -15.5",
+        "why": "Mismatch verified every way (record, margin gap 27, L5 margin gap 32, 89.3 allowed) and market agrees; capped by backdoor risk laying 15.5 in a holiday matinee"
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "Rice Owls -1360 — no lean",
+        "why": "Script is real, price is not usable. Pass."
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over/Under 154.5 — no lean",
+        "why": "Number sits between combined scoring and combined allowed averages — no verified angle either way. Pass."
+       }
+      ],
+      "matchup_notes": [
+       "Rice Owls 82.9 ppg vs Texas Southern Tigers allowing 89.3",
+       "Texas Southern Tigers 69.3 ppg vs Rice Owls allowing 75.9",
+       "season margin Rice Owls +7.0 vs Texas Southern Tigers -20.0"
+      ],
+      "ml_away": "+890",
+      "ml_home": "-1360",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 15.5,
+      "spread_home": -15.5,
+      "spread_open_home": -14.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "2:00 PM ET",
+      "tip_iso": "2026-12-22T14:00:00-05:00",
+      "total": 154.5,
+      "venue": "Tudor Fieldhouse"
+     },
+     {
+      "analysis": "Defense-led control script with a capped ceiling. Louisiana Tech (9-5) allows 63.1 ppg (23rd nationally) and just held App State 23 points below its average in a 51-47 loss Saturday; Jackson State (2-10) scores 61.7 ppg, has lost seven straight all by double digits, has played every game on the road, and has been outrebounded by double digits in 10 of 12. Matchup both ways: Jackson State's offense vs Tech's defense is a wall (Daeshun Ruffin, last season's 23.3 ppg scorer, is at 9.2 this year); Tech's own 69.1 ppg vs Jackson State allowing 86.9 is where points come from, but Tech's offense just scored 47. Season margins +6.0 vs -25.2; market flat at -13.5. Availability: no fresh statuses returned; stale Dec 15 questionable tags on Tech guards D. Bates/B. Dixon are unverified for today — labeled as such. Combined scoring averages 130.8 against a 135.5 total. Laying 13.5 with a 69-ppg team is the spread trap; the ML and the grind are the expressions.",
+      "angles": [
+       {
+        "reason": "Louisiana Tech Bulldogs favored by 13.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Louisiana Tech Bulldogs (9-5) vs Jackson State Tigers (2-10)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Louisiana Tech Bulldogs +6.0 vs Jackson State Tigers -25.2",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "JKST",
+       "form": {
+        "games": 12,
+        "l5": "0-5",
+        "l5_margin": -29.2,
+        "margin": -25.2,
+        "opp_ppg": 86.9,
+        "ppg": 61.7
+       },
+       "id": "2296",
+       "name": "Jackson State Tigers",
+       "rank": null,
+       "record": "2-10",
+       "win_pct": 0.16666666666666666
+      },
+      "book": "Draft Kings",
+      "dog": "Jackson State Tigers",
+      "favorite": "Louisiana Tech Bulldogs",
+      "group": "50",
+      "home": {
+       "abbr": "LT",
+       "form": {
+        "games": 14,
+        "l5": "4-1",
+        "l5_margin": 7.8,
+        "margin": 6.0,
+        "opp_ppg": 63.1,
+        "ppg": 69.1
+       },
+       "id": "2348",
+       "name": "Louisiana Tech Bulldogs",
+       "rank": null,
+       "record": "9-5",
+       "win_pct": 0.6428571428571429
+      },
+      "id": "401921040",
+      "kill": "Tech's questionable guards confirmed out in numbers downgrades the ML; Jackson State scoring efficiently early (Ruffin revival) kills the under. Tech's offense waking up past 80 kills the under but not the ML.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Louisiana Tech Bulldogs -1040",
+        "why": "Control script verified on defense and opponent collapse (seven straight double-digit losses, all-road schedule); capped by Tech's own 69.1 ppg offense and the heavy price"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 135.5",
+        "why": "Grind profile: Tech allows 63.1, Jackson State scores 61.7, combined scoring 130.8 sits under the number; capped by Jackson State's 86.9-allowed defense letting Tech score above its norm"
+       },
+       {
+        "light": "WATCH",
+        "market": "Spread",
+        "pick": "Louisiana Tech Bulldogs -13.5 — no lean",
+        "why": "A 69.1-ppg favorite laying 13.5 needs near-perfect defense for 40 minutes. Pass."
+       }
+      ],
+      "matchup_notes": [
+       "Louisiana Tech Bulldogs 69.1 ppg vs Jackson State Tigers allowing 86.9",
+       "Jackson State Tigers 61.7 ppg vs Louisiana Tech Bulldogs allowing 63.1",
+       "season margin Louisiana Tech Bulldogs +6.0 vs Jackson State Tigers -25.2"
+      ],
+      "ml_away": "+720",
+      "ml_home": "-1040",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 13.5,
+      "spread_home": -13.5,
+      "spread_open_home": -13.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "3:00 PM ET",
+      "tip_iso": "2026-12-22T15:00:00-05:00",
+      "total": 135.5,
+      "venue": "Thomas Assembly Center"
+     },
+     {
+      "analysis": "Strongest upset alert on the CBB board. Cal State Bakersfield (7-4) brings the better season margin (+8.6 vs +5.7), the better L5 margin (+7.6 vs -1.4), and the game's two best scorers — Kjay Bradley (18.6 ppg, San Diego's leading scorer last season before transferring) and Jaden Alexander (17.5) — into Jenny Craig Pavilion off a 73-59 road win at LMU. San Diego (9-4) is 2-3 in its last five and lost 78-59 at Arizona State Sunday (short rest). Matchup both ways: Bakersfield's 80.7 ppg vs San Diego allowing 68.8 is strength on strength; San Diego's 74.5 ppg vs Bakersfield allowing 72.1 gives the favorite no offensive edge. Market moved -9.5 to -8.5 toward the dog (1 pt, short of the 1.5 signal bar but directionally with the alert). Availability: no injury designations returned for either team — labeled unverified. What keeps this YELLOW not GREEN: the favorite is at home with the better record, Bakersfield's schedule strength behind the +8.6 margin is unverified, and San Diego's defense is the best unit in the game.",
+      "angles": [
+       {
+        "reason": "San Diego Toreros favored by 8.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "Cal State Bakersfield Roadrunners +8.5 live dog: dog record 7-4 vs fav 9-4",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "CSUB",
+       "form": {
+        "games": 11,
+        "l5": "3-2",
+        "l5_margin": 7.6,
+        "margin": 8.6,
+        "opp_ppg": 72.1,
+        "ppg": 80.7
+       },
+       "id": "2934",
+       "name": "Cal State Bakersfield Roadrunners",
+       "rank": null,
+       "record": "7-4",
+       "win_pct": 0.6363636363636364
+      },
+      "book": "Draft Kings",
+      "dog": "Cal State Bakersfield Roadrunners",
+      "favorite": "San Diego Toreros",
+      "group": "50",
+      "home": {
+       "abbr": "USD",
+       "form": {
+        "games": 13,
+        "l5": "2-3",
+        "l5_margin": -1.4,
+        "margin": 5.7,
+        "opp_ppg": 68.8,
+        "ppg": 74.5
+       },
+       "id": "301",
+       "name": "San Diego Toreros",
+       "rank": null,
+       "record": "9-4",
+       "win_pct": 0.6923076923076923
+      },
+      "id": "401917584",
+      "kill": "Bradley or Alexander ruled out/limited kills both upset leans outright; San Diego steaming back past -10.5 would say the market rejects the alert — downgrade to WATCH. Bakersfield leading at the half is script confirmation, not a reason to chase live.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Cal State Bakersfield Roadrunners +8.5",
+        "why": "🔺 Upset alert verified: better margin, better L5 form, two best scorers in the game, market drifting toward the dog, favorite on short rest off a 19-point loss"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Cal State Bakersfield Roadrunners +338",
+        "why": "🔺 Same upset script at dog price — Bradley's return game with Alexander beside him vs a cold favorite; capped by home floor and San Diego's 68.8-allowed defense"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over/Under 146.5 — no lean",
+        "why": "Combined scoring (155.2) says over, San Diego's defense says under — clash, no lean. Pass."
+       }
+      ],
+      "matchup_notes": [
+       "San Diego Toreros 74.5 ppg vs Cal State Bakersfield Roadrunners allowing 72.1",
+       "Cal State Bakersfield Roadrunners 80.7 ppg vs San Diego Toreros allowing 68.8",
+       "season margin San Diego Toreros +5.7 vs Cal State Bakersfield Roadrunners +8.6"
+      ],
+      "ml_away": "+338",
+      "ml_home": "-432",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 8.5,
+      "spread_home": -8.5,
+      "spread_open_home": -9.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "4:00 PM ET",
+      "tip_iso": "2026-12-22T16:00:00-05:00",
+      "total": 146.5,
+      "venue": "Jenny Craig Pavilion"
+     }
+    ],
     "label": "College Basketball",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 22,
+    "screened": 87
    },
    "cfb": {
-    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Radiance Technologies Independence Bowl, Shreveport, neutral site. The 5-point market move (-4.5 to -9.5 toward #22 Washington, 8-4) is verified opt-out news, not noise. Arizona State (6-6) is missing roughly 21 players: top WR Reed Harris (1,332 yards, 13 TDs) declared for the draft and is not expected to play, WR Omarion Miller (525 yards) is confirmed out — together about 60% of ASU's receiving yards — QB Cutter Boley is in the portal (benched; Keene starts), OC Marcus Arroyo was fired with collaborative play-calling for the bowl, and the secondary is down CB Rodney Bimage (injured) and safety Adrian Wilson (portal). ASU's offense rebuilds around RB Cardae Mack with Raiden Vines-Bright (15 catches) as the top healthy receiver — there is no meaningful sample of this passing offense without Harris/Miller (n≈0, labeled as such). Washington has no significant opt-outs per Jedd Fisch; Demond Williams Jr. is intact. Husky absences are depth-level: RBs Quaid Carr/Trey Cooley/Julian McMahan out, DT Derek Colman-Brusa (ankle surgery) out, and captain LB Jacob Manu ruled out this week — the Manu/Colman-Brusa losses are the path for ASU's run-heavy, clock-friendly rebuild to hang around. Total 49.5 is the lowest on the bowl slate: ASU's depletion points under, Washington scoring on a thinned ASU secondary points over — they cancel.",
+      "angles": [
+       {
+        "reason": "Washington Huskies favored by 9.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "#22 Washington Huskies vs unranked Arizona State Sun Devils",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "spread moved 5.0 pts from open (-4.5 → -9.5, home perspective)",
+        "tag": "MARKET_MOVE"
+       }
+      ],
+      "away": {
+       "abbr": "ASU",
+       "form": {},
+       "id": "9",
+       "name": "Arizona State Sun Devils",
+       "rank": null,
+       "record": "6-6",
+       "win_pct": 0.5
+      },
+      "book": "DraftKings",
+      "dog": "Arizona State Sun Devils",
+      "favorite": "Washington Huskies",
+      "group": "80",
+      "home": {
+       "abbr": "WASH",
+       "form": {},
+       "id": "264",
+       "name": "Washington Huskies",
+       "rank": 22,
+       "record": "8-4",
+       "win_pct": 0.6666666666666666
+      },
+      "id": "401874411",
+      "kill": "Demond Williams Jr. a late scratch kills every lean; Harris surprisingly dressing and playing full snaps downgrades GREEN to YELLOW and kills the spread. ASU sustaining long Mack-led drives early kills the spread, leaving ML only.",
+      "leans": [
+       {
+        "light": "GREEN",
+        "market": "Moneyline",
+        "pick": "Washington Huskies -355",
+        "why": "Script verified: intact Washington QB/offense vs an ASU roster missing its top two WRs (~60% of receiving yards), its OC, and secondary starters; 5-point market move in agreement"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Washington Huskies -9.5",
+        "why": "Same script laying 9.5; capped by Manu/Colman-Brusa absences opening ASU's Mack-led run/clock path and bowl variance"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over/Under 49.5 — no lean",
+        "why": "ASU offensive depletion vs Washington scoring on a thinned secondary cancel out at the slate's lowest total. Pass."
+       }
+      ],
+      "matchup_notes": [],
+      "ml_away": "+280",
+      "ml_home": "-355",
+      "neutral": true,
+      "notes": [
+       "Radiance Technologies Independence Bowl"
+      ],
+      "screen_score": 23,
+      "spread": 9.5,
+      "spread_home": -9.5,
+      "spread_open_home": -4.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "8:30 PM ET",
+      "tip_iso": "2026-12-22T20:30:00-05:00",
+      "total": 49.5,
+      "venue": "Independence Stadium"
+     }
+    ],
     "label": "College Football",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 1,
+    "screened": 3
    }
   }
  },
@@ -428,13 +1064,56 @@
     "sport": "nba"
    },
    {
-    "emptyNote": "No soccer games today.",
+    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
     "label": "Soccer",
-    "rows": [],
+    "rows": [
+     {
+      "copy": "Luis Suárez anytime goalscorer (Sporting CP vs Estoril) — 🔥 tier",
+      "fair": null,
+      "game": "Sporting CP vs Estoril",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. ~50–55% — highest-conviction tier",
+      "player": "Luis Suárez",
+      "price": "",
+      "sport": "soccer",
+      "team": "Sporting CP",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Lautaro Martínez anytime goalscorer (Inter vs Lazio) — 🔥 tier",
+      "fair": null,
+      "game": "Inter vs Lazio",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. 40–45% — highest-conviction tier",
+      "player": "Lautaro Martínez",
+      "price": "",
+      "sport": "soccer",
+      "team": "Inter",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Pau Víctor anytime goalscorer (SC Braga vs Académico Viseu) — 🔥 tier",
+      "fair": null,
+      "game": "SC Braga vs Académico Viseu",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. 35–40% — highest-conviction tier",
+      "player": "Pau Víctor",
+      "price": "",
+      "sport": "soccer",
+      "team": "Braga",
+      "tier": "🔥"
+     }
+    ],
     "sport": "soccer"
    }
   ],
-  "totalRows": 0
+  "totalRows": 3
  },
  "deepDives": [
   {
@@ -6255,7 +6934,7 @@
    "bando": {
     "excluded": [
      "7 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
-     "4 STRONG / fire soccer reads have no book price and are excluded from the Bando"
+     "3 STRONG / fire soccer reads have no book price and are excluded from the Bando"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
@@ -9264,15 +9943,61 @@
  },
  "injuryWatch": {
   "date": "2026-12-22",
-  "sports": {},
-  "updatedAt": null
+  "sports": {
+   "soccer": {
+    "label": "Soccer",
+    "rows": [
+     {
+      "affects": "Sporting STRONG win / win-by-2 LEAN",
+      "answer": "Verify XI ~2:45 PM ET",
+      "changed": "Suarez fire stands; creator downgrade noted",
+      "detail": "Debast suspension single-source, unconfirmed",
+      "game": "Sporting CP vs Estoril 3:45 PM ET",
+      "player": "Maxi Araujo / Nuno Santos",
+      "status": "Araujo suspended (started last 5); Santos knee out",
+      "team": "Sporting CP"
+     },
+     {
+      "affects": "Inter LEAN, BTTS STRONG, Over 2.5 STRONG",
+      "answer": "Verify XI ~2:00 PM ET",
+      "changed": "Lazio defence softened in BTTS STRONG read",
+      "detail": "Pedraza/Dele-Bashiru back in full training per latest preview",
+      "game": "Inter vs Lazio 3:00 PM ET",
+      "player": "Sutalo / Doekhi / Zaccagni",
+      "status": "Sutalo + Przyborek out; Doekhi major doubt calf; Zaccagni recovered per latest preview",
+      "team": "Lazio"
+     },
+     {
+      "affects": "Inter scorer board",
+      "answer": "Verify XI ~2:00 PM ET",
+      "changed": "Lautaro top scorer read; Thuram capped 30-35% if starts",
+      "detail": "Just-returned cap: no GREEN/fire for Thuram/Calhanoglu",
+      "game": "Inter vs Lazio 3:00 PM ET",
+      "player": "Thuram / Calhanoglu / Carlos Augusto",
+      "status": "Carlos Augusto out; Thuram/Bastoni returned Friday; Calhanoglu/Zielinski full training, minutes uncertain",
+      "team": "Inter"
+     },
+     {
+      "affects": "Sporting clean-sheet lean",
+      "answer": "Locked — scout",
+      "changed": "Already in LEAN NO BTTS",
+      "detail": "Bottom side, 8 GF in 13",
+      "game": "Sporting CP vs Estoril 3:45 PM ET",
+      "player": "Garcia / Salazar",
+      "status": "Both ACL, long-term out",
+      "team": "Estoril"
+     }
+    ]
+   }
+  },
+  "updatedAt": "2026-12-22T05:00:00-05:00"
  },
  "lab": [],
  "meta": {
-  "buildNumber": 838,
+  "buildNumber": 841,
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Report Cards archive — latest card Dec 21, in the archive at the bottom.",
+  "releaseNotes": "College Action updated — 7 high-conviction college games today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -11791,8 +12516,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 13.26087,
-     "fg3pct": 36.06557250022888,
+     "fg3a": 13.416667,
+     "fg3pct": 35.71428656578064,
      "game": "IND @ LAL",
      "gp": 23,
      "heatingUp": true,
@@ -11870,7 +12595,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "YELLOW",
-     "lightWhy": "13.3 3PA/g; form up (L5 5.2 3PM / 15.0 3PA vs season 4.8 / 13.3)",
+     "lightWhy": "13.4 3PA/g; form up (L5 5.2 3PM / 15.0 3PA vs season 4.8 / 13.4)",
      "player": "Luka Doncic",
      "priceNeeded": "−119",
      "rate": 4.78,
@@ -11884,8 +12609,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.535714,
-     "fg3pct": 38.86255919933319,
+     "fg3a": 7.5172415,
+     "fg3pct": 38.99082541465759,
      "game": "POR @ BKN",
      "gp": 28,
      "heatingUp": true,
@@ -11969,8 +12694,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 9.615385,
-     "fg3pct": 43.59999895095825,
+     "fg3a": 9.592592,
+     "fg3pct": 44.78764533996582,
      "game": "SAC @ ORL",
      "gp": 26,
      "heatingUp": true,
@@ -12149,8 +12874,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 5.1,
-     "fg3a": 9.590909,
-     "fg3pct": 36.49289011955261,
+     "fg3a": 9.608696,
+     "fg3pct": 37.55656182765961,
      "game": "PHX @ MIN",
      "gp": 22,
      "heatingUp": true,
@@ -12234,8 +12959,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 6.4827585,
-     "fg3pct": 39.89361822605133,
+     "fg3a": 6.5,
+     "fg3pct": 40.512821078300476,
      "game": "MEM @ NOP",
      "gp": 29,
      "heatingUp": true,
@@ -12304,7 +13029,7 @@
       }
      ],
      "lastGame": "2026-12-20",
-     "light": "YELLOW",
+     "light": "GREEN",
      "lightWhy": "6.5 3PA/g; form up (L5 4.0 3PM / 9.0 3PA vs season 2.6 / 6.5); teammate OUT: Tyler Burton, Ty Jerome",
      "player": "Cedric Coward",
      "priceNeeded": "+168",
@@ -12388,8 +13113,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 7.321429,
-     "fg3pct": 36.097562313079834,
+     "fg3a": 7.37931,
+     "fg3pct": 35.514017939567566,
      "game": "NYK @ CLE",
      "gp": 28,
      "heatingUp": true,
@@ -12451,7 +13176,7 @@
      ],
      "lastGame": "2026-12-20",
      "light": "GREEN",
-     "lightWhy": "7.3 3PA/g; form up (L5 3.6 3PM / 8.0 3PA vs season 2.6 / 7.3); teammate OUT: Lonzo Ball, Nae'Qwan Tomlin",
+     "lightWhy": "7.4 3PA/g; form up (L5 3.6 3PM / 8.0 3PA vs season 2.6 / 7.4); teammate OUT: Lonzo Ball, Nae'Qwan Tomlin",
      "player": "Donovan Mitchell",
      "priceNeeded": "+273",
      "rate": 2.64,
@@ -12465,8 +13190,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 5.32,
-     "fg3pct": 33.834585547447205,
+     "fg3a": 5.5,
+     "fg3pct": 34.26573574542999,
      "game": "IND @ LAL",
      "gp": 25,
      "heatingUp": true,
@@ -12528,7 +13253,7 @@
      ],
      "lastGame": "2026-12-20",
      "light": "YELLOW",
-     "lightWhy": "5.3 3PA/g; form up (L5 3.4 3PM / 6.8 3PA vs season 1.8 / 5.3); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "5.5 3PA/g; form up (L5 3.4 3PM / 6.8 3PA vs season 1.8 / 5.5); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Aaron Nesmith",
      "priceNeeded": "+275",
      "rate": 1.8,
@@ -12542,8 +13267,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 8.925926,
-     "fg3pct": 40.24896323680878,
+     "fg3a": 8.892858,
+     "fg3pct": 40.56224822998047,
      "game": "CHI @ MIA",
      "gp": 27,
      "heatingUp": false,
@@ -12635,8 +13360,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 6.3636365,
-     "fg3pct": 34.285715222358704,
+     "fg3a": 6.478261,
+     "fg3pct": 34.228187799453735,
      "game": "NYK @ CLE",
      "gp": 22,
      "heatingUp": true,
@@ -12706,7 +13431,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "YELLOW",
-     "lightWhy": "6.4 3PA/g; form up (L5 3.4 3PM / 8.4 3PA vs season 2.2 / 6.4); teammate OUT: Jalen Brunson, Miles McBride, Landry Shamet; soft opp defense (scout 🎯)",
+     "lightWhy": "6.5 3PA/g; form up (L5 3.4 3PM / 8.4 3PA vs season 2.2 / 6.5); teammate OUT: Jalen Brunson, Miles McBride, Landry Shamet; soft opp defense (scout 🎯)",
      "player": "OG Anunoby",
      "priceNeeded": "+277",
      "rate": 2.18,
@@ -12815,8 +13540,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 13.26087,
-     "fg3pct": 36.06557250022888,
+     "fg3a": 13.416667,
+     "fg3pct": 35.71428656578064,
      "game": "IND @ LAL",
      "gp": 23,
      "heatingUp": true,
@@ -12894,7 +13619,7 @@
      ],
      "lastGame": "2026-12-18",
      "light": "YELLOW",
-     "lightWhy": "13.3 3PA/g; form up (L5 5.2 3PM / 15.0 3PA vs season 4.8 / 13.3)",
+     "lightWhy": "13.4 3PA/g; form up (L5 5.2 3PM / 15.0 3PA vs season 4.8 / 13.4)",
      "player": "Luka Doncic",
      "priceNeeded": "−119",
      "rate": 4.78,
@@ -12908,8 +13633,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 9.615385,
-     "fg3pct": 43.59999895095825,
+     "fg3a": 9.592592,
+     "fg3pct": 44.78764533996582,
      "game": "SAC @ ORL",
      "gp": 26,
      "heatingUp": true,
@@ -12993,8 +13718,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 8.925926,
-     "fg3pct": 40.24896323680878,
+     "fg3a": 8.892858,
+     "fg3pct": 40.56224822998047,
      "game": "CHI @ MIA",
      "gp": 27,
      "heatingUp": false,
@@ -13088,8 +13813,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 5.1,
-     "fg3a": 9.590909,
-     "fg3pct": 36.49289011955261,
+     "fg3a": 9.608696,
+     "fg3pct": 37.55656182765961,
      "game": "PHX @ MIN",
      "gp": 22,
      "heatingUp": true,
@@ -13173,8 +13898,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 8.12,
-     "fg3pct": 41.871920228004456,
+     "fg3a": 8.115385,
+     "fg3pct": 41.706159710884094,
      "game": "SAC @ ORL",
      "gp": 25,
      "heatingUp": false,
@@ -13258,8 +13983,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 7.16,
-     "fg3pct": 43.57541799545288,
+     "fg3a": 7.076923,
+     "fg3pct": 42.934781312942505,
      "game": "DEN @ LAC",
      "gp": 25,
      "heatingUp": false,
@@ -13337,7 +14062,7 @@
      ],
      "lastGame": "2026-12-19",
      "light": "YELLOW",
-     "lightWhy": "7.2 3PA/g; teammate OUT: Aaron Gordon, Bruce Brown",
+     "lightWhy": "7.1 3PA/g; teammate OUT: Aaron Gordon, Bruce Brown",
      "player": "Jamal Murray",
      "priceNeeded": "+200",
      "rate": 3.12,
@@ -13436,8 +14161,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.535714,
-     "fg3pct": 38.86255919933319,
+     "fg3a": 7.5172415,
+     "fg3pct": 38.99082541465759,
      "game": "POR @ BKN",
      "gp": 28,
      "heatingUp": true,
@@ -13521,8 +14246,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 6.9130435,
-     "fg3pct": 42.13836491107941,
+     "fg3a": 6.9583335,
+     "fg3pct": 43.113771080970764,
      "game": "PHI @ CHA",
      "gp": 23,
      "heatingUp": false,
@@ -13592,7 +14317,7 @@
      ],
      "lastGame": "2026-12-19",
      "light": "RED",
-     "lightWhy": "6.9 3PA/g; teammate OUT: Kon Knueppel, Coby White",
+     "lightWhy": "7.0 3PA/g; teammate OUT: Kon Knueppel, Coby White",
      "player": "Grayson Allen",
      "priceNeeded": "+151",
      "rate": 2.91,
@@ -13606,8 +14331,8 @@
     {
      "bothLists": false,
      "ceiling": 9,
-     "fg3a": 8.925926,
-     "fg3pct": 31.95020854473114,
+     "fg3a": 8.785714,
+     "fg3pct": 32.11382031440735,
      "game": "SAC @ ORL",
      "gp": 27,
      "heatingUp": false,
@@ -13685,7 +14410,7 @@
      ],
      "lastGame": "2026-12-20",
      "light": "YELLOW",
-     "lightWhy": "8.9 3PA/g; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
+     "lightWhy": "8.8 3PA/g; teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
      "player": "Darius Acuff Jr.",
      "priceNeeded": "+131",
      "rate": 2.85,
@@ -13699,8 +14424,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.0740743,
-     "fg3pct": 40.31413495540619,
+     "fg3a": 7.142857,
+     "fg3pct": 40.00000059604645,
      "game": "NYK @ CLE",
      "gp": 27,
      "heatingUp": true,
@@ -13784,8 +14509,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 6.9,
-     "fg3pct": 41.30434691905975,
+     "fg3a": 6.6666665,
+     "fg3pct": 41.428571939468384,
      "game": "SAC @ ORL",
      "gp": 20,
      "heatingUp": true,
@@ -13847,7 +14572,7 @@
      ],
      "lastGame": "2026-12-20",
      "light": "GREEN",
-     "lightWhy": "6.9 3PA/g; form up (L5 3.4 3PM / 6.6 3PA vs season 2.9 / 6.9); teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.4 3PM / 6.6 3PA vs season 2.9 / 6.7); teammate OUT: Keegan Murray, Maxime Raynaud, Nique Clifford",
      "player": "Zach LaVine",
      "priceNeeded": "−118",
      "rate": 2.85,
@@ -13865,8 +14590,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 5.1,
-     "fg3a": 9.590909,
-     "fg3pct": 36.49289011955261,
+     "fg3a": 9.608696,
+     "fg3pct": 37.55656182765961,
      "game": "PHX @ MIN",
      "gp": 22,
      "heatingUp": true,
@@ -19752,311 +20477,225 @@
  "soccer": {
   "assists": [
    {
+    "game": "Inter vs Lazio",
+    "note": "2nd in Serie A",
+    "players": "Zaccagni",
+    "team": "Lazio, 7 assists"
+   },
+   {
+    "game": "SC Braga vs Académico Viseu",
+    "note": "",
+    "players": "Lautaro",
+    "team": "5A"
+   },
+   {
+    "game": "SC Braga vs Académico Viseu",
+    "note": "",
+    "players": "Noslin",
+    "team": "5A"
+   },
+   {
+    "game": "SC Braga vs Académico Viseu",
+    "note": "",
+    "players": "Isaksen",
+    "team": "4A"
+   },
+   {
     "game": "",
     "note": "",
-    "players": "Pepê",
-    "team": "Porto, league-high 7 assists"
-   },
-   {
-    "game": "Athletic Club vs Real Betis",
-    "note": "",
-    "players": "Berenguer",
-    "team": "Athletic, 6"
+    "players": "Geny Catamo / Iván Fresneda",
+    "team": "Sporting, 4A each; Maxi Araújo's 3A suspended out"
    },
    {
     "game": "",
     "note": "",
-    "players": "Johan Manzambi",
-    "team": "Villa, 3G 5A) / John McGinn (5 assists"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
-    "note": "",
-    "players": "Pedro Neto",
-    "team": "Chelsea, 5 assists) / Cole Palmer (30 key passes, 3A"
-   },
-   {
-    "game": "",
-    "note": "",
-    "players": "Veiga",
-    "team": "Porto, 4A"
-   },
-   {
-    "game": "Rio Ave vs Benfica",
-    "note": "",
-    "players": "Sudakov / Lukebakio",
-    "team": "Benfica creators per preview"
+    "players": "Pau Víctor",
+    "team": "Braga, 2A"
    }
   ],
   "bttsAll": [
    {
-    "game": "Trabzonspor vs Kocaelispor",
+    "game": "SC Braga vs Académico Viseu",
     "inPlay": false,
-    "note": "LEAN NO — home clean-sheet profile vs Kocaelispor scoring away.",
-    "tier": "LEAN NO"
+    "note": "LEAN YES.",
+    "tier": "LEAN YES"
    },
    {
-    "game": "Rio Ave vs Benfica",
-    "inPlay": false,
-    "note": "LEAN NO.",
-    "tier": "LEAN NO"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
+    "game": "Inter vs Lazio",
     "inPlay": false,
     "note": "**STRONG YES** (see board).",
     "tier": "STRONG"
    },
    {
-    "game": "Athletic Club vs Real Betis",
+    "game": "Sporting CP vs Estoril",
     "inPlay": false,
-    "note": "LEAN YES — Betis away profile + Athletic scoring streak vs Athletic defensive record + Betis absences.",
-    "tier": "LEAN YES"
-   },
-   {
-    "game": "Famalicão vs FC Porto",
-    "inPlay": false,
-    "note": "LEAN YES (weak) — Famalicão score at home, Porto defence best in league blocks stronger.",
-    "tier": "LEAN YES"
+    "note": "LEAN NO.",
+    "tier": "LEAN NO"
    }
   ],
   "bttsBoard": [
    {
-    "game": "Chelsea–Aston Villa",
-    "note": "Chelsea scored in last 5 league, conceded 11 in last 5, 30 GF / 27 GA in 15; Villa 13 GF in last 5 league including 6-0 at Coventry, 4-4 at Man Utd and 3-3 vs Palace in recent run. Both attacks in form, neither defence keeping clean sheets regularly (Chelsea 1, Villa 2 per preview data).",
+    "game": "Inter–Lazio",
+    "note": "Both attacks elite this season (48 and 40 GF in 16), Inter concede 1.56/game with 4–4 and 3–3 this month, Lazio scored in the derby and put 6 past Frosinone. Final caution is the only counterweight.",
     "tier": "STRONG"
    }
   ],
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "draws": [
    {
-    "game": "Trabzonspor vs Kocaelispor",
-    "note": "Draw LIVE secondary — Kocaelispor 3 draws in unbeaten run.",
+    "game": "SC Braga vs Académico Viseu",
+    "note": "Draw secondary — level points, Viseu draw last out.",
     "score": "",
     "status": "live"
    },
    {
-    "game": "Rio Ave vs Benfica",
-    "note": "Draw unlikely. Modal 0-2, 0-3 live.",
-    "score": "",
-    "status": "unlikely"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
-    "note": "Draw LIVE — modal split 2-2 / 2-1 Chelsea.",
+    "game": "Inter vs Lazio",
+    "note": "Draw LIVE despite goals profile — final, modal split 2–1 Inter / 1–1.",
     "score": "",
     "status": "live"
    },
    {
-    "game": "Athletic Club vs Real Betis",
-    "note": "Draw secondary; modal 2-1 Athletic.",
-    "score": "",
-    "status": "live"
-   },
-   {
-    "game": "Famalicão vs FC Porto",
-    "note": "Draw unlikely; modal 0-2 / 1-2 Porto.",
+    "game": "Sporting CP vs Estoril",
+    "note": "Draw unlikely. Modal 2–0, 3–0 live.",
     "score": "",
     "status": "unlikely"
    }
   ],
   "fireBtts": [],
-  "fireGk": [
-   {
-    "game": "Rio Ave vs Benfica",
-    "level": "HIGH",
-    "player": "Rio Ave goalkeeper",
-    "team": "Miszta out; Benfica volume"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
-    "level": "HIGH",
-    "player": "Zion Suzuki",
-    "team": "Villa"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
-    "level": "HIGH",
-    "player": "Emiliano Martínez",
-    "team": "Chelsea"
-   }
-  ],
+  "fireGk": [],
   "fireScorers": [
    {
-    "est": "~55–60%",
-    "game": "Rio Ave vs Benfica",
-    "player": "Vangelis Pavlidis",
-    "team": "Benfica",
+    "est": "~50–55%",
+    "game": "Sporting CP vs Estoril",
+    "player": "Luis Suárez",
+    "team": "Sporting CP",
     "tier": "🔥"
    },
    {
     "est": "40–45%",
-    "game": "Chelsea vs Aston Villa",
-    "player": "Nicolas Jackson",
-    "team": "Aston Villa",
+    "game": "Inter vs Lazio",
+    "player": "Lautaro Martínez",
+    "team": "Inter",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "Famalicão vs FC Porto",
-    "player": "Borja Sainz",
-    "team": "Porto",
+    "game": "SC Braga vs Académico Viseu",
+    "player": "Pau Víctor",
+    "team": "Braga",
     "tier": ""
    }
   ],
   "games": [
    {
     "blocks": {
-     "BTTS indicator": "LEAN NO — home clean-sheet profile vs Kocaelispor scoring away.",
-     "Draw watch": "Draw LIVE secondary — Kocaelispor 3 draws in unbeaten run.",
-     "First-half goal": "Coin flip — tight first half is visitors' path.",
-     "Form": "Trabzonspor L5 all comps mixed: L 1-3 Fenerbahçe, L 1-2 Red Star, W 2-0 Jablonec, W 3-0 Çorum, W 1-0 Göztepe. Kocaelispor unbeaten 6-7, W 2-1 Gençlerbirliği last out.",
-     "Goalkeeper saves": "Trabzonspor GK LOW (1 conceded in 7 home); Kocaelispor GK MID-HIGH (Trabzonspor 2.71 GF/game at home).",
-     "Header": "Süper Lig MD16. Trabzonspor 2nd/3rd on 34 pts (sources differ on exact place), Kocaelispor 7th on 27.",
-     "Injuries / absences": "Trabzonspor OUT: Fabinho (suspended/injured — sources differ on reason), Okay Yokuşlu, Arseniy Batagov; Salah CONFLICT (training return vs out). Kocaelispor OUT/doubt: Show, Massadio Haïdara, Dan Agyei doubt.",
-     "Script": "Perfect home record vs unbeaten visitors. Trabzonspor 7-0-0 at home, 19-1; Kocaelispor unbeaten 7 league (4W 3D), scored in last 5 away. Rest edge visitors (8 vs 4 days).",
-     "Sentiment check": "Previews lean home win, modal 1-0; trap is fatigue + Salah/Fabinho absences vs rested unbeaten visitors.",
-     "Style clash": "Onuachu aerial focal point vs Dijksteel/Maglica; Kocaelispor compact, draw-tolerant. Coach Selçuk İnan touchline ban reported.",
-     "Top assist candidates": "Unrated — no verified assist leader in previews checked.",
-     "Top scorer candidates": "Onuachu 30–35%; Salah unrated pending XI; Kocaelispor spread scoring, no single strong candidate.",
-     "Totals ladder": "Under 2.5 LEAN · Over 1.5 LEAN.",
-     "Win by 2+": "Trabzonspor LEAN (weak)."
+     "BTTS indicator": "LEAN YES.",
+     "Draw watch": "Draw secondary — level points, Viseu draw last out.",
+     "First-half goal": "Likely-ish — Braga home event rate.",
+     "Form": "Braga L5 3W 1D 1L, scored 5 straight; home 1.67 GF / 1.17 GA per game. Viseu L5 1W 1D 3L, winless 4, scored 3 straight; away 1.43 GF / 1.29 GA.",
+     "Goalkeeper saves": "Viseu GK HIGH; Braga GK MID (Viseu score away).",
+     "Header": "Primeira Liga MD15. Braga 7th, 21 pts (6-3-5, 19–17); Viseu 8th, 21 pts (6-3-5).",
+     "Injuries / absences": "No injuries/suspensions reported for either side in previews checked.",
+     "Script": "Level on points, opposite momentum. Braga chaotic/high-event (lost 2–3 at Benfica Dec 14, beat Egnatia 4–2 in Conference League); Viseu 1 pt from last 4 league since beating Rio Ave in early November, drew 1–1 Arouca last out.",
+     "Sentiment check": "Previews lean Braga narrow (2–1 modal) / over 2.5; trap is Braga defensive frailty vs a side that already won at Sporting this season.",
+     "Style clash": "Horta orchestrates, Pau Víctor (6G) leads line; Viseu counter through André Clóvis into channels behind Braga's high press.",
+     "Top assist candidates": "Pau Víctor (2A); otherwise unrated — no verified assist leader in previews.",
+     "Top scorer candidates": "Pau Víctor 35–40%; Horta 25–30%; Clóvis 20–25%.",
+     "Totals ladder": "Over 1.5 STRONG · Over 2.5 LEAN.",
+     "Win by 2+": "Braga LEAN (weak)."
     },
-    "g": "Trabzonspor vs Kocaelispor",
+    "g": "SC Braga vs Académico Viseu",
     "inPlay": false,
     "ladder": {
      "expected": null,
-     "game": "Trabzonspor vs Kocaelispor",
-     "over15": "LEAN",
-     "over25": "",
-     "over35": ""
-    },
-    "time": "12:00 PM ET",
-    "venue": "Papara Park, Trabzon"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN NO.",
-     "Draw watch": "Draw unlikely. Modal 0-2, 0-3 live.",
-     "First-half goal": "Likely — Benfica early pressure profile.",
-     "Form": "Benfica W 3-1 Tondela, W 3-2 Braga, W 6-1 OFI, W 4-0 Nacional, W 4-0 Famalicão in recent run. Rio Ave first win in two months last league outing.",
-     "Goalkeeper saves": "Rio Ave GK HIGH 🔥; Benfica GK LOW.",
-     "Header": "Primeira Liga MD15. Rio Ave 15th, 12 pts (3-3-8, 13-27); Benfica 2nd, 37 pts (12-1-1, 41 GF).",
-     "Injuries / absences": "Rio Ave OUT: Cezary Miszta (GK), Zé Carlos; Vrousai doubtful. Benfica OUT: Leandro Barreiro. One preview claims clean bills — flagged conflict, Miszta/Barreiro absences from dated team-news check preferred.",
-     "Script": "Title-chase pressure: Benfica win provisionally draws level with Porto before Porto play. Five straight Benfica wins vs Rio Ave unbeaten 3 league (0-0 Arouca, 2-2 Casa Pia, 2-1 Marítimo).",
-     "Sentiment check": "Consensus Benfica comfortable; trap only Rio Ave's 3-game unbeaten mini-run.",
-     "Style clash": "Pavlidis/Prestianni volume (3.4 shots/game each) vs Rio Ave low output (top shooter 1.5/game).",
-     "Top assist candidates": "Sudakov / Lukebakio (Benfica).",
-     "Top scorer candidates": "Pavlidis ~55–60% 🔥 (16 league goals); Prestianni 35–40% (8); Jalen Blesa (Rio Ave, 4) 15–20%.",
-     "Totals ladder": "Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP.",
-     "Win by 2+": "Benfica LEAN."
-    },
-    "g": "Rio Ave vs Benfica",
-    "inPlay": false,
-    "ladder": {
-     "expected": null,
-     "game": "Rio Ave vs Benfica",
+     "game": "SC Braga vs Académico Viseu",
      "over15": "STRONG",
      "over25": "LEAN",
-     "over35": "COIN FLIP"
+     "over35": ""
     },
     "time": "1:45 PM ET",
-    "venue": "Estádio dos Arcos, Vila do Conde"
+    "venue": "Estádio Municipal de Braga"
    },
    {
     "blocks": {
      "BTTS indicator": "**STRONG YES** (see board).",
-     "Draw watch": "Draw LIVE — modal split 2-2 / 2-1 Chelsea.",
+     "Draw watch": "Draw LIVE despite goals profile — final, modal split 2–1 Inter / 1–1.",
      "First-half goal": "Likely.",
-     "Form": "Chelsea L5 league L L W W D, scored in all 5, conceded 11. Villa L5 W/D heavy, 13 GF, draws 4-4/3-3 in run.",
-     "Goalkeeper saves": "Martínez HIGH; Suzuki HIGH.",
-     "Header": "Premier League MW16. Chelsea 8th, 23 pts; Villa 9th, 22 pts (some tables 9th/11th pre-weekend — one point apart verified). Coaches Xabi Alonso vs Unai Emery.",
-     "Injuries / absences": "Chelsea OUT: Emmanuel Emegha (hamstring), Reece James, Jorrel Hato, Aaron Anselmino; João Pedro back in training after 2 months, bench expected; Caicedo fit. Villa OUT: Victor Lindelöf (~2 wks), Leon Goretzka (3-4 wks), Amadou Onana (ACL); Garnacho ineligible vs parent club.",
-     "Script": "Goals game, side coin flip. Chelsea 7 pts from last 3 (W 2-1 Palace, W 3-0 Liverpool, D 3-3 Man City); Villa unbeaten 11 league (5W 6D), W 6-0 Coventry last out.",
-     "Sentiment check": "Previews split 2-1 Chelsea vs 2-2; consensus angle is goals/BTTS and Jackson anytime. Trap: Welbeck-led Chelsea attack vs Villa draw habit.",
-     "Style clash": "Rogers/Palmer/Neto behind Welbeck vs Jackson returning to Stamford Bridge; Rogers/Martínez face former club. Chelsea 19 home league goals, 13 conceded in 8 home.",
-     "Top assist candidates": "Neto (5A), Palmer, Manzambi (5A), McGinn (5A).",
-     "Top scorer candidates": "Jackson 40–45% (9G, hat-trick Dec 13); Rogers 30–35% (6G); Palmer 25–30% (4G 3A, scored at City); Alysson 25–30% (6G); Welbeck low (0 league goals in 13 apps, mostly sub minutes) — do not card as scorer lean; João Pedro unrated/bench, just-returned cap.",
+     "Form": "Inter L5 all comps 2W 2D 1L, 14 GF 10 GA (4–4 Frosinone, 3–3 Torino, L 1–2 Dortmund, W 5–1 Lecce). Lazio L5 4W 1D, 15 GF in last 5 league incl. 2–1 derby win over Roma.",
+     "Goalkeeper saves": "Mandas (Lazio) MID-HIGH; Provedel (Inter) MID-HIGH — both attacks high-volume.",
+     "Header": "Supercoppa Italiana final, one leg; extra time + penalties if level. Lazio 1st Serie A, 42 pts (13-3-0, 40–15); Inter 2nd, 37 pts (11-4-1, 48–25). Coaches Cristian Chivu vs Gennaro Gattuso.",
+     "Injuries / absences": "Inter OUT: Carlos Augusto only certain. Thuram/Bastoni returned at Lecce; Çalhanoğlu/Zieliński/Diouf back in full training, minutes uncertain — just-returned cap applies. Lazio OUT: Josip Šutalo, Adrian Przyborek; Danilho Doekhi major doubt (calf, Monday training); Pedraza/Dele-Bashiru back in full training per latest preview (earlier doubt — verify XI); Zaccagni recovered from derby knee bruise, scored Friday (one preview still lists doubt — verify XI); Marušić back.",
+     "Script": "Best attack vs unbeaten leaders. Both heavy away wins Friday (Inter 5–1 Lecce, Lazio 6–2 Frosinone). Lazio fresher (no Europe), 7-1-0 away league; Inter 7-1-0 home league, unbeaten in 10 vs Lazio, beat them 2–0 in May's Coppa Italia final.",
+     "Sentiment check": "Previews lean Inter narrow / pens; consensus angle is goals. Trap: Lazio are the form side and fresher — Inter lean rests on home record + H2H, not current form.",
+     "Style clash": "Lautaro + Thuram/Esposito vs depleted Lazio centre-backs (Šutalo out, Doekhi doubt); Lazio front three Isaksen–Noslin–Zaccagni (18G combined) vs Inter back three with Bastoni returning.",
+     "Top assist candidates": "Zaccagni (7A), Lautaro (5A), Noslin (5A), Isaksen (4A).",
+     "Top scorer candidates": "Lautaro 40–45% (7G 5A in 10 apps); Noslin 30–35%; Isaksen 30–35%; Thuram 30–35% if starts (just-returned cap, no 🔥); Zaccagni 25–30%.",
      "Totals ladder": "Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN.",
-     "Win by 2+": "Neither — LEAN AGAINST both."
+     "Win by 2+": "Neither — LEAN AGAINST both in a final."
     },
-    "g": "Chelsea vs Aston Villa",
+    "g": "Inter vs Lazio",
     "inPlay": false,
     "ladder": {
      "expected": null,
-     "game": "Chelsea vs Aston Villa",
+     "game": "Inter vs Lazio",
      "over15": "STRONG",
      "over25": "STRONG",
      "over35": "LEAN"
     },
     "time": "3:00 PM ET",
-    "venue": "Stamford Bridge, London"
+    "venue": "San Siro, Milan"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Betis away profile + Athletic scoring streak vs Athletic defensive record + Betis absences.",
-     "Draw watch": "Draw secondary; modal 2-1 Athletic.",
-     "First-half goal": "Likely-ish.",
-     "Form": "Athletic home league 3-3-2 — less fortress than usual. Betis last league D 1-1 Racing, cup W 3-0 Zamora, two extra rest days. Athletic won both league meetings 2-1 last season; Betis 1 league win at San Mamés since 2013 per preview.",
-     "Goalkeeper saves": "Unai Simón MID; Betis GK MID-HIGH (Athletic 15 GF in last 5 all comps per preview, cup-inflated).",
-     "Header": "La Liga MD17. Athletic 8th, 24 pts (6-6-4, 26-17); Betis 4th, 31 pts (9-4-3, 28-23). Coaches Edin Terzić vs Manuel Pellegrini. Rainy ~12°C reported.",
-     "Injuries / absences": "Athletic OUT: Yeray Álvarez, Gorka Guruzeta, Unai Egiluz; Yuri Berchiche available after half-time discomfort. Betis OUT: Antony, Dani Ceballos, Giovani Lo Celso, Valentín Gómez, Pablo Fornals (out per Pellegrini Sunday; one source doubtful — treat out, verify XI). Natan/Firpo back.",
-     "Script": "In-form hosts vs depleted fourth place. Athletic unbeaten 6 all comps (5-0 Rayo, 6-0 Granada cup, 1-1 Deportivo, 1-1 Real Madrid); Betis unbeaten 5, away 4-3-1 with 15-13 goals.",
-     "Sentiment check": "Previews lean Athletic narrow / draw-no-bet shape; trap is Betis away strength despite absences.",
-     "Style clash": "Berenguer (6G 6A, involved in 12 of 26) + Iñaki Williams central vs Isco-led Betis creation with Abde (5G) left, Cucho Hernández up front.",
-     "Top assist candidates": "Berenguer (6A); Isco (creation hub, assists unrated).",
-     "Top scorer candidates": "Berenguer 30–35%; Iñaki Williams 25–30%; Abde 25–30%; Cucho 25–30%; Sancet 20–25%.",
-     "Totals ladder": "Over 1.5 STRONG · Over 2.5 LEAN.",
-     "Win by 2+": "Athletic LEAN (weak)."
+     "BTTS indicator": "LEAN NO.",
+     "Draw watch": "Draw unlikely. Modal 2–0, 3–0 live.",
+     "First-half goal": "Likely — Sporting early pressure at home.",
+     "Form": "Sporting L6 all comps 4W 2D (incl. 0–0 Roma, L 0–2 Porto end-Nov); home scored 17 straight. Estoril L6 1W 1D 4L; away L5 0 pts, 3–13.",
+     "Goalkeeper saves": "Estoril GK HIGH 🔥; Sporting GK LOW.",
+     "Header": "Primeira Liga MD15. Sporting 3rd, 30 pts (9-3-2, 31–15); Estoril 18th, 6 pts (1-3-9, 8–23).",
+     "Injuries / absences": "Sporting OUT: Maxi Araújo (suspended, started last 5), Nuno Santos (knee, long-term). One source lists Zeno Debast suspended — unconfirmed, verify XI. Estoril OUT: Fabrício Garcia + Israel Salazar (both ACL, long-term).",
+     "Script": "Title-chase must-win vs bottom side that just won its first league game (2–0 vs 10-man Santa Clara). Sporting 11 goals in last two (4–0 Gil Vicente, 7–1 Atlético CP cup); Estoril winless 11 away, conceded 11 straight away, lost last 10 meetings.",
+     "Sentiment check": "Consensus Sporting comfortable; trap only complacency/rotation after cup rout + Estoril's first-win bounce.",
+     "Style clash": "Suárez focal point, Zalazar/Gonçalves creation vs Robles/Ferro rearguard; Estoril 8 GF all season limits counter threat.",
+     "Top assist candidates": "Catamo (4A), Fresneda (4A).",
+     "Top scorer candidates": "Suárez ~50–55% 🔥 (9G); Zalazar 25–30% (5G); Ioannidis unrated rotation option. Estoril: no strong candidate.",
+     "Totals ladder": "Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP.",
+     "Win by 2+": "Sporting LEAN (strong end)."
     },
-    "g": "Athletic Club vs Real Betis",
+    "g": "Sporting CP vs Estoril",
     "inPlay": false,
     "ladder": {
      "expected": null,
-     "game": "Athletic Club vs Real Betis",
+     "game": "Sporting CP vs Estoril",
      "over15": "STRONG",
      "over25": "LEAN",
-     "over35": ""
-    },
-    "time": "3:00 PM ET",
-    "venue": "San Mamés, Bilbao"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN YES (weak) — Famalicão score at home, Porto defence best in league blocks stronger.",
-     "Draw watch": "Draw unlikely; modal 0-2 / 1-2 Porto.",
-     "First-half goal": "Likely-ish.",
-     "Form": "Porto L5 4W 1D; Famalicão L5 2W 1D 2L including 0-4 vs Benfica Nov 30.",
-     "Goalkeeper saves": "Famalicão GK HIGH; Diogo Costa LOW-MID (Koutsias threat).",
-     "Header": "Primeira Liga MD15. Famalicão 10th, 17 pts (20-21); Porto 1st, 40 pts (13-1-0, 34-9). Porto know Benfica result at kickoff.",
-     "Injuries / absences": "Famalicão OUT: Finn van Breemen, Leny Meyer, Patricio Salas (+ Matarra reported); Mathias de Amorim back. Porto OUT: Santiago Giménez; Vasco Sousa restricted; Smalling/Moura returned as subs in cup (one preview still lists Smalling out — conflict flagged). Samu vs André Silva striker choice open; Samu brace in cup at Leiria.",
-     "Script": "Unbeaten leaders at improving hosts. Porto scored 2+ in last 5 all comps, only dropped points 2-2 Santa Clara Dec 5, late winner vs Estrela; Famalicão D 2-2 Moreirense, W 3-1 Académico Viseu cup, won both home under Silva.",
-     "Sentiment check": "Consensus Porto win; trap is Famalicão home improvement + Porto rotation/fatigue from Thursday cup trip.",
-     "Style clash": "Koutsias (8G) counter-attack vs Porto width Pepê (7A) and Veiga/Sainz (7G each).",
-     "Top assist candidates": "Pepê (7A), Veiga (4A).",
-     "Top scorer candidates": "Veiga 35–40%, Sainz 35–40%, Koutsias 25–30%, André Silva 25–30% if starts (4G), Samu 25–30% if starts.",
-     "Totals ladder": "Over 1.5 STRONG · Over 2.5 LEAN.",
-     "Win by 2+": "Porto LEAN."
-    },
-    "g": "Famalicão vs FC Porto",
-    "inPlay": false,
-    "ladder": {
-     "expected": null,
-     "game": "Famalicão vs FC Porto",
-     "over15": "STRONG",
-     "over25": "LEAN",
-     "over35": ""
+     "over35": "COIN FLIP"
     },
     "time": "3:45 PM ET",
-    "venue": "Estádio Municipal de Famalicão"
+    "venue": "Estádio José Alvalade, Lisbon"
    }
   ],
-  "gkSaves": [],
+  "gkSaves": [
+   {
+    "game": "Inter vs Lazio",
+    "level": "MID",
+    "note": "HIGH;",
+    "player": "Mandas",
+    "team": "Lazio"
+   },
+   {
+    "game": "Inter vs Lazio",
+    "level": "MID-HIGH",
+    "note": "both attacks high-volume",
+    "player": "Provedel",
+    "team": "Inter"
+   }
+  ],
   "highConviction": [
    {
     "game": "",
     "kind": "note",
-    "note": "Pavlidis anytime (Benfica) — league top scorer by a distance, focal point, Rio Ave concede ~1.9/game.",
+    "note": "Suárez anytime (Sporting CP) — see above; Maxi Araújo suspended removes a creator, not the focal scorer.",
     "player": "",
     "team": "",
     "tier": "🔥"
@@ -20064,7 +20703,7 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Benfica win at Rio Ave — 12-1-1, 37 pts, five straight wins; Rio Ave 3-3-8. Margin capped to LEAN win-by-2 by Rio Ave's 3-game unbeaten run.",
+    "note": "Sporting CP win vs Estoril — 3rd, 30 pts (9-3-2, 31–15), 11 goals in last two; Estoril 18th, 6 pts, first win of the season only last time out, winless 11 away, lost last 10 meetings with Sporting.",
     "player": "",
     "team": "",
     "tier": "STRONG"
@@ -20072,15 +20711,7 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Porto win at Famalicão — unbeaten 13-1-0, 40 pts, best defence (9 GA), scored 2+ in last 5; Famalicão 10th and missing three defenders. Giménez out caps scorer certainty, not the win.",
-    "player": "",
-    "team": "",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Chelsea vs Aston Villa",
-    "kind": "goals",
-    "note": "Chelsea matches have produced 57 league goals (most in PL), scored in last 5, conceded 11 in last 5; Villa unbeaten 11 league, 13 GF in last 5, draw-heavy. Side is COIN FLIP.",
+    "note": "BTTS + goals lean — Inter–Lazio — Inter 48 GF / 25 GA in 16, recent 4–4, 3–3, 5–1; Lazio unbeaten league leaders (13-3-0, 40–15), 6–2 at Frosinone Friday, 15 GF in last 5 league. Side is LEAN Inter at most (home 7-1-0 league, Lazio winless in 10 vs Inter) against the form team.",
     "player": "",
     "team": "",
     "tier": "STRONG"
@@ -20088,114 +20719,104 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Athletic Club win vs Real Betis — unbeaten 6 all comps, Betis missing five (Antony, Ceballos, Lo Celso, Fornals, Valentín Gómez); Betis 4th and strong away (4-3-1, 6-5 win at Atlético) blocks STRONG.",
-    "player": "",
-    "team": "",
-    "tier": "LEAN"
-   },
-   {
-    "game": "",
-    "kind": "note",
-    "note": "Trabzonspor win vs Kocaelispor — 7-0-0 at home (19-1), but Fabinho suspended, Salah status conflicting (see below), Kocaelispor unbeaten 7 league, and Trabzonspor on 4 days' rest after Belgrade vs 8 for visitors.",
+    "note": "Braga win vs Académico Viseu — level on 21 pts (7th vs 8th) but opposite trends: Braga 3-1-1 last 5, Viseu 1 pt from last 4 league. Braga's leaky defence (17 GA) blocks STRONG.",
     "player": "",
     "team": "",
     "tier": "LEAN"
    }
   ],
   "meta": {
-   "cardStatus": "Dec 21, 2026 deep scout loaded · Premier League + La Liga + Primeira Liga + Süper Lig · 5 matches",
+   "cardStatus": "Dec 22, 2026 deep scout loaded · Supercoppa Italiana Final + Primeira Liga · 3 matches",
    "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV.",
-   "title": "Dec 21, 2026 — Premier League + La Liga + Primeira Liga + Süper Lig · 5 matches"
+   "title": "Dec 22, 2026 — Supercoppa Italiana Final + Primeira Liga · 3 matches"
   },
   "moneylines": [
    {
-    "game": "Chelsea vs Aston Villa",
-    "note": "8th vs 9th, one point apart; Chelsea home scoring vs Villa 11 unbeaten — goals read is the lean",
-    "odds": "",
-    "pick": "",
-    "tier": "COIN FLIP"
+    "game": "Inter vs Lazio",
+    "note": "extra time/pens if level",
+    "odds": "90 min",
+    "pick": "Inter",
+    "tier": "LEAN"
    }
   ],
   "scorers": [
    {
-    "est": "~55–60%",
-    "game": "Rio Ave vs Benfica",
-    "player": "Pavlidis",
-    "team": "Benfica",
+    "est": "~50–55%",
+    "game": "Sporting CP vs Estoril",
+    "player": "Suárez",
+    "team": "Sporting",
     "tier": "🔥"
    },
    {
     "est": "40–45%",
-    "game": "Chelsea vs Aston Villa",
-    "player": "Jackson",
-    "team": "Villa",
+    "game": "Inter vs Lazio",
+    "player": "Lautaro",
+    "team": "Inter",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "Rio Ave vs Benfica",
-    "player": "Prestianni",
-    "team": "Benfica, 8 league goals",
-    "tier": ""
-   },
-   {
-    "est": "35–40%",
-    "game": "Famalicão vs FC Porto",
-    "player": "Veiga",
-    "team": "Porto",
-    "tier": ""
-   },
-   {
-    "est": "35–40%",
-    "game": "Famalicão vs FC Porto",
-    "player": "Sainz",
-    "team": "Porto",
+    "game": "SC Braga vs Académico Viseu",
+    "player": "Pau Víctor",
+    "team": "Braga",
     "tier": ""
    },
    {
     "est": "30–35%",
-    "game": "Chelsea vs Aston Villa",
-    "player": "Morgan Rogers",
-    "team": "Chelsea, 6",
+    "game": "Inter vs Lazio",
+    "player": "Tijjani Noslin",
+    "team": "Lazio, 7G 5A",
     "tier": ""
    },
    {
     "est": "30–35%",
+    "game": "Inter vs Lazio",
+    "player": "Marcus Thuram",
+    "team": "Inter, 10 league goals per one scorer table; just back from injury — capped, verify start",
+    "tier": ""
+   },
+   {
+    "est": "30–35%",
+    "game": "Inter vs Lazio",
+    "player": "Gustav Isaksen",
+    "team": "Lazio, 6G 4A",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Inter vs Lazio",
+    "player": "Mattia Zaccagni",
+    "team": "Lazio, 5G 7A",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
     "game": "",
-    "player": "Álex Berenguer",
-    "team": "Athletic, 6G 6A",
-    "tier": ""
-   },
-   {
-    "est": "30–35%",
-    "game": "Trabzonspor vs Kocaelispor",
-    "player": "Paul Onuachu",
-    "team": "Trabzonspor",
+    "player": "Ricardo Horta",
+    "team": "Braga, 3G",
     "tier": ""
    },
    {
     "est": "25–30%",
-    "game": "Famalicão vs FC Porto",
-    "player": "Georgios Koutsias",
-    "team": "Famalicão, 8",
+    "game": "",
+    "player": "Rodrigo Zalazar",
+    "team": "Sporting, 5G",
     "tier": ""
    },
    {
-    "est": "25–30%",
-    "game": "Athletic Club vs Real Betis",
-    "player": "Abde Ezzalzouli",
-    "team": "Betis, 5",
+    "est": "20–25%",
+    "game": "SC Braga vs Académico Viseu",
+    "player": "André Clóvis",
+    "team": "Viseu",
     "tier": ""
    }
   ],
   "scores": [],
   "totals": [],
   "triggers": [
-   "Trabzonspor Salah in/out + Fabinho replacement (12:00 PM ET)",
-   "Benfica Pavlidis/Prestianni start + Rio Ave GK identity (1:45 PM)",
-   "Chelsea João Pedro bench/start + Welbeck lead, Villa Jackson/Manzambi (3:00 PM)",
-   "Athletic Berenguer/Sancet return, Betis Fornals confirmed out + Isco role (3:00 PM)",
-   "Porto striker Samu vs André Silva, Veiga/Sainz start (3:45 PM)"
+   "Braga Pau Víctor/Horta start (1:45 PM ET)",
+   "Inter Thuram vs Esposito partner for Lautaro, Çalhanoğlu/Zieliński start-or-bench, Bastoni start; Lazio Zaccagni fitness, Dele-Bashiru/Pedraza availability, Doekhi/Šutalo out (3:00 PM)",
+   "Sporting Suárez start, Araújo replacement; Estoril any rotation after first win (3:45 PM)"
   ],
   "winBy2": []
  },
@@ -20204,5 +20825,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T01:34:30.746607-05:00"
+ "updatedAt": "2026-12-22T07:02:41.734540-05:00"
 }
