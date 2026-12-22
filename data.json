@@ -14653,7 +14653,7 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 858,
+  "buildNumber": 859,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Adrian Barisic / Gustaf Lagerbielke (injuryWatch)",
@@ -14667,7 +14667,7 @@
   },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers Live updated — 8 hit, 0 trending up, 5 trending down, 2 off-radar. As of ~5:06 PM ET check — Lazio beat Inter 2–1 final (BTTS hit, Inter LEAN dead), Zalazar 49' levelled Sporting 1–1 vs Estoril, LA Tech 65–52 final (ML + Under hit)",
+  "releaseNotes": "Smackers Live updated — 8 hit, 2 trending up, 4 trending down, 3 off-radar. As of ~5:25 PM ET check — Luis Guilherme 62' put Sporting 2–1 up on Estoril (win STRONG trending up), Bakersfield cut San Diego's lead to 46–43 early H2, Lazio 2–1 Inter final",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -22279,13 +22279,13 @@
   "today": "2026-12-22"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~5:06 PM ET check — Lazio beat Inter 2–1 final (BTTS hit, Inter LEAN dead), Zalazar 49' levelled Sporting 1–1 vs Estoril, LA Tech 65–52 final (ML + Under hit)",
+  "asOfLabel": "As of ~5:25 PM ET check — Luis Guilherme 62' put Sporting 2–1 up on Estoril (win STRONG trending up), Bakersfield cut San Diego's lead to 46–43 early H2, Lazio 2–1 Inter final",
   "counts": {
    "hit": 8,
-   "offRadar": 2,
+   "offRadar": 3,
    "overperforming": 1,
-   "trendingDown": 5,
-   "trendingUp": 0
+   "trendingDown": 4,
+   "trendingUp": 2
   },
   "date": "2026-12-22",
   "games": [
@@ -22322,12 +22322,12 @@
    {
     "game": "Sporting CP vs Estoril",
     "sport": "soccer",
-    "state": "49' · Sporting CP 1–1 Estoril (Begraoui 36'; Zalazar 49')"
+    "state": "67' · Sporting CP 2–1 Estoril (Begraoui 36'; Zalazar 49', Luis Guilherme 62')"
    },
    {
     "game": "Cal State Bakersfield @ San Diego (CBB)",
     "sport": "college",
-    "state": "Halftime · San Diego 42–32 Cal State Bakersfield"
+    "state": "H2 14:06 left · San Diego 46–43 Cal State Bakersfield (42–32 at halftime)"
    },
    {
     "game": "Mercer @ Tennessee Tech (CBB)",
@@ -22414,13 +22414,13 @@
      "team": "LATECH"
     },
     {
-     "context": "Carded scorer tier cashed four minutes after the restart to level it after Begraoui's 36' opener. Sporting win STRONG back on level terms; win-by-2 needs two more. Analyst tiers, not calibrated.",
+     "context": "Carded scorer tier cashed four minutes after the restart to level it after Begraoui's 36' opener; Luis Guilherme's 62' go-ahead has the Sporting win STRONG in front. Analyst tiers, not calibrated.",
      "game": "Sporting CP vs Estoril",
      "player": "Rodrigo Zalazar anytime scorer",
      "prop": "Anytime scorer (25–30% tier) — HIT",
      "section": "Soccer scout",
      "sport": "soccer",
-     "stat": "Equalizer 49' · Sporting 1–1 Estoril",
+     "stat": "Equalizer 49' (assist Luis Guilherme) · Sporting lead 2–1 at 67'",
      "team": "Sporting CP"
     }
    ],
@@ -22436,14 +22436,24 @@
      "team": "Académico Viseu"
     },
     {
-     "context": "Verified NOT in today's data.json pregame pool. Begraoui's opener flipped the carded Sporting win STRONG to trailing.",
+     "context": "Verified NOT in today's data.json pregame pool. Begraoui's opener flipped the carded Sporting win STRONG to trailing before the H2 comeback.",
      "game": "Sporting CP vs Estoril",
      "player": "Yanis Begraoui",
      "prop": "Anytime scorer — not carded pregame",
      "section": "Not carded pregame",
      "sport": "soccer",
-     "stat": "Goal 36' (assist João Carvalho) · Sporting levelled 1–1 at 49'",
+     "stat": "Goal 36' (assist João Carvalho) · Sporting now lead 2–1 at 67'",
      "team": "Estoril"
+    },
+    {
+     "context": "Verified NOT in today's data.json pregame pool (only a Dec 8 report mention). Guilherme has a goal and an assist in the H2 comeback that put the carded Sporting win STRONG in front.",
+     "game": "Sporting CP vs Estoril",
+     "player": "Luis Guilherme",
+     "prop": "Anytime scorer + assist — not carded pregame",
+     "section": "Not carded pregame",
+     "sport": "soccer",
+     "stat": "Go-ahead goal 62' (assist Luis Suárez), assisted Zalazar 49' · Sporting lead 2–1 at 67'",
+     "team": "Sporting CP"
     }
    ],
    "overperforming": [
@@ -22490,16 +22500,6 @@
      "team": "RICE"
     },
     {
-     "context": "Zalazar levelled it early in H2, so the win STRONG is back on level terms; win-by-2 LEAN needs two more Sporting goals and the Suárez scorer tier is still pending. Analyst tiers, not calibrated.",
-     "game": "Sporting CP vs Estoril",
-     "player": "Sporting CP win (STRONG)",
-     "prop": "Sporting win STRONG; win-by-2 LEAN; Luis Suárez scorer 🔥 tier",
-     "section": "Soccer scout",
-     "sport": "soccer",
-     "stat": "Level 1–1 at 49' (Begraoui 36'; Zalazar 49' equalizer; Andersen goal cancelled 17')",
-     "team": "Sporting CP"
-    },
-    {
      "context": "Dead at the final whistle in the Supercoppa final — Spence cashed BTTS but Inter never levelled, and Lautaro did not score. Analyst tiers, not calibrated.",
      "game": "Inter vs Lazio",
      "player": "Inter win (LEAN) / Lautaro scorer",
@@ -22510,10 +22510,31 @@
      "team": "Inter"
     }
    ],
-   "trendingUp": []
+   "trendingUp": [
+    {
+     "context": "Guilherme's 62' go-ahead (assist Luis Suárez) flipped the carded win STRONG in front after Zalazar levelled it early in H2; win-by-2 LEAN needs one more Sporting goal and the Suárez scorer tier is still pending. Analyst tiers, not calibrated.",
+     "game": "Sporting CP vs Estoril",
+     "player": "Sporting CP win (STRONG)",
+     "prop": "Sporting win STRONG; win-by-2 LEAN; Luis Suárez scorer 🔥 tier",
+     "section": "Soccer scout",
+     "sport": "soccer",
+     "stat": "Leading 2–1 at 67' (Begraoui 36'; Zalazar 49', Luis Guilherme 62' assist Suárez)",
+     "team": "Sporting CP"
+    },
+    {
+     "context": "Carded College Action upset alert: Bakersfield cut a 10-point halftime deficit to 3 early in H2, back inside the +8.5 with the ML live. Outcome leans only, uncalibrated priors.",
+     "game": "Cal State Bakersfield @ San Diego",
+     "player": "Cal State Bakersfield Roadrunners +8.5 / ML",
+     "prop": "Spread +8.5 and ML +338 upset leans — trending up",
+     "section": "College Action (CBB)",
+     "sport": "college",
+     "stat": "Down 43–46, H2 14:06 left (trailed 32–42 at halftime; 11–4 H2 run)",
+     "team": "CSUB"
+    }
+   ]
   },
-  "source": "Live check ~5:06 PM ET (Sportradar/ESPN): Lazio 2–1 Inter FINAL in Supercoppa final (Gustav Isaksen 29' + 56' brace, Djed Spence 76' — carded BTTS STRONG and Isaksen scorer tier HIT; Inter win LEAN and Lautaro scorer tier DEAD at the final whistle), Sporting CP 1–1 Estoril at 49' (Yanis Begraoui 36'; Rodrigo Zalazar equalizer 49' — carded Zalazar 25–30% scorer tier HIT, Sporting win STRONG back level, win-by-2 LEAN needs two more, Luis Suárez scorer tier still pending; Andersen goal VAR-cancelled 17'), Louisiana Tech 65–52 Jackson State FINAL (carded LA Tech ML and Under 135.5 both HIT, 117 total), San Diego 42–32 Cal State Bakersfield at halftime, Texas Southern 83–79 Rice FINAL in OT (carded Rice -15.5 dead). Finals: SC Braga 3–2 Académico Viseu, William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 5:01 PM ET Ice lock incl. Fantilli OUT downgrade; no stale GREEN or dead/inactive slip leg left standing; dead rows are College Action/soccer outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool (Zalazar was carded 25–30%, so he is a hit, not off-radar). No verified player box-score lines beyond the soccer scorers, nothing invented.",
-  "updatedAt": "2026-12-22T17:06:00-05:00"
+  "source": "Live check ~5:25 PM ET (Sportradar/ESPN): Sporting CP 2–1 Estoril at 67' (Yanis Begraoui 36'; Rodrigo Zalazar 49' equalizer, assist Luis Guilherme; Luis Guilherme 62' go-ahead, assist Luis Suárez — carded Zalazar 25–30% scorer tier HIT, Sporting win STRONG now leading, win-by-2 LEAN needs one more, Luis Suárez scorer tier still pending despite the assist; Andersen goal VAR-cancelled 17'), Cal State Bakersfield @ San Diego 43–46 in H2 with 14:06 left (42–32 San Diego at halftime; Bakersfield outscored San Diego 11–4 to open H2 — carded Bakersfield +8.5 / ML +338 upset leans back inside the number), Lazio 2–1 Inter FINAL in Supercoppa final (Gustav Isaksen 29' + 56' brace, Djed Spence 76' — carded BTTS STRONG and Isaksen scorer tier HIT; Inter win LEAN and Lautaro scorer tier DEAD), Louisiana Tech 65–52 Jackson State FINAL (carded LA Tech ML and Under 135.5 both HIT), Texas Southern 83–79 Rice FINAL in OT (carded Rice -15.5 dead). Finals: SC Braga 3–2 Académico Viseu, William & Mary 88–80 Coastal Carolina (carded Coastal +7.5 dead by 0.5), IU Indianapolis 98–78 Charleston Southern (carded Under 162.5 dead). Pending: Mercer @ Tennessee Tech 7:30 PM, CFB Arizona State vs Washington 8:30 PM ET. NBA (3 games, 7:00/8:00/10:30 PM ET) and Ice (11 games tonight) — no NBA/NHL games in play yet. No live book lines/prices verified — none shown. Dynamic adjustments/injury watch current for Dec 22 (updated 5:01 PM ET Ice lock incl. Fantilli OUT downgrade; no stale GREEN or dead/inactive slip leg left standing; dead rows are College Action/soccer outcome leans, not slip legs). Off-radar verified against today's data.json pregame pool (Guilherme appears only in a Dec 8 report, not today's pool; Zalazar was carded 25–30%, so he is a hit, not off-radar). No verified player box-score lines beyond the soccer scorers, nothing invented.",
+  "updatedAt": "2026-12-22T17:25:00-05:00"
  },
  "soccer": {
   "assists": [
@@ -22866,5 +22887,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T17:10:24.299475-05:00"
+ "updatedAt": "2026-12-22T17:24:48.605138-05:00"
 }
