@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 21, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Monday · Dec 21, 2026 · Official report card · NBA spotlight</div>
+<h1>Kuzma never played.<br><em>The other two legs hit.</em></h1>
+<p class="sub">Smackers DNA went 0-of-2 — Value 1 (+389) had both graded legs hit (Kelce 62 receiving yards vs o45.5, Kyrou 2 SOG vs o1.5) but Kyle Kuzma was OUT and never played, so the grader leaves it pending on a DNP leg; Value 2 (+360) went 1-of-3, killed by Quentin Grimes (3 PTS vs o9.5) and Clayton Keller (0 assists). The NBA spotlight split cleanly by light: GREEN top props 2/2 (Dončić 52 PRA, Giannis 37 PRA) and model sides 7/10, while YELLOW top props went 2/6 graded and the Lock Party (+476) went 3 hit / 2 miss / 1 DNP. Monday night football inverted the script — New England won 23–20 at Kansas City, Mahomes threw for 109 yards, and every volume leg around him still hit (football graded rows 9 hit / 4 miss). College was the steadiest lane at 11/14 leans; hockey's lone GREEN moneyline lean, Utah, lost 1–5 at Vancouver.</p>
+<div class="score">
+<div class="stat bad"><b>0 / 2</b><span>DNA Today combos hit<br>Value 1 DNP-pending · Value 2 missed 1-of-3</span></div>
+<div class="stat good"><b>9 / 13</b><span>Football graded rows hit<br>Top 10 3/4 · Lab 6/9 · NE 23–20 KC</span></div>
+<div class="stat good"><b>7 / 10</b><span>NBA model side leans<br>GREEN top props 2/2 · Lock Party 3-2 + DNP</span></div>
+<div class="stat good"><b>11 / 14</b><span>College leans hit<br>CBB 7/9 · CFB 4/5 · GREEN Texas State cashed</span></div>
+</div>
+</header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#nba">NBA spotlight</a><a href="#football">Football</a><a href="#hockey">Hockey</a><a href="#soccer">Soccer</a><a href="#college">College</a><a href="#trend">What's working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses</h2>
+<p class="lede">Two Today combos published, both Value slips, no Bando. One was dead before tip on an availability miss the 1:20 PM scout did not catch; the other died on its two non-football legs. Unique graded DNA legs went 3 hit / 2 miss, plus the Kuzma DNP excluded from hit-rate math.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">VALUE 1 +389 · DNP-PENDING</div><h3>Kuzma OUT, both other legs hit</h3>
+<p>Travis Kelce went for 62 receiving yards vs o45.5 and Jordan Kyrou put 2 shots on goal vs o1.5 — both hit. Kyle Kuzma (PTS o9.5) was ruled OUT with adductor injury management after the scout pass and did not appear in Milwaukee's 103–118 loss at San Antonio. Fresh caught the Kuzma news himself and pulled him from his Favorites board; the published DNA slip and Lock Party still carried him.</p>
+<div class="killer">The grader leaves Value 1 pending — a DNP is never graded a miss here — but as a ticket it could not cash. Availability, not form, was the killer: the same failure shape as the Kaprizov/Byfield DNPs, this time on a late scratch.</div></div>
+<div class="miss"><div class="tag">VALUE 2 +360 · 1-OF-3</div><h3>Grimes and Keller both blanked</h3>
+<p>Hunter Henry caught 5 vs o2.5 receptions and hit. Quentin Grimes scored 3 points vs o9.5 in the Lakers' 109–108 win over Indiana, and Clayton Keller recorded 0 assists in Utah's 1–5 loss at Vancouver — Dylan Guenther scored Utah's lone goal, unassisted by Keller.</p>
+<div class="killer">Keller was the shared leg: the same blank killed Fresh's Favorites point leg (1+ point) and sat next to the Utah moneyline miss. One quiet Utah night took out three board positions.</div></div>
+<div class="miss"><div class="tag">AVAILABILITY · NBA</div><h3>One late scratch, three tickets</h3>
+<p>Kuzma's OUT landed after the 1:20 PM scout, so he stayed in the DNA Value 1, the Lock Party (+476), the top-props board and the Edge board. Every one of those sections grades around a DNP tonight instead of a result.</p>
+<div class="killer">The pre-tip availability sweep is still the open repair. Fresh's own board was corrected in time; the published boards were not.</div></div>
+<div class="miss"><div class="tag">SCRIPT INVERSION · MNF</div><h3>Mahomes 109 yards</h3>
+<p>The KC-controlled script never showed: New England won 23–20, Patrick Mahomes went 13/27 for 109 yards and 0 TDs, and his pass-yard legs missed at every rung carded (o233.5 Top 10, o249.5 Lab, Fresh's 200+ Favorites rung, the cheat sheet's alt-down).</p>
+<div class="killer">Everything around him hit anyway — Walker 25 attempts and 2 TDs, Kelce 5 catches for 62, Stevenson 23 attempts and 4 catches, DeVito 255 yards and 2 TDs. Volume floors survived the script flip; the QB ceiling did not.</div></div>
+</div>
+<div class="combo"><div class="combo-head"><h3>Value 1</h3><span class="odds">+389</span><span class="verdict missv">DNP · PENDING IN GRADER</span></div>
+<div class="legs"><span class="leg y">✓ Kelce rec yards o45.5 — 62</span><span class="leg n">DNP Kuzma PTS o9.5 — OUT</span><span class="leg y">✓ Kyrou SOG o1.5 — 2</span></div></div>
+<div class="combo"><div class="combo-head"><h3>Value 2</h3><span class="odds">+360</span><span class="verdict missv">MISS · 1/3</span></div>
+<div class="legs"><span class="leg y">✓ Henry receptions o2.5 — 5</span><span class="leg n">✗ Grimes PTS o9.5 — 3</span><span class="leg n">✗ Keller assists o0.5 — 0</span></div></div>
+<p class="lede">Grader final for Dec 21: football 9 hit / 4 miss / 0 pending, DNA 0 hit / 1 miss / 1 pending (the Kuzma DNP). Fresh's Favorites board is graded leg-by-leg below; placement was not confirmed in the retained record, so it is not graded as a placed slip.</p>
+</section>
+
+<section id="nba"><h2>NBA spotlight — GREENs held, YELLOWs leaked</h2>
+<p class="lede">10 games, all verified final (ESPN): CHA 107–96 PHI · CLE 107–100 NY · ORL 136–103 SAC · BKN 112–95 POR · MIA 128–122 CHI · PHX 119–113 MIN · MEM 102–90 NO · SA 118–103 MIL · LAL 109–108 IND · DEN 126–88 LAC. Top 10 was empty in the published data — unpadded.</p>
+<div class="grid2">
+<div class="card"><h3>Top props 4/8 graded · Lock Party 3-2 + DNP</h3>
+<p>GREEN 2/2: Luka Dončić 52 PRA and Giannis Antetokounmpo 37 PRA, both vs o35.5. YELLOW 2/6 graded: Pelle Larsson 32 PRA vs o14.5 and Jalen Suggs 22 PTS vs o10.5 hit — Larsson flipping his Dec 14/20 lone-miss role — while Grimes (3), Josh Hart (9 vs o9.5), Jonathan Kuminga (16 PRA vs o19.5) and Andrew Wiggins (5) missed. Kuzma DNP excluded.</p>
+<p>Lock Party +476 (probability pass, not a value screen): Dončić, Giannis and Hart o0.5 hit; Kuminga and Grimes missed; Kuzma DNP. Edge board: GREEN 2/2, YELLOW 2/6 graded, RED 11/24 graded. Lab: Dončić 39 PTS cleared o30.5, Austin Reaves 16 missed o20.5.</p></div>
+<div class="card"><h3>Model sides 7/10 · Long Shots</h3>
+<p>Side leans hit on San Antonio, the Lakers, Orlando, Miami, Charlotte, Denver and Cleveland; missed on Portland, Minnesota and New Orleans. Second straight strong side night after Dec 20's 8/9 — still a small sample against the weak run before it.</p>
+<p>Long Shots 3PT (graded at 3+ made, uncalibrated priors): season GREEN 2/3 (LaMelo Ball 6, Toumani Camara 3; Zach LaVine 1), season YELLOW 5/7 graded (Desmond Bane 7 the standout; Herro DNP excluded). Last-5 YELLOW 6/6 graded, GREEN 2/3 graded. Up Next LaMelo cleared with 6. Alt-up main rungs 7/12.</p></div>
+</div></section>
+
+<section id="football"><h2>Football — volume survived the flip</h2>
+<p class="lede">One game, verified final (ESPN): NE 23–20 KC. Graded rows 9 hit / 4 miss — Top 10 3/4, Lab 6/9. The market's KC-controlled script lost; the reception/attempt floors did not.</p>
+<div class="grid2">
+<div class="card"><h3>Top 10 3/4 · Lab 6/9</h3>
+<p>Hits: Kelce 5 receptions (o3.5 and Lab o4.5), Henry 5 receptions, Rhamondre Stevenson 4 receptions, 23 rush attempts and 81 rush yards, Kenneth Walker 25 attempts and 2 TDs, Tommy DeVito 2 pass TDs. Misses were all ceiling/TD shape: Mahomes 109 pass yards (both rungs) and 0 pass TDs, Kelce anytime TD blank.</p></div>
+<div class="card"><h3>MNF cheat-sheet slip 3/4 · Favorites legs 3/8</h3>
+<p>The discounted suggested slip — Walker attempts, Mahomes alt-down, Kelce alt-down, Stevenson attempts — went 3/4 with Mahomes the killer at any alt rung above 109. The Sunday-volume haircut pointed the right way and still was not deep enough for a 109-yard night.</p>
+<p>Fresh's Favorites board legs: Kelce 3+ receptions, Stevenson 3+ receptions and Walker 17+ attempts hit; Utah ML, Keller 1+ point, Kuminga 20+ PRA (16), Mahomes 200+ (109) and Giannis 40+ PRA (37) missed. His two avoid calls split: Kuzma OUT was the save of the night, Guenther goal — passed — scored Utah's only goal. Placement unconfirmed; legs graded only. Q1 Reception Board not graded — no verified Q1 pass in the retained record.</p></div>
+</div></section>
+
+<section id="hockey"><h2>Hockey — the Utah night</h2>
+<p class="lede">5 games, all verified final (NHL API, OFF): WSH 3–0 TOR · STL 7–5 FLA · CBJ 4–3 PHI (OT) · VAN 5–1 UTA · VGK 4–1 CAR. Long Shots: none carded — empty by design. All-Star board had no game tonight for any listed name.</p>
+<div class="grid2">
+<div class="card"><h3>Boards</h3>
+<p>The lone moneyline lean, GREEN Utah, lost 1–5 at Vancouver — Elias Pettersson, the day-to-day gametime call, played 25:15 with an assist, and Leevi Meriläinen made 31 saves. Assists board 2/7: GREEN Keller blanked, YELLOW 2/6 (Sebastian Aho, Zach Werenski). Goals board: GREEN 1/2 (Guenther scored, Alex Ovechkin blanked in an 11:18 night), YELLOW 4/19. Top props: GREEN Kyrou SOG hit, GREEN Keller assist missed; YELLOW SOG 5/9, YELLOW assists 2/6.</p></div>
+<div class="card"><h3>Goalies + flags</h3>
+<p>Logan Thompson shut out Toronto (24 saves); Sergei Bobrovsky started for Toronto as the confirmed flag said, not carded Anthony Stolarz. Binnington, Markstrom, Talbot and Woll all started as carded. Brandon Bussi and Adin Hill started despite expected-starter flags naming Kochetkov and Carter Hart. Karel Vejmelka was pulled after 44:25 in the Utah loss. All three OUT flags (Chychrun, Tippett, DeBrusk) sat — a clean flag night after five straight quirk nights.</p></div>
+</div></section>
+
+<section id="soccer"><h2>Soccer — STRONG sides, dead BTTS</h2>
+<p class="lede">5 matches, all verified full-time (ESPN): Kocaelispor 1–0 Trabzonspor (90+5 winner) · Benfica 5–2 Rio Ave · Aston Villa 2–0 Chelsea · Athletic Club 2–1 Real Betis · FC Porto 4–3 Famalicão. Analyst tiers only — no fair_p, price-needed, or +EV.</p>
+<div class="grid2">
+<div class="card"><h3>Moneylines, totals, BTTS</h3>
+<p>STRONG moneylines 2/2 (Benfica, Porto — Porto by one, so the LEAN win-by-2 missed; Benfica covered by three). LEAN moneylines 1/2: Athletic hit, Trabzonspor lost at home for the first time on a stoppage-time goal, killing its win-by-2 lean too. Over 2.5: LEAN 3/3, but the STRONG Chelsea–Villa over and STRONG BTTS both died in a 0–2. BTTS LEAN YES 2/2, LEAN NO 1/2 (Trabzonspor hit, Rio Ave–Benfica missed at 2–5). Under 2.5 LEAN Trabzonspor hit. Draw watch LIVE 0/3 — no draws on the slate; both draw-unlikely games decided.</p></div>
+<div class="card"><h3>Scorers</h3>
+<p>🔥 Vangelis Pavlidis scored twice, both penalties, in the 5–2 — fire tier hit again. Scorers board 2/10: Pavlidis and Borja Sainz scored; Jackson, Prestianni, Veiga, Rogers, Berenguer, Onuachu, Koutsias and Abde all blanked, while Alysson (Villa brace) and Óscar Aranda (Famalicão hat-trick) did the damage off-board. GK-saves HIGH rows stay pending by rule. Assists board not graded — the verified feed details recovered goals only, labeled unrecovered rather than guessed.</p></div>
+</div></section>
+
+<section id="college"><h2>College — steadiest lane</h2>
+<p class="lede">Leans 11/14 graded (WATCH no-leans excluded), all verified final (ESPN): CBB 7/9, CFB 4/5.</p>
+<div class="card"><p>CBB YELLOWs: Bucknell +6.5 won outright 72–68 at Hofstra, West Georgia +6.5 won outright 98–92 vs Queens with the Over 164.5 clearing at 190, UIC ML and Under 133.5 both hit (71–49), Pepperdine −15.5 and Over 145.5 both hit (88–63). The two misses were the same game: Utah State ML and Over 156.5 both died in a 66–78 loss to George Washington — the upset alert was live for a reason. CFB: GREEN Texas State ML cashed 65–17 with the −13.5 and Over 57.5 also hitting; App State ML hit 45–10, its Under 51.5 missed at 55. Both upset-alert spreads won outright — a different shape from the straight upset MLs that kept leaking.</p></div>
+</section>
+
+<section id="trend"><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>GREEN lights and volume floors: NBA GREEN top props 2/2, football reception/attempt legs 9/13 graded rows, Kyrou SOG and Henry receptions carrying their DNA legs.</li>
+<li>NBA model sides 7/10, second strong night running (8/9 Dec 20) after the weak stretch — watch, don't declare.</li>
+<li>College leans 11/14 with both upset-alert spreads winning outright; soccer STRONG moneylines 2/2 and Over 2.5 LEANs 3/3; 🔥 Pavlidis brace.</li>
+<li>OUT flags clean for once: all three hockey OUTs sat, Pettersson DTD played and produced.</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Availability after the scout pass: Kuzma's late OUT sat in DNA, Lock Party, top props and Edge. Fresh fixed his own board; the published boards never got the sweep.</li>
+<li>Shared-leg concentration again: Keller blank + Utah ML miss took out DNA Value 2 and two Favorites legs on one quiet team night.</li>
+<li>YELLOW conversion: NBA YELLOW top props 2/6, hockey assists 2/7 and goals YELLOW 4/19, soccer scorers 2/10, STRONG BTTS/over dead in Chelsea 0–2.</li>
+<li>QB ceiling legs in a flipped script: Mahomes missed at 249.5, 233.5, 200+ and alt-down alike.</li>
+</ul></div>
+</div>
+<p class="lede">Tracker read: twelve carded nights (Dec 10–21). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1, 1/2, none, 0/1, none, 2/4, 2/4, 0/2 — tonight's zero is one DNP and one 1-of-3, not a construction failure; every cash in the run is still a volume-leg construction. Steadiest lanes: GREEN lights, volume floors, college leans, soccer STRONG sides. Recurring leaks: late availability, shared-leg concentration, YELLOW goal/scorer volume. Framework notes are proposals for Fresh — one night never carries a formula change, nothing auto-applies. Analysis only — no bets placed by Vision.</p>
+<div class="note">What's not in this card: GK-saves rows pending by rule; soccer assists board unrecovered from the verified feed; Q1 Reception Board not graded (no verified Q1 pass); Fresh's Favorites placement unconfirmed, legs only; DNPs excluded from hit-rate math, never graded as misses.</div>
+</section>
+<footer>Graded Dec 22 ~1:30 AM ET from verified finals only: ESPN NBA (10/10 final), ESPN NFL (1/1 final), NHL API (5/5 OFF), ESPN soccer (5/5 full-time), ESPN college (8 lean games final). Grader: changed=true, created dna_2026-12-21_graded.json, no errors — newly graded Dec 21 football (9 hit / 4 miss / 0 pending) and DNA (0 hit / 1 miss / 1 pending, Kuzma DNP). Soccer analyst tiers only; hockey/NBA thresholds are uncalibrated priors, price-needed only.</footer>
+</div></body></html>
