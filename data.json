@@ -1400,52 +1400,7 @@
  ],
  "dna": {
   "date": "2026-12-22",
-  "dateExcluded": [
-   {
-    "game": "MIL @ SAS",
-    "line": "o9.5",
-    "market": "PTS",
-    "player": "Kyle Kuzma",
-    "price": -180,
-    "reason": "game dated 2026-12-21 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "MIL"
-   },
-   {
-    "game": "IND @ LAL",
-    "line": "o9.5",
-    "market": "PTS",
-    "player": "Quentin Grimes",
-    "price": -160,
-    "reason": "game dated 2026-12-21 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "LAL"
-   },
-   {
-    "game": "WSH@TOR",
-    "line": "",
-    "market": "Cole Hutson anytime goalscorer",
-    "player": "Cole Hutson",
-    "price": 300,
-    "reason": "game dated 2026-12-21 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "WSH"
-   },
-   {
-    "game": "CAR@VGK",
-    "line": "",
-    "market": "William Karlsson anytime goalscorer",
-    "player": "William Karlsson",
-    "price": 250,
-    "reason": "game dated 2026-12-21 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "VGK"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
    "note": "DNA rebuilt 2026-12-22: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -6945,10 +6900,6 @@
    },
    "value": {
     "excluded": [
-     "Luka Dončić PRA o35.5 @ -1099 (Lock Party, fails -200 cap)",
-     "Giannis Antetokounmpo PRA o35.5 @ -1099 (Lock Party, fails -200 cap)",
-     "Josh Hart PTS o0.5 @ -300 (Lock Party, fails -200 cap)",
-     "Jonathan Kuminga PRA o19.5 @ -230 (Lock Party, fails -200 cap)",
      "Jordan Kyrou SOG o1.5 (hockey Top Props, no book price)",
      "Clayton Keller Assists o0.5 (hockey Top Props, no book price)",
      "Clayton Keller Assists o0.5 (hockey Assists, no book price)"
@@ -9994,10 +9945,10 @@
  },
  "lab": [],
  "meta": {
-  "buildNumber": 841,
+  "buildNumber": 842,
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "College Action updated — 7 high-conviction college games today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-20) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 3 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -10036,7 +9987,7 @@
     "floorNote": "",
     "game": "IND @ LAL",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -10056,7 +10007,7 @@
     "floorNote": "",
     "game": "MIL @ SAS",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10076,7 +10027,7 @@
     "floorNote": "",
     "game": "CHI @ MIA",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -10096,7 +10047,7 @@
     "floorNote": "",
     "game": "IND @ LAL",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10136,7 +10087,7 @@
     "floorNote": "",
     "game": "NYK @ CLE",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10156,7 +10107,7 @@
     "floorNote": "",
     "game": "PHX @ MIN",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o19.5",
@@ -11714,128 +11665,14 @@
    }
   ],
   "lockParty": {
-   "candidates": 9,
-   "dec": 5.756,
-   "leftOut": [
-    {
-     "l15Avg": 14.53,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Jalen Suggs",
-     "stat": "PTS"
-    },
-    {
-     "l15Avg": 16.33,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o14.5",
-     "player": "Pelle Larsson",
-     "stat": "PRA"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.087,
-     "fair": 0.837,
-     "game": "IND @ LAL",
-     "inPlay": false,
-     "l15Avg": 48.93,
-     "l15Hits": 15,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Luka Dončić",
-     "price": -1099,
-     "stat": "PRA",
-     "team": "LAL",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.148,
-     "fair": 0.781,
-     "game": "CHI @ MIA",
-     "inPlay": false,
-     "l15Avg": 46.0,
-     "l15Hits": 13,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Giannis Antetokounmpo",
-     "price": -1099,
-     "stat": "PRA",
-     "team": "MIA",
-     "tip": "7:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.217,
-     "fair": 0.913,
-     "game": "NYK @ CLE",
-     "inPlay": false,
-     "l15Avg": 7.93,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o0.5",
-     "player": "Josh Hart",
-     "price": -300,
-     "stat": "PTS",
-     "team": "NYK",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.052,
-     "fair": 0.733,
-     "game": "PHX @ MIN",
-     "inPlay": false,
-     "l15Avg": 24.0,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o19.5",
-     "player": "Jonathan Kuminga",
-     "price": -230,
-     "stat": "PRA",
-     "team": "MIN",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.239,
-     "fair": 0.797,
-     "game": "MIL @ SAS",
-     "inPlay": false,
-     "l15Avg": 13.4,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Kyle Kuzma",
-     "price": -180,
-     "stat": "PTS",
-     "team": "MIL",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.257,
-     "fair": 0.773,
-     "game": "IND @ LAL",
-     "inPlay": false,
-     "l15Avg": 16.8,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Quentin Grimes",
-     "price": -160,
-     "stat": "PTS",
-     "team": "LAL",
-     "tip": "10:00 PM"
-    }
-   ],
-   "note": "Lock Party: 6 legs at +476 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 8,
-   "price": 476,
-   "reaches400": true
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "longShots": {
    "altUps": [
@@ -14676,8 +14513,8 @@
   },
   "meta": {
    "cardStatus": "Dec 21, 2026 deep scout loaded · 10 games",
-   "edgeNote": "35 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 6 also in the Lock Party.",
-   "lockNote": "Lock Party: 6 legs at +476 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "35 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-21 18:23 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 21, 2026 — 10-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 10 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -20825,5 +20662,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-22T07:02:41.734540-05:00"
+ "updatedAt": "2026-12-22T11:01:52.337721-05:00"
 }
