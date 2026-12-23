@@ -5511,17 +5511,17 @@
    },
    "value": {
     "excluded": [
-     "Victor Wembanyama PTS o4.5 @ -426 (Lock Party, fails -200 cap)",
-     "Luka Dončić PTS o6.5 @ -500 (Lock Party, fails -200 cap)",
-     "Shai Gilgeous-Alexander PTS o5.5 @ -450 (Lock Party, fails -200 cap)",
+     "Victor Wembanyama PRA o35.5 @ -699 (Lock Party, fails -200 cap)",
+     "Shai Gilgeous-Alexander PRA o35.5 @ -350 (Lock Party, fails -200 cap)",
      "Giannis Antetokounmpo PRA o35.5 @ -800 (Lock Party, fails -200 cap)",
      "Ja'Kobe Walter PRA o10.5 @ -599 (Lock Party, fails -200 cap)",
+     "Tristan da Silva PTS o9.5 @ -300 (Lock Party, fails -200 cap)",
+     "Pelle Larsson PRA o14.5 @ -225 (Lock Party, fails -200 cap)",
      "Nikita Kucherov Assists o0.5 (hockey Top Props, no book price)",
      "Darren Raddysh SOG o1.5 (hockey Top Props, no book price)",
      "Kirill Marchenko SOG o1.5 (hockey Top Props, no book price)",
      "Nikita Kucherov Assists o0.5 (hockey Assists, no book price)",
-     "Jack Eichel Assists o0.5 (hockey Assists, no book price)",
-     "Tristan da Silva PTS o9.5 @ +1200 (Lock Party) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Jack Eichel Assists o0.5 (hockey Assists, no book price)"
     ],
     "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
     "slips": []
@@ -12503,7 +12503,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 879,
+  "buildNumber": 880,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Cristiano Ronaldo (daily,injuryWatch)",
@@ -12531,7 +12531,7 @@
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + J. Johnson rec yards o37.5 + C. Otton rec yards o30.5 + M. Mayer rec yards o31.5 = <b>+1500</b>, joint 0.656 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 16",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 10 names being watched today.",
+  "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 5 Risk legs.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -12590,7 +12590,7 @@
     "floorNote": "",
     "game": "SAS @ BKN",
     "gem": true,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -12650,7 +12650,7 @@
     "floorNote": "",
     "game": "CHI @ MIA",
     "gem": false,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o14.5",
@@ -12670,7 +12670,7 @@
     "floorNote": "",
     "game": "OKC @ NOP",
     "gem": true,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -13514,7 +13514,7 @@
     "floorNote": "",
     "game": "OKC @ NOP",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o30.5",
@@ -14824,64 +14824,39 @@
    }
   ],
   "lockParty": {
-   "candidates": 10,
-   "dec": 30.907,
-   "leftOut": [
-    {
-     "l15Avg": 17.33,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o14.5",
-     "player": "Pelle Larsson",
-     "stat": "PRA"
-    }
-   ],
+   "candidates": 9,
+   "dec": 3.716,
+   "leftOut": [],
    "legs": [
     {
      "book": "hardrockbet",
-     "edge": 0.235,
-     "fair": 1.0,
+     "edge": -0.065,
+     "fair": 0.818,
      "game": "SAS @ BKN",
      "inPlay": false,
-     "l15Avg": 34.73,
+     "l15Avg": 50.93,
      "l15Hits": 15,
      "l15N": 15,
-     "line": "o4.5",
+     "line": "o35.5",
      "player": "Victor Wembanyama",
-     "price": -426,
-     "stat": "PTS",
+     "price": -699,
+     "stat": "PRA",
      "team": "SAS",
      "tip": "7:30 PM"
     },
     {
      "book": "hardrockbet",
-     "edge": 0.2,
-     "fair": 1.0,
-     "game": "DEN @ LAL",
-     "inPlay": false,
-     "l15Avg": 34.33,
-     "l15Hits": 15,
-     "l15N": 15,
-     "line": "o6.5",
-     "player": "Luka Dončić",
-     "price": -500,
-     "stat": "PTS",
-     "team": "LAL",
-     "tip": "10:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.222,
-     "fair": 1.0,
+     "edge": -0.072,
+     "fair": 0.722,
      "game": "OKC @ NOP",
      "inPlay": false,
-     "l15Avg": 31.2,
-     "l15Hits": 15,
+     "l15Avg": 40.93,
+     "l15Hits": 14,
      "l15N": 15,
-     "line": "o5.5",
+     "line": "o35.5",
      "player": "Shai Gilgeous-Alexander",
-     "price": -450,
-     "stat": "PTS",
+     "price": -350,
+     "stat": "PRA",
      "team": "OKC",
      "tip": "8:00 PM"
     },
@@ -14919,7 +14894,7 @@
     },
     {
      "book": "hardrockbet",
-     "edge": 9.054,
+     "edge": 0.031,
      "fair": 0.773,
      "game": "CHA @ ORL",
      "inPlay": false,
@@ -14928,16 +14903,32 @@
      "l15N": 15,
      "line": "o9.5",
      "player": "Tristan da Silva",
-     "price": 1200,
+     "price": -300,
      "stat": "PTS",
      "team": "ORL",
      "tip": "7:00 PM"
+    },
+    {
+     "book": "hardrockbet",
+     "edge": 0.112,
+     "fair": 0.77,
+     "game": "CHI @ MIA",
+     "inPlay": false,
+     "l15Avg": 17.33,
+     "l15Hits": 9,
+     "l15N": 15,
+     "line": "o14.5",
+     "player": "Pelle Larsson",
+     "price": -225,
+     "stat": "PRA",
+     "team": "MIA",
+     "tip": "7:30 PM"
     }
    ],
-   "note": "Lock Party: 6 legs at +2991 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 7,
-   "price": 2991,
-   "reaches400": true
+   "note": "Lock Party: 6 legs at +272 — BELOW the +400 floor even at 6 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "picked": 6,
+   "price": 272,
+   "reaches400": false
   },
   "longShots": {
    "altUps": [
@@ -17169,7 +17160,7 @@
     "meta": {
      "date": "2026-12-23",
      "gamesFinal": 438,
-     "generated": "2026-12-23T18:28:21",
+     "generated": "2026-12-23T18:30:24",
      "note": "Season first-basket history from ESPN play-by-play (438 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -19294,8 +19285,8 @@
   },
   "meta": {
    "cardStatus": "Dec 23, 2026 deep scout loaded · 15 games",
-   "edgeNote": "50 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 4 also in the Lock Party.",
-   "lockNote": "Lock Party: 6 legs at +2991 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "50 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 6 also in the Lock Party.",
+   "lockNote": "Lock Party: 6 legs at +272 — BELOW the +400 floor even at 6 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
    "sub": "Deep scout · run 2026-12-23 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 23, 2026 — 15-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 12 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -30635,5 +30626,5 @@
    "mean 4.6 vs book o2.5 (ratio 1.84) · fair_p re-priced at HR 12/23 line · price-needed −420 (+20% edge) · faces #20 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-23T13:26:49.812294-05:00"
+ "updatedAt": "2026-12-23T13:28:53.987694-05:00"
 }
