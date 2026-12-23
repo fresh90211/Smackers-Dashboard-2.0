@@ -12503,7 +12503,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 880,
+  "buildNumber": 881,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Cristiano Ronaldo (daily,injuryWatch)",
@@ -12531,7 +12531,7 @@
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + J. Johnson rec yards o37.5 + C. Otton rec yards o30.5 + M. Mayer rec yards o31.5 = <b>+1500</b>, joint 0.656 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 16",
-  "releaseNotes": "Smackers DNA updated — 0 Value slips, 0 Bando groups, 5 Risk legs.",
+  "releaseNotes": "Smackers Live updated — 5 hit, 2 trending up, 2 trending down, 2 off-radar. As of ~1:50 PM ET check — Olympiacos 1–0 AEK Athens HALFTIME (Roca header 20'); Al-Ahli 1–3 Al-Nassr FINAL",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -17160,7 +17160,7 @@
     "meta": {
      "date": "2026-12-23",
      "gamesFinal": 438,
-     "generated": "2026-12-23T18:30:24",
+     "generated": "2026-12-23T18:52:26",
      "note": "Season first-basket history from ESPN play-by-play (438 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -26686,7 +26686,7 @@
   "today": "2026-12-23"
  },
  "smackersLive": {
-  "asOfLabel": "As of ~1:22 PM ET check — Olympiacos 1–0 AEK Athens 22' (Roca header 20'); Al-Ahli 1–3 Al-Nassr FINAL",
+  "asOfLabel": "As of ~1:50 PM ET check — Olympiacos 1–0 AEK Athens HALFTIME (Roca header 20'); Al-Ahli 1–3 Al-Nassr FINAL",
   "counts": {
    "hit": 5,
    "offRadar": 2,
@@ -26704,7 +26704,7 @@
    {
     "game": "Olympiacos vs AEK Athens",
     "sport": "soccer",
-    "state": "Olympiacos 1–0 AEK Athens · 22' 1st half (Roca header 20' assist Saliakas; Roca on 11' for Fortounis)"
+    "state": "Olympiacos 1–0 AEK Athens · HALFTIME (Roca header 20' assist Saliakas; Roca on 11' for Fortounis; AEK scoreless, Zini 3 shots)"
    },
    {
     "game": "Georgetown at UConn (CBB)",
@@ -26821,25 +26821,25 @@
      "team": "Olympiacos"
     },
     {
-     "context": "Quiet start — Zini (3 shots) carrying AEK's early threat instead; scorer read still live but cooling",
+     "context": "Quiet first half — Zini (3 shots, 1 on target) carrying AEK's threat instead; scorer read still live but cooling",
      "game": "Olympiacos vs AEK Athens",
      "player": "Luka Jović",
      "prop": "Anytime scorer (analyst)",
      "section": "Soccer scorers",
      "sport": "soccer",
-     "stat": "Started, 0 shots thru 22'; AEK scoreless, trailing 0–1",
+     "stat": "Started, no goal thru HT; AEK scoreless, trailing 0–1 at halftime",
      "team": "AEK Athens"
     }
    ],
    "trendingUp": [
     {
-     "context": "Early lead supports all three leans; one goal total so far keeps Under 2.5 / NO BTTS live",
+     "context": "Halftime lead supports all three leans; one goal total at HT keeps Under 2.5 / NO BTTS live into 2H",
      "game": "Olympiacos vs AEK Athens",
      "player": "Olympiacos win LEAN / Under 2.5 LEAN / NO BTTS LEAN",
      "prop": "Win LEAN + Under 2.5 LEAN + NO BTTS LEAN (analyst)",
      "section": "Soccer leans",
      "sport": "soccer",
-     "stat": "1–0 at 22' — modal 1–0 scoreline live, AEK scoreless",
+     "stat": "1–0 at HALFTIME — modal 1–0 scoreline live at the break, AEK scoreless",
      "team": "Olympiacos"
     },
     {
@@ -26849,13 +26849,13 @@
      "prop": "Anytime scorer (conditional on starting — condition met)",
      "section": "Soccer scorers",
      "sport": "soccer",
-     "stat": "Started at RW, 1 shot off target, no goal thru 22'",
+     "stat": "Started at RW, 1 shot off target, no goal thru HT",
      "team": "Olympiacos"
     }
    ]
   },
-  "source": "Live check ~1:22 PM ET (Sportradar just-now crawl: Olympiacos leads AEK Athens 1-0, 22' elapsed, 1st half; Joel Roca header 20' assist Manolis Saliakas, Roca on 11' for Konstantinos Fortounis; Jota Silva started, 1 shot off target; Luka Jović started, 0 shots; Zini 3 shots for AEK, Tiknizyan yellow 9'; Marin shot off target 22'). Saudi Super Cup final complete earlier: Al-Nassr 3-1 Al-Ahli (Al-Ghamdi 9' assist Félix; Toney penalty 59'; Ronaldo penalty 72'; Mané 88'). College all pregame, no early starts/changes verified: Georgetown at UConn 3:00 PM ET, Armed Forces Bowl UTSA vs Air Force 5:30 PM, Marquette at Butler + Santa Clara vs Oregon State 6:00 PM, St. John's at Seton Hall 8:00 PM, Frisco Bowl Liberty vs New Mexico 9:00 PM ET; NBA/NHL slates tonight. No live book lines/prices verified — none shown. Dynamic adjustments: Fortounis carded assist/scorer read dead after 11' sub-off — flagged trending down, no stale GREEN left standing.",
-  "updatedAt": "2026-12-23T13:22:34-05:00"
+  "source": "Live check ~1:50 PM ET (Sportradar + NetScores halftime crawl 18:50 UTC: Olympiacos leads AEK Athens 1-0 at halftime, 45+2'; Joel Roca header 20' assist Manolis Saliakas, Roca on 11' for Konstantinos Fortounis; Jota Silva started, 1 shot off target, no goal thru HT; Luka Jović started, no goal thru HT; Zini 3 shots (1 on target) for AEK, Moukoudi 2 shots off target, Tiknizyan yellow 9'; Pirola shot on target saved 45+1'; possession/shots roughly even, AEK scoreless). Saudi Super Cup final complete earlier: Al-Nassr 3-1 Al-Ahli (Al-Ghamdi 9' assist Félix; Toney penalty 59'; Ronaldo penalty 72'; Mané 88'). College all pregame: Georgetown at UConn 3:00 PM ET, Armed Forces Bowl UTSA vs Air Force 5:30 PM, Marquette at Butler + Santa Clara vs Oregon State 6:00 PM, St. John's at Seton Hall 8:00 PM, Frisco Bowl Liberty vs New Mexico 9:00 PM ET; NBA/NHL slates tonight. No live book lines/prices verified — none shown. Dynamic adjustments current (13:23 ET): Fortounis carded assist/scorer read dead after 11' sub-off — flagged trending down, no stale GREEN left standing.",
+  "updatedAt": "2026-12-23T13:50:39-05:00"
  },
  "soccer": {
   "assists": [
@@ -30626,5 +30626,5 @@
    "mean 4.6 vs book o2.5 (ratio 1.84) · fair_p re-priced at HR 12/23 line · price-needed −420 (+20% edge) · faces #20 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-23T13:28:53.987694-05:00"
+ "updatedAt": "2026-12-23T13:50:44.092894-05:00"
 }
