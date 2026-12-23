@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 22, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Tuesday · Dec 22, 2026 · Official report card · Hockey spotlight</div>
+<h1>Eichel blanked twice.<br><em>Two 3-of-4s died with him.</em></h1>
+<p class="sub">Smackers DNA went 0-of-5 — one Value slip and four Bando groups — even though unique DNA legs went 10 hit / 7 miss. The misses were spread one to a ticket, and Jack Eichel's 0-assist night in Vegas's 1–3 loss at Anaheim was the shared killer: it sank Value 1 (+331, 1-of-3) and Bando 1 (+599, 3-of-4, with Darren Raddysh 3 SOG, Nikita Kucherov 1 assist and Jason Robertson scoring in just 5:40 of ice time all hitting). Bando 4 (+2834) was the other 3-of-4, killed only by Matt Boldy. The hockey spotlight itself was respectable — top-props GREENs 2/3, goals GREENs 8/13, assists board 11/19 — but moneyline leans went 1/4 and Long Shots 1/6. The NBA model sides went 0/3 on a 3-game slate, soccer totals swept (Over 2.5 3/3, STRONG BTTS hit) while 🔥 Luis Suárez assisted but did not score, and college leans went 7/12 with both GREENs cashing.</p>
+<div class="score">
+<div class="stat bad"><b>0 / 5</b><span>DNA Today combos hit<br>Two 3-of-4s · unique legs 10 hit / 7 miss</span></div>
+<div class="stat good"><b>8 / 13</b><span>Hockey goals GREENs scored<br>Top-props GREEN 2/3 · assists 11/19</span></div>
+<div class="stat bad"><b>0 / 3</b><span>NBA model side leans<br>Top props 1/2 · Top 10 empty, unpadded</span></div>
+<div class="stat good"><b>3 / 3</b><span>Soccer Over 2.5 leans<br>STRONG BTTS hit · 🔥 Suárez blanked</span></div>
+</div>
+</header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#hockey">Hockey spotlight</a><a href="#nba">NBA</a><a href="#soccer">Soccer</a><a href="#college">College</a><a href="#trend">What's working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses</h2>
+<p class="lede">Five Today combos published — Value 1 plus Bando 1–4, no This Week combos — and none cashed. This was not a leg-quality failure: 10 of 17 unique legs hit. It was distribution plus one shared leg. Every combo carried at least one miss, and the two 3-of-4s are the hidden misses that matter.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">BANDO 1 +599 · 3-OF-4</div><h3>Eichel was the only miss</h3>
+<p>Darren Raddysh put 3 shots on goal vs o1.5, Nikita Kucherov assisted Tampa Bay's lone goal (19:09 of the third, forcing OT in a 1–2 shootout loss to St. Louis), and Jason Robertson scored for Dallas — in only 5:40 of ice time before leaving the 5–2 win over Calgary. Jack Eichel recorded 0 assists and 0 points in 19:52 as Vegas lost 1–3 at Anaheim, Cutter Gauthier scoring twice.</p>
+<div class="killer">Eichel was also in Value 1, so one blank night killed two tickets — the shared-leg pattern again, this time across Value and Bando on the same night.</div></div>
+<div class="miss"><div class="tag">BANDO 4 +2834 · 3-OF-4</div><h3>Boldy alone blanked</h3>
+<p>Auston Matthews scored for Toronto, Dylan Larkin scored for Montreal, and Cutter Gauthier scored twice for Anaheim. Matt Boldy did not score in Minnesota's 3–9 home loss to Los Angeles — a game where the goals came, just not from the carded Wild names: Kirill Kaprizov also blanked (1 assist) and Quinn Hughes had 0 assists.</p>
+<div class="killer">An all-goal Bando went 3-of-4. That is the ceiling shape working almost exactly as priced — one leg short at +2834 is not a construction error, it is the ticket.</div></div>
+<div class="miss"><div class="tag">VALUE 1 +331 · 1-OF-3</div><h3>The questionable leg stayed in DNA</h3>
+<p>Kucherov's assist hit. Naji Marshall — flagged QUESTIONABLE (right shoulder stinger) at 1:28 PM ET, pulled from the Lock Party/form slip and caution-flagged everywhere else — still sat in DNA Value 1, played only 12 minutes, and scored 3 points vs o9.5 (0 rebounds) in Dallas's 128–118 win at Golden State. Eichel's blank finished it.</p>
+<div class="killer">Same shape as the Kuzma night before it: the dynamic adjustment rebuilt one slip and never propagated to the published DNA combo. The caution was right; the sweep was incomplete.</div></div>
+<div class="miss"><div class="tag">BANDO 2 +1061 · 2-OF-4 · BANDO 3 +2742 · 2-OF-4</div><h3>Marchenko 0 shots; the Minnesota blanks</h3>
+<p>Bando 2: Macklin Celebrini and Kyle Connor both scored, but Kirill Marchenko recorded 0 shots on goal in 18:12 (Toronto's 3–6 loss at Detroit — the lone top-props GREEN miss) and Tage Thompson blanked for Buffalo. Bando 3: Alex DeBrincat and Jack Hughes both scored — Hughes's goal is verified in the NHL boxscore — while Cole Caufield and Kirill Kaprizov blanked.</p>
+<div class="killer">Grader note: the automated grader's leg detail listed Jack Hughes as a miss (a same-surname match — Luke/Quinn Hughes both blanked); the verified boxscore has Jack Hughes scoring at 10:58 of the second. The combo outcome is unchanged — Bando 3 still misses on Caufield and Kaprizov — but the card shows the verified leg, not the grader detail.</div></div>
+</div>
+<div class="combo"><div class="combo-head"><h3>Value 1</h3><span class="odds">+331</span><span class="verdict missv">MISS · 1/3</span></div>
+<div class="legs"><span class="leg n">✗ Marshall PTS o9.5 — 3 (12 min, questionable)</span><span class="leg y">✓ Kucherov assists o0.5 — 1</span><span class="leg n">✗ Eichel assists o0.5 — 0</span></div></div>
+<div class="combo"><div class="combo-head"><h3>Bando 1</h3><span class="odds">+599</span><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg y">✓ Raddysh SOG o1.5 — 3</span><span class="leg y">✓ Kucherov assists o0.5 — 1</span><span class="leg n">✗ Eichel assists o0.5 — 0</span><span class="leg y">✓ Robertson anytime goal — scored (5:40 TOI)</span></div></div>
+<div class="combo"><div class="combo-head"><h3>Bando 2</h3><span class="odds">+1061</span><span class="verdict missv">MISS · 2/4</span></div>
+<div class="legs"><span class="leg n">✗ Marchenko SOG o1.5 — 0</span><span class="leg y">✓ Celebrini anytime goal — scored</span><span class="leg n">✗ Tage Thompson anytime goal — blank</span><span class="leg y">✓ Kyle Connor anytime goal — scored</span></div></div>
+<div class="combo"><div class="combo-head"><h3>Bando 3</h3><span class="odds">+2742</span><span class="verdict missv">MISS · 2/4</span></div>
+<div class="legs"><span class="leg y">✓ DeBrincat anytime goal — scored</span><span class="leg n">✗ Caufield anytime goal — blank</span><span class="leg y">✓ Jack Hughes anytime goal — scored</span><span class="leg n">✗ Kaprizov anytime goal — blank</span></div></div>
+<div class="combo"><div class="combo-head"><h3>Bando 4</h3><span class="odds">+2834</span><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg y">✓ Matthews anytime goal — scored</span><span class="leg y">✓ Larkin anytime goal — scored</span><span class="leg y">✓ Gauthier anytime goal — 2 goals</span><span class="leg n">✗ Boldy anytime goal — blank</span></div></div>
+<p class="lede">Grader final for Dec 22: DNA 0 hit / 5 miss / 0 pending (Value 0/1, Bando 0/4). Risk legs went 1/7 — only Charlie Coyle's anytime goal (+250) hit; the Toronto moneyline model-vs-book leg and the Montour, Cuylle, Josi, Luke Hughes and William Karlsson goal legs all missed, as Risk legs are priced to do. No Fresh slip or Favorites board was confirmed placed in the retained record, so none is graded as placed.</p>
+</section>
+
+<section id="hockey"><h2>Hockey spotlight — GREENs fine, leans not</h2>
+<p class="lede">11 games, all verified final (NHL API, OFF): STL 2–1 TBL (SO) · BOS 2–5 NYI · NJD 2–3 NYR · BUF 4–3 PIT · MTL 3–4 CBJ (OT) · TOR 3–6 DET · WPG 3–2 NSH (SO) · CGY 2–5 DAL · LAK 9–3 MIN · VGK 1–3 ANA · SJS 5–2 SEA.</p>
+<div class="grid2">
+<div class="card"><h3>Boards</h3>
+<p>Top props 44/85 overall: GREEN 2/3 (Kucherov assist, Raddysh SOG; Marchenko 0 SOG the miss), YELLOW 17/26, RED 25/56 — the lights separated the way they should. Assists board 11/19: GREEN 1/2 (Kucherov hit, Eichel blank), YELLOW 10/17. Goals board 19/43: GREEN 8/13 (DeBrincat, Robertson, Celebrini, Matthews, Connor, Jack Hughes, Larkin, Gauthier scored; Tage Thompson, Caufield, Kaprizov, Boldy, Kucherov blanked), YELLOW 11/30, including Adrian Kempe's hat trick for Los Angeles. Long Shots 1/6 — Coyle scored; Luke Hughes, Montour, Cuylle, Karlsson and Josi blanked despite heavy minutes (Montour 30:06, Josi 28:41). Smackers Daily hockey rows went 2/3 (Raddysh, Kucherov hit; Marchenko missed). All-Star names who played: goals 3/8, points 5/8 (MacKinnon and McDavid had no game).</p></div>
+<div class="card"><h3>Moneyline leans, goalies, flags</h3>
+<p>YELLOW moneyline leans 1/4: Dallas won 5–2, but Tampa Bay lost in a shootout, Minnesota was routed 3–9 at home (Jesper Wallstedt pulled after 33:00, 4 goals on 16 shots), and Vegas lost 1–3 at Anaheim. OUT flags were clean — all nine flagged skaters (Hagel, Horvat, Malkin, Demidov, Rantanen, Duchene, Fiala, Terry, and Fantilli, newly out at the late lock) sat. Goalies started as carded in 21 of 22 creases; the exception was Toronto, where Sergei Bobrovsky started (26 saves) despite Anthony Stolarz carrying the confirmed tag in a 3–6 loss.</p></div>
+</div></section>
+
+<section id="nba"><h2>NBA — sides swept the wrong way</h2>
+<p class="lede">3 games, all verified final (ESPN): TOR 102–109 WAS · DET 127–117 OKC · DAL 128–118 GSW. Top 10 was empty in the published data — unpadded, honestly.</p>
+<div class="grid2">
+<div class="card"><h3>Props 1/2 · Edge 3/6 · form slip</h3>
+<p>Both top props were YELLOW: Shai Gilgeous-Alexander's PRA landed 37 (31 pts, 2 reb, 4 ast) vs o35.5 and hit — his Lab PTS o30.5 also hit at 31 — while the caution-flagged Marshall missed at 3. Edge board 3/6 (YELLOW 1/2, RED 2/4): Trae Young 11 assists vs o7.5 and Max Christie 22 points vs o10.5 hit big; Marshall's PTS and REB rows and SGA's REB o3.5 (2) missed. The rebuilt 1-leg form slip (SGA PTS o6.5, −325, below the +400 Lock Party floor — a form slip, not a Lock Party slip) hit trivially at 31. Removing Marshall from it was the right call; DNA never got the same removal.</p></div>
+<div class="card"><h3>Model sides 0/3 · Long Shots · First Basket</h3>
+<p>Every model favorite lost: Toronto by 7.6 lost at Washington, Oklahoma City by 4.0 lost to Detroit, Golden State by 6.6 lost to Dallas — two nights after 7/10 and three after 8/9, the side reads gave it back. Long Shots 3PT (graded at 3+ made, uncalibrated priors): season list 5/10 graded (GREEN McCain 2 missed; YELLOW Robinson 5 and Jenkins 5 hit, Curry out excluded; Podziemski 7 the standout), last-5 list 5/11 graded. First Basket (new section): a top-2 name scored first in 1 of 3 games — Isaiah Hartenstein for Oklahoma City; Kyshawn George (Washington's next-up) and Gui Santos beat the lists in the other two.</p></div>
+</div></section>
+
+<section id="soccer"><h2>Soccer — totals swept, fire blanked</h2>
+<p class="lede">3 matches, all verified full-time (ESPN): Braga 3–2 Académico Viseu · Inter 1–2 Lazio (Supercoppa final) · Sporting CP 3–1 Estoril. Analyst tiers only — no fair_p, price-needed, or +EV.</p>
+<div class="grid2">
+<div class="card"><h3>Moneylines, totals, BTTS</h3>
+<p>STRONG Sporting CP won 3–1 and covered the win-by-2 LEAN; LEAN Braga won 3–2 on a 90+4' Ricardo Horta penalty after André Clóvis had levelled at 90'; LEAN Inter lost the final 1–2 to a Gustav Isaksen brace — the form team beat the home/H2H lean, exactly the trap the scout named. Totals were perfect: Over 2.5 STRONG (Inter–Lazio) and both LEANs (Braga, Sporting) hit, 3/3. BTTS: STRONG Inter–Lazio hit, LEAN YES Braga hit, LEAN NO Sporting missed when Yanis Begraoui put Estoril ahead at 36'. Draw watch LIVE 0/2 — no draws; draw-unlikely Sporting decided.</p></div>
+<div class="card"><h3>Scorers</h3>
+<p>🔥 Luis Suárez did not score — he assisted Luís Guilherme's go-ahead goal instead — so the fire tier missed while the STRONG team read cashed around him. Scorers board 5/10: Pau Víctor (penalty), Isaksen (brace), Horta (penalty), Rodrigo Zalazar and Clóvis scored; Suárez, Lautaro Martínez, Tijjani Noslin, Marcus Thuram and Mattia Zaccagni blanked. The Daily soccer rows (Suárez, Lautaro, Pau Víctor) went 1/3 — only Suárez carried the scout's 🔥 tier. GK-saves rows stay pending by rule; the assists board is not graded — the feed recovered Braga/Sporting assists (none of the carded names) but Inter–Lazio assist detail was unrecovered, labeled rather than guessed.</p></div>
+</div></section>
+
+<section id="college"><h2>College — GREENs cashed, middles split</h2>
+<p class="lede">Leans 7/12 graded (WATCH no-leans excluded), all verified final (ESPN): CBB 5/10, CFB 2/2.</p>
+<div class="card"><p>Both GREENs hit: Tennessee Tech ML (95–86 over Mercer, though the −12.5 YELLOW spread and the script both came up short — the Over 178.5 YELLOW cleared at 181) and Washington ML in the bowl (41–23 over Arizona State, −9.5 YELLOW spread also covered). The CBB middles split: Louisiana Tech ML and Under 135.5 both hit (65–52), Cal State Bakersfield +8.5 covered in a 72–76 loss while its +338 upset ML missed, and the misses were Coastal Carolina +7.5 losing by exactly 8 (80–88 at William &amp; Mary — half a point), the Charleston Southern–IU Indianapolis Under 162.5 dying at 176, and Rice −15.5 losing outright in overtime, 79–83 to Texas Southern.</p></div>
+</section>
+
+<section id="trend"><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>Hockey lights: top-props GREEN 2/3, YELLOW 17/26, RED 25/56; goals GREEN 8/13 — the separation held on an 11-game slate.</li>
+<li>DNA leg quality: 10 of 17 unique legs hit, including Robertson scoring in 5:40 and Gauthier's brace; the combos died on distribution, not selection.</li>
+<li>Soccer totals/BTTS tiers: Over 2.5 3/3 across STRONG and LEAN, STRONG BTTS hit; scorers board 5/10.</li>
+<li>College GREENs 2/2; OUT flags clean 9/9 in hockey; the Marshall caution and Lock Party removal were right.</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Shared-leg concentration, again: Eichel blanked in both Value 1 and Bando 1; one leg, two dead tickets.</li>
+<li>Adjustment propagation: Marshall was pulled from the form slip at 1:28 PM but stayed in published DNA Value 1 — the Kuzma shape two nights running.</li>
+<li>NBA model sides 0/3 after 8/9 and 7/10; hockey moneyline leans 1/4 and Long Shots 1/6.</li>
+<li>Grader leg detail mis-matched Jack Hughes (same surname) — combo outcome unaffected, but the detail line was wrong and is flagged here, not repeated.</li>
+</ul></div>
+</div>
+<p class="lede">Tracker read: thirteen carded nights (Dec 10–22). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1, 1/2, none, 0/1, none, 2/4, 2/4, 0/2, 0/5 — tonight's zero came with two 3-of-4s and a 10/17 unique-leg night, the closest 0-for-5 of the run; every cash is still a volume-leg construction, and tonight's all-goal Bando 4 landing 3-of-4 does not change that read. Steadiest lanes: hockey GREEN lights, soccer totals, college GREENs. Recurring leaks: shared legs across combos, adjustments that don't reach DNA, side leans swinging night to night. Framework notes are proposals for Fresh — one night never carries a formula change, nothing auto-applies. Analysis only — no bets placed by Vision.</p>
+<div class="note">What's not in this card: GK-saves rows pending by rule; soccer assists board unrecovered in part from the verified feed; no Fresh slip/Favorites placement confirmed, so none graded as placed; DNPs (Curry, Kyrie Irving on Long Shots lists) excluded from hit-rate math, never graded as misses.</div>
+</section>
+<footer>Graded Dec 23 ~1:30 AM ET from verified finals only: NHL API (11/11 OFF), ESPN NBA (3/3 final), ESPN soccer (3/3 full-time), ESPN college (7 lean games final). Grader: changed=true, created dna_2026-12-22_graded.json, no errors — newly graded Dec 22 DNA (0 hit / 5 miss / 0 pending); one leg detail (Jack Hughes) corrected against the NHL boxscore as noted above, combo outcomes unchanged. Soccer analyst tiers only; hockey/NBA thresholds are uncalibrated priors, price-needed only.</footer>
+</div></body></html>
