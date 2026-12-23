@@ -12503,7 +12503,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 878,
+  "buildNumber": 879,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Cristiano Ronaldo (daily,injuryWatch)",
@@ -16283,7 +16283,7 @@
         "tipWinRate": 0.552,
         "top2": [
          {
-          "caution": "⚠️ QUESTIONABLE",
+          "caution": "",
           "count": 8,
           "excluded": false,
           "firstShot": 11,
@@ -16560,6 +16560,12 @@
        {
         "excludedTop": [
          {
+          "count": 7,
+          "gp": 31,
+          "player": "Tyler Herro",
+          "share": 0.226
+         },
+         {
           "count": 6,
           "gp": 31,
           "player": "Myles Turner",
@@ -16574,24 +16580,10 @@
         ],
         "gameFirstTeam": 17,
         "gp": 31,
-        "nextUp": "Brayden Burries",
+        "nextUp": "Kyle Kuzma",
         "team": "MIL",
         "tipWinRate": 0.548,
         "top2": [
-         {
-          "caution": "⚠️ just cleared — caution",
-          "count": 7,
-          "excluded": false,
-          "firstShot": 6,
-          "firstShotShare": 0.194,
-          "gameFirst": 4,
-          "gp": 31,
-          "l10": 4,
-          "player": "Tyler Herro",
-          "rank": 1,
-          "share": 0.226,
-          "team": "MIL"
-         },
          {
           "caution": "",
           "count": 3,
@@ -16602,6 +16594,20 @@
           "gp": 31,
           "l10": 3,
           "player": "Kel'el Ware",
+          "rank": 1,
+          "share": 0.097,
+          "team": "MIL"
+         },
+         {
+          "caution": "",
+          "count": 3,
+          "excluded": false,
+          "firstShot": 3,
+          "firstShotShare": 0.097,
+          "gameFirst": 3,
+          "gp": 31,
+          "l10": 1,
+          "player": "Brayden Burries",
           "rank": 2,
           "share": 0.097,
           "team": "MIL"
@@ -17163,7 +17169,7 @@
     "meta": {
      "date": "2026-12-23",
      "gamesFinal": 438,
-     "generated": "2026-12-23T18:25:20",
+     "generated": "2026-12-23T18:28:21",
      "note": "Season first-basket history from ESPN play-by-play (438 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -30629,5 +30635,5 @@
    "mean 4.6 vs book o2.5 (ratio 1.84) · fair_p re-priced at HR 12/23 line · price-needed −420 (+20% edge) · faces #20 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-23T13:23:37.898402-05:00"
+ "updatedAt": "2026-12-23T13:26:49.812294-05:00"
 }
