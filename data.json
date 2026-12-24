@@ -317,6 +317,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-24",
+      "games": 0,
+      "label": "Dec 24, 2026",
+      "path": "reports/nba/scout_2026-12-24.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/nba/scout_2026-12-24.md"
+     },
+     {
       "date": "2026-12-23",
       "games": 15,
       "label": "Dec 23, 2026",
@@ -756,7 +763,7 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No NBA games scouted for today.",
+    "emptyNote": "No Top 10 rows qualified tonight — all 0 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -5085,7 +5092,7 @@
   "today": {
    "bando": {
     "excluded": [
-     "23 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
+     "19 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "D. Schultz receptions o2.5 @ -130 (Top 10) — independence check: same game as E. Stowers (HOU @ PHI) — shared game script",
      "E. Stowers receptions o1.5 @ +100 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
@@ -5098,12 +5105,6 @@
    },
    "value": {
     "excluded": [
-     "Victor Wembanyama PRA o35.5 @ -699 (Lock Party, fails -200 cap)",
-     "Shai Gilgeous-Alexander PRA o35.5 @ -350 (Lock Party, fails -200 cap)",
-     "Giannis Antetokounmpo PRA o35.5 @ -800 (Lock Party, fails -200 cap)",
-     "Ja'Kobe Walter PRA o10.5 @ -599 (Lock Party, fails -200 cap)",
-     "Tristan da Silva PTS o9.5 @ -300 (Lock Party, fails -200 cap)",
-     "Pelle Larsson PRA o14.5 @ -225 (Lock Party, fails -200 cap)",
      "Nikita Kucherov Assists o0.5 (hockey Top Props, no book price)",
      "Darren Raddysh SOG o1.5 (hockey Top Props, no book price)",
      "Kirill Marchenko SOG o1.5 (hockey Top Props, no book price)",
@@ -12314,7 +12315,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 898,
+  "buildNumber": 899,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Ahmed Sayed Zizo (injuryWatch)",
@@ -12337,7 +12338,7 @@
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Stowers receptions o1.5 + E. Raridon rec yards o24.5 + C. Otton rec yards o28.5 + C. Parkinson rec yards o34.5 = <b>+1462</b>, joint 0.845 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 16",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 4 names being watched today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -30451,5 +30452,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/24 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-24T13:01:48.552115-05:00"
+ "updatedAt": "2026-12-24T13:23:24.311653-05:00"
 }
