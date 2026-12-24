@@ -5828,6 +5828,356 @@
    "Indoor: TB @ ATL, ARI @ NO, TEN @ LV, JAX @ DAL, NYG @ DET, CIN @ IND, WAS @ MIN"
   ]
  },
+ "holidayGames": {
+  "games": [
+   {
+    "analysis": [
+     {
+      "label": "Script gate first",
+      "text": "Low-total rain game, Houston favored by a TD on the road. Script: HOU control / PHI chase-late, garbage-time risk low (0.21 prior). Volume legs on HOU passing + PHI checkdowns fit; TD legs and deep shots fight the script and weather."
+     },
+     {
+      "label": "PHI pass game vs HOU defense",
+      "text": "Strongest DNA edge (z=-1.91): PHI passes 53% (run-heavy), HOU coverage allows -0.061 EPA/dropback (tight), pressure 23.4%. McKee muted, checkdown shift to TE/RB (replacement prior)."
+     },
+     {
+      "label": "HOU short-area vs PHI defense",
+      "text": "Moderate edge favors PHI defense on paper (HOU throws short 66%), but PHI secondary is depleted (Woolen out, Jones/Ringo questionable) — TE/slot underneath (Schultz) is the path, deep chunk capped (PHI allows 7.4% explosives)."
+     },
+     {
+      "label": "Run games",
+      "text": "PHI: Bigsby volume by default, HOU run D stout (-0.081 EPA/rush). HOU: Marks capped, PHI run D neutral (-0.034), Montgomery IR. Neither ground game is the engine."
+     },
+     {
+      "label": "Red zone",
+      "text": "PHI throws only 38% in RZ, HOU allows TDs 59% of trips; HOU throws 53%, PHI allows 57%. Field goals live in this total."
+     },
+     {
+      "label": "Stakes/rest",
+      "text": "HOU 5-9, PHI 4-10, both on losing streaks, little left to play for — effort/rotation variance is real; keep conviction capped."
+     }
+    ],
+    "date": "2026-12-24",
+    "deadRows": [
+     "S.Barkley / W.Shipley / D.Cooper / D.Montgomery rows: OUT/IR — removed, stale scout rows dead.",
+     "N.Collins o49.5 -115: fair_p 0.534, price-needed +125 — book price fails +20% bar.",
+     "D.Smith receptions o4.5 -150 / rec yds o55.5: fair_p 0.443/0.385 — dead at book price.",
+     "TD legs (Smith/Harrison/Collins/Bigsby anytime): volume-over-TD rule + rain script — not in slip."
+    ],
+    "defenses": [
+     "HOU defense grade 65/100 vs PHI (coverage +1.7, takeaways +1.7): EPA/db allowed -0.061, EPA/rush -0.081, RZ TD% 59%.",
+     "PHI defense grade 55/100 vs HOU (coverage +0.8, takeaways +0.6): EPA/db -0.011, EPA/rush -0.034, RZ TD% 57% — and thinner than the grade: Woolen out, Carter/Jones/Ringo questionable."
+    ],
+    "game": "HOU @ PHI",
+    "headline": "Rain slog, depleted Eagles: McKee + Bigsby vs Stroud and a tight Houston defense. Market HOU -7, total crashed 41.5 → 35.5.",
+    "injuries": [
+     "PHI OUT: Saquon Barkley (neck, IR Wed), Joe Milton (ankle, IR), Will Shipley (abdomen), Darius Cooper (knee), Riq Woolen (quad), Byron Young (pectoral, IR). Jalen Hurts already IR. Tanner McKee starts (4th start), rookie Cole Payton backup. Tank Bigsby lead RB, A.J. Dillon backup.",
+     "PHI QUESTIONABLE: Jalen Carter (neck), Jonathan Jones (ankle), Kelee Ringo (hamstring) — secondary/DL could thin further at inactives (~6:45 PM ET).",
+     "PHI available: DeVonta Smith full practice, Dallas Goedert returns after 3 missed games — McKee's two proven targets.",
+     "HOU OUT: Ed Ingram (ankle), Marlin Klein (concussion), Henry To'oTo'o (hand/shoulder), Tommy Togiai (hip). Tank Dell QUESTIONABLE (abdomen). David Montgomery IR — Houston ground game thin (31st rushing).",
+     "🚨 MODEL INPUT FLAG: scout pipeline QB J.Milton → verified starter Tanner McKee; replacement-prior means are direction only."
+    ],
+    "kickoff": "Thu Dec 24 · 8:15 PM ET · Prime Video",
+    "killConditions": [
+     "Inactives (~6:45 PM ET): Carter/Jones/Ringo out → HOU passing legs upgrade; Dell active → Collins/Harrison share dilutes slightly.",
+     "Rain heavier than forecast / standing water → Stroud yardage legs and Lemon die first; total already 35.5.",
+     "McKee benched/injured → Payton first NFL snaps, PHI legs dead.",
+     "HOU early blowout → Stroud attempts capped second half (clock script)."
+    ],
+    "lockParty": {
+     "combined": 727,
+     "correlation": "PHI-heavy (3 of 5): needs McKee to sustain drives in rain.",
+     "legs": [
+      {
+       "line": "o199.5",
+       "note": "alt down",
+       "player": "C.Stroud",
+       "price": -190,
+       "prop": "pass yards",
+       "team": "HOU"
+      },
+      {
+       "line": "o14.5",
+       "note": "lead back volume",
+       "player": "T.Bigsby",
+       "price": -200,
+       "prop": "rush attempts",
+       "team": "PHI"
+      },
+      {
+       "line": "o2.5",
+       "note": "just-returned caution",
+       "player": "D.Goedert",
+       "price": -170,
+       "prop": "receptions",
+       "team": "PHI"
+      },
+      {
+       "line": "o3.5",
+       "note": "alt down",
+       "player": "D.Smith",
+       "price": -350,
+       "prop": "receptions",
+       "team": "PHI"
+      },
+      {
+       "line": "o2.5",
+       "note": "",
+       "player": "D.Schultz",
+       "price": -130,
+       "prop": "receptions",
+       "team": "HOU"
+      }
+     ],
+     "note": "Probability pass, NOT a value screen (~12% base rate at +400). Alt-down rungs only, no TD leg.",
+     "title": "Lock Party — alt-down volume, +727",
+     "weakest": "Goedert — first game back, snap count unknown."
+    },
+    "market": {
+     "text": "Hard Rock Dec 24 pull: HOU -6.5 / total 36.0 in cache; morning market HOU -7, total 35.5, HOU ML about -350 / PHI +275. Game-model line withheld (model broken) — scout total prior 38.4."
+    },
+    "props": [
+     {
+      "light": "GREEN",
+      "line": "o218.5",
+      "note": "fair_p 0.91 book / price-needed -314 — model mean inflated, still clears",
+      "player": "C.Stroud",
+      "price": -115,
+      "prop": "pass yards",
+      "team": "HOU"
+     },
+     {
+      "light": "GREEN",
+      "line": "o28.5",
+      "note": "fair_p 0.736 / pn -159 · L5 med 48",
+      "player": "M.Harrison Jr.",
+      "price": -115,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "light": "GREEN",
+      "line": "o30.5",
+      "note": "fair_p 0.702 / pn -141 · L5 med 24 — form caution",
+      "player": "X.Hutchinson",
+      "price": -115,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "light": "GREEN",
+      "line": "o2.5",
+      "note": "fair_p 0.681 / pn -131 · TE vs PHI +0.132 EPA on TE targets",
+      "player": "D.Schultz",
+      "price": -130,
+      "prop": "receptions",
+      "team": "HOU"
+     },
+     {
+      "light": "GREEN",
+      "line": "o27.5",
+      "note": "fair_p 0.663 / pn -123 · Q1 board #1",
+      "player": "M.Lemon",
+      "price": -115,
+      "prop": "rec yards",
+      "team": "PHI"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o174.5",
+      "note": "fair_p 0.656 / pn -121 · replacement prior, rain",
+      "player": "T.McKee",
+      "price": -115,
+      "prop": "pass yards",
+      "team": "PHI"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o25.5",
+      "note": "Just-returned cap — strong YELLOW max, never GREEN",
+      "player": "D.Goedert",
+      "price": -115,
+      "prop": "rec yards",
+      "team": "PHI"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o16.5",
+      "note": "Volume by default (Barkley/Shipley out); no model fair_p — analyst prior",
+      "player": "T.Bigsby",
+      "price": -105,
+      "prop": "rush attempts",
+      "team": "PHI"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o49.5",
+      "note": "fair_p 0.534 / pn +125 — price does NOT beat pn, not a value leg",
+      "player": "N.Collins",
+      "price": -115,
+      "prop": "rec yards",
+      "team": "HOU"
+     }
+    ],
+    "q1": [
+     "Q1 team markets (cache): winner HOU -210 / PHI +155 · spread HOU -0.5 · total 6.5 · team totals HOU 3.5 / PHI 0.5. No Q1 formula — neutral prior only, no fair_p.",
+     "Q1 player specials are app-only (not in feed): assess vs ~25% of full-game mean. Stroud Q1 pass yds prior ~55-65 (rain-discounted), Collins Q1 rec yds ~14. Q1 TD Yes: STAY AWAY (feedback study 3.1% hit)."
+    ],
+    "q1Reception": [
+     {
+      "hit": "12/14",
+      "l5": "5/5",
+      "note": "o0.5 rung; 1.5 rung much weaker — rung-aware",
+      "player": "M.Lemon",
+      "rank": 1,
+      "share": "21.8%",
+      "team": "PHI"
+     },
+     {
+      "hit": "7/9",
+      "l5": "4/5",
+      "note": "Just-returned cap (missed 3 games)",
+      "player": "D.Goedert",
+      "rank": 2,
+      "share": "14.9%",
+      "team": "PHI"
+     },
+     {
+      "hit": "9/12",
+      "l5": "3/5",
+      "note": "",
+      "player": "N.Collins",
+      "rank": 3,
+      "share": "24.0%",
+      "team": "HOU"
+     },
+     {
+      "hit": "6/9",
+      "l5": "4/5",
+      "note": "",
+      "player": "D.Smith",
+      "rank": 4,
+      "share": "13.8%",
+      "team": "PHI"
+     },
+     {
+      "hit": "8/14",
+      "l5": "3/5",
+      "note": "Swap: X.Hutchinson 7/14, L5 3/5, share 20.0%",
+      "player": "D.Schultz",
+      "rank": 5,
+      "share": "15.0%",
+      "team": "HOU"
+     }
+    ],
+    "qbCompare": [
+     {
+      "name": "C.J. Stroud",
+      "team": "HOU",
+      "text": "Established starter vs PHI coverage (-0.011 EPA/db, 20% pressure), depleted PHI secondary. Scout mean 291.8 pass yds (inflated vs rain/market — treat as direction), book o218.5 -115, L5 194/346/238/254/235. Pass TD mean 1.6 — 1 TD expectation, 2+ lean no. Rushes a real part: 16.6 yds/g L5, book o12.5 -115. Estimate: 220-260 yds, 1 TD in rain if HOU leads and leans clock late."
+     },
+     {
+      "name": "Tanner McKee",
+      "team": "PHI",
+      "text": "Replacement prior, 4th start, 0-3 as starter (losses by 11+). Vs HOU tight coverage + aggressive front, no Barkley safety valve, Goedert/Smith back. Scout mean 212.7 (Milton volume share — inflated), book o174.5 -115, L5 215/211/212/47/19. Pass TD mean 1.0, book o0.5 -155 / o1.5 +325. INT o0.5 -145. Estimate: 160-200 yds, 0-1 TD, checkdown-heavy; chase script inflates attempts (book o30.5 -125)."
+     }
+    ],
+    "slip": {
+     "combined": 2061,
+     "correlation": "HIGH same-game: 4 of 5 legs are HOU passing — if Stroud/rain stalls Houston, four legs wobble together. Lemon is the hedge leg.",
+     "legs": [
+      {
+       "line": "o218.5",
+       "note": "fair_p 0.91",
+       "player": "C.Stroud",
+       "price": -115,
+       "prop": "pass yards",
+       "team": "HOU"
+      },
+      {
+       "line": "o28.5",
+       "note": "fair_p 0.736",
+       "player": "M.Harrison Jr.",
+       "price": -115,
+       "prop": "rec yards",
+       "team": "HOU"
+      },
+      {
+       "line": "o30.5",
+       "note": "fair_p 0.702",
+       "player": "X.Hutchinson",
+       "price": -115,
+       "prop": "rec yards",
+       "team": "HOU"
+      },
+      {
+       "line": "o2.5",
+       "note": "fair_p 0.681",
+       "player": "D.Schultz",
+       "price": -130,
+       "prop": "receptions",
+       "team": "HOU"
+      },
+      {
+       "line": "o27.5",
+       "note": "fair_p 0.663",
+       "player": "M.Lemon",
+       "price": -115,
+       "prop": "rec yards",
+       "team": "PHI"
+      }
+     ],
+     "note": "Every leg real Hard Rock line, price beats price-needed at +20% edge. Analysis only.",
+     "title": "Suggested slip — 5 legs, volume only",
+     "weakest": "M.Lemon o27.5 — McKee/rain dependent, PHI chase script needed."
+    },
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "weather": "Light/heavy rain all night, ~56-57°F, wind 10-14 mph gusts 26, ~94-100% rain chance (forecast Dec 24 morning). Wet ball, capped explosives."
+   },
+   {
+    "date": "2026-12-25",
+    "game": "GB @ CHI",
+    "headline": "Christmas Day opener.",
+    "kickoff": "Fri Dec 25 · 1:00 PM ET",
+    "previewOnly": true,
+    "status": "Deep dive builds with the Dec 25 primer (10:20 AM ET) — QB/injury verification at lock."
+   },
+   {
+    "date": "2026-12-25",
+    "game": "BUF @ DEN",
+    "headline": "Christmas afternoon.",
+    "kickoff": "Fri Dec 25 · 4:30 PM ET",
+    "previewOnly": true,
+    "status": "Deep dive builds with the Dec 25 primer — QB/injury verification at lock."
+   },
+   {
+    "date": "2026-12-25",
+    "game": "LA @ SEA",
+    "headline": "Christmas nightcap.",
+    "kickoff": "Fri Dec 25 · 8:15 PM ET",
+    "previewOnly": true,
+    "status": "Deep dive builds with the Dec 25 primer — QB/injury verification at lock."
+   },
+   {
+    "date": "2026-12-26",
+    "game": "CIN @ IND",
+    "headline": "Boxing Day Saturday.",
+    "kickoff": "Sat Dec 26 · 4:30 PM ET",
+    "previewOnly": true,
+    "status": "Deep dive builds with the Dec 26 primer (12:20 PM ET)."
+   },
+   {
+    "date": "2026-12-26",
+    "game": "WAS @ MIN",
+    "headline": "Boxing Day Saturday night.",
+    "kickoff": "Sat Dec 26 · evening ET (verify exact kickoff)",
+    "previewOnly": true,
+    "status": "Deep dive builds with the Dec 26 primer; verify exact kickoff (notes conflict 8:00 vs 8:15 PM)."
+   }
+  ],
+  "note": "Off-schedule holiday games, NBA-Cup-style deep dive per game. Analysis only — no bets placed. Estimates/priors labeled; book lines Dec 24 Hard Rock pull, re-verify at lock.",
+  "title": "Christmas Week — Dec 24-26, 2026"
+ },
  "ice": {
   "allstar": [
    {
@@ -11905,7 +12255,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 890,
+  "buildNumber": 892,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Mohamed Reda Bobo (injuryWatch)",
@@ -16554,7 +16904,7 @@
     "meta": {
      "date": "2026-12-23",
      "gamesFinal": 438,
-     "generated": "2026-12-24T16:34:15",
+     "generated": "2026-12-24T16:58:42",
      "note": "Season first-basket history from ESPN play-by-play (438 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -30042,5 +30392,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/24 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-24T11:32:13.354356-05:00"
+ "updatedAt": "2026-12-24T11:57:09.207392-05:00"
 }
