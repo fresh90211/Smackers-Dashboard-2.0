@@ -5933,6 +5933,65 @@
      "title": "Lock Party — alt-down volume, +727",
      "weakest": "Goedert — first game back, snap count unknown."
     },
+    "longShots": [
+     {
+      "line": "o249.5",
+      "note": "Engine leg: PHI secondary depleted (Woolen out, Jones/Ringo questionable); breakeven 35.7%, descriptive no alt fair_p",
+      "player": "C.J. Stroud",
+      "price": 180,
+      "prop": "pass yards",
+      "team": "HOU"
+     },
+     {
+      "line": "o74.5",
+      "note": "WR1 24% share vs thin corners, one chunk flips it; breakeven 30.3%",
+      "player": "Nico Collins",
+      "price": 230,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "line": "o49.5",
+      "note": "L5 median 48, alt price at his normal day; breakeven 27.8%",
+      "player": "M.Harrison Jr.",
+      "price": 260,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "line": "o49.5",
+      "note": "20% share short-area vs backup coverage; breakeven 29.4%",
+      "player": "X.Hutchinson",
+      "price": 240,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "line": "o39.5",
+      "note": "TE matchup PHI +0.132 EPA on TE targets; breakeven 26.7%",
+      "player": "D.Schultz",
+      "price": 275,
+      "prop": "rec yards",
+      "team": "HOU"
+     },
+     {
+      "line": "o39.5",
+      "note": "McKee checkdown valve, just-returned caution; breakeven 33.3%",
+      "player": "D.Goedert",
+      "price": 200,
+      "prop": "rec yards",
+      "team": "PHI"
+     },
+     {
+      "line": "o49.5",
+      "note": "PHI chase script, Q1 board #1 12/14; breakeven 25%",
+      "player": "M.Lemon",
+      "price": 300,
+      "prop": "rec yards",
+      "team": "PHI"
+     }
+    ],
+    "longShotsNote": "Solid Long Shots main board: HOU pass-catchers exploiting depleted PHI secondary is the script; PHI legs are chase/checkdown hedges. Hard Rock alt lines Dec 24 pull, descriptive/uncalibrated, no fair_p on alt rungs, never padded. Dead: Bigsby rush o74.5 +200 (HOU run D stout), McKee pass o224.5 +300 (rain/tight coverage), TD long shots excluded volume rule.",
     "market": {
      "text": "Hard Rock Dec 24 pull: HOU -6.5 / total 36.0 in cache; morning market HOU -7, total 35.5, HOU ML about -350 / PHI +275. Game-model line withheld (model broken) — scout total prior 38.4."
     },
@@ -12255,7 +12314,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 893,
+  "buildNumber": 895,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Mohamed Reda Bobo (injuryWatch)",
@@ -16904,7 +16963,7 @@
     "meta": {
      "date": "2026-12-23",
      "gamesFinal": 438,
-     "generated": "2026-12-24T17:03:38",
+     "generated": "2026-12-24T17:27:47",
      "note": "Season first-basket history from ESPN play-by-play (438 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -30392,5 +30451,5 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/24 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-24T12:01:58.073052-05:00"
+ "updatedAt": "2026-12-24T12:26:23.096037-05:00"
 }

@@ -4481,6 +4481,7 @@ function vHolidayGames(){
   if((g.q1||[]).length)c+='<h3>Q1 props</h3><ul>'+g.q1.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";
   if((g.q1Reception||[]).length)c+='<h3>Q1 Reception Board (rung-aware)</h3>'+tbl(["Rank","Player","Season","L5","Share","Note"],g.q1Reception.map(r=>"<tr>"+td("Rank",r.rank)+td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+td("Season",esc(r.hit))+td("L5",esc(r.l5))+td("Share",esc(r.share))+td("Note",esc(r.note||""))+"</tr>").join(""));
   if((g.props||[]).length)c+='<h3>Props vs the book</h3>'+tbl(["Leg","Prop","Line","Price","Note"],psLegRows(g.props));
+  if((g.longShots||[]).length)c+='<h3>🎯 Solid Long Shots — script-backed</h3>'+(g.longShotsNote?'<p class="note">'+esc(g.longShotsNote)+'</p>':"")+tbl(["Leg","Prop","Line","Price","Why"],psLegRows(g.longShots));
   if((g.deadRows||[]).length)c+='<h3>Dead rows — named, not hidden</h3><ul>'+g.deadRows.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";
   c+=psSlipHtml(g,i,"slip","Suggested slip","🎟️");
   c+=psSlipHtml(g,i,"lockParty","Lock Party","🎉");
