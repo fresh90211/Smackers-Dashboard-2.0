@@ -527,29 +527,29 @@
     "label": "Football",
     "rows": [
      {
-      "copy": "B. Nix over 234.5 passing yards (-110)",
+      "copy": "B. Nix over 234.5 passing yards (-120)",
       "fair": 0.78,
       "game": "BUF @ DEN",
       "light": "GREEN",
       "line": "o234.5",
       "market": "pass yards",
-      "note": "pn -186 PASS mean inflated form supports",
+      "note": "pn -186 PASS mean inflated form supports · lock re-priced 11:30 AM ET",
       "player": "B. Nix",
-      "price": "-110",
+      "price": "-120",
       "sport": "football",
       "team": "DEN",
       "tier": ""
      },
      {
-      "copy": "K. Shakir over 57.5 receiving yards (-110)",
+      "copy": "K. Shakir over 57.5 receiving yards (+100)",
       "fair": 0.722,
       "game": "BUF @ DEN",
       "light": "GREEN",
       "line": "o57.5",
       "market": "rec yards",
-      "note": "Christmas Top Data Props (not padded to 10): fair_p repriced HR 12/24, pn -151 PASS · BUF@DEN ⭐",
+      "note": "Christmas Top Data Props (not padded to 10): fair_p repriced HR 12/25 11AM, pn -151 PASS · BUF@DEN ⭐ · lock re-priced 11:30 AM ET",
       "player": "K. Shakir",
-      "price": "-110",
+      "price": "+100",
       "sport": "football",
       "team": "BUF",
       "tier": ""
@@ -561,7 +561,7 @@
       "light": "GREEN",
       "line": "o62.5",
       "market": "rec yards",
-      "note": "pn -132 PASS · BUF@DEN ⭐",
+      "note": "pn -132 PASS · BUF@DEN ⭐ · lock re-priced 11:30 AM ET",
       "player": "P. Bryant",
       "price": "-110",
       "sport": "football",
@@ -4910,7 +4910,7 @@
      "Top 10 #2 P. Bryant (model fair_p 0.683, below the 0.75 green bar)",
      "Top 10 #4 R. Odunze (model fair_p 0.66, below the 0.75 green bar)",
      "Top 10 #5 D. Moore (model fair_p 0.65, below the 0.75 green bar)",
-     "B. Nix pass yards o234.5 @ -110 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "B. Nix pass yards o234.5 @ -120 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
@@ -4978,10 +4978,10 @@
      "Nikita Kucherov Assists o0.5 (hockey Assists, no book price)",
      "Jack Eichel Assists o0.5 (hockey Assists, no book price)",
      "P. Bryant rec yards o62.5 @ -110 (Top 10) — independence check: same game as K. Shakir (BUF @ DEN) — shared game script",
-     "B. Nix pass yards o234.5 @ -110 (Top 10) — independence check: same game as K. Shakir (BUF @ DEN) — shared game script",
+     "B. Nix pass yards o234.5 @ -120 (Top 10) — independence check: same game as K. Shakir (BUF @ DEN) — shared game script",
      "D. Moore receptions o4.5 @ +105 (Top 10) — independence check: teammates with K. Shakir in BUF @ DEN — same team, same game",
-     "K. Shakir rec yards o57.5 @ -110 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
-     "R. Odunze rec yards o59.5 @ -110 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "K. Shakir rec yards o57.5 @ +100 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
+     "R. Odunze rec yards o59.5 @ -115 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
     "slips": []
@@ -5004,171 +5004,9 @@
    }
   }
  },
- "edge": [
-  [
-   "J.Cameron",
-   "JAX",
-   "WR",
-   "receptions",
-   1.5,
-   "book",
-   0.0,
-   6,
-   "✗✓✓✓✓✓✓",
-   "1, 3, 3, 5, 2, 5, 2",
-   3.0,
-   "tgt 5.6/g",
-   "DAL",
-   30,
-   26,
-   28,
-   "GREEN",
-   0,
-   "L7 6/7 (✗✓✓✓✓✓✓) · L5 med 3.0 vs line 1.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "JAX @ DAL",
-   "SNF"
-  ],
-  [
-   "J.Meyers",
-   "JAX",
-   "WR",
-   "receptions",
-   3.5,
-   "book",
-   0.486,
-   5,
-   "✓✗✓✓✓✓✗",
-   "4, 3, 4, 6, 9, 9, 0",
-   6.0,
-   "tgt 10.0/g",
-   "DAL",
-   30,
-   26,
-   28,
-   "YELLOW",
-   1,
-   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 6.0 vs line 3.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "JAX @ DAL",
-   "SNF"
-  ],
-  [
-   "Bi.Robinson",
-   "ATL",
-   "RB",
-   "rush yards",
-   64.5,
-   "scout",
-   0.397,
-   5,
-   "✓✓✓✓✗✗✓",
-   "76, 100, 71, 151, 18, 31, 68",
-   68.0,
-   "car 17.8/g, 78% share",
-   "TB",
-   21,
-   15,
-   30,
-   "RED",
-   0,
-   "L7 5/7 (✓✓✓✓✗✗✓) · L5 med 68.0 vs line 64.5 · car 17.8/g, 78% share · opp TB rush #21 (season #15 → L5 #30, softening) · line: scout ref — no book line in Dec 24 cache",
-   "TB @ ATL",
-   "Early"
-  ],
-  [
-   "J.Meyers",
-   "JAX",
-   "WR",
-   "rec yards",
-   47.5,
-   "book",
-   0.383,
-   5,
-   "✓✗✓✓✓✓✗",
-   "65, 34, 85, 60, 83, 88, 0",
-   83.0,
-   "tgt 10.0/g",
-   "DAL",
-   30,
-   26,
-   28,
-   "YELLOW",
-   0,
-   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 83.0 vs line 47.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "JAX @ DAL",
-   "SNF"
-  ],
-  [
-   "E.Egbuka",
-   "TB",
-   "WR",
-   "rec yards",
-   37.5,
-   "book",
-   0.296,
-   5,
-   "✓✓✗✓✓✓✗",
-   "48, 38, 18, 74, 57, 39, 21",
-   39.0,
-   "tgt 6.0/g",
-   "ATL",
-   24,
-   25,
-   27,
-   "RED",
-   0,
-   "L7 5/7 (✓✓✗✓✓✓✗) · L5 med 39.0 vs line 37.5 · tgt 6.0/g · opp ATL pass #24 (season #25 → L5 #27, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "TB @ ATL",
-   "Early"
-  ],
-  [
-   "D.Vele",
-   "NO",
-   "WR",
-   "receptions",
-   2.5,
-   "book",
-   0.191,
-   5,
-   "✓✗✗✓✓✓✓",
-   "5, 2, 2, 7, 3, 3, 3",
-   3.0,
-   "tgt 5.2/g",
-   "ARI",
-   31,
-   31,
-   32,
-   "YELLOW",
-   0,
-   "L7 5/7 (✓✗✗✓✓✓✓) · L5 med 3.0 vs line 2.5 · tgt 5.2/g · opp ARI pass #31 (season #31 → L5 #32, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "ARI @ NO",
-   "Early"
-  ],
-  [
-   "J.Cameron",
-   "JAX",
-   "WR",
-   "rec yards",
-   20.5,
-   "book",
-   0.19,
-   5,
-   "✗✓✓✓✗✓✓",
-   "6, 67, 44, 58, 15, 49, 25",
-   44.0,
-   "tgt 5.6/g",
-   "DAL",
-   30,
-   26,
-   28,
-   "YELLOW",
-   0,
-   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 44.0 vs line 20.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 24 pull)",
-   "JAX @ DAL",
-   "SNF"
-  ]
- ],
+ "edge": [],
  "flags": [
-  "🔄 Dec 25 Christmas deep dives: Jacobs/Watson cleared YELLOW cap, Loveland cleared, Charbonnet/Adams OUT, DEN LBs out, Rousseau Q. Sections Christmas-scoped. 11:15 NBA recheck: Curry Q elbow (Long Shots GREEN downgraded), Draymond probable, DiVincenzo debut, noon SAS@NYK clean.",
+  "🔄 Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
@@ -5289,10 +5127,10 @@
      "GB def grade 51/100, EPA/db +0.041, RZ TD 59%, takeaways strong."
     ],
     "game": "GB @ CHI",
-    "headline": "CHI -3.5, total 48. Both desperate: CHI win/tie clinches playoffs, GB ~19% odds. Odunze cleanest leg; Jacobs/Watson cleared but strong YELLOW max.",
+    "headline": "CHI -3, total 48 (lock 11:30 AM ET, HR 12/25). Both desperate: CHI win/tie clinches playoffs, GB ~19% odds. Odunze cleanest leg; Jacobs/Watson no designation but strong YELLOW max just-injured.",
     "injuries": [
-     "GB: Josh Jacobs (illness/finger) + Christian Watson (quad) NO designation Dec 24 — cleared, just-injured cap strong YELLOW max, verify inactives ~11:30 AM ET. Tucker Kraft IR out season; Parsons/Van Ness/Banks cleared.",
-     "CHI: Gordon/Hicks/Phillips/Johnson OUT secondary; Bryant/Scott Q, Thieneman Q. Colston Loveland cleared."
+     "GB: Jacobs (illness/finger) + Watson (quad) NO designation — cleared, just-injured cap strong YELLOW max. Cisse/Hadden/Oliver OUT; Brinson activated from IR, questionable groin; Kraft IR. Parsons/Van Ness/Banks cleared. Official inactive list not yet posted in sources at 11:40 AM ET lock check — no carded player carries a designation.",
+     "CHI: Gordon/Hicks(IR)/Phillips/Johnson OUT; Bryant + Scott downgraded OUT (not activated); Thieneman cleared concussion protocol, no designation. Loveland cleared (first game back, workload cap risk)."
     ],
     "kickoff": "Fri Dec 25 · 1:00 PM ET · Netflix",
     "killConditions": [
@@ -5302,14 +5140,14 @@
      "Parsons wrecks Caleb timing"
     ],
     "lockParty": {
-     "combined": 538,
+     "combined": 528,
      "correlation": "Competitive script needed.",
      "legs": [
       {
        "line": "o4.5",
        "note": "avg 5.1",
        "player": "C.Watson",
-       "price": -150,
+       "price": -155,
        "prop": "receptions",
        "team": "GB"
       },
@@ -5317,7 +5155,7 @@
        "line": "o54.5",
        "note": "avg 69.0",
        "player": "R.Odunze",
-       "price": -135,
+       "price": -140,
        "prop": "rec yards",
        "team": "CHI"
       },
@@ -5333,25 +5171,25 @@
        "line": "o3.5",
        "note": "avg 4.8",
        "player": "L.Burden",
-       "price": -250,
+       "price": -240,
        "prop": "receptions",
        "team": "CHI"
       }
      ],
      "note": "Probability pass NOT value screen (~12% at +400).",
-     "title": "Lock Party — L15-verified +538",
+     "title": "Lock Party — L15-verified +528",
      "weakest": "Jacobs/Watson just-cleared cap."
     },
     "market": {
-     "text": "Hard Rock Dec 24 pull: CHI -3.5 (-105)/GB +3.5 (-115), ML CHI -185/GB +155, total 48.0, team totals CHI 26.5/GB 22.5. Game model withheld (broken)."
+     "text": "Hard Rock Dec 25 11AM pull: CHI -3 (-120)/GB +3 (+100), ML CHI -190/GB +160, total 48.0. Spread moved -3.5 to -3 since Dec 24. Game model withheld (broken)."
     },
     "props": [
      {
       "light": "GREEN",
       "line": "o59.5",
-      "note": "repriced p~0.66 pn -121 PASS; L5 85.2",
+      "note": "repriced p~0.66 pn -121 PASS; main moved to o60.5, o59.5 now -115; L5 85.2",
       "player": "R.Odunze",
-      "price": -110,
+      "price": -115,
       "prop": "rec yards",
       "team": "CHI"
      },
@@ -5369,7 +5207,7 @@
       "line": "o4.5",
       "note": "volume anchor, price-dead pn -120",
       "player": "C.Watson",
-      "price": -150,
+      "price": -155,
       "prop": "receptions",
       "team": "GB"
      },
@@ -5378,9 +5216,9 @@
       "line": "o3.5",
       "note": "stepped down; weakest, Loveland back",
       "player": "L.Burden",
-      "price": -250,
+      "price": -240,
       "prop": "receptions",
-      "team": "GB"
+      "team": "CHI"
      }
     ],
     "q1": [
@@ -5390,19 +5228,19 @@
      {
       "hit": "12/14",
       "l5": "5/5",
-      "note": "rung-aware",
+      "note": "rung-aware: 1.79 Q1 rec/g — only GB@CHI leg that plausibly survives a 1.5 rung; at 0.5 rank #1",
       "player": "L.Burden",
       "rank": 1,
-      "share": "—",
+      "share": "26.7%",
       "team": "CHI"
      },
      {
       "hit": "12/14",
-      "l5": "—",
-      "note": "just-cleared YELLOW",
+      "l5": "5/5",
+      "note": "just-cleared YELLOW; 1.21 Q1 rec/g — 0.5 rung only, drop if app offers only 1.5",
       "player": "C.Watson",
       "rank": 2,
-      "share": "25% tgt",
+      "share": "23.7%",
       "team": "GB"
      }
     ],
@@ -5419,14 +5257,14 @@
      }
     ],
     "slip": {
-     "combined": 600,
+     "combined": 585,
      "correlation": "Watson/Jacobs script-negative; Odunze/Burden share targets; cross-team shootout positive. Needs competitive pass-leaning game.",
      "legs": [
       {
        "line": "o4.5",
        "note": "YELLOW cap",
        "player": "C.Watson",
-       "price": -150,
+       "price": -155,
        "prop": "receptions",
        "team": "GB"
       },
@@ -5442,7 +5280,7 @@
        "line": "o59.5",
        "note": "clean PASS",
        "player": "R.Odunze",
-       "price": -110,
+       "price": -115,
        "prop": "rec yards",
        "team": "CHI"
       },
@@ -5450,12 +5288,12 @@
        "line": "o3.5",
        "note": "stepped down",
        "player": "L.Burden",
-       "price": -250,
+       "price": -240,
        "prop": "receptions",
        "team": "CHI"
       }
      ],
-     "note": "Naive ~+600 before SGP shading. Not all legs pass +20% — probability shape, Odunze only clean value leg.",
+     "note": "Naive ~+585 before SGP shading (HR 12/25 11AM). Not all legs pass +20pct — probability shape, Odunze only clean value leg.",
      "title": "Suggested slip — 4 legs volume",
      "weakest": "Burden — L5 rec avg 3.6, Loveland back. Watson injury-risk leg."
     },
@@ -5506,14 +5344,14 @@
      "DEN illness worsens inactives"
     ],
     "lockParty": {
-     "combined": 500,
+     "combined": 478,
      "correlation": "Passing dependence, Cook diversifier.",
      "legs": [
       {
        "line": "o17.5",
        "note": "avg 20.7",
        "player": "J.Cook",
-       "price": -150,
+       "price": -170,
        "prop": "rush attempts",
        "team": "BUF"
       },
@@ -5521,7 +5359,7 @@
        "line": "o49.5",
        "note": "avg 60.4",
        "player": "K.Shakir",
-       "price": -160,
+       "price": -150,
        "prop": "rec yards",
        "team": "BUF"
       },
@@ -5537,25 +5375,25 @@
        "line": "o209.5",
        "note": "avg 216.4",
        "player": "B.Nix",
-       "price": -210,
+       "price": -220,
        "prop": "pass yards",
        "team": "DEN"
       }
      ],
      "note": "Probability pass NOT value screen.",
-     "title": "Lock Party — L15-verified +500",
+     "title": "Lock Party — L15-verified +478",
      "weakest": "Nix/Bryant averages just above rungs."
     },
     "market": {
-     "text": "Hard Rock Dec 24: BUF -3 (-115)/DEN +3 (-105), ML BUF -175/DEN +150, total 53.0, team totals BUF 27.5/DEN 24.5. Scout DEN+9.7/68.9 withheld broken."
+     "text": "Hard Rock Dec 25 11AM: BUF -3, ML BUF -180/DEN +150, total 53.0. Scout DEN+9.7/68.9 withheld broken."
     },
     "props": [
      {
       "light": "GREEN",
       "line": "o57.5",
-      "note": "fair_p .722 pn -151 PASS L5 84.4",
+      "note": "o57.5 now +100 (main o55.5); pn -151 PASS",
       "player": "K.Shakir",
-      "price": -110,
+      "price": 100,
       "prop": "rec yards",
       "team": "BUF"
      },
@@ -5573,7 +5411,7 @@
       "line": "o234.5",
       "note": "fair_p .780 pn -186 PASS mean inflated form supports",
       "player": "B.Nix",
-      "price": -110,
+      "price": -120,
       "prop": "pass yards",
       "team": "DEN"
      },
@@ -5604,14 +5442,14 @@
      }
     ],
     "slip": {
-     "combined": 1326,
+     "combined": 1335,
      "correlation": "HIGH passing both ways; Nix-Bryant positive, Shakir-Moore share targets. Cook clock game wobbles all.",
      "legs": [
       {
        "line": "o57.5",
        "note": "",
        "player": "K.Shakir",
-       "price": -110,
+       "price": 100,
        "prop": "rec yards",
        "team": "BUF"
       },
@@ -5627,7 +5465,7 @@
        "line": "o234.5",
        "note": "",
        "player": "B.Nix",
-       "price": -110,
+       "price": -120,
        "prop": "pass yards",
        "team": "DEN"
       },
@@ -5677,7 +5515,7 @@
      "LAR porous/leaky scout tiers, Wallace back, Garrett Q."
     ],
     "game": "LA @ SEA",
-    "headline": "SEA -3.5 total 40. Charbonnet + Adams OUT — scout GREENs dead. Volume shape only, NO leg clears +20% bar.",
+    "headline": "SEA -3.5 total 39 (lock re-price HR 12/25). Charbonnet + Adams OUT — scout GREENs dead. Volume shape only, NO leg clears +20pct bar. Wilson book main crashed to o48.5 rush yds — o54.5 leg dead, stepped down.",
     "injuries": [
      "SEA Charbonnet OUT concussion — Wilson lead back. Jobe/Neal OUT CB, Charles Q. Lawrence/Okada/Pritchett back.",
      "LAR Adams OUT hamstring, Nacua IR — top 2 WR gone. Garrett Q knee pivotal, Speights OUT. Stafford elbow full no designation."
@@ -5690,7 +5528,7 @@
      "Late rain early"
     ],
     "lockParty": {
-     "combined": 465,
+     "combined": 477,
      "correlation": "Stafford-Mumpfield positive.",
      "legs": [
       {
@@ -5705,7 +5543,7 @@
        "line": "o64.5",
        "note": "avg77.1",
        "player": "B.Corum",
-       "price": -190,
+       "price": -185,
        "prop": "rush yards",
        "team": "LA"
       },
@@ -5713,7 +5551,7 @@
        "line": "o17.5",
        "note": "avg23.0",
        "player": "M.Stafford",
-       "price": -195,
+       "price": -210,
        "prop": "completions",
        "team": "LA"
       },
@@ -5721,7 +5559,7 @@
        "line": "o24.5",
        "note": "avg31.2",
        "player": "K.Mumpfield",
-       "price": -350,
+       "price": -325,
        "prop": "rec yards",
        "team": "LA"
       },
@@ -5729,17 +5567,17 @@
        "line": "o1.5",
        "note": "avg2.5",
        "player": "A.Barner",
-       "price": -325,
+       "price": -300,
        "prop": "receptions",
        "team": "SEA"
       }
      ],
      "note": "Probability pass NOT value screen.",
-     "title": "Lock Party — L15-verified +465",
+     "title": "Lock Party — L15-verified +477",
      "weakest": "Mumpfield/Corum L5 role change."
     },
     "market": {
-     "text": "Hard Rock Dec 24: SEA -3.5 (-110), ML SEA -200/LAR +165, total 40.0, team totals SEA 22.5/LAR 17.5. Scout SEA+19.5/58.1 withheld broken."
+     "text": "Hard Rock Dec 25 11AM: SEA -3.5 (-115), ML SEA -200/LAR +170, total 39.0 (was 40). Scout SEA+19.5/58.1 withheld broken."
     },
     "props": [
      {
@@ -5747,7 +5585,7 @@
       "line": "o64.5",
       "note": "nearest miss pn -167 fails +20%; L5 5/5",
       "player": "B.Corum",
-      "price": -190,
+      "price": -185,
       "prop": "rush yards",
       "team": "LA"
      },
@@ -5771,10 +5609,10 @@
      },
      {
       "light": "YELLOW",
-      "line": "o54.5",
-      "note": "Charbonnet out; weakest committee risk",
+      "line": "o39.5",
+      "note": "stepped down o54.5 to o39.5: book main o48.5, o54.5 now +125 (scout mean 129 overprojection, do not headline)",
       "player": "E.Wilson",
-      "price": -260,
+      "price": -185,
       "prop": "rush yards",
       "team": "SEA"
      }
@@ -5806,14 +5644,14 @@
      }
     ],
     "slip": {
-     "combined": 319,
+     "combined": 371,
      "correlation": "Corum/Mumpfield hedge scripts; JSN/Wilson negative if SEA leads big.",
      "legs": [
       {
        "line": "o64.5",
        "note": "",
        "player": "B.Corum",
-       "price": -190,
+       "price": -185,
        "prop": "rush yards",
        "team": "LA"
       },
@@ -5834,10 +5672,10 @@
        "team": "LA"
       },
       {
-       "line": "o54.5",
-       "note": "",
+       "line": "o39.5",
+       "note": "stepped down, book main o48.5",
        "player": "E.Wilson",
-       "price": -260,
+       "price": -185,
        "prop": "rush yards",
        "team": "SEA"
       }
@@ -11553,7 +11391,7 @@
    0.65,
    294.6,
    0,
-   "Lab leader #2 3879yds · book HR 12/24 · wind/YELLOW weapons",
+   "Lab leader #2 3879yds · book HR 12/25 11AM · wind/YELLOW weapons",
    -110
   ],
   [
@@ -11567,8 +11405,8 @@
    0.78,
    289.0,
    1,
-   "⭐ Lab streak 250+ x3 · pn -186",
-   -110
+   "⭐ Lab streak 250+ x3 · pn -186 · o234.5 now -120 (HR 12/25)",
+   -120
   ],
   [
    "WR",
@@ -11596,11 +11434,11 @@
    20.7,
    0,
    "Lab leader rush #2 · scout-dead conflict form leg DEN LBs out",
-   -150
+   -170
   ]
  ],
  "meta": {
-  "buildNumber": 928,
+  "buildNumber": 929,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Daniel Jones / Andy Dalton (dna)",
@@ -11614,13 +11452,13 @@
     "downgrade:Alex Singleton / Jonathon Cooper / Greg Rousseau (dna,injuryWatch)"
    ],
    "date": "2026-12-25",
-   "summary": "Dec 25 Christmas deep dives: Jacobs/Watson cleared YELLOW cap, Loveland cleared, Charbonnet/Adams OUT, DEN LBs out, Rousseau Q. Sections Christmas-scoped. 11:15 NBA recheck: Curry Q elbow (Long Shots GREEN downgraded), Draymond probable, DiVincenzo debut, noon SAS@NYK clean.",
-   "updatedAt": "2026-12-25T11:15:00-05:00"
+   "summary": "Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
+   "updatedAt": "2026-12-25T11:40:00-05:00"
   },
   "labRows": 4,
   "lockNote": "🎄 Christmas Lock Party (L15-verified, probability pass NOT value): C.Watson rec o4.5 + R.Odunze rec yds o54.5 + J.Cook rush att o17.5 + B.Nix pass yds o209.5 + J.Smith-Njigba rec yds o79.5 + B.Corum rush yds o64.5 — per-game Lock Parties in Holiday Games tab. ~12% base rate at +400. <b>12:51 AM ET: Jacobs/Watson cleared no designation — strong YELLOW max just-injured</b> Dec24 final report",
   "qualifying": "4 of 15",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 3 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Smackers DNA updated — 0 Value slips, 0 Bando groups, 3 Risk legs.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -11642,7 +11480,7 @@
     "allstar"
    ]
   },
-  "sub": "🎄 Christmas Fri Dec 25: GB@CHI 1PM · BUF@DEN 4:30 ⭐ High Conviction · LA@SEA 8:15 ET · sections Christmas-scoped before Saturday · HR 12/24 pull verify inactives · game model withheld",
+  "sub": "🎄 Christmas Fri Dec 25: GB@CHI 1PM · BUF@DEN 4:30 ⭐ High Conviction · LA@SEA 8:15 ET · sections Christmas-scoped before Saturday · HR 12/25 11AM lock re-price · game model withheld",
   "title": "Week 16",
   "top10Pool": "Christmas data props 5 (not padded to 10)"
  },
@@ -13326,7 +13164,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-25T16:14:35",
+     "generated": "2026-12-25T16:30:47",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -16120,7 +15958,7 @@
    "WED SCOUT Dec 23 12:00 PM ET: QB changes McKee (PHI), Daniel Jones (ATL), Beck (ARI), Will Howard (PIT), Lawrence expected back (JAX, still protocol) — Q1 shares for PHI/ATL/PIT/JAX receivers were built under prior QBs, treat share signal as weaker there.",
    "Single/two-game windows (TNF, SNF, MNF, Sat, Sun afternoon) carry same-game correlation on every leg."
   ],
-  "note": "Over 0.5 first-quarter receptions. Ranked by cross-referencing season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed per game. Stale (no appearance 3+ wks) excluded/flagged; just-injured capped. Analysis only — no prices. Verify inactives at lock; rung-aware (0.5 vs 1.5).",
+  "note": "Over 0.5 first-quarter receptions. Ranked by season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed. Q1 player receptions are app-only (not in OddsPapi cache, verified Dec 25 lock) — check the offered rung in the Hard Rock app: at 1.5 only Burden/Coleman plausibly survive, Watson/Williams/Waddle drop. Analysis only — no prices.",
   "season": 2026,
   "source": "sidecar",
   "title": "Q1 Reception Board — Week 16 (Dec 24–28)",
@@ -16134,7 +15972,7 @@
       "game": "LA @ SEA",
       "hit": "13/14",
       "l5": "4/5",
-      "note": "",
+      "note": "rung-aware: 1.43 Q1 rec/g — strong at 0.5, marginal at 1.5",
       "opp": "LA",
       "oppComp": 4.79,
       "player": "J.Smith-Njigba",
@@ -16147,7 +15985,7 @@
       "game": "GB @ CHI",
       "hit": "12/14",
       "l5": "5/5",
-      "note": "",
+      "note": "rung-aware: 1.79 Q1 rec/g — best 1.5-rung survivor on board",
       "opp": "GB",
       "oppComp": 3.93,
       "player": "L.Burden",
@@ -16160,7 +15998,7 @@
       "game": "GB @ CHI",
       "hit": "12/14",
       "l5": "5/5",
-      "note": "Quad Q limited Tue — verify active · 12:51 AM ET: Jacobs/Watson cleared no designation — strong YELLOW max just-injured: was Carded → now YELLOW cap until inactives/full role. Dec24 final report",
+      "note": "Quad Q limited Tue — verify active · just-cleared YELLOW; 1.21 Q1 rec/g — 0.5 only, drop at 1.5 · 12:51 AM ET: Jacobs/Watson cleared no designation — strong YELLOW max just-injured: was Carded → now YELLOW cap until inactives/full role. Dec24 final report",
       "opp": "CHI",
       "oppComp": 3.93,
       "player": "C.Watson",
@@ -16173,7 +16011,7 @@
       "game": "BUF @ DEN",
       "hit": "8/9",
       "l5": "5/5",
-      "note": "",
+      "note": "rung-aware: 1.67 Q1 rec/g — plausible 1.5 survivor",
       "opp": "BUF",
       "oppComp": 4.0,
       "player": "J.Coleman",
@@ -16186,7 +16024,7 @@
       "game": "LA @ SEA",
       "hit": "11/14",
       "l5": "4/5",
-      "note": "",
+      "note": "rung-aware: 0.93 Q1 rec/g — 0.5 only, drop at 1.5",
       "opp": "SEA",
       "oppComp": 4.57,
       "player": "K.Williams",
@@ -16200,7 +16038,7 @@
      "game": "BUF @ DEN",
      "hit": "10/14",
      "l5": "4/5",
-     "note": "",
+     "note": "rung-aware: 1.0 Q1 rec/g — 0.5 only",
      "opp": "BUF",
      "oppComp": 4.0,
      "player": "J.Waddle",
@@ -24072,12 +23910,12 @@
    "BUF",
    "rec yards",
    "o57.5",
-   -110,
+   100,
    0.722,
    null,
    null,
    false,
-   "Christmas Top Data Props (not padded to 10): fair_p repriced HR 12/24, pn -151 PASS · BUF@DEN ⭐"
+   "Christmas Top Data Props (not padded to 10): fair_p repriced HR 12/25 11AM, pn -151 PASS · BUF@DEN ⭐ · lock re-priced 11:30 AM ET"
   ],
   [
    2,
@@ -24090,7 +23928,7 @@
    null,
    null,
    false,
-   "pn -132 PASS · BUF@DEN ⭐"
+   "pn -132 PASS · BUF@DEN ⭐ · lock re-priced 11:30 AM ET"
   ],
   [
    3,
@@ -24098,12 +23936,12 @@
    "DEN",
    "pass yards",
    "o234.5",
-   -110,
+   -120,
    0.78,
    null,
    null,
    false,
-   "pn -186 PASS mean inflated form supports"
+   "pn -186 PASS mean inflated form supports · lock re-priced 11:30 AM ET"
   ],
   [
    4,
@@ -24111,12 +23949,12 @@
    "CHI",
    "rec yards",
    "o59.5",
-   -110,
+   -115,
    0.66,
    null,
    null,
    false,
-   "pn -121 PASS GB@CHI"
+   "pn -121 PASS GB@CHI · main moved o59.5→o60.5, o59.5 now -115 · lock re-priced 11:30 AM ET"
   ],
   [
    5,
@@ -24129,8 +23967,8 @@
    null,
    null,
    true,
-   "price PASS fair_p capped caution weakest"
+   "price PASS fair_p capped caution weakest · lock re-priced 11:30 AM ET"
   ]
  ],
- "updatedAt": "2026-12-25T11:12:50.597971-05:00"
+ "updatedAt": "2026-12-25T11:29:13.951040-05:00"
 }
