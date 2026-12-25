@@ -11575,7 +11575,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 919,
+  "buildNumber": 921,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Daniel Jones / Andy Dalton (dna)",
@@ -11594,7 +11594,7 @@
   "labRows": 4,
   "lockNote": "🎄 Christmas Lock Party (L15-verified, probability pass NOT value): C.Watson rec o4.5 + R.Odunze rec yds o54.5 + J.Cook rush att o17.5 + B.Nix pass yds o209.5 + J.Smith-Njigba rec yds o79.5 + B.Corum rush yds o64.5 — per-game Lock Parties in Holiday Games tab. ~12% base rate at +400. <b>12:51 AM ET: Jacobs/Watson cleared no designation — strong YELLOW max just-injured</b> Dec24 final report",
   "qualifying": "4 of 15",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Smackers DNA updated — 0 Value slips, 0 Bando groups, 2 Risk legs.",
+  "releaseNotes": "Report Cards archive — latest card Dec 24, in the archive at the bottom.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -13300,7 +13300,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-25T06:00:26",
+     "generated": "2026-12-25T06:33:08",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -16608,6 +16608,12 @@
  },
  "reportCards": {
   "cards": [
+   {
+    "date": "2026-12-24",
+    "label": "Dec 24, 2026",
+    "path": "report-cards/2026-12-24.html",
+    "title": "Smackers Report Card — Dec 24, 2026"
+   },
    {
     "date": "2026-12-23",
     "label": "Dec 23, 2026",
@@ -21707,27 +21713,76 @@
     "hit": 0,
     "hitRate": null,
     "miss": 0,
-    "pending": 0,
+    "pending": 3,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "bando": {
+        "hit": 0,
+        "label": "Bando groups (4 legs)",
+        "miss": 0,
+        "pending": 1,
+        "total": 1
+       },
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 0,
+        "pending": 2,
+        "total": 2
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Smackers DNA",
       "miss": 0,
-      "note": "DNA combinations logged — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 3,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 3,
+       "total": 3
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NE @ NYJ · TB @ ATL · LA @ SEA",
+        "id": "dna-week-value-1",
+        "label": "DNA Value Slip 1 (This Week) (+681) — E. Raridon rec yards o24.5, C. Otton rec yards o28.5, C. Parkinson rec yards o34.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "ARI @ NO · TEN @ LV · CLE @ BAL",
+        "id": "dna-week-value-2",
+        "label": "DNA Value Slip 2 (This Week) (+593) — J. Johnson rec yards o38.5, M. Mayer rec yards o31.5, J. Hill receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "NE @ NYJ · TB @ ATL · LA @ SEA · ARI @ NO",
+        "id": "dna-week-bando-1",
+        "label": "DNA Bando Group 1 (This Week) (+1462) — E. Raridon rec yards o24.5, C. Otton rec yards o28.5, C. Parkinson rec yards o34.5, J. Johnson rec yards o38.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-24.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 3
      },
      "football": {
       "categories": {},
@@ -21810,15 +21865,16 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 3,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
+    "verified_at": "2026-12-25T06:28:12Z"
    },
    "2026-12-25": {
     "date": "2026-12-25",
     "hit": 0,
     "hitRate": null,
     "miss": 0,
-    "pending": 0,
+    "pending": 9,
     "sports": {
      "dna": {
       "categories": {},
@@ -21841,24 +21897,133 @@
       "total": 0
      },
      "football": {
-      "categories": {},
+      "categories": {
+       "lab": {
+        "hit": 0,
+        "label": "lab",
+        "miss": 0,
+        "pending": 4,
+        "total": 4
+       },
+       "top10": {
+        "hit": 0,
+        "label": "top10",
+        "miss": 0,
+        "pending": 5,
+        "total": 5
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Football",
       "miss": 0,
-      "note": "Games today — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 9,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 9,
+       "total": 9
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-t10-1",
+        "label": "K. Shakir (BUF) rec yards o57.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-t10-2",
+        "label": "P. Bryant (DEN) rec yards o62.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-t10-3",
+        "label": "B. Nix (DEN) pass yards o234.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "GB @ CHI",
+        "id": "nfl-t10-4",
+        "label": "R. Odunze (CHI) rec yards o59.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-t10-5",
+        "label": "D. Moore (BUF) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "GB @ CHI",
+        "id": "nfl-lab-qb-j-love-pass-yds",
+        "label": "J. Love (GB) pass yards o269.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-lab-qb-b-nix-pass-yds",
+        "label": "B. Nix (DEN) pass yards o234.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "LA @ SEA",
+        "id": "nfl-lab-wr-j-smith-njigba-rec-yds",
+        "label": "J. Smith-Njigba (SEA) rec yards o79.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "BUF @ DEN",
+        "id": "nfl-lab-rb-j-cook-rush-att",
+        "label": "J. Cook (BUF) rush attempts o17.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "dashboard data.json (football section, as presented)"
+      ],
       "sport": "football",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 9
      },
      "hockey": {
       "categories": {},
@@ -21921,8 +22086,9 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 9,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
+    "verified_at": "2026-12-25T06:28:12Z"
    }
   },
   "firstDate": "2026-12-08",
@@ -23940,5 +24106,5 @@
    "price PASS fair_p capped caution weakest"
   ]
  ],
- "updatedAt": "2026-12-25T00:58:57.888256-05:00"
+ "updatedAt": "2026-12-25T01:31:23.308636-05:00"
 }

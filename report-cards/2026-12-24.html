@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 24, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Thursday · Dec 24, 2026 · Official report card · Soccer spotlight</div>
+<h1>The cage reads broke.<br><em>The scorers carried Christmas Eve.</em></h1>
+<p class="sub">A thin Christmas Eve slate — two soccer matches, two bowl games, no NBA, NHL or NFL — and the soccer script read was simply wrong: Raja beat Wydad 3–2 in a five-goal Casablanca derby and Ceramica Cleopatra drew Al Ahly 2–2, so the STRONG Under 2.5, the LEAN Under 2.5 and both LEAN NO BTTS reads all missed. What saved the board was the scorer tier: both fire scorers scored — Silvère Ganvoula for Wydad and Achraf Bencharki twice for Al Ahly — and the listed scorer candidates went 4-of-8. College bowls went 1-of-3 on YELLOW leans: UNLV routed San Diego State 47–25, but Wyoming beat Tulane 34–26 to kill both the Tulane moneyline and the Under 45.5. Smackers DNA published no Today combinations; three This Week NFL combos stay pending on Dec 25–27 legs.</p>
+<div class="score">
+<div class="stat bad"><b>0 / 4</b><span>Soccer cage reads<br>2 unders + 2 BTTS NO, all missed</span></div>
+<div class="stat good"><b>2 / 2</b><span>Fire scorers scored<br>Ganvoula · Bencharki (2)</span></div>
+<div class="stat warn"><b>1 / 3</b><span>College YELLOW leans<br>UNLV hit; Tulane + under missed</span></div>
+<div class="stat ice"><b>0 + 3</b><span>DNA Today combos + This Week pending<br>Nothing padded on a thin slate</span></div>
+</div></header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#soccer">Soccer spotlight</a><a href="#college">College bowls</a><a href="#trend">What's working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses, up front</h2>
+<p class="lede">No Today ticket existed to kill — 0 Value slips, 0 Bando groups on a slate with no priced same-day legs. That is discipline, not a miss. The hidden miss of the night sits in the soccer tiers underneath: a STRONG Under that saw five goals.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">HIDDEN MISS · SOCCER</div><h3>STRONG Under 2.5, Raja–Wydad: 3–2 final</h3><p>Five straight league derbies at two goals or fewer built the strongest read on the slate. It was 2–2 by half-time — El Amloud 8', Ganvoula 14', El Hassouni penalty 23', Dahmani 42' — and a stoppage-time penalty settled it after Wydad missed a penalty of their own at 84'. Derby history was real; derby variance with three penalties was bigger.</p><div class="killer">Same shape in Cairo: LEAN Under 2.5 and LEAN NO BTTS both died in a 2–2 draw. All four cage reads missed on the same night — one night, no formula change, but the cage tier gets watched.</div></div>
+<div class="miss"><div class="tag">DNA · PENDING, NOT GRADED</div><h3>Three This Week combos ride Dec 25–27</h3><p>Value Slip 1 (+681), Value Slip 2 (+593) and Bando Group 1 (+1462) are all NFL receiving-volume constructions whose legs play Dec 25 and Dec 27. Every leg is still pending — nothing about tonight grades them, and no outcome is claimed here.</p><div class="killer">Shared-leg watch stays on: Raridon, Otton and Parkinson sit in both Value 1 and Bando 1. One blank can still kill two tickets — the standing proposal, Fresh decides.</div></div>
+</div></section>
+
+<section id="soccer"><h2>Soccer spotlight — scorers right, script wrong</h2>
+<p class="lede">Analyst tiers only — no fair price or value claim anywhere in this section. Both matches verified final: Raja Casablanca 3–2 Wydad AC; Ceramica Cleopatra 2–2 Al Ahly.</p>
+<div class="grid2">
+<div class="card"><h3>What hit</h3><ul>
+<li>Fire scorers 2/2: Ganvoula (14') and Bencharki (51', 70') — the top tier was the cleanest read of the night.</li>
+<li>Listed scorer candidates 4/8: Ganvoula, Bencharki, Dahmani and Gradišar (twice for Ceramica) scored; Zemraoui, Ali Mahmoud, El Saaiy and Osman did not.</li>
+<li>Draw secondary in Cairo landed: Ceramica 2–2 Al Ahly, Al Ahly back from 0–2 down.</li>
+<li>No win-by-2 lean in either game — correct: a one-goal derby and a draw.</li>
+<li>Adam Ennaffati, flagged as an assist candidate, set up Raja's opener.</li>
+</ul></div>
+<div class="card"><h3>What missed</h3><ul>
+<li>STRONG Under 2.5 (Raja–Wydad) and LEAN Under 2.5 (Ceramica–Al Ahly): five and four goals.</li>
+<li>LEAN NO BTTS in both games: both teams scored in both.</li>
+<li>LEAN Al Ahly win: rescued a draw from 0–2 down, never led. Zizo, benched at the XI lock, stayed unrated — the lock call was right, the side lean still missed.</li>
+<li>Draw LIVE in the derby: level at 2–2 until stoppage time, then Raja's penalty killed it.</li>
+<li>GK saves: Mohamed Bassam's HIGH read saw real volume (9 saves reported) and a 90+8' red card — GK rows stay pending by rule, no numeric band invented.</li>
+</ul></div>
+</div></section>
+
+<section id="college"><h2>College bowls — 1-of-3 YELLOW</h2>
+<p class="lede">Bowl-coverage games, labeled non-qualifiers, never padded as qualifiers. No college basketball. Both finals verified.</p>
+<table><tr><th>Lean</th><th>Final</th><th>Verdict</th></tr>
+<tr><td>YELLOW Tulane ML −102</td><td>Wyoming 34, Tulane 26</td><td class="missv">Miss — Wyoming led 27–10 at half; Tulane's 16-point fourth quarter fell short. The just-returned-QB read inverted: Tyler Hughes could not grip the ball and Landon Sims threw two TDs and ran for another.</td></tr>
+<tr><td>YELLOW Under 45.5</td><td>60 total points</td><td class="missv">Miss — the grind script never showed; both teams cleared their season scoring averages.</td></tr>
+<tr><td>YELLOW UNLV ML −155</td><td>UNLV 47, San Diego State 25</td><td class="hit">Hit — UNLV scored the final 33 points; Jackson Arnold threw four first-half TDs, Kayden McGee scored three times. The stability edge (intact UNLV core vs five missing SDSU starters) was the read.</td></tr>
+</table>
+<p class="note">WATCH passes stayed passes: Wyoming −1.5 and UNLV −3.0 both would have covered and the Hawai'i Bowl total went well over — noted for the record, not graded as leans. Passing a covered spread is cheaper than forcing one.</p>
+</section>
+
+<section id="trend"><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>Soccer scorer tiers: fire scorers 2/2 tonight after both fire scorers scored Dec 23 — the top of the scorer board is converting.</li>
+<li>DNA discipline on thin slates: empty Today board two straight nights rather than padded combos.</li>
+<li>College availability reads when the intact core is verified: UNLV's stability edge cashed comfortably.</li>
+<li>XI-lock discipline: Zizo benched, read killed before kickoff, no stale scorer carried.</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Soccer cage reads: unders and BTTS NO went 0/4 tonight after totals/BTTS carried Dec 22–23 — derby and rotation variance broke the low-event script in both games.</li>
+<li>College bowl totals and the Tulane side: the depleted-roster read missed because the replacement QB outplayed the plan.</li>
+<li>Shared legs across This Week DNA combos remain concentrated (Raridon/Otton/Parkinson in two tickets).</li>
+</ul></div>
+</div>
+<p class="note"><b>Framework notes — proposals only, Fresh decides.</b> (1) Watch: soccer STRONG unders built on head-to-head history may need a penalty/variance cap in derbies — one night, track before touching the tier. (2) Watch: bowl availability leans should price the replacement, not just the absences — Wyoming's backup was the best player on the field. (3) Standing: shared-leg cap across DNA combos. Nothing auto-applies; one night never carries a formula change.</p>
+</section>
+<footer>Verified finals only: Raja Casablanca 3–2 Wydad AC and Ceramica Cleopatra 2–2 Al Ahly (multiple match reports agreeing on score and scorers); Wyoming 34–26 Tulane and UNLV 47–25 San Diego State (AP/school reports). DNA This Week combos and the GK-saves row stay pending. Soccer tiers are analyst estimates, uncalibrated. Analysis only — never places bets. Fresh's own slips are graded only when he confirmed placement; none were confirmed for Dec 24.</footer>
+</div></body></html>
