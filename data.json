@@ -7,9 +7,9 @@
    15,
    "LA @ SEA",
    2,
+   21.25,
    null,
-   null,
-   "⚪ Passes NEITHER (LA pass #2; SEA implied nan) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (LA pass #2; SEA implied 21.25) · season TDs from PBP through 2026-12-21"
   ],
   [
    "J.Cook",
@@ -29,9 +29,9 @@
    13,
    "GB @ CHI",
    20,
-   25.75,
+   25.5,
    null,
-   "⚪ Passes NEITHER (GB rush #20; CHI implied 25.75, misses B by 0.25) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (GB rush #20; CHI implied 25.50, misses B by 0.50) · ⏰ kicked off 2026-12-25 13:00 ET · season TDs from PBP through 2026-12-21"
   ]
  ],
  "archive": {
@@ -578,7 +578,7 @@
     "sport": "hockey"
    },
    {
-    "emptyNote": "No Top 10 rows qualified tonight — all 7 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
+    "emptyNote": "No Top 10 rows qualified tonight — all 8 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool.",
     "label": "NBA",
     "rows": [],
     "sport": "nba"
@@ -665,14 +665,14 @@
   ],
   "meta": {
    "bandoGroups": 0,
-   "note": "DNA rebuilt 2026-12-25: Today 0 value slip(s), 0 Bando group(s), 3 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
+   "note": "DNA rebuilt 2026-12-25: Today 1 value slip(s), 0 Bando group(s), 3 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
    "riskLegs": 3,
    "today": {
     "bandoGroups": 0,
     "riskLegs": 3,
-    "valueSlips": 0
+    "valueSlips": 1
    },
-   "valueSlips": 0,
+   "valueSlips": 1,
    "week": {
     "bandoGroups": 0,
     "riskLegs": 0,
@@ -4929,7 +4929,7 @@
       "note": "12:51 AM ET: Adams OUT hamstring — dead, Mumpfield/Parkinson absorb: was IR since W6 → now Removed. DNP Thu ruled out",
       "player": "LAL",
       "price": -105,
-      "reason": "The model projects LAL to win 119–115 (by 4.7) while the book has LAL as a 1.5-point underdog — LAL moneyline is -105. This is a disagreement, not a lean.",
+      "reason": "The model projects LAL to win 119–115 (by 4.7) while the book has LAL as a 1.5-point underdog — LAL moneyline is -105. Out tonight: Joel Embiid (PHI, out); Luka Dončić (LAL, out). This is a disagreement, not a lean.",
       "sport": "nba",
       "team": "LAL"
      },
@@ -4970,7 +4970,7 @@
     "excluded": [
      "Victor Wembanyama PRA o35.5 @ -575 (Lock Party, fails -200 cap)",
      "Giannis Antetokounmpo PRA o35.5 @ -426 (Lock Party, fails -200 cap)",
-     "Shai Gilgeous-Alexander PRA o34.5 @ -400 (Lock Party, fails -200 cap)",
+     "Shai Gilgeous-Alexander PRA o35.5 @ -350 (Lock Party, fails -200 cap)",
      "Jayson Tatum PTS o20.5 @ -575 (Lock Party, fails -200 cap)",
      "Nikita Kucherov Assists o0.5 (hockey Top Props, no book price)",
      "Darren Raddysh SOG o1.5 (hockey Top Props, no book price)",
@@ -4979,12 +4979,66 @@
      "Jack Eichel Assists o0.5 (hockey Assists, no book price)",
      "P. Bryant rec yards o62.5 @ -110 (Top 10) — independence check: same game as K. Shakir (BUF @ DEN) — shared game script",
      "B. Nix pass yards o234.5 @ -120 (Top 10) — independence check: same game as K. Shakir (BUF @ DEN) — shared game script",
-     "D. Moore receptions o4.5 @ +105 (Top 10) — independence check: teammates with K. Shakir in BUF @ DEN — same team, same game",
-     "K. Shakir rec yards o57.5 @ +100 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
-     "R. Odunze rec yards o59.5 @ -115 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "D. Moore receptions o4.5 @ +105 (Top 10) — independence check: same game as P. Bryant (BUF @ DEN) — shared game script"
     ],
-    "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
-    "slips": []
+    "note": "1 value slip built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
+    "slips": [
+     {
+      "dec": 6.991,
+      "label": "DNA Value Slip 1",
+      "legs": [
+       {
+        "anchor": "Top 10 #1 · fair_p 0.722 · 0/5 L5 · vs #0 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "K. Shakir over 57.5 receiving yards (+100)",
+        "date": "2026-12-25",
+        "fair": 0.722,
+        "game": "BUF @ DEN",
+        "line": "o57.5",
+        "market": "rec yards",
+        "note": "Christmas Top Data Props (not padded to 10): fair_p repriced HR 12/25 11AM, pn -151 PASS · BUF@DEN ⭐ · lock re-priced 11:30 AM ET",
+        "player": "K. Shakir",
+        "price": 100,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BUF"
+       },
+       {
+        "anchor": "Lock Party · fair_p 0.678 · L15 10/15 (avg 12.8)",
+        "book": "Pinnacle",
+        "copy": "Devin Vassell over 10.5 points (-115)",
+        "date": "2026-12-25",
+        "fair": 0.678,
+        "game": "SAS @ NYK",
+        "line": "o10.5",
+        "market": "PTS",
+        "note": "L15 avg 12.8, 10/15 over the line",
+        "player": "Devin Vassell",
+        "price": -115,
+        "section": "Lock Party",
+        "sport": "nba",
+        "team": "SAS"
+       },
+       {
+        "anchor": "Top 10 #4 · fair_p 0.660 · 0/5 L5 · vs #0 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "R. Odunze over 59.5 receiving yards (-115)",
+        "date": "2026-12-25",
+        "fair": 0.66,
+        "game": "GB @ CHI",
+        "line": "o59.5",
+        "market": "rec yards",
+        "note": "pn -121 PASS GB@CHI · main moved o59.5→o60.5, o59.5 now -115 · lock re-priced 11:30 AM ET",
+        "player": "R. Odunze",
+        "price": -115,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "CHI"
+       }
+      ],
+      "price": 599
+     }
+    ]
    }
   },
   "week": {
@@ -5006,24 +5060,29 @@
  },
  "edge": [],
  "flags": [
-  "🔄 Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
+  "🔄 Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
   "GB @ CHI gate total 48.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "GB @ CHI gate spread 3.0 from HR 12/25 cache (slate 3.5) — Gate-1 on fresh spread.",
   "BUF @ DEN gate total 53.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "LA @ SEA gate total 39.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "LA @ SEA gate spread from slate spread_line (no market spread in slate) — verify live.",
+  "LA @ SEA gate spread 3.5 from HR 12/25 cache (slate None) — Gate-1 on fresh spread.",
   "CIN @ IND gate total 53.5 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "CIN @ IND gate spread -8.0 from HR 12/25 cache (slate -7.0) — Gate-1 on fresh spread.",
   "WAS @ MIN gate total 42.5 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "TB @ ATL gate total 43.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "CLE @ BAL gate total 41.5 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "LAC @ MIA gate total 42.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "ARI @ NO gate total 45.5 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "NE @ NYJ gate total 41.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "NE @ NYJ gate spread 3.0 from HR 12/25 cache (slate 2.5) — Gate-1 on fresh spread.",
   "CAR @ PIT gate total 43.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "CAR @ PIT gate spread -2.5 from HR 12/25 cache (slate -3.0) — Gate-1 on fresh spread.",
   "TEN @ LV gate total 52.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "TEN @ LV gate spread 3.0 from HR 12/25 cache (slate 2.5) — Gate-1 on fresh spread.",
   "SF @ KC gate total 47.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "JAX @ DAL gate total 55.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
   "NYG @ DET gate total 50.0 from HR 12/25 cache (slate nan) — implied/All-Star math on the fresh total.",
@@ -5061,9 +5120,9 @@
   [
    "GB @ CHI",
    "CHI",
-   -3.5,
+   -3.0,
    48.0,
-   25.75,
+   25.5,
    "GB #20",
    "GB #20",
    "No — Gate-1 fail"
@@ -5080,12 +5139,12 @@
   ],
   [
    "LA @ SEA",
-   "LA",
-   null,
+   "SEA",
+   -3.5,
    39.0,
-   null,
-   "SEA #7 🛡️",
-   "SEA #6 🛡️",
+   21.25,
+   "LA #8 🛡️",
+   "LA #2 🛡️",
    "No — Gate-1 fail"
   ]
  ],
@@ -11377,7 +11436,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-25T11:15:00-05:00"
+  "updatedAt": "2026-12-25T13:25:00-05:00"
  },
  "lab": [
   [
@@ -11438,7 +11497,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 930,
+  "buildNumber": 932,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Daniel Jones / Andy Dalton (dna)",
@@ -11449,16 +11508,17 @@
     "downgrade:Zach Charbonnet (injuryWatch)",
     "downgrade:Drake London / Bijan Robinson (dna)",
     "downgrade:Davante Adams (dna)",
-    "downgrade:Alex Singleton / Jonathon Cooper / Greg Rousseau (dna,injuryWatch)"
+    "downgrade:Alex Singleton / Jonathon Cooper / Greg Rousseau (dna,injuryWatch)",
+    "annotate:LeBron James (nba)"
    ],
    "date": "2026-12-25",
-   "summary": "Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
-   "updatedAt": "2026-12-25T11:40:00-05:00"
+   "summary": "Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands.",
+   "updatedAt": "2026-12-25T13:25:00-05:00"
   },
   "labRows": 4,
   "lockNote": "🎄 Christmas Lock Party (L15-verified, probability pass NOT value): C.Watson rec o4.5 + R.Odunze rec yds o54.5 + J.Cook rush att o17.5 + B.Nix pass yds o209.5 + J.Smith-Njigba rec yds o79.5 + B.Corum rush yds o64.5 — per-game Lock Parties in Holiday Games tab. ~12% base rate at +400. <b>12:51 AM ET: Jacobs/Watson cleared no designation — strong YELLOW max just-injured</b> Dec24 final report",
   "qualifying": "4 of 15",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Smackers DNA updated — 0 Value slips, 0 Bando groups, 3 Risk legs.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 3 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -11531,22 +11591,22 @@
    {
     "altDown": true,
     "altUp": false,
-    "fair": 0.751,
+    "fair": 0.764,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "OKC @ MIN",
+    "game": "SAS @ NYK",
     "gem": false,
     "inLockParty": true,
     "inTop10": false,
     "light": "YELLOW",
-    "line": "o34.5",
-    "origLine": "o35.5",
-    "player": "Shai Gilgeous-Alexander",
-    "price": "-151",
-    "seasonHit": "season 22/29 (76%)",
-    "stat": "PRA",
-    "team": "OKC"
+    "line": "o9.5",
+    "origLine": "o10.5",
+    "player": "Devin Vassell",
+    "price": "-158",
+    "seasonHit": "season 18/30 (60%)",
+    "stat": "PTS",
+    "team": "SAS"
    },
    {
     "altDown": false,
@@ -11570,6 +11630,26 @@
    },
    {
     "altDown": false,
+    "altUp": true,
+    "fair": 0.721,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "OKC @ MIN",
+    "gem": false,
+    "inLockParty": true,
+    "inTop10": false,
+    "light": "YELLOW",
+    "line": "o35.5",
+    "origLine": "",
+    "player": "Shai Gilgeous-Alexander",
+    "price": "-136",
+    "seasonHit": "season 22/29 (76%)",
+    "stat": "PRA",
+    "team": "OKC"
+   },
+   {
+    "altDown": false,
     "altUp": false,
     "fair": 0.595,
     "fire": false,
@@ -11590,22 +11670,42 @@
    },
    {
     "altDown": false,
-    "altUp": true,
-    "fair": 0.582,
+    "altUp": false,
+    "fair": 0.587,
     "fire": false,
     "floor": false,
     "floorNote": "",
     "game": "MIA @ BOS",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o20.5",
+    "line": "o3.5",
+    "origLine": "",
+    "player": "Paul George",
+    "price": "+104",
+    "seasonHit": "season 11/25 (44%)",
+    "stat": "AST",
+    "team": "BOS"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.574,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "MIA @ BOS",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o5.5",
     "origLine": "",
     "player": "Jayson Tatum",
-    "price": "+106",
-    "seasonHit": "season 23/28 (82%)",
-    "stat": "PTS",
+    "price": "+109",
+    "seasonHit": "season 21/28 (75%)",
+    "stat": "AST",
     "team": "BOS"
    },
    {
@@ -11710,6 +11810,26 @@
    },
    {
     "altDown": false,
+    "altUp": true,
+    "fair": 0.544,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "SAS @ NYK",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o15.5",
+    "origLine": "",
+    "player": "Dylan Harper",
+    "price": "+121",
+    "seasonHit": "season 18/26 (69%)",
+    "stat": "PTS",
+    "team": "SAS"
+   },
+   {
+    "altDown": false,
     "altUp": false,
     "fair": 0.541,
     "fire": false,
@@ -11730,7 +11850,7 @@
    },
    {
     "altDown": false,
-    "altUp": false,
+    "altUp": true,
     "fair": 0.537,
     "fire": false,
     "floor": false,
@@ -11771,26 +11891,6 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.528,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "SAS @ NYK",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Julian Champagnie",
-    "price": "+127",
-    "seasonHit": "season 15/33 (46%)",
-    "stat": "PTS",
-    "team": "SAS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
     "fair": 0.525,
     "fire": false,
     "floor": false,
@@ -11807,26 +11907,6 @@
     "seasonHit": "season 13/24 (54%)",
     "stat": "PTS",
     "team": "NYK"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.523,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "MIA @ BOS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Derrick White",
-    "price": "+129",
-    "seasonHit": "season 12/29 (41%)",
-    "stat": "PTS",
-    "team": "BOS"
    }
   ],
   "fantasy": [
@@ -11899,7 +11979,7 @@
    {
     "ast": 6.7,
     "game": "PHI @ LAL",
-    "note": "",
+    "note": "1:25 PM ET: LeBron probable (back/sciatica) PHI@LAL 5PM — just-injured cap, strong YELLOW max, no GREEN: was Fantasy Lab only, no carded prop → now Annotation only; numbers not re-run. Official report probable, upgraded from out Dec 23",
     "player": "LeBron James",
     "pts": 22.0,
     "rank": 7,
@@ -11989,13 +12069,48 @@
       "stat": "PRA",
       "team": "SAS",
       "tier": "Core"
+     },
+     {
+      "fair": 0.764,
+      "flag": "",
+      "game": "SAS @ NYK",
+      "light": "YELLOW",
+      "line": "o9.5",
+      "mean": 12.3,
+      "minOpener": "31",
+      "minProj": 30,
+      "note": "",
+      "oppDef": "",
+      "player": "Devin Vassell",
+      "price": "-158",
+      "sd": 3.9,
+      "stat": "PTS",
+      "team": "SAS",
+      "tier": "Core"
      }
     ],
     "total": 235.9
    },
    {
     "away": "MIA",
-    "dropped": [],
+    "dropped": [
+     {
+      "fair": 0.766,
+      "kind": "dropped",
+      "light": "YELLOW",
+      "line": "o9.5",
+      "note": "opener MIN 16",
+      "player": "Klay Thompson",
+      "stat": "PTS",
+      "team": "MIA"
+     },
+     {
+      "kind": "OUT",
+      "note": "BOS — illness (verified 2026-10-23)",
+      "player": "Devin Carter",
+      "team": "BOS"
+     }
+    ],
     "edges": [
      "exploit (away): away transition game vs deliberate home — pace-up spot for away counting stats",
      "home offense: Matchup-adjusted ORtg 119.4 vs league 114.79 — efficiency edge"
@@ -12060,7 +12175,30 @@
    },
    {
     "away": "PHI",
-    "dropped": [],
+    "dropped": [
+     {
+      "fair": 0.748,
+      "kind": "dropped",
+      "light": "YELLOW",
+      "line": "o9.5",
+      "note": "opener MIN no opener sample",
+      "player": "Collin Sexton",
+      "stat": "PTS",
+      "team": "LAL"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+      "player": "Joel Embiid",
+      "team": "PHI"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+      "player": "Luka Dončić",
+      "team": "LAL"
+     }
+    ],
     "edges": [],
     "fav": "LAL",
     "flags": [
@@ -12115,18 +12253,18 @@
     "time": "8:00 PM ET",
     "topProps": [
      {
-      "fair": 0.751,
+      "fair": 0.721,
       "flag": "",
       "game": "OKC @ MIN",
       "light": "YELLOW",
-      "line": "o34.5",
+      "line": "o35.5",
       "mean": 41.6,
       "minOpener": "35",
       "minProj": 33,
       "note": "",
       "oppDef": "",
       "player": "Shai Gilgeous-Alexander",
-      "price": "-151",
+      "price": "-136",
       "sd": 10.5,
       "stat": "PRA",
       "team": "OKC",
@@ -12137,7 +12275,72 @@
    },
    {
     "away": "DEN",
-    "dropped": [],
+    "dropped": [
+     {
+      "fair": 0.775,
+      "kind": "dropped",
+      "light": "YELLOW",
+      "line": "o14.5",
+      "note": "opener MIN 11",
+      "player": "Cameron Johnson",
+      "stat": "PRA",
+      "team": "DEN"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+      "player": "DeMar DeRozan",
+      "team": "DEN"
+     },
+     {
+      "kind": "OUT",
+      "note": "DEN — not on current ESPN roster (stale foundation entry)",
+      "player": "Aaron Gordon",
+      "team": "DEN"
+     },
+     {
+      "kind": "OUT",
+      "note": "DEN — not on current ESPN roster (stale foundation entry)",
+      "player": "Bruce Brown",
+      "team": "DEN"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Jones (thumb) has been ruled out for Friday's game against Golden State.",
+      "player": "Spencer Jones",
+      "team": "DEN"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few",
+      "player": "Jimmy Butler III",
+      "team": "GSW"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Green (abdomen) is probable for Friday's game against the Nuggets.",
+      "player": "Draymond Green",
+      "team": "GSW"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+      "player": "Moses Moody",
+      "team": "GSW"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Porzingis announced on his social media that he's stepping away from basketball.",
+      "player": "Kristaps Porziņģis",
+      "team": "GSW"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Melton (knee) has been ruled out for Friday's game against Denver.",
+      "player": "De'Anthony Melton",
+      "team": "GSW"
+     }
+    ],
     "edges": [
      "away offense: Matchup-adjusted ORtg 121.0 vs league 114.79 — efficiency edge"
     ],
@@ -12266,8 +12469,8 @@
    }
   ],
   "lockParty": {
-   "candidates": 5,
-   "dec": 2.127,
+   "candidates": 6,
+   "dec": 4.09,
    "leftOut": [],
    "legs": [
     {
@@ -12275,7 +12478,7 @@
      "edge": -0.085,
      "fair": 0.779,
      "game": "SAS @ NYK",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 50.53,
      "l15Hits": 15,
      "l15N": 15,
@@ -12304,16 +12507,16 @@
     },
     {
      "book": "hardrockbet",
-     "edge": -0.062,
-     "fair": 0.751,
+     "edge": -0.075,
+     "fair": 0.719,
      "game": "OKC @ MIN",
      "inPlay": false,
      "l15Avg": 40.07,
      "l15Hits": 13,
      "l15N": 15,
-     "line": "o34.5",
+     "line": "o35.5",
      "player": "Shai Gilgeous-Alexander",
-     "price": -400,
+     "price": -350,
      "stat": "PRA",
      "team": "OKC",
      "tip": "8:00 PM"
@@ -12333,71 +12536,31 @@
      "stat": "PTS",
      "team": "BOS",
      "tip": "2:30 PM"
+    },
+    {
+     "book": "pinnacle",
+     "edge": 0.267,
+     "fair": 0.678,
+     "game": "SAS @ NYK",
+     "inPlay": true,
+     "l15Avg": 12.8,
+     "l15Hits": 10,
+     "l15N": 15,
+     "line": "o10.5",
+     "player": "Devin Vassell",
+     "price": -115,
+     "stat": "PTS",
+     "team": "SAS",
+     "tip": "12:00 PM"
     }
    ],
-   "note": "Lock Party: 4 legs at +113 — BELOW the +400 floor even at 4 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "picked": 4,
-   "price": 113,
+   "note": "Lock Party: 5 legs at +309 — BELOW the +400 floor even at 5 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "picked": 5,
+   "price": 309,
    "reaches400": false
   },
   "longShots": {
    "altUps": [
-    {
-     "game": "MIA @ BOS",
-     "l5": [
-      36,
-      36,
-      35,
-      35,
-      26
-     ],
-     "l5Avg": 33.6,
-     "light": "RED",
-     "mainLine": 20.5,
-     "oppDef": "",
-     "player": "Jayson Tatum",
-     "rungs": [
-      {
-       "gp": 28,
-       "hits": 23,
-       "l5Hits": 5,
-       "label": "main",
-       "line": 20.5,
-       "priceNeeded": "−217",
-       "rate": 0.821
-      },
-      {
-       "gp": 28,
-       "hits": 15,
-       "l5Hits": 5,
-       "label": "alt+1",
-       "line": 25.5,
-       "priceNeeded": "+124",
-       "rate": 0.536
-      },
-      {
-       "gp": 28,
-       "hits": 11,
-       "l5Hits": 4,
-       "label": "alt+2",
-       "line": 30.5,
-       "priceNeeded": "+205",
-       "rate": 0.393
-      },
-      {
-       "gp": 28,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "ceiling",
-       "line": 40.5,
-       "priceNeeded": "+3260",
-       "rate": 0.036
-      }
-     ],
-     "seasonAvg": 27.2,
-     "stat": "PTS",
-     "team": "BOS"
-    },
     {
      "game": "SAS @ NYK",
      "l5": [
@@ -12452,6 +12615,62 @@
      ],
      "seasonAvg": 12.7,
      "stat": "REB",
+     "team": "SAS"
+    },
+    {
+     "game": "SAS @ NYK",
+     "l5": [
+      17,
+      25,
+      13,
+      30,
+      21
+     ],
+     "l5Avg": 21.2,
+     "light": "RED",
+     "mainLine": 15.5,
+     "oppDef": "",
+     "player": "Dylan Harper",
+     "rungs": [
+      {
+       "gp": 26,
+       "hits": 18,
+       "l5Hits": 4,
+       "label": "main",
+       "line": 15.5,
+       "priceNeeded": "−136",
+       "rate": 0.692
+      },
+      {
+       "gp": 26,
+       "hits": 10,
+       "l5Hits": 3,
+       "label": "alt+1",
+       "line": 20.5,
+       "priceNeeded": "+212",
+       "rate": 0.385
+      },
+      {
+       "gp": 26,
+       "hits": 4,
+       "l5Hits": 1,
+       "label": "alt+2",
+       "line": 25.5,
+       "priceNeeded": "+680",
+       "rate": 0.154
+      },
+      {
+       "gp": 26,
+       "hits": 3,
+       "l5Hits": 0,
+       "label": "ceiling",
+       "line": 30.5,
+       "priceNeeded": "+940",
+       "rate": 0.115
+      }
+     ],
+     "seasonAvg": 19.0,
+     "stat": "PTS",
      "team": "SAS"
     },
     {
@@ -12569,112 +12788,112 @@
     {
      "game": "MIA @ BOS",
      "l5": [
-      22,
-      23,
       11,
-      16,
-      15
+      6,
+      11,
+      4,
+      4
      ],
-     "l5Avg": 17.4,
+     "l5Avg": 7.2,
      "light": "RED",
-     "mainLine": 15.5,
+     "mainLine": 5.5,
      "oppDef": "",
-     "player": "Derrick White",
+     "player": "Jayson Tatum",
      "rungs": [
       {
-       "gp": 29,
-       "hits": 12,
+       "gp": 28,
+       "hits": 21,
        "l5Hits": 3,
        "label": "main",
-       "line": 15.5,
-       "priceNeeded": "+190",
-       "rate": 0.414
+       "line": 5.5,
+       "priceNeeded": "−167",
+       "rate": 0.75
       },
       {
-       "gp": 29,
-       "hits": 3,
+       "gp": 28,
+       "hits": 9,
        "l5Hits": 2,
        "label": "alt+1",
-       "line": 20.5,
-       "priceNeeded": "+1060",
-       "rate": 0.103
+       "line": 7.5,
+       "priceNeeded": "+273",
+       "rate": 0.321
       },
       {
-       "gp": 29,
-       "hits": 0,
-       "l5Hits": 0,
+       "gp": 28,
+       "hits": 4,
+       "l5Hits": 2,
        "label": "alt+2",
-       "line": 25.5,
-       "priceNeeded": "n/a",
-       "rate": 0.0
+       "line": 9.5,
+       "priceNeeded": "+740",
+       "rate": 0.143
       },
       {
-       "gp": 29,
-       "hits": 1,
-       "l5Hits": 0,
+       "gp": 28,
+       "hits": 3,
+       "l5Hits": 2,
        "label": "ceiling",
-       "line": 23.5,
-       "priceNeeded": "+3380",
-       "rate": 0.034
+       "line": 10.5,
+       "priceNeeded": "+1020",
+       "rate": 0.107
       }
      ],
-     "seasonAvg": 13.8,
-     "stat": "PTS",
+     "seasonAvg": 6.8,
+     "stat": "AST",
      "team": "BOS"
     },
     {
      "game": "SAS @ NYK",
      "l5": [
-      6,
-      14,
-      24,
+      16,
+      13,
       8,
-      11
+      21,
+      5
      ],
      "l5Avg": 12.6,
-     "light": "RED",
-     "mainLine": 10.5,
+     "light": "YELLOW",
+     "mainLine": 9.5,
      "oppDef": "",
-     "player": "Julian Champagnie",
+     "player": "Devin Vassell",
      "rungs": [
       {
-       "gp": 33,
-       "hits": 15,
+       "gp": 30,
+       "hits": 20,
        "l5Hits": 3,
        "label": "main",
-       "line": 10.5,
-       "priceNeeded": "+164",
-       "rate": 0.455
+       "line": 9.5,
+       "priceNeeded": "−125",
+       "rate": 0.667
       },
       {
-       "gp": 33,
-       "hits": 5,
-       "l5Hits": 1,
+       "gp": 30,
+       "hits": 11,
+       "l5Hits": 2,
        "label": "alt+1",
-       "line": 15.5,
-       "priceNeeded": "+692",
-       "rate": 0.152
+       "line": 14.5,
+       "priceNeeded": "+227",
+       "rate": 0.367
       },
       {
-       "gp": 33,
-       "hits": 4,
+       "gp": 30,
+       "hits": 2,
        "l5Hits": 1,
        "label": "alt+2",
-       "line": 20.5,
-       "priceNeeded": "+890",
-       "rate": 0.121
+       "line": 19.5,
+       "priceNeeded": "+1700",
+       "rate": 0.067
       },
       {
-       "gp": 33,
-       "hits": 1,
-       "l5Hits": 0,
+       "gp": 30,
+       "hits": 2,
+       "l5Hits": 1,
        "label": "ceiling",
-       "line": 26.5,
-       "priceNeeded": "+3860",
-       "rate": 0.03
+       "line": 20.5,
+       "priceNeeded": "+1700",
+       "rate": 0.067
       }
      ],
-     "seasonAvg": 10.5,
+     "seasonAvg": 12.0,
      "stat": "PTS",
      "team": "SAS"
     }
@@ -12893,7 +13112,7 @@
           "team": "PHI"
          },
          {
-          "caution": "",
+          "caution": "⚠️ just cleared — caution",
           "count": 6,
           "excluded": false,
           "firstShot": 8,
@@ -13108,12 +13327,6 @@
        {
         "excludedTop": [
          {
-          "count": 4,
-          "gp": 30,
-          "player": "Draymond Green",
-          "share": 0.133
-         },
-         {
           "count": 2,
           "gp": 30,
           "player": "De'Anthony Melton",
@@ -13122,7 +13335,7 @@
         ],
         "gameFirstTeam": 12,
         "gp": 30,
-        "nextUp": "Yaxel Lendeborg",
+        "nextUp": "Draymond Green",
         "team": "GSW",
         "tipWinRate": 0.367,
         "top2": [
@@ -13164,7 +13377,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-25T16:41:46",
+     "generated": "2026-12-25T18:25:14",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -13511,7 +13724,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "5.2 3PA/g; form up (L5 4.0 3PM / 10.2 3PA vs season 1.8 / 5.2); teammate OUT: Miles McBride, Landry Shamet, Jordan Clarkson",
+     "lightWhy": "5.2 3PA/g; form up (L5 4.0 3PM / 10.2 3PA vs season 1.8 / 5.2); teammate OUT: Miles McBride, Landry Shamet, Jose Alvarado",
      "player": "Mikal Bridges",
      "priceNeeded": "+500",
      "rate": 1.8,
@@ -15225,7 +15438,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "RED",
-     "lightWhy": "6.8 3PA/g; teammate OUT: Miles McBride, Landry Shamet, Jordan Clarkson",
+     "lightWhy": "6.8 3PA/g; teammate OUT: Miles McBride, Landry Shamet, Jose Alvarado",
      "player": "Jalen Brunson",
      "priceNeeded": "+190",
      "rate": 2.41,
@@ -15416,11 +15629,11 @@
   },
   "meta": {
    "cardStatus": "Dec 25, 2026 deep scout loaded · 5 games",
-   "edgeNote": "17 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 4 also in the Lock Party.",
-   "lockNote": "Lock Party: 4 legs at +113 — BELOW the +400 floor even at 4 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "sub": "Deep scout · run 2026-12-25 05:54 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
+   "edgeNote": "18 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 4 also in the Lock Party.",
+   "lockNote": "Lock Party: 5 legs at +309 — BELOW the +400 floor even at 5 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "sub": "Deep scout · run 2026-12-25 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 25, 2026 — 5-game slate",
-   "top10Note": "No Top 10 rows qualified tonight — all 7 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
+   "top10Note": "No Top 10 rows qualified tonight — all 8 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
   },
   "outs": [
    {
@@ -15459,13 +15672,6 @@
     "team": "NYK"
    },
    {
-    "game": "SAS @ NYK",
-    "note": "ESPN injury list: Out — Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-    "player": "Jordan Clarkson",
-    "reason": "OUT",
-    "team": "NYK"
-   },
-   {
     "game": "MIA @ BOS",
     "note": "BOS — illness (verified 2026-10-23)",
     "player": "Devin Carter",
@@ -15474,7 +15680,7 @@
    },
    {
     "game": "PHI @ LAL",
-    "note": "ESPN injury list: Out — Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+    "note": "ESPN injury list: Out — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
     "player": "Joel Embiid",
     "reason": "OUT",
     "team": "PHI"
@@ -15646,21 +15852,21 @@
     "tier": "Gem"
    },
    {
-    "fair": 0.751,
+    "fair": 0.764,
     "flag": "",
-    "game": "OKC @ MIN",
+    "game": "SAS @ NYK",
     "light": "YELLOW",
-    "line": "o34.5",
-    "mean": 41.6,
-    "minOpener": "35",
-    "minProj": 33,
+    "line": "o9.5",
+    "mean": 12.3,
+    "minOpener": "31",
+    "minProj": 30,
     "note": "",
     "oppDef": "",
-    "player": "Shai Gilgeous-Alexander",
-    "price": "-151",
-    "sd": 10.5,
-    "stat": "PRA",
-    "team": "OKC",
+    "player": "Devin Vassell",
+    "price": "-158",
+    "sd": 3.9,
+    "stat": "PTS",
+    "team": "SAS",
     "tier": "Core"
    },
    {
@@ -15680,6 +15886,24 @@
     "stat": "PRA",
     "team": "MIA",
     "tier": "Core"
+   },
+   {
+    "fair": 0.721,
+    "flag": "",
+    "game": "OKC @ MIN",
+    "light": "YELLOW",
+    "line": "o35.5",
+    "mean": 41.6,
+    "minOpener": "35",
+    "minProj": 33,
+    "note": "",
+    "oppDef": "",
+    "player": "Shai Gilgeous-Alexander",
+    "price": "-136",
+    "sd": 10.5,
+    "stat": "PRA",
+    "team": "OKC",
+    "tier": "Core"
    }
   ],
   "valueBoards": [
@@ -15697,6 +15921,18 @@
       "stat": "REB",
       "team": "NYK",
       "tier": "Gem"
+     },
+     {
+      "fair": 0.544,
+      "game": "SAS @ NYK",
+      "light": "RED",
+      "line": "o15.5",
+      "oppDef": "",
+      "player": "Dylan Harper",
+      "price": "+121",
+      "stat": "PTS",
+      "team": "SAS",
+      "tier": "Core"
      },
      {
       "fair": 0.541,
@@ -15719,18 +15955,6 @@
       "player": "Victor Wembanyama",
       "price": "+126",
       "stat": "REB",
-      "team": "SAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.528,
-      "game": "SAS @ NYK",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Julian Champagnie",
-      "price": "+127",
-      "stat": "PTS",
       "team": "SAS",
       "tier": "Core"
      },
@@ -15764,14 +15988,26 @@
       "tier": "Gem"
      },
      {
-      "fair": 0.582,
+      "fair": 0.587,
       "game": "MIA @ BOS",
       "light": "RED",
-      "line": "o20.5",
+      "line": "o3.5",
+      "oppDef": "",
+      "player": "Paul George",
+      "price": "+104",
+      "stat": "AST",
+      "team": "BOS",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.574,
+      "game": "MIA @ BOS",
+      "light": "RED",
+      "line": "o5.5",
       "oppDef": "",
       "player": "Jayson Tatum",
-      "price": "+106",
-      "stat": "PTS",
+      "price": "+109",
+      "stat": "AST",
       "team": "BOS",
       "tier": "Core"
      },
@@ -15810,18 +16046,6 @@
       "stat": "REB",
       "team": "BOS",
       "tier": "Gem"
-     },
-     {
-      "fair": 0.523,
-      "game": "MIA @ BOS",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "",
-      "player": "Derrick White",
-      "price": "+129",
-      "stat": "PTS",
-      "team": "BOS",
-      "tier": "Core"
      }
     ]
    },
@@ -23970,5 +24194,5 @@
    "price PASS fair_p capped caution weakest · lock re-priced 11:30 AM ET"
   ]
  ],
- "updatedAt": "2026-12-25T11:40:13.633657-05:00"
+ "updatedAt": "2026-12-25T13:23:36.595461-05:00"
 }
