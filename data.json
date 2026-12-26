@@ -11504,9 +11504,10 @@
    "1) Dog alt-cover (+10.5) instead of dog moneyline — Christmas favorites won but half failed to cover; insurance pays on the battle script, not the upset.",
    "2) Game/team total under at plus-money alt rung — unders were the one clean Christmas pattern, driven by different mechanisms each game.",
    "3) One QB/star yardage under — the fragile main-line leg from Christmas. Only one per slip: Burrow+Chase+Higgins unders is one bet five times.",
-   "4) Never stack legs that fight the script (e.g. Taylor rush under fights IND ball-control; Daniels rush under fights WAS dog-cover). Correlated by design — weakest leg named, no padding."
+   "4) Never stack legs that fight the script (e.g. Taylor rush under fights IND ball-control; Daniels rush under fights WAS dog-cover). Correlated by design — weakest leg named, no padding.",
+   "5) Which QBs to alt down — book-gap rule (model mean vs book line): gap >2 stay away, gap 0-2 alt down to the safer rung, gap <0 feature. Today: Richardson mean 256 vs alt-down o201.5 and Cousins mean 292 vs o249.5 are the alt-down volume legs on the normal slips; Burrow o299.5 vs mean 235 is dead — no alt rung saves it, which is why his yardage sits on the obvious/public side, not ours."
   ],
-  "note": "Fresh commission Dec 26: normal slips stay the main read; this section hedges the alternate script — dog cover, lower total, star productivity under. Hypothesis only from a tiny Christmas sample (n=3, n=4 with Christmas Eve), NOT a formula and NOT a claim about Vegas. Hard Rock prices from Dec 25 11 AM ET cache — stale, re-verify in app at lock. Analysis only, no +EV claim; size as insurance, not as a second main slip.",
+  "note": "Fresh commission Dec 26: normal slips stay the main read; this section hedges the alternate script — dog cover, lower total, star productivity under. Hypothesis only from a tiny Christmas sample (n=3, n=4 with Christmas Eve), NOT a formula and NOT a claim about Vegas. Hard Rock prices from Dec 25 11 AM ET cache — stale, re-verify in app at lock. Analysis only, no +EV claim; size as insurance, not as a second main slip. Value check: hedge value, not proven +EV — plus-money correlated legs priced off the stale Dec 25 cache; it pays in the battle/under script that kills the normal slips. Grade it tonight before calling it an edge.",
   "study": [
    "Christmas finals vs market: GB@CHI 21-19 (total 40, under 48 by 8; CHI won, did not cover -3), BUF@DEN 24-20 (44, under 53 by 9; BUF covered -3), LA@SEA 20-13 (33, under 39 by 6; SEA covered -3.5). With HOU@PHI Dec 24 (17-13, under 35.5): unders 4-0, favorites 4-0 straight up but only 2-2 ATS, every game one-score late.",
    "Scoring lagged yardage: BUF@DEN piled up ~739 yards and 602 QB pass yards yet stayed under — red-zone/field-goal variance, 25 of 44 points in the 4th. An under is not always a yardage under.",
@@ -11910,7 +11911,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 944,
+  "buildNumber": 946,
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o29.5 + J. Johnson rec yards o36.5 + M. Mayer rec yards o30.5 = <b>+1540</b>, joint 0.665 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 12",
@@ -13773,7 +13774,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-26T07:35:49",
+     "generated": "2026-12-26T07:40:20",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -25065,5 +25066,5 @@
    "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/25 line · price-needed +108 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-26T02:34:05.739615-05:00"
+ "updatedAt": "2026-12-26T02:38:12.733753-05:00"
 }
