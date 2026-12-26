@@ -1005,7 +1005,309 @@
   ],
   "totalRows": 2
  },
- "deepDives": [],
+ "deepDives": [
+  {
+   "analysis": [
+    {
+     "label": "Script Gate",
+     "text": "CIN favorite gap>2 (correction: earlier card inverted sign). Favorite yardage mains dead vs means (Burrow 300.5 vs 235.5, Chase 99.5 vs 86.3, Higgins 76.5 vs 61.8) — alt-down receptions only. Dog volume Taylor/Warren/Richardson survives trailing script."
+    },
+    {
+     "label": "Injuries",
+     "text": "Chase Brown QUESTIONABLE ankle (full Thu, excluded, YELLOW cap if active); Burrow ribs limited no designation; Walley OUT, Sauce Gardner IR. Inactives ~3:00 PM ET."
+    },
+    {
+     "label": "Q1",
+     "text": "total 11.5, CIN -2.5 area; Q1 Reception Chase plausible 1.5 survivor (2.21/g), Higgins 0.5-leaning. Q1 TD stay away."
+    }
+   ],
+   "copyLines": [
+    "J. Taylor over 14.5 rush attempts",
+    "T. Warren over 4.5 receptions",
+    "A. Richardson over 201.5 passing yards",
+    "J. Chase over 5.5 receptions"
+   ],
+   "game": "CIN @ IND",
+   "headers": [
+    "Leg",
+    "Book line",
+    "Mean",
+    "Note"
+   ],
+   "legs": [
+    [
+     "J. Taylor rush attempts o14.5",
+     "-110",
+     "18.9",
+     "pn -165 PASS, dog-script risk"
+    ],
+    [
+     "T. Warren receptions o4.5",
+     "-130",
+     "7.7",
+     "binomial fair inflated"
+    ],
+    [
+     "A. Richardson pass yards o201.5",
+     "-105",
+     "256.2",
+     "pn -233 PASS"
+    ],
+    [
+     "J. Chase receptions o5.5",
+     "-375",
+     "6.3",
+     "YELLOW, price-dead prob leg"
+    ]
+   ],
+   "notes": [
+    "Weakest: Chase o5.5 -375 (clock-kill tension).",
+    "Correlation: IND trio = trailing volume together; Chase needs CIN passing early.",
+    "Kill: Chase Brown full workload + ground-heavy CIN; Burrow/Chase limited. Recheck 3:00 PM lock."
+   ],
+   "slipTitle": "Suggested Slip (4 legs, all volume)",
+   "tag": "🏷️ Smackers High Conviction Lab — CIN -9, total 54.0 (HR Dec 26)",
+   "title": "CIN @ IND — Sat Dec 26, 2026 · 4:30 PM ET · Lucas Oil Stadium"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Script Gate",
+     "text": "MIN -7 gap>2, low total 43.0: favorite passing volume alt-down (Cousins o249.5 not mean-chase), Diggs stepped to 3.5. No TD legs, no WAS split-backfield rush."
+    },
+    {
+     "label": "Injuries",
+     "text": "Burks/Omenihu/Martin OUT, Luvu QUESTIONABLE, Diggs limited no designation (alt-down only); Oliver/Van Noy OUT, Pierre QUESTIONABLE. Daniels/Cousins verified, no flag. Inactives ~6:30 PM ET."
+    },
+    {
+     "label": "Q1",
+     "text": "total 7.5; Q1 Reception Jefferson plausible 1.5 survivor (1.54/g, 11/13, L5 5/5), Hockenson 0.5-leaning. Q1 TD stay away."
+    }
+   ],
+   "copyLines": [
+    "T. Hockenson over 4.5 receptions",
+    "K. Cousins over 249.5 passing yards",
+    "S. Diggs over 3.5 receptions",
+    "J. Jefferson over 5.5 receptions"
+   ],
+   "game": "WAS @ MIN",
+   "headers": [
+    "Leg",
+    "Book line",
+    "Mean",
+    "Note"
+   ],
+   "legs": [
+    [
+     "T. Hockenson receptions o4.5",
+     "-120",
+     "6.7",
+     "Oliver out"
+    ],
+    [
+     "K. Cousins pass yards o249.5",
+     "-105",
+     "292.0",
+     "pn -140 PASS"
+    ],
+    [
+     "S. Diggs receptions o3.5",
+     "-155",
+     "4.7",
+     "alt-down, injury caution"
+    ],
+    [
+     "J. Jefferson receptions o5.5",
+     "-300",
+     "6.1",
+     "YELLOW, price-dead prob leg"
+    ]
+   ],
+   "notes": [
+    "Weakest: Jefferson o5.5 -300 price.",
+    "Correlation: MIN trio positive together; Diggs hedges WAS chase volume.",
+    "Kill: Diggs inactive/limited; Cousins turnover script early. Recheck 6:30 PM lock."
+   ],
+   "slipTitle": "Suggested Slip (4 legs, all volume)",
+   "tag": "🏷️ Saturday deep dive (Fresh Dec 26, regardless of Lab) — MIN -7, total 43.0 (HR Dec 26)",
+   "title": "WAS @ MIN — Sat Dec 26, 2026 · 8:00 PM ET · U.S. Bank Stadium"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Script Gate",
+     "text": "NO favorite >3.5; MODEL INPUT FLAG NO: Rattler verified starter (QB1 share applied, mean 364.1 inflated — alt-down only, never headline). Olave vs 🎯#31 pass D is the featured channel; Allgeier dog attempts garbage-volume only, concentration caution."
+    },
+    {
+     "label": "Injuries",
+     "text": "recheck Sunday 11:20 AM lock; no Saturday carding beyond Lab rows."
+    },
+    {
+     "label": "Rejected",
+     "text": "Rattler main yardage chase, Virgil TD leg (volume rule), Wallace concentration rows at main."
+    }
+   ],
+   "copyLines": [
+    "C. Olave receiving yards alt-down",
+    "T. Allgeier rush attempts alt-down",
+    "J. Johnson receptions alt-down"
+   ],
+   "game": "ARI @ NO",
+   "headers": [
+    "Leg",
+    "Ref line",
+    "Mean",
+    "Note"
+   ],
+   "legs": [
+    [
+     "C. Olave rec yards alt-down",
+     "54.5 ref",
+     "93.3",
+     "🎯#31 pass D, step down safer"
+    ],
+    [
+     "T. Allgeier rush attempts alt-down",
+     "13.5 ref",
+     "20.4",
+     "dog script, caution 67.8% carries"
+    ],
+    [
+     "J. Johnson receptions alt-down",
+     "4.5 ref",
+     "5.4+",
+     "check-down channel"
+    ]
+   ],
+   "notes": [
+    "Weakest: Allgeier (dog RB attempts die in blowout).",
+    "Correlation: Olave/Johnson NO passing positive; Allgeier hedges ARI-close branch.",
+    "Kill: Rattler inactive/news; Sunday inactives. Recheck Sun lock."
+   ],
+   "slipTitle": "Suggested Slip (3 legs — do not force a 4th)",
+   "tag": "🏷️ Smackers High Conviction Lab — NO -6.5, Lab rows 9",
+   "title": "ARI @ NO — Sun Dec 27, 2026 · 1:00 PM ET · Caesars Superdome"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Script Gate",
+     "text": "JAX favorite just over Lab gate; DAL dog passing volume (Prescott/Lamb/Pickens) is the volume side, Tuten favorite rush/TD annotation only (TD excluded from slip, volume rule). Lawrence expected back from concussion protocol — just-injured strong-YELLOW cap, JAX QB legs capped."
+    },
+    {
+     "label": "Injuries",
+     "text": "recheck SNF lock 6:20 PM ET Sunday."
+    },
+    {
+     "label": "Rejected",
+     "text": "Tuten TD leg, Prescott main 249.5 chase without alt-down."
+    }
+   ],
+   "copyLines": [
+    "C. Lamb receptions alt-down",
+    "G. Pickens receptions alt-down",
+    "J. Williams rush attempts alt-down",
+    "B. Tuten rush attempts alt-down"
+   ],
+   "game": "JAX @ DAL",
+   "headers": [
+    "Leg",
+    "Ref line",
+    "Mean",
+    "Note"
+   ],
+   "legs": [
+    [
+     "C. Lamb receptions alt-down",
+     "4.5 ref",
+     "5.5+",
+     "dog volume"
+    ],
+    [
+     "G. Pickens receptions alt-down",
+     "4.5 ref",
+     "5.5",
+     "concentration caution"
+    ],
+    [
+     "J. Williams rush attempts alt-down",
+     "13.5 ref",
+     "15.8",
+     "🛡️#3 rush D, caution"
+    ],
+    [
+     "B. Tuten rush attempts alt-down",
+     "13.5 ref",
+     "18.4",
+     "favorite script"
+    ]
+   ],
+   "notes": [
+    "Weakest: Williams vs top-3 rush defense.",
+    "Correlation: Lamb/Pickens DAL chase positive; Tuten hedges JAX-lead branch; Williams needs DAL close.",
+    "Kill: Lawrence out/limited changes JAX script; Sunday inactives."
+   ],
+   "slipTitle": "Suggested Slip (4 legs, all volume)",
+   "tag": "🏷️ Smackers High Conviction Lab — JAX -4, Lab rows 7",
+   "title": "JAX @ DAL — Sun Dec 27, 2026 · 8:20 PM ET · AT&T Stadium"
+  },
+  {
+   "analysis": [
+    {
+     "label": "Script Gate",
+     "text": "DET favorite >3.5; Gibbs attempts book o20.5 -110 (mean 28.1 inflated, L5 med 22.0 — alt-down safer, concentration caution). Nabers dog volume o5.5 receptions -105 (mean 5.6, L5 med 6.0). McCarthy TD rows annotation only."
+    },
+    {
+     "label": "Injuries",
+     "text": "Gibbs cleared earlier, just-injured caution stands; recheck Monday primer/lock."
+    },
+    {
+     "label": "Rejected",
+     "text": "Gibbs TD leg (volume rule), Likely TD leg."
+    }
+   ],
+   "copyLines": [
+    "J. Gibbs rush attempts alt-down",
+    "M. Nabers over 5.5 receptions",
+    "J. Williams receiving yards alt-down"
+   ],
+   "game": "NYG @ DET",
+   "headers": [
+    "Leg",
+    "Book line",
+    "Mean",
+    "Note"
+   ],
+   "legs": [
+    [
+     "J. Gibbs rush attempts alt-down from 20.5",
+     "-110 at 20.5",
+     "28.1",
+     "L5 med 22.0"
+    ],
+    [
+     "M. Nabers receptions o5.5",
+     "-105",
+     "5.6",
+     "dog volume"
+    ],
+    [
+     "J. Williams rec yards alt-down",
+     "54.5 ref",
+     "68.1",
+     "🎯#28 pass D"
+    ]
+   ],
+   "notes": [
+    "Weakest: Williams (DET lead can cap passing).",
+    "Correlation: Gibbs hedges DET-lead; Nabers needs NYG chase; Williams tension with Gibbs script.",
+    "Kill: Gibbs workload cap news Monday."
+   ],
+   "slipTitle": "Suggested Slip (3 legs — do not force a 4th)",
+   "tag": "🏷️ Smackers High Conviction Lab — DET -5.5, total 50.0 (HR Dec 26)",
+   "title": "NYG @ DET — Mon Dec 28, 2026 · 8:15 PM ET · Ford Field"
+  }
+ ],
  "dna": {
   "date": "2026-12-26",
   "dateExcluded": [],
@@ -5891,22 +6193,22 @@
     "analysis": [
      {
       "label": "Script Gate first",
-      "text": "IND -8 gap>2: favorite volume featured (Taylor carries, Warren targets), dog volume alt-down only (Chase receptions stepped to 5.5, not yardage chase). Total 53.5 highest Saturday — pass volume both ways if CIN chases."
+      "text": "CIN -9 gap>2: favorite passing featured ONLY alt-down (Chase receptions o5.5, not 99.5 yards); dog volume Taylor attempts/Warren receptions survives a trailing script. Total 54.0 highest Saturday. Chase Brown QUESTIONABLE ankle — excluded until inactives; just-injured YELLOW cap if active."
      },
      {
       "label": "High-conviction props (this game only)",
-      "text": "1) J.Taylor rush att o14.5 -115 (mean 18.9, fair ~0.75, pn -165 PASS) 2) T.Warren receptions o4.5 -130 (mean 7.7, fair inflated binomial — treat ~0.75+, pn passes) 3) A.Richardson pass yds o201.5 -105 (mean 256, fair ~0.84, pn -233 PASS; alt-down from 249.5 ref) 4) J.Chase receptions o5.5 -350 (mean 6.3, fair ~0.70 — price-dead vs pn -139, probability leg only, YELLOW). No fifth leg — never pad."
+      "text": "1) J.Taylor rush att o14.5 -110 (mean 18.9, fair ~0.75 at book rung, pn -165 PASS; dog-script clock risk noted) 2) T.Warren receptions o4.5 -130 (mean 7.7, binomial fair inflated — treat ~0.75+, pn passes) 3) A.Richardson pass yds o201.5 -105 (mean 256.2, fair ~0.84, pn -233 PASS; alt-down from main 200.5 area, garbage volume) 4) J.Chase receptions o5.5 -375 (mean 6.3, fair ~0.70 — price-dead vs pn -139, probability leg only, YELLOW). No fifth leg — never pad."
      },
      {
       "label": "Stakes/rest",
-      "text": "CIN 9-5, IND 4-10 per previews; market still IND -8 at home — flag: record/market disagreement, possible CIN rest/rotation not in injury report. Verify starters at inactives; if Burrow/Chase limited, kill Chase leg."
+      "text": "CIN 9-5 playing for seeding, IND 4-10. Market CIN -9/-500 ML agrees with records (earlier IND-favorite card was a sign error). Burrow ribs limited, no designation — cleared."
      }
     ],
     "date": "2026-12-26",
     "deadRows": [
-     "Burrow pass o299.5: mean 235.5 DEAD.",
-     "Chase rec yds o98.5 / Higgins o76.5: means 86.3/61.8 DEAD at book.",
-     "Chase Brown props: questionable ankle, excluded.",
+     "Burrow pass o300.5 -110: mean 235.5 DEAD.",
+     "Chase rec yds o99.5 / Higgins o76.5: means 86.3/61.8 DEAD at book main.",
+     "Chase Brown props: questionable ankle, excluded until inactives.",
      "TD legs excluded volume-first."
     ],
     "defenses": [
@@ -5914,22 +6216,22 @@
      "CIN def depleted LB/S — Taylor/Warren path."
     ],
     "game": "CIN @ IND",
-    "headline": "IND -8, total 53.5 (HR Dec 25 pull, verify live). Favorite script: Taylor/Warren volume + Chase garbage-time receptions. High-conviction list below, never padded.",
+    "headline": "CIN -9, total 54.0 (HR Dec 26 11 AM). Favorite script, but book yardage lines sit above model means (Burrow/Chase/Higgins dead at main) — alt-down receptions + IND dog volume (Taylor attempts, Warren targets) is the card. Never padded.",
     "injuries": [
      "CIN: Chase Brown QUESTIONABLE ankle (full Thu — just-injured cap YELLOW max if active, excluded from slip); Bozeman/Johnson OUT, Dugger IR; Burrow ribs limited, no designation; Allen/Burks/Young questionable.",
      "IND: Walley OUT concussion; Davis-Gaither activated, designation lifted; Pierce/Allen/Stewart IR. Verify inactives ~3:00 PM ET."
     ],
     "kickoff": "Sat Dec 26 · 4:30 PM ET · NFL Network",
     "market": {
-     "text": "Hard Rock Dec 25 pull (stale, verify): IND -8 (-110), ML IND -400/CIN +300, total 53.5, team totals IND 31.5/CIN 22.5. Game model withheld (broken); slate proj IND 30.6-CIN 14.3 shown as model only, disagrees with CIN 9-5 record — trust market script, not proj margin."
+     "text": "Hard Rock Dec 26 11 AM pull: CIN -9 (-110), ML CIN -500/IND +350, total 54.0. Game model withheld (broken); slate proj not used for margin. Q1: CIN -2.5/-3.5 area, total 11.5 — Q1 TD stay away, player specials app-only, neutral prior ~25% of mean, no fair_p."
     },
     "props": [
      {
       "light": "GREEN",
       "line": "o14.5",
-      "note": "mean 18.9 fair~0.75 pn -165 PASS",
+      "note": "mean 18.9 fair~0.75 pn -165 PASS, dog-script risk",
       "player": "J.Taylor",
-      "price": -115,
+      "price": -110,
       "prop": "rush attempts",
       "team": "IND"
      },
@@ -5956,13 +6258,13 @@
       "line": "o5.5",
       "note": "mean 6.3 fair~0.70 price-dead, prob leg only",
       "player": "J.Chase",
-      "price": -350,
+      "price": -375,
       "prop": "receptions",
       "team": "CIN"
      }
     ],
     "q1": [
-     "Q1 CIN -2.5? Book Q1: total 11.5, team totals CIN 5.5/IND 4.5 (HR Dec 25). Player specials app-only, neutral prior ~25% mean, no fair_p. Q1 TD stay away."
+     "Q1 CIN favored ~-2.5, total 11.5 (HR Dec 26). Q1 Reception rung-aware: Chase (2.21 Q1 rec/g, 12/14, L5 4/5) plausible 1.5 survivor; Higgins (1.25/g) 0.5-only leaning; Chase Brown Q ankle — off until active confirmed. Player specials app-only, no fair_p. Q1 TD stay away."
     ],
     "qbCompare": [
      {
@@ -5978,14 +6280,14 @@
     ],
     "slip": {
      "combined": null,
-     "correlation": "Taylor/Warren/Richardson all IND offense positive together; Chase needs CIN trailing pass volume — compatible with IND lead. Kill: Burrow/Chase inactive or limited, Richardson out, Taylor workload cap news.",
+     "correlation": "Taylor/Warren/Richardson = IND trailing volume, positive together if CIN leads; Chase needs CIN passing before clock-kill — tension if CIN blows it out early, which is why Chase is stepped to 5.5 and weakest. Kill: Chase Brown active full + CIN ground-heavy, Burrow/Chase limited, Richardson out.",
      "legs": [
       {
        "light": "GREEN",
        "line": "o14.5",
        "note": "anchor",
        "player": "J.Taylor",
-       "price": -115,
+       "price": -110,
        "prop": "rush attempts",
        "team": "IND"
       },
@@ -6008,18 +6310,18 @@
        "team": "IND"
       },
       {
-       "light": "GREEN",
+       "light": "YELLOW",
        "line": "o5.5",
        "note": "weakest price",
        "player": "J.Chase",
-       "price": -350,
+       "price": -375,
        "prop": "receptions",
        "team": "CIN"
       }
      ],
-     "note": "Naive combined verify in app (SGP shading); HR Dec 25 pull stale. Analysis only.",
+     "note": "Naive combined verify in app (SGP shading); HR Dec 26 11 AM pull. Analysis only.",
      "title": "Suggested slip — 4 legs volume",
-     "weakest": "Chase o5.5 -350 — price-dead, needs CIN chase script + full Chase workload."
+     "weakest": "Chase o5.5 -375 — price-dead, needs full Chase workload before CIN clock-kill."
     },
     "venue": "Lucas Oil Stadium, Indianapolis",
     "weather": "Dome — no weather factor."
@@ -6051,14 +6353,14 @@
      "MIN edge thin (Van Noy out, Van Ginkel IR) — Daniels time, Diggs path."
     ],
     "game": "WAS @ MIN",
-    "headline": "MIN -7, total 42.5 (HR Dec 25 pull, verify live). Low total favorite script: Hockenson/Jefferson/Cousins volume, Diggs alt-down. High-conviction list below, never padded.",
+    "headline": "MIN -7, total 43.0 (HR Dec 26 11 AM), kickoff 8:00 PM ET verified. Low-total favorite script: Hockenson/Jefferson/Cousins volume, Diggs alt-down. High-conviction list below, never padded.",
     "injuries": [
      "WAS: Burks/Omenihu/Martin OUT; Luvu QUESTIONABLE ankle/hand; Diggs knee/foot limited, NO designation (just-injured caution, alt-down only); Daniels full all week.",
      "MIN: Oliver/Van Noy OUT; Pierre QUESTIONABLE concussion (full Thu); Hockenson/Jones no designation. Verify inactives ~6:30 PM ET."
     ],
     "kickoff": "Sat Dec 26 · 8:00 PM ET · NFL Network",
     "market": {
-     "text": "Hard Rock Dec 25 pull (stale, verify): MIN -7 (-110), ML MIN -350/WAS +275, total 42.5, team totals MIN 24.5/WAS 17.5. Game model withheld; slate proj near pick'em disagrees with market — market script governs."
+     "text": "Hard Rock Dec 26 11 AM pull: MIN -7 (-110), ML MIN -375/WAS +275, total 43.0. Game model withheld; market script governs. Q1 total 7.5, MIN -1.5 area — Q1 TD stay away."
     },
     "props": [
      {
@@ -6099,7 +6401,7 @@
      }
     ],
     "q1": [
-     "Q1 total 7.5, team totals MIN 6.5/WAS 2.5 (HR Dec 25). Player specials app-only, neutral prior, no fair_p. Q1 TD stay away."
+     "Q1 total 7.5, MIN -1.5 (HR Dec 26). Q1 Reception rung-aware: Jefferson (1.54 Q1 rec/g, 11/13, L5 5/5) and Chase-game aside, Jefferson is the Saturday 1.5-plausible leg; Hockenson (1.15/g, 11/13) 0.5-leaning, borderline 1.5. App-only rung, no fair_p. Q1 TD stay away."
     ],
     "qbCompare": [
      {
@@ -6162,7 +6464,7 @@
     "weather": "Dome — no weather factor."
    }
   ],
-  "note": "Deep dives built Dec 26 2:25 AM ET at Fresh's call from HR Dec 25 pull (stale, verify live) + final injury reports. High-conviction list per game in props, never padded. Verify inactives each window. Analysis only, game model withheld.",
+  "note": "Deep dives refreshed Dec 26 12:20 PM ET primer from HR Dec 26 11 AM pull + final injury reports. CORRECTION: CIN is the favorite (-9), not IND — earlier card inverted the spread sign; script/slip rebuilt. WAS@MIN kickoff verified 8:00 PM ET. High-conviction list per game, never padded. Verify inactives each window (3:00 / 6:30 PM ET locks). Analysis only, game model withheld.",
   "title": "Saturday Week 16 — Dec 26, 2026"
  },
  "ice": {
@@ -11952,24 +12254,24 @@
     "legs": [
      [
       "IND +10.5 (alt spread)",
-      "-145",
-      "dog cover cushion; Christmas favs 2-2 ATS"
+      "-130",
+      "dog cover cushion vs CIN -9 market (HR Dec 26); Christmas favs 2-2 ATS"
      ],
      [
       "Game total U52.5",
-      "+100",
-      "alt under, plus money; consensus 53.5"
+      "+105",
+      "alt under vs total 54.0 (HR Dec 26), plus money"
      ],
      [
       "A. Richardson pass yds U189.5",
       "+100",
-      "main ~199.5; 145 last week, run-first script"
+      "main ~197.5; hedges normal-slip Richardson o201.5; run-first battle script, model mean 256 is trailing-script volume"
      ]
     ],
-    "obvious": "Public/obvious: CIN -8.5, Over 53.5, Burrow O299.5, Chase O97.5/TD. 77-85% of spread bets on CIN, Over heavily ticketed. IND secondary gutted (Sauce Gardner IR).",
-    "price": "~+163 naive combined (stale cache prices, re-verify)",
+    "obvious": "Public/obvious: CIN -9 / ML -500, Over 54.0, Burrow O300.5, Chase O99.5/TD. IND secondary gutted (Sauce Gardner IR). CORRECTION Dec 26: CIN is the favorite — earlier Holiday card inverted the sign (IND -8); Insurance re-derived/repriced off HR Dec 26 11 AM pull.",
+    "price": "naive product ~+625 (verify in app — SGP correlation pricing will differ; HR Dec 26 prices)",
     "slipTitle": "Insurance slip · CIN @ IND — battle script",
-    "weakest": "Weakest leg: game U52.5 — if CIN's passing detonates early vs the depleted secondary, total and dog cover can die together. Correlation: all three legs are the same IND ball-control script; that is the point of insurance, size accordingly. Kill condition: Chase Brown active + full workload and CIN scores TDs on first two drives — insurance thesis dead, do not chase."
+    "weakest": "Weakest leg: game U52.5 — if CIN's passing detonates early vs the depleted secondary, total and dog cover can die together. Richardson U189.5 fights his 256 model mean (trailing volume) — it only pays in the IND ball-control script, which is the insurance thesis. Correlation: all three legs are the same battle script; size accordingly. Kill condition: Chase Brown active + full workload and CIN scores TDs on first two drives — insurance thesis dead, do not chase."
    },
    {
     "alternate": "Alternate script: Cousins turnover/sack game (INT every MIN start, sacked 7x last week), field-position battle, Daniels' legs keep WAS inside the number without WAS scoring much. WAS without Tunsil (IR) and McLaurin (IR).",
@@ -11978,22 +12280,22 @@
     "legs": [
      [
       "WAS +10.5 (alt spread)",
-      "-175",
-      "dog cover cushion vs -7 market"
+      "-180",
+      "dog cover cushion vs MIN -7 market (HR Dec 26)"
      ],
      [
       "WAS team total U16.5",
       "+100",
-      "implied WAS ~17.5; no Tunsil/McLaurin"
+      "implied WAS ~18 (total 43.0, MIN -7); no Tunsil/McLaurin"
      ],
      [
       "K. Cousins pass yds U237.5",
       "+100",
-      "main 247.5; MIN wins without Cousins ceiling"
+      "main ~245.5; MIN wins without Cousins ceiling"
      ]
     ],
-    "obvious": "Public/obvious: MIN -7, Jefferson O81.5/TD, Cousins O247.5. 71% spread bets / ~85% money on MIN. Note: total money already leaned Under (43.5 to 42.5) — under legs here hedge the favorite, they are not contrarian vs handle.",
-    "price": "~+129 naive combined (stale cache prices, re-verify)",
+    "obvious": "Public/obvious: MIN -7, total 43.0, Jefferson yardage/TD, Cousins O249.5 (normal-slip alt-down). Note: total money already leaned Under — under legs here hedge the favorite, they are not contrarian vs handle.",
+    "price": "naive product ~+422 (verify in app — SGP correlation pricing will differ; HR Dec 26 prices)",
     "slipTitle": "Insurance slip · WAS @ MIN — ugly favorite win",
     "weakest": "Weakest leg: Cousins U237.5 — Jefferson vs WAS 30th-ranked pass defense can clear it on 2-3 explosives even in a MIN slog. Correlation: WAS cover + WAS team under need MIN to win ugly, not blow out; a MIN defensive TD hurts both. Kill condition: MIN up 14+ early with Cousins clean — alternate script gone."
    }
@@ -12005,7 +12307,7 @@
    "4) Never stack legs that fight the script (e.g. Taylor rush under fights IND ball-control; Daniels rush under fights WAS dog-cover). Correlated by design — weakest leg named, no padding.",
    "5) Which QBs to alt down — book-gap rule (model mean vs book line): gap >2 stay away, gap 0-2 alt down to the safer rung, gap <0 feature. Today: Richardson mean 256 vs alt-down o201.5 and Cousins mean 292 vs o249.5 are the alt-down volume legs on the normal slips; Burrow o299.5 vs mean 235 is dead — no alt rung saves it, which is why his yardage sits on the obvious/public side, not ours."
   ],
-  "note": "Fresh commission Dec 26: normal slips stay the main read; this section hedges the alternate script — dog cover, lower total, star productivity under. Hypothesis only from a tiny Christmas sample (n=3, n=4 with Christmas Eve), NOT a formula and NOT a claim about Vegas. Hard Rock prices from Dec 25 11 AM ET cache — stale, re-verify in app at lock. Analysis only, no +EV claim; size as insurance, not as a second main slip. Value check: hedge value, not proven +EV — plus-money correlated legs priced off the stale Dec 25 cache; it pays in the battle/under script that kills the normal slips. Grade it tonight before calling it an edge.",
+  "note": "Fresh commission Dec 26: normal slips stay the main read; this section hedges the alternate script — dog cover, lower total, star productivity under. Hypothesis only from a tiny Christmas sample (n=3, n=4 with Christmas Eve), NOT a formula and NOT a claim about Vegas. Hard Rock prices repriced Dec 26 11 AM ET pull (CIN -9/total 54.0 correction applied) — re-verify in app at lock. Analysis only, no +EV claim; size as insurance, not as a second main slip. Value check: hedge value, not proven +EV — correlated legs priced off the Dec 26 cache; it pays in the battle/under script that kills the normal slips. Grade it tonight before calling it an edge.",
   "study": [
    "Christmas finals vs market: GB@CHI 21-19 (total 40, under 48 by 8; CHI won, did not cover -3), BUF@DEN 24-20 (44, under 53 by 9; BUF covered -3), LA@SEA 20-13 (33, under 39 by 6; SEA covered -3.5). With HOU@PHI Dec 24 (17-13, under 35.5): unders 4-0, favorites 4-0 straight up but only 2-2 ATS, every game one-score late.",
    "Scoring lagged yardage: BUF@DEN piled up ~739 yards and 602 QB pass yards yet stayed under — red-zone/field-goal variance, 25 of 44 points in the 4th. An under is not always a yardage under.",
@@ -12409,7 +12711,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 957,
+  "buildNumber": 959,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Virgil van Dijk / Liverpool back line (injuryWatch)",
@@ -14222,7 +14524,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-26T16:38:37",
+     "generated": "2026-12-26T17:43:31",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -17259,7 +17561,7 @@
    "WED SCOUT Dec 23 12:00 PM ET: QB changes McKee (PHI), Daniel Jones (ATL), Beck (ARI), Will Howard (PIT), Lawrence expected back (JAX, still protocol) — Q1 shares for PHI/ATL/PIT/JAX receivers were built under prior QBs, treat share signal as weaker there.",
    "Single/two-game windows (TNF, SNF, MNF, Sat, Sun afternoon) carry same-game correlation on every leg."
   ],
-  "note": "Over 0.5 first-quarter receptions. Ranked by season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed. Q1 player receptions are app-only (not in OddsPapi cache, verified Dec 25 lock) — check the offered rung in the Hard Rock app: at 1.5 only Burden/Coleman plausibly survive, Watson/Williams/Waddle drop. Analysis only — no prices.",
+  "note": "Over 0.5 first-quarter receptions. Ranked by season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed. Q1 player receptions are app-only (not in OddsPapi cache) — check offered rung in Hard Rock app. Saturday rung-aware: at 1.5 only Chase (2.21 Q1 rec/g) and Jefferson (1.54/g) plausibly survive; Hockenson/Higgins 0.5-leaning; Chase Brown QUESTIONABLE ankle — off until active. Analysis only — no prices.",
   "season": 2026,
   "source": "sidecar",
   "title": "Q1 Reception Board — Week 16 (Dec 24–28)",
@@ -25709,5 +26011,5 @@
    "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed +108 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-26T11:35:58.245755-05:00"
+ "updatedAt": "2026-12-26T12:40:50.710313-05:00"
 }
