@@ -11444,6 +11444,77 @@
   "sports": {},
   "updatedAt": null
  },
+ "insurance": {
+  "date": "2026-12-26",
+  "games": [
+   {
+    "alternate": "Alternate script: IND shortens it with Taylor + Richardson runs, Burrow ribs / Chase Brown ankle (QUESTIONABLE — inactives ~3 PM ET) cap explosives, CIN wins ugly inside the number in a lower-possession game.",
+    "game": "CIN @ IND",
+    "kickoff": "Sat Dec 26 · 4:30 PM ET",
+    "legs": [
+     [
+      "IND +10.5 (alt spread)",
+      "-145",
+      "dog cover cushion; Christmas favs 2-2 ATS"
+     ],
+     [
+      "Game total U52.5",
+      "+100",
+      "alt under, plus money; consensus 53.5"
+     ],
+     [
+      "A. Richardson pass yds U189.5",
+      "+100",
+      "main ~199.5; 145 last week, run-first script"
+     ]
+    ],
+    "obvious": "Public/obvious: CIN -8.5, Over 53.5, Burrow O299.5, Chase O97.5/TD. 77-85% of spread bets on CIN, Over heavily ticketed. IND secondary gutted (Sauce Gardner IR).",
+    "price": "~+163 naive combined (stale cache prices, re-verify)",
+    "slipTitle": "Insurance slip · CIN @ IND — battle script",
+    "weakest": "Weakest leg: game U52.5 — if CIN's passing detonates early vs the depleted secondary, total and dog cover can die together. Correlation: all three legs are the same IND ball-control script; that is the point of insurance, size accordingly. Kill condition: Chase Brown active + full workload and CIN scores TDs on first two drives — insurance thesis dead, do not chase."
+   },
+   {
+    "alternate": "Alternate script: Cousins turnover/sack game (INT every MIN start, sacked 7x last week), field-position battle, Daniels' legs keep WAS inside the number without WAS scoring much. WAS without Tunsil (IR) and McLaurin (IR).",
+    "game": "WAS @ MIN",
+    "kickoff": "Sat Dec 26 · 8:00 PM ET",
+    "legs": [
+     [
+      "WAS +10.5 (alt spread)",
+      "-175",
+      "dog cover cushion vs -7 market"
+     ],
+     [
+      "WAS team total U16.5",
+      "+100",
+      "implied WAS ~17.5; no Tunsil/McLaurin"
+     ],
+     [
+      "K. Cousins pass yds U237.5",
+      "+100",
+      "main 247.5; MIN wins without Cousins ceiling"
+     ]
+    ],
+    "obvious": "Public/obvious: MIN -7, Jefferson O81.5/TD, Cousins O247.5. 71% spread bets / ~85% money on MIN. Note: total money already leaned Under (43.5 to 42.5) — under legs here hedge the favorite, they are not contrarian vs handle.",
+    "price": "~+129 naive combined (stale cache prices, re-verify)",
+    "slipTitle": "Insurance slip · WAS @ MIN — ugly favorite win",
+    "weakest": "Weakest leg: Cousins U237.5 — Jefferson vs WAS 30th-ranked pass defense can clear it on 2-3 explosives even in a MIN slog. Correlation: WAS cover + WAS team under need MIN to win ugly, not blow out; a MIN defensive TD hurts both. Kill condition: MIN up 14+ early with Cousins clean — alternate script gone."
+   }
+  ],
+  "logic": [
+   "1) Dog alt-cover (+10.5) instead of dog moneyline — Christmas favorites won but half failed to cover; insurance pays on the battle script, not the upset.",
+   "2) Game/team total under at plus-money alt rung — unders were the one clean Christmas pattern, driven by different mechanisms each game.",
+   "3) One QB/star yardage under — the fragile main-line leg from Christmas. Only one per slip: Burrow+Chase+Higgins unders is one bet five times.",
+   "4) Never stack legs that fight the script (e.g. Taylor rush under fights IND ball-control; Daniels rush under fights WAS dog-cover). Correlated by design — weakest leg named, no padding."
+  ],
+  "note": "Fresh commission Dec 26: normal slips stay the main read; this section hedges the alternate script — dog cover, lower total, star productivity under. Hypothesis only from a tiny Christmas sample (n=3, n=4 with Christmas Eve), NOT a formula and NOT a claim about Vegas. Hard Rock prices from Dec 25 11 AM ET cache — stale, re-verify in app at lock. Analysis only, no +EV claim; size as insurance, not as a second main slip.",
+  "study": [
+   "Christmas finals vs market: GB@CHI 21-19 (total 40, under 48 by 8; CHI won, did not cover -3), BUF@DEN 24-20 (44, under 53 by 9; BUF covered -3), LA@SEA 20-13 (33, under 39 by 6; SEA covered -3.5). With HOU@PHI Dec 24 (17-13, under 35.5): unders 4-0, favorites 4-0 straight up but only 2-2 ATS, every game one-score late.",
+   "Scoring lagged yardage: BUF@DEN piled up ~739 yards and 602 QB pass yards yet stayed under — red-zone/field-goal variance, 25 of 44 points in the 4th. An under is not always a yardage under.",
+   "Stars who struggled vs book: Caleb Williams 120 pass yds (line 238.5), Odunze 2/16 (59.5, the lone Freshest miss in a 10/11 board), Stafford 191 (206.5), Darnold 173 (224.5), Jacobs 16 att but 29 rush yds, Corum 56 (64.5). Volume rungs (attempts/completions, stepped-down) held; main-line yardage was fragile.",
+   "What survived: concentration (JSN 9/121, Shakir 7/103, Bryant 10/131) and stepped-down floors. Lesson for insurance: fade diffuse/main-line yardage and favorite margin, not concentrated volume."
+  ],
+  "title": "Insurance — against the obvious (Sat Dec 26)"
+ },
  "lab": [
   [
    "RB",
@@ -11839,7 +11910,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 942,
+  "buildNumber": 943,
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o29.5 + J. Johnson rec yards o36.5 + M. Mayer rec yards o30.5 = <b>+1540</b>, joint 0.665 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 12",
@@ -13702,7 +13773,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-26T07:26:48",
+     "generated": "2026-12-26T07:32:12",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -24994,5 +25065,5 @@
    "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/25 line · price-needed +108 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-26T02:24:51.350844-05:00"
+ "updatedAt": "2026-12-26T02:30:08.960754-05:00"
 }
