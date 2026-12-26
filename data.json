@@ -5531,24 +5531,282 @@
  "holidayGames": {
   "games": [
    {
+    "analysis": [
+     {
+      "label": "Script Gate first",
+      "text": "IND -8 gap>2: favorite volume featured (Taylor carries, Warren targets), dog volume alt-down only (Chase receptions stepped to 5.5, not yardage chase). Total 53.5 highest Saturday — pass volume both ways if CIN chases."
+     },
+     {
+      "label": "High-conviction props (this game only)",
+      "text": "1) J.Taylor rush att o14.5 -115 (mean 18.9, fair ~0.75, pn -165 PASS) 2) T.Warren receptions o4.5 -130 (mean 7.7, fair inflated binomial — treat ~0.75+, pn passes) 3) A.Richardson pass yds o201.5 -105 (mean 256, fair ~0.84, pn -233 PASS; alt-down from 249.5 ref) 4) J.Chase receptions o5.5 -350 (mean 6.3, fair ~0.70 — price-dead vs pn -139, probability leg only, YELLOW). No fifth leg — never pad."
+     },
+     {
+      "label": "Stakes/rest",
+      "text": "CIN 9-5, IND 4-10 per previews; market still IND -8 at home — flag: record/market disagreement, possible CIN rest/rotation not in injury report. Verify starters at inactives; if Burrow/Chase limited, kill Chase leg."
+     }
+    ],
     "date": "2026-12-26",
+    "deadRows": [
+     "Burrow pass o299.5: mean 235.5 DEAD.",
+     "Chase rec yds o98.5 / Higgins o76.5: means 86.3/61.8 DEAD at book.",
+     "Chase Brown props: questionable ankle, excluded.",
+     "TD legs excluded volume-first."
+    ],
+    "defenses": [
+     "IND pass def #21 (gate table), Walley out — Chase/Higgins volume path.",
+     "CIN def depleted LB/S — Taylor/Warren path."
+    ],
     "game": "CIN @ IND",
-    "headline": "Boxing Day Saturday.",
-    "kickoff": "Sat Dec 26 · 4:30 PM ET",
-    "previewOnly": true,
-    "status": "Deep dive builds with the Dec 26 primer (12:20 PM ET)."
+    "headline": "IND -8, total 53.5 (HR Dec 25 pull, verify live). Favorite script: Taylor/Warren volume + Chase garbage-time receptions. High-conviction list below, never padded.",
+    "injuries": [
+     "CIN: Chase Brown QUESTIONABLE ankle (full Thu — just-injured cap YELLOW max if active, excluded from slip); Bozeman/Johnson OUT, Dugger IR; Burrow ribs limited, no designation; Allen/Burks/Young questionable.",
+     "IND: Walley OUT concussion; Davis-Gaither activated, designation lifted; Pierce/Allen/Stewart IR. Verify inactives ~3:00 PM ET."
+    ],
+    "kickoff": "Sat Dec 26 · 4:30 PM ET · NFL Network",
+    "market": {
+     "text": "Hard Rock Dec 25 pull (stale, verify): IND -8 (-110), ML IND -400/CIN +300, total 53.5, team totals IND 31.5/CIN 22.5. Game model withheld (broken); slate proj IND 30.6-CIN 14.3 shown as model only, disagrees with CIN 9-5 record — trust market script, not proj margin."
+    },
+    "props": [
+     {
+      "light": "GREEN",
+      "line": "o14.5",
+      "note": "mean 18.9 fair~0.75 pn -165 PASS",
+      "player": "J.Taylor",
+      "price": -115,
+      "prop": "rush attempts",
+      "team": "IND"
+     },
+     {
+      "light": "GREEN",
+      "line": "o4.5",
+      "note": "mean 7.7 PASS, binomial fair inflated",
+      "player": "T.Warren",
+      "price": -130,
+      "prop": "receptions",
+      "team": "IND"
+     },
+     {
+      "light": "GREEN",
+      "line": "o201.5",
+      "note": "alt-down, mean 256 fair~0.84 pn -233 PASS",
+      "player": "A.Richardson",
+      "price": -105,
+      "prop": "pass yards",
+      "team": "IND"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o5.5",
+      "note": "mean 6.3 fair~0.70 price-dead, prob leg only",
+      "player": "J.Chase",
+      "price": -350,
+      "prop": "receptions",
+      "team": "CIN"
+     }
+    ],
+    "q1": [
+     "Q1 CIN -2.5? Book Q1: total 11.5, team totals CIN 5.5/IND 4.5 (HR Dec 25). Player specials app-only, neutral prior ~25% mean, no fair_p. Q1 TD stay away."
+    ],
+    "qbCompare": [
+     {
+      "name": "Anthony Richardson",
+      "team": "IND",
+      "text": "Book pass main ~201.5 -105, model mean 256.2. Alt-down volume is the play, not 249.5 ref."
+     },
+     {
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "text": "Book pass main ~299.5 -110 vs model mean 235.5 — DEAD at book line. Ribs limited, no designation."
+     }
+    ],
+    "slip": {
+     "combined": null,
+     "correlation": "Taylor/Warren/Richardson all IND offense positive together; Chase needs CIN trailing pass volume — compatible with IND lead. Kill: Burrow/Chase inactive or limited, Richardson out, Taylor workload cap news.",
+     "legs": [
+      {
+       "light": "GREEN",
+       "line": "o14.5",
+       "note": "anchor",
+       "player": "J.Taylor",
+       "price": -115,
+       "prop": "rush attempts",
+       "team": "IND"
+      },
+      {
+       "light": "GREEN",
+       "line": "o4.5",
+       "note": "",
+       "player": "T.Warren",
+       "price": -130,
+       "prop": "receptions",
+       "team": "IND"
+      },
+      {
+       "light": "GREEN",
+       "line": "o201.5",
+       "note": "alt-down",
+       "player": "A.Richardson",
+       "price": -105,
+       "prop": "pass yards",
+       "team": "IND"
+      },
+      {
+       "light": "GREEN",
+       "line": "o5.5",
+       "note": "weakest price",
+       "player": "J.Chase",
+       "price": -350,
+       "prop": "receptions",
+       "team": "CIN"
+      }
+     ],
+     "note": "Naive combined verify in app (SGP shading); HR Dec 25 pull stale. Analysis only.",
+     "title": "Suggested slip — 4 legs volume",
+     "weakest": "Chase o5.5 -350 — price-dead, needs CIN chase script + full Chase workload."
+    },
+    "venue": "Lucas Oil Stadium, Indianapolis",
+    "weather": "Dome — no weather factor."
    },
    {
+    "analysis": [
+     {
+      "label": "Script Gate first",
+      "text": "MIN -7 gap>2, total 42.5 low: favorite passing volume featured but alt-down (Cousins 249.5 not 292 mean chase), dog Diggs stepped to 3.5. No TD legs, no WAS rush (split/unknown)."
+     },
+     {
+      "label": "High-conviction props (this game only)",
+      "text": "1) T.Hockenson receptions o4.5 -120 (mean 6.7, fair inflated binomial ~0.85+, pn passes; Oliver out) 2) K.Cousins pass yds o249.5 -105 (mean 292, fair ~0.70, pn -140 PASS) 3) S.Diggs receptions o3.5 -155 (mean 4.7, fair ~0.84, pn -235 PASS, alt-down, injury caution) 4) J.Jefferson receptions o5.5 -300 (mean 6.1, fair ~0.65 — price-dead vs pn -118, probability leg only YELLOW). No fifth leg — never pad."
+     },
+     {
+      "label": "Stakes/rest",
+      "text": "MIN 10-4, WAS 6-7-1. MIN home favorite, WAS thin WR room (Burks out) concentrates Diggs targets if active full."
+     }
+    ],
     "date": "2026-12-26",
+    "deadRows": [
+     "Jefferson rec yds o80.5: mean 76.9 DEAD.",
+     "Hockenson rec yds o50.5: mean 63.1 but gate alt-down, receptions cleaner.",
+     "Croskey-Merritt rush att: no HR line in cache, excluded.",
+     "Jones/Mason split backfield excluded. TD legs excluded."
+    ],
+    "defenses": [
+     "WAS pass def #5 shield / rush #27 per gate — MIN pass volume, not rush chase.",
+     "MIN edge thin (Van Noy out, Van Ginkel IR) — Daniels time, Diggs path."
+    ],
     "game": "WAS @ MIN",
-    "headline": "Boxing Day Saturday night.",
-    "kickoff": "Sat Dec 26 · evening ET (verify exact kickoff)",
-    "previewOnly": true,
-    "status": "Deep dive builds with the Dec 26 primer; verify exact kickoff (notes conflict 8:00 vs 8:15 PM)."
+    "headline": "MIN -7, total 42.5 (HR Dec 25 pull, verify live). Low total favorite script: Hockenson/Jefferson/Cousins volume, Diggs alt-down. High-conviction list below, never padded.",
+    "injuries": [
+     "WAS: Burks/Omenihu/Martin OUT; Luvu QUESTIONABLE ankle/hand; Diggs knee/foot limited, NO designation (just-injured caution, alt-down only); Daniels full all week.",
+     "MIN: Oliver/Van Noy OUT; Pierre QUESTIONABLE concussion (full Thu); Hockenson/Jones no designation. Verify inactives ~6:30 PM ET."
+    ],
+    "kickoff": "Sat Dec 26 · 8:00 PM ET · NFL Network",
+    "market": {
+     "text": "Hard Rock Dec 25 pull (stale, verify): MIN -7 (-110), ML MIN -350/WAS +275, total 42.5, team totals MIN 24.5/WAS 17.5. Game model withheld; slate proj near pick'em disagrees with market — market script governs."
+    },
+    "props": [
+     {
+      "light": "GREEN",
+      "line": "o4.5",
+      "note": "mean 6.7 PASS, Oliver out",
+      "player": "T.Hockenson",
+      "price": -120,
+      "prop": "receptions",
+      "team": "MIN"
+     },
+     {
+      "light": "GREEN",
+      "line": "o249.5",
+      "note": "mean 292 fair~0.70 pn -140 PASS",
+      "player": "K.Cousins",
+      "price": -105,
+      "prop": "pass yards",
+      "team": "MIN"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o3.5",
+      "note": "alt-down mean 4.7 fair~0.84 PASS, injury caution",
+      "player": "S.Diggs",
+      "price": -155,
+      "prop": "receptions",
+      "team": "WAS"
+     },
+     {
+      "light": "YELLOW",
+      "line": "o5.5",
+      "note": "mean 6.1 fair~0.65 price-dead prob leg",
+      "player": "J.Jefferson",
+      "price": -300,
+      "prop": "receptions",
+      "team": "MIN"
+     }
+    ],
+    "q1": [
+     "Q1 total 7.5, team totals MIN 6.5/WAS 2.5 (HR Dec 25). Player specials app-only, neutral prior, no fair_p. Q1 TD stay away."
+    ],
+    "qbCompare": [
+     {
+      "name": "Kirk Cousins",
+      "team": "MIN",
+      "text": "Book pass o249.5 -105, model mean 292.0."
+     },
+     {
+      "name": "Jayden Daniels",
+      "team": "WAS",
+      "text": "Book pass main ~190.5 -105; no slate mean edge carded — excluded, verify live."
+     }
+    ],
+    "slip": {
+     "combined": null,
+     "correlation": "Cousins/Jefferson/Hockenson same passing tree positive; Diggs needs WAS chase volume compatible with MIN lead. Kill: Diggs inactive/limited, Cousins out, Hockenson designation change.",
+     "legs": [
+      {
+       "light": "GREEN",
+       "line": "o4.5",
+       "note": "anchor",
+       "player": "T.Hockenson",
+       "price": -120,
+       "prop": "receptions",
+       "team": "MIN"
+      },
+      {
+       "light": "GREEN",
+       "line": "o249.5",
+       "note": "",
+       "player": "K.Cousins",
+       "price": -105,
+       "prop": "pass yards",
+       "team": "MIN"
+      },
+      {
+       "light": "GREEN",
+       "line": "o3.5",
+       "note": "alt-down",
+       "player": "S.Diggs",
+       "price": -155,
+       "prop": "receptions",
+       "team": "WAS"
+      },
+      {
+       "light": "GREEN",
+       "line": "o5.5",
+       "note": "weakest price",
+       "player": "J.Jefferson",
+       "price": -300,
+       "prop": "receptions",
+       "team": "MIN"
+      }
+     ],
+     "note": "Naive combined verify in app; HR Dec 25 stale. Analysis only.",
+     "title": "Suggested slip — 4 legs volume",
+     "weakest": "Jefferson o5.5 -300 price-dead; Diggs injury/workload second risk."
+    },
+    "venue": "U.S. Bank Stadium, Minneapolis",
+    "weather": "Dome — no weather factor."
    }
   ],
-  "note": "⭐ BUF@DEN High Conviction flagged. Deep dives built Dec 25 12:51 AM ET from Dec 24 Hard Rock pull + final injury reports; verify inactives each window. Analysis only, game model withheld.",
-  "title": "Christmas Week — Dec 25-26, 2026"
+  "note": "Deep dives built Dec 26 2:25 AM ET at Fresh's call from HR Dec 25 pull (stale, verify live) + final injury reports. High-conviction list per game in props, never padded. Verify inactives each window. Analysis only, game model withheld.",
+  "title": "Saturday Week 16 — Dec 26, 2026"
  },
  "ice": {
   "allstar": [
@@ -11581,7 +11839,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 941,
+  "buildNumber": 942,
   "labRows": 28,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o29.5 + J. Johnson rec yards o36.5 + M. Mayer rec yards o30.5 = <b>+1540</b>, joint 0.665 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 12",
@@ -13444,7 +13702,7 @@
     "meta": {
      "date": "2026-12-25",
      "gamesFinal": 453,
-     "generated": "2026-12-26T07:04:36",
+     "generated": "2026-12-26T07:26:48",
      "note": "Season first-basket history from ESPN play-by-play (453 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -24736,5 +24994,5 @@
    "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/25 line · price-needed +108 (+20% edge) · faces 🛡️#5 pass D"
   ]
  ],
- "updatedAt": "2026-12-26T02:02:35.478651-05:00"
+ "updatedAt": "2026-12-26T02:24:51.350844-05:00"
 }
