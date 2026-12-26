@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 25, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="eyebrow">Friday · Dec 25, 2026 · Official report card · Football spotlight</div>
+<h1>Odunze killed Christmas.<br><em>The stars carried it anyway.</em></h1>
+<p class="sub">Christmas was three NFL games and five NBA games, all verified final. The one DNA Today ticket went 2-of-3: Khalil Shakir (103 rec yards) and Devin Vassell (15 points) both cleared, and Rome Odunze's 16 receiving yards against a 59.5 line was the whole story — the same leg that sank the GB @ CHI deep dive and both Lock Parties it sat in. Underneath, the top of the board was strong: football Top Data Props 3-of-5 and Lab 3-of-4, the ⭐ BUF @ DEN deep dive 3-of-4 with only its labeled weakest leg missing, and the NBA stars all delivered — Wembanyama 54 PRA, Shai Gilgeous-Alexander 49 PRA, Jayson Tatum 30 points. The NBA Top 10 stayed honestly empty. A shared leg did quiet damage too: Colby Parkinson's 30 yards already kills two This Week DNA tickets before Sunday.</p>
+<div class="score">
+<div class="stat bad"><b>0 / 1</b><span>DNA Today combos<br>Value +599 went 2-of-3, Odunze the killer</span></div>
+<div class="stat good"><b>6 – 3</b><span>Football graded rows<br>Top Data 3/5 · Lab 3/4</span></div>
+<div class="stat warn"><b>4 / 5</b><span>NBA form slip (+309, below floor)<br>Giannis 29 PRA the lone miss</span></div>
+<div class="stat ice"><b>2 dead</b><span>This Week DNA tickets<br>Parkinson shared leg, before Sunday</span></div>
+</div></header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#football">Football spotlight</a><a href="#nba">NBA</a><a href="#trend">What's working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses, up front</h2>
+<p class="lede">One Today ticket, one killer leg, and a shared leg that reached into Sunday. No Bando or Risk combos were published for Dec 25.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">HIDDEN MISS · DNA VALUE 1 +599 · 2-OF-3</div><h3>Rome Odunze — 16 rec yards vs o59.5</h3><p>Shakir cleared by 45 yards (103 vs o57.5, BUF 24–20 DEN) and Vassell cleared at the higher rung (15 PTS vs o10.5, SAS 93–91 NYK). Odunze, the card's cleanest GB @ CHI leg, never got going in a 21–19 Bears win — 16 yards, not close. The same miss sank the GB @ CHI deep-dive slip (+585, finished 1-of-4) and both Lock Parties carrying him.</p><div class="killer">One player, four dead tickets: DNA Value, the GB @ CHI deep dive, the per-game Lock Party (+528) and the Christmas combined Lock Party. Shared-leg concentration, Christmas edition.</div></div>
+<div class="miss"><div class="tag">DNA THIS WEEK · DEAD BEFORE SUNDAY</div><h3>Colby Parkinson — 30 rec yards vs o34.5</h3><p>Parkinson sat in both This Week Value Slip 1 (+681) and Bando Group 1 (+1462). His 30 yards in LAR 13–20 SEA means both tickets are already dead, whatever Raridon, Otton and Johnson do on Dec 27. The grader keeps them labeled pending until every leg is final; the outcome is not in doubt. This Week Value Slip 2 (+593) is untouched and rides Dec 27.</p><div class="killer">The standing shared-leg proposal, realized again: one 30-yard night killed two tickets. Fresh decides on a cap — the evidence keeps stacking.</div></div>
+</div>
+<div class="combo"><div class="combo-head"><b>DNA Value Slip 1 (Today)</b><span class="odds">+599</span><span class="verdict missv">MISS · 2/3</span></div>
+<div class="legs"><span class="leg y">✓ K. Shakir rec yards o57.5 — 103</span><span class="leg y">✓ Devin Vassell PTS o10.5 — 15</span><span class="leg n">✗ R. Odunze rec yards o59.5 — 16</span></div></div>
+</section>
+
+<section id="football"><h2>Football spotlight — top of the board held</h2>
+<p class="lede">Finals verified: CHI 21–19 GB, BUF 24–20 DEN, SEA 20–13 LAR. Graded rows 6 hit, 3 miss, 0 pending.</p>
+<div class="grid2">
+<div class="card"><h3>Top Data Props — 3-of-5</h3><ul>
+<li>✓ K. Shakir rec yards o57.5 — 103 (BUF @ DEN)</li>
+<li>✓ P. Bryant rec yards o62.5 — 131 (BUF @ DEN)</li>
+<li>✓ B. Nix pass yards o234.5 — 311 (BUF @ DEN)</li>
+<li>✗ R. Odunze rec yards o59.5 — 16 (GB @ CHI)</li>
+<li>✗ D. Moore receptions o4.5 — 3, the labeled weakest row (BUF @ DEN)</li>
+</ul></div>
+<div class="card"><h3>Lab — 3-of-4</h3><ul>
+<li>✓ J. Love pass yards o269.5 — 270, by half a yard (GB @ CHI)</li>
+<li>✓ B. Nix pass yards o234.5 — 311</li>
+<li>✓ J. Smith-Njigba rec yards o79.5 — 121 (LA @ SEA)</li>
+<li>✗ J. Cook rush attempts o17.5 — 16, one carry short</li>
+</ul></div>
+</div>
+<p class="lede" style="margin-top:20px">Deep-dive suggested slips: ⭐ BUF @ DEN +1335 went <b>3-of-4</b> — Shakir, Bryant and Nix all cleared big, and the killer was D. Moore, the leg labeled weakest before kickoff. LA @ SEA +351 also went <b>3-of-4</b> — Smith-Njigba 121, Mumpfield 6 receptions and Stafford 24 completions hit; Blake Corum's 56 rush yards vs o64.5 killed it. GB @ CHI +585 went <b>1-of-4</b> — only Josh Jacobs (16 rush attempts) cleared; Watson (4 receptions vs o4.5) and Burden (3 vs o3.5) each missed by one catch, Odunze by a mile.</p>
+<p class="note">Lock Parties (probability pass, not a value screen): Christmas combined 2-of-6 — Nix and Smith-Njigba only. Per-game: GB @ CHI +528 went 1-of-4, BUF @ DEN +478 went 3-of-4 (Cook one carry short), LA @ SEA +477 went 4-of-5 (Corum again). The BUF @ DEN ⭐ High Conviction game read itself was right — close, high-volume, both QBs throwing — Buffalo 24–20.</p>
+</section>
+
+<section id="nba"><h2>NBA — stars delivered, Top 10 empty</h2>
+<p class="lede">Finals verified: SAS 93–91 NYK, BOS 131–85 MIA, PHI 126–104 LAL, OKC 114–107 MIN, DEN 116–108 GSW. Top 10: no rows qualified — all pool rows died on book lines, the script gate or the fair_p floor, and the list was not padded. That discipline held.</p>
+<div class="grid2">
+<div class="card"><h3>Endorsed top props — 3-of-5</h3><ul>
+<li>✓ Victor Wembanyama PRA o35.5 — 54 (41 PTS, 13 REB) in the 93–91 win at NYK</li>
+<li>✓ Devin Vassell PTS o9.5 — 15</li>
+<li>✓ Shai Gilgeous-Alexander PRA o35.5 — 49 (38 PTS) at MIN</li>
+<li>✗ Giannis Antetokounmpo PRA o35.5 — 29 in the 131–85 Boston rout</li>
+<li>✗ Nikola Jović PRA o10.5 — 7, same rout; both Miami legs died in the blowout script</li>
+</ul></div>
+<div class="card"><h3>Form slip, Lab, boards</h3><ul>
+<li>Form slip +309 (below the +400 Lock Party floor, labeled as such): 4-of-5 — Wembanyama, Gilgeous-Alexander, Tatum (30 PTS vs o20.5) and Vassell hit; Giannis was the lone killer.</li>
+<li>Lab 3-of-3: Gilgeous-Alexander 38 PTS, Tatum 30, Wembanyama 41 — all cleared o30.5/o20.5/o30.5.</li>
+<li>Edge board 8-of-18, mostly RED calibration rows — not recommendations, shown for the record.</li>
+<li>Long Shots alt-ups: main rungs 3-of-6 (Wembanyama REB, Tatum AST, Vassell PTS); Curry, questionable with the right elbow and capped YELLOW, made 4 threes — short of the 5 rung, the downgrade was right. First Basket stays descriptive and ungraded.</li>
+<li>Model side leans 3-of-5 (BOS, DEN, OKC right; NYK and LAL wrong).</li>
+</ul></div>
+</div></section>
+
+<section id="trend"><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>⭐ High Conviction game reads: BUF @ DEN deep dive 3-of-4, killer was the pre-labeled weakest leg — the script read and the weakness label were both right.</li>
+<li>Volume floors at the top of the board: Shakir, Bryant, Nix, Smith-Njigba all cleared with room; Lab 3-of-4 football and 3-of-3 NBA.</li>
+<li>NBA star PRA floors: Wembanyama 54 and Gilgeous-Alexander 49 against 35.5 lines; Top 10 empty rather than padded, again.</li>
+<li>Availability caution: Curry capped at YELLOW on the elbow and landed under his rung; just-cleared Watson/Jacobs caps were respected in construction.</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Shared-leg concentration: Odunze sat in four tickets and killed all four; Parkinson's shared leg killed two This Week tickets before Sunday.</li>
+<li>GB @ CHI receiving volume: Odunze 16 yards, Watson and Burden one catch short each — the wind/competitive-script read overpromised Chicago and Green Bay pass volume.</li>
+<li>Miami legs in a blowout: Giannis and Jović both died in Boston's 46-point rout — the script gate let two same-team legs through a game that got away.</li>
+<li>Lock Party tail: Christmas combined 2-of-6; per-game slips keep dying on one leg (Cook by a carry, Corum by 9 yards).</li>
+</ul></div>
+</div>
+<p class="note"><b>Framework notes — proposals only, Fresh decides.</b> (1) Standing: shared-leg cap across DNA + deep dive + Lock Party the same day — Odunze and Parkinson are the latest evidence, not a one-night rule. (2) Watch: two endorsed legs from the same team in a game with blowout risk (Giannis + Jović) — track before touching the gate. (3) Watch: GB @ CHI-style wind games and receiving-yardage rungs vs receptions rungs. Nothing auto-applies; one night never carries a formula change.</p>
+</section>
+<footer>Verified finals only: CHI 21–19 GB, BUF 24–20 DEN, SEA 20–13 LAR (ESPN NFL scoreboard/summaries); SAS 93–91 NYK, BOS 131–85 MIA, PHI 126–104 LAL, OKC 114–107 MIN, DEN 116–108 GSW (ESPN NBA scoreboard/summaries). This Week DNA tickets stay labeled pending in the grader until Dec 27 legs are final; Parkinson's miss already decides two of them. First Basket is descriptive, uncalibrated, ungraded. Analysis only — never places bets. Fresh's own slips are graded only when he confirmed placement; none were confirmed for Dec 25.</footer>
+
+</div></body></html>
