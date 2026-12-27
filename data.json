@@ -31,7 +31,7 @@
    4,
    25.0,
    null,
-   "⚪ Passes NEITHER (KC rush #4; SF implied 25.00, misses B by 1.00) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (KC rush #4; SF implied 25.00, misses B by 1.00) · season TDs from PBP through 2026-12-21 · 21:15 ET SAT PRIMER: Crosby Q (shoulder, DNP all week); Guerendo Q->OUT Sat (not activated): was Pollard rush_att 0.981 / Ward pass alt-down as carded → now Annotate: Pollard/Ward softer if Crosby out — no upgrade fabricated. Guerendo dead (was not carded top); McCaffrey volume stands with Evans/Deebo OUT. Bowers no designation, Mayer OUT.. Raiders/49ers final reports + Saturday downgrade Guerendo."
   ],
   [
    "J.Williams",
@@ -83,11 +83,25 @@
    {
     "entries": [
      {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "games": null,
+      "label": "Week 16 — Sunday late",
+      "path": "reports/football/scout_2026_w16_sun_late.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_sun_late.md"
+     },
+     {
+      "date": "2026-12-26",
       "games": null,
       "label": "Week 16 — Sunday early",
       "path": "reports/football/scout_2026_w16_sun_early.md",
       "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_sun_early.md"
+     },
+     {
+      "date": "2026-12-26",
+      "games": null,
+      "label": "Week 16 — SNF",
+      "path": "reports/football/scout_2026_w16_snf.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_snf.md"
      },
      {
       "date": "2026-12-24",
@@ -1134,7 +1148,7 @@
     },
     {
      "label": "Injuries",
-     "text": "Burks/Omenihu/Martin OUT, Luvu QUESTIONABLE, Diggs limited no designation (alt-down only); Oliver/Van Noy OUT, Pierre QUESTIONABLE. Daniels/Cousins verified, no flag. Inactives ~6:30 PM ET."
+     "text": "LOCK 6:30 PM ET: Burks/Omenihu/Martin OUT, Luvu QUESTIONABLE; Diggs/Hockenson cleared no designation (Diggs alt-down YELLOW only); Oliver/Van Noy OUT, Pierre QUESTIONABLE; official inactives pending in sources 6:35 PM, no carded leg designated. Daniels/Cousins verified, no flag. Slip unchanged."
     },
     {
      "label": "Q1",
@@ -1183,7 +1197,7 @@
    "notes": [
     "Weakest: Jefferson o5.5 -300 price.",
     "Correlation: MIN trio positive together; Diggs hedges WAS chase volume.",
-    "Kill: Diggs inactive/limited; Cousins turnover script early. Recheck 6:30 PM lock."
+    "Kill: Diggs snap-limited; Cousins turnover script early. Lock check 6:30 PM: none triggered, slip unchanged."
    ],
    "slipTitle": "Suggested Slip (4 legs, all volume)",
    "tag": "🏷️ Saturday deep dive (Fresh Dec 26, regardless of Lab) — MIN -7, total 43.0 (HR Dec 26)",
@@ -1370,7 +1384,7 @@
   "dateExcluded": [],
   "meta": {
    "bandoGroups": 3,
-   "note": "DNA rebuilt 2026-12-26: Today 1 value slip(s), 3 Bando group(s), 7 risk leg(s); This Week 3 value slip(s), 1 Bando group(s), 0 risk leg(s).",
+   "note": "DNA rebuilt 2026-12-26: Today 1 value slip(s), 3 Bando group(s), 7 risk leg(s); This Week 3 value slip(s), 2 Bando group(s), 0 risk leg(s).",
    "riskLegs": 7,
    "today": {
     "bandoGroups": 3,
@@ -1379,7 +1393,7 @@
    },
    "valueSlips": 1,
    "week": {
-    "bandoGroups": 1,
+    "bandoGroups": 2,
     "riskLegs": 0,
     "valueSlips": 3
    }
@@ -1743,7 +1757,7 @@
        "flag": "",
        "naiveCount": 4,
        "naiveRank": 4,
-       "note": "vs TB run defense (neutral)",
+       "note": "vs TB run defense (neutral) · 21:15 ET SAT PRIMER: Brian Robinson Jr. starts at RB (Bijan OUT) — J.Miller rush_att card overstated: was J.Miller rush_att o13.5 fair_p 0.846 mean 17.8 (gate pass) → now DOWNGRADE to stay-away: Miller is RB3 (2.5 touches/g, last played W13), Robinson handles bulk, Herbert RB2. Robinson not carded — no re-priced fair_p fabricated. Numbers NOT re-run.. Falcons official Dec 25-26: Bijan Robinson + Drake London OUT, Brian Robinson Jr. bulk workload, Daniel Jones first ATL start (elevated Sat). MODEL INPUT FLAG.",
        "obvious": false,
        "player": "Brian Robinson",
        "pos": "RB",
@@ -1785,7 +1799,7 @@
        "flag": "no touches in last 2 team games — role check",
        "naiveCount": 1,
        "naiveRank": 6,
-       "note": "vs TB run defense (neutral) · no touches in last 2 team games — role check",
+       "note": "vs TB run defense (neutral) · no touches in last 2 team games — role check · 21:15 ET SAT PRIMER: Brian Robinson Jr. starts at RB (Bijan OUT) — J.Miller rush_att card overstated: was J.Miller rush_att o13.5 fair_p 0.846 mean 17.8 (gate pass) → now DOWNGRADE to stay-away: Miller is RB3 (2.5 touches/g, last played W13), Robinson handles bulk, Herbert RB2. Robinson not carded — no re-priced fair_p fabricated. Numbers NOT re-run.. Falcons official Dec 25-26: Bijan Robinson + Drake London OUT, Brian Robinson Jr. bulk workload, Daniel Jones first ATL start (elevated Sat). MODEL INPUT FLAG.",
        "obvious": false,
        "player": "Jam Miller",
        "pos": "RB",
@@ -2385,7 +2399,7 @@
        "flag": "",
        "naiveCount": 4,
        "naiveRank": 11,
-       "note": "vs MIA pass defense (leaky)",
+       "note": "vs MIA pass defense (leaky) · 21:15 ET SAT PRIMER: Vidal Q uncertain (limited all week, last played W12), Njoku Q optimistic (full Fri): was Vidal/Njoku alt-down/stay-away rows → now No upgrade: Vidal just-returned cap if active; Hampton/Johnston/McConkey absorb. Willis full practice no designation (cleared), Gordon/Wright cleared — Gordon just-returned cap (missed 2). Numbers NOT re-run.. Chargers/Dolphins official Fri reports; Saturday elevations Barton/Grimm, Moore activated MIA.",
        "obvious": false,
        "player": "David Njoku",
        "pos": "TE",
@@ -3030,7 +3044,7 @@
        "flag": "",
        "naiveCount": 10,
        "naiveRank": 2,
-       "note": "vs NO run defense (soft)",
+       "note": "vs NO run defense (soft) · 21:15 ET SAT PRIMER: Love activated from IR, plays on pitch count — Allgeier volume capped: was T.Allgeier rush_att o13.5 fair_p 0.945 mean 20.4 (gate pass); SSA slip leg → now DOWNGRADE one light: Allgeier still bulk per LaFleur but Love (first game since W8, just-returned cap) + Knight split. Slip leg annotated adjusted, not clean GREEN. Numbers NOT re-run.. Cardinals official: Love activated Thu/Fri, no designation, snap count; Allgeier lead back in his absence (104-502 last 7).",
        "obvious": false,
        "player": "Tyler Allgeier",
        "pos": "RB",
@@ -3369,7 +3383,7 @@
        "flag": "",
        "naiveCount": 6,
        "naiveRank": 11,
-       "note": "vs NYJ pass defense (tight)",
+       "note": "vs NYJ pass defense (tight) · 21:15 ET SAT PRIMER: Stevenson (knee) + DeVito (chest) QUESTIONABLE, outlook optimistic; Maye/Henderson OUT: was R.Stevenson rush_att o13.5 fair_p 0.822 in NE@NYJ SSA slip; rec o4.5 0.884 → now DOWNGRADE one light / strong-YELLOW cap: questionable star assumed limited for slip construction. Best-available NE@NYJ slip rebuild: B.Allen rush_yds o64.5 + H.Henry rec o4.5 (alt-down reference, price-needed only); Stevenson variant only if active + full warmup at lock. Christian Gonzalez added Q Sat (illness) — Geno/Wilson directionally softer, numbers not re-run.. Patriots official Fri/Sat reports; Pelissero: DeVito expected to start. Injury backtest: Henderson OUT, Stevenson played 68/76 snaps W15 (n=1 recent, weak) — no other RB absorbed; if Stevenson limited, NE rush volume has no proven next man (Kiner carded stay-away).",
        "obvious": false,
        "player": "Rhamondre Stevenson",
        "pos": "RB",
@@ -3543,7 +3557,7 @@
        "flag": "",
        "naiveCount": 14,
        "naiveRank": 2,
-       "note": "vs NYJ run defense (stonewall)",
+       "note": "vs NYJ run defense (stonewall) · 21:15 ET SAT PRIMER: Stevenson (knee) + DeVito (chest) QUESTIONABLE, outlook optimistic; Maye/Henderson OUT: was R.Stevenson rush_att o13.5 fair_p 0.822 in NE@NYJ SSA slip; rec o4.5 0.884 → now DOWNGRADE one light / strong-YELLOW cap: questionable star assumed limited for slip construction. Best-available NE@NYJ slip rebuild: B.Allen rush_yds o64.5 + H.Henry rec o4.5 (alt-down reference, price-needed only); Stevenson variant only if active + full warmup at lock. Christian Gonzalez added Q Sat (illness) — Geno/Wilson directionally softer, numbers not re-run.. Patriots official Fri/Sat reports; Pelissero: DeVito expected to start. Injury backtest: Henderson OUT, Stevenson played 68/76 snaps W15 (n=1 recent, weak) — no other RB absorbed; if Stevenson limited, NE rush volume has no proven next man (Kiner carded stay-away).",
        "obvious": false,
        "player": "Rhamondre Stevenson",
        "pos": "RB",
@@ -3564,7 +3578,7 @@
        "flag": "",
        "naiveCount": 4,
        "naiveRank": 5,
-       "note": "vs NYJ run defense (stonewall)",
+       "note": "vs NYJ run defense (stonewall) · 21:15 ET SAT PRIMER: Stevenson (knee) + DeVito (chest) QUESTIONABLE, outlook optimistic; Maye/Henderson OUT: was R.Stevenson rush_att o13.5 fair_p 0.822 in NE@NYJ SSA slip; rec o4.5 0.884 → now DOWNGRADE one light / strong-YELLOW cap: questionable star assumed limited for slip construction. Best-available NE@NYJ slip rebuild: B.Allen rush_yds o64.5 + H.Henry rec o4.5 (alt-down reference, price-needed only); Stevenson variant only if active + full warmup at lock. Christian Gonzalez added Q Sat (illness) — Geno/Wilson directionally softer, numbers not re-run.. Patriots official Fri/Sat reports; Pelissero: DeVito expected to start. Injury backtest: Henderson OUT, Stevenson played 68/76 snaps W15 (n=1 recent, weak) — no other RB absorbed; if Stevenson limited, NE rush volume has no proven next man (Kiner carded stay-away).",
        "obvious": false,
        "player": "Tommy DeVito",
        "pos": "QB",
@@ -3735,7 +3749,7 @@
        "flag": "",
        "naiveCount": 15,
        "naiveRank": 3,
-       "note": "vs PIT pass defense (tight)",
+       "note": "vs PIT pass defense (tight) · 21:15 ET SAT PRIMER: Waller DOUBTFUL (DNP all week), Coker Q uncertain: was Waller/Coker stay-away rows; Tremble rec o4.5 0.883 pass → now Stay-away stands; Tremble/McMillan/Hubbard absorb. Bryce Young no designation. Numbers NOT re-run.. Panthers final report via Saturday injury watch (updated Dec 26 16:45 ET).",
        "obvious": false,
        "player": "Jalen Coker",
        "pos": "WR",
@@ -3924,7 +3938,7 @@
        "flag": "",
        "naiveCount": 7,
        "naiveRank": 10,
-       "note": "vs CAR pass defense (neutral)",
+       "note": "vs CAR pass defense (neutral) · 21:15 ET SAT PRIMER: Freiermuth downgraded Q->OUT Saturday (knee/hamstring): was P.Freiermuth rec_yds o54.5 / rec o4.5 carded (stay-away tier) → now DEAD rows — remove. Darnell Washington TE1, Tonyan expanded; neither carded, no fabricated fair_p. Boswell + Herbig cleared Sat (no designation).. Steelers official Sat Dec 26 downgrade; DNP all week. Will Howard debut QB confirmed.",
        "obvious": false,
        "player": "Pat Freiermuth",
        "pos": "TE",
@@ -5274,7 +5288,7 @@
        "flag": "no touches in last 2 team games — role check",
        "naiveCount": 3,
        "naiveRank": 12,
-       "note": "vs DAL pass defense (leaky) · no touches in last 2 team games — role check",
+       "note": "vs DAL pass defense (leaky) · no touches in last 2 team games — role check · 21:15 ET SAT PRIMER: Lawrence cleared concussion protocol Thu, starts SNF; Hunter Q (thumb) true GTD: was Wed: Lawrence QUESTIONABLE until cleared, JAX legs strong-YELLOW max → now Conditional removed: Lawrence full practice, no designation. Just-returned cap still applies — no GREEN anchor on Lawrence/JAX pass legs that game (props already stay-away). Hunter Q: Lamb/Pickens directionally softer if out; numbers not re-run.. ESPN/AP Dec 24-25 clearance; Jaguars Fri report Hunter questionable, DNP Wed/Thu, limited Fri estimate.",
        "obvious": false,
        "player": "Travis Hunter",
        "pos": "WR",
@@ -5406,7 +5420,7 @@
        "flag": "",
        "naiveCount": 5,
        "naiveRank": 5,
-       "note": "vs DAL run defense (soft) · 12:00 PM ET: Lawrence expected back but still in concussion protocol — JAX legs strong YELLOW max: was Verified file Ewers → now Re-run with Lawrence; just-injured cap until cleared. Coen: expected to practice Wed, clear protocol",
+       "note": "vs DAL run defense (soft) · 12:00 PM ET: Lawrence expected back but still in concussion protocol — JAX legs strong YELLOW max: was Verified file Ewers → now Re-run with Lawrence; just-injured cap until cleared. Coen: expected to practice Wed, clear protocol · 21:15 ET SAT PRIMER: Lawrence cleared concussion protocol Thu, starts SNF; Hunter Q (thumb) true GTD: was Wed: Lawrence QUESTIONABLE until cleared, JAX legs strong-YELLOW max → now Conditional removed: Lawrence full practice, no designation. Just-returned cap still applies — no GREEN anchor on Lawrence/JAX pass legs that game (props already stay-away). Hunter Q: Lamb/Pickens directionally softer if out; numbers not re-run.. ESPN/AP Dec 24-25 clearance; Jaguars Fri report Hunter questionable, DNP Wed/Thu, limited Fri estimate.",
        "obvious": false,
        "player": "Trevor Lawrence",
        "pos": "QB",
@@ -5935,7 +5949,7 @@
       "kind": "form-matchup",
       "label": "Adam Fantilli anytime goalscorer",
       "modelLine": "Long Shots · share 0.286 · L10 5 goals · 2.86 SOG/g · opp GA 25",
-      "note": "13:20 ET Ice scout: Malkin/Fantilli/Fiala day-to-day gametime calls: was Day-to-day at scout pass → now Excluded from goal/assist board pools; assumed limited/not best option for slip construction; lock pass resolves. No GREEN on any of them; numbers not re-run.. Smackers Ice scout 2026-12-26 roster flags",
+      "note": "17:31 ET lock: Fantilli OUT (was DTD gametime) CBJ@WSH — already excluded, no GREEN affected: was Day-to-day gametime call at scout; excluded from cards/board pools → now Ruled OUT at lock; Werenski/Nichushkin YELLOWs stand annotated (CBJ finishing thinner, assist read softer), numbers not re-run; Chychrun OUT as scouted; Greaves/Thompson unchanged. Smackers Ice lock pass 2026-12-26 RotoWire re-check; pipeline 'no changes' missed DTD->OUT transition · 13:20 ET Ice scout: Malkin/Fantilli/Fiala day-to-day gametime calls: was Day-to-day at scout pass → now Excluded from goal/assist board pools; assumed limited/not best option for slip construction; lock pass resolves. No GREEN on any of them; numbers not re-run.. Smackers Ice scout 2026-12-26 roster flags",
       "player": "Adam Fantilli",
       "price": 265,
       "reason": "Long Shot anytime goal at +265 — 5 goals in his last 10 (3 in last 5); scoring in 28.6% of his games, 2.86 shots/game. High risk by design: the section hits about 1 in 4.",
@@ -6017,20 +6031,32 @@
   "week": {
    "bando": {
     "excluded": [
-     "Top 10 #7 T. Tremble (model fair_p 0.615, below the 0.75 green bar)",
-     "Top 10 #8 R. Virgil (model fair_p 0.717, below the 0.75 green bar)",
-     "Top 10 #9 G. Kittle (model fair_p 0.596, below the 0.75 green bar)",
-     "Top 10 #10 T. McMillan (model fair_p 0.576, below the 0.75 green bar)",
-     "J. Hill receptions o2.5 @ -130 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
-     "G. Dulcich receptions o2.5 @ -140 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Top 10 #8 T. Tremble (model fair_p 0.615, below the 0.75 green bar)",
+     "Top 10 #9 R. Virgil (model fair_p 0.717, below the 0.75 green bar)"
     ],
     "groups": [
      {
-      "dec": 15.619,
+      "dec": 18.352,
       "label": "Bando Group 1",
       "legs": [
        {
-        "anchor": "Top 10 #1 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
+        "anchor": "Top 10 #1 · fair_p 0.838 · 0/5 L5 · vs #1 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "G. Kittle anytime touchdown (+135)",
+        "date": "2026-12-27",
+        "fair": 0.838,
+        "game": "SF @ KC",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "G. Kittle",
+        "price": 135,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "SF"
+       },
+       {
+        "anchor": "Top 10 #2 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
         "book": "Hard Rock",
         "copy": "E. Raridon over 25.5 receiving yards (+100)",
         "date": "2026-12-27",
@@ -6046,7 +6072,7 @@
         "team": "NE"
        },
        {
-        "anchor": "Top 10 #2 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
+        "anchor": "Top 10 #3 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
         "book": "Hard Rock",
         "copy": "C. Otton over 28.5 receiving yards (-105)",
         "date": "2026-12-27",
@@ -6062,7 +6088,7 @@
         "team": "TB"
        },
        {
-        "anchor": "Top 10 #3 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
+        "anchor": "Top 10 #4 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
         "book": "Hard Rock",
         "copy": "J. Johnson over 36.5 receiving yards (+100)",
         "date": "2026-12-27",
@@ -6076,28 +6102,83 @@
         "section": "Top 10",
         "sport": "football",
         "team": "NO"
+       }
+      ],
+      "price": 1735
+     },
+     {
+      "dec": 12.191,
+      "label": "Bando Group 2",
+      "legs": [
+       {
+        "anchor": "Top 10 #5 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "J. Hill over 2.5 receptions (-130)",
+        "date": "2026-12-27",
+        "fair": 0.99,
+        "game": "CLE @ BAL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/26 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Hill",
+        "price": -130,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BAL"
        },
        {
-        "anchor": "Top 10 #4 · fair_p 0.944 · 0/5 L5 · vs #22 defense",
+        "anchor": "Top 10 #6 · fair_p 0.985 · 0/5 L5 · vs #29 defense (soft)",
         "book": "Hard Rock",
-        "copy": "M. Mayer over 30.5 receiving yards (+100)",
+        "copy": "G. Dulcich over 2.5 receptions (-140)",
         "date": "2026-12-27",
-        "fair": 0.944,
+        "fair": 0.985,
+        "game": "LAC @ MIA",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/26 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "G. Dulcich",
+        "price": -140,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "MIA"
+       },
+       {
+        "anchor": "Top 10 #7 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
+        "book": "Hard Rock",
+        "copy": "B. Bowers over 6.5 receptions (+115)",
+        "date": "2026-12-27",
+        "fair": 0.75,
         "game": "TEN @ LV",
-        "line": "o30.5",
-        "market": "rec yards",
-        "note": "mean 68.5 vs book o30.5 (ratio 2.25) · fair_p re-priced at HR 12/26 line · price-needed −369 (+20% edge) · faces #22 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 26.7% of team targets — heavy workload concentration",
-        "player": "M. Mayer",
-        "price": 100,
+        "line": "o6.5",
+        "market": "receptions",
+        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "player": "B. Bowers",
+        "price": 115,
         "section": "Top 10",
         "sport": "football",
         "team": "LV"
+       },
+       {
+        "anchor": "Top 10 #10 · fair_p 0.967 · 0/5 L5 · vs #24 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "J. Williams over 2.5 receptions (-115)",
+        "date": "2026-12-27",
+        "fair": 0.967,
+        "game": "TB @ ATL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 4.5 vs book o2.5 (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed −414 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Williams",
+        "price": -115,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "TB"
        }
       ],
-      "price": 1462
+      "price": 1119
      }
     ],
-    "note": "1 Bando group built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
+    "note": "2 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
    },
    "risk": {
     "legs": [],
@@ -6113,11 +6194,27 @@
     "note": "3 value slips built from this week's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
-      "dec": 7.81,
+      "dec": 9.176,
       "label": "DNA Value Slip 1",
       "legs": [
        {
-        "anchor": "Top 10 #1 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
+        "anchor": "Top 10 #1 · fair_p 0.838 · 0/5 L5 · vs #1 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "G. Kittle anytime touchdown (+135)",
+        "date": "2026-12-27",
+        "fair": 0.838,
+        "game": "SF @ KC",
+        "line": "anytime TD",
+        "market": "anytime TD",
+        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "G. Kittle",
+        "price": 135,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "SF"
+       },
+       {
+        "anchor": "Top 10 #2 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
         "book": "Hard Rock",
         "copy": "E. Raridon over 25.5 receiving yards (+100)",
         "date": "2026-12-27",
@@ -6133,7 +6230,7 @@
         "team": "NE"
        },
        {
-        "anchor": "Top 10 #2 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
+        "anchor": "Top 10 #3 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
         "book": "Hard Rock",
         "copy": "C. Otton over 28.5 receiving yards (-105)",
         "date": "2026-12-27",
@@ -6147,9 +6244,16 @@
         "section": "Top 10",
         "sport": "football",
         "team": "TB"
-       },
+       }
+      ],
+      "price": 818
+     },
+     {
+      "dec": 6.066,
+      "label": "DNA Value Slip 2",
+      "legs": [
        {
-        "anchor": "Top 10 #3 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
+        "anchor": "Top 10 #4 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
         "book": "Hard Rock",
         "copy": "J. Johnson over 36.5 receiving yards (+100)",
         "date": "2026-12-27",
@@ -6163,29 +6267,6 @@
         "section": "Top 10",
         "sport": "football",
         "team": "NO"
-       }
-      ],
-      "price": 681
-     },
-     {
-      "dec": 6.066,
-      "label": "DNA Value Slip 2",
-      "legs": [
-       {
-        "anchor": "Top 10 #4 · fair_p 0.944 · 0/5 L5 · vs #22 defense",
-        "book": "Hard Rock",
-        "copy": "M. Mayer over 30.5 receiving yards (+100)",
-        "date": "2026-12-27",
-        "fair": 0.944,
-        "game": "TEN @ LV",
-        "line": "o30.5",
-        "market": "rec yards",
-        "note": "mean 68.5 vs book o30.5 (ratio 2.25) · fair_p re-priced at HR 12/26 line · price-needed −369 (+20% edge) · faces #22 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 26.7% of team targets — heavy workload concentration",
-        "player": "M. Mayer",
-        "price": 100,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "LV"
        },
        {
         "anchor": "Top 10 #5 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
@@ -6223,11 +6304,27 @@
       "price": 507
      },
      {
-      "dec": 15.98,
+      "dec": 14.62,
       "label": "DNA Value Slip 3",
       "legs": [
        {
-        "anchor": "Top 10 #7 · fair_p 0.615 · 0/5 L5 · vs #5 defense (hard)",
+        "anchor": "Top 10 #7 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
+        "book": "Hard Rock",
+        "copy": "B. Bowers over 6.5 receptions (+115)",
+        "date": "2026-12-27",
+        "fair": 0.75,
+        "game": "TEN @ LV",
+        "line": "o6.5",
+        "market": "receptions",
+        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "player": "B. Bowers",
+        "price": 115,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "LV"
+       },
+       {
+        "anchor": "Top 10 #8 · fair_p 0.615 · 0/5 L5 · vs #5 defense (hard)",
         "book": "Hard Rock",
         "copy": "T. Tremble anytime touchdown (+240)",
         "date": "2026-12-27",
@@ -6243,7 +6340,7 @@
         "team": "CAR"
        },
        {
-        "anchor": "Top 10 #8 · fair_p 0.717 · 0/5 L5 · vs #17 defense",
+        "anchor": "Top 10 #9 · fair_p 0.717 · 0/5 L5 · vs #17 defense",
         "book": "Hard Rock",
         "copy": "R. Virgil over 35.5 receiving yards (+100)",
         "date": "2026-12-27",
@@ -6257,25 +6354,9 @@
         "section": "Top 10",
         "sport": "football",
         "team": "ARI"
-       },
-       {
-        "anchor": "Top 10 #9 · fair_p 0.596 · 0/5 L5 · vs #1 defense (hard)",
-        "book": "Hard Rock",
-        "copy": "G. Kittle anytime touchdown (+135)",
-        "date": "2026-12-27",
-        "fair": 0.596,
-        "game": "SF @ KC",
-        "line": "anytime TD",
-        "market": "anytime TD",
-        "note": "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed +101 (+20% edge) · faces 🛡️#1 pass D",
-        "player": "G. Kittle",
-        "price": 135,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "SF"
        }
       ],
-      "price": 1498
+      "price": 1362
      }
     ]
    }
@@ -6445,7 +6526,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dec 26 16:31 ET Ice lock (6 games NYI@BOS/NJD@BUF/TOR@MTL/PIT@CAR/DET@NSH/WPG@MIN): DET@NSH CHANGES — Michal Postava (DET, vs projected John Gibson) and Juuse Saros (NSH) both still EXPECTED/unconfirmed at lock; other 5 confirmed no changes, no key skater newly out, no goalie change vs scout. No GREEN carded in DET@NSH, annotate only, numbers not re-run. Heat check: TOR@MTL TRAP RISK (model-vs-market gap +0.7, Demidov OUT; Suzuki/Hutson/Marchenko GREENs annotated, not downgraded — candidate flag not a gate), PIT@CAR CONFIRMED ACTION (expectancy 6.7 vs market 6.5, Silovs confirmed, Kochetkov expected-only). Dec 26 15:31 ET Ice lock TBL@FLA: Vasilevskiy still EXPECTED/unconfirmed at lock (NEW ROSTER FLAG), Markstrom confirmed FLA. No goalie change vs scout, no key skater newly out. GREEN ML TBL + Kucherov/Hagel GREENs stand annotated (scout already priced Vasilevskiy as expected-only; numbers not re-run); ML confidence tempered until starter confirms. Heat check TBL@FLA printed nothing. Dec 26 15:04 ET Grid Iron lock CIN@IND (4:30 PM ET, gameday verified): Chase Brown expected to play (Rapoport ~2:17 PM) — just-injured YELLOW cap, kept off slip/Q1 0.5-only; official inactives not yet posted in sources, no carded leg (Taylor/Warren/Richardson/Chase) designated, Burrow/Richardson verified no MODEL INPUT FLAG. Slip unchanged Taylor att o14.5/Warren rec o4.5/Richardson pass o201.5/Chase rec o5.5 YELLOW weakest; Insurance legs unchanged (thesis slightly weaker); Top10/All-Star/Edge/DNA Today audited — no CIN@IND legs, no stale GREEN; Injury Watch football refreshed from Christmas rows to today's games. Dec 26 14:04 ET Soccer lineup lock Newcastle vs Man City (3:00 PM ET): Haaland STARTS - 🔥 scorer XI-conditional now live; Burn fit/captains (major doubt cleared), Dedic bench only, Wissa suspended as scouted, Fernandez-Pardo leads, Barnes starts, Hornicek GK confirmed (saves HIGH named), Donnarumma City GK, Semenyo/Bouaddi in, Ndiaye/Cherki/Foden bench, Kovacic absent. City win LEAN + Over 2.5 LEAN + BTTS LEAN YES stand; Burn fit mildly tempers margin, no win-by-2 carded, no STRONG created. Dec 26 13:20 ET Ice scout (11 games): OUT Horvat/Demidov/Vilardi/Chychrun/Pettersson/DeBrusk excluded, DTD Malkin/Fantilli/Fiala gametime (board pools exclude), goalies Varlamov/DiPietro/Hellebuyck/Wallstedt/Stolarz/Markstrom/Dobes/Silovs/Thompson/Wolf confirmed, others expected-only. GREENs Kucherov/Hagel/Suzuki/Hutson/Marchenko/Q.Hughes/Eichel assists+SOG, ML GREEN TBL only. No stale GREEN. Dec 26 11:34 ET Soccer lineup lock Hull vs Liverpool (12:30 PM ET): van Dijk OUT not in squad, Gravenberch out, Araujo suspended; NEW Barcola + Gakpo absent, Wirtz benched - Munoz/Ngumoha wings, Szoboszlai No.10, Gomez-Jacquet CB, Isak starts; Hull Tzolakis GK confirmed, McBurnie/Coyle out, Giles absent. Liverpool win LEAN softer, win-by-2 weak LEAN softer, 1-1 draw watch firmer, BTTS LEAN YES weak + Over 2.5 LEAN stand, Hull GK saves HIGH stands. No STRONG created. Dec 26 09:04 ET Soccer lineup lock 10AM wave: Brentford GK Balcombe PL debut starts (not predicted Valdimarsson) - BTTS/Over LEANs firmer, Brentford win LEAN softer defensively; Le Fee absent, Ballard/Isidor bench - Everton weak LEAN/Under stand; Fulham Smith Rowe/Garcia bench, Brighton unchanged - Brighton LEAN firmer; Williams-Barnett starts, Marmoush absent, Scott starts - Spurs-Bournemouth COIN FLIP stands. No STRONG/tier upgrade, analyst tiers verbatim. Dec 26 06:34 ET Soccer lineup lock Aston Villa vs Leeds (7:30 AM ET): Alysson OUT knock - scorer read killed/unrated, Buendia starts, Mings over Torres; Leeds Stach/Gudmundsson out, Okafor bench only. Under 2.5 LEAN + BTTS LEAN NO firmer, side COIN FLIP stands, no tier upgrade. Dec 26 5:00 AM ET Soccer Boxing Day scout (7 PL games): Haaland rest-risk flagged by Maresca - 🔥 scorer + Man City LEAN XI-conditional, unrated if rested; van Dijk doubtful/Araujo suspended - Liverpool capped LEAN at Hull; Wissa suspended/Burn major doubt (Newcastle); Sunderland decimated (Xhaka/Ballard/Brobbey out) - Everton weak LEAN rests on it; Kelleher suspended (Brentford). No STRONG moneyline/BTTS carded; no stale tier carried. Dec 25 6:45 PM ET LA@SEA lock (8:15 kickoff FOX Lumen, gameday verified): official inactives not yet posted in sources; Charbonnet/Adams/Speights/Jobe/Neal OUT, Garrett Q expected to play, Charles Q, Stafford/Darnold verified no MODEL INPUT FLAG. MATERIAL: Joe Mixon officially elevated Fri, reported starter (PFT/NBC) — Wilson lead assumption dead, Wilson o39.5 leg REMOVED from suggested slip, rebuilt Corum o64.5/JSN o79.5/Mumpfield o2.5/Stafford comp o17.5 = +351 naive, no leg clears +20%, weakest Mumpfield/Stafford correlation. Lock Party +477 unchanged (no Wilson). Q1 Reception rung-aware: JSN 1.43/g strong 0.5 marginal 1.5, K.Williams 0.93/g 0.5-only. Audit incl DNA: Top10 no LA/SEA row, Lab JSN YELLOW, All-Star JSN neither, gates SEA -3.5/39 Gate-1 fail, Edge empty, DNA 1 Value/0 Bando/3 NBA Risk no LA/SEA leg, no stale GREEN (Charbonnet/Adams already dead). Dec 25 3:00 PM ET BUF@DEN lock (4:30 kickoff, gameday verified): official inactive list not yet posted in sources at 3:02 PM ET check; no carded player carries a designation — Shakir/Bryant/Nix GREENs stand, Moore YELLOW weakest, Cook Lab/All-Star GREEN stands. DEN Singleton/Cooper OUT; McGlinchey (ankle, full Thu est.) + Roach (illness DNP Wed/Thu) Q; BUF Rousseau Q knee but expected to play (BroncosWire), Durant/Jackson/Latu/Gaines OUT. QBs Allen/Nix verified, no MODEL INPUT FLAG. Slips unchanged on HR 12/25 11AM prices: suggested +1335, Lock Party +478. Q1 Reception rung-aware: Coleman 1.67 Q1 rec/g plausible 1.5 survivor, Waddle 1.0 0.5-only drop at 1.5. DNA audited: 1 Value (Shakir + in-play Vassell/Odunze legs), 0 Bando, 3 NBA Risk; no BUF@DEN leg beyond Shakir qualifies, Bryant/Nix/Moore excluded same-game independence. Edge honestly empty. Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands. | Dec 26 13:30 ET Hoops scout (8 games): Davis+George OUT (in play), Markkanen Q downgraded (Fantasy Lab), Caleb Wilson probable return (just-injured YELLOW cap), Patrick Williams OUT, questionable cluster annotated — no endorsed GREEN rows on slate, value board all RED, so no stale GREEN stands. Stale Dec 25 NBA entries removed.",
+  "🔄 Dec 26 21:15 ET Grid Iron Saturday-night Sunday primer (W16, 9 Sunday games): MODEL INPUT FLAGs — Chimere Dike season IR but carded 0.920 + in TEN@LV slip (DEAD, rebuilt Bowers+Helm); Jam Miller carded 0.846 but Brian Robinson Jr. starts (Bijan/London OUT, Daniel Jones debut); Freiermuth Q->OUT Sat (dead rows). Stevenson/DeVito Q optimistic — slip rebuilt Allen+Henry, Stevenson strong-YELLOW cap. Allgeier downgraded (Love activated, pitch count). Lawrence cleared protocol (conditional removed, just-returned cap), Hunter Q GTD. BAL secondary Wiggins/Hawkins OUT Sat annotate CLE pass. Q1 Sunday windows rebuilt (afternoon board was dead: Samuel/Evans/Tate OUT). Odds fetch quota-skipped (139<150) — reference lines only, price-needed, no +EV claim. Numbers not re-run where noted. | Dec 26 19:50 ET Ice lock (VAN@CGY/UTA@LAK/VGK@SJS): VGK goalie Carter Hart -> Adin Hill, still EXPECTED/unconfirmed (Hill was the projection, 0.871 sv% in scout) — VGK ML YELLOW tempered, SJS scoring read (Celebrini YELLOW assist) directionally softer-opponent; Eichel GREEN assist stands annotated (opponent Nedeljkovic now CONFIRMED as scouted expected, numbers not re-run). UTA Vejmelka still EXPECTED/unconfirmed at lock; LAK Forsberg CONFIRMED (vs projected Kuemper, as scouted); Fiala DTD flag no longer listed at lock — was excluded, just-injured cap, not restored as GREEN. No GREEN in UTA@LAK (Keller YELLOW assist stands annotated). VAN@CGY confirmed no changes: Merilainen CONFIRMED (vs projected Lankinen), Pettersson/DeBrusk OUT stand, CGY ML YELLOW stands, no GREEN/YELLOW props in game. Heat check VAN@CGY,UTA@LAK,VGK@SJS printed nothing. Dec 26 18:35 ET Grid Iron lock WAS@MIN (8:00 PM ET kickoff verified, gameday 2026-12-26): official inactives not yet posted in sources at check; no carded leg designated — Diggs (knee/foot limited, no designation, will play, alt-down YELLOW) and Hockenson (chest, no designation) cleared, Daniels/Cousins verified no MODEL INPUT FLAG; Burks/Omenihu/Martin + Oliver/Van Noy OUT, Luvu/Pierre QUESTIONABLE defense only (either outcome no rebuild). Slip unchanged Hockenson rec o4.5/Cousins pass o249.5/Diggs rec o3.5 YELLOW/Jefferson rec o5.5 YELLOW weakest price-dead; Insurance legs unchanged; Q1 Reception Jefferson plausible 1.5 survivor, Hockenson 0.5-leaning; Top10/All-Star/Edge/Lab/Daily/DNA audited — zero WAS@MIN legs, no stale GREEN. CORRECTION CIN@IND: Chase Brown officially INACTIVE (3:04 PM ET list) vs 3:00 PM expected-play — was off slip, Q1 row dead, Insurance thesis firmer. Dec 26 17:31 ET Ice lock CBJ@WSH: Adam Fantilli DTD gametime -> OUT at lock (pipeline printed 'confirmed, no changes' — DTD->OUT not counted as change); Chychrun OUT as scouted; goalies Greaves/Thompson unchanged. Fantilli already excluded from cards/boards, no GREEN in game (Werenski/Nichushkin YELLOWs stand annotated, assist read slightly softer, numbers not re-run). Heat check CBJ@WSH printed nothing. Dec 26 16:31 ET Ice lock (6 games NYI@BOS/NJD@BUF/TOR@MTL/PIT@CAR/DET@NSH/WPG@MIN): DET@NSH CHANGES — Michal Postava (DET, vs projected John Gibson) and Juuse Saros (NSH) both still EXPECTED/unconfirmed at lock; other 5 confirmed no changes, no key skater newly out, no goalie change vs scout. No GREEN carded in DET@NSH, annotate only, numbers not re-run. Heat check: TOR@MTL TRAP RISK (model-vs-market gap +0.7, Demidov OUT; Suzuki/Hutson/Marchenko GREENs annotated, not downgraded — candidate flag not a gate), PIT@CAR CONFIRMED ACTION (expectancy 6.7 vs market 6.5, Silovs confirmed, Kochetkov expected-only). Dec 26 15:31 ET Ice lock TBL@FLA: Vasilevskiy still EXPECTED/unconfirmed at lock (NEW ROSTER FLAG), Markstrom confirmed FLA. No goalie change vs scout, no key skater newly out. GREEN ML TBL + Kucherov/Hagel GREENs stand annotated (scout already priced Vasilevskiy as expected-only; numbers not re-run); ML confidence tempered until starter confirms. Heat check TBL@FLA printed nothing. Dec 26 15:04 ET Grid Iron lock CIN@IND (4:30 PM ET, gameday verified): Chase Brown expected to play (Rapoport ~2:17 PM) — just-injured YELLOW cap, kept off slip/Q1 0.5-only; official inactives not yet posted in sources, no carded leg (Taylor/Warren/Richardson/Chase) designated, Burrow/Richardson verified no MODEL INPUT FLAG. Slip unchanged Taylor att o14.5/Warren rec o4.5/Richardson pass o201.5/Chase rec o5.5 YELLOW weakest; Insurance legs unchanged (thesis slightly weaker); Top10/All-Star/Edge/DNA Today audited — no CIN@IND legs, no stale GREEN; Injury Watch football refreshed from Christmas rows to today's games. Dec 26 14:04 ET Soccer lineup lock Newcastle vs Man City (3:00 PM ET): Haaland STARTS - 🔥 scorer XI-conditional now live; Burn fit/captains (major doubt cleared), Dedic bench only, Wissa suspended as scouted, Fernandez-Pardo leads, Barnes starts, Hornicek GK confirmed (saves HIGH named), Donnarumma City GK, Semenyo/Bouaddi in, Ndiaye/Cherki/Foden bench, Kovacic absent. City win LEAN + Over 2.5 LEAN + BTTS LEAN YES stand; Burn fit mildly tempers margin, no win-by-2 carded, no STRONG created. Dec 26 13:20 ET Ice scout (11 games): OUT Horvat/Demidov/Vilardi/Chychrun/Pettersson/DeBrusk excluded, DTD Malkin/Fantilli/Fiala gametime (board pools exclude), goalies Varlamov/DiPietro/Hellebuyck/Wallstedt/Stolarz/Markstrom/Dobes/Silovs/Thompson/Wolf confirmed, others expected-only. GREENs Kucherov/Hagel/Suzuki/Hutson/Marchenko/Q.Hughes/Eichel assists+SOG, ML GREEN TBL only. No stale GREEN. Dec 26 11:34 ET Soccer lineup lock Hull vs Liverpool (12:30 PM ET): van Dijk OUT not in squad, Gravenberch out, Araujo suspended; NEW Barcola + Gakpo absent, Wirtz benched - Munoz/Ngumoha wings, Szoboszlai No.10, Gomez-Jacquet CB, Isak starts; Hull Tzolakis GK confirmed, McBurnie/Coyle out, Giles absent. Liverpool win LEAN softer, win-by-2 weak LEAN softer, 1-1 draw watch firmer, BTTS LEAN YES weak + Over 2.5 LEAN stand, Hull GK saves HIGH stands. No STRONG created. Dec 26 09:04 ET Soccer lineup lock 10AM wave: Brentford GK Balcombe PL debut starts (not predicted Valdimarsson) - BTTS/Over LEANs firmer, Brentford win LEAN softer defensively; Le Fee absent, Ballard/Isidor bench - Everton weak LEAN/Under stand; Fulham Smith Rowe/Garcia bench, Brighton unchanged - Brighton LEAN firmer; Williams-Barnett starts, Marmoush absent, Scott starts - Spurs-Bournemouth COIN FLIP stands. No STRONG/tier upgrade, analyst tiers verbatim. Dec 26 06:34 ET Soccer lineup lock Aston Villa vs Leeds (7:30 AM ET): Alysson OUT knock - scorer read killed/unrated, Buendia starts, Mings over Torres; Leeds Stach/Gudmundsson out, Okafor bench only. Under 2.5 LEAN + BTTS LEAN NO firmer, side COIN FLIP stands, no tier upgrade. Dec 26 5:00 AM ET Soccer Boxing Day scout (7 PL games): Haaland rest-risk flagged by Maresca - 🔥 scorer + Man City LEAN XI-conditional, unrated if rested; van Dijk doubtful/Araujo suspended - Liverpool capped LEAN at Hull; Wissa suspended/Burn major doubt (Newcastle); Sunderland decimated (Xhaka/Ballard/Brobbey out) - Everton weak LEAN rests on it; Kelleher suspended (Brentford). No STRONG moneyline/BTTS carded; no stale tier carried. Dec 25 6:45 PM ET LA@SEA lock (8:15 kickoff FOX Lumen, gameday verified): official inactives not yet posted in sources; Charbonnet/Adams/Speights/Jobe/Neal OUT, Garrett Q expected to play, Charles Q, Stafford/Darnold verified no MODEL INPUT FLAG. MATERIAL: Joe Mixon officially elevated Fri, reported starter (PFT/NBC) — Wilson lead assumption dead, Wilson o39.5 leg REMOVED from suggested slip, rebuilt Corum o64.5/JSN o79.5/Mumpfield o2.5/Stafford comp o17.5 = +351 naive, no leg clears +20%, weakest Mumpfield/Stafford correlation. Lock Party +477 unchanged (no Wilson). Q1 Reception rung-aware: JSN 1.43/g strong 0.5 marginal 1.5, K.Williams 0.93/g 0.5-only. Audit incl DNA: Top10 no LA/SEA row, Lab JSN YELLOW, All-Star JSN neither, gates SEA -3.5/39 Gate-1 fail, Edge empty, DNA 1 Value/0 Bando/3 NBA Risk no LA/SEA leg, no stale GREEN (Charbonnet/Adams already dead). Dec 25 3:00 PM ET BUF@DEN lock (4:30 kickoff, gameday verified): official inactive list not yet posted in sources at 3:02 PM ET check; no carded player carries a designation — Shakir/Bryant/Nix GREENs stand, Moore YELLOW weakest, Cook Lab/All-Star GREEN stands. DEN Singleton/Cooper OUT; McGlinchey (ankle, full Thu est.) + Roach (illness DNP Wed/Thu) Q; BUF Rousseau Q knee but expected to play (BroncosWire), Durant/Jackson/Latu/Gaines OUT. QBs Allen/Nix verified, no MODEL INPUT FLAG. Slips unchanged on HR 12/25 11AM prices: suggested +1335, Lock Party +478. Q1 Reception rung-aware: Coleman 1.67 Q1 rec/g plausible 1.5 survivor, Waddle 1.0 0.5-only drop at 1.5. DNA audited: 1 Value (Shakir + in-play Vassell/Odunze legs), 0 Bando, 3 NBA Risk; no BUF@DEN leg beyond Shakir qualifies, Bryant/Nix/Moore excluded same-game independence. Edge honestly empty. Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands. | Dec 26 13:30 ET Hoops scout (8 games): Davis+George OUT (in play), Markkanen Q downgraded (Fantasy Lab), Caleb Wilson probable return (just-injured YELLOW cap), Patrick Williams OUT, questionable cluster annotated — no endorsed GREEN rows on slate, value board all RED, so no stale GREEN stands. Stale Dec 25 NBA entries removed.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
@@ -6457,12 +6538,9 @@
   "CLE @ BAL gate total 41.5 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
   "LAC @ MIA gate total 42.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
   "ARI @ NO gate total 45.5 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "ARI @ NO gate spread 6.5 from HR 12/26 cache (slate 6.0) — Gate-1 on fresh spread.",
   "NE @ NYJ gate total 41.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
   "CAR @ PIT gate total 43.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "CAR @ PIT gate spread -2.5 from HR 12/26 cache (slate -3.0) — Gate-1 on fresh spread.",
   "TEN @ LV gate total 52.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "TEN @ LV gate spread 3.0 from HR 12/26 cache (slate 2.5) — Gate-1 on fresh spread.",
   "SF @ KC gate total 47.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
   "JAX @ DAL gate total 55.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
   "NYG @ DET gate total 50.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
@@ -6476,7 +6554,10 @@
   "CLE: pipeline QB Deshaun Watson → verified starter Sanders QB1 on Dec 22 depth chart.",
   "MIA: pipeline QB Kyle McCord → verified starter Willis returned W15, McCord QB2; Willis groin Q on some reports.",
   "Schedule cache had both Sun 1 PM; corrected in schedules parquet before re-run so Sat window/dashboard/Q1 buckets are right.",
-  "TNF LOCK MODEL INPUT FLAG: Goedert active but not in model — Stowers/Ertz TE volume overstated, downgraded; Goedert just-returned strong YELLOW max; numbers not re-run (no manual override)."
+  "TNF LOCK MODEL INPUT FLAG: Goedert active but not in model — Stowers/Ertz TE volume overstated, downgraded; Goedert just-returned strong YELLOW max; numbers not re-run (no manual override).",
+  "SAT PRIMER MODEL INPUT FLAG: Miller RB3 (2.5 touches/g) downgraded stay-away; Robinson not carded, no fabricated fair_p. Pitts no designation but Jones QB uncertainty.",
+  "SAT PRIMER: Allgeier downgraded one light, slip annotated adjusted. Numbers not re-run.",
+  "SAT PRIMER: conditional removed, just-returned cap (no GREEN anchor). Hunter out would soften Lamb/Pickens — annotate only."
  ],
  "gameDates": {
   "ARI @ NO": "2026-12-27",
@@ -6653,9 +6734,9 @@
      "CIN def depleted LB/S — Taylor/Warren path."
     ],
     "game": "CIN @ IND",
-    "headline": "LOCK 3:00 PM ET: CIN -9, total 54.0 (HR Dec 26 11 AM). Chase Brown EXPECTED TO PLAY (Rapoport ~2:17 PM ET) — just-injured YELLOW cap, still off slip; official inactives not yet posted in sources at 3:04 PM check, no carded leg designated. Slip unchanged: Taylor/Warren/Richardson volume + Chase o5.5 YELLOW weakest.",
+    "headline": "CORRECTION 6:30 PM ET: Chase Brown officially INACTIVE (Bengals list posted 3:04 PM ET) — Rapoport expected-play report at 3:00 PM lock was wrong; he was kept off slip/Q1-capped, so no leg changes. CIN -9, total 54.0. Slip was Taylor/Warren/Richardson + Chase o5.5 YELLOW weakest.",
     "injuries": [
-     "CIN LOCK: Chase Brown (ankle, QUESTIONABLE, full Thu) EXPECTED TO PLAY per Rapoport ~2:17 PM ET — strong YELLOW cap max, excluded from slip (workload risk); Perine cleared no designation. Burrow ribs limited, NO designation — cleared, no MODEL INPUT FLAG (Burrow/Richardson verified). Bozeman/Johnson OUT, Dugger IR; Allen (rest)/Burks/Young questionable. Official inactive list not yet posted in sources at 3:04 PM ET check.",
+     "CIN CORRECTION: Chase Brown (ankle) officially INACTIVE per Bengals list posted Sat Dec 26 3:04 PM ET (Allen/Burks active, Young inactive) — supersedes 3:00 PM expected-play note. He was excluded from slip, so no rebuild. Burrow no designation.",
      "IND LOCK: Walley OUT concussion; Davis-Gaither activated, designation lifted; Pierce/CJ Allen/Stewart/Gardner IR. Taylor/Warren/Richardson no designation."
     ],
     "kickoff": "Sat Dec 26 · 4:30 PM ET · NFL Network",
@@ -6701,7 +6782,7 @@
      }
     ],
     "q1": [
-     "Q1 CIN favored ~-3.5, total 11.5 (HR Dec 26). Q1 Reception rung-aware LOCK: Chase (2.21 Q1 rec/g, 12/14, L5 4/5) plausible 1.5 survivor; Higgins (1.25/g) 0.5-only leaning; Chase Brown expected active but just-injured YELLOW + 0.93 Q1 rec/g = 0.5-only, drop at 1.5. Player specials app-only, no fair_p. Q1 TD stay away."
+     "Q1 Reception CORRECTION: Chase Brown officially INACTIVE — remove from board; Chase (2.21/g) was the 1.5-plausible leg, Higgins (1.25/g) 0.5-only. App-only, no fair_p."
     ],
     "qbCompare": [
      {
@@ -6790,10 +6871,10 @@
      "MIN edge thin (Van Noy out, Van Ginkel IR) — Daniels time, Diggs path."
     ],
     "game": "WAS @ MIN",
-    "headline": "MIN -7, total 43.0 (HR Dec 26 11 AM), kickoff 8:00 PM ET verified. Low-total favorite script: Hockenson/Jefferson/Cousins volume, Diggs alt-down. High-conviction list below, never padded.",
+    "headline": "LOCK 6:30 PM ET: MIN -7, total 43.0 (HR Dec 26 11 AM), kickoff 8:00 PM ET verified, gameday 2026-12-26. No carded leg designated — Diggs/Hockenson cleared off report, Daniels/Cousins verified, no MODEL INPUT FLAG; official inactives not yet posted in sources at 6:35 PM check (Luvu/Pierre QUESTIONABLE defense only). Slip unchanged Hockenson/Cousins/Diggs alt-down/Jefferson YELLOW weakest.",
     "injuries": [
-     "WAS: Burks/Omenihu/Martin OUT; Luvu QUESTIONABLE ankle/hand; Diggs knee/foot limited, NO designation (just-injured caution, alt-down only); Daniels full all week.",
-     "MIN: Oliver/Van Noy OUT; Pierre QUESTIONABLE concussion (full Thu); Hockenson/Jones no designation. Verify inactives ~6:30 PM ET."
+     "WAS LOCK: Burks/Omenihu/Martin OUT; Luvu QUESTIONABLE ankle/hand (official list pending in sources 6:35 PM); Diggs knee/foot limited but NO designation, will play — just-injured caution, alt-down o3.5 only, YELLOW; Daniels full all week, no designation, verified starter.",
+     "MIN LOCK: Oliver/Van Noy OUT (Oliver IR designated-return, not activated); Pierre QUESTIONABLE concussion full Thu (official list pending); Hockenson chest limited early, NO designation, will play; Jefferson/Cousins/Jones clean. Cousins verified starter, no MODEL INPUT FLAG."
     ],
     "kickoff": "Sat Dec 26 · 8:00 PM ET · NFL Network",
     "market": {
@@ -6838,7 +6919,7 @@
      }
     ],
     "q1": [
-     "Q1 total 7.5, MIN -1.5 (HR Dec 26). Q1 Reception rung-aware: Jefferson (1.54 Q1 rec/g, 11/13, L5 5/5) and Chase-game aside, Jefferson is the Saturday 1.5-plausible leg; Hockenson (1.15/g, 11/13) 0.5-leaning, borderline 1.5. App-only rung, no fair_p. Q1 TD stay away."
+     "Q1 total 7.5, MIN -1.5 (HR Dec 26). Q1 Reception rung-aware LOCK 6:30 PM: Jefferson (1.54 Q1 rec/g, 11/13, L5 5/5) plausible 1.5 survivor; Hockenson (1.15/g, 11/13, L5 4/5) 0.5-leaning, borderline/drop at 1.5; Addison swap (1.00/g) 0.5-only. Diggs not on Saturday Q1 board. App-only rung, no fair_p. Q1 TD stay away."
     ],
     "qbCompare": [
      {
@@ -6854,7 +6935,7 @@
     ],
     "slip": {
      "combined": null,
-     "correlation": "Cousins/Jefferson/Hockenson same passing tree positive; Diggs needs WAS chase volume compatible with MIN lead. Kill: Diggs inactive/limited, Cousins out, Hockenson designation change.",
+     "correlation": "Cousins/Jefferson/Hockenson same passing tree positive; Diggs needs WAS chase volume compatible with MIN lead. Kill: Diggs snap-limited despite no designation, Cousins out. Lock check: none triggered.",
      "legs": [
       {
        "light": "GREEN",
@@ -6893,7 +6974,7 @@
        "team": "MIN"
       }
      ],
-     "note": "Naive combined verify in app; HR Dec 25 stale. Analysis only.",
+     "note": "LOCK 6:30 PM ET: legs unchanged, no carded designation, official inactives pending in sources (Luvu/Pierre Q defense only — either outcome does not rebuild slip; Pierre out helps Diggs, Luvu out helps MIN pass tree). Naive combined verify in app (SGP shading); HR Dec 26 11 AM pull. Analysis only.",
      "title": "Suggested slip — 4 legs volume",
      "weakest": "Jefferson o5.5 -300 price-dead; Diggs injury/workload second risk."
     },
@@ -6901,7 +6982,7 @@
     "weather": "Dome — no weather factor."
    }
   ],
-  "note": "Saturday Week 16 — CIN@IND LOCKED 3:00 PM ET Dec 26 (Brown expected play, YELLOW cap off slip; official inactives not yet in sources 3:04 PM, no carded leg designated; slip unchanged). WAS@MIN recheck 6:30 PM ET lock. CIN -9 correction stands. Analysis only, game model withheld.",
+  "note": "Saturday Week 16 — WAS@MIN LOCKED 6:30 PM ET Dec 26 (8:00 PM kickoff, gameday verified; no carded leg designated, Diggs/Hockenson cleared, official inactives pending in sources 6:35 PM, Luvu/Pierre Q defense only; slip unchanged). CIN@IND correction: Chase Brown officially INACTIVE (was kept off slip). Analysis only, game model withheld.",
   "title": "Saturday Week 16 — Dec 26, 2026"
  },
  "ice": {
@@ -6990,8 +7071,8 @@
     "note": "",
     "oppDefWorst": 21,
     "oppGA": 21,
-    "oppGoalie": "Carter Hart",
-    "oppGoalieSv": null,
+    "oppGoalie": "Adin Hill",
+    "oppGoalieSv": 0.871,
     "oppSoft": false,
     "player": "Macklin Celebrini",
     "sog7": 2.57,
@@ -7420,6 +7501,9 @@
    },
    {
     "adj": 0.76,
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.559,
     "fire": true,
     "flag": "",
@@ -7495,8 +7579,8 @@
     "light": "YELLOW",
     "oppDef": "—",
     "oppGA": 21,
-    "oppGoalie": "Carter Hart",
-    "oppGoalieSv": null,
+    "oppGoalie": "Adin Hill",
+    "oppGoalieSv": 0.871,
     "oppSoft": false,
     "player": "Macklin Celebrini",
     "price": "+116",
@@ -7624,7 +7708,8 @@
    {
     "adj": 0.73,
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.552,
     "fire": false,
@@ -7970,7 +8055,7 @@
     "goalies": [
      {
       "name": "Leevi Merilainen",
-      "status": "expected",
+      "status": "confirmed",
       "team": "VAN"
      },
      {
@@ -8016,7 +8101,7 @@
      },
      {
       "name": "Anton Forsberg",
-      "status": "expected",
+      "status": "confirmed",
       "team": "LAK"
      }
     ],
@@ -8051,13 +8136,13 @@
     ],
     "goalies": [
      {
-      "name": "Carter Hart",
+      "name": "Adin Hill",
       "status": "expected",
       "team": "VGK"
      },
      {
       "name": "Alex Nedeljkovic",
-      "status": "expected",
+      "status": "confirmed",
       "team": "SJS"
      }
     ],
@@ -8847,6 +8932,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.33,
     "fire": false,
     "flag": "",
@@ -8922,8 +9010,8 @@
     "light": "YELLOW",
     "oppDef": "—",
     "oppGA": 21,
-    "oppGoalie": "Carter Hart",
-    "oppGoalieSv": null,
+    "oppGoalie": "Adin Hill",
+    "oppGoalieSv": 0.871,
     "oppSoft": false,
     "player": "Macklin Celebrini",
     "price": "+265",
@@ -8959,6 +9047,9 @@
     "vol": "MEDIUM"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.329,
     "fire": false,
     "flag": "",
@@ -8986,6 +9077,9 @@
     "vol": "MEDIUM"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.329,
     "fire": false,
     "flag": "",
@@ -9260,7 +9354,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.294,
     "fire": false,
@@ -9401,10 +9496,11 @@
    }
   ],
   "lockNotes": [
+   "10:31 PM ET lock: Adam Fantilli (CBJ) newly OUT — excluded everywhere.",
    "Adam Fantilli (CBJ) returning after the scout had him day-to-day.",
    "Kevin Fiala (LAK) returning after the scout had him day-to-day.",
    "Evgeni Malkin (PIT) is a game-time decision.",
-   "A. Vasilevskiy (TBL), Michal Postava (DET) and Juuse Saros (NSH) still expected-only in net — not confirmed."
+   "A. Vasilevskiy (TBL), Michal Postava (DET), Juuse Saros (NSH), Karel Vejmelka (UTA) and Adin Hill (VGK) still expected-only in net — not confirmed."
   ],
   "longshots": [
    {
@@ -9456,7 +9552,7 @@
     "goals": 12,
     "gp": 35,
     "ha": "A",
-    "inPlay": false,
+    "inPlay": true,
     "l10": 5,
     "l10a": 1,
     "l10g": 5,
@@ -10020,17 +10116,17 @@
     }
    ],
    "games": {
-    "CBJ@WSH": "FUT",
-    "DET@NSH": "FUT",
-    "NJD@BUF": "FUT",
-    "NYI@BOS": "FUT",
-    "PIT@CAR": "FUT",
-    "TBL@FLA": "FUT",
-    "TOR@MTL": "FUT",
-    "UTA@LAK": "FUT",
-    "VAN@CGY": "FUT",
-    "VGK@SJS": "FUT",
-    "WPG@MIN": "FUT"
+    "CBJ@WSH": "LIVE",
+    "DET@NSH": "FINAL",
+    "NJD@BUF": "OFF",
+    "NYI@BOS": "FINAL",
+    "PIT@CAR": "FINAL",
+    "TBL@FLA": "OFF",
+    "TOR@MTL": "FINAL",
+    "UTA@LAK": "PRE",
+    "VAN@CGY": "PRE",
+    "VGK@SJS": "PRE",
+    "WPG@MIN": "FINAL"
    },
    "pullBooks": [
     "Hard Rock",
@@ -10080,7 +10176,7 @@
      "g": "CBJ@WSH",
      "goals": 12,
      "gp": 35,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 5,
      "light": "GREEN",
      "note": "G 12 · GP 35 · scored in 29% of games · L10 5 · 2.80 SOG/gm (≥2 SOG in 80% of games) · sh 12.2% · +265 Pinnacle (Dec 26 pull)",
@@ -10290,7 +10386,7 @@
      "g": "CBJ@WSH",
      "goals": 9,
      "gp": 35,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "Defenseman — G 9 · GP 35 · scored in 26% of games · L10 3 · 3.29 SOG/gm (≥2 SOG in 77% of games) · sh 7.8% · +260 Hard Rock (Dec 26 pull)",
@@ -10476,7 +10572,7 @@
   "meta": {
    "cardStatus": "Dec 26 deep scout loaded · 11 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 9:32 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 12:50 AM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Dec 26, 2026 — 11-game slate"
   },
   "outs": [
@@ -10509,6 +10605,11 @@
     "note": "OUT (scout pass)",
     "player": "Jake DeBrusk",
     "team": "VAN"
+   },
+   {
+    "note": "OUT — newly out at the 10:31 PM ET lock",
+    "player": "Adam Fantilli",
+    "team": "CBJ"
    }
   ],
   "pointsLeaders": {
@@ -12723,7 +12824,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.51,
     "flag": "",
@@ -12755,7 +12857,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.253,
     "flag": "",
@@ -12787,7 +12890,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.552,
     "flag": "",
@@ -12851,7 +12955,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.662,
     "flag": "",
@@ -12915,7 +13020,8 @@
    },
    {
     "cautions": [
-     "⚠️ vs confirmed Logan Thompson (0.912 sv%)"
+     "⚠️ vs confirmed Logan Thompson (0.912 sv%)",
+     "⚠️ Adam Fantilli OUT flag"
     ],
     "fair": 0.642,
     "flag": "",
@@ -13190,6 +13296,9 @@
     "vol": "MEDIUM"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.582,
     "flag": "",
     "g": "UTA @ LAK",
@@ -13219,6 +13328,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.563,
     "flag": "",
     "g": "UTA @ LAK",
@@ -13335,6 +13447,9 @@
     "vol": "HIGH"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.559,
     "flag": "",
     "g": "UTA @ LAK",
@@ -13364,6 +13479,9 @@
     "vol": "MEDIUM"
    },
    {
+    "cautions": [
+     "⚠️ vs confirmed Anton Forsberg (0.910 sv%)"
+    ],
     "fair": 0.462,
     "flag": "",
     "g": "UTA @ LAK",
@@ -13528,8 +13646,8 @@
     "note": "0.82 adj. assists/game on PP/unit role (team GE 2.9)",
     "oppDef": "—",
     "oppGA": 21,
-    "oppGoalie": "Carter Hart",
-    "oppGoalieSv": null,
+    "oppGoalie": "Adin Hill",
+    "oppGoalieSv": 0.871,
     "oppSoft": false,
     "player": "Macklin Celebrini",
     "price": "+116",
@@ -13557,8 +13675,8 @@
     "note": "1.9 adj. SOG vs 1.5 line on grind pace [alt-down from 1.5 line @ fair_p 0.569] [book-line floor: lead moved from o0.5 to o1.5 — o0.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 21,
-    "oppGoalie": "Carter Hart",
-    "oppGoalieSv": null,
+    "oppGoalie": "Adin Hill",
+    "oppGoalieSv": 0.871,
     "oppSoft": false,
     "player": "Tyler Toffoli",
     "price": "+115",
@@ -13662,40 +13780,160 @@
     "label": "NFL",
     "rows": [
      {
-      "affects": "CIN props / Q1 board (0.5-only) Adjustment applied in this push: Expected to play (Rapoport ~2:17 PM ET); strong YELLOW max, excluded from slip, Q1 Reception 0.5-only drop at 1.5; official inactives pending in sources 3:04 PM.",
-      "answer": "Kickoff 4:30 PM ET",
-      "changed": "YELLOW cap, kept off slip; slip unchanged",
-      "detail": "Full Thu; official inactives not yet in sources 3:04 PM; Burrow no designation",
+      "affects": "TEN props / SSA slip / Q1 Adjustment applied in this push: Removed.",
+      "answer": "Lock Sun ~2:45 PM ET",
+      "changed": "Slip rebuilt Bowers+Helm; Dike removed everywhere",
+      "detail": "Dike rec o4.5 0.920 + slip leg dead; Tate OUT, Mayer OUT, Crosby Q DNP all week, Bowers clear",
+      "game": "TEN@LV Sun 4:05 PM ET",
+      "player": "Chimere Dike — MODEL INPUT FLAG",
+      "status": "SEASON IR (shoulder, Dec 5) — pipeline carded him",
+      "team": "TEN"
+     },
+     {
+      "affects": "ATL/TB props / Q1 Adjustment applied in this push: ATL QB pass props suppressed; skill numbers not re-priced.",
+      "answer": "Lock Sun 11:30 AM ET",
+      "changed": "Miller downgraded stay-away; Pitts annotated QB-risk",
+      "detail": "Brian Robinson Jr. bulk RB (J.Miller card overstated); Bucky Irving + Winfield OUT TB; Pitts no designation",
+      "game": "TB@ATL Sun 1:00 PM ET",
+      "player": "Bijan Robinson / Drake London OUT; Daniel Jones starts",
+      "status": "OUT / OUT; Jones elevated Sat, first ATL start",
+      "team": "ATL"
+     },
+     {
+      "affects": "PIT/CAR props / Q1 Adjustment applied in this push: PIT QB pass props suppressed; skill downgrade.",
+      "answer": "Lock Sun 11:30 AM ET",
+      "changed": "Freiermuth dead rows removed",
+      "detail": "Waller doubtful, Coker Q; Young clear; Washington TE1 not carded",
+      "game": "CAR@PIT Sun 1:00 PM ET",
+      "player": "Pat Freiermuth OUT Sat; Will Howard debut",
+      "status": "Freiermuth Q->OUT Sat; Rudolph OUT; Boswell/Herbig cleared",
+      "team": "PIT"
+     },
+     {
+      "affects": "NE/NYJ props / slip / Q1 Adjustment applied in this push: DOWNGRADE one light / strong-YELLOW cap: questionable star assumed limited for slip construction. Best-available NE@NYJ slip rebuild: B.Allen rush_yds o64.5 + H.Henry rec o4.5 (alt-down reference, price-needed only); Stevenson variant only if active + full warmup at lock. Christian Gonzalez added Q Sat (illness) — Geno/Wilson directionally softer, numbers not re-run..",
+      "answer": "Inactives Sun 11:30 AM ET",
+      "changed": "Slip rebuilt Allen+Henry; Stevenson YELLOW cap",
+      "detail": "DeVito expected start (Pelissero); Geno Smith NYJ; Ruckert/Parham/Bailey Q",
+      "game": "NE@NYJ Sun 1:00 PM ET",
+      "player": "Tommy DeVito / Rhamondre Stevenson Q",
+      "status": "QUESTIONABLE optimistic; Maye/Henderson OUT; Gonzalez Q added Sat",
+      "team": "NE"
+     },
+     {
+      "affects": "SNF props / Q1 Adjustment applied in this push: Re-run with Lawrence; just-injured cap until cleared.",
+      "answer": "Inactives Sun 6:50 PM ET",
+      "changed": "Conditional removed, just-returned cap; Lamb/Pickens annotate",
+      "detail": "Allen/Durfee OUT; Goodson activated Q, Ogbonnia Q DAL; Dak starts",
+      "game": "JAX@DAL Sun 8:20 PM ET",
+      "player": "Trevor Lawrence cleared; Travis Hunter Q",
+      "status": "Lawrence cleared protocol, starts; Hunter Q thumb GTD",
+      "team": "JAX"
+     },
+     {
+      "affects": "SF/KC props / Q1",
+      "answer": "Lock Sun ~2:45 PM ET",
+      "changed": "Q1 afternoon board rebuilt (was dead)",
+      "detail": "Lenoir/Puni OUT, Greenlaw Q; Kittle/McCaffrey absorb",
+      "game": "SF@KC Sun 4:25 PM ET",
+      "player": "Mike Evans / Deebo Samuel OUT; Guerendo OUT Sat",
+      "status": "OUT/OUT; Mahomes + Purdy start, Humphrey Q",
+      "team": "SF"
+     },
+     {
+      "affects": "CLE/BAL props / Q1",
+      "answer": "Lock Sun 11:30 AM ET",
+      "changed": "Annotate CLE pass softer, no re-price",
+      "detail": "Campbell/Hall OUT CLE; Quincy Williams cleared Sat; Judkins off report",
+      "game": "CLE@BAL Sun 1:00 PM ET",
+      "player": "BAL secondary: Wiggins/Hawkins OUT Sat",
+      "status": "Hamilton/Humphrey + 3 DBs Q; Sanders vs Brissett confirmed",
+      "team": "BAL"
+     },
+     {
+      "affects": "ARI props / slip Adjustment applied in this push: DOWNGRADE one light: Allgeier still bulk per LaFleur but Love (first game since W8, just-returned cap) + Knight split. Slip leg annotated adjusted, not clean GREEN. Numbers NOT re-run..",
+      "answer": "Lock Sun 11:30 AM ET",
+      "changed": "Allgeier downgraded one light",
+      "detail": "Allgeier bulk but capped; Ke'Shawn Williams Q",
+      "game": "ARI@NO Sun 1:00 PM ET",
+      "player": "Jeremiyah Love activated (pitch count)",
+      "status": "Love plays, snap count; Beck vs Rattler confirmed (Shough/Slovis OUT)",
+      "team": "ARI"
+     },
+     {
+      "affects": "LAC/MIA props",
+      "answer": "Lock Sun 11:30 AM ET",
+      "changed": "No upgrade Vidal/Njoku; Hampton/Johnston absorb",
+      "detail": "Herbert vs Willis confirmed; Gordon just-returned cap",
+      "game": "LAC@MIA Sun 1:00 PM ET",
+      "player": "Vidal Q uncertain / Njoku Q optimistic; Willis clear",
+      "status": "Harris/Henley OUT; Reagor OUT; Gordon/Wright cleared",
+      "team": "LAC/MIA"
+     },
+     {
+      "affects": "WAS/MIN props / Q1 board Adjustment applied in this push: Both off injury report, will play; Diggs stays alt-down YELLOW, Hockenson anchor stands; official inactives pending in sources 6:35 PM, Luvu/Pierre Q only.",
+      "answer": "Kickoff 8:00 PM ET",
+      "changed": "No carded leg designated; slip unchanged, no stale GREEN",
+      "detail": "Burks/Omenihu/Martin OUT; Oliver/Van Noy OUT; Daniels/Cousins verified, no MODEL INPUT FLAG",
+      "game": "WAS@MIN 8:00 PM ET",
+      "player": "Diggs/Hockenson cleared; Luvu/Pierre Q",
+      "status": "LOCK 6:30 PM — official inactives pending in sources 6:35 PM",
+      "team": "WAS/MIN"
+     },
+     {
+      "affects": "CIN props / Q1 board Adjustment applied in this push: Official Bengals inactives posted 3:04 PM ET: Brown inactive; no slip leg affected.",
+      "answer": "In play",
+      "changed": "Was kept off slip/Q1-capped — no leg rebuild; board row dead",
+      "detail": "Supersedes 3:00 PM Rapoport expected-play note; Allen/Burks active, Young inactive",
       "game": "CIN@IND 4:30 PM ET",
       "player": "Chase Brown",
-      "status": "QUESTIONABLE ankle — EXPECTED TO PLAY (Rapoport ~2:17 PM ET)",
+      "status": "OFFICIALLY INACTIVE (list posted 3:04 PM ET)",
       "team": "CIN"
-     },
-     {
-      "affects": "IND/CIN props",
-      "answer": "Kickoff 4:30 PM ET",
-      "changed": "No carded leg designated; DNA audited clean",
-      "detail": "Pierce/CJ Allen/Stewart/Gardner IR; Taylor/Warren/Richardson no designation",
-      "game": "CIN@IND 4:30 PM ET",
-      "player": "Walley OUT; Davis-Gaither cleared",
-      "status": "Walley OUT concussion",
-      "team": "IND"
-     },
-     {
-      "affects": "WAS/MIN props",
-      "answer": "Inactives 6:30 PM ET",
-      "changed": "Recheck at 6:30 PM lock",
-      "detail": "Oliver/Van Noy OUT, Pierre Q; Daniels/Cousins verified",
-      "game": "WAS@MIN 8:00 PM ET",
-      "player": "Burks/Omenihu/Martin OUT, Luvu Q; Diggs limited",
-      "status": "Preview — inactives ~6:30 PM ET",
-      "team": "WAS/MIN"
      }
     ]
    },
    "hockey": {
     "label": "NHL",
     "rows": [
+     {
+      "affects": "VGK ML / SJS props Adjustment applied in this push: Hill expected-only unconfirmed; Nedeljkovic CONFIRMED. Eichel GREEN assist annotated, not downgraded (opponent goalie as scouted); VGK ML YELLOW tempered until starter confirms; Celebrini YELLOW assist directionally helped. Numbers NOT re-run..",
+      "answer": "Puck drop / starter confirmation",
+      "changed": "VGK ML YELLOW tempered; Eichel GREEN assist stands annotated, numbers not re-run",
+      "detail": "Nedeljkovic (SJS) CONFIRMED vs projected Askarov; heat check silent",
+      "game": "VGK@SJS",
+      "player": "Adin Hill (VGK)",
+      "status": "EXPECTED — Hart -> Hill at lock, still unconfirmed",
+      "team": "VGK"
+     },
+     {
+      "affects": "UTA/LAK props Adjustment applied in this push: Removed.",
+      "answer": "Puck drop / starter confirmation",
+      "changed": "No GREEN in game; Keller YELLOW stands; Fiala YELLOW cap, not restored GREEN",
+      "detail": "Forsberg vs projected Kuemper as scouted; Fiala was excluded",
+      "game": "UTA@LAK",
+      "player": "Karel Vejmelka (UTA); Forsberg/Fiala (LAK)",
+      "status": "Vejmelka EXPECTED unconfirmed; Forsberg CONFIRMED; Fiala DTD flag cleared",
+      "team": "UTA/LAK"
+     },
+     {
+      "affects": "VAN/CGY props Adjustment applied in this push: Confirmed as scouted; CGY ML YELLOW stands; no GREEN/YELLOW props in game. Numbers NOT re-run..",
+      "answer": "Puck drop",
+      "changed": "No changes; CGY ML YELLOW stands, no GREEN/YELLOW props",
+      "detail": "Pettersson/DeBrusk OUT stand; Wolf confirmed CGY",
+      "game": "VAN@CGY",
+      "player": "Leevi Merilainen (VAN)",
+      "status": "CONFIRMED (vs projected Lankinen)",
+      "team": "VAN"
+     },
+     {
+      "affects": "CBJ props / Werenski assist Adjustment applied in this push: Ruled OUT at lock; Werenski/Nichushkin YELLOWs stand annotated (CBJ finishing thinner, assist read softer), numbers not re-run; Chychrun OUT as scouted; Greaves/Thompson unchanged.",
+      "answer": "Puck drop ~7PM ET",
+      "changed": "Already excluded; no GREEN in game, YELLOWs annotated",
+      "detail": "Chychrun OUT as scouted; Greaves/Thompson unchanged; heat check silent",
+      "game": "CBJ@WSH",
+      "player": "Adam Fantilli",
+      "status": "OUT at lock (was DTD gametime)",
+      "team": "CBJ"
+     },
      {
       "affects": "DET/NSH props Adjustment applied in this push: Still expected at lock, no change vs scout; numbers not re-run; confirm starters before trusting DET/NSH props.",
       "answer": "Puck drop / starter confirmation",
@@ -13731,10 +13969,10 @@
       "answer": "Lock pass",
       "changed": "Annotate only, no GREEN",
       "detail": "Assumed limited for slips; board pools exclude",
-      "game": "PIT@CAR, CBJ@WSH, UTA@LAK",
-      "player": "Malkin/Fantilli/Fiala",
+      "game": "PIT@CAR, UTA@LAK",
+      "player": "Malkin/Fiala",
       "status": "Day-to-day gametime",
-      "team": "PIT/CBJ/LAK"
+      "team": "PIT/LAK"
      },
      {
       "affects": "Opponent props",
@@ -13854,13 +14092,13 @@
     ]
    }
   },
-  "updatedAt": "2026-12-26T16:31:00-05:00"
+  "updatedAt": "2026-12-26T21:15:00-05:00"
  },
  "insurance": {
   "date": "2026-12-26",
   "games": [
    {
-    "alternate": "Alternate script: IND shortens it with Taylor + Richardson runs, Burrow ribs cap explosives, CIN wins ugly inside the number in a lower-possession game. LOCK 3:00 PM ET: Chase Brown expected active (YELLOW cap) — insurance thesis slightly weaker (CIN ground game healthier), legs unchanged, do not add.",
+    "alternate": "Alternate script: IND shortens it with Taylor + Richardson runs, Burrow ribs cap explosives, CIN wins ugly inside the number. CORRECTION 6:30 PM: Chase Brown officially INACTIVE — insurance thesis firmer than 3:00 PM note (CIN ground game thinner), legs unchanged.",
     "game": "CIN @ IND",
     "kickoff": "Sat Dec 26 · 4:30 PM ET",
     "legs": [
@@ -13883,10 +14121,10 @@
     "obvious": "Public/obvious: CIN -9 / ML -500, Over 54.0, Burrow O300.5, Chase O99.5/TD. IND secondary gutted (Sauce Gardner IR). CORRECTION Dec 26: CIN is the favorite — earlier Holiday card inverted the sign (IND -8); Insurance re-derived/repriced off HR Dec 26 11 AM pull.",
     "price": "naive product ~+625 (verify in app — SGP correlation pricing will differ; HR Dec 26 prices)",
     "slipTitle": "Insurance slip · CIN @ IND — battle script",
-    "weakest": "Weakest leg: game U52.5 — if CIN's passing detonates early vs the depleted secondary, total and dog cover can die together. Richardson U189.5 fights his 256 model mean (trailing volume) — it only pays in the IND ball-control script, which is the insurance thesis. Correlation: all three legs are the same battle script; size accordingly. Kill condition: Brown full workload (expected active at lock) and CIN scores TDs on first two drives — insurance thesis dead, do not chase."
+    "weakest": "Weakest leg: game U52.5 — if CIN's passing detonates early vs depleted secondary, total and dog cover die together. Richardson U189.5 fights his 256 model mean — only pays in IND ball-control script. Correlation: all three legs same battle script. Kill: CIN TDs on first two drives. (Brown inactive correction noted 6:30 PM.)"
    },
    {
-    "alternate": "Alternate script: Cousins turnover/sack game (INT every MIN start, sacked 7x last week), field-position battle, Daniels' legs keep WAS inside the number without WAS scoring much. WAS without Tunsil (IR) and McLaurin (IR).",
+    "alternate": "Alternate script: Cousins turnover/sack game, field-position battle, Daniels' legs keep WAS inside the number without WAS scoring much. WAS without Tunsil (IR) and McLaurin (IR). LOCK 6:30 PM ET: Diggs/Hockenson cleared, Luvu/Pierre Q pending official list — legs unchanged, do not add.",
     "game": "WAS @ MIN",
     "kickoff": "Sat Dec 26 · 8:00 PM ET",
     "legs": [
@@ -14225,6 +14463,20 @@
   ],
   [
    "Receiver",
+   "G. Pickens",
+   "DAL",
+   "JAX @ DAL",
+   "SNF",
+   "rec yards",
+   54.5,
+   0.636,
+   68.5,
+   0,
+   "Opp pass 🛡️#7 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 26.8% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
+   -240
+  ],
+  [
+   "Receiver",
    "R. Virgil",
    "ARI",
    "ARI @ NO",
@@ -14306,29 +14558,18 @@
    0,
    "Opp pass #17 · mean/line 1.36 · dog side — garbage-time volume only · ⚠️ Caution: projected for 26.1% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
    -145
-  ],
-  [
-   "Receiver",
-   "G. Pickens",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "receptions",
-   4.5,
-   0.727,
-   5.5,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.36 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 26.8% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -200
   ]
  ],
  "meta": {
-  "buildNumber": 972,
+  "buildNumber": 978,
   "dynamicAdjustments": {
    "applied": [
+    "annotate:Stefon Diggs / T.J. Hockenson (injuryWatch,q1,q1ReceptionBoard)",
+    "downgrade:Chase Brown (injuryWatch,q1ReceptionBoard)",
+    "annotate:Adam Fantilli (CBJ) (dna,injuryWatch)",
     "annotate:Michal Postava (DET) / Juuse Saros (NSH) (injuryWatch)",
     "annotate:Andrei Vasilevskiy (TBL) (injuryWatch)",
-    "downgrade:Chase Brown (injuryWatch,q1ReceptionBoard)",
+    "downgrade:Chase Brown (q1ReceptionBoard)",
     "annotate:Virgil van Dijk / Liverpool back line (injuryWatch)",
     "annotate:Barcola / Gakpo / Wirtz (Liverpool attack) (injuryWatch)",
     "annotate:Ellery Balcombe / Brentford GK (injuryWatch)",
@@ -14337,35 +14578,46 @@
     "downgrade:Alysson (Aston Villa) (injuryWatch)",
     "downgrade:Joe Mixon / Emanuel Wilson (dna)",
     "annotate:Myles Garrett (dna)",
-    "downgrade:Daniel Jones / Andy Dalton (dna)",
-    "downgrade:Will Howard / Mason Rudolph (dna)",
-    "downgrade:Trevor Lawrence (dna)",
+    "downgrade:Daniel Jones / Andy Dalton (dna,injuryWatch)",
+    "downgrade:Will Howard / Mason Rudolph (dna,injuryWatch)",
+    "downgrade:Trevor Lawrence (dna,injuryWatch)",
     "downgrade:Amon-Ra St. Brown (q1ReceptionBoard)",
-    "downgrade:Drake London / Bijan Robinson (dna,q1)",
-    "downgrade:Davante Adams (dna)",
+    "downgrade:Drake London / Bijan Robinson (dna)",
+    "downgrade:Davante Adams (dna,injuryWatch)",
     "downgrade:Alex Singleton / Jonathon Cooper / Greg Rousseau (dna,nba)",
     "annotate:Erling Haaland (daily,injuryWatch)",
     "annotate:Yoane Wissa / Dan Burn (injuryWatch)",
     "downgrade:Lauri Markkanen (UTA) (nba)",
     "annotate:Evgeni Malkin (PIT) / Adam Fantilli (CBJ) / Kevin Fiala (LAK) (dna)",
-    "annotate:Erling Haaland (Man City) (daily)"
+    "annotate:Erling Haaland (Man City) (daily)",
+    "annotate:Adin Hill / Carter Hart (VGK) (injuryWatch)",
+    "annotate:Leevi Merilainen (VAN) (injuryWatch)",
+    "downgrade:Jam Miller (ATL) / Brian Robinson Jr. (dna)",
+    "downgrade:Pat Freiermuth (PIT) (dna)",
+    "downgrade:Rhamondre Stevenson / Tommy DeVito (NE) (dna,injuryWatch)",
+    "downgrade:Tyler Allgeier / Jeremiyah Love (ARI) (dna,injuryWatch)",
+    "annotate:Trevor Lawrence (JAX) / Travis Hunter (dna)",
+    "annotate:Baltimore secondary (Wiggins/Hawkins OUT Sat) (q1ReceptionBoard)",
+    "annotate:Kimani Vidal / David Njoku (LAC) (dna)",
+    "annotate:Darren Waller / Jalen Coker (CAR) (dna)",
+    "annotate:Maxx Crosby (LV) / Isaac Guerendo (SF) (allstar,q1ReceptionBoard)"
    ],
    "date": "2026-12-26",
-   "summary": "Dec 26 16:31 ET Ice lock (6 games NYI@BOS/NJD@BUF/TOR@MTL/PIT@CAR/DET@NSH/WPG@MIN): DET@NSH CHANGES — Michal Postava (DET, vs projected John Gibson) and Juuse Saros (NSH) both still EXPECTED/unconfirmed at lock; other 5 confirmed no changes, no key skater newly out, no goalie change vs scout. No GREEN carded in DET@NSH, annotate only, numbers not re-run. Heat check: TOR@MTL TRAP RISK (model-vs-market gap +0.7, Demidov OUT; Suzuki/Hutson/Marchenko GREENs annotated, not downgraded — candidate flag not a gate), PIT@CAR CONFIRMED ACTION (expectancy 6.7 vs market 6.5, Silovs confirmed, Kochetkov expected-only). Dec 26 15:31 ET Ice lock TBL@FLA: Vasilevskiy still EXPECTED/unconfirmed at lock (NEW ROSTER FLAG), Markstrom confirmed FLA. No goalie change vs scout, no key skater newly out. GREEN ML TBL + Kucherov/Hagel GREENs stand annotated (scout already priced Vasilevskiy as expected-only; numbers not re-run); ML confidence tempered until starter confirms. Heat check TBL@FLA printed nothing. Dec 26 15:04 ET Grid Iron lock CIN@IND (4:30 PM ET, gameday verified): Chase Brown expected to play (Rapoport ~2:17 PM) — just-injured YELLOW cap, kept off slip/Q1 0.5-only; official inactives not yet posted in sources, no carded leg (Taylor/Warren/Richardson/Chase) designated, Burrow/Richardson verified no MODEL INPUT FLAG. Slip unchanged Taylor att o14.5/Warren rec o4.5/Richardson pass o201.5/Chase rec o5.5 YELLOW weakest; Insurance legs unchanged (thesis slightly weaker); Top10/All-Star/Edge/DNA Today audited — no CIN@IND legs, no stale GREEN; Injury Watch football refreshed from Christmas rows to today's games. Dec 26 14:04 ET Soccer lineup lock Newcastle vs Man City (3:00 PM ET): Haaland STARTS - 🔥 scorer XI-conditional now live; Burn fit/captains (major doubt cleared), Dedic bench only, Wissa suspended as scouted, Fernandez-Pardo leads, Barnes starts, Hornicek GK confirmed (saves HIGH named), Donnarumma City GK, Semenyo/Bouaddi in, Ndiaye/Cherki/Foden bench, Kovacic absent. City win LEAN + Over 2.5 LEAN + BTTS LEAN YES stand; Burn fit mildly tempers margin, no win-by-2 carded, no STRONG created. Dec 26 13:20 ET Ice scout (11 games): OUT Horvat/Demidov/Vilardi/Chychrun/Pettersson/DeBrusk excluded, DTD Malkin/Fantilli/Fiala gametime (board pools exclude), goalies Varlamov/DiPietro/Hellebuyck/Wallstedt/Stolarz/Markstrom/Dobes/Silovs/Thompson/Wolf confirmed, others expected-only. GREENs Kucherov/Hagel/Suzuki/Hutson/Marchenko/Q.Hughes/Eichel assists+SOG, ML GREEN TBL only. No stale GREEN. Dec 26 11:34 ET Soccer lineup lock Hull vs Liverpool (12:30 PM ET): van Dijk OUT not in squad, Gravenberch out, Araujo suspended; NEW Barcola + Gakpo absent, Wirtz benched - Munoz/Ngumoha wings, Szoboszlai No.10, Gomez-Jacquet CB, Isak starts; Hull Tzolakis GK confirmed, McBurnie/Coyle out, Giles absent. Liverpool win LEAN softer, win-by-2 weak LEAN softer, 1-1 draw watch firmer, BTTS LEAN YES weak + Over 2.5 LEAN stand, Hull GK saves HIGH stands. No STRONG created. Dec 26 09:04 ET Soccer lineup lock 10AM wave: Brentford GK Balcombe PL debut starts (not predicted Valdimarsson) - BTTS/Over LEANs firmer, Brentford win LEAN softer defensively; Le Fee absent, Ballard/Isidor bench - Everton weak LEAN/Under stand; Fulham Smith Rowe/Garcia bench, Brighton unchanged - Brighton LEAN firmer; Williams-Barnett starts, Marmoush absent, Scott starts - Spurs-Bournemouth COIN FLIP stands. No STRONG/tier upgrade, analyst tiers verbatim. Dec 26 06:34 ET Soccer lineup lock Aston Villa vs Leeds (7:30 AM ET): Alysson OUT knock - scorer read killed/unrated, Buendia starts, Mings over Torres; Leeds Stach/Gudmundsson out, Okafor bench only. Under 2.5 LEAN + BTTS LEAN NO firmer, side COIN FLIP stands, no tier upgrade. Dec 26 5:00 AM ET Soccer Boxing Day scout (7 PL games): Haaland rest-risk flagged by Maresca - 🔥 scorer + Man City LEAN XI-conditional, unrated if rested; van Dijk doubtful/Araujo suspended - Liverpool capped LEAN at Hull; Wissa suspended/Burn major doubt (Newcastle); Sunderland decimated (Xhaka/Ballard/Brobbey out) - Everton weak LEAN rests on it; Kelleher suspended (Brentford). No STRONG moneyline/BTTS carded; no stale tier carried. Dec 25 6:45 PM ET LA@SEA lock (8:15 kickoff FOX Lumen, gameday verified): official inactives not yet posted in sources; Charbonnet/Adams/Speights/Jobe/Neal OUT, Garrett Q expected to play, Charles Q, Stafford/Darnold verified no MODEL INPUT FLAG. MATERIAL: Joe Mixon officially elevated Fri, reported starter (PFT/NBC) — Wilson lead assumption dead, Wilson o39.5 leg REMOVED from suggested slip, rebuilt Corum o64.5/JSN o79.5/Mumpfield o2.5/Stafford comp o17.5 = +351 naive, no leg clears +20%, weakest Mumpfield/Stafford correlation. Lock Party +477 unchanged (no Wilson). Q1 Reception rung-aware: JSN 1.43/g strong 0.5 marginal 1.5, K.Williams 0.93/g 0.5-only. Audit incl DNA: Top10 no LA/SEA row, Lab JSN YELLOW, All-Star JSN neither, gates SEA -3.5/39 Gate-1 fail, Edge empty, DNA 1 Value/0 Bando/3 NBA Risk no LA/SEA leg, no stale GREEN (Charbonnet/Adams already dead). Dec 25 3:00 PM ET BUF@DEN lock (4:30 kickoff, gameday verified): official inactive list not yet posted in sources at 3:02 PM ET check; no carded player carries a designation — Shakir/Bryant/Nix GREENs stand, Moore YELLOW weakest, Cook Lab/All-Star GREEN stands. DEN Singleton/Cooper OUT; McGlinchey (ankle, full Thu est.) + Roach (illness DNP Wed/Thu) Q; BUF Rousseau Q knee but expected to play (BroncosWire), Durant/Jackson/Latu/Gaines OUT. QBs Allen/Nix verified, no MODEL INPUT FLAG. Slips unchanged on HR 12/25 11AM prices: suggested +1335, Lock Party +478. Q1 Reception rung-aware: Coleman 1.67 Q1 rec/g plausible 1.5 survivor, Waddle 1.0 0.5-only drop at 1.5. DNA audited: 1 Value (Shakir + in-play Vassell/Odunze legs), 0 Bando, 3 NBA Risk; no BUF@DEN leg beyond Shakir qualifies, Bryant/Nix/Moore excluded same-game independence. Edge honestly empty. Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands. | Dec 26 13:30 ET Hoops scout (8 games): Davis+George OUT (in play), Markkanen Q downgraded (Fantasy Lab), Caleb Wilson probable return (just-injured YELLOW cap), Patrick Williams OUT, questionable cluster annotated — no endorsed GREEN rows on slate, value board all RED, so no stale GREEN stands. Stale Dec 25 NBA entries removed.",
-   "updatedAt": "2026-12-26T16:31:00-05:00"
+   "summary": "Dec 26 21:15 ET Grid Iron Saturday-night Sunday primer (W16, 9 Sunday games): MODEL INPUT FLAGs — Chimere Dike season IR but carded 0.920 + in TEN@LV slip (DEAD, rebuilt Bowers+Helm); Jam Miller carded 0.846 but Brian Robinson Jr. starts (Bijan/London OUT, Daniel Jones debut); Freiermuth Q->OUT Sat (dead rows). Stevenson/DeVito Q optimistic — slip rebuilt Allen+Henry, Stevenson strong-YELLOW cap. Allgeier downgraded (Love activated, pitch count). Lawrence cleared protocol (conditional removed, just-returned cap), Hunter Q GTD. BAL secondary Wiggins/Hawkins OUT Sat annotate CLE pass. Q1 Sunday windows rebuilt (afternoon board was dead: Samuel/Evans/Tate OUT). Odds fetch quota-skipped (139<150) — reference lines only, price-needed, no +EV claim. Numbers not re-run where noted. | Dec 26 19:50 ET Ice lock (VAN@CGY/UTA@LAK/VGK@SJS): VGK goalie Carter Hart -> Adin Hill, still EXPECTED/unconfirmed (Hill was the projection, 0.871 sv% in scout) — VGK ML YELLOW tempered, SJS scoring read (Celebrini YELLOW assist) directionally softer-opponent; Eichel GREEN assist stands annotated (opponent Nedeljkovic now CONFIRMED as scouted expected, numbers not re-run). UTA Vejmelka still EXPECTED/unconfirmed at lock; LAK Forsberg CONFIRMED (vs projected Kuemper, as scouted); Fiala DTD flag no longer listed at lock — was excluded, just-injured cap, not restored as GREEN. No GREEN in UTA@LAK (Keller YELLOW assist stands annotated). VAN@CGY confirmed no changes: Merilainen CONFIRMED (vs projected Lankinen), Pettersson/DeBrusk OUT stand, CGY ML YELLOW stands, no GREEN/YELLOW props in game. Heat check VAN@CGY,UTA@LAK,VGK@SJS printed nothing. Dec 26 18:35 ET Grid Iron lock WAS@MIN (8:00 PM ET kickoff verified, gameday 2026-12-26): official inactives not yet posted in sources at check; no carded leg designated — Diggs (knee/foot limited, no designation, will play, alt-down YELLOW) and Hockenson (chest, no designation) cleared, Daniels/Cousins verified no MODEL INPUT FLAG; Burks/Omenihu/Martin + Oliver/Van Noy OUT, Luvu/Pierre QUESTIONABLE defense only (either outcome no rebuild). Slip unchanged Hockenson rec o4.5/Cousins pass o249.5/Diggs rec o3.5 YELLOW/Jefferson rec o5.5 YELLOW weakest price-dead; Insurance legs unchanged; Q1 Reception Jefferson plausible 1.5 survivor, Hockenson 0.5-leaning; Top10/All-Star/Edge/Lab/Daily/DNA audited — zero WAS@MIN legs, no stale GREEN. CORRECTION CIN@IND: Chase Brown officially INACTIVE (3:04 PM ET list) vs 3:00 PM expected-play — was off slip, Q1 row dead, Insurance thesis firmer. Dec 26 17:31 ET Ice lock CBJ@WSH: Adam Fantilli DTD gametime -> OUT at lock (pipeline printed 'confirmed, no changes' — DTD->OUT not counted as change); Chychrun OUT as scouted; goalies Greaves/Thompson unchanged. Fantilli already excluded from cards/boards, no GREEN in game (Werenski/Nichushkin YELLOWs stand annotated, assist read slightly softer, numbers not re-run). Heat check CBJ@WSH printed nothing. Dec 26 16:31 ET Ice lock (6 games NYI@BOS/NJD@BUF/TOR@MTL/PIT@CAR/DET@NSH/WPG@MIN): DET@NSH CHANGES — Michal Postava (DET, vs projected John Gibson) and Juuse Saros (NSH) both still EXPECTED/unconfirmed at lock; other 5 confirmed no changes, no key skater newly out, no goalie change vs scout. No GREEN carded in DET@NSH, annotate only, numbers not re-run. Heat check: TOR@MTL TRAP RISK (model-vs-market gap +0.7, Demidov OUT; Suzuki/Hutson/Marchenko GREENs annotated, not downgraded — candidate flag not a gate), PIT@CAR CONFIRMED ACTION (expectancy 6.7 vs market 6.5, Silovs confirmed, Kochetkov expected-only). Dec 26 15:31 ET Ice lock TBL@FLA: Vasilevskiy still EXPECTED/unconfirmed at lock (NEW ROSTER FLAG), Markstrom confirmed FLA. No goalie change vs scout, no key skater newly out. GREEN ML TBL + Kucherov/Hagel GREENs stand annotated (scout already priced Vasilevskiy as expected-only; numbers not re-run); ML confidence tempered until starter confirms. Heat check TBL@FLA printed nothing. Dec 26 15:04 ET Grid Iron lock CIN@IND (4:30 PM ET, gameday verified): Chase Brown expected to play (Rapoport ~2:17 PM) — just-injured YELLOW cap, kept off slip/Q1 0.5-only; official inactives not yet posted in sources, no carded leg (Taylor/Warren/Richardson/Chase) designated, Burrow/Richardson verified no MODEL INPUT FLAG. Slip unchanged Taylor att o14.5/Warren rec o4.5/Richardson pass o201.5/Chase rec o5.5 YELLOW weakest; Insurance legs unchanged (thesis slightly weaker); Top10/All-Star/Edge/DNA Today audited — no CIN@IND legs, no stale GREEN; Injury Watch football refreshed from Christmas rows to today's games. Dec 26 14:04 ET Soccer lineup lock Newcastle vs Man City (3:00 PM ET): Haaland STARTS - 🔥 scorer XI-conditional now live; Burn fit/captains (major doubt cleared), Dedic bench only, Wissa suspended as scouted, Fernandez-Pardo leads, Barnes starts, Hornicek GK confirmed (saves HIGH named), Donnarumma City GK, Semenyo/Bouaddi in, Ndiaye/Cherki/Foden bench, Kovacic absent. City win LEAN + Over 2.5 LEAN + BTTS LEAN YES stand; Burn fit mildly tempers margin, no win-by-2 carded, no STRONG created. Dec 26 13:20 ET Ice scout (11 games): OUT Horvat/Demidov/Vilardi/Chychrun/Pettersson/DeBrusk excluded, DTD Malkin/Fantilli/Fiala gametime (board pools exclude), goalies Varlamov/DiPietro/Hellebuyck/Wallstedt/Stolarz/Markstrom/Dobes/Silovs/Thompson/Wolf confirmed, others expected-only. GREENs Kucherov/Hagel/Suzuki/Hutson/Marchenko/Q.Hughes/Eichel assists+SOG, ML GREEN TBL only. No stale GREEN. Dec 26 11:34 ET Soccer lineup lock Hull vs Liverpool (12:30 PM ET): van Dijk OUT not in squad, Gravenberch out, Araujo suspended; NEW Barcola + Gakpo absent, Wirtz benched - Munoz/Ngumoha wings, Szoboszlai No.10, Gomez-Jacquet CB, Isak starts; Hull Tzolakis GK confirmed, McBurnie/Coyle out, Giles absent. Liverpool win LEAN softer, win-by-2 weak LEAN softer, 1-1 draw watch firmer, BTTS LEAN YES weak + Over 2.5 LEAN stand, Hull GK saves HIGH stands. No STRONG created. Dec 26 09:04 ET Soccer lineup lock 10AM wave: Brentford GK Balcombe PL debut starts (not predicted Valdimarsson) - BTTS/Over LEANs firmer, Brentford win LEAN softer defensively; Le Fee absent, Ballard/Isidor bench - Everton weak LEAN/Under stand; Fulham Smith Rowe/Garcia bench, Brighton unchanged - Brighton LEAN firmer; Williams-Barnett starts, Marmoush absent, Scott starts - Spurs-Bournemouth COIN FLIP stands. No STRONG/tier upgrade, analyst tiers verbatim. Dec 26 06:34 ET Soccer lineup lock Aston Villa vs Leeds (7:30 AM ET): Alysson OUT knock - scorer read killed/unrated, Buendia starts, Mings over Torres; Leeds Stach/Gudmundsson out, Okafor bench only. Under 2.5 LEAN + BTTS LEAN NO firmer, side COIN FLIP stands, no tier upgrade. Dec 26 5:00 AM ET Soccer Boxing Day scout (7 PL games): Haaland rest-risk flagged by Maresca - 🔥 scorer + Man City LEAN XI-conditional, unrated if rested; van Dijk doubtful/Araujo suspended - Liverpool capped LEAN at Hull; Wissa suspended/Burn major doubt (Newcastle); Sunderland decimated (Xhaka/Ballard/Brobbey out) - Everton weak LEAN rests on it; Kelleher suspended (Brentford). No STRONG moneyline/BTTS carded; no stale tier carried. Dec 25 6:45 PM ET LA@SEA lock (8:15 kickoff FOX Lumen, gameday verified): official inactives not yet posted in sources; Charbonnet/Adams/Speights/Jobe/Neal OUT, Garrett Q expected to play, Charles Q, Stafford/Darnold verified no MODEL INPUT FLAG. MATERIAL: Joe Mixon officially elevated Fri, reported starter (PFT/NBC) — Wilson lead assumption dead, Wilson o39.5 leg REMOVED from suggested slip, rebuilt Corum o64.5/JSN o79.5/Mumpfield o2.5/Stafford comp o17.5 = +351 naive, no leg clears +20%, weakest Mumpfield/Stafford correlation. Lock Party +477 unchanged (no Wilson). Q1 Reception rung-aware: JSN 1.43/g strong 0.5 marginal 1.5, K.Williams 0.93/g 0.5-only. Audit incl DNA: Top10 no LA/SEA row, Lab JSN YELLOW, All-Star JSN neither, gates SEA -3.5/39 Gate-1 fail, Edge empty, DNA 1 Value/0 Bando/3 NBA Risk no LA/SEA leg, no stale GREEN (Charbonnet/Adams already dead). Dec 25 3:00 PM ET BUF@DEN lock (4:30 kickoff, gameday verified): official inactive list not yet posted in sources at 3:02 PM ET check; no carded player carries a designation — Shakir/Bryant/Nix GREENs stand, Moore YELLOW weakest, Cook Lab/All-Star GREEN stands. DEN Singleton/Cooper OUT; McGlinchey (ankle, full Thu est.) + Roach (illness DNP Wed/Thu) Q; BUF Rousseau Q knee but expected to play (BroncosWire), Durant/Jackson/Latu/Gaines OUT. QBs Allen/Nix verified, no MODEL INPUT FLAG. Slips unchanged on HR 12/25 11AM prices: suggested +1335, Lock Party +478. Q1 Reception rung-aware: Coleman 1.67 Q1 rec/g plausible 1.5 survivor, Waddle 1.0 0.5-only drop at 1.5. DNA audited: 1 Value (Shakir + in-play Vassell/Odunze legs), 0 Bando, 3 NBA Risk; no BUF@DEN leg beyond Shakir qualifies, Bryant/Nix/Moore excluded same-game independence. Edge honestly empty. Dec 25 1:20 PM ET Hoops deep scout (5 games; SAS@NYK noon in play): no material NBA injury change since 11:15 AM recheck — Curry Q (elbow) downgrade stands, DiVincenzo/Kuminga Q, Clarkson Q, LeBron/Draymond probable (just-injured YELLOW cap, no GREEN), Luka/Embiid/Edwards OUT. Scout availability gate lists DiVincenzo/Draymond as OUT but ESPN text says questionable/probable — treated as Q/probable, not out. Top 10 honestly empty on book bar; Lock Party below +400 floor. Dec 25 11:30 AM ET GB@CHI lock: official inactive list not yet posted in sources; no carded player carries a designation (Jacobs/Watson/Loveland/Thieneman cleared, YELLOW caps stand; Bryant/Scott OUT, Cisse/Hadden/Oliver OUT, Brinson activated Q). HR 12/25 11AM re-price: CHI -3.5 to -3, Odunze main o60.5, Shakir o57.5 +100, Wilson o54.5 dead (+125) stepped to o39.5. Christmas sections audited incl DNA (0 value/Bando, 3 NBA risk). 11:15 NBA recheck stands. | Dec 26 13:30 ET Hoops scout (8 games): Davis+George OUT (in play), Markkanen Q downgraded (Fantasy Lab), Caleb Wilson probable return (just-injured YELLOW cap), Patrick Williams OUT, questionable cluster annotated — no endorsed GREEN rows on slate, value board all RED, so no stale GREEN stands. Stale Dec 25 NBA entries removed.",
+   "updatedAt": "2026-12-26T21:15:00-05:00"
   },
   "labRows": 28,
-  "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o28.5 + J. Johnson rec yards o36.5 + M. Mayer rec yards o30.5 = <b>+1462</b>, joint 0.668 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
+  "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o28.5 + J. Johnson rec yards o36.5 + J. Hill receptions o2.5 = <b>+1282</b>, joint 0.701 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "4 of 12",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 18 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 30 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
-    "alive": 82,
+    "alive": 86,
     "allstar": 10,
     "gates": 12,
     "lab": 28,
-    "pool": 145,
+    "pool": 152,
     "q1": 12,
     "top10": 10
    },
@@ -14381,7 +14633,7 @@
   },
   "sub": "12 games left · Sat Dec 26 + Sun Dec 27 + Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/26 pull — verify live",
   "title": "Week 16",
-  "top10Pool": "145 → 82 alive → 10"
+  "top10Pool": "152 → 86 alive → 10"
  },
  "nba": {
   "cupCard": null,
@@ -15272,7 +15524,7 @@
      "edge": -0.189,
      "fair": 0.573,
      "game": "PHX @ DAL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 28.33,
      "l15Hits": 9,
      "l15N": 15,
@@ -16445,7 +16697,7 @@
     "meta": {
      "date": "2026-12-26",
      "gamesFinal": 458,
-     "generated": "2026-12-26T22:04:42",
+     "generated": "2026-12-27T03:07:30",
      "note": "Season first-basket history from ESPN play-by-play (458 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -16479,7 +16731,7 @@
       7,
       4
      ],
-     "l5Fg3a": 10.0,
+     "l5Fg3a": 9.6,
      "l5Rate": 5.0,
      "ladder": [
       {
@@ -16525,7 +16777,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.6 3PA/g; form up (L5 5.0 3PM / 10.0 3PA vs season 4.3 / 9.6); teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black",
+     "lightWhy": "9.6 3PA/g; form up (L5 5.0 3PM / 9.6 3PA vs season 4.3 / 9.6); teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black",
      "player": "Desmond Bane",
      "priceNeeded": "+205",
      "rate": 4.29,
@@ -16649,7 +16901,7 @@
       3,
       7
      ],
-     "l5Fg3a": 10.4,
+     "l5Fg3a": 10.0,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -16703,7 +16955,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.4 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+157",
      "rate": 3.47,
@@ -16914,7 +17166,7 @@
       4,
       2
      ],
-     "l5Fg3a": 8.4,
+     "l5Fg3a": 9.0,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -16944,7 +17196,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 8.4 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -17052,7 +17304,7 @@
       2,
       5
      ],
-     "l5Fg3a": 6.4,
+     "l5Fg3a": 6.0,
      "l5Rate": 3.4,
      "ladder": [
       {
@@ -17082,7 +17334,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "RED",
-     "lightWhy": "4.7 3PA/g; form up (L5 3.4 3PM / 6.4 3PA vs season 1.7 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "4.7 3PA/g; form up (L5 3.4 3PM / 6.0 3PA vs season 1.7 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Obi Toppin",
      "priceNeeded": "+363",
      "rate": 1.74,
@@ -17121,7 +17373,7 @@
       6,
       3
      ],
-     "l5Fg3a": 7.6,
+     "l5Fg3a": 7.0,
      "l5Rate": 3.4,
      "ladder": [
       {
@@ -17159,7 +17411,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "6.0 3PA/g; form up (L5 3.4 3PM / 7.6 3PA vs season 2.0 / 6.0); teammate OUT: Jalen Johnson, CJ McCollum, Aaron Wiggins",
+     "lightWhy": "6.0 3PA/g; form up (L5 3.4 3PM / 7.0 3PA vs season 2.0 / 6.0); teammate OUT: Jalen Johnson, CJ McCollum, Aaron Wiggins",
      "player": "Onyeka Okongwu",
      "priceNeeded": "+335",
      "rate": 2.03,
@@ -17447,7 +17699,7 @@
       7,
       4
      ],
-     "l5Fg3a": 10.0,
+     "l5Fg3a": 9.6,
      "l5Rate": 5.0,
      "ladder": [
       {
@@ -17493,7 +17745,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.6 3PA/g; form up (L5 5.0 3PM / 10.0 3PA vs season 4.3 / 9.6); teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black",
+     "lightWhy": "9.6 3PA/g; form up (L5 5.0 3PM / 9.6 3PA vs season 4.3 / 9.6); teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black",
      "player": "Desmond Bane",
      "priceNeeded": "+205",
      "rate": 4.29,
@@ -17532,7 +17784,7 @@
       3,
       7
      ],
-     "l5Fg3a": 10.4,
+     "l5Fg3a": 10.0,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -17586,7 +17838,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.4 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+157",
      "rate": 3.47,
@@ -17625,7 +17877,7 @@
       3,
       2
      ],
-     "l5Fg3a": 7.8,
+     "l5Fg3a": 7.6,
      "l5Rate": 2.4,
      "ladder": [
       {
@@ -17795,7 +18047,7 @@
       3,
       1
      ],
-     "l5Fg3a": 9.0,
+     "l5Fg3a": 8.8,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -18289,7 +18541,7 @@
       4,
       2
      ],
-     "l5Fg3a": 8.4,
+     "l5Fg3a": 9.0,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -18319,7 +18571,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 8.4 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -18358,7 +18610,7 @@
       2,
       4
      ],
-     "l5Fg3a": 7.0,
+     "l5Fg3a": 6.0,
      "l5Rate": 2.0,
      "ladder": [
       {
@@ -18431,7 +18683,7 @@
       4,
       2
      ],
-     "l5Fg3a": 8.4,
+     "l5Fg3a": 9.0,
      "l5Rate": 3.6,
      "ladder": [
       {
@@ -18461,7 +18713,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 8.4 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -19082,7 +19334,7 @@
     [
      "T. Hockenson rec yds",
      63.1,
-     ""
+     "6:30 PM lock: cleared, no designation — slip unchanged: was Diggs limited caution; Hockenson chest → now Both off injury report, will play; Diggs stays alt-down YELLOW, Hockenson anchor stands; official inactives pending in sources 6:35 PM, Luvu/Pierre Q only. Vikings.com final report + Athlon Dec 26; thesportswire lists not posted at check"
     ]
    ]
   ],
@@ -19098,14 +19350,14 @@
      ""
     ],
     [
-     "B. Irving rush yds",
-     95.5,
+     "S. Tucker rush yds",
+     90.6,
      ""
     ],
     [
-     "D. London rec yds",
-     69.7,
-     "12:00 PM ET: London concussion likely out; Bijan knee day-to-day just-injured cap: was Carded ATL weapons → now London excluded Q1; Bijan strong YELLOW max. Stefanski Mon update"
+     "K. Pitts rec yds",
+     73.8,
+     ""
     ],
     [
      "C. Otton rec yds",
@@ -19150,7 +19402,7 @@
     ],
     [
      "Q. Johnston rec yds",
-     67.2,
+     89.6,
      ""
     ],
     [
@@ -19262,12 +19514,12 @@
     ],
     [
      "B. Bowers rec yds",
-     122.5,
+     152.0,
      ""
     ],
     [
-     "C. Tate rec yds",
-     81.1,
+     "G. Helm rec yds",
+     70.1,
      ""
     ]
    ]
@@ -19289,13 +19541,13 @@
      ""
     ],
     [
-     "T. Kelce rec yds",
-     86.9,
+     "G. Kittle rec yds",
+     103.5,
      ""
     ],
     [
-     "D. Samuel rec yds",
-     55.4,
+     "T. Kelce rec yds",
+     86.9,
      ""
     ]
    ]
@@ -19323,7 +19575,7 @@
     ],
     [
      "G. Pickens rec yds",
-     65.4,
+     68.5,
      ""
     ]
    ]
@@ -19353,12 +19605,13 @@
   ]
  ],
  "q1ReceptionBoard": {
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "flags": [
-   "WED SCOUT Dec 23 12:00 PM ET: QB changes McKee (PHI), Daniel Jones (ATL), Beck (ARI), Will Howard (PIT), Lawrence expected back (JAX, still protocol) — Q1 shares for PHI/ATL/PIT/JAX receivers were built under prior QBs, treat share signal as weaker there.",
-   "Single/two-game windows (TNF, SNF, MNF, Sat, Sun afternoon) carry same-game correlation on every leg."
+   "SAT PRIMER Dec 26: QB verification — Daniel Jones (ATL, elevated Sat), Will Howard (PIT debut), Carson Beck (ARI), Spencer Rattler (NO), Shedeur Sanders (CLE), Jacoby Brissett (BAL, Lamar IR), Malik Willis (MIA, full/no designation), Tommy DeVito Q optimistic expected start (NE), Trevor Lawrence cleared protocol (JAX). Q1 shares for ATL/PIT/ARI/JAX receivers were built under prior QBs — treat share signal as weaker there.",
+   "Single/two-game windows (SNF, Sun afternoon) carry same-game correlation on every leg.",
+   "Re-check inactives at lock (90 min pre-kickoff); rebuild around other weapons if a leg dies — never ON HOLD."
   ],
-  "note": "Over 0.5 first-quarter receptions. Ranked by season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed. Q1 player receptions are app-only (not in OddsPapi cache) — check offered rung in Hard Rock app. Saturday rung-aware LOCK 3:00 PM ET: at 1.5 only Chase (2.21 Q1 rec/g) and Jefferson (1.54/g) plausibly survive; Hockenson/Higgins 0.5-leaning; Chase Brown expected active (Rapoport) but just-injured YELLOW + 0.93/g = 0.5-only, drop at 1.5. Analysis only — no prices.",
+  "note": "Over 0.5 first-quarter receptions. Ranked by season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed. Q1 player receptions are app-only (not in OddsPapi cache) — check offered rung in Hard Rock app. SAT PRIMER Dec 26 9:15 PM ET: Sunday windows rebuilt — Samuel/Evans/Tate/Mayer OUT removed from afternoon board (was dead), Freiermuth OUT Sat, Dike season IR (dead), Metcalf dropped from early top-5 (Will Howard debut — share built under Rudolph), Doubs dropped (DeVito Q). Sunday afternoon (2 games) and SNF (1 game) carry same-game correlation on every leg. Analysis only — no prices.",
   "season": 2026,
   "source": "sidecar",
   "title": "Q1 Reception Board — Week 16 (Dec 24–28)",
@@ -19372,7 +19625,7 @@
       "game": "WAS @ MIN",
       "hit": "11/13",
       "l5": "5/5",
-      "note": "",
+      "note": "LOCK: plausible 1.5 survivor",
       "opp": "WAS",
       "oppComp": 5.14,
       "player": "J.Jefferson",
@@ -19398,7 +19651,7 @@
       "game": "WAS @ MIN",
       "hit": "11/13",
       "l5": "4/5",
-      "note": "",
+      "note": "LOCK: 0.5-leaning, drop at 1.5 · 6:30 PM lock: cleared, no designation — slip unchanged: was Diggs limited caution; Hockenson chest → now Both off injury report, will play; Diggs stays alt-down YELLOW, Hockenson anchor stands; official inactives pending in sources 6:35 PM, Luvu/Pierre Q only. Vikings.com final report + Athlon Dec 26; thesportswire lists not posted at check",
       "opp": "WAS",
       "oppComp": 5.14,
       "player": "T.Hockenson",
@@ -19411,7 +19664,7 @@
       "game": "CIN @ IND",
       "hit": "11/14",
       "l5": "3/5",
-      "note": "Expected active (ankle) — just-injured YELLOW, 0.5-only, drop at 1.5 · 3:00 PM lock: Brown expected active — YELLOW cap, off slip, Q1 0.5-only: was QUESTIONABLE ankle, excluded until inactives → now Expected to play (Rapoport ~2:17 PM ET); strong YELLOW max, excluded from slip, Q1 Reception 0.5-only drop at 1.5; official inactives pending in sources 3:04 PM. Rapoport/FantasyPros/RotoBaller Dec 26 ~2:17-2:22 PM ET; full Thu practice",
+      "note": "OFFICIALLY INACTIVE (CIN list 3:04 PM ET) — dead, do not use · CORRECTION: officially INACTIVE — Q1 row dead: was 3:00 PM expected to play (Rapoport), YELLOW cap off slip → now Official Bengals inactives posted 3:04 PM ET: Brown inactive; no slip leg affected. thesportswire official list, team post Sat Dec 26 2:04 PM CT · 3:00 PM lock: Brown expected active — YELLOW cap, off slip, Q1 0.5-only: was QUESTIONABLE ankle, excluded until inactives → now Expected to play (Rapoport ~2:17 PM ET); strong YELLOW max, excluded from slip, Q1 Reception 0.5-only drop at 1.5; official inactives pending in sources 3:04 PM. Rapoport/FantasyPros/RotoBaller Dec 26 ~2:17-2:22 PM ET; full Thu practice",
       "opp": "IND",
       "oppComp": 5.07,
       "player": "C.Brown",
@@ -19456,7 +19709,7 @@
       "game": "CLE @ BAL",
       "hit": "11/13",
       "l5": "4/5",
-      "note": "",
+      "note": "Bateman exempt-list out; Campbell out",
       "opp": "CLE",
       "oppComp": 4.21,
       "player": "Z.Flowers",
@@ -19469,7 +19722,7 @@
       "game": "ARI @ NO",
       "hit": "11/14",
       "l5": "3/5",
-      "note": "",
+      "note": "Beck QB — share built under prior QBs, weaker signal",
       "opp": "NO",
       "oppComp": 5.21,
       "player": "T.McBride",
@@ -19479,36 +19732,36 @@
       "team": "ARI"
      },
      {
-      "game": "NE @ NYJ",
-      "hit": "7/9",
-      "l5": "5/5",
-      "note": "",
-      "opp": "NYJ",
-      "oppComp": 4.29,
-      "player": "R.Doubs",
+      "game": "CLE @ BAL",
+      "hit": "10/14",
+      "l5": "4/5",
+      "note": "BAL secondary thin Sat: Wiggins/Hawkins OUT, Hamilton/Humphrey Q · 21:15 ET SAT PRIMER: Wiggins + Hawkins downgraded OUT Sat; Hamilton/Humphrey/Kone/Jackson/Martin Q: was CLE pass props as carded vs BAL → now Annotate only: Sanders/Concepcion/Fannin directionally softer matchup; no light upgrade, numbers NOT re-run. Quincy Williams cleared protocol Sat (CLE). Judkins off report Fri (just-returned cap, stay-away stands).. Ravens official Sat moves: Green IR, Wiggins/Hawkins OUT, Wallace signed, Oruwariye/Larvadain elevated.",
+      "opp": "BAL",
+      "oppComp": 4.5,
+      "player": "K.Concepcion",
       "rank": 3,
-      "recPg": 0.89,
-      "share": "11.4%",
-      "team": "NE"
+      "recPg": 1.21,
+      "share": "24.4%",
+      "team": "CLE"
      },
      {
       "game": "CAR @ PIT",
-      "hit": "10/14",
+      "hit": "9/14",
       "l5": "4/5",
-      "note": "",
-      "opp": "CAR",
-      "oppComp": 5.14,
-      "player": "D.Metcalf",
+      "note": "Waller doubtful, Coker Q — share concentrates",
+      "opp": "PIT",
+      "oppComp": 5.43,
+      "player": "T.McMillan",
       "rank": 4,
-      "recPg": 1.0,
-      "share": "23.9%",
-      "team": "PIT"
+      "recPg": 1.36,
+      "share": "28.4%",
+      "team": "CAR"
      },
      {
       "game": "ARI @ NO",
       "hit": "10/14",
       "l5": "4/5",
-      "note": "",
+      "note": "Rattler starts (Shough out)",
       "opp": "ARI",
       "oppComp": 4.29,
       "player": "C.Olave",
@@ -19519,17 +19772,17 @@
      }
     ],
     "swap": {
-     "game": "CLE @ BAL",
-     "hit": "10/14",
-     "l5": "4/5",
-     "note": "",
-     "opp": "BAL",
-     "oppComp": 4.5,
-     "player": "K.Concepcion",
-     "rank": 6,
-     "recPg": 1.21,
-     "share": "24.4%",
-     "team": "CLE"
+     "game": "TB @ ATL",
+     "hit": "9/13",
+     "l5": "3/5",
+     "note": "Softest opp Q1 comp allowed; Irving out",
+     "opp": "ATL",
+     "oppComp": 6.14,
+     "player": "C.Otton",
+     "rank": "SWAP",
+     "recPg": 1.0,
+     "share": "21.0%",
+     "team": "TB"
     }
    },
    {
@@ -19538,39 +19791,26 @@
     "rows": [
      {
       "game": "SF @ KC",
-      "hit": "9/10",
-      "l5": "5/5",
-      "note": "",
+      "hit": "10/14",
+      "l5": "3/5",
+      "note": "Evans + Deebo OUT — absorbs",
       "opp": "KC",
       "oppComp": 4.21,
-      "player": "D.Samuel",
+      "player": "G.Kittle",
       "rank": 1,
-      "recPg": 1.2,
-      "share": "15.0%",
+      "recPg": 1.07,
+      "share": "21.5%",
       "team": "SF"
-     },
-     {
-      "game": "TEN @ LV",
-      "hit": "6/7",
-      "l5": "4/5",
-      "note": "",
-      "opp": "TEN",
-      "oppComp": 4.93,
-      "player": "J.Bech",
-      "rank": 2,
-      "recPg": 1.0,
-      "share": "9.5%",
-      "team": "LV"
      },
      {
       "game": "SF @ KC",
       "hit": "10/14",
       "l5": "4/5",
-      "note": "",
+      "note": "Mahomes no designation",
       "opp": "SF",
       "oppComp": 4.64,
       "player": "T.Kelce",
-      "rank": 3,
+      "rank": 2,
       "recPg": 1.0,
       "share": "21.8%",
       "team": "KC"
@@ -19579,40 +19819,53 @@
       "game": "TEN @ LV",
       "hit": "6/10",
       "l5": "4/5",
-      "note": "",
+      "note": "Mayer OUT; Bowers no designation",
       "opp": "TEN",
       "oppComp": 4.93,
       "player": "B.Bowers",
-      "rank": 4,
+      "rank": 3,
       "recPg": 1.1,
       "share": "27.0%",
       "team": "LV"
      },
      {
+      "game": "TEN @ LV",
+      "hit": "6/7",
+      "l5": "4/5",
+      "note": "Small n (7g), low share — weakest top-5 leg",
+      "opp": "TEN",
+      "oppComp": 4.93,
+      "player": "J.Bech",
+      "rank": 4,
+      "recPg": 1.0,
+      "share": "9.5%",
+      "team": "LV"
+     },
+     {
       "game": "SF @ KC",
-      "hit": "8/11",
+      "hit": "8/14",
       "l5": "3/5",
-      "note": "",
+      "note": "Evans/Deebo OUT; Guerendo OUT Sat · 21:15 ET SAT PRIMER: Crosby Q (shoulder, DNP all week); Guerendo Q->OUT Sat (not activated): was Pollard rush_att 0.981 / Ward pass alt-down as carded → now Annotate: Pollard/Ward softer if Crosby out — no upgrade fabricated. Guerendo dead (was not carded top); McCaffrey volume stands with Evans/Deebo OUT. Bowers no designation, Mayer OUT.. Raiders/49ers final reports + Saturday downgrade Guerendo.",
       "opp": "KC",
       "oppComp": 4.21,
-      "player": "M.Evans",
+      "player": "C.McCaffrey",
       "rank": 5,
-      "recPg": 1.27,
-      "share": "21.5%",
+      "recPg": 1.07,
+      "share": "15.9%",
       "team": "SF"
      }
     ],
     "swap": {
      "game": "TEN @ LV",
-     "hit": "8/12",
-     "l5": "4/5",
-     "note": "Ankle Q leaning out — swap only",
+     "hit": "7/14",
+     "l5": "3/5",
+     "note": "Tate OUT, Dike IR; Crosby Q (DNP all week) · 21:15 ET SAT PRIMER: Crosby Q (shoulder, DNP all week); Guerendo Q->OUT Sat (not activated): was Pollard rush_att 0.981 / Ward pass alt-down as carded → now Annotate: Pollard/Ward softer if Crosby out — no upgrade fabricated. Guerendo dead (was not carded top); McCaffrey volume stands with Evans/Deebo OUT. Bowers no designation, Mayer OUT.. Raiders/49ers final reports + Saturday downgrade Guerendo.",
      "opp": "LV",
      "oppComp": 4.79,
-     "player": "C.Tate",
-     "rank": 6,
-     "recPg": 1.25,
-     "share": "18.9%",
+     "player": "T.Pollard",
+     "rank": "SWAP",
+     "recPg": 0.57,
+     "share": "12.3%",
      "team": "TEN"
     }
    },
@@ -19624,7 +19877,7 @@
       "game": "JAX @ DAL",
       "hit": "11/14",
       "l5": "4/5",
-      "note": "",
+      "note": "Hunter Q (thumb, GTD) — softer if out",
       "opp": "JAX",
       "oppComp": 4.0,
       "player": "C.Lamb",
@@ -19637,7 +19890,7 @@
       "game": "JAX @ DAL",
       "hit": "10/13",
       "l5": "4/5",
-      "note": "",
+      "note": "Lawrence cleared protocol Thu, starts",
       "opp": "DAL",
       "oppComp": 4.36,
       "player": "B.Strange",
@@ -19650,7 +19903,7 @@
       "game": "JAX @ DAL",
       "hit": "8/11",
       "l5": "3/5",
-      "note": "",
+      "note": "Lawrence cleared; Hunter Q does not hurt JAX pass",
       "opp": "DAL",
       "oppComp": 4.36,
       "player": "P.Washington",
@@ -19663,7 +19916,7 @@
       "game": "JAX @ DAL",
       "hit": "7/13",
       "l5": "3/5",
-      "note": "",
+      "note": "Hunter Q — softer if out",
       "opp": "JAX",
       "oppComp": 4.0,
       "player": "G.Pickens",
@@ -19676,7 +19929,7 @@
       "game": "JAX @ DAL",
       "hit": "9/14",
       "l5": "2/5",
-      "note": "",
+      "note": "Weakest leg: L5 2/5, low share",
       "opp": "JAX",
       "oppComp": 4.0,
       "player": "J.Williams",
@@ -19694,7 +19947,7 @@
      "opp": "DAL",
      "oppComp": 4.36,
      "player": "J.Meyers",
-     "rank": 6,
+     "rank": "SWAP",
      "recPg": 0.79,
      "share": "16.0%",
      "team": "JAX"
@@ -27679,6 +27932,19 @@
  "top10": [
   [
    1,
+   "G. Kittle",
+   "SF",
+   "anytime TD",
+   "Yes",
+   135,
+   0.838,
+   null,
+   1,
+   false,
+   "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer"
+  ],
+  [
+   2,
    "E. Raridon",
    "NE",
    "rec yards",
@@ -27691,7 +27957,7 @@
    "mean 71.3 vs book o25.5 (ratio 2.80) · fair_p re-priced at HR 12/26 line · price-needed −449 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
-   2,
+   3,
    "C. Otton",
    "TB",
    "rec yards",
@@ -27704,7 +27970,7 @@
    "mean 69.3 vs book o28.5 (ratio 2.43) · fair_p re-priced at HR 12/26 line · price-needed −403 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
-   3,
+   4,
    "J. Johnson",
    "NO",
    "rec yards",
@@ -27715,19 +27981,6 @@
    31,
    true,
    "mean 85.6 vs book o36.5 (ratio 2.35) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
-  ],
-  [
-   4,
-   "M. Mayer",
-   "LV",
-   "rec yards",
-   "o30.5",
-   100,
-   0.944,
-   null,
-   22,
-   true,
-   "mean 68.5 vs book o30.5 (ratio 2.25) · fair_p re-priced at HR 12/26 line · price-needed −369 (+20% edge) · faces #22 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 26.7% of team targets — heavy workload concentration"
   ],
   [
    5,
@@ -27757,6 +28010,19 @@
   ],
   [
    7,
+   "B. Bowers",
+   "LV",
+   "receptions",
+   "o6.5",
+   115,
+   0.75,
+   null,
+   22,
+   true,
+   "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
+  ],
+  [
+   8,
    "T. Tremble",
    "CAR",
    "anytime TD",
@@ -27769,7 +28035,7 @@
    "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/26 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D"
   ],
   [
-   8,
+   9,
    "R. Virgil",
    "ARI",
    "rec yards",
@@ -27782,31 +28048,18 @@
    "mean 67.3 vs book o35.5 (ratio 1.90) · fair_p re-priced at HR 12/26 line · price-needed −149 (+20% edge) · faces #17 pass D"
   ],
   [
-   9,
-   "G. Kittle",
-   "SF",
-   "anytime TD",
-   "Yes",
-   135,
-   0.596,
-   null,
-   1,
-   false,
-   "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed +101 (+20% edge) · faces 🛡️#1 pass D"
-  ],
-  [
    10,
-   "T. McMillan",
-   "CAR",
-   "anytime TD",
-   "Yes",
-   140,
-   0.576,
+   "J. Williams",
+   "TB",
+   "receptions",
+   "o2.5",
+   -115,
+   0.967,
    null,
-   5,
+   24,
    false,
-   "mean 0.9 vs book Yes (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed +108 (+20% edge) · faces 🛡️#5 pass D"
+   "mean 4.5 vs book o2.5 (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed −414 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-26T17:02:18.735495-05:00"
+ "updatedAt": "2026-12-26T22:05:47.907783-05:00"
 }
