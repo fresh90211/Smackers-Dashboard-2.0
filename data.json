@@ -7,9 +7,9 @@
    21,
    "NYG @ DET",
    10,
-   27.75,
+   28.0,
    null,
-   "🟢 GREEN — Modifier B (DET implied 27.75; NYG rush #10) · season TDs from PBP through 2026-12-21"
+   "🟢 GREEN — Modifier B (DET implied 28.00; NYG rush #10) · season TDs from PBP through 2026-12-21"
   ],
   [
    "C.Hubbard",
@@ -20,7 +20,7 @@
    6,
    22.75,
    null,
-   "⚪ Passes NEITHER (PIT rush #6; CAR implied 22.75) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (PIT rush #6; CAR implied 22.75) · ⏰ kicked off 2026-12-27 13:00 ET · season TDs from PBP through 2026-12-21"
   ],
   [
    "C.McCaffrey",
@@ -40,9 +40,9 @@
    15,
    "JAX @ DAL",
    3,
-   25.5,
+   26.0,
    null,
-   "⚪ Passes NEITHER (JAX rush #3; DAL implied 25.50, misses B by 0.50) · season TDs from PBP through 2026-12-21"
+   "🟢 GREEN — Modifier B (DAL implied 26.00, exactly at the line; JAX rush #3) · season TDs from PBP through 2026-12-21"
   ],
   [
    "D.Henry",
@@ -51,9 +51,9 @@
    14,
    "CLE @ BAL",
    15,
-   22.25,
+   22.75,
    null,
-   "⚪ Passes NEITHER (CLE rush #15; BAL implied 22.25) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (CLE rush #15; BAL implied 22.75) · ⏰ kicked off 2026-12-27 13:00 ET · season TDs from PBP through 2026-12-21"
   ],
   [
    "K.Walker",
@@ -75,7 +75,7 @@
    19,
    22.0,
    null,
-   "⚪ Passes NEITHER (ATL rush #19; TB implied 22.00) · season TDs from PBP through 2026-12-21"
+   "⚪ Passes NEITHER (ATL rush #19; TB implied 22.00) · ⏰ kicked off 2026-12-27 13:00 ET · season TDs from PBP through 2026-12-21"
   ]
  ],
  "archive": {
@@ -83,18 +83,18 @@
    {
     "entries": [
      {
+      "date": "2026-12-27",
+      "games": null,
+      "label": "Week 16 — Sunday early",
+      "path": "reports/football/scout_2026_w16_sun_early.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_sun_early.md"
+     },
+     {
       "date": "2026-12-26",
       "games": null,
       "label": "Week 16 — Sunday late",
       "path": "reports/football/scout_2026_w16_sun_late.md",
       "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_sun_late.md"
-     },
-     {
-      "date": "2026-12-26",
-      "games": null,
-      "label": "Week 16 — Sunday early",
-      "path": "reports/football/scout_2026_w16_sun_early.md",
-      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w16_sun_early.md"
      },
      {
       "date": "2026-12-26",
@@ -613,45 +613,45 @@
     "label": "Football",
     "rows": [
      {
-      "copy": "J. Hill over 2.5 receptions (-130)",
-      "fair": 0.99,
-      "game": "CLE @ BAL",
-      "light": "GREEN",
-      "line": "o2.5",
-      "market": "receptions",
-      "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/26 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
-      "player": "J. Hill",
-      "price": "-130",
-      "sport": "football",
-      "team": "BAL",
-      "tier": ""
-     },
-     {
-      "copy": "G. Dulcich over 2.5 receptions (-140)",
-      "fair": 0.985,
+      "copy": "O. Gordon over 2.5 receptions (+140)",
+      "fair": 0.995,
       "game": "LAC @ MIA",
       "light": "GREEN",
       "line": "o2.5",
       "market": "receptions",
-      "note": "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/26 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
-      "player": "G. Dulcich",
-      "price": "-140",
+      "note": "mean 5.6 vs book o2.5 (ratio 2.24) · fair_p re-priced at HR 12/27 line · price-needed −487 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
+      "player": "O. Gordon",
+      "price": "+140",
       "sport": "football",
       "team": "MIA",
       "tier": ""
      },
      {
-      "copy": "E. Raridon over 25.5 receiving yards (+100)",
-      "fair": 0.982,
-      "game": "NE @ NYJ",
+      "copy": "J. Hill over 2.5 receptions (-115)",
+      "fair": 0.99,
+      "game": "CLE @ BAL",
       "light": "GREEN",
-      "line": "o25.5",
-      "market": "rec yards",
-      "note": "mean 71.3 vs book o25.5 (ratio 2.80) · fair_p re-priced at HR 12/26 line · price-needed −449 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer",
-      "player": "E. Raridon",
-      "price": "+100",
+      "line": "o2.5",
+      "market": "receptions",
+      "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/27 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+      "player": "J. Hill",
+      "price": "-115",
       "sport": "football",
-      "team": "NE",
+      "team": "BAL",
+      "tier": ""
+     },
+     {
+      "copy": "J. Cuevas over 1.5 receptions (+170)",
+      "fair": 0.989,
+      "game": "CLE @ BAL",
+      "light": "GREEN",
+      "line": "o1.5",
+      "market": "receptions",
+      "note": "mean 4.2 vs book o1.5 (ratio 2.80) · fair_p re-priced at HR 12/27 line · price-needed −468 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+      "player": "J. Cuevas",
+      "price": "+170",
+      "sport": "football",
+      "team": "BAL",
       "tier": ""
      }
     ],
@@ -680,7 +680,7 @@
       "light": "",
       "line": "",
       "market": "anytime goalscorer",
-      "note": "Analyst est. 40–45% — highest-conviction tier",
+      "note": "Analyst est. 40–45% — highest-conviction tier · Dec 27 1:04PM ET LOCK: Havertz + Saliba CONFIRMED START at Crystal Palace — Gyokeres/Konsa bench: was Havertz vs Gyokeres and Saliba vs Konsa unresolved in predicted XIs; Havertz scorer 40-45% analyst est. → now Havertz scorer read live as scouted (no fire), Saliba returns to back four with Raya/White/Gabriel/Calafiori; Arsenal win STRONG firmer, margin still LEAN. Confirmed XI convergent sources as above",
       "player": "Kai Havertz",
       "price": "",
       "sport": "soccer",
@@ -694,7 +694,7 @@
       "light": "",
       "line": "",
       "market": "anytime goalscorer",
-      "note": "Analyst est. 35–40% — highest-conviction tier · Dec 27 5AM ET scout: Palmer expected start (illness), Joao Pedro start decision Sat — just-returned cap, no 🔥: was Pedro out since mid-October; Palmer bench cameo vs Villa → now Chelsea win LEAN, Over/BTTS LEAN YES; Pedro scorer 35-40% XI-conditional, unrated if benched. ChelseaFC.com Alonso presser Dec 23; Football Faithful Dec 26",
+      "note": "Analyst est. 35–40% — highest-conviction tier · Dec 27 8:04AM ET LOCK: Joao Pedro + Palmer CONFIRMED START vs Coventry — just-returned cap, no 🔥: was Pedro start decision Sat (first start since mid-Oct if picked); Palmer expected start after illness → now Chelsea win LEAN firmer; Pedro scorer 35-40% analyst est. now live (XI-conditional resolved), Rogers 35-40%, Palmer 30-35%; Over 2.5 LEAN (strong end) stands; Lacroix for suspended Colwill, Henderson for Lavia, Martinez GK; numbers not re-run (analyst tiers). ChelseaFC.com confirmed XI Dec 27 8AM ET, convergent Oddschecker/West London Sport/NBC",
       "player": "João Pedro",
       "price": "",
       "sport": "soccer",
@@ -1026,41 +1026,7 @@
  ],
  "dna": {
   "date": "2026-12-27",
-  "dateExcluded": [
-   {
-    "game": "DET@NSH",
-    "line": "",
-    "market": "Roman Josi anytime goalscorer",
-    "player": "Roman Josi",
-    "price": 275,
-    "reason": "game dated 2026-12-26 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NSH"
-   },
-   {
-    "game": "NJD@BUF",
-    "line": "",
-    "market": "Luke Hughes anytime goalscorer",
-    "player": "Luke Hughes",
-    "price": 300,
-    "reason": "game dated 2026-12-26 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NJD"
-   },
-   {
-    "game": "CBJ@WSH",
-    "line": "",
-    "market": "Adam Fantilli anytime goalscorer",
-    "player": "Adam Fantilli",
-    "price": 265,
-    "reason": "game dated 2026-12-26 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "CBJ"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 2,
    "note": "DNA rebuilt 2026-12-27: Today 3 value slip(s), 2 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -3407,7 +3373,7 @@
        "flag": "",
        "naiveCount": 19,
        "naiveRank": 2,
-       "note": "vs CAR pass defense (neutral)",
+       "note": "vs CAR pass defense (neutral) · Dec 27 11:20AM ET LOCK: Howard first NFL start (Rudolph OUT, Freiermuth OUT) — Metcalf card not re-priced for rookie QB; Horn OUT offsets only partly: was D.Metcalf rec_yds o54.5 fair_p 0.930 mean 91.8 (pipeline, QB pass props suppressed) → now Downgraded YELLOW/caution, numbers NOT re-run; Jaycee Horn OUT (pipeline had questionable) helps matchup but first-start QB volume/efficiency unknown — no GREEN anchor. Verified Dec 27 AM: Howard starts, Freiermuth OUT Sat, Horn OUT/IR, Waller doubtful; official inactives ~11:30AM ET pending at lock run",
        "obvious": false,
        "player": "DK Metcalf",
        "pos": "WR",
@@ -5305,151 +5271,151 @@
     "excluded": [
      "24 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "1 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "Top 10 #8 T. Tremble (model fair_p 0.615, below the 0.75 green bar)",
-     "Top 10 #9 R. Virgil (model fair_p 0.717, below the 0.75 green bar)"
+     "D. Njoku rec yards o24.5 @ -105 (Top 10) — independence check: same game as O. Gordon (LAC @ MIA) — shared game script",
+     "G. Dulcich receptions o2.5 @ -140 (Top 10) — independence check: teammates with O. Gordon in LAC @ MIA — same team, same game"
     ],
     "groups": [
      {
-      "dec": 18.352,
+      "dec": 24.396,
       "label": "Bando Group 1",
       "legs": [
        {
         "anchor": "Top 10 #1 · fair_p 0.838 · 0/5 L5 · vs #1 defense (hard)",
         "book": "Hard Rock",
-        "copy": "G. Kittle anytime touchdown (+135)",
+        "copy": "G. Kittle anytime touchdown (+115)",
         "date": "2026-12-27",
         "fair": 0.838,
         "game": "SF @ KC",
         "line": "anytime TD",
         "market": "anytime TD",
-        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
+        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/27 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
         "player": "G. Kittle",
-        "price": 135,
+        "price": 115,
         "section": "Top 10",
         "sport": "football",
         "team": "SF"
        },
        {
-        "anchor": "Top 10 #2 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
+        "anchor": "Top 10 #2 · fair_p 0.985 · 0/5 L5 · vs #19 defense",
         "book": "Hard Rock",
-        "copy": "E. Raridon over 25.5 receiving yards (+100)",
+        "copy": "E. Raridon over 24.5 receiving yards (+105)",
         "date": "2026-12-27",
-        "fair": 0.982,
+        "fair": 0.985,
         "game": "NE @ NYJ",
-        "line": "o25.5",
+        "line": "o24.5",
         "market": "rec yards",
-        "note": "mean 71.3 vs book o25.5 (ratio 2.80) · fair_p re-priced at HR 12/26 line · price-needed −449 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer",
+        "note": "mean 71.3 vs book o24.5 (ratio 2.91) · fair_p re-priced at HR 12/27 line · price-needed −457 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer",
         "player": "E. Raridon",
-        "price": 100,
+        "price": 105,
         "section": "Top 10",
         "sport": "football",
         "team": "NE"
        },
        {
-        "anchor": "Top 10 #3 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
+        "anchor": "Top 10 #3 · fair_p 0.989 · 0/5 L5 · vs #9 defense (hard)",
         "book": "Hard Rock",
-        "copy": "C. Otton over 28.5 receiving yards (-105)",
+        "copy": "J. Cuevas over 1.5 receptions (+170)",
         "date": "2026-12-27",
-        "fair": 0.961,
-        "game": "TB @ ATL",
-        "line": "o28.5",
-        "market": "rec yards",
-        "note": "mean 69.3 vs book o28.5 (ratio 2.43) · fair_p re-priced at HR 12/26 line · price-needed −403 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "C. Otton",
-        "price": -105,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "TB"
-       },
-       {
-        "anchor": "Top 10 #4 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
-        "book": "Hard Rock",
-        "copy": "J. Johnson over 36.5 receiving yards (+100)",
-        "date": "2026-12-27",
-        "fair": 0.75,
-        "game": "ARI @ NO",
-        "line": "o36.5",
-        "market": "rec yards",
-        "note": "mean 85.6 vs book o36.5 (ratio 2.35) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
-        "player": "J. Johnson",
-        "price": 100,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "NO"
-       }
-      ],
-      "price": 1735
-     },
-     {
-      "dec": 12.191,
-      "label": "Bando Group 2",
-      "legs": [
-       {
-        "anchor": "Top 10 #5 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
-        "book": "Hard Rock",
-        "copy": "J. Hill over 2.5 receptions (-130)",
-        "date": "2026-12-27",
-        "fair": 0.99,
+        "fair": 0.989,
         "game": "CLE @ BAL",
-        "line": "o2.5",
+        "line": "o1.5",
         "market": "receptions",
-        "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/26 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "J. Hill",
-        "price": -130,
+        "note": "mean 4.2 vs book o1.5 (ratio 2.80) · fair_p re-priced at HR 12/27 line · price-needed −468 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Cuevas",
+        "price": 170,
         "section": "Top 10",
         "sport": "football",
         "team": "BAL"
        },
        {
-        "anchor": "Top 10 #6 · fair_p 0.985 · 0/5 L5 · vs #29 defense (soft)",
+        "anchor": "Top 10 #4 · fair_p 0.971 · 0/5 L5 · vs #24 defense (soft)",
         "book": "Hard Rock",
-        "copy": "G. Dulcich over 2.5 receptions (-140)",
+        "copy": "C. Otton over 26.5 receiving yards (+105)",
         "date": "2026-12-27",
-        "fair": 0.985,
-        "game": "LAC @ MIA",
-        "line": "o2.5",
-        "market": "receptions",
-        "note": "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/26 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "G. Dulcich",
-        "price": -140,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "MIA"
-       },
-       {
-        "anchor": "Top 10 #7 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
-        "book": "Hard Rock",
-        "copy": "B. Bowers over 6.5 receptions (+115)",
-        "date": "2026-12-27",
-        "fair": 0.75,
-        "game": "TEN @ LV",
-        "line": "o6.5",
-        "market": "receptions",
-        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
-        "player": "B. Bowers",
-        "price": 115,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "LV"
-       },
-       {
-        "anchor": "Top 10 #10 · fair_p 0.967 · 0/5 L5 · vs #24 defense (soft)",
-        "book": "Hard Rock",
-        "copy": "J. Williams over 2.5 receptions (-115)",
-        "date": "2026-12-27",
-        "fair": 0.967,
+        "fair": 0.971,
         "game": "TB @ ATL",
-        "line": "o2.5",
-        "market": "receptions",
-        "note": "mean 4.5 vs book o2.5 (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed −414 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "J. Williams",
-        "price": -115,
+        "line": "o26.5",
+        "market": "rec yards",
+        "note": "mean 69.3 vs book o26.5 (ratio 2.62) · fair_p re-priced at HR 12/27 line · price-needed −425 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "C. Otton",
+        "price": 105,
         "section": "Top 10",
         "sport": "football",
         "team": "TB"
        }
       ],
-      "price": 1119
+      "price": 2340
+     },
+     {
+      "dec": 17.132,
+      "label": "Bando Group 2",
+      "legs": [
+       {
+        "anchor": "Top 10 #5 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "J. Johnson over 37.5 receiving yards (+100)",
+        "date": "2026-12-27",
+        "fair": 0.75,
+        "game": "ARI @ NO",
+        "line": "o37.5",
+        "market": "rec yards",
+        "note": "mean 85.6 vs book o37.5 (ratio 2.28) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "player": "J. Johnson",
+        "price": 100,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "NO"
+       },
+       {
+        "anchor": "Top 10 #6 · fair_p 0.995 · 0/5 L5 · vs #29 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "O. Gordon over 2.5 receptions (+140)",
+        "date": "2026-12-27",
+        "fair": 0.995,
+        "game": "LAC @ MIA",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 5.6 vs book o2.5 (ratio 2.24) · fair_p re-priced at HR 12/27 line · price-needed −487 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "O. Gordon",
+        "price": 140,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "MIA"
+       },
+       {
+        "anchor": "Top 10 #8 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "J. Hill over 2.5 receptions (-115)",
+        "date": "2026-12-27",
+        "fair": 0.99,
+        "game": "CLE @ BAL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/27 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Hill",
+        "price": -115,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BAL"
+       },
+       {
+        "anchor": "Top 10 #10 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
+        "book": "Hard Rock",
+        "copy": "B. Bowers over 6.5 receptions (-110)",
+        "date": "2026-12-27",
+        "fair": 0.75,
+        "game": "TEN @ LV",
+        "line": "o6.5",
+        "market": "receptions",
+        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "player": "B. Bowers",
+        "price": -110,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "LV"
+       }
+      ],
+      "price": 1613
      }
     ],
     "note": "2 Bando groups built from green-light legs only — the ones the analysis feels strongest about, mixed across sports. No price cap here, just solid legs; every leg still carries a real book price."
@@ -5460,11 +5426,7 @@
    },
    "value": {
     "excluded": [
-     "Devin Booker PTS o25.5 @ -240 (Lock Party, fails -200 cap)",
      "T. Allgeier rush attempts (Lab, no book price)",
-     "B. Tuten rush attempts (Lab, no book price)",
-     "T. Allgeier rush yards (Lab, no book price)",
-     "J. Williams rush attempts (Lab, no book price)",
      "Nikita Kucherov Assists o0.5 (hockey Top Props, no book price)",
      "Brandon Hagel SOG o1.5 (hockey Top Props, no book price)",
      "Quinn Hughes Assists o0.5 (hockey Top Props, no book price)",
@@ -5473,79 +5435,96 @@
      "Nick Suzuki Assists o0.5 (hockey Assists, no book price)",
      "Lane Hutson Assists o0.5 (hockey Assists, no book price)",
      "Jack Eichel Assists o0.5 (hockey Assists, no book price)",
-     "Quinn Hughes Assists o0.5 (hockey Assists, no book price)"
+     "Quinn Hughes Assists o0.5 (hockey Assists, no book price)",
+     "G. Dulcich receptions o2.5 @ -140 (Top 10) — independence check: same game as D. Njoku (LAC @ MIA) — shared game script"
     ],
     "note": "3 value slips built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
-      "dec": 9.176,
+      "dec": 11.9,
       "label": "DNA Value Slip 1",
       "legs": [
        {
         "anchor": "Top 10 #1 · fair_p 0.838 · 0/5 L5 · vs #1 defense (hard)",
         "book": "Hard Rock",
-        "copy": "G. Kittle anytime touchdown (+135)",
+        "copy": "G. Kittle anytime touchdown (+115)",
         "date": "2026-12-27",
         "fair": 0.838,
         "game": "SF @ KC",
         "line": "anytime TD",
         "market": "anytime TD",
-        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
+        "note": "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/27 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer",
         "player": "G. Kittle",
-        "price": 135,
+        "price": 115,
         "section": "Top 10",
         "sport": "football",
         "team": "SF"
        },
        {
-        "anchor": "Top 10 #2 · fair_p 0.982 · 0/5 L5 · vs #19 defense",
+        "anchor": "Top 10 #2 · fair_p 0.985 · 0/5 L5 · vs #19 defense",
         "book": "Hard Rock",
-        "copy": "E. Raridon over 25.5 receiving yards (+100)",
+        "copy": "E. Raridon over 24.5 receiving yards (+105)",
         "date": "2026-12-27",
-        "fair": 0.982,
+        "fair": 0.985,
         "game": "NE @ NYJ",
-        "line": "o25.5",
+        "line": "o24.5",
         "market": "rec yards",
-        "note": "mean 71.3 vs book o25.5 (ratio 2.80) · fair_p re-priced at HR 12/26 line · price-needed −449 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer",
+        "note": "mean 71.3 vs book o24.5 (ratio 2.91) · fair_p re-priced at HR 12/27 line · price-needed −457 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer",
         "player": "E. Raridon",
-        "price": 100,
+        "price": 105,
         "section": "Top 10",
         "sport": "football",
         "team": "NE"
        },
        {
-        "anchor": "Top 10 #3 · fair_p 0.961 · 0/5 L5 · vs #24 defense (soft)",
+        "anchor": "Top 10 #3 · fair_p 0.989 · 0/5 L5 · vs #9 defense (hard)",
         "book": "Hard Rock",
-        "copy": "C. Otton over 28.5 receiving yards (-105)",
+        "copy": "J. Cuevas over 1.5 receptions (+170)",
         "date": "2026-12-27",
-        "fair": 0.961,
-        "game": "TB @ ATL",
-        "line": "o28.5",
-        "market": "rec yards",
-        "note": "mean 69.3 vs book o28.5 (ratio 2.43) · fair_p re-priced at HR 12/26 line · price-needed −403 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "C. Otton",
-        "price": -105,
+        "fair": 0.989,
+        "game": "CLE @ BAL",
+        "line": "o1.5",
+        "market": "receptions",
+        "note": "mean 4.2 vs book o1.5 (ratio 2.80) · fair_p re-priced at HR 12/27 line · price-needed −468 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Cuevas",
+        "price": 170,
         "section": "Top 10",
         "sport": "football",
-        "team": "TB"
+        "team": "BAL"
        }
       ],
-      "price": 818
+      "price": 1090
      },
      {
-      "dec": 6.066,
+      "dec": 9.84,
       "label": "DNA Value Slip 2",
       "legs": [
        {
-        "anchor": "Top 10 #4 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
+        "anchor": "Top 10 #4 · fair_p 0.971 · 0/5 L5 · vs #24 defense (soft)",
         "book": "Hard Rock",
-        "copy": "J. Johnson over 36.5 receiving yards (+100)",
+        "copy": "C. Otton over 26.5 receiving yards (+105)",
+        "date": "2026-12-27",
+        "fair": 0.971,
+        "game": "TB @ ATL",
+        "line": "o26.5",
+        "market": "rec yards",
+        "note": "mean 69.3 vs book o26.5 (ratio 2.62) · fair_p re-priced at HR 12/27 line · price-needed −425 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "C. Otton",
+        "price": 105,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "TB"
+       },
+       {
+        "anchor": "Top 10 #5 · fair_p 0.750 · 0/5 L5 · vs #31 defense (soft)",
+        "book": "Hard Rock",
+        "copy": "J. Johnson over 37.5 receiving yards (+100)",
         "date": "2026-12-27",
         "fair": 0.75,
         "game": "ARI @ NO",
-        "line": "o36.5",
+        "line": "o37.5",
         "market": "rec yards",
-        "note": "mean 85.6 vs book o36.5 (ratio 2.35) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "note": "mean 85.6 vs book o37.5 (ratio 2.28) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
         "player": "J. Johnson",
         "price": 100,
         "section": "Top 10",
@@ -5553,94 +5532,78 @@
         "team": "NO"
        },
        {
-        "anchor": "Top 10 #5 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
+        "anchor": "Top 10 #6 · fair_p 0.995 · 0/5 L5 · vs #29 defense (soft)",
         "book": "Hard Rock",
-        "copy": "J. Hill over 2.5 receptions (-130)",
+        "copy": "O. Gordon over 2.5 receptions (+140)",
         "date": "2026-12-27",
-        "fair": 0.99,
-        "game": "CLE @ BAL",
-        "line": "o2.5",
-        "market": "receptions",
-        "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/26 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "J. Hill",
-        "price": -130,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "BAL"
-       },
-       {
-        "anchor": "Top 10 #6 · fair_p 0.985 · 0/5 L5 · vs #29 defense (soft)",
-        "book": "Hard Rock",
-        "copy": "G. Dulcich over 2.5 receptions (-140)",
-        "date": "2026-12-27",
-        "fair": 0.985,
+        "fair": 0.995,
         "game": "LAC @ MIA",
         "line": "o2.5",
         "market": "receptions",
-        "note": "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/26 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
-        "player": "G. Dulcich",
-        "price": -140,
+        "note": "mean 5.6 vs book o2.5 (ratio 2.24) · fair_p re-priced at HR 12/27 line · price-needed −487 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "O. Gordon",
+        "price": 140,
         "section": "Top 10",
         "sport": "football",
         "team": "MIA"
        }
       ],
-      "price": 507
+      "price": 884
      },
      {
-      "dec": 14.62,
+      "dec": 6.968,
       "label": "DNA Value Slip 3",
       "legs": [
        {
-        "anchor": "Top 10 #7 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
+        "anchor": "Top 10 #7 · fair_p 0.866 · 0/5 L5 · vs #18 defense",
         "book": "Hard Rock",
-        "copy": "B. Bowers over 6.5 receptions (+115)",
+        "copy": "D. Njoku over 24.5 receiving yards (-105)",
+        "date": "2026-12-27",
+        "fair": 0.866,
+        "game": "LAC @ MIA",
+        "line": "o24.5",
+        "market": "rec yards",
+        "note": "mean 53.1 vs book o24.5 (ratio 2.17) · fair_p re-priced at HR 12/27 line · price-needed −260 (+20% edge) · faces #18 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ QUESTIONABLE — slate inactives list (not official gameday inactives) · ⚠️ Questionable at sun_early lock",
+        "player": "D. Njoku",
+        "price": -105,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "LAC"
+       },
+       {
+        "anchor": "Top 10 #8 · fair_p 0.990 · 0/5 L5 · vs #9 defense (hard)",
+        "book": "Hard Rock",
+        "copy": "J. Hill over 2.5 receptions (-115)",
+        "date": "2026-12-27",
+        "fair": 0.99,
+        "game": "CLE @ BAL",
+        "line": "o2.5",
+        "market": "receptions",
+        "note": "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/27 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer",
+        "player": "J. Hill",
+        "price": -115,
+        "section": "Top 10",
+        "sport": "football",
+        "team": "BAL"
+       },
+       {
+        "anchor": "Top 10 #10 · fair_p 0.750 · 0/5 L5 · vs #22 defense",
+        "book": "Hard Rock",
+        "copy": "B. Bowers over 6.5 receptions (-110)",
         "date": "2026-12-27",
         "fair": 0.75,
         "game": "TEN @ LV",
         "line": "o6.5",
         "market": "receptions",
-        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+        "note": "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
         "player": "B. Bowers",
-        "price": 115,
+        "price": -110,
         "section": "Top 10",
         "sport": "football",
         "team": "LV"
-       },
-       {
-        "anchor": "Top 10 #8 · fair_p 0.615 · 0/5 L5 · vs #5 defense (hard)",
-        "book": "Hard Rock",
-        "copy": "T. Tremble anytime touchdown (+240)",
-        "date": "2026-12-27",
-        "fair": 0.615,
-        "game": "CAR @ PIT",
-        "line": "anytime TD",
-        "market": "anytime TD",
-        "note": "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/26 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D",
-        "player": "T. Tremble",
-        "price": 240,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "CAR"
-       },
-       {
-        "anchor": "Top 10 #9 · fair_p 0.717 · 0/5 L5 · vs #17 defense",
-        "book": "Hard Rock",
-        "copy": "R. Virgil over 35.5 receiving yards (+100)",
-        "date": "2026-12-27",
-        "fair": 0.717,
-        "game": "ARI @ NO",
-        "line": "o35.5",
-        "market": "rec yards",
-        "note": "mean 67.3 vs book o35.5 (ratio 1.90) · fair_p re-priced at HR 12/26 line · price-needed −149 (+20% edge) · faces #17 pass D",
-        "player": "R. Virgil",
-        "price": 100,
-        "section": "Top 10",
-        "sport": "football",
-        "team": "ARI"
        }
       ],
-      "price": 1362
+      "price": 597
      }
     ]
    }
@@ -5682,7 +5645,7 @@
    28,
    "GREEN",
    0,
-   "L7 6/7 (✗✓✓✓✓✓✓) · L5 med 3.0 vs line 1.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 26 pull)",
+   "L7 6/7 (✗✓✓✓✓✓✓) · L5 med 3.0 vs line 1.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 27 pull)",
    "JAX @ DAL",
    "SNF"
   ],
@@ -5705,7 +5668,7 @@
    28,
    "YELLOW",
    1,
-   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 6.0 vs line 3.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 26 pull)",
+   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 6.0 vs line 3.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 27 pull)",
    "JAX @ DAL",
    "SNF"
   ],
@@ -5728,7 +5691,7 @@
    30,
    "RED",
    0,
-   "L7 5/7 (✓✓✓✓✗✗✓) · L5 med 68.0 vs line 64.5 · car 17.8/g, 78% share · opp TB rush #21 (season #15 → L5 #30, softening) · line: scout ref — no book line in Dec 26 cache",
+   "L7 5/7 (✓✓✓✓✗✗✓) · L5 med 68.0 vs line 64.5 · car 17.8/g, 78% share · opp TB rush #21 (season #15 → L5 #30, softening) · line: scout ref — no book line in Dec 27 cache",
    "TB @ ATL",
    "Early"
   ],
@@ -5751,32 +5714,9 @@
    28,
    "YELLOW",
    0,
-   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 83.0 vs line 48.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 26 pull)",
+   "L7 5/7 (✓✗✓✓✓✓✗) · L5 med 83.0 vs line 48.5 · tgt 10.0/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 27 pull)",
    "JAX @ DAL",
    "SNF"
-  ],
-  [
-   "D.Vele",
-   "NO",
-   "WR",
-   "rec yards",
-   26.5,
-   "book",
-   0.269,
-   5,
-   "✓✗✗✓✓✓✓",
-   "54, 17, 14, 76, 27, 30, 31",
-   30.0,
-   "tgt 5.2/g",
-   "ARI",
-   31,
-   31,
-   32,
-   "YELLOW",
-   0,
-   "L7 5/7 (✓✗✗✓✓✓✓) · L5 med 30.0 vs line 26.5 · tgt 5.2/g · opp ARI pass #31 (season #31 → L5 #32, softening) · line: Hard Rock book line (Dec 26 pull)",
-   "ARI @ NO",
-   "Early"
   ],
   [
    "D.Vele",
@@ -5797,7 +5737,7 @@
    32,
    "YELLOW",
    0,
-   "L7 5/7 (✓✗✗✓✓✓✓) · L5 med 3.0 vs line 2.5 · tgt 5.2/g · opp ARI pass #31 (season #31 → L5 #32, softening) · line: Hard Rock book line (Dec 26 pull)",
+   "L7 5/7 (✓✗✗✓✓✓✓) · L5 med 3.0 vs line 2.5 · tgt 5.2/g · opp ARI pass #31 (season #31 → L5 #32, softening) · line: Hard Rock book line (Dec 27 pull)",
    "ARI @ NO",
    "Early"
   ],
@@ -5820,28 +5760,30 @@
    28,
    "YELLOW",
    0,
-   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 44.0 vs line 16.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 26 pull)",
+   "L7 5/7 (✗✓✓✓✗✓✓) · L5 med 44.0 vs line 16.5 · tgt 5.6/g · opp DAL pass #30 (season #26 → L5 #28, softening) · line: Hard Rock book line (Dec 27 pull)",
    "JAX @ DAL",
    "SNF"
   ]
  ],
  "flags": [
-  "🔄 Dec 27 5AM ET Soccer scout (3 PL games): Mateta out + Palace injury crisis (Arsenal STRONG win, margin LEAN, Saka out); Palmer/Pedro returning just-returned cap no fire, Colwill suspended, Rudoni doubt (Chelsea LEAN); Martinez/de Ligt confirmed out + Mbeumo doubt (Man Utd COIN FLIP side, BTTS STRONG, Mbeumo unrated); Murillo/Delap fit. Analyst tiers built on this news. NFL Sunday primer entries from Dec 26 21:15 ET carried forward below; Dec 26 game entries dropped as stale.",
+  "🔄 Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
-  "TB @ ATL gate total 41.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "CLE @ BAL gate total 41.5 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "LAC @ MIA gate total 42.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "ARI @ NO gate total 45.5 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "NE @ NYJ gate total 41.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "CAR @ PIT gate total 43.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "TEN @ LV gate total 52.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "SF @ KC gate total 47.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "JAX @ DAL gate total 55.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "NYG @ DET gate total 50.0 from HR 12/26 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
+  "TB @ ATL gate total 41.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "CLE @ BAL gate total 42.5 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "LAC @ MIA gate total 42.5 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "ARI @ NO gate total 44.5 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "NE @ NYJ gate total 41.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "CAR @ PIT gate total 42.5 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "TEN @ LV gate total 51.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "SF @ KC gate total 47.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "JAX @ DAL gate total 55.5 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "JAX @ DAL gate spread -3.5 from HR 12/27 cache (slate -4.0) — Gate-1 on fresh spread.",
+  "NYG @ DET gate total 50.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "NYG @ DET gate spread 6.0 from HR 12/27 cache (slate 5.5) — Gate-1 on fresh spread.",
+  "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
   "PHI: pipeline QB Joe Milton III → verified starter Sirianni Dec 22: McKee starts Thu vs HOU; Milton high ankle sprain out (likely season); Hurts IR.",
   "ATL: pipeline QB Andy Dalton → verified starter Atlanta named Daniel Jones starter Tue, benching Dalton; Penix IR.",
   "PIT: pipeline QB Mason Rudolph → verified starter Rudolph hamstring out multiple weeks; Howard NFL debut Sun vs CAR.",
@@ -5854,7 +5796,8 @@
   "TNF LOCK MODEL INPUT FLAG: Goedert active but not in model — Stowers/Ertz TE volume overstated, downgraded; Goedert just-returned strong YELLOW max; numbers not re-run (no manual override).",
   "SAT PRIMER MODEL INPUT FLAG: Miller RB3 (2.5 touches/g) downgraded stay-away; Robinson not carded, no fabricated fair_p. Pitts no designation but Jones QB uncertainty.",
   "SAT PRIMER: Allgeier downgraded one light, slip annotated adjusted. Numbers not re-run.",
-  "SAT PRIMER: conditional removed, just-returned cap (no GREEN anchor). Hunter out would soften Lamb/Pickens — annotate only."
+  "SAT PRIMER: conditional removed, just-returned cap (no GREEN anchor). Hunter out would soften Lamb/Pickens — annotate only.",
+  "SUN EARLY LOCK Dec 27: Judkins returning, just-returned cap strong YELLOW max, numbers not re-run. BAL secondary Wiggins/Hawkins OUT, Hamilton/Humphrey Q."
  ],
  "gameDates": {
   "ARI @ NO": "2026-12-27",
@@ -5889,8 +5832,8 @@
    "CLE @ BAL",
    "BAL",
    -3.0,
-   41.5,
-   22.25,
+   42.5,
+   22.75,
    "CLE #15",
    "CLE #9 🛡️",
    "No — Gate-1 fail"
@@ -5899,8 +5842,8 @@
    "LAC @ MIA",
    "LAC",
    -4.5,
-   42.0,
-   23.25,
+   42.5,
+   23.5,
    "MIA #22",
    "MIA #18",
    "No — Step 2 fail"
@@ -5908,9 +5851,9 @@
   [
    "ARI @ NO",
    "NO",
-   -6.5,
-   45.5,
-   26.0,
+   -7.0,
+   44.5,
+   25.75,
    "ARI #28 🎯",
    "ARI #31 🎯",
    "YES — all sections"
@@ -5928,8 +5871,8 @@
   [
    "CAR @ PIT",
    "CAR",
-   -2.5,
-   43.0,
+   -3.0,
+   42.5,
    22.75,
    "PIT #6 🛡️",
    "PIT #5 🛡️",
@@ -5939,8 +5882,8 @@
    "TEN @ LV",
    "LV",
    -3.0,
-   52.0,
-   27.5,
+   51.0,
+   27.0,
    "TEN #32 🎯",
    "TEN #22",
    "No — Gate-1 fail"
@@ -5958,19 +5901,19 @@
   [
    "JAX @ DAL",
    "JAX",
-   -4.0,
-   55.0,
+   -3.5,
+   55.5,
    29.5,
    "DAL #31 🎯",
    "DAL #30 🎯",
-   "YES — all sections"
+   "No — Gate-1 fail"
   ],
   [
    "NYG @ DET",
    "DET",
-   -5.5,
+   -6.0,
    50.0,
-   27.75,
+   28.0,
    "NYG #10 🛡️",
    "NYG #28 🎯",
    "YES — all sections"
@@ -6007,7 +5950,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "g": "TOR @ MTL",
@@ -6253,7 +6195,6 @@
    {
     "adj": 1.27,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.727,
@@ -6286,7 +6227,6 @@
    {
     "adj": 1.16,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.689,
@@ -6406,7 +6346,6 @@
    {
     "adj": 0.76,
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.56,
@@ -6467,9 +6406,6 @@
    },
    {
     "adj": 0.77,
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.559,
     "fire": true,
     "flag": "",
@@ -7165,7 +7101,6 @@
   "goals": [
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.466,
@@ -7196,7 +7131,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.466,
@@ -7216,7 +7150,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.457,
@@ -7300,9 +7233,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.398,
     "fire": true,
     "flag": "",
@@ -7788,9 +7718,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.332,
     "fire": false,
     "flag": "",
@@ -7846,7 +7773,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.331,
@@ -7961,7 +7887,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.33,
@@ -9691,9 +9616,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.538,
     "flag": "",
     "g": "TOR @ MTL",
@@ -9724,7 +9646,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.497,
@@ -9756,9 +9677,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.559,
     "flag": "",
     "g": "TOR @ MTL",
@@ -9789,7 +9707,6 @@
    },
    {
     "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7",
      "⚠️ Ivan Demidov OUT flag"
     ],
     "fair": 0.56,
@@ -9821,9 +9738,6 @@
     "vol": "HIGH"
    },
    {
-    "cautions": [
-     "⚠️ trap-game context: model-market gap +0.7"
-    ],
     "fair": 0.494,
     "flag": "",
     "g": "TOR @ MTL",
@@ -11570,6 +11484,16 @@
       "team": "ATL"
      },
      {
+      "affects": "CAR/PIT props / Q1",
+      "answer": "Official inactives ~11:30 AM ET",
+      "changed": "Metcalf downgrade in same push; numbers not re-run",
+      "detail": "Howard first start PIT, Freiermuth OUT; Metcalf card downgraded, Tremble/McMillan absorb if Waller sits",
+      "game": "CAR@PIT Sun 1:00 PM ET",
+      "player": "Jaycee Horn OUT; Waller doubtful (CAR)",
+      "status": "Horn OUT (pipeline: questionable); Waller DOUBTFUL; Coker/Ekwonu Q",
+      "team": "CAR"
+     },
+     {
       "affects": "PIT/CAR props / Q1 Adjustment applied in this push: DEAD rows — remove. Darnell Washington TE1, Tonyan expanded; neither carded, no fabricated fair_p. Boswell + Herbig cleared Sat (no designation)..",
       "answer": "Lock Sun 11:30 AM ET",
       "changed": "Freiermuth dead rows removed",
@@ -11646,68 +11570,68 @@
     "rows": [
      {
       "affects": "Palace attack / Arsenal margin Adjustment applied in this push: Nketiah expected to lead line; Osorio/Pino absorb (small sample); BTTS capped LEAN weak; numbers not re-run (analyst tiers).",
-      "answer": "XI 1PM ET",
-      "changed": "Arsenal STRONG win, margin LEAN; BTTS LEAN weak",
-      "detail": "Chilwell/Sarr/Timber/Ahanor/Riad out; Mitchell/Benitez/Canvot late tests; Nketiah expected striker",
+      "answer": "Locked 1:04PM ET",
+      "changed": "Arsenal STRONG win stands, margin LEAN; BTTS LEAN weak stands",
+      "detail": "Nketiah leads line, Osorio/Pino behind; Henderson GK; Benitez bench; Chilwell/Sarr/Timber/Ahanor/Riad out",
       "game": "Arsenal 2PM ET",
-      "player": "Mateta OUT; Strand Larsen/Doucoure conflict",
-      "status": "Mateta OUT (hamstring); 6 more out; Strand Larsen/Doucoure out-vs-doubt",
+      "player": "Mateta OUT; Strand Larsen bench, Doucoure absent",
+      "status": "CONFIRMED XI 1:04PM ET: Mateta OUT, Strand Larsen BENCH (fit), Doucoure absent; Mitchell/Canvot start",
       "team": "Crystal Palace"
      },
      {
-      "affects": "Arsenal attack Adjustment applied in this push: Madueke/Tzolis wide; Havertz scorer 40-45% analyst est., no 🔥; away scoring caps margin.",
-      "answer": "XI 1PM ET",
-      "changed": "No fire scorer; win-by-2 LEAN only",
-      "detail": "Near training return, not risked; Zubimendi back; Saliba/Konsa + Havertz/Gyokeres unresolved",
+      "affects": "Arsenal attack Adjustment applied in this push: Dowman/Tzolis wide (Madueke/Eze bench per 1:04PM ET lock); Havertz scorer 40-45% analyst est., no 🔥; away scoring caps margin.",
+      "answer": "Locked 1:04PM ET",
+      "changed": "Havertz scorer 40-45% live, no fire; Madueke/Eze scorer legs dead as starters; win-by-2 LEAN only",
+      "detail": "Madueke/Eze/Gyokeres/Konsa bench; Rice/Merino pivot; Raya GK",
       "game": "Palace 2PM ET",
       "player": "Bukayo Saka",
-      "status": "OUT (quad) — only Arsenal absentee",
+      "status": "OUT (quad) — confirmed absent; Havertz + Saliba START, Dowman first PL start",
       "team": "Arsenal"
      },
      {
-      "affects": "Chelsea attack/defence Adjustment applied in this push: Chelsea win LEAN, Over/BTTS LEAN YES; Pedro scorer 35-40% XI-conditional, unrated if benched.",
-      "answer": "XI 8AM ET",
-      "changed": "Chelsea LEAN; Pedro scorer XI-conditional, just-returned cap",
-      "detail": "Pedro first start since mid-Oct if picked; Colwill suspended, Lacroix in; James/Hato/Emegha/Anselmino out",
+      "affects": "Chelsea attack/defence Adjustment applied in this push: Chelsea win LEAN firmer; Pedro scorer 35-40% analyst est. now live (XI-conditional resolved), Rogers 35-40%, Palmer 30-35%; Over 2.5 LEAN (strong end) stands; Lacroix for suspended Colwill, Henderson for Lavia, Martinez GK; numbers not re-run (analyst tiers).",
+      "answer": "Locked 8:04AM ET",
+      "changed": "Chelsea LEAN firmer; Pedro scorer live, just-returned cap no fire",
+      "detail": "Pedro first start since mid-Oct; Colwill suspended Lacroix in, Henderson in, Martinez GK; James/Hato out",
       "game": "Coventry 9AM ET",
       "player": "Joao Pedro / Cole Palmer",
-      "status": "Palmer expected start; Pedro start decision Sat",
+      "status": "CONFIRMED START (both) 8:04AM ET lock",
       "team": "Chelsea"
      },
      {
-      "affects": "Coventry attack Adjustment applied in this push: Chelsea defence reshuffled (James/Hato still out); Coventry attack depleted (Awoniyi/Wright out); Chelsea LEAN stands.",
-      "answer": "XI 8AM ET",
-      "changed": "Rudoni scorer unrated; BTTS capped LEAN",
-      "detail": "Awoniyi/Wright/Eccles out; Sakamoto pushing to start",
+      "affects": "Coventry attack Adjustment applied in this push: Rudoni/Thomas-Asante scorer reads dead as starters (bench only); Cherif up top, Gboho+Sakamoto behind, Rushworth GK saves HIGH stands; BTTS LEAN YES weaker Coventry leg, Chelsea LEAN stands; numbers not re-run (analyst tiers).",
+      "answer": "Locked 8:04AM ET",
+      "changed": "Coventry scorer reads dead as starters; BTTS LEAN weaker leg",
+      "detail": "Thomas-Asante also bench; Cherif/Gboho/Sakamoto start; Awoniyi/Wright/Eccles out; Rushworth GK",
       "game": "Chelsea 9AM ET",
       "player": "Jack Rudoni",
-      "status": "DOUBT (shoulder)",
+      "status": "BENCH (shoulder) 8:04AM ET lock",
       "team": "Coventry City"
      },
      {
-      "affects": "Man Utd defence/attack Adjustment applied in this push: Maguire+Shaw centre-backs; six senior absentees; Cunha/Rashford returns absorb; goals read over side.",
-      "answer": "XI 10:30AM ET",
-      "changed": "Side COIN FLIP; Mbeumo unrated; BTTS STRONG",
-      "detail": "Yoro/Baleba/Sesko/Ugarte out; Cunha could start, Rashford back",
+      "affects": "Man Utd defence/attack Adjustment applied in this push: Mbeumo starts up front, scorer read live as starter only (not top candidate, just-injured cap); Bruno Fernandes 35-40% analyst est. stands; Dorgu for Dalot, Maguire+Shaw CBs, Lammens GK; numbers not re-run (analyst tiers).",
+      "answer": "Locked 10:34AM ET",
+      "changed": "Cunha scorer leg dead; Mbeumo live capped; BTTS STRONG / side COIN FLIP stand",
+      "detail": "Dorgu for Dalot; Maguire+Shaw CBs, Lammens GK; Yoro/Baleba/Sesko/Ugarte out; Rashford/Mount/Fernandes front four",
       "game": "Forest 11:30AM ET",
-      "player": "Martinez / de Ligt OUT; Mbeumo doubt",
-      "status": "Martinez+de Ligt confirmed OUT; Mbeumo ankle doubt",
+      "player": "Mbeumo STARTS; Cunha MISSING; Martinez/de Ligt OUT",
+      "status": "CONFIRMED XI 10:34AM ET lock: Mbeumo starts, Cunha not in squad",
       "team": "Manchester United"
      },
      {
-      "affects": "Forest defence/attack Adjustment applied in this push: Forest unbeaten in five, only Wood/Savona out; McAtee/Dominguez late tests.",
-      "answer": "XI 10:30AM ET",
-      "changed": "Forest unbeaten-in-five read stands",
-      "detail": "Wood/Savona only definite outs; McAtee/Dominguez late tests",
+      "affects": "Forest defence/attack Adjustment applied in this push: Forest XI as scouted (Sels; Jair Cunha/Diomande/Murillo; Ndoye/Gibbs-White behind Delap); McAtee bench, Dominguez absent, Wood/Savona out; Delap scorer 30-35% analyst est. stands; BTTS STRONG stands.",
+      "answer": "Locked 10:34AM ET",
+      "changed": "Forest read as scouted; BTTS STRONG stands",
+      "detail": "Sels GK; Jair Cunha/Diomande/Murillo back three; Ndoye/Gibbs-White behind Delap; Dominguez absent, Wood/Savona out",
       "game": "Man Utd 11:30AM ET",
-      "player": "Murillo / Delap fit",
-      "status": "Murillo back from suspension; Delap fit",
+      "player": "Murillo / Delap CONFIRMED START; McAtee bench",
+      "status": "CONFIRMED XI 10:34AM ET lock",
       "team": "Nottingham Forest"
      }
     ]
    }
   },
-  "updatedAt": "2026-12-27T05:05:00-05:00"
+  "updatedAt": "2026-12-27T13:04:00-05:00"
  },
  "insurance": null,
  "lab": [
@@ -11722,7 +11646,7 @@
    0.784,
    1.5,
    0,
-   "Opp rush 🛡️#10 · mean/line 3.00 · favorite script (DET −5.5) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/26",
+   "Opp rush 🛡️#10 · mean/line 3.00 · favorite script (DET −6) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/27",
    -350
   ],
   [
@@ -11736,7 +11660,7 @@
    1.0,
    28.1,
    1,
-   "Opp rush 🛡️#10 · mean/line 2.08 · favorite script (DET −5.5) · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
+   "Opp rush 🛡️#10 · mean/line 2.08 · favorite script (DET −6) · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
    null
   ],
   [
@@ -11750,35 +11674,7 @@
    0.945,
    20.4,
    1,
-   "Opp rush 🎯#26 · mean/line 1.51 · dog side — garbage-time volume only · ⚠️ Caution: projected for 67.8% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   null
-  ],
-  [
-   "RB",
-   "B. Tuten",
-   "JAX",
-   "JAX @ DAL",
-   "SNF",
-   "anytime TD",
-   0.5,
-   0.492,
-   0.7,
-   0,
-   "Opp rush 🎯#31 · mean/line 1.40 · favorite script (JAX −4) · script gate alt-up candidate · generated from slate · scout ref line, book price HR 12/26",
-   -200
-  ],
-  [
-   "RB",
-   "B. Tuten",
-   "JAX",
-   "JAX @ DAL",
-   "SNF",
-   "rush attempts",
-   13.5,
-   0.872,
-   18.4,
-   1,
-   "Opp rush 🎯#31 · mean/line 1.36 · favorite script (JAX −4) · ⚠️ Caution: projected for 57.8% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
+   "Opp rush 🎯#26 · mean/line 1.51 · dog side — garbage-time volume only · ⚠️ Caution: projected for 67.8% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
    null
   ],
   [
@@ -11792,22 +11688,8 @@
    0.589,
    83.2,
    0,
-   "Opp rush 🎯#26 · mean/line 1.29 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 67.8% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   null
-  ],
-  [
-   "RB",
-   "J. Williams",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "rush attempts",
-   13.5,
-   0.712,
-   15.8,
-   0,
-   "Opp rush 🛡️#3 · mean/line 1.17 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 69.0% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   null
+   "Opp rush 🎯#26 · mean/line 1.29 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 67.8% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   225
   ],
   [
    "RB",
@@ -11820,8 +11702,8 @@
    0.417,
    0.5,
    0,
-   "Opp rush 🎯#28 · mean/line 1.00 · favorite script (NO −6.5) · generated from slate · scout ref line, book price HR 12/26",
-   -110
+   "Opp rush 🎯#28 · mean/line 1.00 · favorite script (NO −7) · generated from slate · scout ref line, book price HR 12/27",
+   -105
   ],
   [
    "RB",
@@ -11834,7 +11716,7 @@
    0.4,
    0.5,
    0,
-   "Opp rush 🎯#28 · mean/line 1.00 · favorite script (NO −6.5) · generated from slate · scout ref line, book price HR 12/26",
+   "Opp rush 🎯#28 · mean/line 1.00 · favorite script (NO −7) · generated from slate · scout ref line, book price HR 12/27",
    240
   ],
   [
@@ -11848,8 +11730,8 @@
    0.789,
    364.1,
    0,
-   "Opp pass 🎯#31 · mean/line 1.46 · favorite script (NO −6.5) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/26",
-   105
+   "Opp pass 🎯#31 · mean/line 1.46 · favorite script (NO −7) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/27",
+   115
   ],
   [
    "QB",
@@ -11862,22 +11744,8 @@
    0.628,
    2.1,
    0,
-   "Opp pass 🎯#31 · mean/line 1.40 · favorite script (NO −6.5) · generated from slate · scout ref line, book price HR 12/26",
+   "Opp pass 🎯#31 · mean/line 1.40 · favorite script (NO −7) · generated from slate · scout ref line, book price HR 12/27",
    -125
-  ],
-  [
-   "QB",
-   "D. Prescott",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "pass yards",
-   249.5,
-   0.74,
-   288.2,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.16 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   -155
   ],
   [
    "QB",
@@ -11890,22 +11758,8 @@
    0.511,
    1.7,
    0,
-   "Opp pass 🎯#26 · mean/line 1.13 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   130
-  ],
-  [
-   "QB",
-   "D. Prescott",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "pass TDs",
-   1.5,
-   0.43,
-   1.5,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.00 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   -155
+   "Opp pass 🎯#26 · mean/line 1.13 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/27",
+   135
   ],
   [
    "Receiver",
@@ -11918,22 +11772,8 @@
    0.72,
    93.3,
    0,
-   "Opp pass 🎯#31 · mean/line 1.90 · favorite script (NO −6.5) · generated from slate · scout ref line, book price HR 12/26",
-   -220
-  ],
-  [
-   "Receiver",
-   "C. Lamb",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "rec yards",
-   54.5,
-   0.52,
-   70.4,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.44 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   -474
+   "Opp pass 🎯#31 · mean/line 1.90 · favorite script (NO −7) · generated from slate · scout ref line, book price HR 12/27",
+   -225
   ],
   [
    "Receiver",
@@ -11946,22 +11786,8 @@
    0.614,
    69.9,
    0,
-   "Opp pass 🎯#26 · mean/line 1.43 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -190
-  ],
-  [
-   "Receiver",
-   "G. Pickens",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "rec yards",
-   54.5,
-   0.636,
-   68.5,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 26.8% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -240
+   "Opp pass 🎯#26 · mean/line 1.43 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   -200
   ],
   [
    "Receiver",
@@ -11974,8 +11800,8 @@
    0.533,
    0.7,
    0,
-   "Opp pass #17 · mean/line 1.40 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   425
+   "Opp pass #17 · mean/line 1.40 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/27",
+   450
   ],
   [
    "Receiver",
@@ -11988,8 +11814,8 @@
    0.532,
    0.7,
    0,
-   "Opp pass 🎯#26 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · generated from slate · scout ref line, book price HR 12/26",
-   150
+   "Opp pass 🎯#26 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · generated from slate · scout ref line, book price HR 12/27",
+   155
   ],
   [
    "Receiver",
@@ -12002,7 +11828,7 @@
    0.561,
    68.1,
    0,
-   "Opp pass 🎯#28 · mean/line 1.39 · favorite script (DET −5.5) · generated from slate · scout ref line, book price HR 12/26",
+   "Opp pass 🎯#28 · mean/line 1.39 · favorite script (DET −6) · generated from slate · scout ref line, book price HR 12/27",
    null
   ],
   [
@@ -12016,8 +11842,8 @@
    0.775,
    5.6,
    0,
-   "Opp pass 🎯#26 · mean/line 1.38 · dog side — garbage-time volume only · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -210
+   "Opp pass 🎯#26 · mean/line 1.38 · dog side — garbage-time volume only · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   -230
   ],
   [
    "Receiver",
@@ -12030,8 +11856,8 @@
    0.519,
    67.3,
    0,
-   "Opp pass #17 · mean/line 1.37 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/26",
-   225
+   "Opp pass #17 · mean/line 1.37 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/27",
+   190
   ],
   [
    "Receiver",
@@ -12044,22 +11870,8 @@
    0.757,
    5.5,
    0,
-   "Opp pass #17 · mean/line 1.36 · dog side — garbage-time volume only · ⚠️ Caution: projected for 26.1% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -145
-  ],
-  [
-   "Receiver",
-   "G. Pickens",
-   "DAL",
-   "JAX @ DAL",
-   "SNF",
-   "receptions",
-   4.5,
-   0.727,
-   5.5,
-   0,
-   "Opp pass 🛡️#7 · mean/line 1.36 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 26.8% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -200
+   "Opp pass #17 · mean/line 1.36 · dog side — garbage-time volume only · ⚠️ Caution: projected for 26.1% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   -125
   ],
   [
    "Receiver",
@@ -12072,20 +11884,63 @@
    0.489,
    66.4,
    0,
-   "Opp pass #17 · mean/line 1.35 · dog side — garbage-time volume only · ⚠️ Caution: projected for 26.1% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/26",
-   -110
+   "Opp pass #17 · mean/line 1.35 · dog side — garbage-time volume only · ⚠️ Caution: projected for 26.1% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   100
+  ],
+  [
+   "Receiver",
+   "I. Likely",
+   "NYG",
+   "NYG @ DET",
+   "Mon",
+   "receptions",
+   4.5,
+   0.75,
+   8.1,
+   0,
+   "Opp pass 🎯#26 · mean/line 1.33 · dog side — garbage-time volume only · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   -130
+  ],
+  [
+   "Receiver",
+   "A. St. Brown",
+   "DET",
+   "NYG @ DET",
+   "Mon",
+   "rec yards",
+   54.5,
+   0.466,
+   62.1,
+   0,
+   "Opp pass 🎯#28 · mean/line 1.27 · favorite script (DET −6) · ⚠️ QUESTIONABLE — Ribs, scan good news, availability uncertain/doubtful lean-out (Campbell/Rapoport) · generated from slate · scout ref line, book price HR 12/27 · ⚠️ Questionable (lock)",
+   -275
+  ],
+  [
+   "Receiver",
+   "J. Johnson",
+   "NO",
+   "ARI @ NO",
+   "Early",
+   "receptions",
+   4.5,
+   0.75,
+   7.5,
+   0,
+   "Opp pass 🎯#31 · mean/line 1.23 · favorite script (NO −7) · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   220
   ]
  ],
  "meta": {
-  "buildNumber": 986,
+  "buildNumber": 997,
   "dynamicAdjustments": {
    "applied": [
+    "downgrade:DK Metcalf (PIT) / Will Howard debut (dna,q1)",
+    "annotate:Bryan Mbeumo (Man Utd) (injuryWatch)",
+    "annotate:Murillo / Liam Delap / James McAtee (Nottingham Forest) (injuryWatch)",
+    "annotate:Joao Pedro / Cole Palmer (Chelsea) (daily,injuryWatch)",
+    "downgrade:Jack Rudoni / Brandon Thomas-Asante (Coventry) (injuryWatch)",
     "downgrade:Jean-Philippe Mateta (Crystal Palace) (injuryWatch)",
     "annotate:Bukayo Saka (Arsenal) (injuryWatch)",
-    "annotate:Joao Pedro / Cole Palmer (Chelsea) (daily,injuryWatch)",
-    "downgrade:Levi Colwill (Chelsea) / Jack Rudoni (Coventry) (injuryWatch)",
-    "downgrade:Lisandro Martinez / Matthijs de Ligt / Bryan Mbeumo (Man Utd) (injuryWatch)",
-    "annotate:Murillo / Liam Delap (Nottingham Forest) (injuryWatch)",
     "downgrade:Chimere Dike (TEN) (injuryWatch)",
     "downgrade:Jam Miller (ATL) / Brian Robinson Jr. (dna)",
     "downgrade:Pat Freiermuth (PIT) (dna,injuryWatch)",
@@ -12095,29 +11950,30 @@
     "annotate:Baltimore secondary (Wiggins/Hawkins OUT Sat) (q1ReceptionBoard)",
     "annotate:Kimani Vidal / David Njoku (LAC) (dna)",
     "annotate:Darren Waller / Jalen Coker (CAR) (dna)",
-    "annotate:Maxx Crosby (LV) / Isaac Guerendo (SF) (allstar,q1ReceptionBoard)"
+    "annotate:Maxx Crosby (LV) / Isaac Guerendo (SF) (allstar,q1ReceptionBoard)",
+    "annotate:Kai Havertz / William Saliba (Arsenal) (daily)"
    ],
    "date": "2026-12-27",
-   "summary": "Dec 27 5AM ET Soccer scout (3 PL games): Mateta out + Palace injury crisis (Arsenal STRONG win, margin LEAN, Saka out); Palmer/Pedro returning just-returned cap no fire, Colwill suspended, Rudoni doubt (Chelsea LEAN); Martinez/de Ligt confirmed out + Mbeumo doubt (Man Utd COIN FLIP side, BTTS STRONG, Mbeumo unrated); Murillo/Delap fit. Analyst tiers built on this news. NFL Sunday primer entries from Dec 26 21:15 ET carried forward below; Dec 26 game entries dropped as stale.",
-   "updatedAt": "2026-12-27T05:05:00-05:00"
+   "summary": "Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire.",
+   "updatedAt": "2026-12-27T13:04:00-05:00"
   },
-  "labRows": 26,
-  "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o25.5 + C. Otton rec yards o28.5 + J. Johnson rec yards o36.5 + J. Hill receptions o2.5 = <b>+1282</b>, joint 0.701 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
-  "qualifying": "3 of 10",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 15 names being watched today.",
+  "labRows": 21,
+  "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o24.5 + J. Cuevas receptions o1.5 + C. Otton rec yards o26.5 + J. Johnson rec yards o37.5 = <b>+2169</b>, joint 0.709 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
+  "qualifying": "2 of 10",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 16 names being watched today.",
   "slateFallback": {
-   "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
+   "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
-    "alive": 74,
+    "alive": 82,
     "allstar": 10,
     "gates": 10,
-    "lab": 26,
-    "pool": 128,
+    "lab": 21,
+    "pool": 138,
     "q1": 10,
     "top10": 10
    },
    "failed": false,
-   "hrLabel": "HR 12/26",
+   "hrLabel": "HR 12/27",
    "sections": [
     "gates",
     "lab",
@@ -12126,9 +11982,9 @@
     "allstar"
    ]
   },
-  "sub": "10 games left · Sun Dec 27 + Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/26 pull — verify live",
+  "sub": "10 games left · Sun Dec 27 + Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/27 pull — verify live",
   "title": "Week 16",
-  "top10Pool": "128 → 74 alive → 10"
+  "top10Pool": "138 → 82 alive → 10"
  },
  "nba": {
   "cupCard": null,
@@ -13006,30 +12862,13 @@
    }
   ],
   "lockParty": {
-   "candidates": 1,
-   "dec": 1.417,
+   "candidates": 0,
+   "dec": 1.0,
    "leftOut": [],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.189,
-     "fair": 0.573,
-     "game": "PHX @ DAL",
-     "inPlay": false,
-     "l15Avg": 28.33,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o25.5",
-     "player": "Devin Booker",
-     "price": -240,
-     "stat": "PTS",
-     "team": "PHX",
-     "tip": "8:00 PM"
-    }
-   ],
-   "note": "Lock Party: 1 legs at -240 — BELOW the +400 floor even at 1 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "picked": 1,
-   "price": -240,
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
    "reaches400": false
   },
   "longShots": {
@@ -14188,7 +14027,7 @@
     "meta": {
      "date": "2026-12-26",
      "gamesFinal": 458,
-     "generated": "2026-12-27T10:05:49",
+     "generated": "2026-12-27T18:09:04",
      "note": "Season first-basket history from ESPN play-by-play (458 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -14197,8 +14036,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 9.642858,
-     "fg3pct": 44.44444477558136,
+     "fg3a": 9.620689,
+     "fg3pct": 44.086021184921265,
      "game": "TOR @ ORL",
      "gp": 28,
      "heatingUp": true,
@@ -14282,8 +14121,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.633333,
-     "fg3pct": 39.737990498542786,
+     "fg3a": 7.677419,
+     "fg3pct": 39.07563090324402,
      "game": "POR @ WAS",
      "gp": 30,
      "heatingUp": true,
@@ -14353,7 +14192,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "7.6 3PA/g; form up (L5 5.0 3PM / 10.2 3PA vs season 3.0 / 7.6); teammate OUT: Shaedon Sharpe, Vít Krejčí",
+     "lightWhy": "7.7 3PA/g; form up (L5 5.0 3PM / 10.2 3PA vs season 3.0 / 7.7); teammate OUT: Shaedon Sharpe, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+157",
      "rate": 3.03,
@@ -14367,8 +14206,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 9.2,
-     "fg3pct": 37.68115937709808,
+     "fg3a": 9.0625,
+     "fg3pct": 37.931033968925476,
      "game": "IND @ UTA",
      "gp": 15,
      "heatingUp": true,
@@ -14446,7 +14285,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.1 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.1); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+157",
      "rate": 3.47,
@@ -14460,8 +14299,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 6.548387,
-     "fg3pct": 41.37931168079376,
+     "fg3a": 6.59375,
+     "fg3pct": 40.758293867111206,
      "game": "MEM @ LAC",
      "gp": 31,
      "heatingUp": true,
@@ -14531,7 +14370,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.5 3PA/g; form up (L5 3.8 3PM / 8.4 3PA vs season 2.7 / 6.5); teammate OUT: Tyler Burton, Ty Jerome",
+     "lightWhy": "6.6 3PA/g; form up (L5 3.8 3PM / 8.4 3PA vs season 2.7 / 6.6); teammate OUT: Tyler Burton, Ty Jerome",
      "player": "Cedric Coward",
      "priceNeeded": "+148",
      "rate": 2.71,
@@ -14545,8 +14384,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.26087,
-     "fg3pct": 40.00000059604645,
+     "fg3a": 8.25,
+     "fg3pct": 40.40403962135315,
      "game": "DET @ CHI",
      "gp": 23,
      "heatingUp": true,
@@ -14616,7 +14455,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "8.3 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "lightWhy": "8.2 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Duncan Robinson",
      "priceNeeded": "+245",
      "rate": 3.3,
@@ -14632,8 +14471,8 @@
      "ceiling": 5,
      "dipGame": 2,
      "dueScore": 5.25,
-     "fg3a": 6.72,
-     "fg3pct": 39.28571343421936,
+     "fg3a": 6.8461537,
+     "fg3pct": 39.88763988018036,
      "game": "NOP @ BKN",
      "gp": 25,
      "heatingUp": true,
@@ -14687,7 +14526,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.8 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.8); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -14701,8 +14540,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 6.3913045,
-     "fg3pct": 31.292515993118286,
+     "fg3a": 6.2916665,
+     "fg3pct": 31.125828623771667,
      "game": "NOP @ BKN",
      "gp": 23,
      "heatingUp": true,
@@ -14756,7 +14595,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "6.4 3PA/g; form up (L5 3.4 3PM / 9.0 3PA vs season 2.0 / 6.4); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.3 3PA/g; form up (L5 3.4 3PM / 9.0 3PA vs season 2.0 / 6.3); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Egor Demin",
      "priceNeeded": "+207",
      "rate": 2.0,
@@ -14770,8 +14609,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 4.6666665,
-     "fg3pct": 37.30158805847168,
+     "fg3a": 4.571429,
+     "fg3pct": 37.5,
      "game": "IND @ UTA",
      "gp": 27,
      "heatingUp": true,
@@ -14825,7 +14664,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "RED",
-     "lightWhy": "4.7 3PA/g; form up (L5 3.4 3PM / 6.0 3PA vs season 1.7 / 4.7); teammate OUT: Ben Sheppard, Ethan Thompson",
+     "lightWhy": "4.6 3PA/g; form up (L5 3.4 3PM / 6.0 3PA vs season 1.7 / 4.6); teammate OUT: Ben Sheppard, Ethan Thompson",
      "player": "Obi Toppin",
      "priceNeeded": "+363",
      "rate": 1.74,
@@ -14839,8 +14678,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 6.0,
-     "fg3pct": 33.908045291900635,
+     "fg3a": 5.9666667,
+     "fg3pct": 34.63687002658844,
      "game": "CHA @ ATL",
      "gp": 29,
      "heatingUp": true,
@@ -14916,8 +14755,8 @@
     {
      "bothLists": false,
      "ceiling": 6,
-     "fg3a": 5.4074073,
-     "fg3pct": 35.61643958091736,
+     "fg3a": 5.392857,
+     "fg3pct": 37.08609342575073,
      "game": "IND @ UTA",
      "gp": 27,
      "heatingUp": true,
@@ -14993,8 +14832,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 4.2413793,
-     "fg3pct": 43.90243887901306,
+     "fg3a": 4.3,
+     "fg3pct": 42.635658383369446,
      "game": "MEM @ LAC",
      "gp": 29,
      "heatingUp": true,
@@ -15048,7 +14887,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "RED",
-     "lightWhy": "4.2 3PA/g; form up (L5 3.2 3PM / 5.4 3PA vs season 1.9 / 4.2); teammate OUT: Brandon Ingram, Darius Garland, Rui Hachimura",
+     "lightWhy": "4.3 3PA/g; form up (L5 3.2 3PM / 5.4 3PA vs season 1.9 / 4.3); teammate OUT: Brandon Ingram, Darius Garland, Rui Hachimura",
      "player": "Brook Lopez",
      "priceNeeded": "+287",
      "rate": 1.86,
@@ -15062,8 +14901,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 6.0333333,
-     "fg3pct": 41.436463594436646,
+     "fg3a": 5.935484,
+     "fg3pct": 40.7608687877655,
      "game": "DET @ CHI",
      "gp": 30,
      "heatingUp": true,
@@ -15141,7 +14980,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "6.0 3PA/g; form up (L5 3.2 3PM / 6.4 3PA vs season 2.5 / 6.0); teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "lightWhy": "5.9 3PA/g; form up (L5 3.2 3PM / 6.4 3PA vs season 2.5 / 5.9); teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Daniss Jenkins",
      "priceNeeded": "+177",
      "rate": 2.5,
@@ -15165,8 +15004,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 9.642858,
-     "fg3pct": 44.44444477558136,
+     "fg3a": 9.620689,
+     "fg3pct": 44.086021184921265,
      "game": "TOR @ ORL",
      "gp": 28,
      "heatingUp": true,
@@ -15250,8 +15089,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 9.2,
-     "fg3pct": 37.68115937709808,
+     "fg3a": 9.0625,
+     "fg3pct": 37.931033968925476,
      "game": "IND @ UTA",
      "gp": 15,
      "heatingUp": true,
@@ -15329,7 +15168,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "9.2 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.1 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.5 / 9.1); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+157",
      "rate": 3.47,
@@ -15343,8 +15182,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.962963,
-     "fg3pct": 41.860464215278625,
+     "fg3a": 7.964286,
+     "fg3pct": 41.70403480529785,
      "game": "TOR @ ORL",
      "gp": 27,
      "heatingUp": false,
@@ -15428,8 +15267,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.26087,
-     "fg3pct": 40.00000059604645,
+     "fg3a": 8.25,
+     "fg3pct": 40.40403962135315,
      "game": "DET @ CHI",
      "gp": 23,
      "heatingUp": true,
@@ -15499,7 +15338,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "YELLOW",
-     "lightWhy": "8.3 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "lightWhy": "8.2 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Duncan Robinson",
      "priceNeeded": "+245",
      "rate": 3.3,
@@ -15513,8 +15352,8 @@
     {
      "bothLists": false,
      "ceiling": 9,
-     "fg3a": 9.310345,
-     "fg3pct": 33.33333432674408,
+     "fg3a": 9.266666,
+     "fg3pct": 32.73381292819977,
      "game": "CHA @ ATL",
      "gp": 29,
      "heatingUp": false,
@@ -15606,8 +15445,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 7.633333,
-     "fg3pct": 39.737990498542786,
+     "fg3a": 7.677419,
+     "fg3pct": 39.07563090324402,
      "game": "POR @ WAS",
      "gp": 30,
      "heatingUp": true,
@@ -15677,7 +15516,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "7.6 3PA/g; form up (L5 5.0 3PM / 10.2 3PA vs season 3.0 / 7.6); teammate OUT: Shaedon Sharpe, Vít Krejčí",
+     "lightWhy": "7.7 3PA/g; form up (L5 5.0 3PM / 10.2 3PA vs season 3.0 / 7.7); teammate OUT: Shaedon Sharpe, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+157",
      "rate": 3.03,
@@ -15851,8 +15690,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 7.368421,
-     "fg3pct": 37.142857909202576,
+     "fg3a": 7.65,
+     "fg3pct": 38.56209218502045,
      "game": "DET @ CHI",
      "gp": 19,
      "heatingUp": false,
@@ -15905,8 +15744,8 @@
       }
      ],
      "lastGame": "2026-12-23",
-     "light": "GREEN",
-     "lightWhy": "7.4 3PA/g; form up (L5 2.4 3PM / 8.2 3PA vs season 2.7 / 7.4); teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "light": "YELLOW",
+     "lightWhy": "7.7 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Isaiah Joe",
      "priceNeeded": "+107",
      "rate": 2.74,
@@ -15920,8 +15759,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 6.548387,
-     "fg3pct": 41.37931168079376,
+     "fg3a": 6.59375,
+     "fg3pct": 40.758293867111206,
      "game": "MEM @ LAC",
      "gp": 31,
      "heatingUp": true,
@@ -15991,7 +15830,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.5 3PA/g; form up (L5 3.8 3PM / 8.4 3PA vs season 2.7 / 6.5); teammate OUT: Tyler Burton, Ty Jerome",
+     "lightWhy": "6.6 3PA/g; form up (L5 3.8 3PM / 8.4 3PA vs season 2.7 / 6.6); teammate OUT: Tyler Burton, Ty Jerome",
      "player": "Cedric Coward",
      "priceNeeded": "+148",
      "rate": 2.71,
@@ -16007,8 +15846,8 @@
      "ceiling": 5,
      "dipGame": 2,
      "dueScore": 5.25,
-     "fg3a": 6.72,
-     "fg3pct": 39.28571343421936,
+     "fg3a": 6.8461537,
+     "fg3pct": 39.88763988018036,
      "game": "NOP @ BKN",
      "gp": 25,
      "heatingUp": true,
@@ -16062,7 +15901,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.8 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.8); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -16076,8 +15915,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 9.185185,
-     "fg3pct": 28.629031777381897,
+     "fg3a": 9.0,
+     "fg3pct": 28.9682537317276,
      "game": "CHA @ ATL",
      "gp": 27,
      "heatingUp": false,
@@ -16131,7 +15970,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "RED",
-     "lightWhy": "9.2 3PA/g; teammate OUT: Kon Knueppel, Moussa Diabaté, Coby White",
+     "lightWhy": "9.0 3PA/g; teammate OUT: Kon Knueppel, Moussa Diabaté, Coby White",
      "player": "Brandon Miller",
      "priceNeeded": "+131",
      "rate": 2.63,
@@ -16149,8 +15988,8 @@
      "ceiling": 5,
      "dipGame": 2,
      "dueScore": 5.25,
-     "fg3a": 6.72,
-     "fg3pct": 39.28571343421936,
+     "fg3a": 6.8461537,
+     "fg3pct": 39.88763988018036,
      "game": "NOP @ BKN",
      "gp": 25,
      "heatingUp": true,
@@ -16204,7 +16043,7 @@
      ],
      "lastGame": "2026-12-23",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.7); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "6.8 3PA/g; form up (L5 3.6 3PM / 9.0 3PA vs season 2.6 / 6.8); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Mikel Brown Jr.",
      "priceNeeded": "+131",
      "rate": 2.64,
@@ -16220,7 +16059,7 @@
   "meta": {
    "cardStatus": "Dec 26, 2026 deep scout loaded · 8 games",
    "edgeNote": "10 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
-   "lockNote": "Lock Party: 1 legs at -240 — BELOW the +400 floor even at 1 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-26 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 26, 2026 — 8-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 1 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -16781,7 +16620,7 @@
   [
    "TB @ ATL",
    "Early",
-   "Q1 winner TB −145 / ATL +110 · spread TB −0.5 · total 8.5 · team totals ATL 0.5 / TB 3.5",
+   "Q1 winner TB −145 / ATL +110 · spread TB −0.5 · total 7.5 · team totals ATL 2.5 / TB 3.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16809,7 +16648,7 @@
   [
    "CLE @ BAL",
    "Early",
-   "Q1 winner CLE +105 / BAL −135 · spread BAL −0.5 · total 7.5 · team totals BAL 4.5 / CLE 5.5",
+   "Q1 winner CLE +100 / BAL −130 · spread BAL −0.5 · total 7.5 · team totals BAL 5.5 / CLE 3.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16832,7 +16671,7 @@
   [
    "LAC @ MIA",
    "Early",
-   "Q1 winner LAC −165 / MIA +125 · spread LAC −0.5 · total 7.5 · team totals MIA 2.5 / LAC 3.5",
+   "Q1 winner LAC −165 / MIA +125 · spread LAC −0.5 · total 7.5 · team totals MIA 0.5 / LAC 4.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16855,7 +16694,7 @@
   [
    "ARI @ NO",
    "Early",
-   "Q1 winner ARI +150 / NO −210 · spread NO −0.5 · total 8.5 · team totals NO 6.5 / ARI 0.5",
+   "Q1 winner ARI +155 / NO −220 · spread NO −1.5 · total 7.5 · team totals NO 6.5 / ARI 0.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16883,7 +16722,7 @@
   [
    "NE @ NYJ",
    "Early",
-   "Q1 winner NE +105 / NYJ −135 · spread NYJ −0.5 · total 8.5 · team totals NYJ 4.5 / NE 4.5",
+   "spread NYJ −0.5 · total 7.5 · team totals NYJ 4.5 / NE 4.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16925,13 +16764,13 @@
      ""
     ],
     [
-     "T. McMillan rec yds",
-     80.9,
-     ""
+     "D. Metcalf rec yds",
+     91.8,
+     "Dec 27 11:20AM ET LOCK: Howard first NFL start (Rudolph OUT, Freiermuth OUT) — Metcalf card not re-priced for rookie QB; Horn OUT offsets only partly: was D.Metcalf rec_yds o54.5 fair_p 0.930 mean 91.8 (pipeline, QB pass props suppressed) → now Downgraded YELLOW/caution, numbers NOT re-run; Jaycee Horn OUT (pipeline had questionable) helps matchup but first-start QB volume/efficiency unknown — no GREEN anchor. Verified Dec 27 AM: Howard starts, Freiermuth OUT Sat, Horn OUT/IR, Waller doubtful; official inactives ~11:30AM ET pending at lock run"
     ],
     [
-     "D. Metcalf rec yds",
-     69.9,
+     "T. McMillan rec yds",
+     80.9,
      ""
     ]
    ]
@@ -16967,7 +16806,7 @@
   [
    "SF @ KC",
    "Late",
-   "Q1 winner SF −135 / KC +105 · spread SF −0.5 · total 9.5 · team totals KC 4.5 / SF 6.5",
+   "Q1 winner SF −135 / KC +105 · spread SF −0.5 · total 9.5 · team totals KC 3.5 / SF 6.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -16995,7 +16834,7 @@
   [
    "JAX @ DAL",
    "SNF",
-   "Q1 winner JAX −150 / DAL +115 · spread JAX −0.5 · total 12.5 · team totals DAL 3.5 / JAX 9.5",
+   "Q1 winner JAX −140 / DAL +110 · spread JAX −0.5 · total 11.5 · team totals DAL 6.5 / JAX 6.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -17023,7 +16862,7 @@
   [
    "NYG @ DET",
    "Mon",
-   "Q1 winner NYG +155 / DET −210 · spread DET −0.5 · total 9.5 · team totals DET 6.5 / NYG 5.5",
+   "Q1 winner NYG +150 / DET −210 · spread DET −0.5 · total 9.5 · team totals DET 6.5 / NYG 5.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -23650,10 +23489,10 @@
     "book": "Hard Rock",
     "ml": {
      "DET": -275,
-     "NYG": 220
+     "NYG": 230
     },
-    "pull": "Dec 26",
-    "spread": "DET −5.5",
+    "pull": "Dec 27",
+    "spread": "DET −6.0",
     "total": 50.0
    },
    "ou": {
@@ -23668,8 +23507,8 @@
    "props": [
     {
      "bookLine": 20.5,
-     "bookPrice": -110,
-     "copy": "J.Gibbs over 20.5 rush attempts (−110)",
+     "bookPrice": -115,
+     "copy": "J.Gibbs over 20.5 rush attempts (−115)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 1.0,
@@ -23732,8 +23571,8 @@
     },
     {
      "bookLine": 5.5,
-     "bookPrice": -105,
-     "copy": "M.Nabers over 5.5 receptions (−105)",
+     "bookPrice": -115,
+     "copy": "M.Nabers over 5.5 receptions (−115)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.775,
@@ -23764,8 +23603,8 @@
     },
     {
      "bookLine": 4.5,
-     "bookPrice": -120,
-     "copy": "I.Likely over 4.5 receptions (−120)",
+     "bookPrice": -130,
+     "copy": "I.Likely over 4.5 receptions (−130)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.75,
@@ -23891,41 +23730,9 @@
      "team": "DET"
     },
     {
-     "bookLine": 67.5,
-     "bookPrice": -110,
-     "copy": "M.Nabers over 67.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.56,
-     "fairP": 0.56,
-     "fairPRef": 0.614,
-     "l5Med": 66.0,
-     "l5N": 5,
-     "l5Vals": [
-      55.0,
-      77.0,
-      27.0,
-      66.0,
-      94.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 69.9,
-     "meanDeshifted": 77.7,
-     "note": "de-shifted (scout mean 69.9 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 66.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Nabers",
-     "pos": "WR",
-     "priceNeeded": 114,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "NYG"
-    },
-    {
      "bookLine": 6.5,
-     "bookPrice": -115,
-     "copy": "A.St. Brown over 6.5 receptions (−115)",
+     "bookPrice": -110,
+     "copy": "A.St. Brown over 6.5 receptions (−110)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.556,
@@ -23953,6 +23760,38 @@
      "refLine": 4.5,
      "slipNote": null,
      "team": "DET"
+    },
+    {
+     "bookLine": 69.5,
+     "bookPrice": -110,
+     "copy": "M.Nabers over 69.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.539,
+     "fairP": 0.539,
+     "fairPRef": 0.614,
+     "l5Med": 66.0,
+     "l5N": 5,
+     "l5Vals": [
+      55.0,
+      77.0,
+      27.0,
+      66.0,
+      94.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 69.9,
+     "meanDeshifted": 77.7,
+     "note": "de-shifted (scout mean 69.9 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 66.0",
+     "oppDef": "coverage tight",
+     "oppDefTag": "hard",
+     "player": "M.Nabers",
+     "pos": "WR",
+     "priceNeeded": 123,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "NYG"
     },
     {
      "bookLine": null,
@@ -23987,41 +23826,9 @@
      "team": "NYG"
     },
     {
-     "bookLine": 54.5,
-     "bookPrice": -110,
-     "copy": "I.Likely over 54.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.518,
-     "fairP": 0.518,
-     "fairPRef": 0.716,
-     "l5Med": 35.0,
-     "l5N": 5,
-     "l5Vals": [
-      35.0,
-      30.0,
-      57.0,
-      66.0,
-      20.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 79.4,
-     "meanDeshifted": 58.8,
-     "note": "de-shifted (scout mean 79.4 was check-down-shifted) · ⚠️ Caution: projected for 39.2% of team targets · opp coverage tight 🛡️ hard · L5 med 35.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "I.Likely",
-     "pos": "TE",
-     "priceNeeded": 132,
-     "refLine": 54.5,
-     "slipNote": "⚠️ Caution: projected for 39.2% of team targets",
-     "team": "NYG"
-    },
-    {
      "bookLine": 1.5,
-     "bookPrice": 130,
-     "copy": "J.McCarthy passing touchdowns (+130)",
+     "bookPrice": 135,
+     "copy": "J.McCarthy passing touchdowns (+135)",
      "display": "pass TDs",
      "fairBasis": "ref",
      "fairEff": 0.511,
@@ -24048,6 +23855,38 @@
      "priceNeeded": 135,
      "refLine": 1.5,
      "slipNote": null,
+     "team": "NYG"
+    },
+    {
+     "bookLine": 55.5,
+     "bookPrice": -110,
+     "copy": "I.Likely over 55.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.507,
+     "fairP": 0.507,
+     "fairPRef": 0.716,
+     "l5Med": 35.0,
+     "l5N": 5,
+     "l5Vals": [
+      35.0,
+      30.0,
+      57.0,
+      66.0,
+      20.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 79.4,
+     "meanDeshifted": 58.8,
+     "note": "de-shifted (scout mean 79.4 was check-down-shifted) · ⚠️ Caution: projected for 39.2% of team targets · opp coverage tight 🛡️ hard · L5 med 35.0",
+     "oppDef": "coverage tight",
+     "oppDefTag": "hard",
+     "player": "I.Likely",
+     "pos": "TE",
+     "priceNeeded": 137,
+     "refLine": 54.5,
+     "slipNote": "⚠️ Caution: projected for 39.2% of team targets",
      "team": "NYG"
     },
     {
@@ -24115,13 +23954,13 @@
      "team": "NYG"
     },
     {
-     "bookLine": 107.5,
+     "bookLine": 106.5,
      "bookPrice": -110,
-     "copy": "J.Gibbs over 107.5 rushing yards (−110)",
+     "copy": "J.Gibbs over 106.5 rushing yards (−110)",
      "display": "rush yards",
      "fairBasis": "book",
-     "fairEff": 0.458,
-     "fairP": 0.458,
+     "fairEff": 0.461,
+     "fairP": 0.461,
      "fairPRef": 0.593,
      "l5Med": 133.0,
      "l5N": 5,
@@ -24141,7 +23980,7 @@
      "oppDefTag": null,
      "player": "J.Gibbs",
      "pos": "RB",
-     "priceNeeded": 162,
+     "priceNeeded": 160,
      "refLine": 64.5,
      "slipNote": null,
      "team": "DET"
@@ -24404,8 +24243,8 @@
     },
     {
      "bookLine": 1.5,
-     "bookPrice": -250,
-     "copy": "J.Goff passing touchdowns (−250)",
+     "bookPrice": -240,
+     "copy": "J.Goff passing touchdowns (−240)",
      "display": "pass TDs",
      "fairBasis": "ref",
      "fairEff": 0.324,
@@ -24563,38 +24402,6 @@
      "team": "DET"
     },
     {
-     "bookLine": 37.5,
-     "bookPrice": -110,
-     "copy": "M.Fields over 37.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.262,
-     "fairP": 0.262,
-     "fairPRef": 0.164,
-     "l5Med": 24.0,
-     "l5N": 5,
-     "l5Vals": [
-      25.0,
-      140.0,
-      24.0,
-      0.0,
-      5.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 33.8,
-     "meanDeshifted": 37.6,
-     "note": "de-shifted (scout mean 33.8 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 24.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Fields",
-     "pos": "WR",
-     "priceNeeded": 358,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "NYG"
-    },
-    {
      "bookLine": null,
      "bookPrice": null,
      "copy": "T.Tracy rushing touchdown (+390)",
@@ -24623,6 +24430,38 @@
      "pos": "RB",
      "priceNeeded": 390,
      "refLine": 0.5,
+     "slipNote": null,
+     "team": "NYG"
+    },
+    {
+     "bookLine": 41.5,
+     "bookPrice": -110,
+     "copy": "M.Fields over 41.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.243,
+     "fairP": 0.243,
+     "fairPRef": 0.164,
+     "l5Med": 24.0,
+     "l5N": 5,
+     "l5Vals": [
+      25.0,
+      140.0,
+      24.0,
+      0.0,
+      5.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 33.8,
+     "meanDeshifted": 37.6,
+     "note": "de-shifted (scout mean 33.8 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 24.0",
+     "oppDef": "coverage tight",
+     "oppDefTag": "hard",
+     "player": "M.Fields",
+     "pos": "WR",
+     "priceNeeded": 394,
+     "refLine": 54.5,
      "slipNote": null,
      "team": "NYG"
     },
@@ -24660,8 +24499,8 @@
     },
     {
      "bookLine": 12.5,
-     "bookPrice": -125,
-     "copy": "C.Skattebo over 12.5 rush attempts (−125)",
+     "bookPrice": -130,
+     "copy": "C.Skattebo over 12.5 rush attempts (−130)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.209,
@@ -24908,8 +24747,8 @@
     },
     {
      "bookLine": 2.5,
-     "bookPrice": -120,
-     "copy": "M.Fields over 2.5 receptions (−120)",
+     "bookPrice": -140,
+     "copy": "M.Fields over 2.5 receptions (−140)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.013,
@@ -24940,8 +24779,8 @@
     },
     {
      "bookLine": 6.5,
-     "bookPrice": -125,
-     "copy": "T.Tracy over 6.5 rush attempts (−125)",
+     "bookPrice": -130,
+     "copy": "T.Tracy over 6.5 rush attempts (−130)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.006,
@@ -25028,8 +24867,8 @@
     },
     {
      "bookLine": 1.5,
-     "bookPrice": -105,
-     "copy": "C.Skattebo over 1.5 receptions (−105)",
+     "bookPrice": 100,
+     "copy": "C.Skattebo over 1.5 receptions (+100)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.0,
@@ -25253,16 +25092,16 @@
    ],
    "script": null,
    "slip": {
-    "combined": 1217,
+    "combined": 1171,
     "legs": [
      {
       "basis": "book",
-      "copy": "I.Likely over 4.5 receptions (−120)",
+      "copy": "I.Likely over 4.5 receptions (−130)",
       "fairP": 0.75,
       "line": 4.5,
       "note": "⚠️ Caution: projected for 39.2% of team targets · L5 med 2.0 vs line 4.5",
       "player": "I.Likely",
-      "price": -120,
+      "price": -130,
       "prop": "receptions",
       "team": "NYG"
      },
@@ -25314,67 +25153,106 @@
    "SF",
    "anytime TD",
    "Yes",
-   135,
+   115,
    0.838,
    null,
    1,
    false,
-   "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/26 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 1.8 vs book Yes (ratio 3.60) · fair_p re-priced at HR 12/27 line · price-needed −232 (+20% edge) · faces 🛡️#1 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
    2,
    "E. Raridon",
    "NE",
    "rec yards",
-   "o25.5",
-   100,
-   0.982,
+   "o24.5",
+   105,
+   0.985,
    null,
    19,
    false,
-   "mean 71.3 vs book o25.5 (ratio 2.80) · fair_p re-priced at HR 12/26 line · price-needed −449 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 71.3 vs book o24.5 (ratio 2.91) · fair_p re-priced at HR 12/27 line · price-needed −457 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
    3,
-   "C. Otton",
-   "TB",
-   "rec yards",
-   "o28.5",
-   -105,
-   0.961,
+   "J. Cuevas",
+   "BAL",
+   "receptions",
+   "o1.5",
+   170,
+   0.989,
    null,
-   24,
+   9,
    false,
-   "mean 69.3 vs book o28.5 (ratio 2.43) · fair_p re-priced at HR 12/26 line · price-needed −403 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 4.2 vs book o1.5 (ratio 2.80) · fair_p re-priced at HR 12/27 line · price-needed −468 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
    4,
+   "C. Otton",
+   "TB",
+   "rec yards",
+   "o26.5",
+   105,
+   0.971,
+   null,
+   24,
+   false,
+   "mean 69.3 vs book o26.5 (ratio 2.62) · fair_p re-priced at HR 12/27 line · price-needed −425 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
+  ],
+  [
+   5,
    "J. Johnson",
    "NO",
    "rec yards",
-   "o36.5",
+   "o37.5",
    100,
    0.75,
    null,
    31,
    true,
-   "mean 85.6 vs book o36.5 (ratio 2.35) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
+   "mean 85.6 vs book o37.5 (ratio 2.28) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces 🎯#31 pass D · ⚠️ Caution: projected for 30.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ],
   [
-   5,
+   6,
+   "O. Gordon",
+   "MIA",
+   "receptions",
+   "o2.5",
+   140,
+   0.995,
+   null,
+   29,
+   false,
+   "mean 5.6 vs book o2.5 (ratio 2.24) · fair_p re-priced at HR 12/27 line · price-needed −487 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer"
+  ],
+  [
+   7,
+   "D. Njoku",
+   "LAC",
+   "rec yards",
+   "o24.5",
+   -105,
+   0.866,
+   null,
+   18,
+   true,
+   "mean 53.1 vs book o24.5 (ratio 2.17) · fair_p re-priced at HR 12/27 line · price-needed −260 (+20% edge) · faces #18 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ QUESTIONABLE — slate inactives list (not official gameday inactives) · ⚠️ Questionable at sun_early lock"
+  ],
+  [
+   8,
    "J. Hill",
    "BAL",
    "receptions",
    "o2.5",
-   -130,
+   -115,
    0.99,
    null,
    9,
    false,
-   "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/26 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 5.4 vs book o2.5 (ratio 2.16) · fair_p re-priced at HR 12/27 line · price-needed −472 (+20% edge) · faces 🛡️#9 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
-   6,
+   9,
    "G. Dulcich",
    "MIA",
    "receptions",
@@ -25384,60 +25262,21 @@
    null,
    29,
    false,
-   "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/26 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 5.2 vs book o2.5 (ratio 2.08) · fair_p re-priced at HR 12/27 line · price-needed −458 (+20% edge) · faces 🎯#29 pass D · script gate alt-down — main rung shown, step down safer"
   ],
   [
-   7,
+   10,
    "B. Bowers",
    "LV",
    "receptions",
    "o6.5",
-   115,
+   -110,
    0.75,
    null,
    22,
    true,
-   "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/26 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
-  ],
-  [
-   8,
-   "T. Tremble",
-   "CAR",
-   "anytime TD",
-   "Yes",
-   240,
-   0.615,
-   null,
-   5,
-   false,
-   "mean 1.0 vs book Yes (ratio 2.00) · fair_p re-priced at HR 12/26 line · price-needed −105 (+20% edge) · faces 🛡️#5 pass D"
-  ],
-  [
-   9,
-   "R. Virgil",
-   "ARI",
-   "rec yards",
-   "o35.5",
-   100,
-   0.717,
-   null,
-   17,
-   false,
-   "mean 67.3 vs book o35.5 (ratio 1.90) · fair_p re-priced at HR 12/26 line · price-needed −149 (+20% edge) · faces #17 pass D"
-  ],
-  [
-   10,
-   "J. Williams",
-   "TB",
-   "receptions",
-   "o2.5",
-   -115,
-   0.967,
-   null,
-   24,
-   false,
-   "mean 4.5 vs book o2.5 (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed −414 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
+   "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2026-12-27T05:04:16.270668-05:00"
+ "updatedAt": "2026-12-27T13:06:23.909312-05:00"
 }
