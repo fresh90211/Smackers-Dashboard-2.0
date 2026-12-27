@@ -1,6 +1,6 @@
 # Smackers Grid Iron — Sunday late lock
 
-Season 2026, Week 16 | run 2026-12-27T02:01:33 | scope `sun_late`
+Season 2026, Week 16 | run 2026-12-27T19:21:32 | scope `sun_late`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 2 games)
@@ -186,7 +186,7 @@ MIE battles (delta, + favors KC):
 - explosive pass rate: -0.017 (H +0.025 / A +0.042)
 Defense tiers: KC: disruptive/tight/stout; SF: disruptive/tight/stonewall
 Venue: GEHA Field at Arrowhead Stadium (Kansas City, MO)
-- EPF: wind 3 mph forecast x 0.65 exposure = 2 eff (neutral)
+- EPF: weather unavailable — venue layer only
 
 Team DNA (scheme DNA: 2023-2025 pbp; personnel: trailing-4wk form):
 - **KC offense** [pass-heavy, pass-happy-coach] — Andy Reid / OC Eric Bieniemy (Reid west-coast RPO/play-action innovator; calls plays)
@@ -319,3 +319,16 @@ _No Lab rows this window — no top-3 season leader or current streaker plays in
 - Kicker props are not modeled in v1 (no attempt/distance-mix model yet).
 - **Opp Def (v1)** is annotation only: 🛡️ = opponent defense top-10, 🎯 = bottom-10, rank #1 = fewest points allowed; it never changes fair_p, lights, or 🔥. Blended rate = 50% season + 50% last-7-games points allowed per game, split pass vs rush (pass props vs pass defense, rush props vs rush defense), frozen as of this week from games before this week. Scoring props only (rush_tds/rec_tds); yardage props carry no modifier in v1. The rank is team-level only — it does NOT capture a star defender being out that day; lock/availability flags still do that job. #10 vs #11 are near-identical defenses, hence the rank number.
 - **Analysis only.** This system never places bets, never touches a sportsbook.
+
+## Q1 props — Q1 Reception Board (Sunday late, lock refresh 2026-12-27 ~2:25 PM ET)
+
+MODEL INPUT FLAG: Chimere Dike (TEN) season-ending IR Dec 5 — pipeline carded him (rec o4.5 fair_p 0.920, SSA leg); all Dike legs DEAD/removed. Tate OUT, Mayer OUT, Evans/Samuel OUT excluded below. Official inactives not yet posted at lock check (~90 min pre-kick); statuses are final-report designations, projected. No prices (per standing rule). Only 2 games — same-game correlation is unavoidable; do not stack all five blindly.
+
+Top 5 Q1 receptions over 0.5 (season Q1 hit rate / L5 hits / QB Q1 target share / opp Q1 completions allowed):
+1. B.Bowers (LV) — 6/10, L5 4, share 27.0%, opp 4.93; Mayer OUT, Bowers no designation
+2. T.Kelce (KC) — 10/14, L5 4, share 21.8%, opp 4.64
+3. G.Kittle (SF) — 10/14, L5 3, share 21.5%, opp 4.21; Evans/Samuel OUT absorb
+4. J.Bech (LV) — 6/7, L5 4, share 9.5%, opp 4.93 (small n, low share — weakest of five)
+5. C.McCaffrey (SF) — 8/14, L5 3, share 15.9%, opp 4.21
+Swap: K.Allen (SF) — 8/14, L5 3, share 15.0%, opp 4.21; role up with Evans/Samuel OUT (pipeline full-game card stay-away, Q1 only here).
+Excluded stale/out: C.Dike (IR, stale), C.Tate OUT, M.Mayer OUT, D.Samuel OUT, M.Evans OUT, W.Robinson stale/IR.

@@ -1,6 +1,6 @@
 # Smackers Grid Iron — SNF lock
 
-Season 2026, Week 16 | run 2026-12-27T02:01:49 | scope `snf`
+Season 2026, Week 16 | run 2026-12-27T23:21:56 | scope `snf`
 
 Thresholds: **priors (uncalibrated)**. Analysis only — no bets placed, no sportsbook touched.
 Odds fetch: skipped: quota remaining 139 < required 150 (floor 150, ~8/game x 1 games)
@@ -167,7 +167,7 @@ SSA slips:
 - **JAX @ DAL** (joint fair p=0.494, fair 2.02): qualifies at >= **2.43 (143)**
   - G.Pickens rec_yds over 54.5 (fair p=0.636)
   - B.Tuten rush_yds over 64.5 (fair p=0.676)
-  - Gate 1 sourced to market spread -4.0 via hardrockbet
+  - Gate 1 sourced to market spread -3.5 via hardrockbet
   - Rule 3: slip is +EV (20% edge) at book price >= 2.43 (143). Evaluate against your book at ticket time; books shade SGP prices for correlation.
 
 ## 🧪 Smackers Lab
