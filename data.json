@@ -6009,7 +6009,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire. | Dec 27 1:30PM ET NBA scout (12 games): ESPN availability gate applied before carding (24/24 rosters, 18 watch, 6 holds, 2 overrides) — SGA/Holmgren, Edwards, Banchero/Wagner, Cade/Duren, Jalen Johnson/Fox OUT; Embiid + Shamet questionable treated OUT by gate, no endorsed rows, just-injured cap if cleared. No endorsed GREEN/YELLOW row is on an OUT player, so no further downgrade; numbers are scout-run, not re-priced.",
+  "🔄 Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire. | Dec 27 1:30PM ET NBA scout (12 games): ESPN availability gate applied before carding (24/24 rosters, 18 watch, 6 holds, 2 overrides) — SGA/Holmgren, Edwards, Banchero/Wagner, Cade/Duren, Jalen Johnson/Fox OUT; Embiid + Shamet questionable treated OUT by gate, no endorsed rows, just-injured cap if cleared. No endorsed GREEN/YELLOW row is on an OUT player, so no further downgrade; numbers are scout-run, not re-priced. | Dec 27 1:20PM ET Ice scout (7 games): Bedard/Tippett/Hyman/Robertson/Rantanen/Duchene/Demidov/Eklund/Horvat/Terry OUT, Fantilli DTD — all excluded pre-carding, no stale GREEN; lone GREEN ML COL @ ANA, GREEN assists McDavid/Draisaitl/MacKinnon/Necas/Makar.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
@@ -11065,6 +11065,51 @@
      }
     ]
    },
+   "hockey": {
+    "label": "NHL",
+    "rows": [
+     {
+      "affects": "PHI/CHI props Adjustment applied in this push: Scout/boards carded without them; GREENs McDavid/Draisaitl assists, MacKinnon/Necas/Makar assists, COL ML stand as scouted; numbers are scout-pass, not re-run post-news.",
+      "answer": "Lock pre-puck",
+      "changed": "No light change; names dropped from boards",
+      "detail": "Both excluded pre-carding; YELLOW SOG Kane/Zegras/Michkov stand",
+      "game": "PHI@CHI",
+      "player": "Connor Bedard / Owen Tippett OUT",
+      "status": "OUT (scout pass)",
+      "team": "CHI/PHI"
+     },
+     {
+      "affects": "EDM/CBJ props Adjustment applied in this push: Scout/boards carded without them; GREENs McDavid/Draisaitl assists, MacKinnon/Necas/Makar assists, COL ML stand as scouted; numbers are scout-pass, not re-run post-news.",
+      "answer": "Lock pre-puck",
+      "changed": "Fantilli dropped, no stale GREEN",
+      "detail": "Levi confirmed EDM, Talbot expected CBJ (vs Greaves proj.); GREEN McDavid/Draisaitl assists stand",
+      "game": "EDM@CBJ",
+      "player": "Zach Hyman OUT; Adam Fantilli DTD",
+      "status": "Hyman OUT; Fantilli day-to-day gametime, dropped",
+      "team": "EDM/CBJ"
+     },
+     {
+      "affects": "DAL/MTL props Adjustment applied in this push: Scout/boards carded without them; GREENs McDavid/Draisaitl assists, MacKinnon/Necas/Makar assists, COL ML stand as scouted; numbers are scout-pass, not re-run post-news.",
+      "answer": "Lock pre-puck",
+      "changed": "Excluded pre-carding",
+      "detail": "Oettinger confirmed DAL; Fowler expected MTL vs Dobes proj.; no GREENs in game",
+      "game": "DAL@MTL",
+      "player": "Robertson/Rantanen/Duchene OUT; Demidov OUT",
+      "status": "OUT (scout pass)",
+      "team": "DAL/MTL"
+     },
+     {
+      "affects": "OTT/NYI/COL/ANA props Adjustment applied in this push: Scout/boards carded without them; GREENs McDavid/Draisaitl assists, MacKinnon/Necas/Makar assists, COL ML stand as scouted; numbers are scout-pass, not re-run post-news.",
+      "answer": "Lock pre-puck",
+      "changed": "Excluded pre-carding, no downgrade",
+      "detail": "Ullmark confirmed OTT; Varlamov/Husso expected vs Sorokin/Dostal proj.; COL GREEN ML + MacKinnon/Necas/Makar GREEN assists stand",
+      "game": "OTT@NYI, COL@ANA",
+      "player": "Eklund OUT; Horvat OUT; Terry OUT",
+      "status": "OUT (scout pass)",
+      "team": "OTT/NYI/ANA"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -11131,7 +11176,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-27T13:30:00-05:00"
+  "updatedAt": "2026-12-27T13:35:00-05:00"
  },
  "insurance": null,
  "lab": [
@@ -11431,7 +11476,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 998,
+  "buildNumber": 999,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:DK Metcalf (PIT) / Will Howard debut (dna,q1)",
@@ -11451,16 +11496,17 @@
     "annotate:Kimani Vidal / David Njoku (LAC) (dna)",
     "annotate:Darren Waller / Jalen Coker (CAR) (dna)",
     "annotate:Maxx Crosby (LV) / Isaac Guerendo (SF) (allstar,q1ReceptionBoard)",
-    "annotate:Kai Havertz / William Saliba (Arsenal) (daily)"
+    "annotate:Kai Havertz / William Saliba (Arsenal) (daily)",
+    "annotate:NHL Dec 27 outs (Bedard/Tippett/Hyman/Robertson/Rantanen/Duchene/Demidov/Eklund/Horvat/Terry; Fantilli DTD) (injuryWatch)"
    ],
    "date": "2026-12-27",
-   "summary": "Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire. | Dec 27 1:30PM ET NBA scout (12 games): ESPN availability gate applied before carding (24/24 rosters, 18 watch, 6 holds, 2 overrides) — SGA/Holmgren, Edwards, Banchero/Wagner, Cade/Duren, Jalen Johnson/Fox OUT; Embiid + Shamet questionable treated OUT by gate, no endorsed rows, just-injured cap if cleared. No endorsed GREEN/YELLOW row is on an OUT player, so no further downgrade; numbers are scout-run, not re-priced.",
-   "updatedAt": "2026-12-27T13:30:00-05:00"
+   "summary": "Dec 27 11:20AM ET NFL sun_early lock (6 games 1PM; Fri Christmas games in scope already played): QBs verified Jones/Mayfield, Sanders/Brissett, Herbert/Willis, Beck/Rattler, DeVito(Q exp.)/Geno, Young/Howard debut. Miller/Allgeier/Stevenson/Waller/BAL-secondary downgrades from primer stand; Metcalf downgraded for Howard debut (Horn OUT), Judkins cleared annotated. Official inactives ~11:30AM pending. Earlier soccer/NFL primer entries below stand. | Dec 27 1:04PM ET soccer lock Palace-Arsenal: Havertz+Saliba start, Dowman first PL start (Madueke/Eze bench, scorer legs dead as starters), Strand Larsen bench fit, Doucoure absent, Mitchell/Canvot start, Nketiah leads line, Henderson GK. Arsenal STRONG win stands, win-by-2 LEAN, BTTS/Over2.5 weak LEAN stand, no fire. | Dec 27 1:30PM ET NBA scout (12 games): ESPN availability gate applied before carding (24/24 rosters, 18 watch, 6 holds, 2 overrides) — SGA/Holmgren, Edwards, Banchero/Wagner, Cade/Duren, Jalen Johnson/Fox OUT; Embiid + Shamet questionable treated OUT by gate, no endorsed rows, just-injured cap if cleared. No endorsed GREEN/YELLOW row is on an OUT player, so no further downgrade; numbers are scout-run, not re-priced. | Dec 27 1:20PM ET Ice scout (7 games): Bedard/Tippett/Hyman/Robertson/Rantanen/Duchene/Demidov/Eklund/Horvat/Terry OUT, Fantilli DTD — all excluded pre-carding, no stale GREEN; lone GREEN ML COL @ ANA, GREEN assists McDavid/Draisaitl/MacKinnon/Necas/Makar.",
+   "updatedAt": "2026-12-27T13:35:00-05:00"
   },
   "labRows": 21,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o24.5 + J. Cuevas receptions o1.5 + C. Otton rec yards o26.5 + J. Johnson rec yards o37.5 = <b>+2169</b>, joint 0.709 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "2 of 10",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 16 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 20 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 2 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -15254,7 +15300,7 @@
     "meta": {
      "date": "2026-12-27",
      "gamesFinal": 466,
-     "generated": "2026-12-27T18:31:30",
+     "generated": "2026-12-27T18:35:31",
      "note": "Season first-basket history from ESPN play-by-play (466 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -27290,5 +27336,5 @@
    "mean 13.1 vs book o6.5 (ratio 2.02) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces #22 pass D · ⚠️ Caution: projected for 48.5% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2026-12-27T13:28:47.872186-05:00"
+ "updatedAt": "2026-12-27T13:33:25.568752-05:00"
 }
