@@ -584,18 +584,20 @@
   "start": "2026-12-09"
  },
  "college": {
+  "analystNote": null,
   "date": "2026-12-27",
-  "generatedAt": null,
+  "generatedAt": "2026-12-27T05:05:14.537501-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
   "sports": {
    "cbb": {
-    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
+    "empty_note": "Screened 4 college basketball games — none met the high-conviction script (2+ angles). No lean carded; empty by design, not padded.",
     "games": [],
     "label": "College Basketball",
     "qualified": 0,
-    "screened": 0
+    "screened": 4
    },
    "cfb": {
-    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
+    "empty_note": "No college football games today.",
     "games": [],
     "label": "College Football",
     "qualified": 0,
@@ -12075,7 +12077,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 985,
+  "buildNumber": 986,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Jean-Philippe Mateta (Crystal Palace) (injuryWatch)",
@@ -12106,11 +12108,11 @@
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
-    "alive": 75,
+    "alive": 74,
     "allstar": 10,
     "gates": 10,
     "lab": 26,
-    "pool": 129,
+    "pool": 128,
     "q1": 10,
     "top10": 10
    },
@@ -12126,7 +12128,7 @@
   },
   "sub": "10 games left · Sun Dec 27 + Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/26 pull — verify live",
   "title": "Week 16",
-  "top10Pool": "129 → 75 alive → 10"
+  "top10Pool": "128 → 74 alive → 10"
  },
  "nba": {
   "cupCard": null,
@@ -14186,7 +14188,7 @@
     "meta": {
      "date": "2026-12-26",
      "gamesFinal": 458,
-     "generated": "2026-12-27T10:03:41",
+     "generated": "2026-12-27T10:05:49",
      "note": "Season first-basket history from ESPN play-by-play (458 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -25437,5 +25439,5 @@
    "mean 4.5 vs book o2.5 (ratio 1.80) · fair_p re-priced at HR 12/26 line · price-needed −414 (+20% edge) · faces 🎯#24 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-27T05:01:41.262360-05:00"
+ "updatedAt": "2026-12-27T05:04:16.270668-05:00"
 }
