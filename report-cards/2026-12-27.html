@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 27, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow">Sunday · Dec 27, 2026 · Official report card · Football spotlight</div>
+<h1>Value 3 cashed. The Top 10<br><em>mostly didn't show up.</em></h1>
+<p class="sub">Nine NFL games, 12 NBA, 7 NHL and 3 Premier League matches, all verified final; college empty by design. DNA Today went 1-for-7 — Value 3 (+428) cashed clean on Cale Makar and Leon Draisaitl assists plus J. Johnson's 42 receiving yards — while Bando 3 (+1199) died 3-of-4 on Jack Hughes's goalless 6-shot night. The football spotlight was the problem: Top 10 rows 3-of-10, Lab 5-of-12, and the two highest-rated volume legs on the board, E. Raridon (fair_p 0.985) and J. Cuevas (0.989), both recorded zero. Soccer's fire tier went 2-of-3 behind a João Pedro hat-trick and a Kai Havertz goal. NBA model sides went 9-of-12 and the Lock Party 4-of-7, but Luka Dončić and Victor Wembanyama — both GREEN 🔥 rows — did not play. Hockey assists GREENs went 4-of-5; the lone GREEN moneyline, Colorado, lost 4–3 at Anaheim.</p>
+<div class="score">
+<div class="stat"><b>1 / 7</b><span>DNA Today combos<br>Value 3 (+428) cashed · Bando 3 died 3/4</span></div>
+<div class="stat"><b>8 – 14</b><span>Football graded rows<br>Top 10 3/10 · Lab 5/12</span></div>
+<div class="stat"><b>2 / 3 🔥</b><span>Soccer fire scorers<br>João Pedro hat-trick · Havertz scored</span></div>
+<div class="stat"><b>9 / 12</b><span>NBA model sides<br>Lock Party 4/7 · Luka/Wemby DNP</span></div>
+</div>
+</header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#football">Football spotlight</a><a href="#hockey">Hockey</a><a href="#nba">NBA</a><a href="#soccer">Soccer</a><a href="#college">College</a><a href="#trend">What's working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses, up front</h2>
+<p class="lede">Seven Today combos — three Value, four Bando, no Risk. Unique legs split 8 hit / 8 miss, and the one cash was the cleanest construction on the board: two hockey assist legs plus a football volume leg. The This Week combos from Dec 23, 24 and 26 also settled on Sunday's NFL legs — all 12 missed (0/5, 0/3, 0/4), killed largely by the same Raridon/Otton/Cuevas/Hill volume legs that sank today's tickets.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">HIDDEN MISS · DNA BANDO 3 +1199 · 3-OF-4</div><h3>Jack Hughes — 6 shots, no goal</h3>
+<p>Makar assisted, Draisaitl put up 3 assists, and O. Gordon caught 3 balls. Hughes was the whole ticket: 22:38 of ice, 6 shots on goal in New Jersey's 4–1 loss to Boston, no goal and no assist. The GREEN goals leg was the only miss on the closest Bando of the night.</p>
+<div class="killer">Same shape as Boxing Day: the assist legs carried, the anytime-goal leg killed. Value 3 cashed with no goal leg at all.</div></div>
+<div class="miss"><div class="tag">SHARED LEGS · VALUE 1 / BANDO 1 / VALUE 2 / BANDO 2</div><h3>Zeros at the top of the Top 10</h3>
+<p>G. Kittle did not score and E. Raridon recorded 0 receiving yards in New England's 34–0 loss at the Jets — together they killed Value 1 (+608, 0-of-3 with MacKinnon's 0 assists) and Bando 1 (+891, 1-of-4, McDavid's 2 assists the only hit). J. Cuevas caught 0 balls and C. Otton landed 26 yards against a 26.5 line — half a yard — killing Value 2 (+957, 1-of-3) and Bando 2 (+2013, 2-of-4).</p>
+<div class="killer">Four dead tickets, two shared pairs. The standing shared-leg pattern, football edition — and Otton died by half a yard for the second straight DNA cycle.</div></div>
+</div>
+<div class="combo"><div class="combo-head"><h3>DNA Value Slip 3 (Today)</h3><span class="odds">+428</span><span class="verdict hit">HIT · 3/3</span></div>
+<div class="legs"><span class="leg y">✓ Cale Makar assists o0.5 — 1</span><span class="leg y">✓ Leon Draisaitl assists o0.5 — 3</span><span class="leg y">✓ J. Johnson rec yards o37.5 — 42</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Bando Group 3 (Today)</h3><span class="odds">+1199</span><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg y">✓ Makar assists — 1</span><span class="leg y">✓ Draisaitl assists — 3</span><span class="leg y">✓ O. Gordon receptions o2.5 — 3</span><span class="leg n">✗ Jack Hughes anytime goal — blank (6 SOG)</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Value 1 +608 · Bando 1 +891</h3><span class="verdict missv">MISS · 0/3 and 1/4</span></div>
+<div class="legs"><span class="leg n">✗ G. Kittle anytime TD</span><span class="leg n">✗ Nathan MacKinnon assists — 0 (2 goals instead)</span><span class="leg n">✗ E. Raridon rec yards o24.5 — 0</span><span class="leg y">✓ Connor McDavid assists — 2 (Bando 1 only)</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Value 2 +957 · Bando 2 +2013</h3><span class="verdict missv">MISS · 1/3 and 2/4</span></div>
+<div class="legs"><span class="leg y">✓ Martin Necas assists — 1</span><span class="leg n">✗ J. Cuevas receptions o1.5 — 0</span><span class="leg n">✗ C. Otton rec yards o26.5 — 26</span><span class="leg y">✓ J. Johnson rec yards o37.5 — 42 (Bando 2 only)</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Bando Group 4 (Today)</h3><span class="odds">+1294</span><span class="verdict missv">MISS · 2/4</span></div>
+<div class="legs"><span class="leg n">✗ D. Njoku rec yards o24.5 — 21</span><span class="leg y">✓ Cutter Gauthier anytime goal — scored</span><span class="leg n">✗ J. Hill receptions o2.5 — 1</span><span class="leg y">✓ B. Bowers receptions o6.5 — 9</span></div></div>
+<p class="lede">Grader final for Dec 27: the automated grader newly graded football (8 hit, 14 miss, 0 pending) and DNA Today (1 hit, 6 miss), plus the settled This Week DNA from Dec 23/24/26 (0/5, 0/3, 0/4) — no errors. Hockey/NBA/soccer history blocks still read "none" from an early build, so those sections are graded on this card from the verified finals below (the standing builder gap). No Fresh slip or Favorites board was confirmed placed in the retained record, so none is graded as placed.</p>
+</section>
+
+<section id="football"><h2>Football spotlight — the means lied about the tight ends</h2>
+<p class="lede">9 games, all verified final (ESPN): TB 26–9 ATL · LAC 22–20 MIA · NO 41–16 ARI · NYJ 34–0 NE · CAR 16–6 PIT · BAL 23–20 CLE (OT) · LV 16–10 TEN · KC 20–9 SF · JAX 30–24 DAL.</p>
+<div class="grid2">
+<div class="card"><h3>Top 10 and Lab</h3><ul>
+<li>Top 10 3-of-10: J. Johnson 42 yards, O. Gordon 3 catches and B. Bowers 9 catches hit. Kittle TD, Raridon 0 yards, Cuevas 0 catches, Otton 26 vs 26.5, Njoku 21, J. Hill 1 catch and G. Dulcich 1 catch missed.</li>
+<li>The misses were not near-misses at the top: Raridon (mean 71.3, fair_p 0.985), Cuevas (mean 4.2 catches, 0.989) and Hill (mean 5.4, 0.990) combined for 1 catch. The projected roles did not exist on Sunday.</li>
+<li>Lab graded rows 5-of-12, all from ARI @ NO: Rattler 293 yards + 3 TDs, Olave 79 yards, Estime 2 TDs and Allgeier 71 rush yards hit; Allgeier attempts (10 vs 13.5), Etienne TD, Virgil TD/yards, Wallace catches/yards and Johnson catches (1 vs 4.5) missed.</li>
+<li>Smackers Daily football rows 1-of-3 (Gordon hit; Hill and Cuevas missed). Standing Lock Party primary 1-of-4 — Johnson the only leg home.</li>
+</ul></div>
+<div class="card"><h3>Deep dives, Edge, All-Star, Q1</h3><ul>
+<li>ARI @ NO deep dive 1-of-3 at reference rungs: Olave hit; Allgeier attempts died in the blowout script the card itself named as the weakest leg; Johnson receptions missed at 1. The NO -6.5 favorite read detonated (41–16).</li>
+<li>JAX @ DAL deep dive 2-of-4 at reference rungs: Pickens 10 catches and Tuten 15 attempts (plus a TD) hit; Lamb 4 catches vs 4.5 ref and Javonte Williams 11 attempts vs 13.5 missed — Williams was the labeled weakest leg.</li>
+<li>Edge board 1-of-6: only J. Meyers receptions (4 vs 3.5) hit; Josh Cameron recorded 0 catches on the GREEN row.</li>
+<li>All-Star GREEN Javonte Williams did not score; two "passes neither" names did (Hubbard, K. Walker receiving TD) — one night, no rule change. Gibbs rides Monday.</li>
+<li>Q1 TD stay-away stood. Q1 Reception Board Sunday rows are labeled unrecovered — ESPN summary drives carry no Q1 play text, so no Q1 grade is invented.</li>
+<li>Insurance: no Dec 27 insurance section was present in the dashboard data — labeled missing, not graded. That is a standing-section gap to fix, not a result.</li>
+</ul></div>
+</div></section>
+
+<section id="hockey"><h2>Hockey — assists GREENs carried, lone ML GREEN lost</h2>
+<p class="lede">7 games, all verified final (NHL API, OFF): CHI 3–1 PHI · NYR 4–2 STL · EDM 4–3 CBJ · MTL 3–2 DAL · BOS 4–1 NJD · NYI 2–1 OTT · ANA 4–3 COL.</p>
+<div class="grid2">
+<div class="card"><h3>Boards</h3><ul>
+<li>Assists board 6-of-12: GREEN 4-of-5 (McDavid 2, Necas, Makar, Draisaitl 3 hit; MacKinnon 0 assists with 2 goals the miss), YELLOW 2-of-7.</li>
+<li>Goals board 8-of-26 rows: GREEN 4-of-5 rows (MacKinnon listed twice, both hit; McDavid and Gauthier scored; Jack Hughes blanked) — 3-of-4 unique GREEN names. YELLOW 4-of-21 (Johnston ×2, Nelson, Dorofeyev, Pastrnak).</li>
+<li>Top props 28-of-53: GREEN 2-of-2, YELLOW 5-of-12, RED 21-of-39.</li>
+<li>Long Shots 0-of-2: Luke Hughes and Will Cuylle blanked. Smackers Daily hockey rows 3-of-3 (McDavid SOG + assists, Zibanejad SOG).</li>
+</ul></div>
+<div class="card"><h3>Lean and goalies</h3><ul>
+<li>Lone GREEN moneyline Colorado lost 4–3 at Anaheim despite MacKinnon's 2 goals — Gauthier scored the other way. Second straight night the lone GREEN ML lost.</li>
+<li>Goalie notes: Joseph Woll started for Philadelphia, not expected Dan Vladar (25 saves in the 3–1 loss); Anaheim split Dostal/Husso. Korpisalo and Hofer both started as carded at lock.</li>
+<li>All-Star names who played: MacKinnon 2 goals, McDavid 1+2, Wyatt Johnston 2 goals, Caufield 1 assist.</li>
+</ul></div>
+</div></section>
+
+<section id="nba"><h2>NBA — sides strong, two 🔥 rows never played</h2>
+<p class="lede">12 games, all verified final (ESPN): OKC 119–102 HOU · CLE 123–104 WAS · CHA 129–123 MIA · NYK 115–106 BKN · ORL 113–92 MIL · UTA 122–117 SAC · DET 104–97 POR · SAS 132–96 ATL · DEN 125–102 IND · GSW 105–104 MIN · PHI 119–117 LAC · LAL 110–98 MEM. Top 10 honestly empty, not padded.</p>
+<div class="grid2">
+<div class="card"><h3>Sides, props, Lock Party</h3><ul>
+<li>Model sides 9-of-12: the big margins all landed (NYK, CLE, DEN, DET, LAL, SAS, ORL) plus OKC and CHA coin-flips; LAC, SAC and MIN leans lost, MIN by one point.</li>
+<li>Top props 5-of-10 graded: Jokić PRA 43 hit GREEN; Luka Dončić and Victor Wembanyama GREEN 🔥 rows did not play and are excluded, not graded misses — an availability gap on the two loudest rows. YELLOW 4-of-8 (da Silva, Giannis, McDaniels, Vassell hit). Marcus Smart PRA landed 3.</li>
+<li>Lock Party (+487) 4-of-7 legs: Giannis, da Silva, Vassell and Jokić hit; Dosunmu, Kuminga and Smart (PRA 3) missed. Probability pass, not a value screen — as labeled.</li>
+<li>Edge board 17-of-31 graded (4 DNP excluded); Lab rows were Luka/Wemby PTS — both DNP, no grade.</li>
+</ul></div>
+<div class="card"><h3>Long Shots · First Basket</h3><ul>
+<li>3PT Long Shots (uncalibrated priors): season list 6-of-11 graded at rung, GREEN 4-of-4 (Curry 5, Markkanen 6, Murray, Camara 6); last-5 list 6-of-11. Luka DNP excluded from both.</li>
+<li>Alt-up main rungs 5-of-9 graded.</li>
+<li>First Basket (descriptive, uncalibrated): a top-2 name scored first in 2 of 12 games (Jokić, LaMelo Ball); a next-up name scored first in five more — 7-of-12 named somewhere on the card.</li>
+</ul></div>
+</div></section>
+
+<section id="soccer"><h2>Soccer — fire tier delivered, STRONG BTTS didn't</h2>
+<p class="lede">3 Premier League matches, all verified full-time (ESPN): Coventry 1–3 Chelsea · Man Utd 2–0 Forest · Crystal Palace 1–1 Arsenal. Analyst tiers only — no fair_p, price-needed, or +EV. GK-saves HIGH rows stay pending by rule.</p>
+<div class="grid2">
+<div class="card"><h3>Scorers and win leans</h3><ul>
+<li>🔥 fire scorers 2-of-3: João Pedro scored a hat-trick (7', 56', 62') after the XI lock confirmed his start; Havertz scored at 71' after his confirmed start; Bruno Fernandes assisted Rashford but did not score.</li>
+<li>Scorers board 2-of-8 (Pedro, Havertz); assists board 1-of-5 (Palmer).</li>
+<li>Win leans: Chelsea LEAN hit 3–1; Arsenal STRONG drew 1–1 at Palace — the away-draw cap named in the scout is exactly what happened, and the secondary 1–1 draw shape landed.</li>
+</ul></div>
+<div class="card"><h3>BTTS</h3><ul>
+<li>BTTS 2-of-3: both LEAN YES reads hit (1–3 and 1–1); the STRONG YES at Old Trafford missed — Forest never scored in a 2–0 loss, breaking both clean-sheet streaks the read was built on.</li>
+<li>XI locks did their job again: both fire scorers who hit were confirmed starters at lock.</li>
+</ul></div>
+</div></section>
+
+<section id="college"><h2>College — empty by design</h2>
+<p class="lede">No college football games. College basketball screened 4 games, none met the high-conviction script — no lean carded, nothing padded, nothing to grade.</p>
+</section>
+
+<section id="trend"><h2>What's working / what's not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>DNA Value construction without a goal/TD leg: Makar + Draisaitl assists + Johnson volume cashed +428; hockey assist legs went 4-of-5 GREEN and carried every close ticket.</li>
+<li>Soccer fire tier + XI locks: Pedro hat-trick and Havertz goal, both confirmed starters at lock; BTTS LEANs 2-of-2.</li>
+<li>NBA model sides 9-of-12 with the big margins landing; 3PT Long Shots GREENs 4-of-4 on the season list; Daily hockey 3-of-3.</li>
+<li>Deep-dive weakest-leg labels were honest again: Allgeier attempts and Javonte Williams attempts were the named risks and the misses.</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Football Top 10 role projections: Raridon/Cuevas/Hill means implied featured volume; Sunday gave them 1 catch combined. Top 10 3-of-10, Edge 1-of-6, Lock Party primary 1-of-4.</li>
+<li>Shared-leg concentration settled a whole week at once: This Week DNA 0-for-12 across Dec 23/24/26 on the same Sunday legs.</li>
+<li>Availability: Luka and Wemby GREEN 🔥 rows DNP with no flag in the retained record; Naz Reid also DNP.</li>
+<li>Lone GREEN hockey ML lost for the second straight night (COL); Arsenal STRONG win and Man Utd–Forest STRONG BTTS both missed; Insurance section missing from Dec 27 data entirely.</li>
+</ul></div>
+</div>
+<p class="lede">Framework notes — proposals only, Fresh decides. (1) Standing: shared-leg cap across DNA combos and This Week tickets — Sunday settled 19 DNA tickets and the same legs killed most of them. (2) Watch: football TE/volume means vs actual role — a target-share/role verification step before a 0.98+ fair_p row anchors DNA; one Sunday carries no formula change. (3) Watch: pre-tip availability recheck for 🔥 NBA rows. (4) Standing builder gaps: history blocks stuck at "none" for hockey/NBA/soccer, and the missing Dec 27 Insurance section. Nothing auto-applies; one night never carries a formula change.</p>
+<p class="lede">Verified finals only: ESPN NFL/NBA/Premier League scoreboards and summaries; NHL API boxscores (7 games, OFF). DNA graded from the published DNA log against those finals. Soccer analyst tiers only; GK-saves rows pending by rule. First Basket descriptive, uncalibrated. Analysis only — never places bets. Fresh's own slips are graded only when he confirmed placement; none were confirmed for Dec 27.</p>
+</section>
+</div>
+</body></html>
