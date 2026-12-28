@@ -7,9 +7,9 @@
    21,
    "NYG @ DET",
    10,
-   28.0,
+   28.5,
    null,
-   "🟢 GREEN — Modifier B (DET implied 28.00; NYG rush #10) · season TDs from PBP through 2026-12-21"
+   "🟢 GREEN — Modifier B (DET implied 28.50; NYG rush #10) · season TDs from PBP through 2026-12-21"
   ]
  ],
  "archive": {
@@ -975,31 +975,45 @@
     "label": "Football",
     "rows": [
      {
-      "copy": "J. Gibbs over 20.5 rush attempts (-115)",
+      "copy": "J. Gibbs over 20.5 rush attempts (-120)",
       "fair": 0.928,
       "game": "NYG @ DET",
       "light": "GREEN",
       "line": "o20.5",
       "market": "rush attempts",
-      "note": "mean 28.1 vs book o20.5 (ratio 1.37) · fair_p re-priced at HR 12/27 line · price-needed −341 (+20% edge) · faces 🛡️#10 rush D · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration",
+      "note": "mean 28.1 vs book o20.5 (ratio 1.37) · fair_p re-priced at HR 12/28 line · price-needed −341 (+20% edge) · faces 🛡️#10 rush D · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration",
       "player": "J. Gibbs",
-      "price": "-115",
+      "price": "-120",
       "sport": "football",
       "team": "DET",
       "tier": ""
      },
      {
-      "copy": "I. Likely over 4.5 receptions (-130)",
+      "copy": "I. Likely over 5.5 receptions (+125)",
+      "fair": 0.75,
+      "game": "NYG @ DET",
+      "light": "GREEN",
+      "line": "o5.5",
+      "market": "receptions",
+      "note": "mean 8.1 vs book o5.5 (ratio 1.47) · fair_p re-priced at HR 12/28 line · price-needed −167 (+20% edge) · faces 🎯#26 pass D · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+      "player": "I. Likely",
+      "price": "+125",
+      "sport": "football",
+      "team": "NYG",
+      "tier": ""
+     },
+     {
+      "copy": "S. LaPorta over 4.5 receptions (-105)",
       "fair": 0.75,
       "game": "NYG @ DET",
       "light": "GREEN",
       "line": "o4.5",
       "market": "receptions",
-      "note": "mean 8.1 vs book o4.5 (ratio 1.80) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces 🎯#26 pass D · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
-      "player": "I. Likely",
-      "price": "-130",
+      "note": "mean 5.5 vs book o4.5 (ratio 1.22) · fair_p re-priced at HR 12/28 line · price-needed −167 (+20% edge) · faces 🎯#28 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 29.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75",
+      "player": "S. LaPorta",
+      "price": "-105",
       "sport": "football",
-      "team": "NYG",
+      "team": "DET",
       "tier": ""
      }
     ],
@@ -1067,7 +1081,7 @@
     "sport": "soccer"
    }
   ],
-  "totalRows": 5
+  "totalRows": 6
  },
  "deepDives": [
   {
@@ -1374,30 +1388,7 @@
  ],
  "dna": {
   "date": "2026-12-28",
-  "dateExcluded": [
-   {
-    "game": "BOS@NJD",
-    "line": "",
-    "market": "Luke Hughes anytime goalscorer",
-    "player": "Luke Hughes",
-    "price": 260,
-    "reason": "game dated 2026-12-27 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NJD"
-   },
-   {
-    "game": "NYR@STL",
-    "line": "",
-    "market": "Will Cuylle anytime goalscorer",
-    "player": "Will Cuylle",
-    "price": 250,
-    "reason": "game dated 2026-12-27 — outside this week's window (today through Sunday)",
-    "section": "Risk",
-    "sport": "hockey",
-    "team": "NYR"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
    "note": "DNA rebuilt 2026-12-28: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -5642,8 +5633,9 @@
     "excluded": [
      "17 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "2 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "J. Gibbs rush attempts o20.5 @ -115 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
-     "I. Likely receptions o4.5 @ -130 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "J. Gibbs rush attempts o20.5 @ -120 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
+     "S. LaPorta receptions o4.5 @ -105 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
+     "I. Likely receptions o5.5 @ +125 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
@@ -5654,16 +5646,7 @@
    },
    "value": {
     "excluded": [
-     "Giannis Antetokounmpo PRA o34.5 @ -426 (Lock Party, fails -200 cap)",
-     "Tristan da Silva PTS o9.5 @ -350 (Lock Party, fails -200 cap)",
-     "Ayo Dosunmu PRA o19.5 @ -649 (Lock Party, fails -200 cap)",
-     "Jonathan Kuminga PRA o20.5 @ -210 (Lock Party, fails -200 cap)",
-     "Devin Vassell PTS o10.5 @ -325 (Lock Party, fails -200 cap)",
-     "Nikola Jokić PRA o35.5 @ -800 (Lock Party, fails -200 cap)",
-     "Marcus Smart PRA o10.5 @ -210 (Lock Party, fails -200 cap)",
      "J. Gibbs rush attempts (Lab, no book price)",
-     "J. Williams rec yards (Lab, no book price)",
-     "J. Williams receptions (Lab, no book price)",
      "Connor McDavid Assists o0.5 (hockey Top Props, no book price)",
      "Leon Draisaitl Assists o0.5 (hockey Top Props, no book price)",
      "Nathan MacKinnon Assists o0.5 (hockey Assists, no book price)",
@@ -5671,8 +5654,9 @@
      "Martin Necas Assists o0.5 (hockey Assists, no book price)",
      "Cale Makar Assists o0.5 (hockey Assists, no book price)",
      "Leon Draisaitl Assists o0.5 (hockey Assists, no book price)",
-     "J. Gibbs rush attempts o20.5 @ -115 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
-     "I. Likely receptions o4.5 @ -130 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "J. Gibbs rush attempts o20.5 @ -120 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
+     "S. LaPorta receptions o4.5 @ -105 (Top 10) — independence check: same game as I. Likely (NYG @ DET) — shared game script",
+     "I. Likely receptions o5.5 @ +125 (Top 10) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "note": "No DNA value slips qualified today — no three high-conviction legs at -200 or better with real book prices. Nothing padded, nothing carried from yesterday.",
     "slips": []
@@ -5841,8 +5825,8 @@
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
   "NO: pipeline QB T. Shough → verified starter Spencer Rattler.",
-  "NYG @ DET gate total 50.0 from HR 12/27 cache (slate nan) — implied/All-Star math on the fresh total.",
-  "NYG @ DET gate spread 6.0 from HR 12/27 cache (slate 5.5) — Gate-1 on fresh spread.",
+  "NYG @ DET gate total 50.5 from HR 12/28 cache (slate nan) — implied/All-Star math on the fresh total.",
+  "NYG @ DET gate spread 6.5 from HR 12/28 cache (slate 5.5) — Gate-1 on fresh spread.",
   "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
   "PHI: pipeline QB Joe Milton III → verified starter Sirianni Dec 22: McKee starts Thu vs HOU; Milton high ankle sprain out (likely season); Hurts IR.",
   "ATL: pipeline QB Andy Dalton → verified starter Atlanta named Daniel Jones starter Tue, benching Dalton; Penix IR.",
@@ -5881,9 +5865,9 @@
   [
    "NYG @ DET",
    "DET",
-   -6.0,
-   50.0,
-   28.0,
+   -6.5,
+   50.5,
+   28.5,
    "NYG #10 🛡️",
    "NYG #28 🎯",
    "YES — all sections"
@@ -9761,7 +9745,7 @@
    0.784,
    1.5,
    0,
-   "Opp rush 🛡️#10 · mean/line 3.00 · favorite script (DET −6) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/27",
+   "Opp rush 🛡️#10 · mean/line 3.00 · favorite script (DET −6.5) · script gate alt-down — step down safer · generated from slate · scout ref line, book price HR 12/28",
    -350
   ],
   [
@@ -9775,7 +9759,7 @@
    1.0,
    28.1,
    1,
-   "Opp rush 🛡️#10 · mean/line 2.08 · favorite script (DET −6) · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
+   "Opp rush 🛡️#10 · mean/line 2.08 · favorite script (DET −6.5) · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration · generated from slate · scout ref line, book price HR 12/28",
    null
   ],
   [
@@ -9789,7 +9773,7 @@
    0.511,
    1.7,
    0,
-   "Opp pass 🎯#26 · mean/line 1.13 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/27",
+   "Opp pass 🎯#26 · mean/line 1.13 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 12/28",
    135
   ],
   [
@@ -9803,8 +9787,8 @@
    0.614,
    69.9,
    0,
-   "Opp pass 🎯#26 · mean/line 1.43 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
-   -200
+   "Opp pass 🎯#26 · mean/line 1.43 · dog side — garbage-time volume only · script gate alt-up candidate · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/28",
+   -260
   ],
   [
    "Receiver",
@@ -9817,7 +9801,7 @@
    0.532,
    0.7,
    0,
-   "Opp pass 🎯#26 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · generated from slate · scout ref line, book price HR 12/27",
+   "Opp pass 🎯#26 · mean/line 1.40 · dog side — garbage-time volume only · script gate alt-up candidate · generated from slate · scout ref line, book price HR 12/28",
    155
   ],
   [
@@ -9831,8 +9815,8 @@
    0.561,
    68.1,
    0,
-   "Opp pass 🎯#28 · mean/line 1.39 · favorite script (DET −6) · generated from slate · scout ref line, book price HR 12/27",
-   null
+   "Opp pass 🎯#28 · mean/line 1.39 · favorite script (DET −6.5) · generated from slate · scout ref line, book price HR 12/28",
+   -180
   ],
   [
    "Receiver",
@@ -9845,8 +9829,8 @@
    0.775,
    5.6,
    0,
-   "Opp pass 🎯#26 · mean/line 1.38 · dog side — garbage-time volume only · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
-   -230
+   "Opp pass 🎯#26 · mean/line 1.38 · dog side — garbage-time volume only · ⚠️ Caution: projected for 25.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/28",
+   -325
   ],
   [
    "Receiver",
@@ -9859,8 +9843,8 @@
    0.75,
    8.1,
    0,
-   "Opp pass 🎯#26 · mean/line 1.33 · dog side — garbage-time volume only · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/27",
-   -130
+   "Opp pass 🎯#26 · mean/line 1.33 · dog side — garbage-time volume only · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · generated from slate · scout ref line, book price HR 12/28",
+   -150
   ],
   [
    "Receiver",
@@ -9873,8 +9857,8 @@
    0.466,
    62.1,
    0,
-   "Opp pass 🎯#28 · mean/line 1.27 · favorite script (DET −6) · ⚠️ QUESTIONABLE — Ribs, scan good news, availability uncertain/doubtful lean-out (Campbell/Rapoport) · generated from slate · scout ref line, book price HR 12/27 · ⚠️ Questionable (lock)",
-   -275
+   "Opp pass 🎯#28 · mean/line 1.27 · favorite script (DET −6.5) · ⚠️ QUESTIONABLE — Ribs, scan good news, availability uncertain/doubtful lean-out (Campbell/Rapoport) · generated from slate · scout ref line, book price HR 12/28 · ⚠️ Questionable (lock)",
+   -210
   ],
   [
    "Receiver",
@@ -9887,8 +9871,8 @@
    0.556,
    4.6,
    0,
-   "Opp pass 🎯#28 · mean/line 1.14 · favorite script (DET −6) · ⚠️ QUESTIONABLE — Ribs, scan good news, availability uncertain/doubtful lean-out (Campbell/Rapoport) · generated from slate · scout ref line, book price HR 12/27 · ⚠️ Questionable (lock)",
-   -426
+   "Opp pass 🎯#28 · mean/line 1.14 · favorite script (DET −6.5) · ⚠️ QUESTIONABLE — Ribs, scan good news, availability uncertain/doubtful lean-out (Campbell/Rapoport) · generated from slate · scout ref line, book price HR 12/28 · ⚠️ Questionable (lock)",
+   -325
   ],
   [
    "Receiver",
@@ -9901,12 +9885,12 @@
    0.451,
    4.3,
    0,
-   "Opp pass 🎯#28 · mean/line 1.06 · favorite script (DET −6) · generated from slate · scout ref line, book price HR 12/27",
-   null
+   "Opp pass 🎯#28 · mean/line 1.06 · favorite script (DET −6.5) · generated from slate · scout ref line, book price HR 12/28",
+   110
   ]
  ],
  "meta": {
-  "buildNumber": 1007,
+  "buildNumber": 1008,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Hossam Hassan (Al Ittihad Alexandria) suspended (injuryWatch)",
@@ -9918,21 +9902,22 @@
    "updatedAt": "2026-12-28T05:10:00-05:00"
   },
   "labRows": 11,
+  "lockNote": "Standing primary (volume legs only, no TD leg): I. Likely receptions o5.5 + J. Gibbs rush attempts o20.5 + S. LaPorta receptions o4.5 = <b>+705</b>, joint 0.522 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "1 of 1",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 4 names being watched today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
-    "alive": 5,
+    "alive": 6,
     "allstar": 10,
     "gates": 1,
     "lab": 11,
-    "pool": 12,
+    "pool": 15,
     "q1": 1,
-    "top10": 2
+    "top10": 3
    },
    "failed": false,
-   "hrLabel": "HR 12/27",
+   "hrLabel": "HR 12/28",
    "sections": [
     "gates",
     "lab",
@@ -9941,9 +9926,9 @@
     "allstar"
    ]
   },
-  "sub": "1 games left · Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/27 pull — verify live",
+  "sub": "1 games left · Mon Dec 28 · generated from slate_2026_w16.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 12/28 pull — verify live",
   "title": "Week 16",
-  "top10Pool": "12 → 5 alive → 2"
+  "top10Pool": "15 → 6 alive → 3"
  },
  "nba": {
   "cupCard": null,
@@ -9978,7 +9963,7 @@
     "floorNote": "",
     "game": "IND @ DEN",
     "gem": true,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o35.5",
@@ -9998,7 +9983,7 @@
     "floorNote": "",
     "game": "MIL @ ORL",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10018,7 +10003,7 @@
     "floorNote": "",
     "game": "OKC @ HOU",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "GREEN",
     "line": "o10.5",
@@ -10058,7 +10043,7 @@
     "floorNote": "",
     "game": "CHA @ MIA",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o34.5",
@@ -10118,7 +10103,7 @@
     "floorNote": "",
     "game": "MIN @ GSW",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o19.5",
@@ -10158,7 +10143,7 @@
     "floorNote": "",
     "game": "ATL @ SAS",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -10178,7 +10163,7 @@
     "floorNote": "",
     "game": "MIN @ GSW",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o20.5",
@@ -11798,136 +11783,14 @@
    }
   ],
   "lockParty": {
-   "candidates": 9,
-   "dec": 5.874,
-   "leftOut": [
-    {
-     "l15Avg": 11.93,
-     "l15Hits": 8,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Christian Braun",
-     "stat": "PTS"
-    }
-   ],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.039,
-     "fair": 0.779,
-     "game": "CHA @ MIA",
-     "inPlay": false,
-     "l15Avg": 43.53,
-     "l15Hits": 13,
-     "l15N": 15,
-     "line": "o34.5",
-     "player": "Giannis Antetokounmpo",
-     "price": -426,
-     "stat": "PRA",
-     "team": "MIA",
-     "tip": "6:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.024,
-     "fair": 0.797,
-     "game": "MIL @ ORL",
-     "inPlay": false,
-     "l15Avg": 14.33,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Tristan da Silva",
-     "price": -350,
-     "stat": "PTS",
-     "team": "ORL",
-     "tip": "6:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.16,
-     "fair": 0.728,
-     "game": "MIN @ GSW",
-     "inPlay": false,
-     "l15Avg": 25.93,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o19.5",
-     "player": "Ayo Dosunmu",
-     "price": -649,
-     "stat": "PRA",
-     "team": "MIN",
-     "tip": "8:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.006,
-     "fair": 0.681,
-     "game": "MIN @ GSW",
-     "inPlay": false,
-     "l15Avg": 23.8,
-     "l15Hits": 11,
-     "l15N": 15,
-     "line": "o20.5",
-     "player": "Jonathan Kuminga",
-     "price": -210,
-     "stat": "PRA",
-     "team": "MIN",
-     "tip": "8:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.107,
-     "fair": 0.683,
-     "game": "ATL @ SAS",
-     "inPlay": false,
-     "l15Avg": 12.73,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Devin Vassell",
-     "price": -325,
-     "stat": "PTS",
-     "team": "SAS",
-     "tip": "7:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.141,
-     "fair": 0.764,
-     "game": "IND @ DEN",
-     "inPlay": false,
-     "l15Avg": 41.2,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o35.5",
-     "player": "Nikola Jokić",
-     "price": -800,
-     "stat": "PRA",
-     "team": "DEN",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.166,
-     "fair": 0.79,
-     "game": "OKC @ HOU",
-     "inPlay": false,
-     "l15Avg": 13.47,
-     "l15Hits": 8,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Marcus Smart",
-     "price": -210,
-     "stat": "PRA",
-     "team": "HOU",
-     "tip": "3:30 PM"
-    }
-   ],
-   "note": "Lock Party: 7 legs at +487 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 8,
-   "price": 487,
-   "reaches400": true
+   "candidates": 0,
+   "dec": 1.0,
+   "leftOut": [],
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "longShots": {
    "altUps": [
@@ -13713,7 +13576,7 @@
     "meta": {
      "date": "2026-12-27",
      "gamesFinal": 466,
-     "generated": "2026-12-28T15:34:14",
+     "generated": "2026-12-28T16:03:51",
      "note": "Season first-basket history from ESPN play-by-play (466 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -16005,8 +15868,8 @@
   },
   "meta": {
    "cardStatus": "Dec 27, 2026 deep scout loaded · 12 games",
-   "edgeNote": "35 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 7 also in the Lock Party.",
-   "lockNote": "Lock Party: 7 legs at +487 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "35 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-27 18:23 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 27, 2026 — 12-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 14 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -17091,7 +16954,7 @@
   [
    "NYG @ DET",
    "Mon",
-   "Q1 winner NYG +150 / DET −210 · spread DET −0.5 · total 9.5 · team totals DET 6.5 / NYG 5.5",
+   "Q1 winner NYG +165 / DET −225 · spread DET −1.5 · total 9.5 · team totals DET 6.5 / NYG 3.5",
    "Q1 TD Yes — STAY AWAY (feedback study Dec 10: 3.1% hit, 2/64; the model has no Q1 formula)",
    [
     [
@@ -24055,27 +23918,27 @@
    "market": {
     "book": "Hard Rock",
     "ml": {
-     "DET": -275,
-     "NYG": 230
+     "DET": -325,
+     "NYG": 250
     },
-    "pull": "Dec 27",
-    "spread": "DET −6.0",
-    "total": 50.0
+    "pull": "Dec 28",
+    "spread": "DET −6.5",
+    "total": 50.5
    },
    "ou": {
-    "case": "No strong case either way at o/u 50.0. The mechanisms point both directions and the total already prices the game shape — nothing to lean on.",
+    "case": "No strong case either way at o/u 50.5. The mechanisms point both directions and the total already prices the game shape — nothing to lean on.",
     "reasons": [
      "a red-zone defense allowing TDs on 58%+ of trips"
     ],
     "strength": "none",
-    "total": 50.0,
+    "total": 50.5,
     "verdict": "NEUTRAL"
    },
    "props": [
     {
      "bookLine": 20.5,
-     "bookPrice": -115,
-     "copy": "J.Gibbs over 20.5 rush attempts (−115)",
+     "bookPrice": -120,
+     "copy": "J.Gibbs over 20.5 rush attempts (−120)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 1.0,
@@ -24137,9 +24000,9 @@
      "team": "DET"
     },
     {
-     "bookLine": 5.5,
-     "bookPrice": -115,
-     "copy": "M.Nabers over 5.5 receptions (−115)",
+     "bookLine": 6.5,
+     "bookPrice": 115,
+     "copy": "M.Nabers over 6.5 receptions (+115)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.775,
@@ -24170,8 +24033,8 @@
     },
     {
      "bookLine": 4.5,
-     "bookPrice": -130,
-     "copy": "I.Likely over 4.5 receptions (−130)",
+     "bookPrice": -150,
+     "copy": "I.Likely over 4.5 receptions (−150)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.75,
@@ -24201,9 +24064,9 @@
      "team": "NYG"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "S.LaPorta over 4.5 receptions (−167)",
+     "bookLine": 4.5,
+     "bookPrice": -105,
+     "copy": "S.LaPorta over 4.5 receptions (−105)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.75,
@@ -24234,8 +24097,8 @@
     },
     {
      "bookLine": 4.5,
-     "bookPrice": 110,
-     "copy": "J.Gibbs over 4.5 receptions (+110)",
+     "bookPrice": 105,
+     "copy": "J.Gibbs over 4.5 receptions (+105)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.607,
@@ -24265,41 +24128,9 @@
      "team": "DET"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Williams over 54.5 receiving yards (+114)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.561,
-     "fairP": 0.561,
-     "fairPRef": 0.561,
-     "l5Med": 78.0,
-     "l5N": 5,
-     "l5Vals": [
-      93.0,
-      59.0,
-      28.0,
-      132.0,
-      78.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 68.1,
-     "meanDeshifted": 75.7,
-     "note": "de-shifted (scout mean 68.1 was WR-shifted) · opp coverage leaky 🎯 soft · L5 med 78.0",
-     "oppDef": "coverage leaky",
-     "oppDefTag": "soft",
-     "player": "J.Williams",
-     "pos": "WR",
-     "priceNeeded": 114,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "DET"
-    },
-    {
-     "bookLine": 6.5,
-     "bookPrice": -110,
-     "copy": "A.St. Brown over 6.5 receptions (−110)",
+     "bookLine": 5.5,
+     "bookPrice": -160,
+     "copy": "A.St. Brown over 5.5 receptions (−160)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.556,
@@ -24327,38 +24158,6 @@
      "refLine": 4.5,
      "slipNote": null,
      "team": "DET"
-    },
-    {
-     "bookLine": 69.5,
-     "bookPrice": -110,
-     "copy": "M.Nabers over 69.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.539,
-     "fairP": 0.539,
-     "fairPRef": 0.614,
-     "l5Med": 66.0,
-     "l5N": 5,
-     "l5Vals": [
-      55.0,
-      77.0,
-      27.0,
-      66.0,
-      94.0
-     ],
-     "light": "YELLOW",
-     "market": "rec_yds",
-     "mean": 69.9,
-     "meanDeshifted": 77.7,
-     "note": "de-shifted (scout mean 69.9 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 66.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Nabers",
-     "pos": "WR",
-     "priceNeeded": 123,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "NYG"
     },
     {
      "bookLine": null,
@@ -24391,6 +24190,38 @@
      "refLine": 0.5,
      "slipNote": null,
      "team": "NYG"
+    },
+    {
+     "bookLine": 66.5,
+     "bookPrice": -110,
+     "copy": "J.Williams over 66.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.52,
+     "fairP": 0.52,
+     "fairPRef": 0.561,
+     "l5Med": 78.0,
+     "l5N": 5,
+     "l5Vals": [
+      93.0,
+      59.0,
+      28.0,
+      132.0,
+      78.0
+     ],
+     "light": "YELLOW",
+     "market": "rec_yds",
+     "mean": 68.1,
+     "meanDeshifted": 75.7,
+     "note": "de-shifted (scout mean 68.1 was WR-shifted) · opp coverage leaky 🎯 soft · L5 med 78.0",
+     "oppDef": "coverage leaky",
+     "oppDefTag": "soft",
+     "player": "J.Williams",
+     "pos": "WR",
+     "priceNeeded": 131,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "DET"
     },
     {
      "bookLine": 1.5,
@@ -24457,6 +24288,38 @@
      "team": "NYG"
     },
     {
+     "bookLine": 74.5,
+     "bookPrice": -110,
+     "copy": "M.Nabers over 74.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.484,
+     "fairP": 0.484,
+     "fairPRef": 0.614,
+     "l5Med": 66.0,
+     "l5N": 5,
+     "l5Vals": [
+      55.0,
+      77.0,
+      27.0,
+      66.0,
+      94.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 69.9,
+     "meanDeshifted": 77.7,
+     "note": "de-shifted (scout mean 69.9 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 66.0",
+     "oppDef": "coverage tight",
+     "oppDefTag": "hard",
+     "player": "M.Nabers",
+     "pos": "WR",
+     "priceNeeded": 148,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "NYG"
+    },
+    {
      "bookLine": 23.5,
      "bookPrice": -110,
      "copy": "T.Tracy over 23.5 rushing yards (−110)",
@@ -24489,13 +24352,13 @@
      "team": "NYG"
     },
     {
-     "bookLine": 226.5,
+     "bookLine": 225.5,
      "bookPrice": -110,
-     "copy": "J.McCarthy over 226.5 passing yards (−110)",
+     "copy": "J.McCarthy over 225.5 passing yards (−110)",
      "display": "pass yards",
      "fairBasis": "book",
-     "fairEff": 0.471,
-     "fairP": 0.471,
+     "fairEff": 0.476,
+     "fairP": 0.476,
      "fairPRef": 0.365,
      "l5Med": 173.0,
      "l5N": 5,
@@ -24515,19 +24378,19 @@
      "oppDefTag": "hard",
      "player": "J.McCarthy",
      "pos": "QB",
-     "priceNeeded": 155,
+     "priceNeeded": 152,
      "refLine": 249.5,
      "slipNote": null,
      "team": "NYG"
     },
     {
-     "bookLine": 106.5,
+     "bookLine": 105.5,
      "bookPrice": -110,
-     "copy": "J.Gibbs over 106.5 rushing yards (−110)",
+     "copy": "J.Gibbs over 105.5 rushing yards (−110)",
      "display": "rush yards",
      "fairBasis": "book",
-     "fairEff": 0.461,
-     "fairP": 0.461,
+     "fairEff": 0.465,
+     "fairP": 0.465,
      "fairPRef": 0.593,
      "l5Med": 133.0,
      "l5N": 5,
@@ -24547,15 +24410,47 @@
      "oppDefTag": null,
      "player": "J.Gibbs",
      "pos": "RB",
-     "priceNeeded": 160,
+     "priceNeeded": 158,
      "refLine": 64.5,
      "slipNote": null,
      "team": "DET"
     },
     {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "J.Williams over 4.5 receptions (+166)",
+     "bookLine": 48.5,
+     "bookPrice": -110,
+     "copy": "C.Skattebo over 48.5 rushing yards (−110)",
+     "display": "rush yards",
+     "fairBasis": "book",
+     "fairEff": 0.464,
+     "fairP": 0.464,
+     "fairPRef": 0.304,
+     "l5Med": 53.0,
+     "l5N": 5,
+     "l5Vals": [
+      78.0,
+      34.0,
+      53.0,
+      45.0,
+      117.0
+     ],
+     "light": "RED",
+     "market": "rush_yds",
+     "mean": 53.5,
+     "meanDeshifted": 53.5,
+     "note": "opp run D neutral · L5 med 53.0",
+     "oppDef": "run D neutral",
+     "oppDefTag": null,
+     "player": "C.Skattebo",
+     "pos": "RB",
+     "priceNeeded": 159,
+     "refLine": 64.5,
+     "slipNote": null,
+     "team": "NYG"
+    },
+    {
+     "bookLine": 4.5,
+     "bookPrice": 110,
+     "copy": "J.Williams over 4.5 receptions (+110)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.451,
@@ -24583,38 +24478,6 @@
      "refLine": 4.5,
      "slipNote": null,
      "team": "DET"
-    },
-    {
-     "bookLine": 50.5,
-     "bookPrice": -110,
-     "copy": "C.Skattebo over 50.5 rushing yards (−110)",
-     "display": "rush yards",
-     "fairBasis": "book",
-     "fairEff": 0.444,
-     "fairP": 0.444,
-     "fairPRef": 0.304,
-     "l5Med": 53.0,
-     "l5N": 5,
-     "l5Vals": [
-      78.0,
-      34.0,
-      53.0,
-      45.0,
-      117.0
-     ],
-     "light": "RED",
-     "market": "rush_yds",
-     "mean": 53.5,
-     "meanDeshifted": 53.5,
-     "note": "opp run D neutral · L5 med 53.0",
-     "oppDef": "run D neutral",
-     "oppDefTag": null,
-     "player": "C.Skattebo",
-     "pos": "RB",
-     "priceNeeded": 170,
-     "refLine": 64.5,
-     "slipNote": null,
-     "team": "NYG"
     },
     {
      "bookLine": 9.5,
@@ -24681,9 +24544,41 @@
      "team": "NYG"
     },
     {
+     "bookLine": 68.5,
+     "bookPrice": -110,
+     "copy": "A.St. Brown over 68.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.405,
+     "fairP": 0.405,
+     "fairPRef": 0.466,
+     "l5Med": 61.0,
+     "l5N": 5,
+     "l5Vals": [
+      37.0,
+      148.0,
+      61.0,
+      92.0,
+      34.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 62.1,
+     "meanDeshifted": 69.0,
+     "note": "de-shifted (scout mean 62.1 was WR-shifted) · opp coverage leaky 🎯 soft · L5 med 61.0",
+     "oppDef": "coverage leaky",
+     "oppDefTag": "soft",
+     "player": "A.St. Brown",
+     "pos": "WR",
+     "priceNeeded": 196,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "DET"
+    },
+    {
      "bookLine": 8.5,
-     "bookPrice": -105,
-     "copy": "T.Tracy over 8.5 receiving yards (−105)",
+     "bookPrice": -110,
+     "copy": "T.Tracy over 8.5 receiving yards (−110)",
      "display": "rec yards",
      "fairBasis": "book",
      "fairEff": 0.384,
@@ -24714,8 +24609,8 @@
     },
     {
      "bookLine": 36.5,
-     "bookPrice": -110,
-     "copy": "J.Gibbs over 36.5 receiving yards (−110)",
+     "bookPrice": -115,
+     "copy": "J.Gibbs over 36.5 receiving yards (−115)",
      "display": "rec yards",
      "fairBasis": "book",
      "fairEff": 0.355,
@@ -24745,73 +24640,9 @@
      "team": "DET"
     },
     {
-     "bookLine": 75.5,
-     "bookPrice": -110,
-     "copy": "A.St. Brown over 75.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.344,
-     "fairP": 0.344,
-     "fairPRef": 0.466,
-     "l5Med": 61.0,
-     "l5N": 5,
-     "l5Vals": [
-      37.0,
-      148.0,
-      61.0,
-      92.0,
-      34.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 62.1,
-     "meanDeshifted": 69.0,
-     "note": "de-shifted (scout mean 62.1 was WR-shifted) · opp coverage leaky 🎯 soft · L5 med 61.0",
-     "oppDef": "coverage leaky",
-     "oppDefTag": "soft",
-     "player": "A.St. Brown",
-     "pos": "WR",
-     "priceNeeded": 249,
-     "refLine": 54.5,
-     "slipNote": null,
-     "team": "DET"
-    },
-    {
-     "bookLine": null,
-     "bookPrice": null,
-     "copy": "S.LaPorta over 54.5 receiving yards (+259)",
-     "display": "rec yards",
-     "fairBasis": "ref",
-     "fairEff": 0.334,
-     "fairP": 0.334,
-     "fairPRef": 0.334,
-     "l5Med": 28.0,
-     "l5N": 5,
-     "l5Vals": [
-      62.0,
-      44.0,
-      23.0,
-      28.0,
-      13.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 47.7,
-     "meanDeshifted": 35.3,
-     "note": "de-shifted (scout mean 47.7 was check-down-shifted) · ⚠️ Caution: projected for 29.9% of team targets · opp coverage leaky 🎯 soft · L5 med 28.0",
-     "oppDef": "coverage leaky",
-     "oppDefTag": "soft",
-     "player": "S.LaPorta",
-     "pos": "TE",
-     "priceNeeded": 259,
-     "refLine": 54.5,
-     "slipNote": "⚠️ Caution: projected for 29.9% of team targets",
-     "team": "DET"
-    },
-    {
      "bookLine": 1.5,
-     "bookPrice": -240,
-     "copy": "J.Goff passing touchdowns (−240)",
+     "bookPrice": -260,
+     "copy": "J.Goff passing touchdowns (−260)",
      "display": "pass TDs",
      "fairBasis": "ref",
      "fairEff": 0.324,
@@ -24838,6 +24669,38 @@
      "priceNeeded": 270,
      "refLine": 1.5,
      "slipNote": null,
+     "team": "DET"
+    },
+    {
+     "bookLine": 44.5,
+     "bookPrice": -110,
+     "copy": "S.LaPorta over 44.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.301,
+     "fairP": 0.301,
+     "fairPRef": 0.334,
+     "l5Med": 28.0,
+     "l5N": 5,
+     "l5Vals": [
+      62.0,
+      44.0,
+      23.0,
+      28.0,
+      13.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 47.7,
+     "meanDeshifted": 35.3,
+     "note": "de-shifted (scout mean 47.7 was check-down-shifted) · ⚠️ Caution: projected for 29.9% of team targets · opp coverage leaky 🎯 soft · L5 med 28.0",
+     "oppDef": "coverage leaky",
+     "oppDefTag": "soft",
+     "player": "S.LaPorta",
+     "pos": "TE",
+     "priceNeeded": 299,
+     "refLine": 54.5,
+     "slipNote": "⚠️ Caution: projected for 29.9% of team targets",
      "team": "DET"
     },
     {
@@ -24937,13 +24800,13 @@
      "team": "NYG"
     },
     {
-     "bookLine": 258.5,
+     "bookLine": 260.5,
      "bookPrice": -110,
-     "copy": "J.Goff over 258.5 passing yards (−110)",
+     "copy": "J.Goff over 260.5 passing yards (−110)",
      "display": "pass yards",
      "fairBasis": "book",
-     "fairEff": 0.277,
-     "fairP": 0.277,
+     "fairEff": 0.265,
+     "fairP": 0.265,
      "fairPRef": 0.33,
      "l5Med": 279.0,
      "l5N": 5,
@@ -24963,10 +24826,42 @@
      "oppDefTag": "soft",
      "player": "J.Goff",
      "pos": "QB",
-     "priceNeeded": 333,
+     "priceNeeded": 353,
      "refLine": 249.5,
      "slipNote": null,
      "team": "DET"
+    },
+    {
+     "bookLine": 40.5,
+     "bookPrice": -110,
+     "copy": "M.Fields over 40.5 receiving yards (−110)",
+     "display": "rec yards",
+     "fairBasis": "book",
+     "fairEff": 0.248,
+     "fairP": 0.248,
+     "fairPRef": 0.164,
+     "l5Med": 24.0,
+     "l5N": 5,
+     "l5Vals": [
+      25.0,
+      140.0,
+      24.0,
+      0.0,
+      5.0
+     ],
+     "light": "RED",
+     "market": "rec_yds",
+     "mean": 33.8,
+     "meanDeshifted": 37.6,
+     "note": "de-shifted (scout mean 33.8 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 24.0",
+     "oppDef": "coverage tight",
+     "oppDefTag": "hard",
+     "player": "M.Fields",
+     "pos": "WR",
+     "priceNeeded": 384,
+     "refLine": 54.5,
+     "slipNote": null,
+     "team": "NYG"
     },
     {
      "bookLine": null,
@@ -24997,38 +24892,6 @@
      "pos": "RB",
      "priceNeeded": 390,
      "refLine": 0.5,
-     "slipNote": null,
-     "team": "NYG"
-    },
-    {
-     "bookLine": 41.5,
-     "bookPrice": -110,
-     "copy": "M.Fields over 41.5 receiving yards (−110)",
-     "display": "rec yards",
-     "fairBasis": "book",
-     "fairEff": 0.243,
-     "fairP": 0.243,
-     "fairPRef": 0.164,
-     "l5Med": 24.0,
-     "l5N": 5,
-     "l5Vals": [
-      25.0,
-      140.0,
-      24.0,
-      0.0,
-      5.0
-     ],
-     "light": "RED",
-     "market": "rec_yds",
-     "mean": 33.8,
-     "meanDeshifted": 37.6,
-     "note": "de-shifted (scout mean 33.8 was WR-shifted) · opp coverage tight 🛡️ hard · L5 med 24.0",
-     "oppDef": "coverage tight",
-     "oppDefTag": "hard",
-     "player": "M.Fields",
-     "pos": "WR",
-     "priceNeeded": 394,
-     "refLine": 54.5,
      "slipNote": null,
      "team": "NYG"
     },
@@ -25066,8 +24929,8 @@
     },
     {
      "bookLine": 12.5,
-     "bookPrice": -130,
-     "copy": "C.Skattebo over 12.5 rush attempts (−130)",
+     "bookPrice": -125,
+     "copy": "C.Skattebo over 12.5 rush attempts (−125)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.209,
@@ -25314,8 +25177,8 @@
     },
     {
      "bookLine": 2.5,
-     "bookPrice": -140,
-     "copy": "M.Fields over 2.5 receptions (−140)",
+     "bookPrice": -135,
+     "copy": "M.Fields over 2.5 receptions (−135)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.013,
@@ -25346,8 +25209,8 @@
     },
     {
      "bookLine": 6.5,
-     "bookPrice": -130,
-     "copy": "T.Tracy over 6.5 rush attempts (−130)",
+     "bookPrice": -125,
+     "copy": "T.Tracy over 6.5 rush attempts (−125)",
      "display": "rush attempts",
      "fairBasis": "ref",
      "fairEff": 0.006,
@@ -25558,8 +25421,8 @@
     },
     {
      "bookLine": 1.5,
-     "bookPrice": 115,
-     "copy": "T.Tracy over 1.5 receptions (+115)",
+     "bookPrice": 120,
+     "copy": "T.Tracy over 1.5 receptions (+120)",
      "display": "receptions",
      "fairBasis": "ref",
      "fairEff": 0.0,
@@ -25600,9 +25463,9 @@
       "verdict": "2+ passing TDs: lean no. 1 passing TD is the expectation (mean 1.2)"
      },
      "passYds": {
-      "bookLine": 258.5,
+      "bookLine": 260.5,
       "bookPrice": -110,
-      "fairP": 0.277,
+      "fairP": 0.265,
       "fairPRef": 0.33,
       "mean": 224.0,
       "refLine": 249.5,
@@ -25633,17 +25496,17 @@
       "verdict": "2+ passing TDs: lean yes. 1 passing TD is the expectation (mean 1.7)"
      },
      "passYds": {
-      "bookLine": 226.5,
+      "bookLine": 225.5,
       "bookPrice": -110,
-      "fairP": 0.471,
+      "fairP": 0.476,
       "fairPRef": 0.365,
       "mean": 221.5,
       "refLine": 249.5,
       "verdict": "Neutral"
      },
      "rush": {
-      "bookLine": 13.5,
-      "bookPrice": -110,
+      "bookLine": 12.5,
+      "bookPrice": -115,
       "l5Avg": 12.8,
       "l5Vals": [
        33.0,
@@ -25659,50 +25522,39 @@
    ],
    "script": null,
    "slip": {
-    "combined": 1171,
+    "combined": 567,
     "legs": [
      {
       "basis": "book",
-      "copy": "I.Likely over 4.5 receptions (−130)",
+      "copy": "I.Likely over 4.5 receptions (−150)",
       "fairP": 0.75,
       "line": 4.5,
       "note": "⚠️ Caution: projected for 39.2% of team targets · L5 med 2.0 vs line 4.5",
       "player": "I.Likely",
-      "price": -130,
+      "price": -150,
       "prop": "receptions",
       "team": "NYG"
      },
      {
-      "basis": "price-needed",
-      "copy": "S.LaPorta over 4.5 receptions (−167)",
+      "basis": "book",
+      "copy": "S.LaPorta over 4.5 receptions (−105)",
       "fairP": 0.75,
       "line": 4.5,
       "note": "⚠️ Caution: projected for 29.9% of team targets · L5 med 3.0 vs line 4.5",
       "player": "S.LaPorta",
-      "price": -167,
+      "price": -105,
       "prop": "receptions",
       "team": "DET"
      },
      {
       "basis": "book",
-      "copy": "J.Gibbs over 4.5 receptions (+110)",
+      "copy": "J.Gibbs over 4.5 receptions (+105)",
       "fairP": 0.607,
       "line": 4.5,
       "note": "",
       "player": "J.Gibbs",
-      "price": 110,
+      "price": 105,
       "prop": "receptions",
-      "team": "DET"
-     },
-     {
-      "basis": "price-needed",
-      "copy": "J.Williams over 54.5 receiving yards (+114)",
-      "fairP": 0.561,
-      "line": 54.5,
-      "note": "",
-      "player": "J.Williams",
-      "price": 114,
-      "prop": "rec yards",
       "team": "DET"
      }
     ],
@@ -25719,13 +25571,13 @@
    "I. Likely",
    "NYG",
    "receptions",
-   "o4.5",
-   -130,
+   "o5.5",
+   125,
    0.75,
    null,
    26,
    true,
-   "mean 8.1 vs book o4.5 (ratio 1.80) · fair_p re-priced at HR 12/27 line · price-needed −167 (+20% edge) · faces 🎯#26 pass D · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
+   "mean 8.1 vs book o5.5 (ratio 1.47) · fair_p re-priced at HR 12/28 line · price-needed −167 (+20% edge) · faces 🎯#26 pass D · ⚠️ Caution: projected for 39.2% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ],
   [
    2,
@@ -25733,13 +25585,26 @@
    "DET",
    "rush attempts",
    "o20.5",
-   -115,
+   -120,
    0.928,
    null,
    10,
    true,
-   "mean 28.1 vs book o20.5 (ratio 1.37) · fair_p re-priced at HR 12/27 line · price-needed −341 (+20% edge) · faces 🛡️#10 rush D · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration"
+   "mean 28.1 vs book o20.5 (ratio 1.37) · fair_p re-priced at HR 12/28 line · price-needed −341 (+20% edge) · faces 🛡️#10 rush D · ⚠️ Caution: projected for 101.7% of team carries — heavy workload concentration"
+  ],
+  [
+   3,
+   "S. LaPorta",
+   "DET",
+   "receptions",
+   "o4.5",
+   -105,
+   0.75,
+   null,
+   28,
+   true,
+   "mean 5.5 vs book o4.5 (ratio 1.22) · fair_p re-priced at HR 12/28 line · price-needed −167 (+20% edge) · faces 🎯#28 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 29.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2026-12-28T10:32:11.129188-05:00"
+ "updatedAt": "2026-12-28T11:02:10.107145-05:00"
 }
