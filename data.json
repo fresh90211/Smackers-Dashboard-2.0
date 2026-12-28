@@ -5820,7 +5820,7 @@
   ]
  ],
  "flags": [
-  "🔄 Dec 28 5:10AM ET soccer scout injury pass: Hossam Hassan (Al Ittihad top scorer) suspended and nine Al Ahly absentees verified in local reporting — Ahly win STRONG stands, win-by-2 capped LEAN (weak), BTTS LEAN NO, numbers not re-run (analyst tiers). Gimenez OUT for Porto — win STRONG, win-by-2 LEAN only. Lagerbielke (Braga CB) availability conflict — Braga win capped LEAN pending XI. No stale GREEN/STRONG left standing; all adjustments are in the scout tiers themselves, annotated here for the same push.",
+  "🔄 Dec 28 5:10AM ET soccer scout injury pass: Hossam Hassan (Al Ittihad top scorer) suspended and nine Al Ahly absentees verified in local reporting — Ahly win STRONG stands, win-by-2 capped LEAN (weak), BTTS LEAN NO, numbers not re-run (analyst tiers). Gimenez OUT for Porto — win STRONG, win-by-2 LEAN only. Lagerbielke (Braga CB) availability conflict — Braga win capped LEAN pending XI. No stale GREEN/STRONG left standing; all adjustments are in the scout tiers themselves, annotated here for the same push. Dec 28 11:31AM ET Ice lock: VGK Carter Hart expected (unconfirmed) vs projected Adin Hill at MIN — annotate only, no Dec 28 Ice scout/props carded yet, numbers not re-run.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
@@ -9684,6 +9684,21 @@
  "injuryWatch": {
   "date": "2026-12-28",
   "sports": {
+   "hockey": {
+    "label": "Hockey",
+    "rows": [
+     {
+      "affects": "Ice goalie edge / any VGK-MIN props Adjustment applied in this push: Carter Hart expected/unconfirmed; treat VGK goalie edge as unverified until confirmed.",
+      "answer": "Confirmation before puck drop",
+      "changed": "VGK goalie edge unverified; numbers not re-run; no Dec 28 Ice props carded yet",
+      "detail": "Lock pass: Carter Hart expected vs projected Adin Hill; MIN Filip Gustavsson",
+      "game": "VGK @ MIN",
+      "player": "Carter Hart / Adin Hill",
+      "status": "Expected starter, unconfirmed",
+      "team": "VGK"
+     }
+    ]
+   },
    "soccer": {
     "label": "Soccer",
     "rows": [
@@ -9730,7 +9745,7 @@
     ]
    }
   },
-  "updatedAt": "2026-12-28T05:10:00-05:00"
+  "updatedAt": "2026-12-28T11:31:00-05:00"
  },
  "insurance": null,
  "lab": [
@@ -9890,21 +9905,22 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1008,
+  "buildNumber": 1009,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Hossam Hassan (Al Ittihad Alexandria) suspended (injuryWatch)",
     "annotate:Santiago Gimenez (FC Porto) out (injuryWatch)",
-    "annotate:Gustaf Lagerbielke (SC Braga) availability conflict (injuryWatch)"
+    "annotate:Gustaf Lagerbielke (SC Braga) availability conflict (injuryWatch)",
+    "annotate:Carter Hart (VGK) expected starter (injuryWatch)"
    ],
    "date": "2026-12-28",
-   "summary": "Dec 28 5:10AM ET soccer scout injury pass: Hossam Hassan (Al Ittihad top scorer) suspended and nine Al Ahly absentees verified in local reporting — Ahly win STRONG stands, win-by-2 capped LEAN (weak), BTTS LEAN NO, numbers not re-run (analyst tiers). Gimenez OUT for Porto — win STRONG, win-by-2 LEAN only. Lagerbielke (Braga CB) availability conflict — Braga win capped LEAN pending XI. No stale GREEN/STRONG left standing; all adjustments are in the scout tiers themselves, annotated here for the same push.",
-   "updatedAt": "2026-12-28T05:10:00-05:00"
+   "summary": "Dec 28 5:10AM ET soccer scout injury pass: Hossam Hassan (Al Ittihad top scorer) suspended and nine Al Ahly absentees verified in local reporting — Ahly win STRONG stands, win-by-2 capped LEAN (weak), BTTS LEAN NO, numbers not re-run (analyst tiers). Gimenez OUT for Porto — win STRONG, win-by-2 LEAN only. Lagerbielke (Braga CB) availability conflict — Braga win capped LEAN pending XI. No stale GREEN/STRONG left standing; all adjustments are in the scout tiers themselves, annotated here for the same push. Dec 28 11:31AM ET Ice lock: VGK Carter Hart expected (unconfirmed) vs projected Adin Hill at MIN — annotate only, no Dec 28 Ice scout/props carded yet, numbers not re-run.",
+   "updatedAt": "2026-12-28T11:31:00-05:00"
   },
   "labRows": 11,
   "lockNote": "Standing primary (volume legs only, no TD leg): I. Likely receptions o5.5 + J. Gibbs rush attempts o20.5 + S. LaPorta receptions o4.5 = <b>+705</b>, joint 0.522 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "1 of 1",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 5 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-21) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -13576,7 +13592,7 @@
     "meta": {
      "date": "2026-12-27",
      "gamesFinal": 466,
-     "generated": "2026-12-28T16:03:51",
+     "generated": "2026-12-28T16:35:28",
      "note": "Season first-basket history from ESPN play-by-play (466 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -13678,8 +13694,8 @@
     {
      "bothLists": true,
      "ceiling": 9,
-     "fg3a": 10.333333,
-     "fg3pct": 46.2365597486496,
+     "fg3a": 10.421053,
+     "fg3pct": 45.95959484577179,
      "game": "MIN @ GSW",
      "gp": 18,
      "heatingUp": true,
@@ -13756,8 +13772,8 @@
       }
      ],
      "lastGame": "2026-12-25",
-     "light": "GREEN",
-     "lightWhy": "10.3 3PA/g; form up (L5 5.0 3PM / 11.4 3PA vs season 4.8 / 10.3); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "light": "YELLOW",
+     "lightWhy": "10.4 3PA/g; teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Stephen Curry",
      "priceNeeded": "+116",
      "rate": 4.78,
@@ -13773,8 +13789,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 6.0,
-     "fg3a": 7.677419,
-     "fg3pct": 39.07563090324402,
+     "fg3a": 7.875,
+     "fg3pct": 39.28571343421936,
      "game": "POR @ DET",
      "gp": 31,
      "heatingUp": true,
@@ -13844,7 +13860,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "7.7 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.7); teammate OUT: Shaedon Sharpe, Vít Krejčí",
+     "lightWhy": "7.9 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.9); teammate OUT: Shaedon Sharpe, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+166",
      "rate": 3.0,
@@ -13860,8 +13876,8 @@
      "ceiling": 7,
      "dipGame": 3,
      "dueScore": 7.7,
-     "fg3a": 9.620689,
-     "fg3pct": 44.086021184921265,
+     "fg3a": 9.566667,
+     "fg3pct": 43.90243887901306,
      "game": "MIL @ ORL",
      "gp": 29,
      "heatingUp": false,
@@ -13945,8 +13961,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 7.5,
-     "fg3pct": 43.809524178504944,
+     "fg3a": 7.551724,
+     "fg3pct": 43.83561611175537,
      "game": "IND @ DEN",
      "gp": 28,
      "heatingUp": true,
@@ -14024,7 +14040,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "GREEN",
-     "lightWhy": "7.5 3PA/g; form up (L5 4.2 3PM / 9.4 3PA vs season 3.3 / 7.5); teammate OUT: DeMar DeRozan, Aaron Gordon, Bruce Brown; high total 237.0 / pace 100.4",
+     "lightWhy": "7.6 3PA/g; form up (L5 4.2 3PM / 9.4 3PA vs season 3.3 / 7.6); teammate OUT: DeMar DeRozan, Aaron Gordon, Bruce Brown; high total 237.0 / pace 100.4",
      "player": "Jamal Murray",
      "priceNeeded": "+180",
      "rate": 3.29,
@@ -14038,8 +14054,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.0,
-     "fg3pct": 41.871920228004456,
+     "fg3a": 7.133333,
+     "fg3pct": 40.65420627593994,
      "game": "MIN @ GSW",
      "gp": 29,
      "heatingUp": true,
@@ -14109,7 +14125,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "GREEN",
-     "lightWhy": "7.0 3PA/g; form up (L5 4.0 3PM / 9.2 3PA vs season 2.9 / 7.0); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "lightWhy": "7.1 3PA/g; form up (L5 4.0 3PM / 9.2 3PA vs season 2.9 / 7.1); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Brandin Podziemski",
      "priceNeeded": "−120",
      "rate": 2.93,
@@ -14123,8 +14139,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.129032,
-     "fg3pct": 35.746607184410095,
+     "fg3a": 7.1875,
+     "fg3pct": 36.5217387676239,
      "game": "OKC @ HOU",
      "gp": 31,
      "heatingUp": true,
@@ -14194,7 +14210,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "GREEN",
-     "lightWhy": "7.1 3PA/g; form up (L5 4.0 3PM / 8.8 3PA vs season 2.5 / 7.1); teammate OUT: Shai Gilgeous-Alexander, Chet Holmgren, Jalen Williams",
+     "lightWhy": "7.2 3PA/g; form up (L5 4.0 3PM / 8.8 3PA vs season 2.5 / 7.2); teammate OUT: Shai Gilgeous-Alexander, Chet Holmgren, Jalen Williams",
      "player": "Jared McCain",
      "priceNeeded": "+186",
      "rate": 2.55,
@@ -14208,8 +14224,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 6.8461537,
-     "fg3pct": 39.88763988018036,
+     "fg3a": 6.7777777,
+     "fg3pct": 39.34426307678223,
      "game": "BKN @ NYK",
      "gp": 26,
      "heatingUp": true,
@@ -14277,8 +14293,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 6.59375,
-     "fg3pct": 40.758293867111206,
+     "fg3a": 6.6666665,
+     "fg3pct": 40.00000059604645,
      "game": "MEM @ LAL",
      "gp": 32,
      "heatingUp": true,
@@ -14348,7 +14364,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "6.6 3PA/g; form up (L5 3.8 3PM / 9.2 3PA vs season 2.7 / 6.6); teammate OUT: Tyler Burton, Ty Jerome",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.8 3PM / 9.2 3PA vs season 2.7 / 6.7); teammate OUT: Tyler Burton, Ty Jerome",
      "player": "Cedric Coward",
      "priceNeeded": "+156",
      "rate": 2.69,
@@ -14362,8 +14378,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.25,
-     "fg3pct": 40.40403962135315,
+     "fg3a": 8.32,
+     "fg3pct": 40.38461446762085,
      "game": "POR @ DET",
      "gp": 24,
      "heatingUp": true,
@@ -14433,7 +14449,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "YELLOW",
-     "lightWhy": "8.2 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "lightWhy": "8.3 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Duncan Robinson",
      "priceNeeded": "+220",
      "rate": 3.33,
@@ -14447,8 +14463,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 9.0625,
-     "fg3pct": 37.931033968925476,
+     "fg3a": 9.176471,
+     "fg3pct": 39.10256326198578,
      "game": "UTA @ SAC",
      "gp": 16,
      "heatingUp": true,
@@ -14526,7 +14542,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "9.1 3PA/g; form up (L5 3.8 3PM / 10.4 3PA vs season 3.4 / 9.1); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.2 3PA/g; form up (L5 3.8 3PM / 10.4 3PA vs season 3.4 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+174",
      "rate": 3.44,
@@ -14540,8 +14556,8 @@
     {
      "bothLists": false,
      "ceiling": 5,
-     "fg3a": 7.1363635,
-     "fg3pct": 38.85350227355957,
+     "fg3a": 7.0,
+     "fg3pct": 37.88819909095764,
      "game": "BKN @ NYK",
      "gp": 22,
      "heatingUp": true,
@@ -14595,7 +14611,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "7.1 3PA/g; form up (L5 3.8 3PM / 7.0 3PA vs season 2.8 / 7.1); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
+     "lightWhy": "7.0 3PA/g; form up (L5 3.8 3PM / 7.0 3PA vs season 2.8 / 7.0); teammate OUT: Michael Porter Jr., Nolan Traore, Ben Saraf",
      "player": "Trey Murphy III",
      "priceNeeded": "+103",
      "rate": 2.77,
@@ -14619,8 +14635,8 @@
     {
      "bothLists": true,
      "ceiling": 9,
-     "fg3a": 10.333333,
-     "fg3pct": 46.2365597486496,
+     "fg3a": 10.421053,
+     "fg3pct": 45.95959484577179,
      "game": "MIN @ GSW",
      "gp": 18,
      "heatingUp": true,
@@ -14697,8 +14713,8 @@
       }
      ],
      "lastGame": "2026-12-25",
-     "light": "GREEN",
-     "lightWhy": "10.3 3PA/g; form up (L5 5.0 3PM / 11.4 3PA vs season 4.8 / 10.3); teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
+     "light": "YELLOW",
+     "lightWhy": "10.4 3PA/g; teammate OUT: Jimmy Butler III, Moses Moody, Kristaps Porziņģis",
      "player": "Stephen Curry",
      "priceNeeded": "+116",
      "rate": 4.78,
@@ -14807,8 +14823,8 @@
      "ceiling": 7,
      "dipGame": 3,
      "dueScore": 7.7,
-     "fg3a": 9.620689,
-     "fg3pct": 44.086021184921265,
+     "fg3a": 9.566667,
+     "fg3pct": 43.90243887901306,
      "game": "MIL @ ORL",
      "gp": 29,
      "heatingUp": false,
@@ -14892,8 +14908,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 9.36,
-     "fg3pct": 37.17948794364929,
+     "fg3a": 9.230769,
+     "fg3pct": 37.08333373069763,
      "game": "MIN @ GSW",
      "gp": 25,
      "heatingUp": false,
@@ -14963,7 +14979,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "YELLOW",
-     "lightWhy": "9.4 3PA/g; teammate OUT: Anthony Edwards, Donte DiVincenzo, Bones Hyland",
+     "lightWhy": "9.2 3PA/g; teammate OUT: Anthony Edwards, Donte DiVincenzo, Bones Hyland",
      "player": "LaMelo Ball",
      "priceNeeded": "+150",
      "rate": 3.48,
@@ -14977,8 +14993,8 @@
     {
      "bothLists": false,
      "ceiling": 8,
-     "fg3a": 8.766666,
-     "fg3pct": 39.54372704029083,
+     "fg3a": 8.67742,
+     "fg3pct": 39.77695107460022,
      "game": "CHA @ MIA",
      "gp": 30,
      "heatingUp": false,
@@ -15056,7 +15072,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "RED",
-     "lightWhy": "8.8 3PA/g; high total 236.8 / pace 100.6",
+     "lightWhy": "8.7 3PA/g; high total 236.8 / pace 100.6",
      "player": "Klay Thompson",
      "priceNeeded": "+177",
      "rate": 3.47,
@@ -15070,8 +15086,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 9.0625,
-     "fg3pct": 37.931033968925476,
+     "fg3a": 9.176471,
+     "fg3pct": 39.10256326198578,
      "game": "UTA @ SAC",
      "gp": 16,
      "heatingUp": true,
@@ -15149,7 +15165,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "9.1 3PA/g; form up (L5 3.8 3PM / 10.4 3PA vs season 3.4 / 9.1); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
+     "lightWhy": "9.2 3PA/g; form up (L5 3.8 3PM / 10.4 3PA vs season 3.4 / 9.2); teammate OUT: Bez Mbeng, Kennedy Chandler, Jusuf Nurkić",
      "player": "Lauri Markkanen",
      "priceNeeded": "+174",
      "rate": 3.44,
@@ -15163,8 +15179,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
-     "fg3a": 8.25,
-     "fg3pct": 40.40403962135315,
+     "fg3a": 8.32,
+     "fg3pct": 40.38461446762085,
      "game": "POR @ DET",
      "gp": 24,
      "heatingUp": true,
@@ -15234,7 +15250,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "YELLOW",
-     "lightWhy": "8.2 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
+     "lightWhy": "8.3 3PA/g; teammate OUT: Cade Cunningham, Jalen Duren, Taurean Prince",
      "player": "Duncan Robinson",
      "priceNeeded": "+220",
      "rate": 3.33,
@@ -15248,8 +15264,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.964286,
-     "fg3pct": 41.70403480529785,
+     "fg3a": 7.9310346,
+     "fg3pct": 41.30434691905975,
      "game": "MIL @ ORL",
      "gp": 28,
      "heatingUp": false,
@@ -15319,7 +15335,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "RED",
-     "lightWhy": "8.0 3PA/g; teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black; soft opp defense (scout 🎯)",
+     "lightWhy": "7.9 3PA/g; teammate OUT: Paolo Banchero, Franz Wagner, Anthony Black; soft opp defense (scout 🎯)",
      "player": "Tristan da Silva",
      "priceNeeded": "+180",
      "rate": 3.32,
@@ -15333,8 +15349,8 @@
     {
      "bothLists": true,
      "ceiling": 8,
-     "fg3a": 7.5,
-     "fg3pct": 43.809524178504944,
+     "fg3a": 7.551724,
+     "fg3pct": 43.83561611175537,
      "game": "IND @ DEN",
      "gp": 28,
      "heatingUp": true,
@@ -15412,7 +15428,7 @@
      ],
      "lastGame": "2026-12-25",
      "light": "GREEN",
-     "lightWhy": "7.5 3PA/g; form up (L5 4.2 3PM / 9.4 3PA vs season 3.3 / 7.5); teammate OUT: DeMar DeRozan, Aaron Gordon, Bruce Brown; high total 237.0 / pace 100.4",
+     "lightWhy": "7.6 3PA/g; form up (L5 4.2 3PM / 9.4 3PA vs season 3.3 / 7.6); teammate OUT: DeMar DeRozan, Aaron Gordon, Bruce Brown; high total 237.0 / pace 100.4",
      "player": "Jamal Murray",
      "priceNeeded": "+180",
      "rate": 3.29,
@@ -15426,8 +15442,8 @@
     {
      "bothLists": false,
      "ceiling": 9,
-     "fg3a": 9.266666,
-     "fg3pct": 32.73381292819977,
+     "fg3a": 9.258064,
+     "fg3pct": 32.055750489234924,
      "game": "ATL @ SAS",
      "gp": 30,
      "heatingUp": false,
@@ -15521,8 +15537,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 6.0,
-     "fg3a": 7.677419,
-     "fg3pct": 39.07563090324402,
+     "fg3a": 7.875,
+     "fg3pct": 39.28571343421936,
      "game": "POR @ DET",
      "gp": 31,
      "heatingUp": true,
@@ -15592,7 +15608,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "7.7 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.7); teammate OUT: Shaedon Sharpe, Vít Krejčí",
+     "lightWhy": "7.9 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.9); teammate OUT: Shaedon Sharpe, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+166",
      "rate": 3.0,
@@ -15606,8 +15622,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.3846154,
-     "fg3pct": 40.10416567325592,
+     "fg3a": 7.3703704,
+     "fg3pct": 40.2010053396225,
      "game": "MIL @ ORL",
      "gp": 26,
      "heatingUp": true,
@@ -15695,8 +15711,8 @@
      "ceiling": 7,
      "dipGame": 3,
      "dueScore": 7.7,
-     "fg3a": 9.620689,
-     "fg3pct": 44.086021184921265,
+     "fg3a": 9.566667,
+     "fg3pct": 43.90243887901306,
      "game": "MIL @ ORL",
      "gp": 29,
      "heatingUp": false,
@@ -15782,8 +15798,8 @@
      "ceiling": 7,
      "dipGame": 2,
      "dueScore": 6.0,
-     "fg3a": 7.677419,
-     "fg3pct": 39.07563090324402,
+     "fg3a": 7.875,
+     "fg3pct": 39.28571343421936,
      "game": "POR @ DET",
      "gp": 31,
      "heatingUp": true,
@@ -15853,7 +15869,7 @@
      ],
      "lastGame": "2026-12-26",
      "light": "GREEN",
-     "lightWhy": "7.7 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.7); teammate OUT: Shaedon Sharpe, Vít Krejčí",
+     "lightWhy": "7.9 3PA/g; form up (L5 4.8 3PM / 11.0 3PA vs season 3.0 / 7.9); teammate OUT: Shaedon Sharpe, Vít Krejčí",
      "player": "Toumani Camara",
      "priceNeeded": "+166",
      "rate": 3.0,
@@ -25606,5 +25622,5 @@
    "mean 5.5 vs book o4.5 (ratio 1.22) · fair_p re-priced at HR 12/28 line · price-needed −167 (+20% edge) · faces 🎯#28 pass D · script gate alt-down — main rung shown, step down safer · ⚠️ Caution: projected for 29.9% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2026-12-28T11:02:10.107145-05:00"
+ "updatedAt": "2026-12-28T11:33:43.010739-05:00"
 }
