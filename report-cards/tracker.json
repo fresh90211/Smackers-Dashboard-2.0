@@ -562,12 +562,44 @@
     "NBA model sides 9/12, big margins landed; 3PT Long Shots season GREEN 4/4; Daily hockey 3/3",
     "Deep-dive weakest-leg labels honest: Allgeier attempts and Javonte Williams attempts were named risks and misses"
    ]
+  },
+  {
+   "built": "overnight Dec 29, 2026 (1:30 AM run)",
+   "date": "2026-12-28",
+   "dna": {
+    "cashed": "Value 1 (+502) 3/3, Value 2 (+517) 3/3, Bando 1 (+934) 4/4 — all volume/SOG/assist legs, no goal/TD leg",
+    "combosHit": 3,
+    "combosTotal": 5,
+    "hiddenMisses": [
+     "Bando 2 (+868) 3/4: Kyle Connor anytime goal blank (3 SOG, WPG shut out 0-5) — Gibbs/Bennett/Thompson all hit",
+     "Bando 3 (+2123) 1/4: three goal legs, only Celebrini scored; DeBrincat/Tkachuk blanked, LaPorta 3 rec vs 4.5",
+     "Unique DNA legs 10/14; Risk and This Week empty by design"
+    ]
+   },
+   "frameworkNotes": [
+    "PROPOSAL (watch): anytime-goal legs in DNA Bando groups — closest Bando died on a goal leg three straight nights while assist/SOG/volume constructions cashed; Fresh decides",
+    "PROPOSAL (standing): shared-leg cap across DNA combos; Fresh decides",
+    "PROPOSAL (standing builder gaps): history blocks stuck at 'none' for hockey/NBA/soccer; Insurance section missing Dec 27-28; Fresh decides"
+   ],
+   "notWorking": [
+    "Anytime-goal DNA legs: Connor killed Bando 2; Bando 3 goal stack 1/4",
+    "LaPorta receptions lone Top 10 miss, sank Bando 3 + MNF spotlight slip (1/3)",
+    "NBA 3PT Long Shots GREENs 2/5 season list; DEN model side lost outright at home; Lock Party died on Walter PRA by 0.5",
+    "Soccer BTTS 2/4; Insurance missing second straight night"
+   ],
+   "spotlightSport": "hockey",
+   "working": [
+    "DNA 3/5 cashed (Value 2/2, Bando 1/3) on volume/SOG/assist construction; unique legs 10/14",
+    "Hockey GREEN top props 4/4, assists GREEN 2/2, Daily hockey 3/3; goals GREEN 4/7",
+    "Soccer win leans 3/3 carded (STRONG Porto/Al Ahly, LEAN Braga), win-by-2 2/2, live-draw 1-1 modal exact",
+    "Football graded 10/14 (Top 10 2/3, Lab 8/11); Kuminga downgrade-then-DNP handled cleanly; college GREEN sides 3/3"
+   ]
   }
  ],
  "purpose": "Running what's-working / what's-not-working read across nights for the Smackers Report Card. The nightly job appends one entry per carded night, reads the recent entries back into the card's trend section, and records framework-tightening ideas as PROPOSALS ONLY — never auto-applied; one night never carries a formula change. Fresh decides.",
  "runningRead": {
-  "asOf": "2026-12-27",
-  "summary": "Eighteen carded nights (Dec 10-27). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1, 1/2, none, 0/1, none, 2/4, 2/4, 0/2, 0/5, none, none, 0/1, 0/4, 1/7 — every cash a volume/assist-leg construction; This Week tickets settled 0-for-12 on Dec 27. Strengths: soccer fire scorers + XI locks and BTTS LEANs, hockey assists lane, NBA model sides (9/12 Dec 27) and star PRA floors, college GREENs, alt-down volume rungs, deep-dive weakest-leg honesty. Weaknesses: shared-leg concentration across Today + This Week, football projected TE volume (Top 10 3/10 Dec 27), hockey goal legs and lone GREEN MLs (lost two straight), availability DNPs on loud rows (Luka/Wemby), Long Shots rung height. Insurance graded 2/6 legs first night and was missing Dec 27 — hedge value unproven, grade the sample. No framework change from this sample — proposals tracked for Fresh."
+  "asOf": "2026-12-28",
+  "summary": "Nineteen carded nights (Dec 10-28). DNA Today combos: 0/5, none, 1/5, 2/7, 0/1, 1/2, none, 0/1, none, 2/4, 2/4, 0/2, 0/5, none, none, 0/1, 0/4, 1/7, 3/5 — Dec 28 was the best DNA night of the run and every cash remains a volume/SOG/assist-leg construction; the closest Bando died on an anytime-goal leg three straight nights. Strengths: hockey GREEN top props/assists lane, soccer win leans + draw/BTTS shape reads, NBA model sides and Lock Party leg selection (5/6, died by 0.5), college GREEN sides, availability downgrades. Weaknesses: anytime-goal legs in Bando groups, shared-leg concentration, football TE volume projections, 3PT Long Shots rung height, Insurance section missing two straight nights. No framework change from this sample — proposals tracked for Fresh."
  },
  "template": "report-cards/2026-12-12.html (the Dec 12 dynamic card Fresh approved)"
 }
