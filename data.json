@@ -1513,30 +1513,7 @@
  ],
  "dna": {
   "date": "2026-12-29",
-  "dateExcluded": [
-   {
-    "game": "GSW @ PHX",
-    "line": "o9.5",
-    "market": "PTS",
-    "player": "Collin Gillespie",
-    "price": -155,
-    "reason": "game dated 2026-12-28 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "PHX"
-   },
-   {
-    "game": "NOP @ TOR",
-    "line": "o10.5",
-    "market": "PTS",
-    "player": "Jakob Poeltl",
-    "price": -125,
-    "reason": "game dated 2026-12-28 — outside this week's window (today through Sunday)",
-    "section": "Lock Party",
-    "sport": "nba",
-    "team": "TOR"
-   }
-  ],
+  "dateExcluded": [],
   "meta": {
    "bandoGroups": 0,
    "note": "DNA rebuilt 2026-12-29: Today 0 value slip(s), 0 Bando group(s), 0 risk leg(s); This Week 0 value slip(s), 0 Bando group(s), 0 risk leg(s).",
@@ -5686,10 +5663,6 @@
    },
    "value": {
     "excluded": [
-     "Jayson Tatum PTS o20.5 @ -474 (Lock Party, fails -200 cap)",
-     "Jaden McDaniels PRA o19.5 @ -800 (Lock Party, fails -200 cap)",
-     "Devin Booker PTS o25.5 @ -260 (Lock Party, fails -200 cap)",
-     "Ja'Kobe Walter PRA o10.5 @ -752 (Lock Party, fails -200 cap)",
      "Brad Marchand SOG o1.5 (hockey Top Props, no book price)",
      "Sam Bennett SOG o1.5 (hockey Top Props, no book price)",
      "Connor McDavid Assists o0.5 (hockey Top Props, no book price)",
@@ -9958,7 +9931,7 @@
  "insurance": null,
  "lab": [],
  "meta": {
-  "buildNumber": 1036,
+  "buildNumber": 1037,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Oli McBurnie (Hull City) out + Hull absentee list (injuryWatch)",
@@ -9973,7 +9946,7 @@
   },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "College Action updated — 7 high-conviction college games today.",
+  "releaseNotes": "Smackers DNA — no slips qualified today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-27) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -10012,7 +9985,7 @@
     "floorNote": "",
     "game": "GSW @ PHX",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10032,7 +10005,7 @@
     "floorNote": "",
     "game": "NOP @ TOR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o9.5",
@@ -10052,7 +10025,7 @@
     "floorNote": "",
     "game": "MIN @ DEN",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o19.5",
@@ -10072,7 +10045,7 @@
     "floorNote": "the book offers the main line o16.5; o10.5 is where he's actually performing well — we'd take it lower to lock it in, but this is the lowest offered, and that's why it's a good play",
     "game": "NOP @ TOR",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "YELLOW",
     "line": "o10.5",
@@ -10132,7 +10105,7 @@
     "floorNote": "",
     "game": "CLE @ BOS",
     "gem": false,
-    "inLockParty": true,
+    "inLockParty": false,
     "inTop10": false,
     "light": "RED",
     "line": "o20.5",
@@ -10980,111 +10953,14 @@
    }
   ],
   "lockParty": {
-   "candidates": 6,
-   "dec": 6.329,
+   "candidates": 0,
+   "dec": 1.0,
    "leftOut": [],
-   "legs": [
-    {
-     "book": "hardrockbet",
-     "edge": -0.275,
-     "fair": 0.599,
-     "game": "CLE @ BOS",
-     "inPlay": false,
-     "l15Avg": 28.13,
-     "l15Hits": 12,
-     "l15N": 15,
-     "line": "o20.5",
-     "player": "Jayson Tatum",
-     "price": -474,
-     "stat": "PTS",
-     "team": "BOS",
-     "tip": "8:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.185,
-     "fair": 0.725,
-     "game": "MIN @ DEN",
-     "inPlay": false,
-     "l15Avg": 28.07,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o19.5",
-     "player": "Jaden McDaniels",
-     "price": -800,
-     "stat": "PRA",
-     "team": "MIN",
-     "tip": "10:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.243,
-     "fair": 0.546,
-     "game": "GSW @ PHX",
-     "inPlay": false,
-     "l15Avg": 28.93,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o25.5",
-     "player": "Devin Booker",
-     "price": -260,
-     "stat": "PTS",
-     "team": "PHX",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.256,
-     "fair": 0.764,
-     "game": "GSW @ PHX",
-     "inPlay": false,
-     "l15Avg": 12.67,
-     "l15Hits": 10,
-     "l15N": 15,
-     "line": "o9.5",
-     "player": "Collin Gillespie",
-     "price": -155,
-     "stat": "PTS",
-     "team": "PHX",
-     "tip": "9:00 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": -0.217,
-     "fair": 0.691,
-     "game": "NOP @ TOR",
-     "inPlay": false,
-     "l15Avg": 15.13,
-     "l15Hits": 9,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Ja'Kobe Walter",
-     "price": -752,
-     "stat": "PRA",
-     "team": "TOR",
-     "tip": "7:30 PM"
-    },
-    {
-     "book": "hardrockbet",
-     "edge": 0.203,
-     "fair": 0.669,
-     "game": "NOP @ TOR",
-     "inPlay": false,
-     "l15Avg": 11.67,
-     "l15Hits": 7,
-     "l15N": 15,
-     "line": "o10.5",
-     "player": "Jakob Poeltl",
-     "price": -125,
-     "stat": "PTS",
-     "team": "TOR",
-     "tip": "7:30 PM"
-    }
-   ],
-   "note": "Lock Party: 6 legs at +533 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
-   "picked": 6,
-   "price": 533,
-   "reaches400": true
+   "legs": [],
+   "note": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
+   "picked": 0,
+   "price": null,
+   "reaches400": false
   },
   "longShots": {
    "altUps": [
@@ -12060,7 +11936,7 @@
     "meta": {
      "date": "2026-12-28",
      "gamesFinal": 478,
-     "generated": "2026-12-29T15:33:32",
+     "generated": "2026-12-29T16:03:28",
      "note": "Season first-basket history from ESPN play-by-play (478 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -14240,8 +14116,8 @@
   },
   "meta": {
    "cardStatus": "Dec 28, 2026 deep scout loaded · 4 games",
-   "edgeNote": "23 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 5 also in the Lock Party.",
-   "lockNote": "Lock Party: 6 legs at +533 (probability pass — every leg's book line at or under its L15 average; NOT a value screen, most legs do not clear the +20% price bar).",
+   "edgeNote": "23 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 0 also in the Lock Party.",
+   "lockNote": "No Lock Party slip tonight — no carded row with a real book line passes the L15 test.",
    "sub": "Deep scout · run 2026-12-28 18:22 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Dec 28, 2026 — 4-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 7 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
@@ -22122,5 +21998,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-29T10:31:50.308606-05:00"
+ "updatedAt": "2026-12-29T11:01:45.228942-05:00"
 }
