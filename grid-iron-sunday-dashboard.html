@@ -43,6 +43,7 @@ label{font-size:13px;color:var(--mut);display:block}label output{color:var(--ink
 select,input[type=search],input[type=file]{width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px}
 input[type=range]{width:100%;accent-color:var(--teal)}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.smackersEdge{background:linear-gradient(90deg,rgba(240,138,60,.16),rgba(95,212,208,.08));border-left:4px solid var(--acc);border-radius:0 10px 10px 0;padding:10px 12px;margin:2px 0 8px;font-size:15px;line-height:1.5;color:var(--ink);overflow-wrap:break-word}.smackersEdge .seLabel{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);font-size:17px;margin-right:8px}.smackersEdge.fire{border-left-color:#ff6b35;background:linear-gradient(90deg,rgba(255,107,53,.22),rgba(240,138,60,.10))}tr.seRow td{border-bottom:1px solid var(--line);padding-top:0}@media(max-width:760px){tr.seRow td::before{content:none}}
 .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}.GREEN{background:#123d26;color:#5eeaa0}.YELLOW{background:#3d3410;color:#ffe45e}.RED{background:#3d1a15;color:#ff9a8a}
 .pill.STRONG{background:#123d26;color:#5eeaa0}.pill.LEAN{background:#3d3410;color:#ffe45e}.pill.FIRE{background:#4a2408;color:#ffb26b}.pill.HIGH{background:#123d26;color:#5eeaa0}.pill.MID{background:#3d3410;color:#ffe45e}.pill.LOW{background:#3d1a15;color:#ff9a8a}
 
@@ -3783,7 +3784,7 @@ function normalizeNba(nba){
    pw=g.pace>=102?"fast — more possessions, counting stats get a boost":g.pace<=98?"slow — fewer possessions, counting stats take a hit":"about average speed";
    return {g:g.away+" (away) @ "+g.home+" (home)",time:g.time,
    model:g.fav+" ("+side+") favored by "+g.margin+" — spread "+g.fav+" −"+g.margin+" / "+dog+" +"+g.margin+"; proj "+g.away+" "+(g.proj||[])[1]+"–"+(g.proj||[])[0]+" "+g.home,
-   total:g.total,pace:g.pace+" ("+pw+"; league ~100)",edges:g.edges||[],
+   total:g.total,pace:g.pace+" ("+pw+"; league ~100)",edges:g.edges||[],smackersEdge:g.smackersEdge||null,
    flags:(g.flags||[]).map(f=>typeof f==="string"?f:f.player+" ("+f.team+") — "+f.note),
    props:(nba.topProps||[]).filter(x=>x.game===g.g).map(prop)}}),
   soft:(nba.soft||[]).map(p=>({player:p.player,team:p.team,g:p.game,market:p.stat,
@@ -4780,7 +4781,9 @@ function vNbaOverview(){const nba=DATA.nba;
  return vNbaCupCards()+'<section class="panel"><h2>🏀 '+esc(nba.meta.title)+'</h2><p class="note">'+esc(nba.meta.note)+'</p>'+
  tbl(["Game","Tip","Model","Total","Pace","Key edges"],
   games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+td("Tip",esc(g.time))+td("Model",esc(g.model))+
-   td("Total",g.total)+td("Pace",g.pace)+td("Edges",g.edges.map(esc).join("<br>"))+"</tr>").join(""))+"</section>"+
+   td("Total",g.total)+td("Pace",g.pace)+td("Edges",g.edges.map(esc).join("<br>"))+"</tr>"+
+   (g.smackersEdge?'<tr class="seRow"><td colspan="6"><div class="smackersEdge'+(g.smackersEdge.fire?" fire":"")+'"><span class="seLabel">'+(g.smackersEdge.fire?"🔥 ":"")+'Smackers Edge</span>'+esc(g.smackersEdge.text)+"</div></td></tr>":"")).join(""))+
+  (games.some(g=>g.smackersEdge)?'<p class="note">Smackers Edge = per-game analyst lean (model vs book, availability, script, kill condition). Uncalibrated — a lean, never a lock. 🔥 = strong conviction.</p>':"")+"</section>"+
  '<section class="panel"><h2>🎯 Per-game top props</h2>'+
  '<p class="note">Carded 🏛 Core + 💎 gems (opener MIN ≥ 20). Reference lines, price-needed for +20% edge — not book lines, never +EV. Tap a row to select it for Gambly (copies at price-needed).</p>'+
  controls(sel("nbaGame","Game",["All"].concat(nba.games.map(g=>g.g)),S.nbaGame)+
