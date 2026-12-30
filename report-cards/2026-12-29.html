@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smackers Report Card — Dec 29, 2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f14;color:#eef4f8;font-family:Archivo,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit} .wrap{max-width:1080px;margin:auto;padding:0 18px 56px}
+.hero{padding:34px 0 22px;border-bottom:1px solid #22303c}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#7dd3fc;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.92;margin:10px 0 12px;font-weight:900;letter-spacing:-.03em}
+h1 em{color:#facc15;font-style:normal} .sub{color:#a8bccb;font-size:17px;line-height:1.5;max-width:720px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}
+.stat{background:#111a22;border:1px solid #22303c;border-radius:14px;padding:16px}.stat b{font-size:32px;display:block}.stat span{color:#93a9ba;font-size:13px;line-height:1.35;display:block;margin-top:4px}
+.good{color:#4ade80}.bad{color:#fb7185}.warn{color:#facc15}.ice{color:#7dd3fc}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,15,20,.94);backdrop-filter:blur(8px);display:flex;gap:8px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #22303c;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;border:1px solid #2b3d4c;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;min-height:38px}
+section{padding:34px 0 6px}h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;letter-spacing:-.02em}h3{margin:0 0 8px;font-size:19px}
+.lede{color:#a8bccb;line-height:1.55;margin:0 0 20px;max-width:760px}
+.miss-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.miss{background:linear-gradient(160deg,#1a1218,#111a22 55%);border:1px solid #4a2430;border-radius:18px;padding:20px}
+.miss .tag{font-family:"IBM Plex Mono",monospace;color:#fb7185;font-size:12px;letter-spacing:.1em}
+.miss h3{font-size:24px;margin:8px 0}.miss p{color:#c3d2de;line-height:1.55;margin:0}.miss .killer{margin-top:14px;background:#0a0f14;border-radius:10px;padding:12px;font-size:14px;line-height:1.5}
+.combo{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:18px;margin-bottom:12px}
+.combo-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}.odds{font-family:"IBM Plex Mono",monospace;color:#facc15;font-weight:700}
+.verdict{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid}
+.hit{color:#4ade80}.missv{color:#fb7185}
+.legs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.leg{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;border:1px solid}
+.leg.y{color:#bbf7d0;border-color:#166534;background:#0c1f14}.leg.n{color:#fecdd3;border-color:#881337;background:#210d14}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#111a22;border:1px solid #22303c;border-radius:16px;padding:20px}
+.card p,.card li{color:#c3d2de;line-height:1.55}.card ul{margin:8px 0 0;padding-left:18px}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.player{border-radius:14px;padding:14px;border:1px solid #22303c;background:#111a22}.player b{display:block;font-size:17px}.player span{color:#93a9ba;font-size:13px}
+.player.y{border-color:#166534}.player.n{opacity:.78}
+.bar-row{margin:16px 0}.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:7px}.bar{height:10px;background:#22303c;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#38bdf8;border-radius:99px}.bar i.g{background:#4ade80}.bar i.y{background:#facc15}.bar i.r{background:#fb7185}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #22303c;vertical-align:top}th{color:#93a9ba;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.note{border:1px dashed #475569;border-radius:14px;padding:16px;color:#c3d2de;line-height:1.55;background:#0d141b}
+footer{margin-top:40px;border-top:1px solid #22303c;padding-top:18px;color:#7f95a8;font-size:13px;line-height:1.6}
+@media(max-width:720px){.score{grid-template-columns:1fr 1fr}.miss-grid,.grid2{grid-template-columns:1fr}.players{grid-template-columns:1fr 1fr}table{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow">Tuesday · Dec 29, 2026 · Official report card · Hockey spotlight</div>
+<h1>DNA went 0-for-3.<br><em>The assists hit; the goals didn’t.</em></h1>
+<p class="sub">11 NHL games, 9 NBA, 5 soccer matches and 7 college games, all verified final. DNA Today went 0-for-3 a night after its best night of the run: Value (+303) died 2-of-3 on Pelle Larsson’s PRA by half a point, Bando 1 (+888) went 2-of-4 with both anytime-goal legs blank, and Bando 2 (+3477) died 3-of-4 on Leo Carlsson. The hockey assist lane stayed perfect at the top — GREEN top props 2-of-2, GREEN assists 2-of-2, leans 3-of-3 — but GREEN goals went 4-of-11. NBA model sides went 7–2 and Top Props 5–3, though the Lock Party (+438) landed only 3-of-6 legs and the Top 10 was honestly empty. Soccer split on one scoreless game: the Benfica derby read swept (Pavlidis 🔥, STRONG win, STRONG Over), while Everton 0–0 Man City killed Haaland’s 🔥, the City LEAN and the BTTS read in one result. College leans went 5-of-5.</p>
+<div class="score">
+<div class="stat"><b>0 / 3</b><span>DNA Today combos<br>Value 0/1 · Bando 0/2 · Risk 1/2 graded + 1 DNP</span></div>
+<div class="stat"><b>3 / 3</b><span>Hockey leans<br>GREEN VGK + COL, YELLOW UTA · GREEN assists 2/2</span></div>
+<div class="stat"><b>7 – 2</b><span>NBA model sides<br>Top Props 5–3 · Lock Party 3/6 legs</span></div>
+<div class="stat"><b>5 / 5</b><span>College leans<br>GREEN 2/2 · YELLOW 3/3</span></div>
+</div>
+</header>
+<nav><a href="#dna">DNA hidden misses</a><a href="#hockey">Hockey spotlight</a><a href="#nba">NBA</a><a href="#soccer">Soccer</a><a href="#college">College</a><a href="#trend">What’s working</a></nav>
+
+<section id="dna"><h2>DNA hidden misses, up front</h2>
+<p class="lede">Three Today combos — one Value, two Bando, plus 3 Risk legs (not leans) — and no This Week combos qualified. Unique combo legs went 5 hit / 4 miss. The assist legs both hit again; every combo still died, two of them on anytime-goal legs. That is now four straight nights where the closest Bando died on a goal leg, and the first night the assist construction alone could not save a ticket because no ticket was built without a goal or PRA leg attached.</p>
+<div class="miss-grid">
+<div class="miss"><div class="tag">HIDDEN MISS · DNA BANDO 2 +3477 · 3-OF-4</div><h3>Leo Carlsson — the only blank</h3>
+<p>Alex DeBrincat scored, Cole Caufield scored, and Seth Jarvis scored twice. Carlsson was the whole ticket: 2 shots, no goal, as Anaheim lost 5–2 at home to Toronto. A 3-of-4 at +3477, killed by the same leg type that killed the closest Bando on Dec 26, 27 and 28.</p>
+<div class="killer">Fourth straight night: the closest Bando died on an anytime-goal leg while the assist legs on the other tickets both cashed their legs.</div></div>
+<div class="miss"><div class="tag">HALF A POINT · DNA VALUE 1 +303 · 2-OF-3</div><h3>Pelle Larsson PRA — 14 vs 14.5</h3>
+<p>Both hockey assist legs hit — Kucherov 1 assist, MacKinnon 1 assist (plus a goal). Larsson landed on 14 PRA (10 points, 3 rebounds, 1 assist) against the 14.5 line as Miami lost 115–99 at Dallas. Half a point short, the second straight night a PRA leg died by exactly 0.5 (Ja’Kobe Walter, Dec 28).</p>
+<div class="killer">Bando 1 (+888) was the same shape in reverse: Kucherov and MacKinnon assists hit, Matthews (2 SOG) and Celebrini (2 SOG, 1 assist) both blanked on the goal legs — 2-of-4.</div></div>
+</div>
+<div class="combo"><div class="combo-head"><h3>DNA Value Slip 1 (Today)</h3><span class="odds">+303</span><span class="verdict missv">MISS · 2/3</span></div>
+<div class="legs"><span class="leg n">✗ Pelle Larsson PRA o14.5 — 14</span><span class="leg y">✓ Nikita Kucherov assists o0.5 — 1</span><span class="leg y">✓ Nathan MacKinnon assists o0.5 — 1</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Bando Group 1 (Today)</h3><span class="odds">+888</span><span class="verdict missv">MISS · 2/4</span></div>
+<div class="legs"><span class="leg y">✓ Nikita Kucherov assists o0.5 — 1</span><span class="leg y">✓ Nathan MacKinnon assists o0.5 — 1</span><span class="leg n">✗ Auston Matthews anytime goal — blank (2 SOG)</span><span class="leg n">✗ Macklin Celebrini anytime goal — blank (2 SOG)</span></div></div>
+<div class="combo"><div class="combo-head"><h3>DNA Bando Group 2 (Today)</h3><span class="odds">+3477</span><span class="verdict missv">MISS · 3/4</span></div>
+<div class="legs"><span class="leg n">✗ Leo Carlsson anytime goal — blank (2 SOG)</span><span class="leg y">✓ Alex DeBrincat anytime goal — scored</span><span class="leg y">✓ Cole Caufield anytime goal — scored</span><span class="leg y">✓ Seth Jarvis anytime goal — scored (2 goals)</span></div></div>
+<p class="lede">Risk legs (not leans, not endorsed): 1-of-2 graded plus 1 DNP — Tristan da Silva PTS o9.5 hit with 10 at +1400, the LAC moneyline (+260) lost 120–118 at Indiana, and Luke Hughes did not play for New Jersey, so his anytime-goal leg is DNP-excluded, not a miss. Grader final for Dec 29: the automated grader newly graded DNA Today (0 hit, 3 miss, 0 pending) — no errors. Hockey/NBA/soccer/college sections are graded on this card from the verified finals below. Insurance: no Dec 29 insurance section was present in the dashboard data for the third straight night — labeled missing, not graded; that is a standing-section gap, not a result. No Fresh slip or Favorites board was confirmed placed in the retained record, so none is graded as placed.</p>
+</section>
+
+<section id="hockey"><h2>Hockey spotlight — assists perfect, goals split</h2>
+<p class="lede">11 games, all verified final (NHL API, OFF): CBJ 4–3 MTL · DAL 2–5 OTT · NSH 5–4 TBL · DET 4–5 NYR · CAR 7–4 PIT · VGK 5–2 CHI · SJS 1–5 CGY · STL 3–5 COL · NJD 2–5 UTA · PHI 1–3 SEA · TOR 5–2 ANA.</p>
+<div class="grid2">
+<div class="card"><h3>Boards</h3><ul>
+<li>Top props 43-of-87 graded: GREEN 2-of-2 (Kucherov assist, MacKinnon assist), YELLOW 14-of-26, RED 27-of-59. Juraj Slafkovský DNP, excluded.</li>
+<li>Assists board 10-of-18: GREEN 2-of-2 (Kucherov, MacKinnon), YELLOW 8-of-16.</li>
+<li>Goals board 17-of-42 graded: GREEN 4-of-11 (MacKinnon, DeBrincat, Caufield and Jarvis scored; Matthews, Celebrini, Carlsson, Kucherov, Eichel and Gauthier — carded twice, plain and 🔥 — blanked), YELLOW 13-of-31.</li>
+<li>Long Shots: the lone GREEN row, Luke Hughes, did not play — DNP-excluded, 0 graded, nothing padded. Smackers Daily hockey rows 1-of-3 (Kucherov assist hit; Holloway 1 SOG vs 1.5 and Eichel 0 SOG vs 2.5 missed).</li>
+</ul></div>
+<div class="card"><h3>Leans and goalies</h3><ul>
+<li>Leans 3-of-3: GREEN Vegas won 5–2 at Chicago, GREEN Colorado won 5–3 over St. Louis, YELLOW Utah won 5–2 over New Jersey. The GREEN moneyline lane cashed both times it was carded after losing Dec 26–27.</li>
+<li>Goalies: every carded expected/confirmed starter actually started — 0-of-22 mismatches, no relief appearances. The roster/goalie verification held clean on an 11-game slate.</li>
+<li>All-Star names who played: MacKinnon 1+1, Caufield 1+1, Wyatt Johnston 2 goals, Stamkos 1 goal, Kucherov 1 assist, Celebrini 1 assist. Jason Robertson did not play; McDavid/Kaprizov/Boldy had no game.</li>
+</ul></div>
+</div></section>
+
+<section id="nba"><h2>NBA — sides 7–2, Lock Party 3-of-6</h2>
+<p class="lede">9 games, all verified final (ESPN): ATL 112–111 CHI · CHA 102–79 ORL · IND 120–118 LAC · DAL 115–99 MIA · SAS 123–104 MEM · OKC 116–104 MIL · POR 132–118 BKN · PHI 128–85 SAC · LAL 131–113 HOU. Top 10 honestly empty, not padded — all 11 pool rows died on book lines, the script gate, the confidence rule, or the fair_p 0.60 floor.</p>
+<div class="grid2">
+<div class="card"><h3>Sides, props, Lock Party</h3><ul>
+<li>Model sides 7–2 (High Conviction leans the same 7–2): the misses were the Clippers by 5.0, who lost by 2 at Indiana, and Miami by 4.1, who lost by 16 at Dallas. Margin error averaged 13.8 points; totals ran low (6 of 9 under the model total, worst Orlando–Charlotte 181 vs 233.1 projected).</li>
+<li>Top Props 5–3: GREEN 2–1 (Dončić PRA 53 and Wembanyama PRA 38 hit; Giannis PRA 25 vs 35.5 missed), YELLOW 3–2 (da Silva PTS 10 and PRA 19, Grimes PRA 30 hit; Larsson PRA 14 and LaVine PTS 7 missed).</li>
+<li>Lock Party (+438) 3-of-6 legs, did not cash: Wembanyama, Dončić and da Silva hit; Giannis, LaVine and Larsson missed. Probability pass, not a value screen — as labeled.</li>
+<li>Edge board 14–12 with 1 pending; value boards 9–9 with 1 pending (Oscar Tshiebwe rebounds absent from the ESPN boxscore entirely — labeled pending-unmatched, not graded a miss). Lab 2–1 (Dončić 40 PTS, SGA 40 PTS hit; Wembanyama 25 PTS missed).</li>
+</ul></div>
+<div class="card"><h3>Long Shots · First Basket</h3><ul>
+<li>3PT Long Shots (uncalibrated priors): season list 5–6, last-5 list 5–6, Up Next 0–2; 17 unique players 8–8 with Tyrese Haliburton DNP-excluded. Alt-up main rungs 5–5, alt+1 3–7, alt+2 2–8, ceiling 0–10 — the rung-height question from Dec 28 did not resolve.</li>
+<li>First Basket (descriptive, uncalibrated): a listed top-2 name scored first in 3 of 9 games (Miller, Flagg, Wembanyama on a free throw); a team-#1 name in 1 of 9.</li>
+<li>Availability: no endorsed prop sat on a DNP player. The scout-day gate excluded the confirmed OUTs before carding and nothing stale survived to grading.</li>
+</ul></div>
+</div></section>
+
+<section id="soccer"><h2>Soccer — the derby swept, Goodison went scoreless</h2>
+<p class="lede">5 matches, all verified full-time (ESPN): Casa Pia 2–2 Famalicão · Hull City 0–5 Leeds United · Tottenham 1–1 Brighton · Everton 0–0 Manchester City · Benfica 3–1 Sporting CP. Analyst tiers only — no fair_p, price-needed, or +EV. GK-saves HIGH rows stay pending by rule (10-of-10 pending).</p>
+<div class="grid2">
+<div class="card"><h3>Scorers and win leans</h3><ul>
+<li>🔥 fire scorers 1-of-2: Pavlidis scored at 25' for Benfica; Haaland started for City and blanked in the 0–0 — a clean miss, not a rotation excuse. Scorers board 6-of-14 overall (6-of-12 among starters; Barry and Maddison were benched, their starter legs killed at lock).</li>
+<li>Assists board 1-of-7 rows: only Groß hit, assisting Kostoulas. Gvardiol did not play; Catamo came off the bench.</li>
+<li>Win leans 2-of-4 carded: Benfica STRONG hit 3–1 and Leeds LEAN hit 5–0 at a depleted Hull; Man City LEAN and Brighton LEAN both drew. Casa Pia–Famalicão was COIN FLIP, no pick, finished 2–2. Win-by-2 LEANs 1-of-2 (Benfica by exactly 2 hit, City missed).</li>
+<li>High Conviction 3-of-6: Pavlidis 🔥, Benfica STRONG and Leeds LEAN hit; the Everton–City goals note, City LEAN and Brighton LEAN missed.</li>
+</ul></div>
+<div class="card"><h3>BTTS, totals, draws</h3><ul>
+<li>BTTS 2-of-5: Benfica LEAN YES hit (3–1) and Hull LEAN NO hit (0–5); Casa Pia and Tottenham LEAN NO missed, and Everton–City missed at 0–0 — downgraded STRONG to LEAN YES after Barry was benched, and it missed either way.</li>
+<li>Totals directional 2-of-5: Benfica Over 2.5 STRONG hit (4 goals) and Tottenham Over 2.5 AGAINST hit (2 goals); Everton Over LEAN missed scoreless, and the Hull (5 goals) and Casa Pia (4 goals) unders both broke.</li>
+<li>Draw watch: primary Draw LIVE reads 2-of-3 (Casa Pia 2–2 and Tottenham 1–1 hit, Hull missed); modal exact score landed 1-of-5 (Tottenham 1–1).</li>
+<li>One game did the damage: Everton 0–0 Man City killed the Haaland 🔥, City LEAN, BTTS, Over, win-by-2 and the High Conviction goals note. The Benfica read, by contrast, swept every shape it carded.</li>
+</ul></div>
+</div></section>
+
+<section id="college"><h2>College — leans 5-of-5, margins thinner than the script</h2>
+<p class="lede">6 college basketball games and 1 bowl, all verified final (ESPN): Virginia 74–65 Clemson · Columbia 80–75 UAlbany · Miami 85–75 NC State · UCLA 85–84 San Diego State · Brown 62–46 Maine · Quinnipiac 70–61 Rider · Oregon 38–16 Houston.</p>
+<div class="grid2">
+<div class="card"><h3>Leans</h3><ul>
+<li>GREEN moneylines 2-of-2: Virginia (-537) won at Clemson and Columbia (-289) won at UAlbany — both cashed the script lean, neither would have covered its spread (-10.5 / -7.5).</li>
+<li>YELLOW moneylines 3-of-3: Miami (-485) beat NC State 85–75, UCLA (-463) survived San Diego State 85–84 by a point, and Oregon (-185) beat Houston 38–16 in the bowl.</li>
+<li>WATCH/no-lean games ungraded: Brown and Quinnipiac both won and covered as passed favorites — nothing carded, nothing graded. The Oregon–Houston Under 60.5 was watch-only, not carded; it landed on 54 and is excluded.</li>
+</ul></div>
+<div class="card"><h3>Read</h3><ul>
+<li>Control scripts held on sides for the second straight night (5-of-5 after Dec 28’s 3-of-3 GREENs), but the margin read keeps overstating: Virginia, Columbia and UCLA all won inside their spreads.</li>
+<li>UCLA by 1 is the caution the YELLOW cap was built for — Perry’s groin made it YELLOW, and the game played like a YELLOW.</li>
+<li>Script leans are graded as script leans, not value. One night, no rule change.</li>
+</ul></div>
+</div></section>
+
+<section id="trend"><h2>What’s working / what’s not</h2>
+<div class="grid2">
+<div class="card"><h3>Working</h3><ul>
+<li>Hockey assist lane at the top: GREEN top props 2-of-2 and GREEN assists 2-of-2 again; leans 3-of-3 with both GREEN moneylines cashing; goalie verification 22-of-22 starters correct.</li>
+<li>NBA model sides 7–2 and Top Props 5–3, with the Top 10 left honestly empty instead of padded — the gate did its job on a 9-game slate.</li>
+<li>Soccer shape reads where the script was verified: Benfica STRONG win/Over/BTTS/win-by-2 all hit, Leeds LEAN routed a depleted Hull 5–0, Draw LIVE 2-of-3.</li>
+<li>College control-script sides 5-of-5; availability handling clean across sports (Luke Hughes and Slafkovský DNP-excluded, no endorsed leg on a DNP).</li>
+</ul></div>
+<div class="card"><h3>Not working</h3><ul>
+<li>Anytime-goal legs in DNA, fourth straight night: Carlsson killed Bando 2 at 3-of-4, Matthews + Celebrini sank Bando 1; GREEN goals board 4-of-11. The assist legs keep hitting and keep getting paired with the leg type that kills the ticket.</li>
+<li>DNA 0-for-3 the night after 3-for-5 — unique legs only 5-of-9, and the Value slip died by half a PRA point for the second straight night.</li>
+<li>Everton 0–0 Man City: one scoreless game killed six soccer reads at once, Haaland 🔥 included. Assists board 1-of-7 rows.</li>
+<li>Lock Party 3-of-6 and 3PT Long Shots alt-up rungs fading (main 5–5, ceiling 0–10); Insurance section missing for the third straight night.</li>
+</ul></div>
+</div>
+<p class="lede">Framework notes — proposals only, Fresh decides. (1) Watch, now four nights: anytime-goal legs in DNA Bando groups — the closest Bando has died on a goal leg Dec 26, 27, 28 and 29 while assist constructions cashed or carried their legs; a cap or demotion of goal legs in Bando is a proposal, not a change. (2) Standing: shared-leg cap across DNA combos. (3) Standing builder gaps: history blocks stuck at “none” for hockey/NBA/soccer, and the Insurance section missing Dec 27–29. Nothing auto-applies; one night never carries a formula change.</p>
+</section>
+<footer>Verified finals only: NHL API boxscores (11 games, OFF); ESPN NBA/soccer/college scoreboards and summaries. DNA graded from the published DNA log against those finals. Soccer analyst tiers only; GK-saves rows pending by rule. First Basket descriptive, uncalibrated. Analysis only — never places bets. Fresh’s own slips are graded only when he confirmed placement; none were confirmed for Dec 29.</footer>
+</div></body></html>

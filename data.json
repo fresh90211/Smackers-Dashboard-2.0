@@ -422,6 +422,13 @@
    {
     "entries": [
      {
+      "date": "2026-12-30",
+      "games": 7,
+      "label": "Dec 30, 2026",
+      "path": "reports/soccer/scout_2026-12-30.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/soccer/scout_2026-12-30.md"
+     },
+     {
       "date": "2026-12-29",
       "games": 5,
       "label": "Dec 29, 2026",
@@ -569,22 +576,664 @@
   "start": "2026-12-09"
  },
  "college": {
+  "analystNote": null,
   "date": "2026-12-30",
-  "generatedAt": null,
+  "generatedAt": "2026-12-30T05:05:10.023128-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
   "sports": {
    "cbb": {
-    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Script: Ohio State -9.5 at home in the control band, but the records/margins are dead even (+9.3 both) and Oregon's L5 is better (4-1, +13.4 margin vs Ohio State 2-3, +6.0) — so this is a scoring script, not a lock-down favorite script. Matchup both ways verifies the over angle: Ohio State 82.9 ppg vs Oregon allowing 74.3, Oregon 83.6 ppg vs Ohio State allowing 73.6; both offenses clear the 78 ppg verification bar and neither defense is a grind unit. Availability (Big Ten report via theScore/RotoWire, Dec 29): Oregon Jasper Johnson (upper body, 7th straight miss) and Taylor Bol Bowen (abdomen) OUT, Andrew Meadow good to go; Ohio State Myles Herro questionable (undisclosed). Oregon's absences are already in its recent form, but they thin the rotation on the road and weaken the screen's upset alert — Oregon 8-5 vs Ohio State 8-6 is record proximity, not a verified availability edge. Market flat at -9.5 open to now, total 159.5.",
+      "angles": [
+       {
+        "reason": "Ohio State Buckeyes favored by 9.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "total 159.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Oregon Ducks +9.5 live dog: dog record 8-5 vs fav 8-6",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "ORE",
+       "form": {
+        "games": 13,
+        "l5": "4-1",
+        "l5_margin": 13.4,
+        "margin": 9.3,
+        "opp_ppg": 74.3,
+        "ppg": 83.6
+       },
+       "id": "2483",
+       "name": "Oregon Ducks",
+       "rank": null,
+       "record": "8-5",
+       "win_pct": 0.6153846153846154
+      },
+      "book": "DraftKings",
+      "dog": "Oregon Ducks",
+      "favorite": "Ohio State Buckeyes",
+      "group": "50",
+      "home": {
+       "abbr": "OSU",
+       "form": {
+        "games": 14,
+        "l5": "2-3",
+        "l5_margin": 6.0,
+        "margin": 9.3,
+        "opp_ppg": 73.6,
+        "ppg": 82.9
+       },
+       "id": "194",
+       "name": "Ohio State Buckeyes",
+       "rank": null,
+       "record": "8-6",
+       "win_pct": 0.5714285714285714
+      },
+      "id": "401921891",
+      "kill": "Downgrade the over if a starting scorer either side is a late scratch, or total steams to 163+. Revisit Ohio State ML only if Herro is confirmed in AND Oregon loses another rotation player pre-tip.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 159.5",
+        "why": "Both offenses verified 82.9/83.6 ppg against defenses allowing 74.3/73.6 — over-productivity confirmed both ways; YELLOW because pace is inferred from PPG+total (no tempo feed) and Oregon is short two rotation pieces"
+       },
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "Ohio State Buckeyes ML (-491) — watch only, not carded",
+        "why": "Home control band plus Oregon absences, but even season margins, Oregon's better L5, and a -491 price leave no clean ML lean"
+       }
+      ],
+      "matchup_notes": [
+       "Ohio State Buckeyes 82.9 ppg vs Oregon Ducks allowing 74.3",
+       "Oregon Ducks 83.6 ppg vs Ohio State Buckeyes allowing 73.6",
+       "season margin Ohio State Buckeyes +9.3 vs Oregon Ducks +9.3"
+      ],
+      "ml_away": "+381",
+      "ml_home": "-491",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 9.5,
+      "spread_home": -9.5,
+      "spread_open_home": -9.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "4:00 PM ET",
+      "tip_iso": "2026-12-30T16:00:00-05:00",
+      "total": 159.5,
+      "venue": "Schottenstein Center"
+     },
+     {
+      "analysis": "Script: Tennessee Tech -10.5 on the road with the day's biggest verified mismatch — 12-3 (3-0 SoCon), season margin +19.2 vs Wofford +4.9, 99.8 ppg vs Wofford allowing 78.8. Matchup the other way keeps Wofford live at home (5-2 home): 83.7 ppg vs Tech allowing 80.6, Chace Watley 18.2 ppg on 48.2% from three. Form: Tech L5 4-1 (+18.4), Wofford L5 2-3 but +13.6 margin, and Wofford's defense has tightened lately (68.2 allowed last four per preview reporting vs 82.6 before). Availability is the open question: Tech leading scorer Caleb Sanders (18.9 ppg) did not play the Dec 22 Mercer game (De'ante Green covered with a career-high 38) and no verified status for today was found — labeled unverified, never assumed in or out. Wofford Cutter Sisk (13.4 ppg off bench) has not played since Nov 28. Market moved 9.5 to 10.5 toward Tech. Total 174.5 already prices the pace — both offenses clear 78, but the number leaves no room.",
+      "angles": [
+       {
+        "reason": "Tennessee Tech Golden Eagles favored by 10.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Tennessee Tech Golden Eagles (12-3) vs Wofford Terriers (7-8)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Tennessee Tech Golden Eagles +19.2 vs Wofford Terriers +4.9",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 174.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       }
+      ],
+      "away": {
+       "abbr": "TNTC",
+       "form": {
+        "games": 15,
+        "l5": "4-1",
+        "l5_margin": 18.4,
+        "margin": 19.2,
+        "opp_ppg": 80.6,
+        "ppg": 99.8
+       },
+       "id": "2635",
+       "name": "Tennessee Tech Golden Eagles",
+       "rank": null,
+       "record": "12-3",
+       "win_pct": 0.8
+      },
+      "book": "DraftKings",
+      "dog": "Wofford Terriers",
+      "favorite": "Tennessee Tech Golden Eagles",
+      "group": "50",
+      "home": {
+       "abbr": "WOF",
+       "form": {
+        "games": 15,
+        "l5": "2-3",
+        "l5_margin": 13.6,
+        "margin": 4.9,
+        "opp_ppg": 78.8,
+        "ppg": 83.7
+       },
+       "id": "2747",
+       "name": "Wofford Terriers",
+       "rank": null,
+       "record": "7-8",
+       "win_pct": 0.4666666666666667
+      },
+      "id": "401911838",
+      "kill": "If Sanders is confirmed OUT, downgrade Tech ML to WATCH (Green covered once, n=1 — not a proven replacement script). If Sanders is confirmed full-go, still cap at strong YELLOW on the road at this price.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Tennessee Tech Golden Eagles ML (-523)",
+        "why": "Margin gap 14.3 and 99.8 ppg vs 78.8 allowed verify the mismatch; YELLOW not GREEN — road favorite, Sanders' status unverified, Wofford 5-2 at home with a live scorer"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Over 174.5 — watch only, not carded",
+        "why": "Over-productivity verified on season numbers, but 174.5 is already an extreme number and Wofford's recent defense (68.2 allowed last four) points the other way"
+       }
+      ],
+      "matchup_notes": [
+       "Wofford Terriers 83.7 ppg vs Tennessee Tech Golden Eagles allowing 80.6",
+       "Tennessee Tech Golden Eagles 99.8 ppg vs Wofford Terriers allowing 78.8",
+       "season margin Wofford Terriers +4.9 vs Tennessee Tech Golden Eagles +19.2"
+      ],
+      "ml_away": "-523",
+      "ml_home": "+402",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 10.5,
+      "spread_home": 10.5,
+      "spread_open_home": 9.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "6:00 PM ET",
+      "tip_iso": "2026-12-30T18:00:00-05:00",
+      "total": 174.5,
+      "venue": "Jerry Richardson Indoor Stadium"
+     },
+     {
+      "analysis": "Screen candidate whose script dies in verification — shown as WATCH, not dropped. Little Rock -7.5 at home, but the favorite is 5-9 with a -3.0 season margin and L5 1-4 (-9.8); Stetson is 4-11, margin -6.1, L5 1-4 (-9.2). No control script: Little Rock 78.2 ppg vs Stetson allowing 80.2 and Stetson 74.1 ppg vs Little Rock allowing 81.2 is two leaky defenses, not a mismatch. Over angle fails verification — Stetson's 74.1 ppg is under the 78 bar, so total 156.5 rests on bad defense alone. Availability: no injuries reported for either side (non-conference, no official report posted — labeled unverified); Stetson is on a 10-game road slide and lost 79-77 at Central Arkansas Monday, Little Rock returns home off losses at Kansas State and Memphis. Market flat -7.5. The upset alert was record-proximity arithmetic between two losing teams, not a verified upset case.",
+      "angles": [
+       {
+        "reason": "Little Rock Trojans favored by 7.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "total 156.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Stetson Hatters +7.5 live dog: dog record 4-11 vs fav 5-9",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "STET",
+       "form": {
+        "games": 15,
+        "l5": "1-4",
+        "l5_margin": -9.2,
+        "margin": -6.1,
+        "opp_ppg": 80.2,
+        "ppg": 74.1
+       },
+       "id": "56",
+       "name": "Stetson Hatters",
+       "rank": null,
+       "record": "4-11",
+       "win_pct": 0.26666666666666666
+      },
+      "book": "DraftKings",
+      "dog": "Stetson Hatters",
+      "favorite": "Little Rock Trojans",
+      "group": "50",
+      "home": {
+       "abbr": "LR",
+       "form": {
+        "games": 14,
+        "l5": "1-4",
+        "l5_margin": -9.8,
+        "margin": -3.0,
+        "opp_ppg": 81.2,
+        "ppg": 78.2
+       },
+       "id": "2031",
+       "name": "Little Rock Trojans",
+       "rank": null,
+       "record": "5-9",
+       "win_pct": 0.35714285714285715
+      },
+      "id": "401922245",
+      "kill": "Revisit only on a verified starter absence either side pre-tip; otherwise pass regardless of line drift.",
+      "leans": [
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "No lean — pass",
+        "why": "Favorite has a losing record, negative margin, and no verified mismatch; over fails the both-offenses-78 check. Nothing here clears a lean bar"
+       }
+      ],
+      "matchup_notes": [
+       "Little Rock Trojans 78.2 ppg vs Stetson Hatters allowing 80.2",
+       "Stetson Hatters 74.1 ppg vs Little Rock Trojans allowing 81.2",
+       "season margin Little Rock Trojans -3.0 vs Stetson Hatters -6.1"
+      ],
+      "ml_away": "+250",
+      "ml_home": "-312",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 7.5,
+      "spread_home": -7.5,
+      "spread_open_home": -7.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "8:00 PM ET",
+      "tip_iso": "2026-12-30T20:00:00-05:00",
+      "total": 156.5,
+      "venue": "Jack Stephens Center"
+     },
+     {
+      "analysis": "Script: Boston University -10.5 on the road in the Patriot League opener, and the verified numbers back the favorite both ways — BU 9-4, margin +5.6, 75.7 ppg vs Loyola allowing 72.8; Loyola Maryland 4-9, margin -8.4, only 64.4 ppg into BU allowing 70.1. Form widens it: BU L5 3-2 (+6.2 margin), Loyola L5 1-4 (-13.8), 1-4 in December including 88-66 at High Point. Availability: no injuries reported on the official-report tracker; one projection source lists BU's Donte Tisinger Jr. and Loyola's Sam Springer as expected out (both already missing recent games — labeled unverified, already in the numbers). Kyrone Alexander (18.4 ppg) leads BU. Market flat at 10.5 open to now; moneyline is OFF at DraftKings, so the lean is expressed on the spread. Caution is spot only: road conference opener at 2 PM.",
+      "angles": [
+       {
+        "reason": "Boston University Terriers favored by 10.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Boston University Terriers (9-4) vs Loyola Maryland Greyhounds (4-9)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Boston University Terriers +5.6 vs Loyola Maryland Greyhounds -8.4",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "BU",
+       "form": {
+        "games": 13,
+        "l5": "3-2",
+        "l5_margin": 6.2,
+        "margin": 5.6,
+        "opp_ppg": 70.1,
+        "ppg": 75.7
+       },
+       "id": "104",
+       "name": "Boston University Terriers",
+       "rank": null,
+       "record": "9-4",
+       "win_pct": 0.6923076923076923
+      },
+      "book": "DraftKings",
+      "dog": "Loyola Maryland Greyhounds",
+      "favorite": "Boston University Terriers",
+      "group": "50",
+      "home": {
+       "abbr": "L-MD",
+       "form": {
+        "games": 13,
+        "l5": "1-4",
+        "l5_margin": -13.8,
+        "margin": -8.4,
+        "opp_ppg": 72.8,
+        "ppg": 64.4
+       },
+       "id": "2352",
+       "name": "Loyola Maryland Greyhounds",
+       "rank": null,
+       "record": "4-9",
+       "win_pct": 0.3076923076923077
+      },
+      "id": "401921271",
+      "kill": "Downgrade to WATCH if Alexander or another BU starter is a late scratch, or line collapses below -8 without news. No upgrade path today — road opener caps it.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Spread",
+        "pick": "Boston University Terriers -10.5",
+        "why": "Margin gap 14.0, matchup verified both ways, Loyola's 64.4 ppg has no path vs BU's defense on season numbers; YELLOW because it is a road conference opener and no ML price is posted (OFF)"
+       }
+      ],
+      "matchup_notes": [
+       "Loyola Maryland Greyhounds 64.4 ppg vs Boston University Terriers allowing 70.1",
+       "Boston University Terriers 75.7 ppg vs Loyola Maryland Greyhounds allowing 72.8",
+       "season margin Loyola Maryland Greyhounds -8.4 vs Boston University Terriers +5.6"
+      ],
+      "ml_away": "OFF",
+      "ml_home": "OFF",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 10.5,
+      "spread_home": 10.5,
+      "spread_open_home": 10.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "2:00 PM ET",
+      "tip_iso": "2026-12-30T14:00:00-05:00",
+      "total": 140.5,
+      "venue": "Reitz Arena"
+     },
+     {
+      "analysis": "Script: grind game in Chicago — total 129.5 and both defenses verify it: DePaul allowing 60.6, Seton Hall allowing 62.0, offenses 75.3 and 73.2 ppg, balanced rosters with no 11+ ppg scorer either side. The upset alert has real criteria behind it: Seton Hall is 12-2 as a +5.5 dog (won nine straight before losing 75-68 to #14 St. John's), L5 4-1 (+10.2) vs DePaul 2-3 (+8.4), and DePaul's bench scoring is nicked — Kahmare Holmes (9.3 ppg, 14.3 over his last four) is a game-time decision with an ankle sprain, Kruz McClure (8.2) nursing a toe. Seton Hall's own absence, Simeon Wilcher (foot), has missed six straight and is already in the Pirates' numbers. Counterweight: DePaul is home, season margin +14.7 vs +11.2, and the market moved -4.5 to -5.5 toward DePaul — the market disagrees with the upset lean, which caps the light.",
+      "angles": [
+       {
+        "reason": "total 129.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       },
+       {
+        "reason": "Seton Hall Pirates +5.5 live dog: dog record 12-2 vs fav 9-4",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "HALL",
+       "form": {
+        "games": 14,
+        "l5": "4-1",
+        "l5_margin": 10.2,
+        "margin": 11.2,
+        "opp_ppg": 62.0,
+        "ppg": 73.2
+       },
+       "id": "2550",
+       "name": "Seton Hall Pirates",
+       "rank": null,
+       "record": "12-2",
+       "win_pct": 0.8571428571428571
+      },
+      "book": "DraftKings",
+      "dog": "Seton Hall Pirates",
+      "favorite": "DePaul Blue Demons",
+      "group": "50",
+      "home": {
+       "abbr": "DEP",
+       "form": {
+        "games": 13,
+        "l5": "2-3",
+        "l5_margin": 8.4,
+        "margin": 14.7,
+        "opp_ppg": 60.6,
+        "ppg": 75.3
+       },
+       "id": "305",
+       "name": "DePaul Blue Demons",
+       "rank": null,
+       "record": "9-4",
+       "win_pct": 0.6923076923076923
+      },
+      "id": "401920580",
+      "kill": "If Holmes is confirmed full-go AND line moves to DePaul -6.5+, downgrade Seton Hall ML to WATCH. If Holmes is ruled out, the upset lean strengthens but stays YELLOW (just-injured/availability news never makes a road dog GREEN here).",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Seton Hall Pirates ML (+164) 🔺 UPSET ALERT",
+        "why": "12-2 dog with the better L5 and a possible DePaul bench-availability edge (Holmes GTD); YELLOW not GREEN — road spot, DePaul's 60.6-allowed defense, and market moved toward the favorite"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 129.5",
+        "why": "Grind verified both ways (60.6/62.0 allowed, no high-volume scorer either side); YELLOW because 129.5 is already a low number with foul-game risk in a close finish"
+       }
+      ],
+      "matchup_notes": [
+       "DePaul Blue Demons 75.3 ppg vs Seton Hall Pirates allowing 62.0",
+       "Seton Hall Pirates 73.2 ppg vs DePaul Blue Demons allowing 60.6",
+       "season margin DePaul Blue Demons +14.7 vs Seton Hall Pirates +11.2"
+      ],
+      "ml_away": "+164",
+      "ml_home": "-200",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 5.5,
+      "spread_home": -5.5,
+      "spread_open_home": -4.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "4:00 PM ET",
+      "tip_iso": "2026-12-30T16:00:00-05:00",
+      "total": 129.5,
+      "venue": "Wintrust Arena"
+     },
+     {
+      "analysis": "Script: Saint Joseph's -7.5 at home in the A10 opener, both teams 11-2 — but the verified numbers and availability tilt home. Saint Joseph's margin +13.2 (L5 4-1, +13.6), 77.2 ppg vs Rhode Island allowing 67.8, and a 64.0-allowed defense with Sean Logan leading the country in blocks (3.92/game). Rhode Island 78.5 ppg runs into that defense, and the Rams' leading scorer Jonah Hinton (15.6 ppg, 48.1% from three) has missed two straight in concussion protocol — status for today is conflicting in reporting (questionable on the A10 injury list, projected out by one model source, no official report), labeled unverified. Backtest without Hinton: Rhode Island won both games he missed (n=2, incl. OT vs Buffalo where Dylan Williamson scored 20) — tiny sample, labeled as such. Matas Deniusas is playing through a facial fracture. Saint Joseph's Jaiden Glover-Toscano was questionable with illness Dec 22, no update found — unverified. Market moved -6.5 to -7.5 toward Saint Joseph's, consistent with Hinton doubt. The screen's upset alert (identical 11-2 records) does not verify while Hinton's status is unresolved.",
+      "angles": [
+       {
+        "reason": "Saint Joseph's Hawks favored by 7.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "Rhode Island Rams +7.5 live dog: dog record 11-2 vs fav 11-2",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "URI",
+       "form": {
+        "games": 13,
+        "l5": "4-1",
+        "l5_margin": 4.8,
+        "margin": 10.7,
+        "opp_ppg": 67.8,
+        "ppg": 78.5
+       },
+       "id": "227",
+       "name": "Rhode Island Rams",
+       "rank": null,
+       "record": "11-2",
+       "win_pct": 0.8461538461538461
+      },
+      "book": "DraftKings",
+      "dog": "Rhode Island Rams",
+      "favorite": "Saint Joseph's Hawks",
+      "group": "50",
+      "home": {
+       "abbr": "JOES",
+       "form": {
+        "games": 13,
+        "l5": "4-1",
+        "l5_margin": 13.6,
+        "margin": 13.2,
+        "opp_ppg": 64.0,
+        "ppg": 77.2
+       },
+       "id": "2603",
+       "name": "Saint Joseph's Hawks",
+       "rank": null,
+       "record": "11-2",
+       "win_pct": 0.8461538461538461
+      },
+      "id": "401927337",
+      "kill": "If Hinton is confirmed OUT, lean strengthens but stays YELLOW at -282. If Hinton is confirmed active with no restriction, downgrade to WATCH — a just-cleared Hinton is not assumed limited forever, but he is also not a reason to flip to the dog today.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Saint Joseph's Hawks ML (-282)",
+        "why": "Home control script, best defense in the matchup (64.0 allowed), stronger L5 margin, and Rhode Island's leading scorer in concussion protocol; YELLOW because Hinton could clear and Rhode Island is 2-0 without him (n=2)"
+       }
+      ],
+      "matchup_notes": [
+       "Saint Joseph's Hawks 77.2 ppg vs Rhode Island Rams allowing 67.8",
+       "Rhode Island Rams 78.5 ppg vs Saint Joseph's Hawks allowing 64.0",
+       "season margin Saint Joseph's Hawks +13.2 vs Rhode Island Rams +10.7"
+      ],
+      "ml_away": "+228",
+      "ml_home": "-282",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 7.5,
+      "spread_home": -7.5,
+      "spread_open_home": -6.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "7:00 PM ET",
+      "tip_iso": "2026-12-30T19:00:00-05:00",
+      "total": 142.5,
+      "venue": "Michael J. Hagan '85 Arena"
+     }
+    ],
     "label": "College Basketball",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 12,
+    "screened": 51
    },
    "cfb": {
-    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "TaxSlayer Gator Bowl, neutral site (Jacksonville). This is the day's clearest script and it is availability-driven, verified from multiple outlets Dec 26-29: Louisville will be without eight regular starters — QB Lincoln Kienholz (2,889 pass yds, 21 TD, plus 483 rush yds/12 TD; lower-leg injury), leading rusher Isaac Brown (834 yds, surgery), leading receiver Tre Richardson (855 yds, opted out), sack leader Clev Lubin (10 sacks, opted out), plus TE Jaleel Skinner, CB Tayon Holloway, LB Ben Perry and others. Louisville's replacement QBs Davin Wydner (expected start) and Briggs Cherry combined for 7 pass attempts all season. Auburn is the mirror: no opt-outs, all 22 starters expected to play, QB Byrum Brown confirmed playing, four straight wins to close including the Iron Bowl. Market confirms the read violently: Auburn -7.0 open to -14.5 now, a 7.5-point move. Total 50.5 has barely moved (49.5-50.5 range) despite Louisville's gutted offense — no verified CFB scoring numbers in the screen to card a total, so the total stays a watch note.",
+      "angles": [
+       {
+        "reason": "Auburn Tigers favored by 14.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "#23 Auburn Tigers vs unranked Louisville Cardinals",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "spread moved 7.5 pts from open (-7.0 → -14.5, home perspective)",
+        "tag": "MARKET_MOVE"
+       }
+      ],
+      "away": {
+       "abbr": "LOU",
+       "form": {},
+       "id": "97",
+       "name": "Louisville Cardinals",
+       "rank": null,
+       "record": "8-4",
+       "win_pct": 0.6666666666666666
+      },
+      "book": "DraftKings",
+      "dog": "Louisville Cardinals",
+      "favorite": "Auburn Tigers",
+      "group": "80",
+      "home": {
+       "abbr": "AUB",
+       "form": {},
+       "id": "2",
+       "name": "Auburn Tigers",
+       "rank": 23,
+       "record": "8-4",
+       "win_pct": 0.6666666666666666
+      },
+      "id": "401874427",
+      "kill": "Kill GREEN only on a verified late Auburn starter loss (especially Byrum Brown) or a Louisville QB surprise return — neither is reported as of this morning. Price is the only cost; the script itself is the day's cleanest.",
+      "leans": [
+       {
+        "light": "GREEN",
+        "market": "Moneyline",
+        "pick": "Auburn Tigers ML (-485)",
+        "why": "Full-strength Auburn vs Louisville missing its QB, leading rusher, leading receiver and sack leader (8 starters out, verified); market moved 7.5 points the same way. Script, availability and market all agree"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Under 50.5 — watch only, not carded",
+        "why": "Louisville's offense is gutted, but Auburn at full strength can carry scoring alone and the total has not dropped — no verified scoring basis to card it"
+       }
+      ],
+      "matchup_notes": [],
+      "ml_away": "+370",
+      "ml_home": "-485",
+      "neutral": true,
+      "notes": [
+       "TaxSlayer Gator Bowl"
+      ],
+      "screen_score": 23,
+      "spread": 14.5,
+      "spread_home": -14.5,
+      "spread_open_home": -7.0,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "11:30 AM ET",
+      "tip_iso": "2026-12-30T11:30:00-05:00",
+      "total": 50.5,
+      "venue": "EverBank Stadium"
+     },
+     {
+      "analysis": "Liberty Mutual Music City Bowl, neutral site (Nashville). Screen flagged ranked-vs-unranked and a grind total (42.5); verification flips the favorite read. Kentucky's starting QB Kenny Minchey (2,572 yds, 16 TD) is not expected to play — entering the transfer portal per ESPN Dec 29 — leaving freshman Matt Ponatoski in line for his first career start (Kentucky has not formally announced). Penn State has its own verified losses: LB Tony Rojas (92 tackles, 6.5 sacks), CB Audavion Collins and TE Andrew Rappleyea opted out, three offensive-line starters out (Donkoh, Riker, Cousins), leading receiver Chase Sowell (799 yds) questionable-to-doubtful with an ankle. But Penn State's QB is the established side: Rocco Becht, 52nd collegiate start, final college game, with three injured RBs (Hansen, Wallace, Peoples) and DB Zion Tracy expected back. Kentucky RB C.J. Baxter (610 yds) is uncertain after missing the finale. Market has moved Kentucky -3.0 open to -1.5 — toward Penn State since the Minchey news, confirming the QB downgrade is the dominant signal. Grind-under angle cannot fully verify: no CFB scoring/defense numbers in the screen, and freshman-QB mistakes can create short-field points either way.",
+      "angles": [
+       {
+        "reason": "#24 Kentucky Wildcats vs unranked Penn State Nittany Lions",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 42.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       }
+      ],
+      "away": {
+       "abbr": "PSU",
+       "form": {},
+       "id": "213",
+       "name": "Penn State Nittany Lions",
+       "rank": null,
+       "record": "7-5",
+       "win_pct": 0.5833333333333334
+      },
+      "book": "DraftKings",
+      "dog": "Penn State Nittany Lions",
+      "favorite": "Kentucky Wildcats",
+      "group": "80",
+      "home": {
+       "abbr": "UK",
+       "form": {},
+       "id": "96",
+       "name": "Kentucky Wildcats",
+       "rank": 24,
+       "record": "8-4",
+       "win_pct": 0.6666666666666666
+      },
+      "id": "401874428",
+      "kill": "If Minchey unexpectedly plays, kill the Penn State lean outright (rebuild around Kentucky/full-strength read). If Sowell is confirmed out AND Baxter confirmed in for Kentucky, downgrade Penn State to WATCH. If Ponatoski is confirmed AND Sowell plays, lean strengthens but stays YELLOW.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Penn State Nittany Lions ML (+105) 🔺 UPSET ALERT",
+        "why": "Established QB (Becht, 52nd start) vs a freshman making his first start after Minchey's portal exit; market moved 1.5 toward Penn State on the news. YELLOW not GREEN — Penn State is down three OL starters, its top LB/CB/TE, and Sowell is doubtful"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "Under 42.5 — watch only, not carded",
+        "why": "Grind total plus a first-start freshman QB points under, but defenses are unverified in the screen and turnovers/short fields are a live over path at 42.5"
+       }
+      ],
+      "matchup_notes": [],
+      "ml_away": "+105",
+      "ml_home": "-125",
+      "neutral": true,
+      "notes": [
+       "Liberty Mutual Music City Bowl"
+      ],
+      "screen_score": 20,
+      "spread": 1.5,
+      "spread_home": -1.5,
+      "spread_open_home": -3.0,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "3:00 PM ET",
+      "tip_iso": "2026-12-30T15:00:00-05:00",
+      "total": 42.5,
+      "venue": "Nissan Stadium"
+     }
+    ],
     "label": "College Football",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 2,
+    "screened": 3
    }
   }
  },
@@ -610,13 +1259,56 @@
     "sport": "nba"
    },
    {
-    "emptyNote": "No soccer games today.",
+    "emptyNote": "No 🔥 / STRONG tier reads on today's slate.",
     "label": "Soccer",
-    "rows": [],
+    "rows": [
+     {
+      "copy": "Christian Walton GK saves HIGH (Ipswich Town vs Chelsea) — 🔥 tier",
+      "fair": null,
+      "game": "Ipswich Town vs Chelsea",
+      "light": "",
+      "line": "",
+      "market": "GK saves HIGH",
+      "note": "GK saves HIGH — highest-conviction tier",
+      "player": "Christian Walton",
+      "price": "",
+      "sport": "soccer",
+      "team": "Ipswich Town",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Dean Henderson GK saves HIGH (Crystal Palace vs AFC Bournemouth) — 🔥 tier",
+      "fair": null,
+      "game": "Crystal Palace vs AFC Bournemouth",
+      "light": "",
+      "line": "",
+      "market": "GK saves HIGH",
+      "note": "GK saves HIGH — highest-conviction tier",
+      "player": "Dean Henderson",
+      "price": "",
+      "sport": "soccer",
+      "team": "Crystal Palace",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Bernd Leno GK saves HIGH (Fulham vs Arsenal) — 🔥 tier",
+      "fair": null,
+      "game": "Fulham vs Arsenal",
+      "light": "",
+      "line": "",
+      "market": "GK saves HIGH",
+      "note": "GK saves HIGH — highest-conviction tier",
+      "player": "Bernd Leno",
+      "price": "",
+      "sport": "soccer",
+      "team": "Fulham",
+      "tier": "🔥"
+     }
+    ],
     "sport": "soccer"
    }
   ],
-  "totalRows": 0
+  "totalRows": 3
  },
  "deepDives": [
   {
@@ -5085,7 +5777,7 @@
    "bando": {
     "excluded": [
      "19 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
-     "3 STRONG / fire soccer reads have no book price and are excluded from the Bando"
+     "1 STRONG / fire soccer reads have no book price and are excluded from the Bando"
     ],
     "groups": [],
     "note": "No Bando groups qualified today — no four green-light legs with real book prices. Nothing padded, nothing carried from yesterday."
@@ -5268,6 +5960,7 @@
   ]
  ],
  "flags": [
+  "🔄 Dec 30 5:05AM ET soccer scout injury pass (Premier League MW18, 7 games): Joao Pedro (Chelsea, 8 goals in 8) big knee doubt leaning out after Dec 27 hat-trick — Chelsea win capped LEAN not STRONG, win-by-2 LEAN (weak) only if he starts, Welbeck (0 league goals) not carded as scorer. Liverpool sickness bug (van Dijk/Gravenberch/Barcola/Gakpo doubts, Kerkez suspended) + Alysson (Villa, 8 goals) personal-reasons doubt — Villa win LEAN (weak) vs pick'em market, Alysson scorer read conditional on starting, BTTS only LEAN YES (weak) vs market 1.40. Saka unconfirmed (small chance, expected not risked) — Arsenal win STRONG stands without him, margin LEAN (weak). Coventry Awoniyi out to Feb + Wright out + Rudoni (top scorer/pens) shoulder doubt, Kelleher back for Brentford — Brentford LEAN, BTTS LEAN NO against market. Palace Mateta/Sarr out, Bournemouth Truffert suspended — no side carded, draw LIVE. Man Utd long absentee list (Sesko/Baleba/Ugarte/Yoro out, Cunha/Mount doubts) + Sunderland Angulo suspended/Brobbey out/Le Fee doubt — United LEAN (weak) vs short market price, BTTS LEAN YES not STRONG. Forest knee trio (Cunha/Schlager/Munoz) doubts with conflicting status — Newcastle LEAN (weak), draw LIVE. No STRONG BTTS and no fire scorer on the slate; nothing stale left standing, adjustments are in the scout tiers themselves, analyst estimates not re-run.",
   "PHI: pipeline QB J. Milton → verified starter Tanner McKee.",
   "CLE: pipeline QB D. Watson → verified starter Shedeur Sanders.",
   "MIA: pipeline QB K. McCord → verified starter Malik Willis.",
@@ -11034,16 +11727,106 @@
  },
  "injuryWatch": {
   "date": "2026-12-30",
-  "sports": {},
-  "updatedAt": null
+  "sports": {
+   "soccer": {
+    "label": "Soccer",
+    "rows": [
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Chelsea win LEAN; Joao Pedro 30-35% scorer only if he starts; Welbeck (0 league goals in 15) not carded; Rogers/Palmer carry scorer reads.",
+      "answer": "Official XI ~2:15 PM ET",
+      "changed": "Chelsea win capped LEAN not STRONG; win-by-2 only if he starts; scorer read conditional",
+      "detail": "Hat-trick at Coventry Dec 27 on first start in 2+ months, limped off, scan; Alonso coy, some reports say set to miss; Welbeck (0 league goals) starts if out",
+      "game": "Ipswich Town vs Chelsea 3:15 PM ET",
+      "player": "Joao Pedro",
+      "status": "Big doubt — knee",
+      "team": "Chelsea"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Villa LEAN (weak); Isak 25-30% (goalless in 7); Gakpo/Barcola reads conditional on fitness.",
+      "answer": "Official XI ~2:15 PM ET",
+      "changed": "Villa win LEAN (weak) vs pick'em market; BTTS only LEAN YES (weak) vs market 1.40",
+      "detail": "Sickness bug through camp, Kerkez suspended, Bradley/Ekitike/Endo out long-term; scale reports conflict (nine in doubt vs fourteen affected, latter unverified)",
+      "game": "Aston Villa vs Liverpool 3:15 PM ET",
+      "player": "Liverpool illness list (van Dijk/Gravenberch/Barcola/Gakpo)",
+      "status": "Doubts — illness/knee/heel",
+      "team": "Liverpool"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Conditional scorer read; Villa LEAN (weak) does not depend on him starting.",
+      "answer": "Official XI ~2:15 PM ET",
+      "changed": "Scorer read 35-40% only if he starts; Jackson carries Villa attack",
+      "detail": "8 league goals in 668 minutes, missed Boxing Day; Emery to check; some lists omit him entirely",
+      "game": "Aston Villa vs Liverpool 3:15 PM ET",
+      "player": "Alysson",
+      "status": "Doubt — personal reasons",
+      "team": "Aston Villa"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Saka not carded; Havertz/Odegaard carry scorer reads.",
+      "answer": "Official XI ~1:30 PM ET",
+      "changed": "Not carded; Arsenal win STRONG stands without him, margin LEAN (weak)",
+      "detail": "Out since October (thigh); most previews expect Arteta not to risk him at Fulham",
+      "game": "Fulham vs Arsenal 2:30 PM ET",
+      "player": "Bukayo Saka",
+      "status": "Doubt — small chance",
+      "team": "Arsenal"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Brentford LEAN; Rudoni scorer read only if he starts; Brentford three straight away clean sheets drive BTTS-No lean.",
+      "answer": "Official XI ~1:30 PM ET",
+      "changed": "Brentford win LEAN; BTTS LEAN NO against market",
+      "detail": "Top scorer (4, pens) unused sub vs Chelsea, late decision; Awoniyi out to February, Wright out; Kelleher back for Brentford",
+      "game": "Coventry City vs Brentford 2:30 PM ET",
+      "player": "Jack Rudoni + Coventry strikers",
+      "status": "Doubt — shoulder",
+      "team": "Coventry City"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: No moneyline card; Henderson GK saves HIGH; Evanilson/Tavernier 25-30% (no December goals).",
+      "answer": "Final for tonight; striker selection at XI ~1:30 PM ET",
+      "changed": "No side carded, COIN FLIP; draw LIVE; BTTS LEAN YES not STRONG",
+      "detail": "Mateta 5 goals in 8 apps, some weeks; Sarr groin; Bournemouth Truffert suspended (started all 17)",
+      "game": "Crystal Palace vs Bournemouth 2:30 PM ET",
+      "player": "Jean-Philippe Mateta / Ismaila Sarr",
+      "status": "Out — hamstring/groin",
+      "team": "Crystal Palace"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: United LEAN (weak) ceiling; Bruno 35-40% headline; Sunderland scorer reads capped.",
+      "answer": "Official XIs ~1:30 PM ET",
+      "changed": "United win LEAN (weak) vs short price; BTTS LEAN YES not STRONG",
+      "detail": "United: Sesko/Baleba/Ugarte/Yoro out, Cunha/Mount missed Tuesday training. Sunderland: Angulo suspended, Brobbey out, Le Fee knee doubt",
+      "game": "Manchester United vs Sunderland 2:30 PM ET",
+      "player": "Cunha / Mount (Man Utd); Angulo / Brobbey / Le Fee (Sunderland)",
+      "status": "Doubts / suspended / out",
+      "team": "Man Utd / Sunderland"
+     }
+    ]
+   }
+  },
+  "updatedAt": "2026-12-30T05:05:00-05:00"
  },
  "insurance": null,
  "lab": [],
  "meta": {
-  "buildNumber": 1053,
+  "buildNumber": 1059,
+  "dynamicAdjustments": {
+   "applied": [
+    "downgrade:Joao Pedro (Chelsea) knee doubt (injuryWatch)",
+    "annotate:Liverpool illness list + Kerkez suspended (injuryWatch)",
+    "annotate:Alysson (Aston Villa) doubt (injuryWatch)",
+    "annotate:Bukayo Saka (Arsenal) unconfirmed return (injuryWatch)",
+    "annotate:Coventry strikers out + Rudoni doubt; Kelleher back (Brentford) (injuryWatch)",
+    "annotate:Mateta/Sarr (Palace) out; Truffert (Bournemouth) suspended (injuryWatch)",
+    "annotate:Man Utd absentee list + Sunderland attack depleted (injuryWatch)"
+   ],
+   "date": "2026-12-30",
+   "summary": "Dec 30 5:05AM ET soccer scout injury pass (Premier League MW18, 7 games): Joao Pedro (Chelsea, 8 goals in 8) big knee doubt leaning out after Dec 27 hat-trick — Chelsea win capped LEAN not STRONG, win-by-2 LEAN (weak) only if he starts, Welbeck (0 league goals) not carded as scorer. Liverpool sickness bug (van Dijk/Gravenberch/Barcola/Gakpo doubts, Kerkez suspended) + Alysson (Villa, 8 goals) personal-reasons doubt — Villa win LEAN (weak) vs pick'em market, Alysson scorer read conditional on starting, BTTS only LEAN YES (weak) vs market 1.40. Saka unconfirmed (small chance, expected not risked) — Arsenal win STRONG stands without him, margin LEAN (weak). Coventry Awoniyi out to Feb + Wright out + Rudoni (top scorer/pens) shoulder doubt, Kelleher back for Brentford — Brentford LEAN, BTTS LEAN NO against market. Palace Mateta/Sarr out, Bournemouth Truffert suspended — no side carded, draw LIVE. Man Utd long absentee list (Sesko/Baleba/Ugarte/Yoro out, Cunha/Mount doubts) + Sunderland Angulo suspended/Brobbey out/Le Fee doubt — United LEAN (weak) vs short market price, BTTS LEAN YES not STRONG. Forest knee trio (Cunha/Schlager/Munoz) doubts with conflicting status — Newcastle LEAN (weak), draw LIVE. No STRONG BTTS and no fire scorer on the slate; nothing stale left standing, adjustments are in the scout tiers themselves, analyst estimates not re-run.",
+   "updatedAt": "2026-12-30T05:05:00-05:00"
+  },
   "labRows": 0,
   "qualifying": "0 of 0",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "College Action updated — 8 high-conviction college games today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-27) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 1 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -14054,7 +14837,7 @@
     "meta": {
      "date": "2026-12-29",
      "gamesFinal": 482,
-     "generated": "2026-12-30T06:33:16",
+     "generated": "2026-12-30T10:32:37",
      "note": "Season first-basket history from ESPN play-by-play (482 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -17093,6 +17876,12 @@
  "q1ReceptionBoard": null,
  "reportCards": {
   "cards": [
+   {
+    "date": "2026-12-29",
+    "label": "Dec 29, 2026",
+    "path": "report-cards/2026-12-29.html",
+    "title": "Smackers Report Card — Dec 29, 2026"
+   },
    {
     "date": "2026-12-28",
     "label": "Dec 28, 2026",
@@ -23940,391 +24729,513 @@
  "soccer": {
   "assists": [
    {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "note": "6 league assists, joint-2nd in the division",
-    "players": "De Cuyper",
-    "team": "Brighton"
+    "game": "Aston Villa vs Liverpool",
+    "note": "8 league assists, division leader",
+    "players": "Johan Manzambi",
+    "team": "Aston Villa"
    },
    {
-    "game": "Everton vs Manchester City",
-    "note": "6 league assists from defence",
-    "players": "Gvardiol",
-    "team": "Man City"
+    "game": "Fulham vs Arsenal",
+    "note": "6",
+    "players": "Declan Rice",
+    "team": "Arsenal"
    },
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "5 assists",
-    "players": "Schjelderup",
-    "team": "Benfica"
+    "game": "Aston Villa vs Liverpool",
+    "note": "6",
+    "players": "Florian Wirtz",
+    "team": "Liverpool"
    },
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "5 assists to go with the goals",
-    "players": "Pavlidis",
-    "team": "Benfica"
+    "game": "Fulham vs Arsenal",
+    "note": "5",
+    "players": "Ben White",
+    "team": "Arsenal"
    },
    {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "note": "4 assists each",
-    "players": "Kudus / Robertson",
-    "team": "Tottenham"
+    "game": "Aston Villa vs Liverpool",
+    "note": "5",
+    "players": "John McGinn",
+    "team": "Aston Villa"
    },
    {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "note": "4 each",
-    "players": "Groß / Gómez",
-    "team": "Brighton"
+    "game": "Ipswich Town vs Chelsea",
+    "note": "5",
+    "players": "Pedro Neto",
+    "team": "Chelsea"
    },
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "4 each",
-    "players": "Catamo / Fresneda",
-    "team": "Sporting"
+    "game": "Manchester United vs Sunderland",
+    "note": "5",
+    "players": "Bruno Fernandes",
+    "team": "Manchester United"
+   },
+   {
+    "game": "Crystal Palace vs AFC Bournemouth",
+    "note": "5",
+    "players": "Evanilson",
+    "team": "Bournemouth"
+   },
+   {
+    "game": "Manchester United vs Sunderland",
+    "note": "4",
+    "players": "Trai Hume",
+    "team": "Sunderland"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "note": "4",
+    "players": "Morgan Gibbs-White",
+    "team": "Nottingham Forest"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "note": "4",
+    "players": "Jacob Murphy",
+    "team": "Newcastle United"
+   },
+   {
+    "game": "Coventry City vs Brentford",
+    "note": "4",
+    "players": "Jaidon Anthony",
+    "team": "Brentford"
+   },
+   {
+    "game": "Crystal Palace vs AFC Bournemouth",
+    "note": "4). Assists LEAN at best, never standalone. (Assist counts are league-stat definition; FPL counts run higher for several names — see verification notes.",
+    "players": "Daichi Kamada",
+    "team": "Crystal Palace"
    }
   ],
   "bttsAll": [
    {
-    "game": "Casa Pia vs FC Famalicão",
+    "game": "Coventry City vs Brentford",
     "inPlay": false,
-    "note": "LEAN NO (weak) — Casa Pia's BTTS 4/5 is built away from home; at home they have 2 goals in 7 and blanked in 5 of 7. Famalicão scoring is the live leg; Casa Pia's is the problem. Market BTTS Yes ~1.78 is the disagreement to note.",
+    "note": "LEAN NO — **desk against the market** (BTTS Yes ~1.58). Brentford's three straight away clean sheets and Coventry missing Awoniyi/Wright with Rudoni doubtful outweigh Coventry's home scoring. Counterweight: Coventry scored in 4/5 and BTTS is 3/5 both sides.",
     "tier": "LEAN NO"
    },
    {
-    "game": "Hull City vs Leeds United",
+    "game": "Crystal Palace vs AFC Bournemouth",
     "inPlay": false,
-    "note": "LEAN NO — Leeds BTTS 1/5 and blanked in 5 of last 6 away; Hull's home scoring was McBurnie-led and he is out. Market near coin-flip, slight No — desk with the No.",
-    "tier": "LEAN NO"
-   },
-   {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "inPlay": false,
-    "note": "LEAN NO — Brighton BTTS 1/5 in the league L5 with 4 clean sheets; Spurs scored 4 in 5. Counterweight: Spurs' home BTTS and Brighton's 15 away goals keep it LEAN, not stronger.",
-    "tier": "LEAN NO"
-   },
-   {
-    "game": "Everton vs Manchester City",
-    "inPlay": false,
-    "note": "**STRONG BTTS** — both league L5s BTTS 4/5; Everton conceded in 8 straight league games, City 1 clean sheet in 11 and none away since Oct 11; City scored in 12 straight all competitions. Rotation is the only counterweight.",
-    "tier": "STRONG"
-   },
-   {
-    "game": "Benfica vs Sporting CP",
-    "inPlay": false,
-    "note": "LEAN YES — Benfica conceded in their last 2 league games and score freely; Sporting scored in 4/5. Blocked from STRONG by Sporting's away clean sheets (4 in last 5 away all comps) and a derby sample where BTTS history is mixed by window.",
+    "note": "LEAN YES — Palace BTTS 5/5, scored 5/5, 0 clean sheets in 5, league-worst defence. Blocked from STRONG by Bournemouth scoring in only 2/5 (2 December league goals, neither from their top scorers).",
     "tier": "LEAN YES"
-   }
-  ],
-  "bttsBoard": [
+   },
    {
-    "game": "Everton–Manchester City",
-    "note": "BTTS 4/5 in both league L5s; Everton 0 clean sheets in the L5 and conceded in 8 straight league games; City 1 clean sheet in 11 league games, none away since Oct 11, scored in 12 straight all competitions. Market BTTS Yes implied ~58% agrees. The only counterweight is rotation thinning City's attack — and Everton's own scoring (Barry has 7 of their 18 league goals) — neither blocks STRONG.",
-    "tier": "STRONG"
+    "game": "Fulham vs Arsenal",
+    "inPlay": false,
+    "note": "LEAN NO — Fulham scored in 2/5 and blanked in 3 straight (0–9). Counterweight is real: Arsenal BTTS 5/5 with no clean sheet in L5, and Fulham get Robinson/Charles back. Market BTTS Yes ~1.91–2.02 — desk below it, not by much.",
+    "tier": "LEAN NO"
+   },
+   {
+    "game": "Manchester United vs Sunderland",
+    "inPlay": false,
+    "note": "LEAN YES — both scored in 5/5, United BTTS 4/5 and concede freely at home. Blocked from STRONG by Sunderland's absentees (Angulo suspended, Brobbey out, Le Fée doubtful) and their back-to-back away clean sheets cutting both ways.",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "inPlay": false,
+    "note": "LEAN YES — both BTTS 3/5, Newcastle home BTTS 6/9, Forest away BTTS 6/9, BTTS in 4 of last 5 H2H meetings per previews. Forest scored in only 3/5 blocks anything stronger.",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "Aston Villa vs Liverpool",
+    "inPlay": false,
+    "note": "LEAN YES (weak) — Villa scored in 5/5 and this fixture's history is goals, but Villa's 3 clean sheets in 5 and Liverpool scoring in only 3/5 block STRONG. Market BTTS Yes ~1.40 is far stronger than the desk.",
+    "tier": "LEAN YES"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "inPlay": false,
+    "note": "LEAN NO — Ipswich scored in 1/5, blanked in 3 straight, 56% of their goals come away from home. Market BTTS Yes 1.67–1.82 disagrees; Chelsea's 1 clean sheet in L5 is the counterweight.",
+    "tier": "LEAN NO"
    }
   ],
-  "date": "2026-12-29",
+  "bttsBoard": [],
+  "date": "2026-12-30",
   "draws": [
    {
-    "game": "Casa Pia vs FC Famalicão",
-    "note": "Draw LIVE — most likely scoreline 1-1, then 0-1. Casa Pia drawn 4 of their league L5; last two Famalicão visits here both 1-1.",
-    "score": "1-1, then 0-1",
+    "game": "Coventry City vs Brentford",
+    "note": "Draw secondary — most likely scoreline split: 1–1 (models) vs 0–2 (editorial). Coventry have no home draws all season; Brentford draw constantly. Not flagged LIVE.",
+    "score": "split: 1–1 (models) vs 0–2 (editorial)",
     "status": "live"
    },
    {
-    "game": "Hull City vs Leeds United",
-    "note": "Draw LIVE — most likely scoreline 1-1 (TNT, Sports Mole, XSports all modal 1-1), then 0-1 / 0-0. Last two meetings in Hull drawn, including 3-3 in Jan 2025.",
-    "score": "1-1 (TNT, Sports Mole, XSports all modal 1-1), then 0-1 / 0-0",
+    "game": "Crystal Palace vs AFC Bournemouth",
+    "note": "Draw LIVE — most likely scoreline 1–1 (models ~12%), then 1–2. Palace drawn 3 of L5; Bournemouth winless in December; recent H2H includes 3–3 here in Oct 2025 and Bournemouth unbeaten in last 6 league meetings.",
+    "score": "1–1 (models ~12%), then 1–2",
     "status": "live"
    },
    {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "note": "Draw LIVE — most likely scoreline 1-1, then 0-1. Last meeting here finished 2-2 (Apr 2026, 95' equaliser); Brighton won 4-1 here in May 2025.",
-    "score": "1-1, then 0-1",
+    "game": "Fulham vs Arsenal",
+    "note": "Draw secondary — most likely scoreline 0–1 (models ~13%), then 0–2 / 1–1 / 1–2. Fulham have won 1 of last 16 vs Arsenal (Dec 2023, here); Arsenal won 6 of last 8 visits.",
+    "score": "0–1 (models ~13%), then 0–2 / 1–1 / 1–2",
     "status": "live"
    },
    {
-    "game": "Everton vs Manchester City",
-    "note": "Draw secondary — 2 of the last 4 meetings drawn (incl. 3-3 in May 2026 after Everton led 3-1); most likely scoreline Everton 1-2 Man City.",
-    "score": "Everton 1-2 Man City",
+    "game": "Manchester United vs Sunderland",
+    "note": "Draw secondary — most likely scoreline 2–1 (models/previews) with 1–1 close; one preview calls 0–0. United unbeaten in last 4 meetings; Sunderland's only PL win at Old Trafford was May 2014.",
+    "score": "2–1 (models/previews) with 1–1 close; one preview calls 0–0",
     "status": "live"
    },
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "Draw live as secondary shape — 1-1 at the Luz in each of the last two league derbies there (Dec 2025, May 2025); most likely scoreline Benfica 2-1 Sporting.",
-    "score": "Benfica 2-1 Sporting",
+    "game": "Newcastle United vs Nottingham Forest",
+    "note": "Draw LIVE — most likely scoreline 1–1 (models ~12–13%), then 1–0 / 2–1. Forest drawn 6 of 17 and 3 of L5; Newcastle won 1 of last 6 at home. Last meeting 1–1 (May 2026); Newcastle won 6 of last 8 meetings overall.",
+    "score": "1–1 (models ~12–13%), then 1–0 / 2–1",
+    "status": "live"
+   },
+   {
+    "game": "Aston Villa vs Liverpool",
+    "note": "Draw secondary — most likely scoreline 1–1 (models ~10–12%), then 2–1 Villa. Villa drawn 7 of 17; last meeting Villa 4–2 Liverpool (May 2026), Villa's only win in last 8 meetings. Not flagged LIVE on Villa's scoring run.",
+    "score": "1–1 (models ~10–12%), then 2–1 Villa",
+    "status": "live"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "note": "Draw secondary — most likely scoreline 1–2 Chelsea (models/previews ~10%), 1–1 close second, then 0–2 / 0–1. H2H caution: Ipswich won this exact fixture Dec 30, 2024 and drew 2–2 at Chelsea in Apr 2025; Chelsea winless in last 6 top-flight visits to Portman Road.",
+    "score": "1–2 Chelsea (models/previews ~10%), 1–1 close second, then 0–2 / 0–1",
     "status": "live"
    }
   ],
-  "fireBtts": [
-   "Everton–Manchester City"
-  ],
+  "fireBtts": [],
   "fireGk": [
    {
-    "game": "Everton vs Manchester City",
+    "game": "Ipswich Town vs Chelsea",
     "level": "HIGH",
-    "player": "Jordan Pickford",
-    "team": "Everton"
+    "player": "Christian Walton",
+    "team": "Ipswich Town"
    },
    {
-    "game": "Benfica vs Sporting CP",
+    "game": "Crystal Palace vs AFC Bournemouth",
     "level": "HIGH",
-    "player": "Kaique Pereira",
-    "team": "Sporting"
-   }
-  ],
-  "fireScorers": [
-   {
-    "est": "~50–55%",
-    "game": "Benfica vs Sporting CP",
-    "player": "Vangelis Pavlidis",
-    "team": "Benfica",
-    "tier": "🔥"
+    "player": "Dean Henderson",
+    "team": "Crystal Palace"
    },
    {
-    "est": "~50–55%",
-    "game": "Everton vs Manchester City",
-    "player": "Erling Haaland",
-    "team": "Man City",
-    "tier": "🔥"
+    "game": "Fulham vs Arsenal",
+    "level": "HIGH",
+    "player": "Bernd Leno",
+    "team": "Fulham"
    }
   ],
+  "fireScorers": [],
   "games": [
    {
     "blocks": {
-     "BTTS indicator": "LEAN NO (weak) — Casa Pia's BTTS 4/5 is built away from home; at home they have 2 goals in 7 and blanked in 5 of 7. Famalicão scoring is the live leg; Casa Pia's is the problem. Market BTTS Yes ~1.78 is the disagreement to note.",
-     "Draw watch": "Draw LIVE — most likely scoreline 1-1, then 0-1. Casa Pia drawn 4 of their league L5; last two Famalicão visits here both 1-1.",
-     "First-half goal": "Coin flip — Casa Pia's home games start cagey; Famalicão's away games open up late more than early in this sample.",
-     "Form": "Casa Pia league L5: 0-4-1, GF 5–GA 6 (D 1-1 @ Arouca, L 0-1 vs Nacional, D 2-2 @ Rio Ave, D 1-1 vs Braga, D 1-1 @ Alverca); winless 6 league games, conceded in 7 straight. BTTS 4/5, Over 2.5 1/5, clean sheets 0/5. L10 all comps 2-4-4 (1.0 GF / 1.4 GA per game). Home 0-1-6 (2–17), failed to score in 5 of 7; away 2-4-2 (8–8). Famalicão league L5: 2-1-2, GF 9–GA 11 (L 3-4 vs Porto, D 2-2 @ Moreirense, W 3-1 vs Académico Viseu, L 0-4 @ Benfica, W 1-0 vs Arouca). BTTS 3/5, Over 2.5 3/5, clean sheets 1/5; last 5 away games each produced 3+ goals. L10 all comps 4-2-4. Away 2-3-3 (13–13), no away league win in over 2 months.",
-     "Goalkeeper saves": "Sequeira (Casa Pia) MID — Famalicão's attack vs a home defence conceding ~2.4/game. Carević (Famalicão) LOW — Casa Pia score 0.3/game at home.",
-     "Header": "Casa Pia vs FC Famalicão, 1:45 PM ET. Primeira Liga MD16. Coaches: Filipe Coelho (Casa Pia) vs Ricardo Silva (Famalicão). Venue: most previews say Estádio Municipal de Rio Maior; a minority say Estádio Pina Manique — flagged, verify.",
-     "Injuries / absences": "Casa Pia: no reported absences; GK André Gomes back in the squad after injury but Patrick Sequeira expected to keep the place; Geraldes one booking from a ban. Famalicão OUT: Leny Meyer (muscle); DOUBT: Finn van Breemen (ankle, missed last two). Some model sites list Famalicão with no absences — treated as stale.",
-     "League so far": "Casa Pia 16th, 11 pts (2-5-8, 10–25) — relegation-playoff spot, 1 pt behind 15th. Famalicão 10th, 17 pts (4-5-6, 23–25).",
-     "Script": "The division's worst home side hosts a side that cannot win away. Casa Pia are winless at home (0-1-6, 2–17) yet unbeaten in 6 away; Famalicão are winless in 3 away conceding 2+ in each. Something gives, but the likeliest shape is still cagey: 1-1 modal, 0-1 next.",
-     "Sentiment check": "Previews lean Famalicão narrowly (Sports Mole and WhichBookie both 0-1; models 38–49% Famalicão, draw 27–29%). Trap flagged both ways: Casa Pia's home record invites a Famalicão rout call their away form does not support, and Casa Pia's away resilience does not travel home.",
-     "Style clash": "Coelho's Casa Pia, draw-heavy and goal-shy (10 scored in 15, league-weakest attack), vs Silva's Famalicão, who carry the two best finishers on the pitch (Koutsias 8, Aranda 5) but leak on the road (13–13 away). Key matchup: Koutsias/Aranda vs a home defence that has conceded 17 in 7.",
-     "Top assist candidates": "De Amorim (Famalicão) — 4 assists. Henrique Araújo (Casa Pia) — 2 assists, team-high.",
-     "Top scorer candidates": "Koutsias (Famalicão) 35–40% — 8 league goals (2 pens), started all 15. Aranda (Famalicão) 30–40% — 5 league goals, hat-trick vs Porto on Dec 21. Casa Pia: no scorer above 25% — top league scorer Clua has 2; Livolant scored a penalty at Arouca.",
-     "Totals ladder": "Expected total ~2.3. Over 1.5 LEAN · Over 2.5 AGAINST · Over 3.5 AGAINST. Market: Over 2.5 ~2.03–2.10 (~45–46%) — desk sits below it on Casa Pia's home scoring.",
-     "Win by 2+": "Neither — Famalicão by 2 needs Casa Pia's home collapse (17 conceded in 7) to repeat; their own away leak caps it."
+     "BTTS indicator": "LEAN NO — **desk against the market** (BTTS Yes ~1.58). Brentford's three straight away clean sheets and Coventry missing Awoniyi/Wright with Rudoni doubtful outweigh Coventry's home scoring. Counterweight: Coventry scored in 4/5 and BTTS is 3/5 both sides.",
+     "Draw watch": "Draw secondary — most likely scoreline split: 1–1 (models) vs 0–2 (editorial). Coventry have no home draws all season; Brentford draw constantly. Not flagged LIVE.",
+     "First-half goal": "Coin flip — Coventry home games open up, Brentford away games start controlled.",
+     "Form": "Coventry league L5: 1-1-3, GF 5–GA 13 (W 2–0 vs Ipswich, L 1–3 @ Man Utd, L 0–6 vs Aston Villa, D 1–1 @ Bournemouth, L 1–3 vs Chelsea). BTTS 3/5, Over 2.5 3/5, clean sheets 1/5, scored in 4/5; 1 pt from last 4. L10: 3-1-6, GF 12–GA 23. Home 4-0-5 (13–20). Brentford league L5: 1-3-1, GF 5–GA 6 (D 1–1 vs Arsenal, D 1–1 vs Man City, W 2–0 @ Fulham, L 1–4 vs Newcastle, D 0–0 @ Ipswich). BTTS 3/5, Over 2.5 1/5, clean sheets 2/5, scored in 4/5. L10: 4-4-2, GF 16–GA 9. Away 2-5-1 (12–8), three straight away clean sheets.",
+     "Goalkeeper saves": "Carl Rushworth (Coventry) MID — Brentford's away volume is modest; Rushworth 2.76 saves/game behind the league's worst home defence. Caoimhín Kelleher (Brentford) MID — 3.50 saves/game and 6 clean sheets if he returns as expected; Coventry score at home (13 in 9).",
+     "Header": "Coventry City vs Brentford, 2:30 PM ET, Coventry Building Society Arena. Premier League MW18. Coaches: Frank Lampard (Coventry) vs Keith Andrews (Brentford). First-ever Premier League meeting between the clubs.",
+     "Injuries / absences": "Coventry OUT: Taiwo Awoniyi (ankle, out until February), Haji Wright (thigh/fitness — training, not ready), Josh Eccles (ankle), Luke Woolfenden (knee), Caleb Yirenkyi (suspended, 5th booking). DOUBT: Jack Rudoni (shoulder bone bruising — unused sub vs Chelsea after starting 15 straight; late decision). Brentford OUT: Mathias Jensen (knock — confirmed out \"for a little while\"), Nathan Collins (knee), Aaron Hickey (hamstring), Callum Wilson (hamstring/foot — label conflicts), Rico Henry (hip/quad), Jannik Schuster (ankle/foot). RETURNING: Caoimhín Kelleher available after one-game suspension (Balcombe kept a clean sheet on PL debut at Ipswich); Kristoffer Ajer expected available after illness.",
+     "League so far": "Coventry 16th, 16 pts (5-1-11, 18–37). Brentford 7th, 26 pts (6-8-3, 29–17).",
+     "Script": "The division's leakiest home defence hosts its draw specialists. Coventry have conceded a league-high 20 at home with no home draws (4-0-5) and miss both senior strikers; Brentford arrive off three straight away clean sheets but scored 5 in their league L5. Brentford win LEAN, 0–2 editorial vs 1–1 model modal — the split defines the game.",
+     "Sentiment check": "Brentford win is the near-unanimous preview pick (1.73–1.80); exact-score calls split 0–2 vs 1–1. Trap flagged: the market's goals lean (Over/BTTS odds-on) prices Coventry's home defence and ignores Brentford's away clean-sheet run — if Brentford win, the desk expects it low (0–1 / 0–2).",
+     "Style clash": "Lampard's Coventry, open at home (33 total goals in 9 home games) and forced onto Thomas-Asante (2 league goals) up front, vs Andrews' Brentford, compact away (12–8 in 8, only 3 of 8 away games over 2.5) with spread scoring. Key matchup: Brentford's front line vs a Coventry back three missing Yirenkyi (suspended).",
+     "Top assist candidates": "Anthony (Brentford) — 4 league assists. Ouattara / Thiago (Brentford) — 3 each. Thomas-Asante (Coventry) — 3. Rudoni (Coventry) — 3 if he starts; also first on corners.",
+     "Top scorer candidates": "Lewis-Potter (Brentford) 25–30% — 5 league goals. Thiago (Brentford) 25–30% — 3 league goals, first-choice penalty taker (missed his one attempt this season). Ouattara (Brentford) 25–30% — 3 league goals, scored vs Arsenal and Newcastle this month. Sakamoto (Coventry) 20–25% — 3 league goals. Rudoni (Coventry) only if he starts — 4 league goals incl. 2 penalties, shoulder doubt caps him.",
+     "Totals ladder": "Expected total ~2.6. Over 1.5 LEAN · Over 2.5 COIN FLIP · Over 3.5 AGAINST. Market: Over 2.5 ~1.58–1.65 — desk sits below it on Brentford's away profile (3 of 8 over 2.5, three straight away clean sheets) against Coventry's home openness.",
+     "Win by 2+": "Brentford LEAN (weak) — Coventry's home collapses (0–6 Villa, 1–3 Chelsea this month) vs Brentford's 5 goals in L5."
     },
-    "g": "Casa Pia vs FC Famalicão",
+    "g": "Coventry City vs Brentford",
     "inPlay": false,
     "ladder": {
-     "expected": 2.3,
-     "game": "Casa Pia vs FC Famalicão",
+     "expected": 2.6,
+     "game": "Coventry City vs Brentford",
      "over15": "LEAN",
-     "over25": "AGAINST",
-     "over35": "AGAINST"
-    },
-    "time": "1:45 PM ET",
-    "venue": "Estádio Municipal de Rio Maior (venue conflict flagged)"
-   },
-   {
-    "blocks": {
-     "BTTS indicator": "LEAN NO — Leeds BTTS 1/5 and blanked in 5 of last 6 away; Hull's home scoring was McBurnie-led and he is out. Market near coin-flip, slight No — desk with the No.",
-     "Draw watch": "Draw LIVE — most likely scoreline 1-1 (TNT, Sports Mole, XSports all modal 1-1), then 0-1 / 0-0. Last two meetings in Hull drawn, including 3-3 in Jan 2025.",
-     "First-half goal": "Less likely than not — both venue splits are cagey early; Hull's home draws are built on control.",
-     "Form": "Hull league L5: 2-2-1, GF 7–GA 4 (D 1-1 vs Forest, W 2-0 @ Bournemouth, W 2-0 vs Tottenham, L 1-2 @ Man City, D 1-1 vs Liverpool). BTTS 3/5, Over 2.5 1/5, clean sheets 2/5; scored in 7 straight league games. L10: 4-4-2, GF 15–GA 10. Home 3-6-0 (13–7), 4 clean sheets in 9, only 2 of 9 home games over 2.5. Leeds league L5: 2-1-2, GF 5–GA 5 (L 0-2 @ Man City, W 2-1 vs Ipswich, D 0-0 @ Liverpool, W 3-0 vs Fulham, L 0-2 @ Aston Villa). BTTS 1/5, Over 2.5 2/5, clean sheets 2/5. L10: 5-2-3, GF 13–GA 8. Away 2-3-4 (7–10), failed to score in 5 of last 6 away, only 2 of 9 away games over 2.5, won 1 of last 8 away.",
-     "Goalkeeper saves": "Tzolakis (Hull) MID — Leeds' away volume is low but Hull's reshuffled defence invites shots. Trafford (Leeds) LOW — Hull without McBurnie at home.",
-     "Header": "Hull City vs Leeds United, 2:30 PM ET, MKM Stadium. Premier League MW18. Coaches: Sergej Jakirović (Hull) vs Daniel Farke (Leeds). First-ever top-flight meeting between the clubs.",
-     "Injuries / absences": "Hull SUSPENDED: Brooke Norton-Cuffy, Lucas Gourna-Douath (5 yellows each). OUT: Oli McBurnie (thigh — top scorer, 7 goals, 6 of Hull's 13 home goals), Matt Targett (ankle), Elliot Stroud (calf), Hidemasa Morita (muscle), Tim Iroegbunam (hamstring), Eliot Matazo (knee). DOUBTS with source conflicts: Nobel Mendy (hamstring), Ryan Giles (calf, major doubt), Lewie Coyle (concussion — out per some, doubt per others). Hull may field no recognised fit full-back. Leeds RETURNING: Ethan Ampadu (ban served), Noah Okafor (groin). OUT: Brenden Aaronson (foot), Mateo Joseph (knee). DOUBTS: Gabriel Gudmundsson (adductor), Anton Stach (ribs).",
-     "League so far": "Hull 9th, 25 pts (6-7-4, 23–17). Leeds 6th, 27 pts (7-6-4, 22–14). Both unbeaten at home this season (with Arsenal, the only three).",
-     "Script": "Team news vs venue splits. Hull are unbeaten at home but stripped bare (~11 absentees, top scorer out, two suspensions, possibly no fit full-back); Leeds are healthier (Ampadu and Okafor back) but score ~0.8/game away. The under and the draw are as live as the Leeds win.",
-     "Sentiment check": "Market makes Leeds favourites (1.78–1.92) on Hull's absentee list; TNT's top tip is Under 2.5, with draw and 1-1 also tipped. Trap flagged: the Leeds price assumes an away performance Leeds have rarely produced this season — the under/draw shape is the honest read, the Leeds win only LEAN.",
-     "Style clash": "Jakirović's Hull, compact and draw-heavy at home (6 draws in 9, 13–7), forced into wing-back improvisation, vs Farke's Leeds, who defend well away (3 clean sheets in 9) and funnel everything to Calvert-Lewin. Key matchup: Calvert-Lewin vs a reshuffled Hull back line — if Leeds feed him away from home, which they have not lately.",
-     "Top assist candidates": "Spread thin both sides: Wilson / Gudmundsson / Nmecha / Muharemović / Ampadu (Leeds, 2 each); Thomas / Slater (Hull, 2 each — Thomas's total conflicts 2 vs 3 across providers).",
-     "Top scorer candidates": "Calvert-Lewin (Leeds) 40–45% — 10 league goals, 6 in his last 7 league games, but his last 5 goals all came at Elland Road and he blanked at Villa. Belloumi (Hull) 25–30% — 4 goals, leading available scorer with McBurnie out. Okafor (Leeds) 25–30% if he starts — 4 goals.",
-     "Totals ladder": "Expected total ~2.1. Over 1.5 LEAN · Over 2.5 AGAINST · Over 3.5 AGAINST. Market: Over 2.5 ~2.05–2.14, Under 2.5 ~1.72–1.84 — desk aligned with the under.",
-     "Win by 2+": "Neither above COIN FLIP — Leeds by 2 needs an away attack that has produced 7 in 9; Hull by 2 needs a depleted side to rout a top-6 defence."
-    },
-    "g": "Hull City vs Leeds United",
-    "inPlay": false,
-    "ladder": {
-     "expected": 2.1,
-     "game": "Hull City vs Leeds United",
-     "over15": "LEAN",
-     "over25": "AGAINST",
+     "over25": "COIN FLIP",
      "over35": "AGAINST"
     },
     "time": "2:30 PM ET",
-    "venue": "MKM Stadium, Hull"
+    "venue": "Coventry Building Society Arena, Coventry"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN NO — Brighton BTTS 1/5 in the league L5 with 4 clean sheets; Spurs scored 4 in 5. Counterweight: Spurs' home BTTS and Brighton's 15 away goals keep it LEAN, not stronger.",
-     "Draw watch": "Draw LIVE — most likely scoreline 1-1, then 0-1. Last meeting here finished 2-2 (Apr 2026, 95' equaliser); Brighton won 4-1 here in May 2025.",
-     "First-half goal": "Coin flip — Brighton's recent 4-0s built after the break as much as before it; Spurs start cagey at home.",
-     "Form": "Tottenham league L5: 1-2-2, GF 4–GA 6 (D 1-1 vs Fulham, D 1-1 vs Arsenal, L 0-2 @ Hull, L 1-2 @ Liverpool, W 1-0 vs Bournemouth). BTTS 3/5, Over 2.5 1/5, clean sheets 1/5. L10: 5-2-3, GF 12–GA 7. Home 4-3-2 (12–8), unbeaten in last 6 home league games, only 2 of 9 home games over 2.5. Brighton league L5: 3-2-0, GF 10–GA 1 (D 0-0 @ Bournemouth, D 0-0 @ Forest, W 2-1 vs Everton, W 4-0 vs Ipswich, W 4-0 @ Fulham). BTTS 1/5, Over 2.5 2/5, clean sheets 4/5. L10: 5-2-3, GF 13–GA 6. Away 4-2-3 (15–8), 6 clean sheets in 9 away, 3 of 9 away games over 2.5. Unbeaten 7 in all competitions.",
-     "Goalkeeper saves": "Kinský (Tottenham) MID — Brighton's spread attack, but Spurs concede ~1/game at home. Verbruggen (Brighton) LOW — Spurs' recent scoring (4 in 5) against 6 away clean sheets in 9.",
-     "Header": "Tottenham Hotspur vs Brighton & Hove Albion, 2:30 PM ET, Tottenham Hotspur Stadium. Premier League MW18. Coaches: Roberto De Zerbi (Tottenham — ex-Brighton) vs Fabian Hürzeler (Brighton).",
-     "Injuries / absences": "Tottenham OUT: Xavi Simons (knee/ACL), Wilson Odobert (knee/ACL), Savinho (muscle), Tosin Adarabioyo (calf), Mykhailo Mudryk (ankle/calf). DOUBTS: James Maddison (minutes managed after knee injury — may bench; scored in last two), Omar Marmoush (left out vs Bournemouth; sources conflict — late test vs back in squad, likely bench either way), Destiny Udogie (rotation/fitness). Brighton OUT: Lewis Dunk (hip, captain), Kaoru Mitoma (hamstring — trained, not ready), Evan Ferguson (ankle), Malick Yalcouyé (knee), Zadok Yohanna (thigh). DOUBT: Stefanos Tzimas (fitness). Brighton won 4-0 at Fulham with the same XI despite Dunk's absence — unchanged side likely.",
-     "League so far": "Tottenham 11th, 23 pts (6-5-6, 18–17). Brighton 3rd, 33 pts (10-3-4, 36–11) — best GD (+25), most scored, fewest conceded in the division.",
-     "Script": "The league's best defence-and-attack profile visits a side that cannot score lately but does not lose at home. Brighton (3rd, 36–11) arrive off back-to-back 4-0s with 1 conceded in 5; Spurs have 4 goals in 5 and their top scorer is minutes-managed. Brighton win LEAN, 1-1 modal — the desk's goals read sits against the market.",
-     "Sentiment check": "Brighton slight favourites (2.26–2.55) and the fashionable side; score calls split 1-1 / 0-2 / 1-3. Trap flagged: the market's goals lean prices Brighton's attack and ignores their defence plus Spurs' bluntness — if Brighton win, the desk expects it low (0-1 / 0-2), not in a shootout.",
-     "Style clash": "De Zerbi's Spurs, possession-based but blunt (18 scored in 17), vs Hürzeler's Brighton, spread scoring (Groß 6, Kostoulas 5, Hinshelwood 5, Gómez 4, Ayari 4) behind a defence with 6 clean sheets in 9 away. Key matchup: Kostoulas vs Van Hecke — the ex-Brighton centre-back now anchoring Spurs.",
-     "Top assist candidates": "De Cuyper (Brighton) — 6 league assists. Kudus / Robertson (Tottenham) — 4 each. Groß / Gómez (Brighton) — 4 each.",
-     "Top scorer candidates": "Kostoulas (Brighton) 30–35% — 5 league goals, 39 shots. Groß (Brighton) 30–35% — 6 league goals incl. 2 pens, stand-in captain. Maddison (Tottenham) 30–35% if he starts — 5 goals in 642 minutes, scored in his last two; bench start cuts this materially. Hinshelwood (Brighton) 25–30% — 5 goals from 5 league starts, brace at Fulham. Solanke (Tottenham) 20–25% — 2 league goals.",
-     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN · Over 2.5 AGAINST (weak) · Over 3.5 AGAINST. **Market confrontation:** market leans Over 2.5 (~1.79–1.88) and BTTS Yes (~1.57–1.64); the desk sits ~0.4 goals below on the venue splits (2/9 and 3/9 over 2.5) and Brighton's 1 conceded in 5. TNT's value tip (Under 2.5) sides with the desk.",
-     "Win by 2+": "Brighton COIN FLIP — the 4-0 run vs Spurs' unbeaten home streak; TNT call 0-2, Sports Mole 1-3, most models 1-1."
+     "BTTS indicator": "LEAN YES — Palace BTTS 5/5, scored 5/5, 0 clean sheets in 5, league-worst defence. Blocked from STRONG by Bournemouth scoring in only 2/5 (2 December league goals, neither from their top scorers).",
+     "Draw watch": "Draw LIVE — most likely scoreline 1–1 (models ~12%), then 1–2. Palace drawn 3 of L5; Bournemouth winless in December; recent H2H includes 3–3 here in Oct 2025 and Bournemouth unbeaten in last 6 league meetings.",
+     "First-half goal": "Likely — Palace home games start open (12 scored, 18 conceded in 8).",
+     "Form": "Palace league L5: 1-3-1, GF 9–GA 9 (L 1–2 @ Chelsea, D 3–3 @ Aston Villa, W 2–1 vs Man Utd, D 2–2 @ Sunderland, D 1–1 vs Arsenal). BTTS 5/5, Over 2.5 4/5, clean sheets 0/5, scored in 5/5; unbeaten in 4 league games. Home 2-1-5 (12–18), BTTS in 7 of 8 home games. Bournemouth league L5: 0-2-3, GF 2–GA 8 (D 0–0 vs Brighton, L 0–2 vs Hull, L 1–4 @ Arsenal, D 1–1 vs Coventry, L 0–1 @ Tottenham). BTTS 2/5, Over 2.5 1/5, clean sheets 1/5, scored in 2/5; winless in 7 in all competitions. Away 3-1-4 (12–16). League-only L10 not verified from a single source for either side — flagged, not invented.",
+     "Goalkeeper saves": "Dean Henderson (Crystal Palace) HIGH — 4.83 saves/game is the league's busiest profile, 0 clean sheets in 12 starts; even a goal-shy Bournemouth should test him. Đorđe Petrović (Bournemouth) MID — 2.00 saves/game behind a low-shot defence, but Palace score in bunches at home.",
+     "Header": "Crystal Palace vs AFC Bournemouth, 2:30 PM ET, Selhurst Park. Premier League MW18. Coaches: Thomas Frank (Palace) vs Marco Rose (Bournemouth).",
+     "Injuries / absences": "Palace OUT: Jean-Philippe Mateta (hamstring/thigh — \"some weeks\", 5 goals in 8 apps), Ismaïla Sarr (groin), Quinten Timber (ankle, ~Jan 2), Honest Ahanor (hamstring/thigh), Chadi Riad (knee, long-term). Chilwell (calf) and Doucouré (muscle) out per most sources, 50%/75% in FPL lists — conflict flagged. Bournemouth OUT: Adrien Truffert (suspended — started all 17), Juanlu Sánchez (ankle), Alex Tóth (hamstring). Selection questions both ends: Palace striker Strand Larsen (returned from bench Sunday) vs Nketiah; Bournemouth Evanilson restored vs Kroupi (0 league goals in 10) keeps place.",
+     "League so far": "Crystal Palace 19th, 13 pts (3-4-10, 23–39). Bournemouth 12th, 23 pts (6-5-6, 22–23).",
+     "Script": "Form vs table. Palace (19th) are unbeaten in 4 league games with BTTS in all 5 of their L5 but have lost Mateta and Sarr; Bournemouth (12th) are winless in December league play with 2 goals. The market backs the table; the desk cards the draw and the goals shape instead.",
+     "Sentiment check": "Market Bournemouth ~1.90–2.02 away favourites; previews split 1–1 / 2–2 / 1–2. Trap flagged: backing a side winless in December at even money because of table position, into a home side unbeaten in 4 — the desk takes the draw/goals shape over the favourite.",
+     "Style clash": "Frank's Palace, leaky but live (league-worst 39 conceded, scored in 5/5 L5), vs Rose's Bournemouth, whose two 6-goal scorers (Evanilson, Tavernier) have not scored in December league play. Key matchup: Palace's reshuffled attack vs a Bournemouth back line missing ever-present Truffert (suspended; deputy Soler has ~15 league minutes this season).",
+     "Top assist candidates": "Evanilson (Bournemouth) — 5 league assists, 11 goal involvements. Kamada (Palace) — 4. Pino / Osorio (Palace) — 3 each. Kluivert (Bournemouth) — 3.",
+     "Top scorer candidates": "Evanilson (Bournemouth) 25–30% if he starts — 6 league goals, none in December. Tavernier (Bournemouth) 25–30% — 6 league goals, none in December. Strand Larsen (Palace) 20–25% if he starts — 3 league goals, just back from ankle problem. Pino (Palace) 20–25% — 3 league goals. Mateta (5) out — not carded.",
+     "Totals ladder": "Expected total ~2.7. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market: Over 2.5 ~1.65–1.73 — desk aligned; Palace's home BTTS/Over splits (7/8, 6/8) carry it.",
+     "Win by 2+": "Neither above COIN FLIP — Bournemouth's December attack cannot be trusted to run away; Palace's absentees cap their ceiling."
     },
-    "g": "Tottenham Hotspur vs Brighton & Hove Albion",
+    "g": "Crystal Palace vs AFC Bournemouth",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.7,
+     "game": "Crystal Palace vs AFC Bournemouth",
+     "over15": "STRONG",
+     "over25": "LEAN",
+     "over35": "COIN FLIP"
+    },
+    "time": "2:30 PM ET",
+    "venue": "Selhurst Park, London"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN NO — Fulham scored in 2/5 and blanked in 3 straight (0–9). Counterweight is real: Arsenal BTTS 5/5 with no clean sheet in L5, and Fulham get Robinson/Charles back. Market BTTS Yes ~1.91–2.02 — desk below it, not by much.",
+     "Draw watch": "Draw secondary — most likely scoreline 0–1 (models ~13%), then 0–2 / 1–1 / 1–2. Fulham have won 1 of last 16 vs Arsenal (Dec 2023, here); Arsenal won 6 of last 8 visits.",
+     "First-half goal": "Coin flip — Arsenal control early away; Fulham's drought argues against a fast home start.",
+     "Form": "Fulham league L5: 0-2-3, GF 3–GA 12 (D 1–1 @ Tottenham, D 2–2 @ Everton, L 0–2 vs Brentford, L 0–3 @ Leeds, L 0–4 vs Brighton). BTTS 2/5, Over 2.5 3/5, clean sheets 0/5, scored in 2/5; winless in 9 league games. L10: 1-5-4, GF 8–GA 17. Home 1-2-5 (8–16) — worst home record in the league. Arsenal league L5: 2-3-0, GF 10–GA 6 (D 1–1 @ Brentford, D 1–1 @ Tottenham, W 4–1 vs Bournemouth, W 3–2 vs Man Utd, D 1–1 @ Crystal Palace). BTTS 5/5, Over 2.5 2/5, clean sheets 0/5, scored in 5/5. L10: 5-5-0, GF 18–GA 10. Away 4-4-1 (10–8), unbeaten in 6 away but 4 of those drawn.",
+     "Goalkeeper saves": "Bernd Leno (Fulham) HIGH — Arsenal's volume against the league's worst home side; Leno 47 saves in 17. David Raya (Arsenal) LOW — 36 saves in 17 behind the league's best defence; Fulham blanked in 3 straight.",
+     "Header": "Fulham vs Arsenal, 2:30 PM ET, Craven Cottage. Premier League MW18. Coaches: Álvaro Arbeloa (Fulham) vs Mikel Arteta (Arsenal).",
+     "Injuries / absences": "Fulham RETURNING: Antonee Robinson and Shea Charles from suspension, both expected to start. OUT: Josh King (ankle), Oscar Bobb (groin), Ryan Sessegnon (thigh), Benjamin Lecomte (Achilles, backup GK). Emile Smith Rowe back on the bench Boxing Day, first minutes since October possible. Arsenal: Bukayo Saka out since October (thigh) — \"small chance\" per reports, most previews expect Arteta not to risk him; not confirmed available. Lewis-Skelly omitted at Palace (back injury vs tactical — conflict). Rotation expected: Guimarães and Madueke tipped to return after benching at Palace.",
+     "League so far": "Fulham 18th, 13 pts (2-7-8, 15–27). Arsenal 1st, 38 pts (11-5-1, 29–15) — 3 clear of Man City in the partial-MW18 table, six clear with a win.",
+     "Script": "Top vs the drop zone. Arsenal can go six clear; Fulham are winless in 9, blanked in 3 straight (318-minute drought reported), with the league's worst home record. The only tempering facts are Arsenal's away draws and their BTTS run — win STRONG, margin LEAN (weak), 0–1 / 1–2 shapes.",
+     "Sentiment check": "Arsenal clear favourites (1.48–1.60); Opta's published model 58.2% Arsenal vs ScoreBat 50.3% — model conflict flagged. Human previews 1–2, models modal 0–1. Trap flagged: paying for a rout (win-by-2 / clean sheet) on a side that draws away and concedes lately — the win is the read, not the margin.",
+     "Style clash": "Arbeloa's Fulham, the division's lowest scorers (15 in 17) and short on creativity with Josh King out, vs Arteta's Arsenal, league-best defence season-long (15 conceded) but no clean sheet in their league L5. Key matchup: Havertz (scored in 3 straight) vs a Fulham side that conceded 4 to Brighton at home Boxing Day.",
+     "Top assist candidates": "Rice (Arsenal) — 6 league assists. White (Arsenal) — 5. Ødegaard / Tzolis (Arsenal) — 2 each. Fulham: nobody above 1 league assist in verified lists; Iwobi is their most creative outlet by chances created (29) with King out.",
+     "Top scorer candidates": "Havertz (Arsenal) 40–45% — 7 league goals, scored in 3 straight league apps, 8 goals in his last 12 London-derby starts. Ødegaard (Arsenal) 25–30% — 5 league goals. Muniz (Fulham) 20–25% — 4 league goals, Fulham's only scorer above 2 available. Gyökeres (Arsenal) not carded — 0 league goals in 13 apps despite his history vs Fulham.",
+     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN · Over 2.5 AGAINST (weak) · Over 3.5 AGAINST. Market: Over 2.5 ~1.88–1.95 — desk sits below it on Fulham's blanks and Arsenal's low away totals (10–8 in 9).",
+     "Win by 2+": "Arsenal LEAN (weak) — class gap vs 4 draws in last 6 away and a BTTS 5/5 run."
+    },
+    "g": "Fulham vs Arsenal",
     "inPlay": false,
     "ladder": {
      "expected": 2.4,
-     "game": "Tottenham Hotspur vs Brighton & Hove Albion",
+     "game": "Fulham vs Arsenal",
      "over15": "LEAN",
      "over25": "AGAINST",
      "over35": "AGAINST"
     },
     "time": "2:30 PM ET",
-    "venue": "Tottenham Hotspur Stadium, London"
+    "venue": "Craven Cottage, London"
    },
    {
     "blocks": {
-     "BTTS indicator": "**STRONG BTTS** — both league L5s BTTS 4/5; Everton conceded in 8 straight league games, City 1 clean sheet in 11 and none away since Oct 11; City scored in 12 straight all competitions. Rotation is the only counterweight.",
-     "Draw watch": "Draw secondary — 2 of the last 4 meetings drawn (incl. 3-3 in May 2026 after Everton led 3-1); most likely scoreline Everton 1-2 Man City.",
-     "First-half goal": "Likely — Everton have been 2-0 down in each of their last 3 league games; City score early away.",
-     "Form": "Everton league L5: 0-1-4, GF 5–GA 10 (L 0-2 vs Sunderland, L 1-2 @ Forest, L 1-2 @ Brighton, D 2-2 vs Fulham, L 1-2 @ Aston Villa). BTTS 4/5, Over 2.5 4/5, clean sheets 0/5; winless in 7 league games, 2 pts from last 21, conceded in 8 straight. L10: 2-2-6, GF 10–GA 18. Home 3-3-2 (11–10). Man City league L5: 3-2-0, GF 10–GA 6 (W 2-1 @ Newcastle, W 2-1 vs Hull, D 3-3 vs Chelsea, D 1-1 @ Brentford, W 2-0 vs Leeds). BTTS 4/5, Over 2.5 3/5, clean sheets 1/5; unbeaten in 7 league games, scored 2+ in 7 of last 9 all competitions. L10: 3-4-3, GF 15–GA 15. Away 4-2-2 (15–10), scored in every away game, no away clean sheet since Oct 11.",
-     "Goalkeeper saves": "Pickford (Everton) HIGH 🔥 — City's volume against a side that has allowed 266 shots in 17. Donnarumma/Rulli (Man City) LOW — Everton's thin attack without Grealish, whoever starts.",
-     "Header": "Everton vs Manchester City, 3:15 PM ET, Hill Dickinson Stadium. Premier League MW18. Coaches: David Moyes (Everton) vs Enzo Maresca (Man City). Forecast heavy rain at kickoff (talkSPORT).",
-     "Injuries / absences": "Everton INELIGIBLE: Jack Grealish (on loan from City — cannot face parent club; 0 goals/0 assists in 12 league apps but a creative outlet). OUT: Christian Norgaard (Achilles, long-term). RETURNING: James Garner (suspension served). No fresh update on Hayden Hackney in Dec 27–28 sources though previews project him starting — flag at XI. Man City OUT: Mateo Kovacic (heel, out until mid-January at earliest). ROTATION RISK: Maresca flagged resting players (two games in three days); Haaland (started all 17 league games) not seen in Sunday training footage — start unconfirmed, all previews still project him starting. GK unresolved: Donnarumma (error at Newcastle, 4 errors leading to goals — most in the league) vs Geronimo Rulli (would be his first PL appearance for City) — previews conflict. Cherki and Ndiaye may be recalled.",
-     "League so far": "Everton 14th, 18 pts (4-6-7, 18–25), 5 pts above the drop. Man City 2nd, 34 pts (10-4-3, 34–22), 4 behind Arsenal.",
-     "Script": "A collapsing home side against a title chaser managing congestion. Everton are winless in 7 league games, concede exactly 2 a game, and lose their loan creator to ineligibility; City are unbeaten in 7 league games and in 19 meetings with Everton, but Maresca flagged rotation and Haaland's start is unconfirmed. Goals STRONG, City side LEAN.",
-     "Sentiment check": "Consensus 1-2 City (RotoWire, SI, others); outliers 0-3 (talkSPORT) and 1-1 (one odds-derived model puts 1-1 fractionally ahead of 1-2). Market City ~1.62–1.67 vs Opta model 46.7% City — the widest market/model split on the slate. Trap flagged: paying a short City price into explicit rotation talk; the BTTS/Over shape survives rotation better than the side does.",
-     "Style clash": "Moyes's Everton, the league's smallest senior squad (18 outfielders), funnelled through Barry (7 of 18 league goals), vs Maresca's City, scoring in 12 straight but with 1 clean sheet in 11 league games. Key matchup: Haaland (if he starts) vs a defence that has been 2-0 down in each of its last 3 league games.",
-     "Top assist candidates": "Gvardiol (Man City) — 6 league assists. Doku / Semenyo / Ndiaye (Man City) — 3 each (Ndiaye 4 per one provider — conflict flagged). Everton: Barry leads with 2; nobody above 1 otherwise.",
-     "Top scorer candidates": "Haaland (Man City) ~50–55% 🔥 if he starts — 16 league goals (top scorer, 6 clear), scored in 7 straight, 7 goals in 6 vs Everton, penalty taker. Barry (Everton) 30–35% — 7 league goals, penalty taker, brace in the cup Dec 17. Cherki (Man City) 30–35% — 5 league goals, 3 shots in 9 minutes at Newcastle. Dewsbury-Hall (Everton) 20–25% — 4 league goals.",
-     "Totals ladder": "Expected total ~3.0. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market: Over 2.5 best ~1.65 (one book 1.52 — price conflict across snapshots), implied ~60–62% — desk aligned.",
-     "Win by 2+": "Man City LEAN (weak) — Everton lost 9 of last 10 at home to City conceding 3 in five; City's own conceding run and rotation cap it."
+     "BTTS indicator": "LEAN YES — both scored in 5/5, United BTTS 4/5 and concede freely at home. Blocked from STRONG by Sunderland's absentees (Angulo suspended, Brobbey out, Le Fée doubtful) and their back-to-back away clean sheets cutting both ways.",
+     "Draw watch": "Draw secondary — most likely scoreline 2–1 (models/previews) with 1–1 close; one preview calls 0–0. United unbeaten in last 4 meetings; Sunderland's only PL win at Old Trafford was May 2014.",
+     "First-half goal": "Likely — United home games start open; Sunderland scored early at Everton.",
+     "Form": "Man Utd league L5: 2-0-3, GF 9–GA 8 (L 1–2 @ Newcastle, W 3–1 vs Coventry, L 1–2 @ Crystal Palace, L 2–3 @ Arsenal, W 2–0 vs Forest). BTTS 4/5, Over 2.5 4/5, clean sheets 1/5, scored in 5/5. Home 3-2-3 (15–16); away 0-3-6 — only side without an away win. Full L10 not verified in one consistent source — flagged. Sunderland league L5: 2-2-1, GF 8–GA 6 (L 1–2 @ Liverpool, W 1–0 @ Newcastle, D 2–2 vs Forest, D 2–2 vs Crystal Palace, W 2–0 @ Everton). BTTS 3/5, Over 2.5 3/5, clean sheets 2/5, scored in 5/5; unbeaten in 4. L10: 3-4-3, GF 10–GA 11. Away 2-2-5 (10–15), clean sheets in last 2 away. Sunderland have ~25 hours' extra rest.",
+     "Goalkeeper saves": "Senne Lammens (Manchester United) MID — 56 saves in 17, 1 clean sheet; Sunderland's depleted attack caps the volume. Robin Roefs (Sunderland) MID — 43 saves, 6 clean sheets, shutouts in last 2 away; United's home shot volume keeps him busy.",
+     "Header": "Manchester United vs Sunderland, 2:30 PM ET, Old Trafford. Premier League MW18. Coaches: Mauricio Pochettino (Man Utd) vs Régis Le Bris (Sunderland).",
+     "Injuries / absences": "Man Utd OUT: Manuel Ugarte (knee, long-term), Benjamin Šeško (shin, late Jan), Carlos Baleba (hamstring, late Jan), Leny Yoro (hamstring, weeks); Matthijs de Ligt effectively out (25% in FPL lists). DOUBTS: Matheus Cunha (small injury + virus, missed Forest and Tuesday training), Mason Mount (discomfort vs Forest, missed Tuesday training — yet in some predicted XIs, conflict), Joshua Zirkzee (illness). Lisandro Martínez back in training, start unconfirmed. Sunderland SUSPENDED: Nilson Angulo (5th booking at Everton, where he scored). OUT: Granit Xhaka (calf setback), Brian Brobbey (thigh/hamstring, 3 goals), Chemsdine Talbi, Alan Browne. DOUBTS: Enzo Le Fée (knee, 50%), Chris Rigg (fatigue), Omar Alderete (illness), Thomas Meunier (muscle). RETURNING: Wilson Isidor ready to start per Le Bris; Dan Ballard back in squad.",
+     "League so far": "Manchester United 17th, 14 pts (3-5-9, 23–35) — bottom at Christmas, climbed with Sunday's win. Sunderland 15th, 17 pts (4-5-8, 16–25).",
+     "Script": "17th hosts 15th and the market prices United like a top-six side (1.57–1.62). United's home games are high-event (15–16 in 8) and Bruno is carrying them; Sunderland are unbeaten in 4, compact, with clean sheets in their last 2 away but a stripped attack. United LEAN (weak) at best — the price is the trap.",
+     "Sentiment check": "Market United 1.57–1.62 (~62%) vs Opta published model 50.2% — the widest market/model split on the slate, flagged. Trap flagged: the short price assumes Sunday's clean sheet is a turning point for a side that was bottom at Christmas, against a compact away side with extra rest. LEAN (weak) is the ceiling.",
+     "Style clash": "Pochettino's United, attacking uptick (16 shots, 2.54 xG at Arsenal) behind a defence that kept its first clean sheet of the season Sunday, vs Le Bris's Sunderland, back-five counter-attackers comfortable away. Key matchup: Bruno Fernandes vs a Sunderland midfield missing Xhaka (calf) and possibly Le Fée (knee).",
+     "Top assist candidates": "Bruno Fernandes (Man Utd) — 5 league assists. Hume (Sunderland) — 4, chief creator. Rashford (Man Utd) — 2.",
+     "Top scorer candidates": "Bruno Fernandes (Man Utd) 35–40% — 7 league goals (3 penalties, clear taker), 5 assists, brace at Arsenal. Mbeumo (Man Utd) 25–30% — 5 league goals. Rashford (Man Utd) 25–30% — first United goal since Dec 2024 on Sunday, goal involvement in 3 straight. Isidor (Sunderland) 20–25% — 3 league goals, expected to lead the line. Le Fée (Sunderland) only if fit — all 3 of his goals are penalties.",
+     "Totals ladder": "Expected total ~2.7. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market: Over 2.5 ~1.64–1.70 — desk aligned on United's home event rate (31 total goals in 8 home games).",
+     "Win by 2+": "Neither above COIN FLIP — United have 3 league wins all season; Sunderland have not lost by 2 in their L5."
     },
-    "g": "Everton vs Manchester City",
+    "g": "Manchester United vs Sunderland",
     "inPlay": false,
     "ladder": {
-     "expected": 3.0,
-     "game": "Everton vs Manchester City",
+     "expected": 2.7,
+     "game": "Manchester United vs Sunderland",
+     "over15": "STRONG",
+     "over25": "LEAN",
+     "over35": "COIN FLIP"
+    },
+    "time": "2:30 PM ET",
+    "venue": "Old Trafford, Manchester"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN YES — both BTTS 3/5, Newcastle home BTTS 6/9, Forest away BTTS 6/9, BTTS in 4 of last 5 H2H meetings per previews. Forest scored in only 3/5 blocks anything stronger.",
+     "Draw watch": "Draw LIVE — most likely scoreline 1–1 (models ~12–13%), then 1–0 / 2–1. Forest drawn 6 of 17 and 3 of L5; Newcastle won 1 of last 6 at home. Last meeting 1–1 (May 2026); Newcastle won 6 of last 8 meetings overall.",
+     "First-half goal": "Coin flip — Newcastle start fast at home in bursts; Forest's away games build slowly.",
+     "Form": "Newcastle league L5: 3-0-2, GF 10–GA 5 (W 2–1 vs Man Utd, L 0–1 vs Sunderland, W 3–0 @ Ipswich, W 4–1 @ Brentford, L 1–2 vs Man City). BTTS 3/5, Over 2.5 4/5, clean sheets 1/5, scored in 4/5. Home 2-3-4 (11–13), won 1 of last 6 home league games, home BTTS 6/9 and Over 2.5 6/9. Full L10 not verified consistently — flagged. Forest league L5: 1-3-1, GF 5–GA 6 (D 1–1 @ Hull, D 0–0 vs Brighton, D 2–2 @ Sunderland, W 2–1 vs Everton, L 0–2 @ Man Utd). BTTS 3/5, Over 2.5 2/5, clean sheets 1/5, scored in 3/5; five-match unbeaten run ended at Old Trafford. L10: 3-4-3, GF 12–GA 12. Away 1-4-4 (9–16), away BTTS 6/9. Newcastle have ~20 hours' extra rest; Forest play back-to-back away.",
+     "Goalkeeper saves": "Lukáš Horníček (Newcastle United) MID — 57 saves in 17, league-best goals-prevented in Dec 19 snapshot; Forest's away volume is modest. Matz Sels (Nottingham Forest) MID — 36 saves in 17, low volume, 2 clean sheets; Newcastle's home scoring (11 in 9) is the cap.",
+     "Header": "Newcastle United vs Nottingham Forest, 2:30 PM ET, St James' Park. Premier League MW18. Coaches: Matthias Jaissle (Newcastle) vs Oliver Glasner (Forest).",
+     "Injuries / absences": "Newcastle OUT: Tino Livramento (hamstring, close but too soon), Ewen Jaouen (backup GK). DOUBTS: Malick Thiaw (head cut vs City, forced off — Jaissle hopeful), Joelinton (same collision — listed doubt in some lists, expected starter in previews, also hinted as a rest candidate; conflict flagged). Yoane Wissa back from a one-match ban, Fernandez-Pardo expected to keep the striker spot. Forest OUT: Chris Wood (hamstring, ~Jan 5), Nicolò Savona (knee). DOUBTS with conflicts: Jair Cunha, Xaver Schlager, Daniel Muñoz all took knee knocks at Old Trafford — 75% in some lists, Cunha listed OUT in others, all three in some predicted XIs; Glasner ruled none out. Nicolás Domínguez available after ~10 weeks out.",
+     "League so far": "Newcastle 25 pts (7-4-6, 26–23) — 10th after MW17, 9th in partial-MW18 tables. Forest 18 pts (4-6-7, 17–23) — 13th after MW17, 14th in partial tables. Positions move on Tuesday's results; points/records unchanged.",
+     "Script": "The league's best away side cannot win at home. Newcastle (25 pts) are 2-3-4 at St James' Park; Forest (18 pts) draw constantly and arrive with three knee-knock doubts. Newcastle LEAN (weak) on form, rest and Barnes — 1–1 modal keeps the draw LIVE.",
+     "Sentiment check": "Newcastle favourites 2.05–2.17, model consensus ~46–47% Newcastle — desk aligned at LEAN (weak). One outlier model makes Forest slight favourites with a 3.34 total — flagged, not blended. Trap flagged: treating Newcastle's away form as home form.",
+     "Style clash": "Jaissle's Newcastle, Barnes-led (8 goals, 31% of their scoring) and stronger on the road (5-1-2 away), vs Glasner's Forest, back-three and Gibbs-White/Delap-led, resilient but goal-light away (9 in 9). Key matchup: Barnes vs a Forest right side where Muñoz (2 assists) is a knee doubt.",
+     "Top assist candidates": "Murphy (Newcastle) — 4 league assists. Gibbs-White (Forest) — 4, team-high 47 key passes. Barnes (Newcastle) — 3 (4 in FPL count). Muñoz / Schlager (Forest) — 2 each, both doubts.",
+     "Top scorer candidates": "Barnes (Newcastle) 35–40% — 8 league goals, team-high chances created. Delap (Forest) 25–30% — 5 league goals, scored vs Everton Dec 20. Ndoye (Forest) 20–25% — 4 league goals. Gibbs-White (Forest) 20–25% — 3 league goals incl. 2 penalties (2/2, verified taker). Fernandez-Pardo (Newcastle) 20–25% — 3 league goals in 10 apps.",
+     "Totals ladder": "Expected total ~2.6. Over 1.5 LEAN · Over 2.5 COIN FLIP · Over 3.5 AGAINST. Market: Over 2.5 ~1.80–1.91 — desk in line; venue BTTS splits (6/9, 6/9) support goals, Forest's 5 in L5 temper the rung.",
+     "Win by 2+": "Neither above COIN FLIP — Newcastle's home record and Forest's draw habit argue against a margin either way."
+    },
+    "g": "Newcastle United vs Nottingham Forest",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.6,
+     "game": "Newcastle United vs Nottingham Forest",
+     "over15": "LEAN",
+     "over25": "COIN FLIP",
+     "over35": "AGAINST"
+    },
+    "time": "2:30 PM ET",
+    "venue": "St James' Park, Newcastle"
+   },
+   {
+    "blocks": {
+     "BTTS indicator": "LEAN YES (weak) — Villa scored in 5/5 and this fixture's history is goals, but Villa's 3 clean sheets in 5 and Liverpool scoring in only 3/5 block STRONG. Market BTTS Yes ~1.40 is far stronger than the desk.",
+     "Draw watch": "Draw secondary — most likely scoreline 1–1 (models ~10–12%), then 2–1 Villa. Villa drawn 7 of 17; last meeting Villa 4–2 Liverpool (May 2026), Villa's only win in last 8 meetings. Not flagged LIVE on Villa's scoring run.",
+     "First-half goal": "Likely — Villa start fast at home; Liverpool's chance creation is not the problem, finishing is.",
+     "Form": "Villa league L5: 4-1-0, GF 15–GA 4 (W 2–1 vs Everton, D 3–3 vs Crystal Palace, W 6–0 @ Coventry, W 2–0 @ Chelsea, W 2–0 vs Leeds). BTTS 2/5, Over 2.5 3/5, clean sheets 3/5, scored in 5/5; unbeaten in 13 league games, three straight wins and clean sheets. L10: 5-5-0, GF 24–GA 12. Home 3-4-2 (13–11) — attack stronger away (18 in 8). Liverpool league L5: 2-2-1, GF 5–GA 6 (W 2–1 vs Sunderland, L 0–3 @ Chelsea, D 0–0 vs Leeds, W 2–1 vs Tottenham, D 1–1 @ Hull). BTTS 3/5, Over 2.5 3/5, clean sheets 1/5, scored in 3/5. L10: 5-3-2, GF 15–GA 9. Away 4-3-1 (12–9); last two away: 0–3 at Chelsea, 1–1 at Hull.",
+     "Goalkeeper saves": "Zion Suzuki (Aston Villa) MID — 50 saves in 16 starts (3.12/game), 6 clean sheets, three straight team shutouts. Alisson (Liverpool) MID — 49 saves in 17 (2.88/game), 6 clean sheets; Villa's volume pushes him toward the top of MID.",
+     "Header": "Aston Villa vs Liverpool, 3:15 PM ET, Villa Park. Premier League MW18. Coaches: Unai Emery (Villa) vs Andoni Iraola (Liverpool). Live table: Liverpool 5th, Villa 6th after Tuesday's MW18 games (4th vs 5th pre-round — timestamp conflict flagged).",
+     "Injuries / absences": "Villa OUT: João Gomes (suspended, final game), Leon Goretzka (hamstring), Amadou Onana (ACL, long-term). DOUBTS: Alysson (personal reasons — missed Boxing Day; 8 league goals, status conflict across lists), Victor Lindelöf (hamstring, 50%). Liverpool OUT: Milos Kerkez (suspended), Conor Bradley (knee), Hugo Ekitike (Achilles), Wataru Endo (calf). DOUBTS: Virgil van Dijk (knee), Ryan Gravenberch (heel), Bradley Barcola (illness), Cody Gakpo (illness) — Barcola/Gakpo missed Hull; reports range from nine in doubt to fourteen affected (latter unverified). Ronald Araújo back from suspension. Minimal rotation options for Iraola.",
+     "League so far": "Aston Villa 28 pts (7-7-3, 31–23). Liverpool 30 pts (8-6-3, 24–17).",
+     "Script": "The form team vs the sick bay. Villa are unbeaten in 13 league games, won their last three 10–0 on aggregate, and carry Jackson (10 goals) plus assist leader Manzambi (8). Liverpool have 5 goals in their league L5, Isak goalless in 7, Kerkez suspended and a sickness bug through the camp. Market pick'em; desk shades Villa LEAN (weak), 1–1 modal, 2–1 the upside shape.",
+     "Sentiment check": "Market near pick'em shading Liverpool (2.45–2.62 vs Villa 2.50); editorial split 2–1 Villa vs 1–2 Liverpool (Sports Mole). Trap flagged both ways: Liverpool's name and H2H goals history vs their current finishing and illness list; Villa's 13 unbeaten vs an ordinary home split. Desk: Villa LEAN (weak), goals tempered vs market.",
+     "Style clash": "Emery's Villa, front-foot and scoring 2+ in 6 straight, vs Iraola's Liverpool, creating chances (6 goals from 12.69 xG in last 6 per reports) but finishing poorly and now short on bodies. Key matchup: Jackson/Manzambi vs a Liverpool back line missing Kerkez and possibly van Dijk, with Araújo returning from suspension.",
+     "Top assist candidates": "Manzambi (Villa) — 8 league assists, division leader. Wirtz (Liverpool) — 6. McGinn (Villa) — 5, also first-choice penalty taker. Barcola (Liverpool) — 5, illness doubt.",
+     "Top scorer candidates": "Jackson (Villa) 40–45% — 10 league goals in 16 apps (joint-2nd in division), hat-trick at Coventry, scored vs Leeds. Alysson (Villa) 35–40% if he starts — 8 goals in 668 minutes, 6 in last 6 league games, but a doubt. Isak (Liverpool) 25–30% — 7 league goals but none in 7 appearances, last Nov 8. Manzambi (Villa) 20–25% — 3 league goals to go with the assists. Gakpo (Liverpool) only if fit — 3 league goals, brace vs Spurs, illness doubt.",
+     "Totals ladder": "Expected total ~2.8. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP. Market: Over 2.5 1.38–1.44 — desk total sits below that pricing on Liverpool's 5 goals in L5 and Villa's clean-sheet run, despite 43 goals in the last 9 meetings at Villa Park.",
+     "Win by 2+": "Neither above COIN FLIP — Villa's home split is ordinary and Liverpool concede ~1/game; 2–1 over 3–1."
+    },
+    "g": "Aston Villa vs Liverpool",
+    "inPlay": false,
+    "ladder": {
+     "expected": 2.8,
+     "game": "Aston Villa vs Liverpool",
      "over15": "STRONG",
      "over25": "LEAN",
      "over35": "COIN FLIP"
     },
     "time": "3:15 PM ET",
-    "venue": "Hill Dickinson Stadium, Liverpool"
+    "venue": "Villa Park, Birmingham"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN YES — Benfica conceded in their last 2 league games and score freely; Sporting scored in 4/5. Blocked from STRONG by Sporting's away clean sheets (4 in last 5 away all comps) and a derby sample where BTTS history is mixed by window.",
-     "Draw watch": "Draw live as secondary shape — 1-1 at the Luz in each of the last two league derbies there (Dec 2025, May 2025); most likely scoreline Benfica 2-1 Sporting.",
-     "First-half goal": "Likely — Benfica start fast at home; Sporting's goals skew second-half, so the first-half leg is Benfica's to carry.",
-     "Form": "Benfica league L5: 5-0-0, GF 19–GA 6 (W 5-2 @ Rio Ave, W 3-2 vs Braga, W 4-0 @ Nacional, W 4-0 vs Famalicão, W 3-2 @ Estrela). BTTS 3/5, Over 2.5 5/5, clean sheets 2/5; 8 straight league wins, conceded in last 2 league games. L10 all comps: 9-0-1, GF 34–GA 14. Home 6-1-0, won last 5 home all comps (19–5). Sporting league L5: 4-0-1, GF 11–GA 5 (W 3-1 vs Estoril, W 4-0 @ Gil Vicente, W 3-2 vs Marítimo, L 0-2 @ Porto, W 1-0 vs Moreirense). BTTS 2/5, Over 2.5 3/5, clean sheets 3/5; unbeaten 5 all comps since the Porto loss; 9 of their last 10 league goals after half-time. L10 all comps: 7-2-1, GF 25–GA 8. Away 4-2-1, only away league loss at Porto.",
-     "Goalkeeper saves": "Kaique Pereira (Sporting) HIGH 🔥 — Benfica's home volume (19 goals in league L5). Trubin (Benfica) MID — Sporting's late-goal habit (9 of last 10 league goals after half-time) keeps him busy late; stays in goal despite an error at Rio Ave.",
-     "Header": "Benfica vs Sporting CP, 3:45 PM ET, Estádio da Luz. Primeira Liga MD16, Lisbon derby. Coaches: Marco Silva (Benfica — coached Sporting in 2014/15) vs Paulo Fonseca (Sporting, in charge since November, lost 1 of 9).",
-     "Injuries / absences": "Benfica: medical list declared clear Monday — Rafa Silva (bruised leg), Jhon Durán (ankle) and Leandro Barreiro (thigh, out since Oct 11) all fit/available; Barreiro lacks match rhythm, bench likelier than start. Jaden Umeh's status unresolved across sources. Sporting: full squad per Dec 28–29 Portuguese reporting — no injured or suspended; Maxi Araújo back from suspension; Luis Suárez on 4 yellows but available. **Conflicts flagged:** some feeds list Debast (and Alexandropoulos) suspended and Nuno Santos injured; Portuguese team news says no suspensions and Santos retired Dec 21 — verify at XI. Fonseca's back-3 vs back-4 call also open.",
-     "League so far": "Benfica 2nd, 40 pts (13-1-1, 46–14) — only loss 3-1 at Porto; 6 behind Porto (46) with this game in hand. Sporting 3rd, 33 pts (10-3-2, 34–16). Braga 5th on 27 after Monday's 2-0 win at Marítimo.",
-     "Script": "The title-race derby. Benfica (2nd, 40 pts) can cut Porto's lead to 3 after Porto's 3-1 win Monday; Sporting (3rd, 33 pts) fall 10 behind Benfica with a loss. Benfica bring the league's top attack and 8 straight league wins; Sporting bring the division's best away defence of late. 2-1 Benfica is the shape; 1-1 is the live alternative derby history insists on.",
-     "Sentiment check": "Consensus Benfica win (Sports Mole 2-1; models split 1-1 vs 2-1 modal; one model panel cooler at 46% Benfica vs market ~56–61%). Trap flagged: the price assumes the returning trio slots straight in and Sporting's away defence finally cracks — Benfica's win is STRONG, the margin and the clean sheet are not. Sporting's last league win at the Luz was Dec 2021.",
-     "Style clash": "Silva's Benfica, front-foot and Pavlidis-led (46 scored in 15, 94 all competitions), vs Fonseca's Sporting, compact away (4 clean sheets in last 5 away all comps) with a shape question (back 3 vs back 4) still open Monday. Key matchup: Pavlidis/Prestianni vs Inácio and a Sporting back line that has conceded 16 in 15.",
-     "Top assist candidates": "Schjelderup (Benfica) — 5 assists. Pavlidis (Benfica) — 5. Catamo / Fresneda (Sporting) — 4 each; Maxi Araújo team-high 22 chances created. Prestianni (Benfica) — 4.",
-     "Top scorer candidates": "Pavlidis (Benfica) ~50–55% 🔥 — 18 league goals in 15 (5–6 pens, sources conflict on exact count), 5 assists, brace at Rio Ave, scored in 5 of last 6. Prestianni (Benfica) 35–40% — 8 league goals, 15 all comps, team-high 32 chances created. Luis Suárez (Sporting) 30–35% — 9 league goals but none in his last 5. Zalazar (Sporting) 30–35% — 6 league goals; 5 in 7 career games vs Benfica while at Braga. Echeverri (Benfica) 25–30% — goal involvement in 5 of last 6.",
-     "Totals ladder": "Expected total ~3.2. Over 1.5 STRONG · Over 2.5 STRONG · Over 3.5 LEAN. Market: Over 2.5 ~1.52–1.59 (~59–63%), BTTS Yes ~59–62% implied — desk aligned on the total.",
-     "Win by 2+": "Benfica LEAN (weak) — attack and home record vs Sporting's away defence and 4 draws in the last 8 derbies."
+     "BTTS indicator": "LEAN NO — Ipswich scored in 1/5, blanked in 3 straight, 56% of their goals come away from home. Market BTTS Yes 1.67–1.82 disagrees; Chelsea's 1 clean sheet in L5 is the counterweight.",
+     "Draw watch": "Draw secondary — most likely scoreline 1–2 Chelsea (models/previews ~10%), 1–1 close second, then 0–2 / 0–1. H2H caution: Ipswich won this exact fixture Dec 30, 2024 and drew 2–2 at Chelsea in Apr 2025; Chelsea winless in last 6 top-flight visits to Portman Road.",
+     "First-half goal": "Likely if Chelsea start fast — 7 goals in opening 7 minutes this season; Ipswich conceded first in 6 of 8 home games.",
+     "Form": "Ipswich league L5: 0-1-4, GF 1–GA 11 (L 0–2 @ Coventry, L 1–2 @ Leeds, L 0–3 vs Newcastle, L 0–4 @ Brighton, D 0–0 vs Brentford). BTTS 1/5, Over 2.5 3/5, clean sheets 1/5, scored in 1/5; winless in 11 league games, blanked in 3 straight, failed to score in 5 of last 7. L10: 0-4-6, GF 7–GA 20. Home 2-3-3 (8–12), 9 of 13 points at home. Chelsea league L5: 3-1-1, GF 11–GA 7 (W 2–1 vs Crystal Palace, W 3–0 vs Liverpool, D 3–3 @ Man City, L 0–2 vs Aston Villa, W 3–1 @ Coventry). BTTS 3/5, Over 2.5 4/5, clean sheets 1/5, scored in 4/5. L10: 4-1-5, GF 16–GA 17. Away 3-1-4 (14–15). Ipswich have ~23 hours' extra rest.",
+     "Goalkeeper saves": "Christian Walton (Ipswich Town) HIGH — 43–44 saves in 13 starts (~3.31/game), 1 clean sheet; Chelsea's volume against the bottom side. Emiliano Martínez (Chelsea) LOW — 45 saves in 13 starts but Ipswich scored in 1/5; clean-sheet count conflicts across aggregators (1 vs 2).",
+     "Header": "Ipswich Town vs Chelsea, 3:15 PM ET, Portman Road. Premier League MW18. Coaches: Sone Aluko (Ipswich caretaker — Gary O'Neil dismissed last week) vs Xabi Alonso (Chelsea).",
+     "Injuries / absences": "Ipswich: Exequiel Palacios (hamstring) and Darnell Furlong (knee) progressing but not back with the group — not confirmed available. Emersonn status conflicts (out per some, available after knock per Aluko via others). Enciso benched Boxing Day after starting 16 straight, pushing for recall. Chelsea OUT: Reece James (knee), Jorrel Hato (back), Marco Palestra (training injury, weeks), Aaron Anselmino (thigh), Emmanuel Emegha (hamstring, 4 goals), Jamie Gittens (ankle). BIG DOUBT: João Pedro (knee — hat-trick at Coventry Dec 27, limped off, scan; Alonso coy; some reports say set to miss). RETURNING: Levi Colwill from suspension; Romeo Lavia likely back after rest. Welbeck starts if João Pedro misses.",
+     "League so far": "Ipswich Town 20th, 13 pts (3-4-10, 18–35). Chelsea 8th, 26 pts (8-2-7, 33–30).",
+     "Script": "Bottom vs 8th, with one team-news hinge. Ipswich are winless in 11 with 1 goal in their league L5; Chelsea score freely (33) but their 8-goal striker João Pedro is a big knee doubt after a hat-trick on his first start in 2+ months. Chelsea LEAN either way; the margin read lives and dies with João Pedro's XI status.",
+     "Sentiment check": "Chelsea favourites 1.65–1.71; Sports Mole 1–2, talkSPORT 1–3. Trap flagged: the price assumes João Pedro's hat-trick form travels; without him Chelsea's striker has 0 league goals and Ipswich just kept their first clean sheet under a caretaker with extra rest. LEAN, not STRONG, is the honest tier.",
+     "Style clash": "Aluko's Ipswich, switched to a back four for Boxing Day's 0–0 (their first clean sheet of the season), vs Alonso's Chelsea, fast starters (7 goals in the opening 7 minutes of games this season) and win-or-lose volatile (2 draws in 17). Key matchup: Chelsea's front line (Palmer/Rogers/Neto, Welbeck or João Pedro) vs a home defence that conceded first in 6 of 8 home games.",
+     "Top assist candidates": "Neto (Chelsea) — 5 league assists, 4 in last four gameweeks before Christmas. Palmer (Chelsea) — 4 (6 in FPL count). Rogers (Chelsea) — 3. Enciso (Ipswich) — 3, if he starts.",
+     "Top scorer candidates": "Rogers (Chelsea) 30–35% — 6 league goals. Palmer (Chelsea) 30–35% — 4 league goals, first-choice penalty taker. João Pedro (Chelsea) 30–35% if he starts — 8 goals in 8 apps; doubt caps him, bench start kills the starter read. Neto (Chelsea) 20–25% — 3 league goals. Ipswich: nobody above 20% — joint top scorers Davis (LB) and Emersonn have 3 each, team blanked in 3 straight; Clarke (2) is penalty taker. Welbeck not carded as a scorer — 0 league goals in 15 apps.",
+     "Totals ladder": "Expected total ~2.4. Over 1.5 LEAN · Over 2.5 AGAINST (weak) · Over 3.5 AGAINST. Market: Over 2.5 ~1.62–1.82 — desk below it: Chelsea can carry an over alone only with João Pedro; Ipswich's leg (1 goal in L5) does not help. If João Pedro starts, this rung flips to COIN FLIP.",
+     "Win by 2+": "Chelsea LEAN (weak) only with João Pedro starting; COIN FLIP without him."
     },
-    "g": "Benfica vs Sporting CP",
+    "g": "Ipswich Town vs Chelsea",
     "inPlay": false,
     "ladder": {
-     "expected": 3.2,
-     "game": "Benfica vs Sporting CP",
-     "over15": "STRONG",
-     "over25": "STRONG",
-     "over35": "LEAN"
+     "expected": 2.4,
+     "game": "Ipswich Town vs Chelsea",
+     "over15": "LEAN",
+     "over25": "AGAINST",
+     "over35": "AGAINST"
     },
-    "time": "3:45 PM ET",
-    "venue": "Estádio da Luz, Lisbon"
+    "time": "3:15 PM ET",
+    "venue": "Portman Road, Ipswich"
    }
   ],
   "gkSaves": [
    {
-    "game": "Casa Pia vs FC Famalicão",
+    "game": "Coventry City vs Brentford",
     "level": "MID",
-    "note": "Famalicão's attack vs a home defence conceding ~2.4/game",
-    "player": "Sequeira",
-    "team": "Casa Pia"
+    "note": "Brentford's away volume is modest; Rushworth 2.76 saves/game behind the league's worst home defence",
+    "player": "Carl Rushworth",
+    "team": "Coventry"
    },
    {
-    "game": "Casa Pia vs FC Famalicão",
-    "level": "LOW",
-    "note": "Casa Pia score 0.3/game at home",
-    "player": "Carević",
-    "team": "Famalicão"
-   },
-   {
-    "game": "Hull City vs Leeds United",
+    "game": "Coventry City vs Brentford",
     "level": "MID",
-    "note": "Leeds' away volume is low but Hull's reshuffled defence invites shots",
-    "player": "Tzolakis",
-    "team": "Hull"
+    "note": "3.50 saves/game and 6 clean sheets if he returns as expected; Coventry score at home (13 in 9)",
+    "player": "Caoimhín Kelleher",
+    "team": "Brentford"
    },
    {
-    "game": "Hull City vs Leeds United",
-    "level": "LOW",
-    "note": "Hull without McBurnie at home",
-    "player": "Trafford",
-    "team": "Leeds"
-   },
-   {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "level": "MID",
-    "note": "Brighton's spread attack, but Spurs concede ~1/game at home",
-    "player": "Kinský",
-    "team": "Tottenham"
-   },
-   {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "level": "LOW",
-    "note": "Spurs' recent scoring (4 in 5) against 6 away clean sheets in 9",
-    "player": "Verbruggen",
-    "team": "Brighton"
-   },
-   {
-    "game": "Everton vs Manchester City",
+    "game": "Crystal Palace vs AFC Bournemouth",
     "level": "HIGH",
-    "note": "City's volume against a side that has allowed 266 shots in 17. Donnarumma/",
-    "player": "Pickford",
-    "team": "Everton"
+    "note": "4.83 saves/game is the league's busiest profile, 0 clean sheets in 12 starts; even a goal-shy Bournemouth should test him. Đorđe",
+    "player": "Dean Henderson",
+    "team": "Crystal Palace"
    },
    {
-    "game": "Everton vs Manchester City",
-    "level": "LOW",
-    "note": "Everton's thin attack without Grealish, whoever starts",
-    "player": "Rulli",
-    "team": "Man City"
-   },
-   {
-    "game": "Benfica vs Sporting CP",
-    "level": "HIGH",
-    "note": "Benfica's home volume (19 goals in league L5)",
-    "player": "Kaique Pereira",
-    "team": "Sporting"
-   },
-   {
-    "game": "Benfica vs Sporting CP",
+    "game": "Crystal Palace vs AFC Bournemouth",
     "level": "MID",
-    "note": "Sporting's late-goal habit (9 of last 10 league goals after half-time) keeps him busy late; stays in goal despite an error at Rio Ave",
-    "player": "Trubin",
-    "team": "Benfica"
+    "note": "2.00 saves/game behind a low-shot defence, but Palace score in bunches at home",
+    "player": "Petrović",
+    "team": "Bournemouth"
+   },
+   {
+    "game": "Fulham vs Arsenal",
+    "level": "HIGH",
+    "note": "Arsenal's volume against the league's worst home side; Leno 47 saves in 17",
+    "player": "Bernd Leno",
+    "team": "Fulham"
+   },
+   {
+    "game": "Fulham vs Arsenal",
+    "level": "LOW",
+    "note": "36 saves in 17 behind the league's best defence; Fulham blanked in 3 straight",
+    "player": "David Raya",
+    "team": "Arsenal"
+   },
+   {
+    "game": "Manchester United vs Sunderland",
+    "level": "MID",
+    "note": "56 saves in 17, 1 clean sheet; Sunderland's depleted attack caps the volume",
+    "player": "Senne Lammens",
+    "team": "Manchester United"
+   },
+   {
+    "game": "Manchester United vs Sunderland",
+    "level": "MID",
+    "note": "43 saves, 6 clean sheets, shutouts in last 2 away; United's home shot volume keeps him busy",
+    "player": "Robin Roefs",
+    "team": "Sunderland"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "level": "MID",
+    "note": "57 saves in 17, league-best goals-prevented in Dec 19 snapshot; Forest's away volume is modest",
+    "player": "Lukáš Horníček",
+    "team": "Newcastle United"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "level": "MID",
+    "note": "36 saves in 17, low volume, 2 clean sheets; Newcastle's home scoring (11 in 9) is the cap",
+    "player": "Matz Sels",
+    "team": "Nottingham Forest"
+   },
+   {
+    "game": "Aston Villa vs Liverpool",
+    "level": "MID",
+    "note": "50 saves in 16 starts (3.12/game), 6 clean sheets, three straight team shutouts",
+    "player": "Zion Suzuki",
+    "team": "Aston Villa"
+   },
+   {
+    "game": "Aston Villa vs Liverpool",
+    "level": "MID",
+    "note": "49 saves in 17 (2.88/game), 6 clean sheets; Villa's volume pushes him toward the top of MID",
+    "player": "Alisson",
+    "team": "Liverpool"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "level": "HIGH",
+    "note": "43–44 saves in 13 starts (~3.31/game), 1 clean sheet; Chelsea's volume against the bottom side",
+    "player": "Christian Walton",
+    "team": "Ipswich Town"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "level": "LOW",
+    "note": "45 saves in 13 starts but Ipswich scored in 1/5; clean-sheet count conflicts across aggregators (1 vs 2)",
+    "player": "Emiliano Martínez",
+    "team": "Chelsea"
    }
   ],
   "highConviction": [
    {
-    "fav": "~1.65–1.75",
-    "game": "Benfica vs Sporting CP",
-    "kind": "scorer",
-    "note": "18 in 15 league games, pens, brace at Rio Ave last time out; Benfica have won 8 straight league games and are unbeaten at home (6-1-0). The counterweight is real: Sporting away are 4-2-1 with clean sheets in 4 of their last 5 away in all competitions, and derbies tighten — that caps the margin read, not Pavlidis.",
-    "player": "Pavlidis",
-    "team": "Benfica",
-    "tier": "🔥"
-   },
-   {
     "game": "",
     "kind": "note",
-    "note": "Benfica win vs Sporting CP — 2nd (40 pts, 13-1-1, 46–14) at home to 3rd (33 pts), a win cuts Porto's lead to 3 with the game in hand used, Rafa Silva / Jhon Durán / Leandro Barreiro all declared fit Monday, and Benfica are unbeaten in the last 3 derbies (no 90-minute derby loss in 6). Capped from bigger: Sporting have lost only at Porto away in the league, their L10 is 7-2-1 (25–8), and 4 of the last 8 derbies were drawn — 2-1 is the shape, win-by-2 only LEAN (weak).",
+    "note": "Arsenal win at Fulham — 1st (38 pts, 11-5-1, 29–15) at 18th (13 pts), Fulham winless in 9 league games, blanked in 3 straight (0–9 aggregate), worst home record in the division (1-2-5) and the league's lowest scorers (15); a win puts Arsenal six clear after Man City's 0–0 at Everton Tuesday. Capped from bigger: Arsenal have drawn 4 of their last 6 away and kept no clean sheet in their league L5 (BTTS 5/5) — the win is STRONG, the margin and the clean sheet are not; 0–1 / 1–2 are the shapes, win-by-2 only LEAN (weak). Saka's return is unconfirmed (\"small chance\" — most previews expect him not risked).",
     "player": "",
     "team": "",
     "tier": "STRONG"
@@ -24332,15 +25243,7 @@
    {
     "game": "",
     "kind": "note",
-    "note": "BTTS + Over 2.5 lean — Everton vs Manchester City — both league L5s are BTTS 4/5; Everton have conceded in 8 straight league games and exactly 2 in each of the last 5; City have 1 clean sheet in their last 11 league games and none away since Oct 11, but have scored in 12 straight in all competitions. The goals read is stronger than the City side, which rotation talk caps at LEAN.",
-    "player": "",
-    "team": "",
-    "tier": "STRONG"
-   },
-   {
-    "game": "",
-    "kind": "note",
-    "note": "Manchester City win at Everton — 2nd (34 pts) at 14th (18 pts), unbeaten in 19 meetings with Everton, Everton winless in 7 league games (1 pt from the L5) and without loan man Jack Grealish (ineligible vs his parent club). Capped at LEAN, not STRONG: Maresca flagged resting players, Haaland's and Donnarumma's starts are unconfirmed, City's L10 is only 3-4-3, and one published model (Opta, via SI) is far cooler on City (46.7%) than the market (~58–60%).",
+    "note": "Brentford win at Coventry City — 7th (26 pts, 6-8-3, 29–17) at 16th (16 pts, 5-1-11, 18–37, league-high 20 conceded at home), three straight away clean sheets, Kelleher back from suspension, Coventry without Awoniyi (out to February) and Wright, with top scorer Rudoni (4) a shoulder doubt. Capped at LEAN, not STRONG: Brentford are the division's draw team (8 in 17), scored 5 in their league L5 and drew 0–0 at bottom-side Ipswich last out — the desk's BTTS read sits against the market here (see board).",
     "player": "",
     "team": "",
     "tier": "LEAN"
@@ -24348,7 +25251,7 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Leeds United win at Hull City — the team-news game: Hull carry ~11 absentees including top scorer Oli McBurnie (7) and two fresh suspensions (Norton-Cuffy, Gourna-Douath), and may have no recognised fit full-back; Leeds get captain Ethan Ampadu back from his ban and Noah Okafor back from injury. Capped hard at LEAN: Hull are unbeaten at home (3-6-0, only 2 of 9 home games over 2.5) and Leeds' away attack is anaemic (7 goals in 9, failed to score in 5 of the last 6 away, Calvert-Lewin's last 5 goals all at Elland Road). 0-1 / 1-1 are the shapes — the under is as strong as the side.",
+    "note": "Chelsea win at Ipswich Town — 8th (26 pts, 33 scored) at 20th (13 pts, winless in 11 league games, 1 goal in their league L5, blanked in 3 straight). Capped hard at LEAN: João Pedro (8 goals in 8 apps, hat-trick Dec 27) is a big knee doubt leaning out — the drop to Welbeck (0 league goals in 15 apps) is steep — Chelsea are volatile away (3-1-4, only 2 draws all season), and Ipswich just kept their first clean sheet of the season under caretaker Aluko. 0–1 / 1–2 shapes; win-by-2 LEAN (weak) only if João Pedro starts.",
     "player": "",
     "team": "",
     "tier": "LEAN"
@@ -24356,49 +25259,79 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Brighton win at Tottenham — 3rd (33 pts, league-best GD +25, fewest conceded 11, most scored 36) with a league L5 of 3-2-0, 10–1, four clean sheets, back-to-back 4-0s; Spurs have scored 4 in their last 5 league games and their leading scorer James Maddison (5) is minutes-managed and may bench. Capped at LEAN: Spurs are unbeaten in 6 at home (4 wins), Brighton are without captain Lewis Dunk and Kaoru Mitoma, and the modal score across previews is 1-1.",
+    "note": "Aston Villa win vs Liverpool (weak) — the form-vs-market game. Villa are unbeaten in 13 league games (L5 4-1-0, 15–4, three straight wins, 10–0 aggregate in the last three) with the league's joint-second scorer Jackson (10) and assist leader Manzambi (8); Liverpool have 5 goals in their league L5, Isak goalless in 7, Kerkez suspended, and a sickness bug through the camp (van Dijk, Gravenberch, Barcola, Gakpo all doubts). The market makes it a pick'em shading Liverpool (2.45–2.62 vs Villa 2.50); the desk shades Villa on form and team news, but only LEAN (weak) — Villa's home split (3-4-2) is ordinary, Alysson (8 goals) is a doubt, and 1–1 is the modal score. Live table note: Liverpool 5th / Villa 6th after Tuesday's games (4th vs 5th pre-round).",
+    "player": "",
+    "team": "",
+    "tier": "LEAN"
+   },
+   {
+    "game": "",
+    "kind": "note",
+    "note": "Manchester United win vs Sunderland (weak) — United are 17th (14 pts) and the market price (1.57–1.62) is the trap of the slate: Opta's published model is far cooler (50.2% United vs market ~62%), Sunderland are unbeaten in 4 with clean sheets in their last 2 away, and United's absentee list is long (Šeško, Baleba, Ugarte, Yoro out; Cunha and Mount doubts after missing Tuesday training). The LEAN rests on home scoring (15 in 8 at Old Trafford), Bruno Fernandes (7 goals, 5 assists, penalties) and Sunderland's own depleted attack (Angulo suspended, Brobbey out, Le Fée a doubt). 2–1 / 1–1 shapes.",
+    "player": "",
+    "team": "",
+    "tier": "LEAN"
+   },
+   {
+    "game": "",
+    "kind": "note",
+    "note": "Newcastle United win vs Nottingham Forest (weak) — 25 pts vs 18, the league's best away record, Barnes (8 goals) in form, ~20 hours' extra rest, and Forest's knee-knock trio (Cunha, Schlager, Muñoz) all doubts. Capped at LEAN (weak): Newcastle's home record is poor (2-3-4, won 1 of last 6 at home) and Forest draw (6 in 17, 3 in their L5) — 1–1 is the modal score and a LIVE draw candidate below.",
     "player": "",
     "team": "",
     "tier": "LEAN"
    }
   ],
   "meta": {
-   "cardStatus": "Dec 29, 2026 deep scout loaded · Premier League MW18 + Primeira Liga MD16 · 5 matches",
+   "cardStatus": "Dec 30, 2026 deep scout loaded · Premier League MW18 · 7 matches",
    "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV.",
-   "title": "Dec 29, 2026 — Premier League MW18 + Primeira Liga MD16 · 5 matches"
+   "title": "Dec 30, 2026 — Premier League MW18 · 7 matches"
   },
   "moneylines": [
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "8 straight league wins, unbeaten at home, full squad declared fit — derby draws and Sporting's away defence cap the margin, not the win",
-    "odds": "1.65–1.75",
-    "pick": "Benfica",
+    "game": "Fulham vs Arsenal",
+    "note": "leaders at the league's worst home side, Fulham winless in 9 and blanked in 3 — Arsenal's away draws cap the margin, not the win",
+    "odds": "1.48–1.60",
+    "pick": "Arsenal",
     "tier": "STRONG"
    },
    {
-    "game": "Everton vs Manchester City",
-    "note": "H2H dominance and Everton's collapse vs rotation risk and a cooler published model",
-    "odds": "1.62–1.67",
-    "pick": "Manchester City",
+    "game": "Coventry City vs Brentford",
+    "note": "Coventry concede 20 at home and miss their strikers vs Brentford's 8 draws and 5 goals in L5",
+    "odds": "1.73–1.80",
+    "pick": "Brentford",
     "tier": "LEAN"
    },
    {
-    "game": "Hull City vs Leeds United",
-    "note": "Hull's ~11 absentees vs Hull's unbeaten home record and Leeds' away scoring drought",
-    "odds": "1.78–1.92",
-    "pick": "Leeds United",
+    "game": "Ipswich Town vs Chelsea",
+    "note": "bottom side winless in 11 vs João Pedro doubt and Chelsea's away volatility",
+    "odds": "1.65–1.71",
+    "pick": "Chelsea",
     "tier": "LEAN"
    },
    {
-    "game": "Tottenham Hotspur vs Brighton & Hove Albion",
-    "note": "form and defence vs Spurs' unbeaten home run and the 1-1 modal score",
-    "odds": "2.26–2.55",
-    "pick": "Brighton",
+    "game": "Aston Villa vs Liverpool",
+    "note": "unbeaten 13 and Liverpool's illness list vs pick'em market and 1–1 modal",
+    "odds": "2.50",
+    "pick": "Aston Villa",
     "tier": "LEAN"
    },
    {
-    "game": "Casa Pia vs FC Famalicão",
-    "note": "Famalicão slight market favourites into the division's worst home record, but winless in 3 away themselves — no side carded above a weak lean",
+    "game": "Manchester United vs Sunderland",
+    "note": "home scoring and Bruno vs Opta 50.2% and Sunderland's away clean sheets — weakest LEAN",
+    "odds": "1.57–1.62",
+    "pick": "Manchester United",
+    "tier": "LEAN"
+   },
+   {
+    "game": "Newcastle United vs Nottingham Forest",
+    "note": "form and rest vs poor home record and Forest's draws",
+    "odds": "2.05–2.17",
+    "pick": "Newcastle United",
+    "tier": "LEAN"
+   },
+   {
+    "game": "Crystal Palace vs AFC Bournemouth",
+    "note": "Bournemouth ~even-money favourites winless in December; Palace unbeaten in 4 without Mateta — no side carded, draw live",
     "odds": "",
     "pick": "",
     "tier": "COIN FLIP"
@@ -24406,177 +25339,218 @@
   ],
   "scorers": [
    {
-    "est": "~50–55%",
-    "game": "Benfica vs Sporting CP",
-    "player": "Pavlidis",
-    "team": "Benfica, 18 league",
-    "tier": "🔥"
-   },
-   {
-    "est": "~50–55%",
-    "game": "",
-    "player": "Haaland",
-    "team": "Man City, 16 league",
-    "tier": "🔥"
+    "est": "40–45%",
+    "game": "Aston Villa vs Liverpool",
+    "player": "Nicolas Jackson",
+    "team": "Aston Villa, 10 league",
+    "tier": ""
    },
    {
     "est": "40–45%",
-    "game": "",
-    "player": "Calvert-Lewin",
-    "team": "Leeds, 10 league",
+    "game": "Fulham vs Arsenal",
+    "player": "Kai Havertz",
+    "team": "Arsenal, 7 league",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "",
-    "player": "Koutsias",
-    "team": "Famalicão, 8 league",
+    "game": "Manchester United vs Sunderland",
+    "player": "Bruno Fernandes",
+    "team": "Manchester United, 7 league, penalties",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "Benfica vs Sporting CP",
-    "player": "Prestianni",
-    "team": "Benfica, 8 league",
+    "game": "Newcastle United vs Nottingham Forest",
+    "player": "Harvey Barnes",
+    "team": "Newcastle United, 8 league",
     "tier": ""
    },
    {
-    "est": "30–40%",
-    "game": "",
-    "player": "Aranda",
-    "team": "Famalicão, 5, hat-trick vs Porto Dec 21",
-    "tier": ""
-   },
-   {
-    "est": "30–35%",
-    "game": "Everton vs Manchester City",
-    "player": "Barry",
-    "team": "Everton, 7 league",
+    "est": "35–40%",
+    "game": "Aston Villa vs Liverpool",
+    "player": "Alysson",
+    "team": "Aston Villa, 8 league",
     "tier": ""
    },
    {
     "est": "30–35%",
-    "game": "",
-    "player": "Cherki",
-    "team": "Man City, 5 league",
+    "game": "Ipswich Town vs Chelsea",
+    "player": "Morgan Rogers",
+    "team": "Chelsea, 6 league",
     "tier": ""
    },
    {
     "est": "30–35%",
-    "game": "",
-    "player": "Kostoulas",
-    "team": "Brighton, 5 league",
+    "game": "Ipswich Town vs Chelsea",
+    "player": "Cole Palmer",
+    "team": "Chelsea, 4 league, penalties",
     "tier": ""
    },
    {
     "est": "30–35%",
-    "game": "",
-    "player": "Groß",
-    "team": "Brighton, 6 league incl. 2 pens",
+    "game": "Ipswich Town vs Chelsea",
+    "player": "João Pedro",
+    "team": "Chelsea, 8 league",
     "tier": ""
    },
    {
-    "est": "30–35%",
-    "game": "",
-    "player": "Luis Suárez",
-    "team": "Sporting, 9 league, dry in 5",
-    "tier": ""
-   },
-   {
-    "est": "30–35%",
-    "game": "",
-    "player": "Maddison",
-    "team": "Tottenham, 5 league",
+    "est": "25–30%",
+    "game": "Aston Villa vs Liverpool",
+    "player": "Alexander Isak",
+    "team": "Liverpool, 7 league, goalless in 7",
     "tier": ""
    },
    {
     "est": "25–30%",
     "game": "",
-    "player": "Belloumi",
-    "team": "Hull, 4 league",
+    "player": "Evanilson",
+    "team": "Bournemouth, 6 league",
     "tier": ""
    },
    {
     "est": "25–30%",
     "game": "",
-    "player": "Hinshelwood",
-    "team": "Brighton, 5 league, brace at Fulham",
+    "player": "Marcus Tavernier",
+    "team": "Bournemouth, 6 league",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Newcastle United vs Nottingham Forest",
+    "player": "Liam Delap",
+    "team": "Nottingham Forest, 5 league",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Coventry City vs Brentford",
+    "player": "Keane Lewis-Potter",
+    "team": "Brentford, 5 league",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Coventry City vs Brentford",
+    "player": "Igor Thiago",
+    "team": "Brentford, 3 league, penalties",
+    "tier": ""
+   },
+   {
+    "est": "20–25%",
+    "game": "Fulham vs Arsenal",
+    "player": "Rodrigo Muniz",
+    "team": "Fulham, 4 league",
+    "tier": ""
+   },
+   {
+    "est": "20–25%",
+    "game": "Manchester United vs Sunderland",
+    "player": "Wilson Isidor",
+    "team": "Sunderland, 3 league",
     "tier": ""
    }
   ],
   "scores": [
    {
-    "game": "Hull City vs Leeds United",
-    "pct": 13,
-    "score": "Hull City 1-1 Leeds United"
-   },
-   {
-    "game": "Casa Pia vs FC Famalicão",
+    "game": "Crystal Palace vs AFC Bournemouth",
     "pct": 12,
-    "score": "Casa Pia 1-1 FC Famalicão"
+    "score": "Crystal Palace 1-1 AFC Bournemouth"
    },
    {
-    "game": "Tottenham vs Brighton",
+    "game": "Newcastle United vs Nottingham Forest",
+    "pct": 12,
+    "score": "Newcastle United 1-1 Nottingham Forest"
+   },
+   {
+    "game": "Fulham vs Arsenal",
+    "pct": 12,
+    "score": "Fulham 0-1 Arsenal"
+   },
+   {
+    "game": "Aston Villa vs Liverpool",
     "pct": 11,
-    "score": "Tottenham 1-1 Brighton"
+    "score": "Aston Villa 1-1 Liverpool"
    },
    {
-    "game": "Benfica vs Sporting CP",
-    "pct": 10,
-    "score": "Benfica 2-1 Sporting CP"
+    "game": "Coventry City vs Brentford",
+    "pct": 11,
+    "score": "Coventry City 1-1 Brentford"
    },
    {
-    "game": "Everton vs Manchester City",
+    "game": "Manchester United vs Sunderland",
     "pct": 10,
-    "score": "Everton 1-2 Manchester City"
+    "score": "Manchester United 2-1 Sunderland"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "pct": 10,
+    "score": "Ipswich Town 1-2 Chelsea"
    }
   ],
   "totals": [
    {
-    "expected": 3.2,
-    "game": "Benfica–Sporting CP",
-    "over25": "STRONG"
-   },
-   {
-    "expected": 3.0,
-    "game": "Everton–Manchester City",
+    "expected": 2.8,
+    "game": "Aston Villa–Liverpool",
     "over25": "LEAN"
    },
    {
-    "expected": 2.1,
-    "game": "Hull City–Leeds United",
-    "over25": "AGAINST"
+    "expected": 2.7,
+    "game": "Crystal Palace–Bournemouth",
+    "over25": "LEAN"
    },
    {
-    "expected": 2.3,
-    "game": "Casa Pia–Famalicão",
+    "expected": 2.7,
+    "game": "Manchester United–Sunderland",
+    "over25": "LEAN"
+   },
+   {
+    "expected": 2.4,
+    "game": "Fulham–Arsenal",
     "over25": "AGAINST"
    },
    {
     "expected": 2.4,
-    "game": "Tottenham–Brighton",
+    "game": "Ipswich–Chelsea",
+    "over25": "AGAINST"
+   },
+   {
+    "expected": 2.6,
+    "game": "Ipswich's 1 goal in L5 cannot help. Coventry–Brentford",
     "over25": "AGAINST"
    }
   ],
   "triggers": [
-   "**Haaland start + Man City GK** (Donnarumma vs Rulli — previews conflict; rotation flagged by Maresca, 2:15 PM ET XI)",
-   "**Maddison start vs bench + Marmoush squad status** (Tottenham — sources conflict on Marmoush, 1:30 PM ET XI)",
-   "**Hull full-backs** (Coyle concussion conflict, Giles major doubt, Mendy hamstring — who actually lines up wide, 1:30 PM ET XI)",
-   "**Benfica returning trio roles** (Rafa / Durán / Barreiro fit — starters or bench, 2:45 PM ET XI)",
-   "**Sporting back 3 vs back 4 + Debast status** (suspension claims in some feeds contradicted by Portuguese team news — verify at XI, 2:45 PM ET)",
-   "**Casa Pia venue** (Rio Maior vs Pina Manique — previews conflict; cosmetic, verify) and Famalicão's van Breemen (doubtful, ankle)"
+   "**João Pedro start vs bench vs out** (Chelsea — knee scan after Dec 27 hat-trick; Welbeck starts if he misses, 2:15 PM ET XI)",
+   "**Liverpool illness list** (van Dijk knee, Gravenberch heel, Barcola/Gakpo illness — who is actually available, 2:15 PM ET XI)",
+   "**Alysson availability** (Villa — personal reasons, missed Boxing Day)",
+   "**Saka squad status** (Arsenal — \"small chance\", most previews expect not risked)",
+   "**Rudoni start vs bench** (Coventry shoulder — top scorer and penalty taker)",
+   "**Cunha/Mount/Zirkzee** (Man Utd — missed Tuesday training; Mount in some predicted XIs anyway)",
+   "**Le Fée fitness** (Sunderland knee — penalty taker if fit)",
+   "**Forest knee trio** (Cunha/Schlager/Muñoz — 75% doubts vs out vs starting, sources conflict)",
+   "**Joelinton/Thiaw head knocks** (Newcastle — doubt vs expected starter)",
+   "**Palace striker** (Strand Larsen vs Nketiah — penalty duty follows)",
+   "**Bournemouth striker** (Evanilson restored vs Kroupi keeps place)",
+   "**Kelleher return** (Brentford GK after suspension; minority projections keep Balcombe)"
   ],
   "winBy2": [
    {
-    "game": "Benfica vs Sporting CP",
-    "note": "top attack at home, Pavlidis in form; Sporting's away defence (4 clean sheets in last 5 away all comps) and derby tightness cap it. 2-1 over 3-1.",
-    "team": "Benfica",
+    "game": "Fulham vs Arsenal",
+    "note": "class gap and Fulham's collapse vs Arsenal's away draws (4 of last 6) and BTTS 5/5 run. 0–1 / 1–2 over 0–3.",
+    "team": "Arsenal",
     "tier": "LEAN"
    },
    {
-    "game": "Everton vs Manchester City",
-    "note": "Everton lost 9 of last 10 at home to City conceding 3 in five; City's own conceding run and rotation cap it.",
-    "team": "Man City",
+    "game": "Coventry City vs Brentford",
+    "note": "Coventry conceded 6 to Villa and 3 to Chelsea at home this month; Brentford's own scoring (5 in L5) caps it. Editorial consensus is 0–2, models say 1–1 — the split is the caution.",
+    "team": "Brentford",
+    "tier": "LEAN"
+   },
+   {
+    "game": "Ipswich Town vs Chelsea",
+    "note": "only with João Pedro starting; without him (Welbeck 0 league goals) this drops to COIN FLIP. Ipswich's first clean sheet of the season came Boxing Day.",
+    "team": "Chelsea",
     "tier": "LEAN"
    }
   ]
@@ -24586,5 +25560,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-30T01:29:42.022521-05:00"
+ "updatedAt": "2026-12-30T10:30:34.762064-05:00"
 }
