@@ -9232,10 +9232,10 @@
     "NJD@UTA": "FUT",
     "NSH@TBL": "LIVE",
     "PHI@SEA": "FUT",
-    "SJS@CGY": "PRE",
+    "SJS@CGY": "LIVE",
     "STL@COL": "FUT",
     "TOR@ANA": "FUT",
-    "VGK@CHI": "PRE"
+    "VGK@CHI": "LIVE"
    },
    "pullBooks": [
     "Hard Rock",
@@ -9327,7 +9327,7 @@
      "g": "SJS@CGY",
      "goals": 7,
      "gp": 33,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 5,
      "light": "GREEN",
      "note": "G 7 · GP 33 · scored in 18% of games · L10 5 · 1.91 SOG/gm (≥2 SOG in 58% of games) · sh 11.1% · +275 Hard Rock (Dec 29 pull)",
@@ -9621,7 +9621,7 @@
      "g": "SJS@CGY",
      "goals": 9,
      "gp": 39,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 9 · GP 39 · scored in 21% of games · L10 3 · 1.74 SOG/gm (≥2 SOG in 49% of games) · sh 13.2% · +250 Hard Rock (Dec 29 pull)",
@@ -9642,7 +9642,7 @@
      "g": "SJS@CGY",
      "goals": 8,
      "gp": 39,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 8 · GP 39 · scored in 21% of games · L10 2 · 1.74 SOG/gm (≥2 SOG in 41% of games) · sh 11.8% · +250 Hard Rock (Dec 29 pull)",
@@ -13158,7 +13158,7 @@
  "insurance": null,
  "lab": [],
  "meta": {
-  "buildNumber": 1050,
+  "buildNumber": 1051,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Oli McBurnie (Hull City) out + Hull absentee list (injuryWatch)",
@@ -14582,7 +14582,7 @@
      "edge": -0.021,
      "fair": 0.816,
      "game": "SAS @ MEM",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 51.07,
      "l15Hits": 15,
      "l15N": 15,
@@ -14630,7 +14630,7 @@
      "edge": -0.048,
      "fair": 0.771,
      "game": "MIA @ DAL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 43.0,
      "l15Hits": 12,
      "l15N": 15,
@@ -14662,7 +14662,7 @@
      "edge": 0.294,
      "fair": 0.755,
      "game": "MIA @ DAL",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 15.93,
      "l15Hits": 9,
      "l15N": 15,
@@ -16181,7 +16181,7 @@
     "meta": {
      "date": "2026-12-29",
      "gamesFinal": 482,
-     "generated": "2026-12-29T19:57:06",
+     "generated": "2026-12-29T20:19:18",
      "note": "Season first-basket history from ESPN play-by-play (482 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -26551,5 +26551,5 @@
   "tnf": null
  },
  "top10": [],
- "updatedAt": "2026-12-29T19:55:31.470973-05:00"
+ "updatedAt": "2026-12-29T20:17:12.149686-05:00"
 }

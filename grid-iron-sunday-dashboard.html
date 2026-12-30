@@ -3779,11 +3779,13 @@ function normalizeNba(nba){
   oppDef:p.oppDef||"—",note:p.note||""});
  return {date:nba.date||null,
   meta:Object.assign({},nba.meta,{note:(nba.meta&&nba.meta.note)||(nba.meta&&nba.meta.sub)||""}),
-  games:nba.games.map(g=>({g:g.g,time:g.time,
-   model:g.fav+" "+g.spread+" (proj "+(g.proj||[]).join("–")+")",
-   total:g.total,pace:g.pace,edges:g.edges||[],
+  games:nba.games.map(g=>{const side=g.fav===g.home?"home":"away",dog=g.fav===g.home?g.away:g.home,
+   pw=g.pace>=102?"fast — more possessions, counting stats get a boost":g.pace<=98?"slow — fewer possessions, counting stats take a hit":"about average speed";
+   return {g:g.away+" (away) @ "+g.home+" (home)",time:g.time,
+   model:g.fav+" ("+side+") favored by "+g.margin+" — spread "+g.fav+" −"+g.margin+" / "+dog+" +"+g.margin+"; proj "+g.away+" "+(g.proj||[])[1]+"–"+(g.proj||[])[0]+" "+g.home,
+   total:g.total,pace:g.pace+" ("+pw+"; league ~100)",edges:g.edges||[],
    flags:(g.flags||[]).map(f=>typeof f==="string"?f:f.player+" ("+f.team+") — "+f.note),
-   props:(nba.topProps||[]).filter(x=>x.game===g.g).map(prop)})),
+   props:(nba.topProps||[]).filter(x=>x.game===g.g).map(prop)}}),
   soft:(nba.soft||[]).map(p=>({player:p.player,team:p.team,g:p.game,market:p.stat,
    line:p.line,light:p.light,oppDef:p.oppDef||((p.defSym||"")+"#"+p.defRank)})),
   lab:(nba.lab||[]).map(p=>Object.assign(prop(p),{g:p.game,streak:p.streak||"",
