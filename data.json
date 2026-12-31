@@ -9153,7 +9153,7 @@
     "goals": 14,
     "gp": 35,
     "ha": "A",
-    "inPlay": true,
+    "inPlay": false,
     "l10": 5,
     "l10a": 9,
     "l10g": 5,
@@ -9396,11 +9396,11 @@
     }
    ],
    "games": {
-    "BUF@FLA": "FUT",
-    "EDM@BOS": "FUT",
-    "SEA@VAN": "FUT",
-    "TOR@LAK": "FUT",
-    "WSH@NYI": "LIVE"
+    "BUF@FLA": "OFF",
+    "EDM@BOS": "FINAL",
+    "SEA@VAN": "LIVE",
+    "TOR@LAK": "LIVE",
+    "WSH@NYI": "OFF"
    },
    "pullBooks": [
     "Hard Rock",
@@ -9429,7 +9429,7 @@
      "g": "WSH@NYI",
      "goals": 14,
      "gp": 35,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 5,
      "light": "GREEN",
      "note": "Defenseman — G 14 · GP 35 · scored in 31% of games · L10 5 · 2.43 SOG/gm (≥2 SOG in 74% of games) · sh 16.5% · +325 Hard Rock (Dec 30 pull)",
@@ -9492,7 +9492,7 @@
      "g": "TOR@LAK",
      "goals": 12,
      "gp": 37,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 12 · GP 37 · scored in 30% of games · L10 2 · 2.30 SOG/gm (≥2 SOG in 65% of games) · sh 14.1% · +300 Hard Rock (Dec 30 pull)",
@@ -9555,7 +9555,7 @@
      "g": "TOR@LAK",
      "goals": 8,
      "gp": 30,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 8 · GP 30 · scored in 27% of games · L10 3 · 2.17 SOG/gm (≥2 SOG in 60% of games) · sh 12.3% · +275 Hard Rock (Dec 30 pull)",
@@ -9576,7 +9576,7 @@
      "g": "WSH@NYI",
      "goals": 8,
      "gp": 30,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 1,
      "light": "YELLOW",
      "note": "G 8 · GP 30 · scored in 27% of games · L10 1 · 1.47 SOG/gm (≥2 SOG in 40% of games) · sh 18.2% · +300 Hard Rock (Dec 30 pull)",
@@ -9597,7 +9597,7 @@
      "g": "WSH@NYI",
      "goals": 13,
      "gp": 38,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 2,
      "light": "YELLOW",
      "note": "G 13 · GP 38 · scored in 26% of games · L10 2 · 1.82 SOG/gm (≥2 SOG in 58% of games) · sh 18.8% · +250 Hard Rock (Dec 30 pull)",
@@ -9639,7 +9639,7 @@
      "g": "TOR@LAK",
      "goals": 10,
      "gp": 40,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 1,
      "light": "YELLOW",
      "note": "G 10 · GP 40 · scored in 25% of games · L10 1 · 1.75 SOG/gm (≥2 SOG in 52% of games) · sh 14.3% · +350 Hard Rock (Dec 30 pull)",
@@ -9660,7 +9660,7 @@
      "g": "SEA@VAN",
      "goals": 9,
      "gp": 35,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 9 · GP 35 · scored in 23% of games · L10 4 · 1.89 SOG/gm (≥2 SOG in 63% of games) · sh 13.6% · +275 Hard Rock (Dec 30 pull) · ⚠️ sh% 13.6% vs 6.3% last season — hot shooting, may not hold",
@@ -9681,7 +9681,7 @@
      "g": "SEA@VAN",
      "goals": 8,
      "gp": 36,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "Defenseman — G 8 · GP 36 · scored in 22% of games · L10 3 · 1.92 SOG/gm (≥2 SOG in 58% of games) · sh 11.6% · +325 Hard Rock (Dec 30 pull)",
@@ -9723,7 +9723,7 @@
      "g": "WSH@NYI",
      "goals": 13,
      "gp": 38,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 4,
      "light": "YELLOW",
      "note": "Defenseman — G 13 · GP 38 · scored in 21% of games · L10 4 · 3.58 SOG/gm (≥2 SOG in 84% of games) · sh 9.6% · +260 Hard Rock (Dec 30 pull)",
@@ -9744,7 +9744,7 @@
      "g": "WSH@NYI",
      "goals": 8,
      "gp": 38,
-     "inPlay": true,
+     "inPlay": false,
      "l10": 1,
      "light": "YELLOW",
      "note": "G 8 · GP 38 · scored in 21% of games · L10 1 · 1.63 SOG/gm (≥2 SOG in 53% of games) · sh 12.9% · +350 Hard Rock (Dec 30 pull)",
@@ -9765,7 +9765,7 @@
      "g": "TOR@LAK",
      "goals": 7,
      "gp": 34,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 1,
      "light": "YELLOW",
      "note": "G 7 · GP 34 · scored in 21% of games · L10 1 · 2.00 SOG/gm (≥2 SOG in 62% of games) · sh 10.3% · +275 Hard Rock (Dec 30 pull)",
@@ -12146,7 +12146,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1066,
+  "buildNumber": 1067,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Joao Pedro (Chelsea) knee doubt (injuryWatch)",
@@ -13248,7 +13248,7 @@
      "edge": 0.112,
      "fair": 0.618,
      "game": "HOU @ GSW",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 24.6,
      "l15Hits": 11,
      "l15N": 15,
@@ -13264,7 +13264,7 @@
      "edge": -0.226,
      "fair": 0.546,
      "game": "PHI @ PHX",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 29.4,
      "l15Hits": 11,
      "l15N": 15,
@@ -13280,7 +13280,7 @@
      "edge": 0.29,
      "fair": 0.764,
      "game": "PHI @ PHX",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 11.67,
      "l15Hits": 10,
      "l15N": 15,
@@ -14336,7 +14336,7 @@
     "meta": {
      "date": "2026-12-30",
      "gamesFinal": 491,
-     "generated": "2026-12-30T21:14:57",
+     "generated": "2026-12-31T03:35:19",
      "note": "Season first-basket history from ESPN play-by-play (491 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -14548,7 +14548,7 @@
       4,
       4
      ],
-     "l5Fg3a": 8.0,
+     "l5Fg3a": 7.8,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -14594,7 +14594,7 @@
      ],
      "lastGame": "2026-12-27",
      "light": "GREEN",
-     "lightWhy": "8.3 3PA/g; form up (L5 4.0 3PM / 8.0 3PA vs season 3.4 / 8.3); teammate OUT: Cade Cunningham, Jalen Duren, John Collins",
+     "lightWhy": "8.3 3PA/g; form up (L5 4.0 3PM / 7.8 3PA vs season 3.4 / 8.3); teammate OUT: Cade Cunningham, Jalen Duren, John Collins",
      "player": "Duncan Robinson",
      "priceNeeded": "+200",
      "rate": 3.36,
@@ -14635,7 +14635,7 @@
       5,
       2
      ],
-     "l5Fg3a": 10.0,
+     "l5Fg3a": 9.4,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -14681,7 +14681,7 @@
      ],
      "lastGame": "2026-12-28",
      "light": "GREEN",
-     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
+     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 9.4 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
      "player": "Jayson Tatum",
      "priceNeeded": "+200",
      "rate": 3.03,
@@ -15198,7 +15198,7 @@
       3,
       7
      ],
-     "l5Fg3a": 7.4,
+     "l5Fg3a": 8.8,
      "l5Rate": 3.0,
      "ladder": [
       {
@@ -15244,7 +15244,7 @@
      ],
      "lastGame": "2026-12-28",
      "light": "GREEN",
-     "lightWhy": "6.7 3PA/g; form up (L5 3.0 3PM / 7.4 3PA vs season 2.4 / 6.7); teammate OUT: Devin Carter",
+     "lightWhy": "6.7 3PA/g; form up (L5 3.0 3PM / 8.8 3PA vs season 2.4 / 6.7); teammate OUT: Devin Carter",
      "player": "Payton Pritchard",
      "priceNeeded": "+200",
      "rate": 2.37,
@@ -15455,7 +15455,7 @@
       4,
       4
      ],
-     "l5Fg3a": 8.0,
+     "l5Fg3a": 7.8,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -15501,7 +15501,7 @@
      ],
      "lastGame": "2026-12-27",
      "light": "GREEN",
-     "lightWhy": "8.3 3PA/g; form up (L5 4.0 3PM / 8.0 3PA vs season 3.4 / 8.3); teammate OUT: Cade Cunningham, Jalen Duren, John Collins",
+     "lightWhy": "8.3 3PA/g; form up (L5 4.0 3PM / 7.8 3PA vs season 3.4 / 8.3); teammate OUT: Cade Cunningham, Jalen Duren, John Collins",
      "player": "Duncan Robinson",
      "priceNeeded": "+200",
      "rate": 3.36,
@@ -15627,7 +15627,7 @@
       5,
       2
      ],
-     "l5Fg3a": 10.0,
+     "l5Fg3a": 9.4,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -15673,7 +15673,7 @@
      ],
      "lastGame": "2026-12-28",
      "light": "GREEN",
-     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
+     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 9.4 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
      "player": "Jayson Tatum",
      "priceNeeded": "+200",
      "rate": 3.03,
@@ -15876,7 +15876,7 @@
       7,
       1
      ],
-     "l5Fg3a": 7.6,
+     "l5Fg3a": 8.0,
      "l5Rate": 2.8,
      "ladder": [
       {
@@ -15961,7 +15961,7 @@
       2,
       3
      ],
-     "l5Fg3a": 6.4,
+     "l5Fg3a": 7.2,
      "l5Rate": 2.6,
      "ladder": [
       {
@@ -16007,7 +16007,7 @@
      ],
      "lastGame": "2026-12-29",
      "light": "YELLOW",
-     "lightWhy": "5.6 3PA/g; form up (L5 2.6 3PM / 6.4 3PA vs season 2.6 / 5.6); teammate OUT: Nic Claxton, Jalen Smith",
+     "lightWhy": "5.6 3PA/g; form up (L5 2.6 3PM / 7.2 3PA vs season 2.6 / 5.6); teammate OUT: Nic Claxton, Jalen Smith",
      "player": "Buddy Hield",
      "priceNeeded": "+157",
      "rate": 2.57,
@@ -16261,7 +16261,7 @@
       1,
       3
      ],
-     "l5Fg3a": 5.2,
+     "l5Fg3a": 5.4,
      "l5Rate": 2.2,
      "ladder": [
       {
@@ -16334,7 +16334,7 @@
       5,
       2
      ],
-     "l5Fg3a": 10.0,
+     "l5Fg3a": 9.4,
      "l5Rate": 4.0,
      "ladder": [
       {
@@ -16380,7 +16380,7 @@
      ],
      "lastGame": "2026-12-28",
      "light": "GREEN",
-     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 10.0 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
+     "lightWhy": "8.9 3PA/g; form up (L5 4.0 3PM / 9.4 3PA vs season 3.0 / 8.9); teammate OUT: Devin Carter",
      "player": "Jayson Tatum",
      "priceNeeded": "+200",
      "rate": 3.03,
@@ -16421,7 +16421,7 @@
       7,
       1
      ],
-     "l5Fg3a": 7.6,
+     "l5Fg3a": 8.0,
      "l5Rate": 2.8,
      "ladder": [
       {
@@ -29027,5 +29027,5 @@
    "mean 94.0 vs book o53.5 (ratio 1.76) · fair_p re-priced at HR 12/30 line · price-needed −133 (+20% edge) · faces 🛡️#7 pass D"
   ]
  ],
- "updatedAt": "2026-12-30T16:12:25.393638-05:00"
+ "updatedAt": "2026-12-30T22:32:46.586708-05:00"
 }
