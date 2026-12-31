@@ -10287,7 +10287,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1072,
+  "buildNumber": 1073,
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o22.5 + C. Parkinson receptions o3.5 + R. Virgil rec yards o33.5 + J. Johnson rec yards o31.5 = <b>+1427</b>, joint 0.593 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "6 of 16",
@@ -12448,7 +12448,7 @@
     "meta": {
      "date": "2026-12-30",
      "gamesFinal": 491,
-     "generated": "2026-12-31T06:06:52",
+     "generated": "2026-12-31T06:33:51",
      "note": "Season first-basket history from ESPN play-by-play (491 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -22719,29 +22719,118 @@
    "2026-12-30": {
     "date": "2026-12-30",
     "hit": 0,
-    "hitRate": null,
-    "miss": 0,
-    "pending": 0,
+    "hitRate": 0.0,
+    "miss": 2,
+    "pending": 5,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "bando": {
+        "hit": 0,
+        "label": "Bando groups (4 legs)",
+        "miss": 1,
+        "pending": 2,
+        "total": 3
+       },
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 1,
+        "pending": 3,
+        "total": 4
+       }
+      },
       "hit": 0,
-      "hitRate": null,
+      "hitRate": 0.0,
       "label": "Smackers DNA",
-      "miss": 0,
-      "note": "No DNA combinations today.",
-      "pending": 0,
+      "miss": 2,
+      "note": "",
+      "pending": 5,
       "props": {
        "hit": 0,
        "label": "Props (all)",
-       "miss": 0,
-       "pending": 0,
-       "total": 0
+       "miss": 2,
+       "pending": 5,
+       "total": 7
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Miss — Alperen Sengun (HOU) PTS",
+        "game": "HOU @ GSW · WSH @ NYI · PHI @ PHX",
+        "id": "dna-today-value-1",
+        "label": "DNA Value Slip 1 (Today) (+383) — Alperen Sengun PTS o20.5, Alex Ovechkin SOG o1.5, Collin Gillespie PTS o9.5",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Miss — Tage Thompson (BUF) anytime goal",
+        "game": "WSH @ NYI · TOR @ LAK · EDM @ BOS · BUF @ FLA",
+        "id": "dna-today-bando-1",
+        "label": "DNA Bando Group 1 (Today) (+614) — Alex Ovechkin SOG o1.5, Kirill Marchenko SOG o1.5, Connor McDavid Assists o0.5, Tage Thompson anytime goal",
+        "outcome": "miss",
+        "source": "dna",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NE · LA @ TB · LV @ ARI",
+        "id": "dna-week-value-1",
+        "label": "DNA Value Slip 1 (This Week) (+664) — E. Raridon rec yards o22.5, C. Parkinson receptions o3.5, R. Virgil rec yards o33.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ ATL · LV @ ARI · IND @ CLE",
+        "id": "dna-week-value-2",
+        "label": "DNA Value Slip 2 (This Week) (+549) — J. Johnson rec yards o31.5, A. Jeanty receptions o3.5, H. Fannin receptions o4.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ ATL · BUF @ MIA · BAL @ CIN",
+        "id": "dna-week-value-3",
+        "label": "DNA Value Slip 3 (This Week) (+583) — K. Pitts receptions o3.5, O. Gordon receptions o2.5, J. Hill receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NE · LA @ TB · NO @ ATL · LV @ ARI",
+        "id": "dna-week-bando-1",
+        "label": "DNA Bando Group 1 (This Week) (+1251) — E. Raridon rec yards o22.5, C. Parkinson receptions o3.5, J. Johnson rec yards o31.5, A. Jeanty receptions o3.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "IND @ CLE · NO @ ATL · BUF @ MIA · BAL @ CIN",
+        "id": "dna-week-bando-2",
+        "label": "DNA Bando Group 2 (This Week) (+1153) — H. Fannin receptions o4.5, K. Pitts receptions o3.5, O. Gordon receptions o2.5, J. Hill receptions o2.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-30.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "none",
-      "total": 0
+      "status": "graded",
+      "total": 7
      },
      "football": {
       "categories": {},
@@ -22824,55 +22913,174 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 7,
+    "verdict": "Still settling — 5 rows pending. The model is off so far.",
+    "verified_at": "2026-12-31T06:28:08Z"
    },
    "2026-12-31": {
     "date": "2026-12-31",
     "hit": 0,
     "hitRate": null,
     "miss": 0,
-    "pending": 0,
+    "pending": 8,
     "sports": {
      "dna": {
-      "categories": {},
+      "categories": {
+       "bando": {
+        "hit": 0,
+        "label": "Bando groups (4 legs)",
+        "miss": 0,
+        "pending": 1,
+        "total": 1
+       },
+       "value": {
+        "hit": 0,
+        "label": "Value slips (3 legs)",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Smackers DNA",
       "miss": 0,
-      "note": "DNA combinations logged — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 4,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 4,
+       "total": 4
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NE · LA @ TB · LV @ ARI",
+        "id": "dna-week-value-1",
+        "label": "DNA Value Slip 1 (This Week) (+664) — E. Raridon rec yards o22.5, C. Parkinson receptions o3.5, R. Virgil rec yards o33.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ ATL · LV @ ARI · IND @ CLE",
+        "id": "dna-week-value-2",
+        "label": "DNA Value Slip 2 (This Week) (+549) — J. Johnson rec yards o31.5, A. Jeanty receptions o3.5, H. Fannin receptions o4.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "value",
+        "detail": "Pending — not yet graded",
+        "game": "NO @ ATL · BUF @ MIA · PHI @ SF",
+        "id": "dna-week-value-3",
+        "label": "DNA Value Slip 3 (This Week) (+599) — K. Pitts receptions o3.5, O. Gordon receptions o2.5, B. Purdy pass yards o249.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       },
+       {
+        "category": "bando",
+        "detail": "Pending — not yet graded",
+        "game": "DEN @ NE · LA @ TB · NO @ ATL · LV @ ARI",
+        "id": "dna-week-bando-1",
+        "label": "DNA Bando Group 1 (This Week) (+1251) — E. Raridon rec yards o22.5, C. Parkinson receptions o3.5, J. Johnson rec yards o31.5, A. Jeanty receptions o3.5",
+        "outcome": "pending",
+        "source": "",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "DNA log reports_work/dna_2026-12-31.json (published combinations)"
+      ],
       "sport": "dna",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 4
      },
      "football": {
-      "categories": {},
+      "categories": {
+       "lab": {
+        "hit": 0,
+        "label": "lab",
+        "miss": 0,
+        "pending": 3,
+        "total": 3
+       },
+       "top10": {
+        "hit": 0,
+        "label": "top10",
+        "miss": 0,
+        "pending": 1,
+        "total": 1
+       }
+      },
       "hit": 0,
       "hitRate": null,
       "label": "Football",
       "miss": 0,
-      "note": "Games today — grading runs after finals.",
-      "pending": 0,
+      "note": "",
+      "pending": 4,
       "props": {
        "hit": 0,
        "label": "Props (all)",
        "miss": 0,
-       "pending": 0,
-       "total": 0
+       "pending": 4,
+       "total": 4
       },
-      "rows": [],
+      "rows": [
+       {
+        "category": "top10",
+        "detail": "Pending — not yet graded",
+        "game": "BAL @ CIN",
+        "id": "nfl-t10-9",
+        "label": "J. Hill (BAL) receptions o2.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "BAL @ CIN",
+        "id": "nfl-lab-qb-j-burrow-pass-tds",
+        "label": "J. Burrow (CIN) pass TDs o1.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "BAL @ CIN",
+        "id": "nfl-lab-receiver-j-cuevas-td",
+        "label": "J. Cuevas (BAL) anytime TD",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231",
+        "tier": ""
+       },
+       {
+        "category": "lab",
+        "detail": "Pending — not yet graded",
+        "game": "BAL @ CIN",
+        "id": "nfl-lab-receiver-j-chase-rec",
+        "label": "J. Chase (CIN) receptions o4.5",
+        "outcome": "pending",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231",
+        "tier": ""
+       }
+      ],
+      "sources": [
+       "dashboard data.json (football section, as presented)"
+      ],
       "sport": "football",
-      "status": "pending",
-      "total": 0
+      "status": "graded",
+      "total": 4
      },
      "hockey": {
       "categories": {},
@@ -22935,8 +23143,9 @@
       "total": 0
      }
     },
-    "total": 0,
-    "verdict": "No graded rows yet — games still to finalize or nothing scouted."
+    "total": 8,
+    "verdict": "No graded rows yet — games still to finalize or nothing scouted.",
+    "verified_at": "2026-12-31T06:28:02Z"
    }
   },
   "firstDate": "2026-12-08",
@@ -27253,5 +27462,5 @@
    "mean 94.0 vs book o53.5 (ratio 1.76) · fair_p re-priced at HR 12/30 line · price-needed −133 (+20% edge) · faces 🛡️#7 pass D"
   ]
  ],
- "updatedAt": "2026-12-31T01:05:02.691827-05:00"
+ "updatedAt": "2026-12-31T01:31:57.882947-05:00"
 }
