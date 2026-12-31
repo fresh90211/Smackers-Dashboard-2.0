@@ -10295,14 +10295,14 @@
     }
    ],
    "games": {
-    "CAR@DET": "PRE",
+    "CAR@DET": "FINAL",
     "COL@UTA": "FUT",
-    "MTL@TBL": "PRE",
+    "MTL@TBL": "FINAL",
     "NYR@DAL": "FUT",
-    "PIT@OTT": "PRE",
-    "STL@VGK": "FUT",
+    "PIT@OTT": "FINAL",
+    "STL@VGK": "LIVE",
     "WPG@CGY": "FUT",
-    "WSH@CBJ": "PRE"
+    "WSH@CBJ": "FINAL"
    },
    "pullBooks": [
     "Hard Rock",
@@ -10478,7 +10478,7 @@
      "g": "STL@VGK",
      "goals": 13,
      "gp": 41,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 13 · GP 41 · scored in 27% of games · L10 4 · 2.20 SOG/gm (≥2 SOG in 56% of games) · sh 14.4% · +275 Hard Rock (Dec 31 pull)",
@@ -10499,7 +10499,7 @@
      "g": "STL@VGK",
      "goals": 15,
      "gp": 41,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 15 · GP 41 · scored in 27% of games · L10 4 · 2.07 SOG/gm (≥2 SOG in 54% of games) · sh 17.6% · +250 Hard Rock (Dec 31 pull)",
@@ -10583,7 +10583,7 @@
      "g": "STL@VGK",
      "goals": 13,
      "gp": 41,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 4,
      "light": "YELLOW",
      "note": "G 13 · GP 41 · scored in 24% of games · L10 4 · 2.49 SOG/gm (≥2 SOG in 63% of games) · sh 12.7% · +250 Hard Rock (Dec 31 pull)",
@@ -10625,7 +10625,7 @@
      "g": "STL@VGK",
      "goals": 9,
      "gp": 39,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 9 · GP 39 · scored in 23% of games · L10 3 · 1.36 SOG/gm (≥2 SOG in 49% of games) · sh 17.0% · +275 Hard Rock (Dec 31 pull)",
@@ -10667,7 +10667,7 @@
      "g": "STL@VGK",
      "goals": 8,
      "gp": 36,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 1,
      "light": "YELLOW",
      "note": "G 8 · GP 36 · scored in 22% of games · L10 1 · 1.44 SOG/gm (≥2 SOG in 42% of games) · sh 15.4% · +325 Hard Rock (Dec 31 pull)",
@@ -10688,7 +10688,7 @@
      "g": "STL@VGK",
      "goals": 10,
      "gp": 41,
-     "inPlay": false,
+     "inPlay": true,
      "l10": 3,
      "light": "YELLOW",
      "note": "G 10 · GP 41 · scored in 22% of games · L10 3 · 1.61 SOG/gm (≥2 SOG in 44% of games) · sh 15.2% · +300 Hard Rock (Dec 31 pull)",
@@ -10748,7 +10748,7 @@
   "meta": {
    "cardStatus": "Dec 31 deep scout loaded · 8 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 4:46 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 9:51 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Dec 31, 2026 — 8-game slate"
   },
   "outs": [
@@ -13916,7 +13916,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1098,
+  "buildNumber": 1099,
   "dynamicAdjustments": {
    "applied": [
     "cleared:Julien Domingues (Al Kholood) STARTS — confirmed XI (daily,injuryWatch)",
@@ -15508,7 +15508,7 @@
      "edge": 0.062,
      "fair": 0.797,
      "game": "ORL @ IND",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 13.8,
      "l15Hits": 12,
      "l15N": 15,
@@ -15540,7 +15540,7 @@
      "edge": -0.195,
      "fair": 0.725,
      "game": "DEN @ MIN",
-     "inPlay": false,
+     "inPlay": true,
      "l15Avg": 26.93,
      "l15Hits": 10,
      "l15N": 15,
@@ -17055,7 +17055,7 @@
     "meta": {
      "date": "2026-12-31",
      "gamesFinal": 497,
-     "generated": "2026-12-31T18:32:48",
+     "generated": "2026-12-31T21:54:06",
      "note": "Season first-basket history from ESPN play-by-play (497 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -17702,7 +17702,7 @@
       3,
       4
      ],
-     "l5Fg3a": 7.6,
+     "l5Fg3a": 7.0,
      "l5Rate": 3.4,
      "ladder": [
       {
@@ -17740,7 +17740,7 @@
      ],
      "lastGame": "2026-12-29",
      "light": "GREEN",
-     "lightWhy": "6.9 3PA/g; form up (L5 3.4 3PM / 7.6 3PA vs season 2.5 / 6.9); teammate OUT: Kon Knueppel, Coby White",
+     "lightWhy": "6.9 3PA/g; form up (L5 3.4 3PM / 7.0 3PA vs season 2.5 / 6.9); teammate OUT: Kon Knueppel, Coby White",
      "player": "Naz Reid",
      "priceNeeded": "+186",
      "rate": 2.45,
@@ -18997,7 +18997,7 @@
       4,
       3
      ],
-     "l5Fg3a": 7.2,
+     "l5Fg3a": 6.4,
      "l5Rate": 2.4,
      "ladder": [
       {
@@ -32146,5 +32146,5 @@
    "mean 4.4 vs book o2.5 (ratio 1.76) · fair_p re-priced at HR 12/31 line · price-needed −388 (+20% edge) · faces #19 pass D · script gate alt-down — main rung shown, step down safer"
   ]
  ],
- "updatedAt": "2026-12-31T13:31:08.394951-05:00"
+ "updatedAt": "2026-12-31T16:51:54.887644-05:00"
 }
