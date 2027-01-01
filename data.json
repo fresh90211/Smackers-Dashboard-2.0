@@ -732,22 +732,533 @@
   "start": "2026-12-09"
  },
  "college": {
+  "analystNote": null,
   "date": "2027-01-01",
-  "generatedAt": null,
+  "generatedAt": "2027-01-01T05:06:25.491908-05:00",
+  "source": "ESPN scoreboard (DraftKings odds) + team schedule form",
   "sports": {
    "cbb": {
-    "empty_note": "No college basketball scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Script: Siena (11-4, 3-0 MAAC, 5-0 home, L5 4-1) controls at home vs Iona (6-9, 0-8 road). Matchup both ways: Siena 86.6 ppg (fastest tempo profile) vs Iona allowing 68.8; Iona only 66.0 ppg vs Siena allowing 84.2 — Siena's +2.4 season margin is thin for an 11-4 team, so the lead script is real but not a blowout script. Over angle DIES on verification: framework requires both offenses >=78 ppg, Iona is 66.0 and plays slow — total 162.5 asks Siena's pace to fully win. Availability: no official report; Iona's Ore Odutayo (7.8 ppg) has missed the last 3 games (unverified for today, labeled as such); no key Siena absence reported. Market flat at -8.5.",
+      "angles": [
+       {
+        "reason": "Siena Saints favored by 8.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Siena Saints (11-4) vs Iona Gaels (6-9)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "total 162.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       }
+      ],
+      "away": {
+       "abbr": "IONA",
+       "form": {
+        "games": 15,
+        "l5": "2-3",
+        "l5_margin": -0.2,
+        "margin": -2.8,
+        "opp_ppg": 68.8,
+        "ppg": 66.0
+       },
+       "id": "314",
+       "name": "Iona Gaels",
+       "rank": null,
+       "record": "6-9",
+       "win_pct": 0.4
+      },
+      "book": "DraftKings",
+      "dog": "Iona Gaels",
+      "favorite": "Siena Saints",
+      "group": "50",
+      "home": {
+       "abbr": "SIE",
+       "form": {
+        "games": 15,
+        "l5": "4-1",
+        "l5_margin": 4.4,
+        "margin": 2.4,
+        "opp_ppg": 84.2,
+        "ppg": 86.6
+       },
+       "id": "2561",
+       "name": "Siena Saints",
+       "rank": null,
+       "record": "11-4",
+       "win_pct": 0.7333333333333333
+      },
+      "id": "401921197",
+      "kill": "Kill/downgrade if Odutayo returns AND Iona's other scorers are confirmed full-go with line moving toward Iona; under dies if early pace is Siena's track meet.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Siena Saints ML -375",
+        "why": "Home/road split (5-0 vs 0-8) + control band, but thin +2.4 margin and juiced price cap it below GREEN"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 162.5",
+        "why": "Iona 66.0 ppg + slow pace fails the both-offenses over test; Siena pace is the risk"
+       }
+      ],
+      "matchup_notes": [
+       "Siena Saints 86.6 ppg vs Iona Gaels allowing 68.8",
+       "Iona Gaels 66.0 ppg vs Siena Saints allowing 84.2",
+       "season margin Siena Saints +2.4 vs Iona Gaels -2.8"
+      ],
+      "ml_away": "+297",
+      "ml_home": "-375",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 33,
+      "spread": 8.5,
+      "spread_home": -8.5,
+      "spread_open_home": -8.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "3:00 PM ET",
+      "tip_iso": "2027-01-01T15:00:00-05:00",
+      "total": 162.5,
+      "venue": "MVP Arena"
+     },
+     {
+      "analysis": "Script: two losing Big South teams open league play; Winthrop (5-11, four straight home wins) hosts Gardner-Webb (4-11, L5 1-4, -8.2 L5 margin, long road skid). Matchup: Winthrop 87.5 ppg vs GW allowing 78.3; GW 70.0 ppg vs Winthrop allowing 87.9 — Winthrop's defense is the leak that keeps GW live. Over angle weakens: GW 70.0 fails the >=78 both-offenses test, expected scoring sits right on 156.5. Upset alert NOT endorsed: records look close (5-11 vs 4-11) but margin gap (-0.4 vs -8.3) and home form say otherwise. Availability: neither team carries an injury designation (reported); no official report exists.",
+      "angles": [
+       {
+        "reason": "total 156.5 — high-over productivity candidate (verify both offenses)",
+        "tag": "OVER_PRODUCTIVITY"
+       },
+       {
+        "reason": "Gardner-Webb Runnin' Bulldogs +5.5 live dog: dog record 4-11 vs fav 5-11",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "GWEB",
+       "form": {
+        "games": 15,
+        "l5": "1-4",
+        "l5_margin": -8.2,
+        "margin": -8.3,
+        "opp_ppg": 78.3,
+        "ppg": 70.0
+       },
+       "id": "2241",
+       "name": "Gardner-Webb Runnin' Bulldogs",
+       "rank": null,
+       "record": "4-11",
+       "win_pct": 0.26666666666666666
+      },
+      "book": "DraftKings",
+      "dog": "Gardner-Webb Runnin' Bulldogs",
+      "favorite": "Winthrop Eagles",
+      "group": "50",
+      "home": {
+       "abbr": "WIN",
+       "form": {
+        "games": 16,
+        "l5": "2-3",
+        "l5_margin": -0.8,
+        "margin": -0.4,
+        "opp_ppg": 87.9,
+        "ppg": 87.5
+       },
+       "id": "2737",
+       "name": "Winthrop Eagles",
+       "rank": null,
+       "record": "5-11",
+       "win_pct": 0.3125
+      },
+      "id": "401924032",
+      "kill": "Kill if Winthrop's home streak context flips via late availability news (none reported at scout time); upset watch only if GW's guards get hot early — not a pregame lean.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Winthrop Eagles ML -223",
+        "why": "Home form + margin gap vs a road team in freefall; Winthrop's 87.9 allowed keeps it YELLOW"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "No lean — WATCH 156.5",
+        "why": "Over script fails the both-offenses test; number sits on expected scoring"
+       }
+      ],
+      "matchup_notes": [
+       "Winthrop Eagles 87.5 ppg vs Gardner-Webb Runnin' Bulldogs allowing 78.3",
+       "Gardner-Webb Runnin' Bulldogs 70.0 ppg vs Winthrop Eagles allowing 87.9",
+       "season margin Winthrop Eagles -0.4 vs Gardner-Webb Runnin' Bulldogs -8.3"
+      ],
+      "ml_away": "+182",
+      "ml_home": "-223",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 5.5,
+      "spread_home": -5.5,
+      "spread_open_home": -5.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "2:00 PM ET",
+      "tip_iso": "2027-01-01T14:00:00-05:00",
+      "total": 156.5,
+      "venue": "Winthrop Coliseum"
+     },
+     {
+      "analysis": "Script: clearest control script on the board — Murray State 14-1, 90.0 ppg, +21.9 margin, L5 5-0 at +29.0, hosting Drake 8-7 (73.9 ppg, +4.2). Matchup both ways favors Murray: 90.0 vs Drake allowing 69.7; Drake 73.9 vs Murray allowing 68.1. BUT ML -1820 is juiced past usefulness — script GREEN, price kills the ML lean, so no ML carded. Availability: Murray's Shon Tupuola out indefinitely (undisclosed, reported Dec 31) — rotation piece, not the engine (Domon 24.4 ppg leads); no Drake absence reported. Market moved -15.5 to -16.5 toward Murray, confirming. Total 153.5: Murray pace vs Drake's slow tempo is the tug-of-war; expected scoring shades over.",
+      "angles": [
+       {
+        "reason": "Murray State Racers favored by 16.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Murray State Racers (14-1) vs Drake Bulldogs (8-7)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Murray State Racers +21.9 vs Drake Bulldogs +4.2",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "DRKE",
+       "form": {
+        "games": 15,
+        "l5": "3-2",
+        "l5_margin": 2.6,
+        "margin": 4.2,
+        "opp_ppg": 69.7,
+        "ppg": 73.9
+       },
+       "id": "2181",
+       "name": "Drake Bulldogs",
+       "rank": null,
+       "record": "8-7",
+       "win_pct": 0.5333333333333333
+      },
+      "book": "DraftKings",
+      "dog": "Drake Bulldogs",
+      "favorite": "Murray State Racers",
+      "group": "50",
+      "home": {
+       "abbr": "MUR",
+       "form": {
+        "games": 15,
+        "l5": "5-0",
+        "l5_margin": 29.0,
+        "margin": 21.9,
+        "opp_ppg": 68.1,
+        "ppg": 90.0
+       },
+       "id": "93",
+       "name": "Murray State Racers",
+       "rank": null,
+       "record": "14-1",
+       "win_pct": 0.9333333333333333
+      },
+      "id": "401922526",
+      "kill": "Over dies if Drake successfully drags tempo into the 60s possessions and Murray's bench (Tupuola out) shortens; re-check if total steams above 156.",
+      "leans": [
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "No lean — WATCH (Murray State -1820)",
+        "why": "Script is GREEN-clear but price is dead; never card a -1820 ML as a lean"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Over 153.5",
+        "why": "Murray 90 ppg + chase script if Drake falls behind; Drake slow pace is the named risk"
+       }
+      ],
+      "matchup_notes": [
+       "Murray State Racers 90.0 ppg vs Drake Bulldogs allowing 69.7",
+       "Drake Bulldogs 73.9 ppg vs Murray State Racers allowing 68.1",
+       "season margin Murray State Racers +21.9 vs Drake Bulldogs +4.2"
+      ],
+      "ml_away": "+1120",
+      "ml_home": "-1820",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 16.5,
+      "spread_home": -16.5,
+      "spread_open_home": -15.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "4:00 PM ET",
+      "tip_iso": "2027-01-01T16:00:00-05:00",
+      "total": 153.5,
+      "venue": "CFSB Center"
+     },
+     {
+      "analysis": "Script: Fairfield (9-5) lays 9.5 on the road at Rider (3-11, 64.1 ppg, -15.6 margin, L5 -17.8, entirely new roster). Mismatch is real on Rider's side, but Fairfield's own form is the open question: +0.3 season margin, L5 2-3 at -7.0, lost its last two league games. Matchup: Fairfield 69.1 vs Rider allowing 79.7; Rider 64.1 vs Fairfield allowing 68.8 — Rider simply may not score enough. Availability: no injuries reported for either side (no official report; unverified beyond that). Market flat -9.5. Total 139.5 sits above both teams' combined scoring profile.",
+      "angles": [
+       {
+        "reason": "Fairfield Stags favored by 9.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "record gap Fairfield Stags (9-5) vs Rider Broncs (3-11)",
+        "tag": "MISMATCH"
+       },
+       {
+        "reason": "season margin gap Fairfield Stags +0.3 vs Rider Broncs -15.6",
+        "tag": "MISMATCH"
+       }
+      ],
+      "away": {
+       "abbr": "FAIR",
+       "form": {
+        "games": 14,
+        "l5": "2-3",
+        "l5_margin": -7.0,
+        "margin": 0.3,
+        "opp_ppg": 68.8,
+        "ppg": 69.1
+       },
+       "id": "2217",
+       "name": "Fairfield Stags",
+       "rank": null,
+       "record": "9-5",
+       "win_pct": 0.6428571428571429
+      },
+      "book": "DraftKings",
+      "dog": "Rider Broncs",
+      "favorite": "Fairfield Stags",
+      "group": "50",
+      "home": {
+       "abbr": "RID",
+       "form": {
+        "games": 14,
+        "l5": "1-4",
+        "l5_margin": -17.8,
+        "margin": -15.6,
+        "opp_ppg": 79.7,
+        "ppg": 64.1
+       },
+       "id": "2520",
+       "name": "Rider Broncs",
+       "rank": null,
+       "record": "3-11",
+       "win_pct": 0.21428571428571427
+      },
+      "id": "401924768",
+      "kill": "Downgrade ML if Fairfield's lead scorer (Wucherpfennig, 17.2/10.3) is limited by late news — none reported; under dies if Rider's new-look rotation shoots above its season profile early.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Fairfield Stags ML -471",
+        "why": "Rider's -15.6 margin / 64.1 ppg can't punish; Fairfield's own slump + road spot cap at YELLOW"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 139.5",
+        "why": "Both offenses under 70 ppg; Rider's scoring floor drives it — garbage-time fouls the risk"
+       }
+      ],
+      "matchup_notes": [
+       "Rider Broncs 64.1 ppg vs Fairfield Stags allowing 68.8",
+       "Fairfield Stags 69.1 ppg vs Rider Broncs allowing 79.7",
+       "season margin Rider Broncs -15.6 vs Fairfield Stags +0.3"
+      ],
+      "ml_away": "-471",
+      "ml_home": "+366",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 23,
+      "spread": 9.5,
+      "spread_home": 9.5,
+      "spread_open_home": 9.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "7:00 PM ET",
+      "tip_iso": "2027-01-01T19:00:00-05:00",
+      "total": 139.5,
+      "venue": "Canastra Hammer Arena"
+     },
+     {
+      "analysis": "Script DIES in verification — shown as WATCH, not dropped. Marist (4-9, 60.3 ppg, -5.2 margin, L5 1-4) laying 12.5 is a favorite that cannot score; the line exists only because Canisius (4-10, L5 0-5 at -25.2, allowing 78.5) has collapsed. Two bad teams, no control script worth trusting. Grind-under also unverified: total 131.5 is low, but Canisius allowing 78.5 fails the both-defenses test. Availability: Canisius F Preist Ryan questionable (back, reported Dec 22, status undecided — labeled unverified); no Marist absence reported. Market flat -12.5, ML -790 dead price.",
+      "angles": [
+       {
+        "reason": "Marist Red Foxes favored by 12.5 — supposed to have a lead, inside the control band",
+        "tag": "CONTROL"
+       },
+       {
+        "reason": "total 131.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       }
+      ],
+      "away": {
+       "abbr": "CAN",
+       "form": {
+        "games": 14,
+        "l5": "0-5",
+        "l5_margin": -25.2,
+        "margin": -13.4,
+        "opp_ppg": 78.5,
+        "ppg": 65.1
+       },
+       "id": "2099",
+       "name": "Canisius Golden Griffins",
+       "rank": null,
+       "record": "4-10",
+       "win_pct": 0.2857142857142857
+      },
+      "book": "DraftKings",
+      "dog": "Canisius Golden Griffins",
+      "favorite": "Marist Red Foxes",
+      "group": "50",
+      "home": {
+       "abbr": "MRST",
+       "form": {
+        "games": 13,
+        "l5": "1-4",
+        "l5_margin": -5.2,
+        "margin": -5.2,
+        "opp_ppg": 65.5,
+        "ppg": 60.3
+       },
+       "id": "2368",
+       "name": "Marist Red Foxes",
+       "rank": null,
+       "record": "4-9",
+       "win_pct": 0.3076923076923077
+      },
+      "id": "401920284",
+      "kill": "Nothing to kill — pass unless late news creates a real availability edge; do not chase this game live on the screen angles alone.",
+      "leans": [
+       {
+        "light": "WATCH",
+        "market": "Moneyline",
+        "pick": "No lean — WATCH (Marist -790)",
+        "why": "4-9 team scoring 60.3 ppg laying double digits at -790: script and price both fail"
+       },
+       {
+        "light": "WATCH",
+        "market": "Total",
+        "pick": "No lean — WATCH 131.5",
+        "why": "Canisius defense (78.5 allowed) fails the grind-under verification"
+       }
+      ],
+      "matchup_notes": [
+       "Marist Red Foxes 60.3 ppg vs Canisius Golden Griffins allowing 78.5",
+       "Canisius Golden Griffins 65.1 ppg vs Marist Red Foxes allowing 65.5",
+       "season margin Marist Red Foxes -5.2 vs Canisius Golden Griffins -13.4"
+      ],
+      "ml_away": "+575",
+      "ml_home": "-790",
+      "neutral": false,
+      "notes": [],
+      "screen_score": 20,
+      "spread": 12.5,
+      "spread_home": -12.5,
+      "spread_open_home": -12.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "2:00 PM ET",
+      "tip_iso": "2027-01-01T14:00:00-05:00",
+      "total": 131.5,
+      "venue": "McCann Arena"
+     }
+    ],
     "label": "College Basketball",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 5,
+    "screened": 13
    },
    "cfb": {
-    "empty_note": "No college football scout for today yet — the College Action screen runs ~5 AM ET.",
-    "games": [],
+    "empty_note": null,
+    "games": [
+     {
+      "analysis": "Rose Bowl CFP Quarterfinal, neutral site, 8 PM ET. Script: grind — total crashed 51.5 open to 43.5 with 100% rain, 59F, SW wind 10 mph and a Flood Watch in Pasadena (NWS). Texas -3.5 (11-3) vs Wake Forest (12-1, 10 straight wins) — upset alert fires on record, but verification cuts against it: Wake head coach Jake Dickert left for Michigan, interim Justin Kramer runs the team, coordinators expected to follow; QB Gio Lopez missed two pre-Christmas practices (personal, reported) though he is the starter and not on the availability report. Availability (official CFP report Dec 31): Texas OUT Goosby (LT), Cojoe (OL), Smothers (RB), Kanu (DL), Black (DB), Townsend (TE); Wingo probable, Simmons good to go, Arch Manning available. Wake OUT Clark (RB), Tongue (DB), Cook (DB), Nelson (LB) — mostly season-ending, no surprises. Texas missing both tackles + RB in rain is the real risk to the favorite; Wake's coaching exodus after a month layoff is the risk to the dog. Under script is right but the move already happened — chasing 43.5 after an 8-point crash is YELLOW at best.",
+      "angles": [
+       {
+        "reason": "total 43.5 — grind/under candidate (verify both defenses)",
+        "tag": "GRIND_UNDER"
+       },
+       {
+        "reason": "Wake Forest Demon Deacons +3.5 live dog: dog record 12-1 vs fav 11-3",
+        "tag": "UPSET_ALERT"
+       }
+      ],
+      "away": {
+       "abbr": "TEX",
+       "form": {
+        "games": 1,
+        "l5": "1-0",
+        "l5_margin": 26.0,
+        "margin": 26.0,
+        "opp_ppg": 18.0,
+        "ppg": 44.0
+       },
+       "id": "251",
+       "name": "Texas Longhorns",
+       "rank": 5,
+       "record": "11-3",
+       "win_pct": 0.7857142857142857
+      },
+      "book": "Draft Kings",
+      "dog": "Wake Forest Demon Deacons",
+      "favorite": "Texas Longhorns",
+      "group": "80",
+      "home": {
+       "abbr": "WAKE",
+       "form": {},
+       "id": "154",
+       "name": "Wake Forest Demon Deacons",
+       "rank": 4,
+       "record": "12-1",
+       "win_pct": 0.9230769230769231
+      },
+      "id": "401874321",
+      "kill": "Kill/downgrade Texas if final 90-min CFP report adds Texas outs (esp. Wingo/Simmons flipping) or rain clears and Wake's passing game revives; under dies if forecast busts dry. Re-check weather + final report before kickoff.",
+      "leans": [
+       {
+        "light": "YELLOW",
+        "market": "Moneyline",
+        "pick": "Texas Longhorns ML -175",
+        "why": "Talent + intact coaching vs Wake's interim staff; Texas OL/RB outs in rain cap it at YELLOW"
+       },
+       {
+        "light": "YELLOW",
+        "market": "Total",
+        "pick": "Under 43.5",
+        "why": "Rain/flood-watch grind script verified, but total already crashed from 51.5 — moved line, no GREEN"
+       },
+       {
+        "light": "WATCH",
+        "market": "Upset alert",
+        "pick": "Wake Forest +145 — NOT endorsed, WATCH",
+        "why": "12-1 record fires the alert; coaching exodus + layoff kill the GREEN upset case"
+       }
+      ],
+      "matchup_notes": [],
+      "ml_away": "-175",
+      "ml_home": "+145",
+      "neutral": true,
+      "notes": [
+       "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential"
+      ],
+      "screen_score": 23,
+      "spread": 3.5,
+      "spread_home": 3.5,
+      "spread_open_home": 3.5,
+      "status": "STATUS_SCHEDULED",
+      "tip_et": "8:00 PM ET",
+      "tip_iso": "2027-01-01T20:00:00-05:00",
+      "total": 43.5,
+      "venue": "Rose Bowl"
+     }
+    ],
     "label": "College Football",
-    "qualified": 0,
-    "screened": 0
+    "qualified": 1,
+    "screened": 3
    }
   }
  },
@@ -777,9 +1288,23 @@
     "label": "Soccer",
     "rows": [
      {
-      "copy": "Adrian Šemper GK saves HIGH (Abha vs Al-Fateh) — 🔥 tier",
+      "copy": "Cristiano Ronaldo anytime goalscorer (Al-Nassr vs Al Hilal) — 🔥 tier",
       "fair": null,
-      "game": "Abha vs Al-Fateh",
+      "game": "Al-Nassr vs Al Hilal",
+      "light": "",
+      "line": "",
+      "market": "anytime goalscorer",
+      "note": "Analyst est. ~45–50% — highest-conviction tier · Jan 1 5:00AM ET SCOUT: Ronaldo reported fit/expected to start vs Al Hilal 11:30AM ET, no detailed club medical statement — conditional until XI ~10:30AM ET, estimates not re-run: was Ronaldo 12-13 league goals, 9 in last 7 league games → now 45-50% scorer read ONLY if he starts; not promoted to top tier on a reported-not-confirmed start vs a 12-GA defence; Coman highly unlikely (calf vs thigh/hamstring label conflict) so Felix/Mane carry creation if Ronaldo sits; estimates not re-run. 101 Great Goals/Sports Mole consensus expected start; injury label conflicts across sources (calf vs thigh/hamstring for Coman)",
+      "player": "Cristiano Ronaldo",
+      "price": "",
+      "sport": "soccer",
+      "team": "Al-Nassr",
+      "tier": "🔥"
+     },
+     {
+      "copy": "Adrian Šemper GK saves HIGH (Abha vs Al Fateh) — 🔥 tier",
+      "fair": null,
+      "game": "Abha vs Al Fateh",
       "light": "",
       "line": "",
       "market": "GK saves HIGH",
@@ -788,20 +1313,6 @@
       "price": "",
       "sport": "soccer",
       "team": "Al-Fateh",
-      "tier": "🔥"
-     },
-     {
-      "copy": "Bento GK saves HIGH (Al-Nassr vs Al-Hilal) — 🔥 tier",
-      "fair": null,
-      "game": "Al-Nassr vs Al-Hilal",
-      "light": "",
-      "line": "",
-      "market": "GK saves HIGH",
-      "note": "GK saves HIGH — highest-conviction tier",
-      "player": "Bento",
-      "price": "",
-      "sport": "soccer",
-      "team": "Al-Nassr",
       "tier": "🔥"
      },
      {
@@ -1994,7 +2505,7 @@
        "flag": "",
        "naiveCount": 2,
        "naiveRank": 12,
-       "note": "vs CLE pass defense (neutral) · Jan 1 5:05AM ET SCOUT: Al-Dawsari + Akcicek late fitness tests for Hilal - LEAN unchanged, analyst estimates not re-run: was Hilal full-strength front line → now Hilal LEAN stands; Watkins 45-50% / Martinelli 35-40% scorer reads do not depend on Al-Dawsari; XI ~10:30 AM ET decides. Preview consensus Dec 30-31",
+       "note": "vs CLE pass defense (neutral) · Jan 1 5:00AM ET SCOUT: Al-Dawsari + Akcicek late fitness tests vs Al-Nassr 11:30AM ET — annotated, Hilal LEAN stands, estimates not re-run: was Al Hilal unbeaten in 10, best away record 7-1-0 → now Both late tests per consensus previews; Hilal LEAN win does not depend on either (Watkins/Martinelli front line carded); Inzaghi touchline status after appendix surgery unsettled; estimates not re-run. 101 Great Goals/Sports Mole/GlobeNow consensus Dec 30-31",
        "obvious": false,
        "player": "Quez Watkins",
        "pos": "WR",
@@ -5468,7 +5979,7 @@
        "flag": "",
        "naiveCount": 11,
        "naiveRank": 6,
-       "note": "vs PHI pass defense (neutral) · Jan 1 5:05AM ET SCOUT: Al-Dawsari + Akcicek late fitness tests for Hilal - LEAN unchanged, analyst estimates not re-run: was Hilal full-strength front line → now Hilal LEAN stands; Watkins 45-50% / Martinelli 35-40% scorer reads do not depend on Al-Dawsari; XI ~10:30 AM ET decides. Preview consensus Dec 30-31",
+       "note": "vs PHI pass defense (neutral) · Jan 1 5:00AM ET SCOUT: Al-Dawsari + Akcicek late fitness tests vs Al-Nassr 11:30AM ET — annotated, Hilal LEAN stands, estimates not re-run: was Al Hilal unbeaten in 10, best away record 7-1-0 → now Both late tests per consensus previews; Hilal LEAN win does not depend on either (Watkins/Martinelli front line carded); Inzaghi touchline status after appendix surgery unsettled; estimates not re-run. 101 Great Goals/Sports Mole/GlobeNow consensus Dec 30-31",
        "obvious": false,
        "player": "Jordan Watkins",
        "pos": "WR",
@@ -7058,7 +7569,7 @@
   ]
  ],
  "flags": [
-  "🔄 Jan 1 5:05AM ET soccer scout injury pass (Saudi Pro League Round 17 + Premier League MW19 opener, 4 games): Toney suspended + Mendy out downgrades Al-Ahli to weak LEAN at NEOM (draw LIVE, BTTS LEAN). Al-Nassr defensive depletion (Martinez/Al-Amri/Al-Ghannam/Boushal/Angelo out, Coman doubtful) makes Al-Hilal LEAN in the derby with draw LIVE; Ronaldo reported fit 45-50%, no fire scorer on slate. Al-Dawsari/Akcicek fitness tests annotated. Aaronson out + Okafor/Stach managed caps Leeds margin (win STRONG, win-by-2 weak LEAN). Grealish returns for Everton, not carded. Abha/Fateh absence conflicts annotated, COIN FLIP. Nothing stale left standing; adjustments are in the scout tiers themselves, analyst estimates not re-run.",
+  "🔄 Jan 1 soccer scout injury pass: Al Ahli's Toney (suspended) + Mendy (thigh) OUT downgrades the Ahli win to LEAN (weak) and caps BTTS/Over at LEAN in the same push; Ronaldo reported fit but XI-unverified stays conditional (not promoted); Coman highly unlikely, Okafor a managed late call — both annotated, not carded as firm. Analyst estimates not re-run.",
   "ATL: pipeline QB A. Dalton → verified starter Daniel Jones.",
   "NYG: pipeline QB J. McCarthy → verified starter Jameis Winston.",
   "PIT: pipeline QB M. Rudolph → verified starter Drew Allar.",
@@ -11644,79 +12155,69 @@
     "label": "Soccer",
     "rows": [
      {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Al-Ahli only LEAN (weak) at NEOM, draw LIVE, BTTS LEAN not STRONG; Toney not carded; Al-Buraikan 25-30% scorer, Trincao 30-35%.",
-      "answer": "Confirmed suspended",
-      "changed": "Al-Ahli downgraded to weak LEAN, draw LIVE; Toney not carded",
-      "detail": "League top scorer (19-20 league goals) banned for yellow-card accumulation.",
-      "game": "NEOM vs Al-Ahli 9:00 AM ET",
-      "player": "Ivan Toney SUSPENDED",
-      "status": "Suspended",
-      "team": "Al-Ahli"
+      "affects": "Soccer scout tiers Adjustment applied in this push: Toney not carded (suspended); Mendy out, Al-Sanbi deputy in goal (0.94 saves/90 thin sample); Al-Buraikan expected up front (scored as Toney deputy Oct at Al-Fayha, n=1 labeled); Ahli win downgraded to LEAN (weak), BTTS/Over 2.5 capped at LEAN, draw LIVE; analyst estimates not re-run.",
+      "answer": "Confirmed out (suspension not reversible)",
+      "changed": "Toney not carded; Ahli win downgraded to LEAN (weak), BTTS/Over capped LEAN, draw LIVE",
+      "detail": "Toney (19-20 league goals, league top scorer) suspended on accumulated yellows; Mendy thigh strain, did not travel. Al-Sanbi in goal, Al-Buraikan expected up front (scored as Toney deputy Oct at Al-Fayha, n=1).",
+      "game": "NEOM vs Al Ahli 9:00 AM ET",
+      "player": "Ivan Toney SUSPENDED + Mendy OUT",
+      "status": "Suspended / Out",
+      "team": "Al Ahli"
      },
      {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Al-Ahli only LEAN (weak) at NEOM, draw LIVE, BTTS LEAN not STRONG; Toney not carded; Al-Buraikan 25-30% scorer, Trincao 30-35%.",
-      "answer": "Confirmed out",
-      "changed": "BTTS LEAN stands; Al-Sanbi saves LOW",
-      "detail": "Thigh strain, did not travel to Tabuk; Al-Sanbi expected in goal.",
-      "game": "NEOM vs Al-Ahli 9:00 AM ET",
-      "player": "Edouard Mendy OUT",
-      "status": "Out",
-      "team": "Al-Ahli"
-     },
-     {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Al-Hilal LEAN away, draw LIVE; Ronaldo 45-50% scorer (no fire), Angelo/Coman not carded; Bento saves MID on volume.",
-      "answer": "XI ~10:30 AM ET",
-      "changed": "Hilal LEAN, draw LIVE; Ronaldo 45-50% no fire",
-      "detail": "Martinez, Al-Amri, Al-Ghannam, Boushal, Angelo out; Coman highly doubtful; Ronaldo reported fit.",
-      "game": "Al-Nassr vs Al-Hilal 11:30 AM ET",
-      "player": "Al-Nassr defence depleted",
-      "status": "Out/doubtful",
+      "affects": "Soccer scout tiers Adjustment applied in this push: 45-50% scorer read ONLY if he starts; not promoted to top tier on a reported-not-confirmed start vs a 12-GA defence; Coman highly unlikely (calf vs thigh/hamstring label conflict) so Felix/Mane carry creation if Ronaldo sits; estimates not re-run.",
+      "answer": "XI ~10:30 AM ET decides",
+      "changed": "Ronaldo 45-50% only if he starts; not top-tier until XI ~10:30 AM ET",
+      "detail": "12-13 league goals, 9 in last 7; came off Super Cup with discomfort, rested vs Al-Wasl, reported not injured — no detailed club medical statement. Coman highly unlikely (calf vs thigh/hamstring label conflict).",
+      "game": "Al-Nassr vs Al Hilal 11:30 AM ET",
+      "player": "Cristiano Ronaldo reported fit (XI unverified)",
+      "status": "Doubt/conflict",
       "team": "Al-Nassr"
      },
      {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Hilal LEAN stands; Watkins 45-50% / Martinelli 35-40% scorer reads do not depend on Al-Dawsari; XI ~10:30 AM ET decides.",
-      "answer": "XI ~10:30 AM ET",
-      "changed": "Hilal LEAN unchanged",
-      "detail": "Late fitness tests per preview consensus.",
-      "game": "Al-Nassr vs Al-Hilal 11:30 AM ET",
-      "player": "Salem Al-Dawsari / Akcicek tests",
-      "status": "Doubt",
-      "team": "Al-Hilal"
-     },
-     {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Leeds win STRONG stands, win-by-2 only LEAN (weak); Okafor 25-30% only if he starts, unrated if benched; Calvert-Lewin 40-45% focal.",
-      "answer": "XI ~2:00 PM ET",
-      "changed": "Leeds STRONG win, win-by-2 weak LEAN; Okafor conditional",
-      "detail": "Aaronson foot injury; Okafor/Stach minutes-managed, third game in a week.",
+      "affects": "Soccer scout tiers Adjustment applied in this push: Okafor 20-25% only if he starts (61 mins at Hull, first start after adductor injury); Stach minutes managed; Leeds STRONG win does not depend on either — Calvert-Lewin 40-45% focal point stands; estimates not re-run.",
+      "answer": "XI ~2:00 PM ET decides",
+      "changed": "Okafor 20-25% only if he starts; Leeds STRONG win stands on home record",
+      "detail": "61 mins at Hull in first start after adductor injury; Stach minutes managed, Rodon/Gudmundsson careful handling. Aaronson out (foot), Joseph out (knee).",
       "game": "Leeds vs Everton 3:00 PM ET",
-      "player": "Aaronson OUT; Okafor/Stach managed",
-      "status": "Out/managed",
+      "player": "Noah Okafor managed late call",
+      "status": "Doubt/managed",
       "team": "Leeds United"
      },
      {
-      "affects": "Soccer scout tiers Adjustment applied in this push: Grealish back in XI projection, not carded as scorer/assist (0/0 in 12 league apps); Barry 30-35% if restored; Leeds STRONG unchanged.",
-      "answer": "Confirmed available",
-      "changed": "Shape change noted, no tier change",
-      "detail": "Back after ineligibility vs parent club Man City; Norgaard only absentee.",
-      "game": "Leeds vs Everton 3:00 PM ET",
-      "player": "Grealish returns",
-      "status": "Available",
-      "team": "Everton"
+      "affects": "Soccer scout tiers",
+      "answer": "XI ~6:50 AM ET decides",
+      "changed": "Neither carded; game stays coin-flip, draw LIVE",
+      "detail": "Al-Sayyali out (ligament/pelvic label conflicts); Gaari (hamstring) and Al-Shamrani (adductor) listed out by some feeds, no absences by others.",
+      "game": "Abha vs Al Fateh 7:50 AM ET",
+      "player": "Abha absences unverified",
+      "status": "Doubt/conflict",
+      "team": "Abha"
      },
      {
-      "affects": "Soccer scout tiers",
-      "answer": "XI ~6:50 AM ET",
-      "changed": "COIN FLIP, draw LIVE stands",
-      "detail": "Gaari/Al-Shamrani and Al-Abdulwahed status differs by source.",
-      "game": "Abha vs Al-Fateh 7:50 AM ET",
-      "player": "Abha/Fateh absences conflict",
+      "affects": "Soccer scout tiers Adjustment applied in this push: Listed missing/suspended by some feeds, no unavailable players by others — carried as conflict; Batna/Haraslin/Kanga reads unchanged; estimates not re-run.",
+      "answer": "XI ~6:50 AM ET decides",
+      "changed": "Carried as conflict; no tier depends on him",
+      "detail": "2-goal winger listed missing/suspended by some feeds; no unavailable players by others. Batna (4G+6A) and Haraslin (5G) unaffected.",
+      "game": "Abha vs Al Fateh 7:50 AM ET",
+      "player": "Faisal Al-Abdulwahed conflict",
       "status": "Doubt/conflict",
-      "team": "Abha / Al-Fateh"
+      "team": "Al Fateh"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Both late tests per consensus previews; Hilal LEAN win does not depend on either (Watkins/Martinelli front line carded); Inzaghi touchline status after appendix surgery unsettled; estimates not re-run.",
+      "answer": "XI ~10:30 AM ET decides",
+      "changed": "Hilal LEAN win stands on Watkins/Martinelli; goals LEAN ahead of side",
+      "detail": "Captain back in training, both late fitness tests per consensus previews. Inzaghi touchline status after appendix surgery unsettled.",
+      "game": "Al-Nassr vs Al Hilal 11:30 AM ET",
+      "player": "Salem Al-Dawsari / Akcicek late tests",
+      "status": "Doubt",
+      "team": "Al Hilal"
      }
     ]
    }
   },
-  "updatedAt": "2027-01-01T05:05:00-05:00"
+  "updatedAt": null
  },
  "insurance": null,
  "lab": [
@@ -12142,23 +12643,23 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1103,
+  "buildNumber": 1105,
   "dynamicAdjustments": {
    "applied": [
-    "downgrade:Ivan Toney SUSPENDED + Edouard Mendy OUT (Al-Ahli) (injuryWatch)",
-    "downgrade:Al-Nassr defensive absences (Martinez, Al-Amri, Al-Ghannam, Boushal, Angelo out; Coman doubtful) (injuryWatch)",
-    "annotate:Salem Al-Dawsari / Akcicek fitness tests (Al-Hilal) (dna,injuryWatch)",
-    "downgrade:Brenden Aaronson OUT; Okafor/Stach minutes-managed (Leeds) (injuryWatch)",
-    "annotate:Jack Grealish returns (Everton); Norgaard out (injuryWatch)"
+    "downgrade:Ivan Toney (Al Ahli) SUSPENDED + Edouard Mendy OUT (injuryWatch)",
+    "annotate:Cristiano Ronaldo (Al-Nassr) reported fit, XI unverified (daily,injuryWatch)",
+    "annotate:Noah Okafor (Leeds) managed late call (injuryWatch)",
+    "annotate:Faisal Al-Abdulwahed (Al Fateh) availability conflict (injuryWatch)",
+    "annotate:Salem Al-Dawsari / Akcicek late fitness tests (Al Hilal) (dna,injuryWatch)"
    ],
    "date": "2027-01-01",
-   "summary": "Jan 1 5:05AM ET soccer scout injury pass (Saudi Pro League Round 17 + Premier League MW19 opener, 4 games): Toney suspended + Mendy out downgrades Al-Ahli to weak LEAN at NEOM (draw LIVE, BTTS LEAN). Al-Nassr defensive depletion (Martinez/Al-Amri/Al-Ghannam/Boushal/Angelo out, Coman doubtful) makes Al-Hilal LEAN in the derby with draw LIVE; Ronaldo reported fit 45-50%, no fire scorer on slate. Al-Dawsari/Akcicek fitness tests annotated. Aaronson out + Okafor/Stach managed caps Leeds margin (win STRONG, win-by-2 weak LEAN). Grealish returns for Everton, not carded. Abha/Fateh absence conflicts annotated, COIN FLIP. Nothing stale left standing; adjustments are in the scout tiers themselves, analyst estimates not re-run.",
-   "updatedAt": "2027-01-01T05:05:00-05:00"
+   "summary": "Jan 1 soccer scout injury pass: Al Ahli's Toney (suspended) + Mendy (thigh) OUT downgrades the Ahli win to LEAN (weak) and caps BTTS/Over at LEAN in the same push; Ronaldo reported fit but XI-unverified stays conditional (not promoted); Coman highly unlikely, Okafor a managed late call — both annotated, not carded as firm. Analyst estimates not re-run.",
+   "updatedAt": "2027-01-01 05:00 AM ET"
   },
   "labRows": 30,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o23.5 + C. Parkinson receptions o3.5 + J. Johnson rec yards o32.5 + R. Virgil rec yards o35.5 = <b>+1396</b>, joint 0.565 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 15",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 7 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 6 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-28) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 5 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -15271,7 +15772,7 @@
     "meta": {
      "date": "2026-12-31",
      "gamesFinal": 497,
-     "generated": "2027-01-01T10:05:05",
+     "generated": "2027-01-01T10:27:51",
      "note": "Season first-basket history from ESPN play-by-play (497 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -26385,71 +26886,65 @@
  "soccer": {
   "assists": [
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "note": "8–10 league assists, league leader on every feed",
     "players": "João Félix",
     "team": "Al-Nassr"
    },
    {
-    "game": "Abha vs Al-Fateh",
-    "note": "6 assists, 2nd in the league, 10 involvements in Al-Fateh's 14 goals",
+    "game": "Abha vs Al Fateh",
+    "note": "6, 2nd in the league",
     "players": "Mourad Batna",
-    "team": "Al-Fateh"
+    "team": "Al Fateh"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "note": "5–6",
     "players": "Ollie Watkins",
-    "team": "Al-Hilal"
+    "team": "Al Hilal"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "note": "5",
     "players": "Rúben Neves",
-    "team": "Al-Hilal"
+    "team": "Al Hilal"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "note": "5",
     "players": "Crysencio Summerville",
-    "team": "Al-Hilal"
+    "team": "Al Hilal"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
-    "note": "5",
-    "players": "Sultan Mandash",
-    "team": "Al-Hilal"
-   },
-   {
-    "game": "NEOM vs Al-Ahli",
-    "note": "4–5, team leader, bigger load without Toney",
+    "game": "NEOM vs Al Ahli",
+    "note": "4–5, provider conflict",
     "players": "Eduard Spertsyan",
-    "team": "Al-Ahli"
+    "team": "Al Ahli"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
-    "note": "4–5",
-    "players": "Sadio Mané",
-    "team": "Al-Nassr"
-   },
-   {
-    "game": "NEOM vs Al-Ahli",
+    "game": "NEOM vs Al Ahli",
     "note": "3",
     "players": "Saïd Benrahma",
     "team": "NEOM"
    },
    {
-    "game": "NEOM vs Al-Ahli",
+    "game": "NEOM vs Al Ahli",
     "note": "3",
     "players": "Francisco Trincão",
-    "team": "Al-Ahli"
+    "team": "Al Ahli"
+   },
+   {
+    "game": "Leeds United vs Everton",
+    "note": "3 each",
+    "players": "Harry Wilson / Sean Longstaff",
+    "team": "Leeds"
    }
   ],
   "bttsAll": [
    {
     "game": "Leeds United vs Everton",
     "inPlay": false,
-    "note": "LEAN NO — Leeds BTTS 1/5 L5, 2/10 L10, 4 conceded in 8 at home; Everton scored 3/5 but 7 in 8 away. Market BTTS Yes 1.91 — desk shades No.",
+    "note": "LEAN NO — Leeds BTTS 1/5 in L5 (2/10 in L10) with 3 clean sheets; Everton scored 4 in their L5 and 7 in 9 away. Market BTTS is ~1.91 both ways — desk against the Yes side at that price.",
     "tier": "LEAN NO"
    }
   ],
@@ -26457,26 +26952,26 @@
   "date": "2027-01-01",
   "draws": [
    {
-    "game": "Abha vs Al-Fateh",
-    "note": "Draw LIVE — Abha 4 draws in 8 at home, winless in 16, modal 1-1/1-0, neither attack can separate.",
+    "game": "Abha vs Al Fateh",
+    "note": "Draw LIVE — Abha 0-4-4 at home, modal 1–1 in the model grids, both sides winless in five.",
     "score": "",
     "status": "live"
    },
    {
-    "game": "NEOM vs Al-Ahli",
-    "note": "Draw LIVE — modal 1-1, Al-Ahli weakened and away, NEOM solid at home but goal-shy.",
+    "game": "NEOM vs Al Ahli",
+    "note": "Draw LIVE — modal 1–1 across previews/models, Al-Ahli's away record (3-1-4) and two star absences vs NEOM's home defence.",
     "score": "",
     "status": "live"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
-    "note": "Draw LIVE — 4 draws in last 8 meetings, Hilal's last 4 league visits here all drew, modal 1-1.",
+    "game": "Al-Nassr vs Al Hilal",
+    "note": "Draw LIVE — 1–1 is the modal score in most model grids and two editorial previews; last four Hilal league visits here were all draws; a draw also keeps Hilal's 31-game away unbeaten run alive.",
     "score": "",
     "status": "live"
    },
    {
     "game": "Leeds United vs Everton",
-    "note": "Draw secondary — 1-1 is in the modal cluster and Moyes sides draw, but Leeds' home record vs Everton's winless run keeps STRONG home win ahead. Not flagged LIVE.",
+    "note": "Draw secondary — 1–1 is the single likeliest score in several Poisson grids and 1–1/2–1 cluster with 1–0, but Leeds' unbeaten home record (5-3-0) and Everton's winless run keep the home win ahead. Not flagged LIVE.",
     "score": "",
     "status": "live"
    }
@@ -26484,44 +26979,46 @@
   "fireBtts": [],
   "fireGk": [
    {
-    "game": "Abha vs Al-Fateh",
+    "game": "Abha vs Al Fateh",
     "level": "HIGH",
     "player": "Adrian Šemper",
     "team": "Al-Fateh"
-   },
-   {
-    "game": "Al-Nassr vs Al-Hilal",
-    "level": "HIGH",
-    "player": "Bento",
-    "team": "Al-Nassr"
    }
   ],
-  "fireScorers": [],
+  "fireScorers": [
+   {
+    "est": "~45–50%",
+    "game": "Al-Nassr vs Al Hilal",
+    "player": "Cristiano Ronaldo",
+    "team": "Al-Nassr",
+    "tier": ""
+   }
+  ],
   "games": [
    {
     "blocks": {
-     "BTTS indicator": "COIN FLIP, shade NO — Abha scored 2/5 and 4/10, 9 goals in 16; Al-Fateh scored 4/5 with clean sheets 1/5 keeps Yes alive. Market BTTS Yes 1.73 shorter than desk read.",
-     "Draw watch": "Draw LIVE — Abha 4 draws in 8 at home, winless in 16, modal 1-1/1-0, neither attack can separate.",
-     "First-half goal": "Coin flip — Abha have never led at HT at home and score late; Fateh's 31–45' cluster is the counterweight.",
-     "Form": "Abha league L5: 0-2-3, GF 2–GA 5, BTTS 2/5, clean sheets 1/5, scored 2/5, all five Under 2.5. L10: 0-4-6, GF 4–GA 11, BTTS 4/10, clean sheets 2/10, scored 4/10. Home 0-4-4 (4–8). Al-Fateh league L5: 1-0-4, GF 4–GA 9, BTTS 3/5, clean sheets 1/5, scored 4/5, three straight defeats. L10: 2-0-8, GF 12–GA 25, BTTS 7/10, clean sheets 1/10, scored 8/10. Away 1-2-5 (8–17).",
-     "Goalkeeper saves": "Adrian Šemper (Al-Fateh) HIGH — 4.2 saves/90, 66.7% save rate behind a defence that has conceded 32; busiest profile on the slate if Abha's home shot volume shows up. Donovan Léon (Abha) LOW — 2.2 saves/90, home volume lower still; Abha home games are low-event.",
-     "Header": "Saudi Pro League Round 17, bottom-two relegation six-pointer. Abha 18th, 5 pts (0-5-11, 9–24), winless all season; Al-Fateh 17th, 9 pts (2-3-11, 14–32). Coaches: Noureddine Zekri (Abha) vs Jamal Sellami (Al-Fateh), per one source. Both rested ~15–16 days.",
-     "Injuries / absences": "Sources conflict — unconfirmed until XIs. Abha OUT: Basil Al-Sayyali (label conflicts); Gaari (hamstring, since Nov 27) and Khaled Al-Shamrani (adductor, since Dec 4) out per two sources, \"no absences\" per others (likely stale). Al-Fateh: Faisal Al-Abdulwahed (2 goals) missing/suspended per two sources, no absentees per others. No source doubts Batna/Haraslín/Kanga.",
-     "Script": "Two different games are possible: Abha's home cage (1.50 total goals/game, 4 draws in 8, never led at HT at home) or Al-Fateh's away shootout profile (3.13 total goals/game, 2.13 conceded/game away). Desk read: the cage is likelier — Abha cannot score (9 in 16) and Fateh's leakiness needs an opponent who attacks. One goal or none separates them; draw LIVE.",
-     "Sentiment check": "Previews split narrow Abha home win vs 1-1 modal; nobody cards a blowout. Desk cards no side — the trap is backing a winless team at favourite-ish prices (2.23–2.45) or trusting Fateh's away goals profile against the league's lowest-event home side.",
-     "Style clash": "Abha 4-4-1-1/4-5-1, Fekir behind Batshuayi, low block and late pressure (8 of 9 league goals after the 60th minute) vs Al-Fateh 5-4-1/5-3-2 built around Batna (4 goals, 6 assists — 10 involvements in 14 team goals) and Haraslín. Timing pattern: Fateh score 31–45' (6 of 14) but conceded 10 after the 75th minute — late Abha pressure vs late Fateh leakage.",
-     "Top assist candidates": "Batna (Al-Fateh) — 6 league assists, 2nd in the league; assist read is Batna-or-nobody (next best on either team is 1). LEAN at best.",
-     "Top scorer candidates": "Haraslín (Al-Fateh) 30–35% — 5 league goals, scored in his last two December outings. Batna (Al-Fateh) 25–30% — 4 goals, 6 assists, on everything. Batshuayi (Abha) 20–25% — 2 goals, team-high xG profile vs 2 scored. Gory (Abha) 15–20% — 2 goals. Kanga (Al-Fateh) 15–20% — 3 goals. Fekir (Abha) 15–20% — 1 goal, creative name.",
-     "Totals ladder": "Expected total ~2.2 analyst est. Over 1.5 LEAN · Over 2.5 AGAINST (Under 2.5 LEAN) · Over 3.5 AGAINST. Market: Over 2.5 1.96, Under 2.5 ~1.83–1.91 — desk agrees with the Under shade. H2H Over 2.5 in last 5 meetings is older versions of both teams — weighted lightly.",
-     "Win by 2+": "Neither side — no lean. Abha have not scored twice in a home game all season; Fateh's only away win was 3-2."
+     "BTTS indicator": "No lean carded — Abha scored 2/5 with 4 home blanks vs Al-Fateh BTTS 5/8 away. Gate fails on Abha's attack; market BTTS Yes ~1.73 is not endorsed.",
+     "Draw watch": "Draw LIVE — Abha 0-4-4 at home, modal 1–1 in the model grids, both sides winless in five.",
+     "First-half goal": "Coin flip — Al-Fateh scored 6 of 14 in the 31–45 window but Abha's home first halves are scoreless-leaning (led at HT in 0/8, conceded first in 75% of home games).",
+     "Form": "Abha league L5: 0-2-3, GF 2–GA 5, BTTS 2/5, clean sheets 1/5, scored 2/5 (all five Under 2.5). L10: 0-4-6, GF 4–GA 11, BTTS 4/10, clean sheets 2/10, scored 4/10. Home 0-4-4 (4–8), Over 2.5 in 1/8, failed to score in 4/8. Al Fateh league L5: 1-0-4, GF 4–GA 9, BTTS 3/5, clean sheets 1/5, scored 4/5 (three straight defeats). L10: 2-0-8, GF 12–GA 25, BTTS 7/10, clean sheets 1/10, scored 8/10. Away 1-2-5 (8–17), Over 2.5 in 5/8.",
+     "Goalkeeper saves": "Adrian Šemper (Al Fateh) HIGH — 4.2 saves/90, 3 clean sheets behind a defence that has conceded 32; the slate's busiest keeper if Abha's home shot volume shows up. Donovan Léon (Abha) LOW — 2.2 saves/90 (1.71 at home), 2 clean sheets; Abha home games are low-event, so his count depends on Batna/Haraslín creating away.",
+     "Header": "Saudi Pro League Matchday 17, bottom-two relegation six-pointer. Abha 18th, 5 pts (0-5-11, 9–24), winless all season, 4 pts behind Al Fateh; Al Fateh 17th, 9 pts (2-3-11, 14–32). Coaches: Noureddine Zekri (Abha, since Dec) vs Jamal Sellami (Al Fateh, since Oct). Both rested ~15–16 days.",
+     "Injuries / absences": "Abha OUT: Basil Al-Sayyali (ligament/pelvic — label conflicts). Listed out by some feeds only: Juriën Gaari (hamstring/thigh, since 27 Nov), Khaled Al-Shamrani (adductor, since 4 Dec) — other feeds report no absences, treated as stale. Al Fateh: Faisal Al-Abdulwahed (2 goals) listed missing/suspended by some feeds, no unavailable players by others — conflict carried openly. No source lists Batna/Haraslín/Kanga as doubtful.",
+     "Script": "The slate's lowest-event game on paper: Abha's home games average 1.50 total goals with four draws in eight, against an Al-Fateh side whose away games average 3.13. Which profile wins decides totals — the modal outcome is a 1–1 or a single-goal home win, and neither side has shown it can win by margin.",
+     "Sentiment check": "Previews split on a near coin-flip with a narrow Abha home lean (models ~35–39% Abha, ~31–36% Al-Fateh). Desk agrees there is no side to card: the trap is backing either favourite price in a game between the league's two worst defences-by-record where the home side cannot score. H2H (all five recent meetings Over 2.5) is from older, higher-scoring versions of both teams — weighted lightly.",
+     "Style clash": "Abha's sterile home possession (12.1 shots/game at home, 0.50 scored/game, led at HT in 0/8) vs Al-Fateh's leaky away defence (2.13 conceded/game away, 10 goals conceded after the 75th minute — the league's weakest late spell). Abha score 8 of their 9 league goals after the 60th minute, so the late window is where this game lives.",
+     "Top assist candidates": "Batna (Al Fateh) — 6 league assists, 2nd in the league; next on the team has 1. Abha: nobody above 1 (Rosier, Al-Dossary, Al-Johani). LEAN at best.",
+     "Top scorer candidates": "Haraslín (Al Fateh) 25–30% — 5 league goals, scored in each of his last two December outings. Batna (Al Fateh) 25–30% — 4 goals, 6 assists, 10 involvements of the team's 14 goals. Batshuayi (Abha) 15–20% — 2 goals (1 pen), team-high xG 3.8 vs 2 scored. Gory (Abha) 15–20% — 2 goals. Kanga (Al Fateh) 15–20% — 3 goals.",
+     "Totals ladder": "Expected total ~2.0 analyst est. Over 1.5 LEAN · Under 2.5 LEAN (weak) · Over 3.5 AGAINST. Market: Over 2.5 ~1.96, BTTS Yes ~1.73 — desk shades Under against the market on Abha's home profile, with Al-Fateh's away leakage (2.13 GA/game) as the named counterweight.",
+     "Win by 2+": "Neither side — no lean. Abha have never scored more than once at home in the data shown; Al-Fateh's only away win was 3–2."
     },
-    "g": "Abha vs Al-Fateh",
+    "g": "Abha vs Al Fateh",
     "inPlay": false,
     "ladder": {
-     "expected": 2.2,
-     "game": "Abha vs Al-Fateh",
+     "expected": 2.0,
+     "game": "Abha vs Al Fateh",
      "over15": "LEAN",
-     "over25": "AGAINST",
+     "over25": "",
      "over35": "AGAINST"
     },
     "time": "7:50 AM ET",
@@ -26529,26 +27026,26 @@
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN Yes — Al-Ahli scored 5/5 with clean sheets 0/5 and concede 2.25/game away; NEOM scored only 3/5 and never vs Al-Ahli keeps it off STRONG. Mendy out helps the NEOM leg; Toney out hurts the Al-Ahli leg. Market BTTS Yes ~1.57–1.62.",
-     "Draw watch": "Draw LIVE — modal 1-1, Al-Ahli weakened and away, NEOM solid at home but goal-shy.",
-     "First-half goal": "Likely — Al-Ahli scored in the first half in each of their last five league games; NEOM first halves lower-event.",
-     "Form": "NEOM league L5: 1-1-3, GF 5–GA 9, BTTS 3/5, clean sheets 1/5, scored 3/5, winless in 4 (1 pt). L10: 3-2-5, GF 12–GA 14, BTTS 5/10, clean sheets 2/10, scored 6/10. Al-Ahli league L5: 4-1-0, GF 12–GA 5, BTTS 5/5, clean sheets 0/5, scored 5/5 — four of five at home, all with Toney. L10: 8-1-1, GF 29–GA 14, BTTS 8/10, clean sheets 2/10, scored 10/10. Season: Al-Ahli BTTS 11/16, Over 2.5 14/16; NEOM BTTS 6/16, Over 2.5 6/16.",
-     "Goalkeeper saves": "Luís Maximiano (NEOM) MID — 3.33 saves/90 in 6 apps (small sample), 6 saves last time out; NEOM's low GA at home caps volume. Abdulrahman Al-Sanbi (Al-Ahli) LOW — 0.94 saves/90 in 382 league minutes, thin/uncertain profile; volume depends on NEOM's home attack (1.50 GF/game) testing a reserve keeper.",
-     "Header": "Saudi Pro League Round 17. NEOM 8th, 23 pts (7-2-7, 21–18); Al-Ahli 4th, 34 pts (11-1-4, 40–24). NEOM home 4-1-3 (12–9); Al-Ahli away 3-1-4 (13–18) vs 8-0-0 at home. Coach: Christophe Galtier (NEOM).",
-     "Injuries / absences": "Al-Ahli OUT: **Ivan Toney SUSPENDED** (yellow-card accumulation; league top scorer), **Édouard Mendy OUT** (thigh strain, did not travel). Deputies: Al-Buraikan up top (started and scored in Toney's October absence), Al-Sanbi in goal. Majrashi/Hamed omitted (technical); Bondarenko returns to squad; Radif doubt single-source, unconfirmed. NEOM: no reported injuries/suspensions; Lacazette expected to start over Camara.",
-     "Script": "Table says Al-Ahli; team news says close. Without Toney (suspended) and Mendy (out), Al-Ahli's two biggest edges — focal scorer and keeper — are gone, away from home where they concede 2.25/game, against a compact NEOM side that keeps home games low-event. NEOM's problem is scoring: winless in 4, never scored vs Al-Ahli. 1-1 modal, 1-2 the away-win shape.",
-     "Sentiment check": "Consensus: Al-Ahli slight favourites, BTTS/Over the common angles, 1-1 modal. Desk agrees and downgrades the side to weak LEAN on the Toney/Mendy news — the trap is pricing Al-Ahli off their season numbers (Toney-inflated, home-inflated) instead of today's XI. Generic previews still starting Toney/Mendy are stale.",
-     "Style clash": "NEOM 4-4-2, Lacazette–Benrahma front two, Masouras outlet, sterile-dominance risk (70% possession, 2 shots on target in last home game, 0-0) vs Al-Ahli 4-2-3-1, Galeno/Gonçalves width, Trincão between lines, Spertsyan creating for Al-Buraikan instead of Toney — penalty-box and penalty threat drops sharply (Toney scored 11 penalties among his 19–20).",
-     "Top assist candidates": "Spertsyan (Al-Ahli) — 4–5 league assists, team leader, load grows without Toney. Benrahma (NEOM) — 3. Trincão (Al-Ahli) — 3. Lacazette (NEOM) — 2. LEAN at best.",
-     "Top scorer candidates": "Lacazette (NEOM) 35–40% — 7 league goals. Trincão (Al-Ahli) 30–35% — 6 goals, next-highest available scorer. Benrahma (NEOM) 30–35% — 5 goals, 3 assists. Al-Buraikan (Al-Ahli) 25–30% — 2 goals, Toney's replacement. Galeno / Gonçalves (Al-Ahli) 20–25% each — 2 goals each, both scored last time out. Toney NOT carded (suspended).",
-     "Totals ladder": "Expected total ~2.8 analyst est. Over 1.5 LEAN · Over 2.5 LEAN · Over 3.5 AGAINST. Market: Over 2.5 ~1.70–1.95 after drifting from 1.56 at open — desk agrees direction, softer without Toney.",
-     "Win by 2+": "Neither side carded — Al-Ahli's only multi-goal away win in L10 was 4-0 at Al-Fateh, and that was with Toney; NEOM rarely win big at home."
+     "BTTS indicator": "LEAN BTTS Yes — Al-Ahli scored 5/5 with 0 clean sheets in L5 and concede 2.25/match away; NEOM scored 3/5 at home. Counterweight named: NEOM have never scored against Al-Ahli (0 in 2 meetings) and Al-Ahli's L5 BTTS run was built with Toney. Not STRONG.",
+     "Draw watch": "Draw LIVE — modal 1–1 across previews/models, Al-Ahli's away record (3-1-4) and two star absences vs NEOM's home defence.",
+     "First-half goal": "Likely — Al-Ahli scored in the first half in each of their last five league games on the listed scorelines; NEOM first halves are lower-event, which caps it at likely-not-strong.",
+     "Form": "NEOM league L5: 1-1-3, GF 5–GA 9, BTTS 3/5, clean sheets 1/5, scored 3/5 (winless in last 4, 1 pt). L10: 3-2-5, GF 12–GA 14, BTTS 5/10, clean sheets 2/10, scored 6/10. Home 4-1-3 (12–9); season BTTS 6/16, Over 2.5 6/16, clean sheets 5/16. Al Ahli league L5: 4-1-0, GF 12–GA 5, BTTS 5/5, clean sheets 0/5, scored 5/5 (four of five at home). L10: 8-1-1, GF 29–GA 14, BTTS 8/10, clean sheets 2/10, scored 10/10. Away 3-1-4 (13–18, 2.25 conceded/match); home 8-0-0 (27–6).",
+     "Goalkeeper saves": "Luís Maximiano (NEOM) MID — 3.33 saves/90 in 6 league apps (2.33 at home), 6 saves in the 4–2 loss at Al-Shabab; NEOM's low GA caps volume at home. Abdulrahman Al-Sanbi (Al Ahli) LOW — 4 saves in 382 league minutes (0.94/90), 2 clean sheets; thin deputy sample, Mendy out.",
+     "Header": "Saudi Pro League Matchday 17. NEOM 8th, 23 pts (7-2-7, 21–18); Al Ahli 4th, 34 pts (11-1-4, 40–24). Coaches: Christophe Galtier (NEOM) vs Matthias Jaissle (Al Ahli). **Al-Ahli without Toney (suspended) and Mendy (thigh strain)** — see injuries.",
+     "Injuries / absences": "Al Ahli OUT: Ivan Toney (suspended, accumulated yellows — 4th booking vs Al-Ettifaq), Édouard Mendy (thigh muscle strain, did not travel). Also out/omitted: Ali Majrashi, Rayan Hamed (technical). Bondarenko returns to the travelling squad. Expected deputies: Abdulrahman Al-Sanbi in goal, Firas Al-Buraikan leading the line — backtest note: Al-Buraikan started and scored when Toney was absent in October's 3–2 win at Al-Fayha (n=1, labeled as such, not a finding). NEOM: no reported injuries/suspensions; selection question is Camara vs Lacazette (Lacazette expected to return).",
+     "Script": "A favourite priced on reputation and home form playing away without its scorer: Al-Ahli's season numbers (2.50 scored/match, 15/16 scored) are Toney- and home-inflated, and away without him they meet the league's third-best defence-by-GA at home. NEOM are compact and low-event at home but winless in four and have never scored against Al-Ahli. 1–1 is the centre.",
+     "Sentiment check": "Consensus shape: Al-Ahli slight favourites, 1–1 the common score, BTTS/Over the common goals angles. Desk agrees on shape but caps the side at LEAN (weak) — the trap is the 4th-vs-8th table gap, which ignores that Al-Ahli's attack is Toney (suspended) and their keeper is a deputy (Mendy out) away from home. Generic previews still listing Toney/Mendy/Bułka as starters are stale and disregarded.",
+     "Style clash": "NEOM's 4-4-2 (Benrahma dropping off Lacazette, Masouras the right outlet; sterile 70%-possession 0–0 vs Al-Taawoun last home game) vs Al-Ahli's 4-2-3-1 wide rotation (Galeno/Gonçalves pulling a midfield four apart, Trincão between lines, Spertsyan creating) now missing its focal point — the penalty-box presence and penalty threat that produced roughly half their league goals.",
+     "Top assist candidates": "Spertsyan (Al Ahli) — 4–5 league assists (provider conflict), team assist leader. Benrahma (NEOM) — 3. Trincão (Al Ahli) — 3. Lacazette (NEOM) — 2. LEAN at best.",
+     "Top scorer candidates": "Lacazette (NEOM) 30–35% — 7 league goals, 2 assists. Trincão (Al Ahli) 25–30% — 6 goals, 3 assists, next-highest available scorer with Toney out. Benrahma (NEOM) 25–30% — 5 goals, 3 assists (team assist leader). Al-Buraikan (Al Ahli) 15–20% — 2 goals, expected Toney deputy. Galeno / Gonçalves (Al Ahli) 15–20% — 2 goals each. Toney NOT carded (suspended).",
+     "Totals ladder": "Expected total ~2.8 analyst est. Over 1.5 LEAN · Over 2.5 LEAN · Over 3.5 AGAINST. Market: Over 2.5 ~1.70–1.95, BTTS Yes ~1.57–1.62, both drifted softer since the open (O2.5 1.56 → ~1.70) on the Toney/Mendy news — desk agrees direction at LEAN only, explicitly downgraded from what the season profile would suggest with Toney in.",
+     "Win by 2+": "Neither side carded — Al-Ahli's multi-goal away wins in L10 came at Al-Fateh (4–0) with Toney; NEOM rarely win big at home."
     },
-    "g": "NEOM vs Al-Ahli",
+    "g": "NEOM vs Al Ahli",
     "inPlay": false,
     "ladder": {
      "expected": 2.8,
-     "game": "NEOM vs Al-Ahli",
+     "game": "NEOM vs Al Ahli",
      "over15": "LEAN",
      "over25": "LEAN",
      "over35": "AGAINST"
@@ -26558,119 +27055,119 @@
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN Yes (strong end) — both scored 10/10 in league L10, H2H never 0-0, Nassr BTTS 63% season; Hilal BTTS 38% season and clean sheets 3/5 cap it below STRONG. Market BTTS Yes 1.40–1.43.",
-     "Draw watch": "Draw LIVE — 4 draws in last 8 meetings, Hilal's last 4 league visits here all drew, modal 1-1.",
-     "First-half goal": "Likely — both attacks start fast enough (Nassr 31–45' peak, 8 of 37) and Nassr's back line is makeshift; derby caution is the counterweight.",
-     "Form": "Nassr league L5: 4-0-1, GF 9–GA 6, BTTS 3/5, clean sheets 2/5, scored 5/5. L10: 8-1-1, GF 22–GA 11, BTTS 6/10, clean sheets 4/10, scored 10/10. Season BTTS 63%, Over 2.5 75%, failed to score 0 times. Hilal league L5: 4-1-0, GF 13–GA 3, BTTS 2/5, clean sheets 3/5, scored 5/5. L10: 9-1-0, GF 28–GA 7, BTTS 4/10, clean sheets 6/10, scored 10/10. Season BTTS 38%, Over 2.5 69%, 9 clean sheets. Rest: Hilal fresher (last played Dec 21); Nassr played Dec 23 + 27.",
-     "Goalkeeper saves": "Bento (Al-Nassr) MID — 1.5 saves/90 season profile (low volume faced) but today faces 3.50-goals/game away attack behind a makeshift defence; volume should run well above his norm. Yassine Bono (Al-Hilal) LOW — ~1.9 saves/90, 9 clean sheets, elite shot-stopping; Nassr's home attack tests him more than most, but Hilal suppress volume.",
-     "Header": "Saudi Pro League Round 17, Riyadh derby, title-race swing game. Al-Nassr 2nd, 40 pts (13-1-2, 37–17), perfect at home 8-0-0 (19–6); Al-Hilal 1st, 43 pts (14-1-1, 45–12), best away record 7-1-0 (28–6). Coaches: Ange Postecoglou (Nassr) vs Simone Inzaghi (Hilal, returning from appendix surgery — touchline status not fully settled). Nassr win levels points; Hilal win opens six.",
-     "Injuries / absences": "Nassr OUT: Iñigo Martínez, Abdulelah Al-Amri (adductor), Sultan Al-Ghannam, Nawaf Boushal (hamstring), Ângelo Gabriel (hamstring); Coman doubtful/highly unlikely (label conflicts); Al-Sharari out single-source. Ronaldo reported fit, expected to start (precautionary Super Cup sub, rested Dec 27 — no detailed club medical statement, so reported not confirmed). Al-Najdi available (continental ban only). Hilal: Salem Al-Dawsari and Akçiçek late fitness tests; Bouabré out single-source.",
-     "Script": "Elite attack vs elite attack, with Nassr's defence depleted and Hilal's intact. Hilal's away scoring (3.50/game) against a makeshift back line is the mismatch; Nassr's counters are Ronaldo's form (9 in last 7 league games), Félix's creation (league-leading assists) and a perfect home record. Derby history says draw (Hilal's last 4 league visits all drew); goals history says both score (never 0-0 in 36 SPL meetings). 1-1 modal, 1-2 / 2-2 next.",
-     "Sentiment check": "Editorial previews split 1-1 / 2-2 / 1-2; market money has moved to Hilal + goals. Desk agrees Hilal LEAN with draw live and goals LEAN — the traps are (a) backing Nassr's home record without pricing the defensive absences, and (b) paying market-short goals prices (Over 2.5 ~1.43) in a fixture whose modal score is 1-1.",
-     "Style clash": "Postecoglou high press vs Inzaghi control/depth. Nassr lead the league with 10 corner goals (>25% of their total); Hilal score 43 of 45 from inside the box. Late-goal profiles both sides (Nassr 16 after 60', Hilal 16 after 60' with a 76–90' peak) — the last half-hour is where this game is likeliest decided.",
-     "Top assist candidates": "Félix (Al-Nassr) — 8–10 league assists, league leader. Watkins (Al-Hilal) — 5–6. Neves / Summerville / Mandash (Al-Hilal) — 5 each. Mané (Al-Nassr) — 4–5. LEAN at best.",
-     "Top scorer candidates": "Ronaldo (Al-Nassr) 45–50% — 12–13 league goals (provider conflict), 9 in last 7 league games. Watkins (Al-Hilal) 45–50% — 11 league goals, 5–6 assists, most goal involvements in the fixture, vs depleted defence. Martinelli (Al-Hilal) 35–40% — 9 goals. Milinković-Savić (Al-Hilal) 25–30% — 7 goals. Félix (Al-Nassr) 25–30% — 3 goals, creator first. Mané (Al-Nassr) 20–25% — 3 goals. Neves (Al-Hilal) 20–25% — 5 goals, 4 penalties. Samú Costa (Al-Nassr) 20–25% — 6 goals from midfield. Ângelo/Coman NOT carded.",
-     "Totals ladder": "Expected total ~2.9 analyst est. Over 1.5 STRONG · Over 2.5 LEAN · Over 3.5 COIN FLIP at best. Market: Over 2.5 1.41–1.46, moved toward goals all week — desk agrees direction, sits softer: modal score is 1-1 and Hilal keep clean sheets in 6/10.",
-     "Win by 2+": "Al-Hilal COIN FLIP at best — away blowout profile vs draw-heavy derby and Nassr's perfect home record (5 of 8 home wins by one goal). Nassr win-by-2 AGAINST."
+     "BTTS indicator": "LEAN BTTS Yes — both scored 5/5 in L5, Nassr have failed to score zero times this season and lose their first-choice centre-backs, Hilal score 3.50/match away; H2H BTTS in 22 of 36 league meetings, never 0–0. Against STRONG: Hilal clean sheets 3/5 (6/10 in L10) and season BTTS only 38%. Market BTTS Yes ~1.40–1.43 agrees on direction.",
+     "Draw watch": "Draw LIVE — 1–1 is the modal score in most model grids and two editorial previews; last four Hilal league visits here were all draws; a draw also keeps Hilal's 31-game away unbeaten run alive.",
+     "First-half goal": "Likely — both attacks start fast (Nassr's peak window is 31–45'), both scored 5/5 in L5; derby caution is the counterweight.",
+     "Form": "Al-Nassr league L5: 4-1-0, GF 9–GA 6, BTTS 3/5, clean sheets 2/5, scored 5/5 (lost 1–3 at Al-Ahli, then four straight wins; no domestic loss since 20 Nov — the 27 Dec Al-Wasl AFC loss came with Ronaldo rested). L10: 8-1-1, GF 22–GA 11, BTTS 6/10, clean sheets 4/10, scored 10/10; failed to score 0 times this season. Al Hilal league L5: 4-1-0, GF 13–GA 3, BTTS 2/5, clean sheets 3/5, scored 5/5. L10: 9-1-0, GF 28–GA 7, BTTS 4/10, clean sheets 6/10, scored 10/10; unbeaten in 10 league games, 31 away league games unbeaten overall.",
+     "Goalkeeper saves": "Bono (Al Hilal) MID — ~1.9 saves/90, 9 clean sheets, ~74–77% save rate; elite suppression caps volume even against Nassr's attack (4 saves in his recent game at Al-Ettifaq). Bento (Al-Nassr) LOW — ~1.5 saves/90, 6 clean sheets, recent league saves 1-2-1-4; low shot volume faced despite the depleted back line in front of him.",
+     "Header": "Saudi Pro League Matchday 17, Riyadh derby, title-race swing game: Al-Nassr win levels the points at 43, a Hilal win opens a 6-point gap, a draw keeps it at 3. Al-Nassr 2nd, 40 pts (13-1-2, 37–17), perfect at home 8-0-0 (19–6); Al Hilal 1st, 43 pts (14-1-1, 45–12), best away record in the division 7-1-0 (28–6). Coaches: Ange Postecoglou (Nassr) vs Simone Inzaghi (Hilal — touchline status unsettled after late-Dec appendix surgery).",
+     "Injuries / absences": "Al-Nassr OUT: Sultan Al-Ghannam, Ângelo Gabriel (hamstring, ~4 wks), Nawaf Boushal (hamstring, ~4 wks), Iñigo Martínez (out since Nov), Abdulelah Al-Amri (adductor tear). DOUBTFUL/highly unlikely: Kingsley Coman (calf per most sources; thigh/hamstring per others — label conflicts, availability read consistent). **Ronaldo: reported fit, expected to start** — came off in the Super Cup with slight discomfort, rested vs Al-Wasl, reported not injured; no detailed club medical statement found, treated as reported-not-confirmed. Salem Al-Najdi AVAILABLE (Al-Wasl ban is continental only; one source listing him out contradicts its own XI — disregarded). Al Hilal: Salem Al-Dawsari (captain, back in training) and Yusuf Akçiçek late fitness tests; Bouabré (hamstring) out per a single source, unverified.",
+     "Script": "The slate's heavyweight game and its strongest goals read: two elite attacks, a home back line missing its centre-backs, and a derby history that refuses to produce a margin (last four Hilal visits all draws, never 0–0 in 36 league meetings). Hilal slight favourites on form and depth; the draw is live throughout.",
+     "Sentiment check": "Editorial previews split between 1–1 (101 Great Goals, TheyScored), 2–2 (Sports Mole) and a narrow Hilal win (1–2). Desk agrees: Hilal LEAN on depth and the injury mismatch, goals LEAN ahead of the side, draw live. The trap is Hilal at short prices away in a derby against a side that has never failed to score — and Nassr at home prices that ignore their back line.",
+     "Style clash": "Postecoglou's high press and set-piece edge (league-best 10 corner goals) vs Inzaghi's control and depth (43 of 45 goals from inside the box). Central mismatch: Nassr's depleted defence (Martínez out since Nov, Al-Amri adductor tear, both fullback options out, Coman highly unlikely) vs Watkins/Martinelli/Summerville; counterweight is Ronaldo's form (9 goals in last 7 league games) plus Félix creation (league-high assists) at a perfect home ground. Both sides score late — Nassr peak 31–45', Hilal peak 76–90'.",
+     "Top assist candidates": "Félix (Al-Nassr) — 8–10 league assists, leader on every feed (48 chances created). Watkins (Al Hilal) — 5–6. Neves (Al Hilal) — 5. Summerville (Al Hilal) — 5. Mané (Al-Nassr) — 4–5. LEAN at best.",
+     "Top scorer candidates": "Ronaldo (Al-Nassr) 45–50% only if he starts — 12–13 league goals (provider conflict), 9 in his last 7 league games; not 🔥 on an unverified start vs a 12-GA defence. Watkins (Al Hilal) 40–45% — 11 league goals (13 apps, 1 pen), 5–6 assists, most involvements in the fixture. Martinelli (Al Hilal) 35–40% — 9 league goals in 11 apps. Milinković-Savić (Al Hilal) 25–30% — 7 goals. Samú Costa (Al-Nassr) 20–25% — 6 goals.",
+     "Totals ladder": "Expected total ~2.9 analyst est. Over 1.5 STRONG · Over 2.5 LEAN (strong end) · Over 3.5 LEAN (weak). Market: Over 2.5 ~1.41–1.46, BTTS Yes ~1.40–1.43, money moved toward Hilal + goals into the game — desk agrees direction, sits softer than the juiced prices; the 1–1 modal and Hilal's 6 clean sheets in L10 cap the ceiling.",
+     "Win by 2+": "Neither side carded — Hilal's away blowout profile (28 in 8) meets a perfect home record and a draw-heavy derby; Nassr's home wins are tight (5 of 8 by one goal)."
     },
-    "g": "Al-Nassr vs Al-Hilal",
+    "g": "Al-Nassr vs Al Hilal",
     "inPlay": false,
     "ladder": {
      "expected": 2.9,
-     "game": "Al-Nassr vs Al-Hilal",
+     "game": "Al-Nassr vs Al Hilal",
      "over15": "STRONG",
      "over25": "LEAN",
-     "over35": "COIN FLIP"
+     "over35": "LEAN"
     },
     "time": "11:30 AM ET",
     "venue": "Al-Awwal Park, Riyadh"
    },
    {
     "blocks": {
-     "BTTS indicator": "LEAN NO — Leeds BTTS 1/5 L5, 2/10 L10, 4 conceded in 8 at home; Everton scored 3/5 but 7 in 8 away. Market BTTS Yes 1.91 — desk shades No.",
-     "Draw watch": "Draw secondary — 1-1 is in the modal cluster and Moyes sides draw, but Leeds' home record vs Everton's winless run keeps STRONG home win ahead. Not flagged LIVE.",
-     "First-half goal": "Coin flip — Leeds control without blitzing, Everton's block starts deep; quick turnaround both sides.",
-     "Form": "Leeds league L5: 3-1-1, GF 10–GA 3, BTTS 1/5, clean sheets 3/5, scored 3/5 (incl. 5-0 at Hull, 3-0 Fulham, 0-0 at Liverpool). L10: 6-1-3, GF 18–GA 8, BTTS 2/10, clean sheets 5/10, scored 6/10. Everton league L5: 0-2-3, GF 4–GA 8, BTTS 3/5, clean sheets 1/5, scored 3/5. L10: 2-3-5, GF 10–GA 16, BTTS 6/10, clean sheets 2/10, scored 7/10. Winless in 8 league games. Last 4 meetings all Under 2.5.",
-     "Goalkeeper saves": "Jordan Pickford (Everton) MID — 2.78 saves/90, away at a side unbeaten at home; Everton concede shots (15.3/game faced). James Trafford (Leeds) MID — 3.22 saves/90, 8 clean sheets, ~81% save rate, but Everton's away attack (7 in 8) caps volume.",
-     "Header": "Premier League MW19 opener (only top-5 league game today). Leeds 5th, 30 pts (8-6-4, 27–14), home 5-3-0 (15–4); Everton 14th, 19 pts (4-7-7, 18–25), away 1-3-5 (7–15). Referee Farai Hallam. Both played Dec 29 — third league game in a week for Leeds.",
-     "Injuries / absences": "Leeds OUT: Brenden Aaronson (foot, per PL/Farke), Mateo Joseph (knee, multiple previews). Managed/late calls: Okafor (first start after adductor injury, 61' at Hull — biggest doubt), Stach (2 off bench at Hull, missed Wed training as precaution, minutes managed), Rodon (first 90 in a long time), Gudmundsson (careful handling). No new injuries per Farke. Everton OUT: Christian Nørgaard (Achilles surgery) only. Grealish returns; Armstrong fit; Barry benched vs City — restoration not automatic.",
-     "Script": "Unbeaten-at-home Leeds against winless-in-8 Everton. Leeds' disciplined 3-4-2-1 feeds Calvert-Lewin (11 league goals) in the box; Moyes' compact block frustrates and counters through Grealish (back from ineligibility) and Barry. First goal likely decisive. 1-0 / 2-1 Leeds modal cluster, 1-1 live alternative — STRONG win, soft margin.",
-     "Sentiment check": "Editorial consensus Leeds 2-1; data-model modals split 1-0 / 1-1. Desk agrees Leeds STRONG, low-to-mid total — the trap is extending the Hull 5-0 into a blowout read against a Moyes block on a three-game week.",
-     "Style clash": "Leeds territorial pressure (13.0 shots/game, xG 1.61/game) and Elland Road defence (4 conceded in 8) vs Everton's deep block that just held Man City 0-0 and poor finishing (1.00 GF/game despite xG 1.27/game). Everton face 15.3 shots/game — Pickford's volume is the away side's path to a point.",
-     "Top assist candidates": "Wilson / Longstaff (Leeds) — 3 league assists each. Muharemović / Gudmundsson (Leeds) — 2 each. Barry (Everton) — 2. Grealish (Everton) — 0 goals/0 assists in 12 league apps; return is a shape change, not a carded assist read. LEAN at best.",
-     "Top scorer candidates": "Calvert-Lewin (Leeds) 40–45% — 11 league goals, focal point at home. Barry (Everton) 30–35% — 7 league goals (13 all comps), if restored to XI. Okafor (Leeds) 25–30% only if he starts — 4 goals, minutes-managed; unrated if benched. Dewsbury-Hall (Everton) 20–25% — 4 goals. Stach (Leeds) 20–25% if he starts — 3 goals, 2 off bench last time out.",
-     "Totals ladder": "Expected total ~2.3 analyst est. Over 1.5 LEAN · Over 2.5 AGAINST (Under 2.5 LEAN) · Over 3.5 AGAINST. Market: Over 2.5 2.00, Under 2.5 1.80 — desk agrees. Last 4 H2H all Under 2.5.",
-     "Win by 2+": "Leeds LEAN (weak) — only win-by-2 lean on the slate, capped by modal 1-0/2-1 cluster, Everton's City shutout, and Leeds' managed minutes. Everton win-by-2 AGAINST."
+     "BTTS indicator": "LEAN NO — Leeds BTTS 1/5 in L5 (2/10 in L10) with 3 clean sheets; Everton scored 4 in their L5 and 7 in 9 away. Market BTTS is ~1.91 both ways — desk against the Yes side at that price.",
+     "Draw watch": "Draw secondary — 1–1 is the single likeliest score in several Poisson grids and 1–1/2–1 cluster with 1–0, but Leeds' unbeaten home record (5-3-0) and Everton's winless run keep the home win ahead. Not flagged LIVE.",
+     "First-half goal": "Coin flip leaning likely — Leeds scored in their last two home games before half-time windows aside, both sides are managed-minute heavy on a third game in a week; the 1–0 modal shapes are often late/single-goal games.",
+     "Form": "Leeds league L5: 3-1-1, GF 10–GA 3, BTTS 1/5, clean sheets 3/5, scored 3/5 (incl. 5–0 at Hull, 3–0 vs Fulham, 0–0 at Liverpool). L10: 6-1-3, GF 18–GA 8, BTTS 2/10, clean sheets 5/10, scored 6/10. Home 5-3-0 (15–4). Everton league L5: 0-2-3, GF 4–GA 8, BTTS 3/5, clean sheets 1/5, scored 3/5 (incl. 0–0 vs Man City). L10: 2-3-5, GF 10–GA 16, BTTS 6/10, clean sheets 2/10, scored 7/10 — winless in 8 league games, last win 3–1 vs Coventry on 6 Nov.",
+     "Goalkeeper saves": "James Trafford (Leeds) MID — 3.22 saves/90, 8 clean sheets, ~81% save rate; Everton's thin away attack (7 goals in 9 away) caps his volume. Jordan Pickford (Everton) MID — 2.78 saves/90, 25 conceded behind a side facing 15.3 shots/game; Leeds' home pressure keeps him busy without making it HIGH.",
+     "Header": "Premier League Matchweek 19, the only Premier League game on New Year's Day. Leeds United 5th, 30 pts (8-6-4, 27–14), unbeaten at home 5-3-0 (15–4); Everton 14th, 19 pts (4-7-7, 18–25), away 1-3-5 (7–15). Referee Farai Hallam. Third league game in a week for Leeds (both sides played 29 Dec) — rotation is a live variable.",
+     "Injuries / absences": "Leeds OUT: Brenden Aaronson (foot, definite absentee per PL/Farke), Mateo Joseph (knee, per multiple previews). Late calls/managed: Noah Okafor (61 mins at Hull, first start after adductor injury — biggest doubt), Anton Stach (scored off the bench at Hull, missed Wednesday training as a precaution, minutes managed), Joe Rodon (first 90 in a long time at Hull), Gabriel Gudmundsson (returned at Hull, careful handling). No new injuries reported by Farke. Everton OUT: Christian Nørgaard (Achilles surgery, hoped back April — the only absentee). RETURNS: Jack Grealish (ineligible vs parent club Man City, back); Harrison Armstrong fit (cramp vs City only, Moyes confirmed). Selection question: Thierno Barry benched vs City — most projected XIs restore him, not automatic in every preview.",
+     "Script": "The slate's clearest moneyline and its lowest total: Leeds' territorial home pressure against Moyes' compact low block that just held Man City 0–0. First goal likely decisive — both sides win rarely after conceding first. The win is STRONG; the scoreline is probably 1–0 or 2–1, not a rout.",
+     "Sentiment check": "Editorial consensus: Leeds 2–1 (Sports Mole, SI); data models split between 1–0 Leeds and 1–1 marginally first. Desk agrees on the home win (STRONG) and the low total — the trap is the Hull 5–0 recency inflating the margin read against a low block built to frustrate exactly this fixture, on a third game in a week.",
+     "Style clash": "Leeds' 3-4-2-1 (5-4-1 out of possession, transition-oriented, built to feed Calvert-Lewin in the box; 1.61 xG/game, 1.15 xGA/game) vs Everton's frustrate-and-counter (45.3% possession, 15.3 shots faced/game, Grealish carrying + Barry finishing; 1.27 xG/game but only 1.00 GF/game — creation exists, finishing does not).",
+     "Top assist candidates": "Wilson (Leeds) — 3 league assists. Longstaff (Leeds) — 3. Barry (Everton) — 2, team-high. Gudmundsson (Leeds) — 2. Grealish (Everton) — 0 goals / 0 assists in 12 league apps despite the carry role. LEAN at best.",
+     "Top scorer candidates": "Calvert-Lewin (Leeds) 40–45% — 11 league goals (12 all comps — do not mix), the focal point of the home attack. Barry (Everton) 25–30% — 7 league goals (13 all comps; stale previews saying 6 disregarded), if he starts. Okafor (Leeds) 20–25% only if he starts — 4 goals, managed adductor. Stach (Leeds) 15–20% — 3 goals, managed minutes. Dewsbury-Hall (Everton) 15–20% — 4 goals.",
+     "Totals ladder": "Expected total ~2.2 analyst est. Over 1.5 LEAN · Under 2.5 LEAN · Over 3.5 AGAINST. Market: Under 2.5 ~1.80, Over 2.5 ~2.00 — desk agrees with the Under lean; the last four H2H meetings were all Under 2.5 and Leeds home games average 2.11 total goals.",
+     "Win by 2+": "Leeds LEAN (weak) — Everton are winless in 8 and concede 15 in 9 away, but the modal score is 1–0, the H2H has produced no margin in four straight meetings, and Everton's low block just blanked Man City."
     },
     "g": "Leeds United vs Everton",
     "inPlay": false,
     "ladder": {
-     "expected": 2.3,
+     "expected": 2.2,
      "game": "Leeds United vs Everton",
      "over15": "LEAN",
-     "over25": "AGAINST",
+     "over25": "",
      "over35": "AGAINST"
     },
     "time": "3:00 PM ET",
-    "venue": "Elland Road"
+    "venue": "Elland Road, Leeds"
    }
   ],
   "gkSaves": [
    {
-    "game": "Abha vs Al-Fateh",
+    "game": "Abha vs Al Fateh",
     "level": "LOW",
-    "note": "2.2 saves/90, home volume lower still; Abha home games are low-event",
+    "note": "2.2 saves/90 (1.71 at home), 2 clean sheets; Abha home games are low-event, so his count depends on Batna/Haraslín creating away",
     "player": "Donovan Léon",
     "team": "Abha"
    },
    {
-    "game": "NEOM vs Al-Ahli",
+    "game": "NEOM vs Al Ahli",
     "level": "MID",
-    "note": "3.33 saves/90 in 6 apps (small sample), 6 saves last time out; NEOM's low GA at home caps volume",
+    "note": "3.33 saves/90 in 6 league apps (2.33 at home), 6 saves in the 4–2 loss at Al-Shabab; NEOM's low GA caps volume at home",
     "player": "Luís Maximiano",
     "team": "NEOM"
    },
    {
-    "game": "NEOM vs Al-Ahli",
+    "game": "NEOM vs Al Ahli",
     "level": "LOW",
-    "note": "0.94 saves/90 in 382 league minutes, thin/uncertain profile; volume depends on NEOM's home attack (1.50 GF/game) testing a reserve keeper",
+    "note": "4 saves in 382 league minutes (0.94/90), 2 clean sheets; thin deputy sample, Mendy out",
     "player": "Abdulrahman Al-Sanbi",
-    "team": "Al-Ahli"
+    "team": "Al Ahli"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "level": "MID",
-    "note": "1.5 saves/90 season profile (low volume faced) but today faces 3.50-goals/game away attack behind a makeshift defence; volume should run well above his norm",
+    "note": "~1.9 saves/90, 9 clean sheets, ~74–77% save rate; elite suppression caps volume even against Nassr's attack (4 saves in his recent game at Al-Ettifaq)",
+    "player": "Bono",
+    "team": "Al Hilal"
+   },
+   {
+    "game": "Al-Nassr vs Al Hilal",
+    "level": "LOW",
+    "note": "~1.5 saves/90, 6 clean sheets, recent league saves 1-2-1-4; low shot volume faced despite the depleted back line in front of him",
     "player": "Bento",
     "team": "Al-Nassr"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
-    "level": "LOW",
-    "note": "~1.9 saves/90, 9 clean sheets, elite shot-stopping; Nassr's home attack tests him more than most, but Hilal suppress volume",
-    "player": "Yassine Bono",
-    "team": "Al-Hilal"
-   },
-   {
     "game": "Leeds United vs Everton",
     "level": "MID",
-    "note": "2.78 saves/90, away at a side unbeaten at home; Everton concede shots (15.3/game faced)",
-    "player": "Jordan Pickford",
-    "team": "Everton"
-   },
-   {
-    "game": "Leeds United vs Everton",
-    "level": "MID",
-    "note": "3.22 saves/90, 8 clean sheets, ~81% save rate, but Everton's away attack (7 in 8) caps volume",
+    "note": "3.22 saves/90, 8 clean sheets, ~81% save rate; Everton's thin away attack (7 goals in 9 away) caps his volume",
     "player": "James Trafford",
     "team": "Leeds"
+   },
+   {
+    "game": "Leeds United vs Everton",
+    "level": "MID",
+    "note": "2.78 saves/90, 25 conceded behind a side facing 15.3 shots/game; Leeds' home pressure keeps him busy without making it HIGH",
+    "player": "Jordan Pickford",
+    "team": "Everton"
    }
   ],
   "highConviction": [
    {
     "game": "",
     "kind": "note",
-    "note": "Leeds United win vs Everton — 5th (30 pts, 8-6-4, 27–14) and unbeaten at Elland Road (5-3-0, only 4 conceded in 8 home games) vs 14th (19 pts), winless in 8 league games, 1-3-5 away with 7 scored in 8. Leeds' league L5 is 3-1-1 with 3 clean sheets; Everton's is 0-2-3 with 4 scored. Market Leeds 1.80–1.83. Capped from bigger: this is Leeds' third league game in a week, Aaronson is out, Okafor and Stach are minutes-managed, Moyes' low block just held Man City 0-0, and the last 4 meetings all finished Under 2.5 — the win is STRONG, the margin and the total are not. Modal 1-0 / 2-1, 1-1 the live alternative.",
+    "note": "Leeds United win vs Everton — 5th (30 pts, 8-6-4, 27–14) vs 14th (19 pts, 4-7-7, 18–25). Leeds are unbeaten at home (5-3-0, 15–4, only 4 conceded at Elland Road) and 3-1-1 in their league L5 (GF 10–GA 3, 3 clean sheets); Everton are winless in 8 league games (last win 6 Nov), 1-3-5 away (7–15) and scored 4 in their L5. Capped from bigger: the modal scores are 1–0 / 2–1 / 1–1, the last four H2H meetings were all Under 2.5, and Everton just held Man City 0–0 with the low block Leeds must break down. The win is STRONG, the margin is LEAN at best.",
     "player": "",
     "team": "",
     "tier": "STRONG"
@@ -26678,7 +27175,7 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Al-Hilal win at Al-Nassr (draw LIVE) — 1st (43 pts, 14-1-1, 45–12) with the league's best away record (7-1-0, 28 scored in 8) vs 2nd (40 pts, 13-1-2) who are perfect at home (8-0-0) but missing both first-choice centre-back options (Iñigo Martínez, Al-Amri), both fullback options (Al-Ghannam, Boushal), Ângelo, and probably Coman. Market has moved toward Hilal (1.90–1.94). Capped at LEAN: Nassr have scored in 10/10 league L10, Ronaldo has 9 in his last 7 league games, Hilal's last 4 league visits here all drew, and 1-1 is the modal score. The goals shape is stronger than the side.",
+    "note": "Al Hilal win at Al-Nassr (draw LIVE) — 1st (43 pts, 14-1-1, 45–12) at 2nd (40 pts, 13-1-2, 37–17) in the Riyadh derby. Hilal have the division's best away record (7-1-0, 28–6) and are unbeaten in 10 league games; Al-Nassr are perfect at home (8-0-0) but lose both starting centre-backs' cover to injury (Martínez out since Nov, Al-Amri adductor tear) with Coman highly unlikely, against Watkins (11 league goals) and Martinelli (9 in 11). The market has drifted toward Hilal (~1.90–2.05). Capped at LEAN: Nassr have never scored 0 against Hilal in 36 league meetings, the last four Hilal visits here were all draws, and 1–1 is the modal score in most model grids. Goals shape (Over 2.5 / BTTS LEAN) is stronger than the side.",
     "player": "",
     "team": "",
     "tier": "LEAN"
@@ -26686,39 +27183,46 @@
    {
     "game": "",
     "kind": "note",
-    "note": "Al-Ahli win at NEOM (weak — downgraded on team news) — 4th (34 pts, 11-1-4, 40 scored) vs 8th (23 pts, winless in 4). **But: Ivan Toney (league top scorer, 19–20 league goals) is SUSPENDED and Édouard Mendy is OUT** (thigh, did not travel) — Al-Buraikan leads the line, Al-Sanbi in goal. Al-Ahli's form is home-inflated (8-0-0 home vs 3-1-4 away, 18 conceded in 8 away) and their attack is Toney-inflated; the market has drifted against them (1.83 → ~2.01–2.20). NEOM's counterweight is real but thin: solid home defence (12–9 in 8), yet winless in 4, scored in only 3 of their last 5, and never scored against Al-Ahli (0-4 aggregate in 2 meetings, both with Toney scoring — he is absent today). Modal 1-1; draw LIVE.",
+    "note": "Al Ahli win at NEOM (weak — draw LIVE) — 4th (34 pts) at 8th (23 pts), but Al-Ahli's two biggest absences land together: **Ivan Toney SUSPENDED** (19–20 league goals, the league top scorer, roughly half their league goals on some counts) and **Édouard Mendy OUT** (thigh strain, did not travel), with deputy keeper Al-Sanbi and Toney replacement Al-Buraikan expected. Al-Ahli are 3-1-4 away (13–18) against NEOM's compact home defence (12–9 across 8 home games, third-best GA record), and the market has drifted against them (~1.83 → ~2.01–2.20). The season numbers are Toney- and home-inflated; away + no Toney is a different proposition. Modal 1–1.",
     "player": "",
     "team": "",
     "tier": "LEAN"
    }
   ],
   "meta": {
-   "cardStatus": "Jan 1, 2027 deep scout loaded · Saudi Pro League Round 17 + Premier League MW19 opener · 4 matches",
+   "cardStatus": "Jan 1, 2027 deep scout loaded · Premier League MW19 + Saudi Pro League MD17 · 4 matches",
    "sub": "Analyst-led — tiers only; no fair_p, price-needed, or +EV.",
-   "title": "Jan 1, 2027 — Saudi Pro League Round 17 + Premier League MW19 opener · 4 matches"
+   "title": "Jan 1, 2027 — Premier League MW19 + Saudi Pro League MD17 · 4 matches"
   },
   "moneylines": [
    {
     "game": "Leeds United vs Everton",
-    "note": "unbeaten home side vs winless-in-8 visitors — margin capped, win is the read",
+    "note": "unbeaten home side vs a winless in 8 travelling side — Everton's low block and the low-scoring H2H cap the margin, not the win",
     "odds": "1.80–1.83",
     "pick": "Leeds United",
     "tier": "STRONG"
+   },
+   {
+    "game": "Al-Nassr vs Al Hilal",
+    "note": "best away record and unbeaten run vs a perfect home record and a draw-heavy derby — draw LIVE",
+    "odds": "1.90–2.05",
+    "pick": "Al Hilal",
+    "tier": "LEAN"
+   },
+   {
+    "game": "NEOM vs Al Ahli",
+    "note": "~2.01–2.20 after drift — Toney suspended, Mendy out, 3-1-4 away vs NEOM's home defence; draw LIVE",
+    "odds": "weak",
+    "pick": "Al Ahli",
+    "tier": "LEAN"
    }
   ],
   "scorers": [
    {
     "est": "45–50%",
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "player": "Cristiano Ronaldo",
     "team": "Al-Nassr",
-    "tier": ""
-   },
-   {
-    "est": "45–50%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "Ollie Watkins",
-    "team": "Al-Hilal",
     "tier": ""
    },
    {
@@ -26729,149 +27233,120 @@
     "tier": ""
    },
    {
-    "est": "35–40%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "Gabriel Martinelli",
-    "team": "Al-Hilal",
+    "est": "40–45%",
+    "game": "Al-Nassr vs Al Hilal",
+    "player": "Ollie Watkins",
+    "team": "Al Hilal",
     "tier": ""
    },
    {
     "est": "35–40%",
-    "game": "NEOM vs Al-Ahli",
+    "game": "Al-Nassr vs Al Hilal",
+    "player": "Gabriel Martinelli",
+    "team": "Al Hilal",
+    "tier": ""
+   },
+   {
+    "est": "30–35%",
+    "game": "NEOM vs Al Ahli",
     "player": "Alexandre Lacazette",
     "team": "NEOM",
     "tier": ""
    },
    {
-    "est": "30–35%",
-    "game": "NEOM vs Al-Ahli",
+    "est": "25–30%",
+    "game": "NEOM vs Al Ahli",
     "player": "Francisco Trincão",
-    "team": "Al-Ahli",
+    "team": "Al Ahli",
     "tier": ""
    },
    {
-    "est": "30–35%",
+    "est": "25–30%",
+    "game": "NEOM vs Al Ahli",
+    "player": "Saïd Benrahma",
+    "team": "NEOM",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Abha vs Al Fateh",
+    "player": "Lukáš Haraslín",
+    "team": "Al Fateh",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
+    "game": "Abha vs Al Fateh",
+    "player": "Mourad Batna",
+    "team": "Al Fateh",
+    "tier": ""
+   },
+   {
+    "est": "25–30%",
     "game": "Leeds United vs Everton",
     "player": "Thierno Barry",
     "team": "Everton",
     "tier": ""
    },
    {
-    "est": "30–35%",
-    "game": "NEOM vs Al-Ahli",
-    "player": "Saïd Benrahma",
-    "team": "NEOM",
-    "tier": ""
-   },
-   {
-    "est": "30–35%",
-    "game": "Abha vs Al-Fateh",
-    "player": "Lukáš Haraslín",
-    "team": "Al-Fateh",
-    "tier": ""
-   },
-   {
-    "est": "25–30%",
-    "game": "Abha vs Al-Fateh",
-    "player": "Mourad Batna",
-    "team": "Al-Fateh",
-    "tier": ""
-   },
-   {
-    "est": "25–30%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "Sergej Milinković-Savić",
-    "team": "Al-Hilal",
-    "tier": ""
-   },
-   {
-    "est": "25–30%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "João Félix",
-    "team": "Al-Nassr",
-    "tier": ""
-   },
-   {
-    "est": "25–30%",
-    "game": "NEOM vs Al-Ahli",
-    "player": "Firas Al-Buraikan",
-    "team": "Al-Ahli",
-    "tier": ""
-   },
-   {
-    "est": "25–30%",
+    "est": "20–25%",
     "game": "Leeds United vs Everton",
     "player": "Noah Okafor",
     "team": "Leeds",
     "tier": ""
    },
    {
-    "est": "20–25%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "Sadio Mané",
-    "team": "Al-Nassr",
-    "tier": ""
-   },
-   {
-    "est": "20–25%",
-    "game": "Al-Nassr vs Al-Hilal",
-    "player": "Rúben Neves",
-    "team": "Al-Hilal, penalties",
-    "tier": ""
-   },
-   {
-    "est": "20–25%",
-    "game": "Abha vs Al-Fateh",
-    "player": "Michy Batshuayi",
+    "est": "15–20%",
+    "game": "Abha vs Al Fateh",
+    "player": "Alimami Gory",
     "team": "Abha",
+    "tier": ""
+   },
+   {
+    "est": "15–20%",
+    "game": "NEOM vs Al Ahli",
+    "player": "Firas Al-Buraikan",
+    "team": "Al Ahli",
     "tier": ""
    }
   ],
   "scores": [
    {
     "game": "Leeds vs Everton",
-    "pct": 13,
+    "pct": 14,
     "score": "Leeds 1-0 Everton"
    },
    {
-    "game": "Al-Nassr vs Al-Hilal",
+    "game": "Al-Nassr vs Al Hilal",
     "pct": 12,
-    "score": "Al-Nassr 1-1 Al-Hilal"
+    "score": "Al-Nassr 1-1 Al Hilal"
    },
    {
-    "game": "NEOM vs Al-Ahli",
+    "game": "NEOM vs Al Ahli",
     "pct": 12,
-    "score": "NEOM 1-1 Al-Ahli"
+    "score": "NEOM 1-1 Al Ahli"
    },
    {
-    "game": "Abha vs Al-Fateh",
-    "pct": 12,
-    "score": "Abha 1-1 Al-Fateh"
+    "game": "Abha vs Al Fateh",
+    "pct": 13,
+    "score": "Abha 1-1 Al Fateh"
    }
   ],
-  "totals": [
-   {
-    "expected": 2.8,
-    "game": "NEOM vs Al-Ahli",
-    "over15": "LEAN",
-    "over25": "LEAN",
-    "over35": "AGAINST"
-   }
-  ],
+  "totals": [],
   "triggers": [
-   "Abha: Batshuayi–Fekir axis intact, Gaari/Al-Shamrani status (sources conflict), Léon in goal (7:50 AM ET)",
-   "Al-Fateh: Faisal Al-Abdulwahed missing/suspended or in, Batna–Haraslín–Kanga front line, Šemper in goal (7:50 AM ET)",
-   "NEOM: Lacazette starts over Camara, Maximiano (not Bułka) in goal (9:00 AM ET)",
-   "Al-Ahli: **Toney suspended + Mendy out — confirm Al-Buraikan starts up top and Al-Sanbi in goal**, which foreign player is omitted, Spertsyan/Trincão roles (9:00 AM ET)",
-   "Al-Nassr: **Ronaldo starts** (reported fit, precautionary sub in Super Cup), Coman in or out, makeshift back line (Simakan + Aman projected), Al-Najdi available (11:30 AM ET)",
-   "Al-Hilal: Salem Al-Dawsari / Akçiçek fitness tests, Watkins–Martinelli–Summerville front three vs Mandash variant, Bono in goal (11:30 AM ET)",
-   "Leeds: Okafor start or managed bench, Stach start or bench, Rodon vs Bijol, Gudmundsson vs Justin (2:00 PM ET)",
-   "Everton: Barry restored or Johnson keeps place, Grealish back in XI, Alcaraz/George right side (2:00 PM ET)"
+   "Abha: Gaari / Al-Shamrani involvement (listed out by some feeds, no-absences by others), Al-Sayyali status, Fekir behind Batshuayi, Léon in goal (7:50 AM ET)",
+   "Al Fateh: Al-Abdulwahed availability (missing/suspended vs no absences — conflict), Batna–Haraslín–Kanga front line, Šemper in goal (7:50 AM ET)",
+   "NEOM: Lacazette start over Camara, Maximiano vs Bułka in goal (9:00 AM ET)",
+   "Al Ahli: **Al-Sanbi in goal and Al-Buraikan up front confirmed**, which foreign player is omitted, any Mendy/Toney surprise (suspension is not reversible on fitness) (9:00 AM ET)",
+   "Al-Nassr: **Ronaldo start confirmed** (biggest swing on the slate), Coman involvement, Al-Najdi available, Bento in goal (11:30 AM ET)",
+   "Al Hilal: Salem Al-Dawsari / Akçiçek late fitness tests, Inzaghi touchline status after appendix surgery, Bono in goal (11:30 AM ET)",
+   "Leeds: **Okafor start or bench** (biggest Leeds swing), Stach managed minutes, Rodon vs Bijol, Gudmundsson handling (3:00 PM ET)",
+   "Everton: Barry restored or Johnson/Alcaraz keep the shirts, Grealish back from ineligibility, Pickford in goal (3:00 PM ET)"
   ],
   "winBy2": [
    {
     "game": "Leeds United vs Everton",
-    "note": "the only win-by-2 lean, and the softest part of the Leeds card: modal scores cluster 1-0 / 2-1 / 1-1, Everton just shut out Man City, and Leeds are on a third game in a week with managed minutes.",
+    "note": "Everton concede 15 in 9 away and are winless in 8, but the modal score is 1–0 and the H2H has produced no margin in four straight meetings. No other win-by-2 lean: Hilal's away blowout profile (28 in 8) runs into Nassr's perfect home record and a derby that draws; Al-Ahli without Toney away at NEOM does not profile for margin; Abha have scored more than once in zero home games in the data shown.",
     "team": "Leeds",
     "tier": "LEAN"
    }
@@ -28672,5 +29147,5 @@
    "mean 7.8 vs book o4.5 (ratio 1.73) · fair_p re-priced at HR 12/31 line · price-needed −421 (+20% edge) · faces #17 pass D · ⚠️ Caution: projected for 37.1% of team targets — heavy workload concentration"
   ]
  ],
- "updatedAt": "2027-01-01T05:02:32.748631-05:00"
+ "updatedAt": "2027-01-01T05:25:34.981644-05:00"
 }
