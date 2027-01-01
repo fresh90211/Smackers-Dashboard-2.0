@@ -94,6 +94,13 @@
    {
     "entries": [
      {
+      "date": "2027-01-01",
+      "games": null,
+      "label": "Week 17 — Saturday",
+      "path": "reports/football/scout_2026_w17_sat.md",
+      "url": "https://github.com/fresh90211/Smackers-Dashboard-2.0/blob/main/reports/football/scout_2026_w17_sat.md"
+     },
+     {
       "date": "2026-12-31",
       "games": null,
       "label": "Week 17 — TNF",
@@ -1307,17 +1314,17 @@
       "tier": ""
      },
      {
-      "copy": "Sam Bennett over 1.5 shots on goal (-171)",
-      "fair": 0.756,
-      "game": "FLA @ NSH",
+      "copy": "Evgeni Malkin over 1.5 shots on goal (-167)",
+      "fair": 0.751,
+      "game": "MIN @ PIT",
       "light": "GREEN",
       "line": "o1.5",
       "market": "SOG",
-      "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.534] · Jan 1 12:13PM ET ICE LOCK: Schmid confirmed over Markstrom (FLA), Saros still unconfirmed (NSH) - SOG GREENs stand, goal/assist numbers not re-run: was FLA @ NSH scout: Markstrom (0.883 sv%) expected for FLA, Saros (0.894 sv%) expected for NSH; expectancy FLA 3.1 - NSH 3.1; GREEN SOG Forsberg o1.5, Marchand o1.5, Bennett o1.5 → now Lock 12:13 PM ET: Schmid CONFIRMED for FLA (not Markstrom); Saros still expected only at lock - unconfirmed starter. SOG GREENs stand (shot-volume reads, not goalie-dependent); NSH goal/assist expectancy vs Schmid and FLA scoring vs unconfirmed Saros were NOT re-run - treat goal/assist numbers as scout-pass, caution on NSH scoring props until Saros confirmed. RotoWire lock pass 2027-01-01: FLA goalie Jacob Markstrom -> Akira Schmid (confirmed); NSH Juuse Saros still expected at lock. New roster flag vs scout pass.",
-      "player": "Sam Bennett",
-      "price": "-171",
+      "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.529] · Jan 1 1:20PM ET ICE SCOUT: Wallstedt confirmed (MIN, 0.916 sv%), Murashov expected (PIT) — PIT scoring numbers not re-run: was Projected Gustavsson (MIN) / Silovs (PIT); Malkin SOG GREEN o1.5, Rust YELLOW o1.5 → now SOG volume rows stand; PIT goal/assist expectancy vs confirmed Wallstedt caution, not re-run.. Scout roster flags 2027-01-01. Analysis only.",
+      "player": "Evgeni Malkin",
+      "price": "-167",
       "sport": "hockey",
-      "team": "FLA",
+      "team": "PIT",
       "tier": ""
      }
     ],
@@ -5360,7 +5367,7 @@
        "flag": "",
        "naiveCount": 8,
        "naiveRank": 4,
-       "note": "vs LV run defense (soft)",
+       "note": "vs LV run defense (soft) · ⚠️ Lock 12:31 PM ET: both starters unconfirmed; Bedard OUT, Kane DTD — numbers not re-run: was Scout: Swayman/Knight expected, Bedard OUT, Kane DTD → now Unchanged card, caution on goalie-dependent reads until starters confirm. Lock pass 2027-01-01 12:31 PM ET: no goalie change vs scout, both still expected; Bedard/Kane statuses unchanged from scout. Analysis only.",
        "obvious": false,
        "player": "Bam Knight",
        "pos": "RB",
@@ -7000,13 +7007,12 @@
     "excluded": [
      "2 green-lit hockey/NBA prop rows have no real book price (price-needed only) and are excluded from the Bando",
      "1 STRONG / fire soccer reads have no book price and are excluded from the Bando",
-     "Sam Bennett SOG o1.5 @ -220 (Top Props) — independence check: teammates with Brad Marchand in FLA @ NSH — same team, same game",
      "Quinn Hughes Assists o0.5 @ -225 (Top Props) — independence check: same game as Evgeni Malkin (MIN @ PIT) — shared game script",
      "Kirill Kaprizov anytime goal @ +125 (Goals) — independence check: teammates with Quinn Hughes in MIN @ PIT — same team, same game",
      "Matt Boldy anytime goal @ +100 (Goals) — independence check: teammates with Quinn Hughes in MIN @ PIT — same team, same game",
-     "Brady Tkachuk anytime goal @ +160 (Goals) — independence check: teammates with Sam Bennett in FLA @ NSH — same team, same game",
-     "Steven Stamkos anytime goal @ +125 (All-Star) — independence check: same game as Sam Bennett (FLA @ NSH) — shared game script",
-     "Jack Hughes anytime goal @ +115 (Goals) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Steven Stamkos anytime goal @ +125 (All-Star) — independence check: same game as Brady Tkachuk (FLA @ NSH) — shared game script",
+     "Jack Hughes anytime goal @ +115 (Goals) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs",
+     "Brady Tkachuk anytime goal @ +160 (Goals) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
     ],
     "groups": [
      {
@@ -7038,7 +7044,7 @@
         "game": "MIN @ PIT",
         "line": "o1.5",
         "market": "SOG",
-        "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.529]",
+        "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.529] · Jan 1 1:20PM ET ICE SCOUT: Wallstedt confirmed (MIN, 0.916 sv%), Murashov expected (PIT) — PIT scoring numbers not re-run: was Projected Gustavsson (MIN) / Silovs (PIT); Malkin SOG GREEN o1.5, Rust YELLOW o1.5 → now SOG volume rows stand; PIT goal/assist expectancy vs confirmed Wallstedt caution, not re-run.. Scout roster flags 2027-01-01. Analysis only.",
         "player": "Evgeni Malkin",
         "price": -175,
         "section": "Top Props",
@@ -7070,7 +7076,7 @@
         "game": "NJD @ ANA",
         "line": "anytime goal",
         "market": "anytime goal",
-        "note": "",
+        "note": "Jan 1 1:20PM ET ICE SCOUT: Brossoit confirmed (ANA), Hellebuyck expected (NJD) — goal/assist numbers not re-run: was Projected Dostal (ANA) / Jake Allen flag vs Hellebuyck (NJD) → now SOG rows stand on volume; NJD scoring expectancy vs confirmed Brossoit not re-run, caution.. Scout roster flags 2027-01-01. Analysis only.",
         "player": "Cutter Gauthier",
         "price": -110,
         "section": "Goals",
@@ -7106,34 +7112,18 @@
    "value": {
     "excluded": [
      "Victor Wembanyama PRA o35.5 @ -549 (Lock Party, fails -200 cap)",
+     "Jayson Tatum PRA o35.5 @ -375 (Lock Party, fails -200 cap)",
+     "Tristan da Silva PTS o9.5 @ -250 (Lock Party, fails -200 cap)",
      "Filip Forsberg SOG o1.5 (hockey Top Props, no book price)",
-     "Sam Bennett SOG o1.5 @ -220 (hockey Top Props, fails -200 cap)",
      "Quinn Hughes Assists o0.5 @ -225 (hockey Top Props, fails -200 cap)",
-     "Quinn Hughes Assists o0.5 @ -225 (hockey Assists, fails -200 cap)",
-     "David Pastrnak Assists o0.5 @ -130 (Top Props) — independence check: left unplaced — its group could not be filled once the independence check blocked the remaining legs"
+     "Quinn Hughes Assists o0.5 @ -225 (hockey Assists, fails -200 cap)"
     ],
     "note": "1 value slip built from today's high-conviction legs (Top 10, Lab fire, NBA Top 10 / Lock Party, hockey Top Props / assists) — every leg at -200 or better with a real book price. Nothing padded.",
     "slips": [
      {
-      "dec": 4.315,
+      "dec": 4.518,
       "label": "DNA Value Slip 1",
       "legs": [
-       {
-        "anchor": "Lock Party · fair_p 0.729 · L15 11/15 (avg 13.0)",
-        "book": "Hard Rock",
-        "copy": "Devin Vassell over 10.5 points (-145)",
-        "date": "2027-01-01",
-        "fair": 0.729,
-        "game": "",
-        "line": "o10.5",
-        "market": "PTS",
-        "note": "L15 avg 13.0, 11/15 over the line",
-        "player": "Devin Vassell",
-        "price": -145,
-        "section": "Lock Party",
-        "sport": "nba",
-        "team": "SAS"
-       },
        {
         "anchor": "Top Props GREEN · fair 0.758 · L10 1 goals · 2.14 SOG/g · opp GA #7 (soft)",
         "book": "Hard Rock",
@@ -7159,15 +7149,31 @@
         "game": "MIN @ PIT",
         "line": "o1.5",
         "market": "SOG",
-        "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.529]",
+        "note": "2.8 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.529] · Jan 1 1:20PM ET ICE SCOUT: Wallstedt confirmed (MIN, 0.916 sv%), Murashov expected (PIT) — PIT scoring numbers not re-run: was Projected Gustavsson (MIN) / Silovs (PIT); Malkin SOG GREEN o1.5, Rust YELLOW o1.5 → now SOG volume rows stand; PIT goal/assist expectancy vs confirmed Wallstedt caution, not re-run.. Scout roster flags 2027-01-01. Analysis only.",
         "player": "Evgeni Malkin",
         "price": -175,
         "section": "Top Props",
         "sport": "hockey",
         "team": "PIT"
+       },
+       {
+        "anchor": "Top Props GREEN · fair 0.666 · L10 1 goals · 3.00 SOG/g · opp GA #6 (soft)",
+        "book": "Hard Rock",
+        "copy": "David Pastrnak over 0.5 assists (-130)",
+        "date": "2027-01-01",
+        "fair": 0.666,
+        "game": "BOS @ CHI",
+        "line": "o0.5",
+        "market": "Assists",
+        "note": "1.12 adj. assists/game on PP/unit role (team GE 3.4)",
+        "player": "David Pastrnak",
+        "price": -130,
+        "section": "Top Props",
+        "sport": "hockey",
+        "team": "BOS"
        }
       ],
-      "price": 331
+      "price": 352
      }
     ]
    }
@@ -7627,7 +7633,7 @@
   ]
  ],
  "flags": [
-  "🔄 Jan 1 Ice lock 12:13 PM ET: FLA @ NSH - Schmid confirmed over Markstrom, Saros still unconfirmed; SOG GREENs stand, goal/assist not re-run. Jan 1 soccer lock 11:04 AM ET: confirmed Al-Nassr-Al Hilal XI - Ronaldo STARTS (captain), 45-50% scorer read now unconditional on selection (not top tier, just-injured caution, estimates not re-run); Bento/Al-Najdi start, Coman not in XI; Hilal Bono/Watkins/Martinelli/Summerville start, Nasser Al-Dawsari in for Kanno, Salem Al-Dawsari/Akcicek do not start. Hilal LEAN (draw LIVE) / BTTS LEAN Yes / Over 2.5 LEAN stand. Earlier locks: Benrahma OUT of NEOM squad + Goncalves absent (08:15), Haraslin OUT of Al Fateh squad (07:34). Scout pass: Toney suspended + Mendy out, Okafor managed.",
+  "🔄 Jan 1 Ice scout 1:20 PM ET (5 games): Jack Hughes DTD downgraded/caution, Terry/Tippett/Bedard OUT excluded, Kane DTD, goalies Schmid/Brossoit/Wallstedt confirmed, others expected/unconfirmed; numbers not re-run where flagged. Jan 1 Ice lock 12:31 PM ET: BOS @ CHI - Swayman (BOS) and Knight (CHI) both still expected/unconfirmed at lock; Bedard OUT, Kane day-to-day gametime call (both as scouted). Carded SOG rows stand as YELLOW-range, goal/assist numbers not re-run. Jan 1 Ice lock 12:13 PM ET: FLA @ NSH - Schmid confirmed over Markstrom, Saros still unconfirmed; SOG GREENs stand, goal/assist not re-run. Jan 1 soccer loc Jan 1 Hoops scout 1:21 PM ET (6 games): availability gate ESPN ok 12/12 rosters, 41 watch / 6 holds; OUTs excluded from cards (Fox/Castle/Harris/Champagnie/K.Johnson, K.George/D.Green/Moody/Porzingis, Banchero/F.Wagner/Black, Cunningham/J.Collins/Prince, Ingram/Garland/Strus, Barnes/Kawhi, Jaquez/Turner/Kuzma, P.J.Washington/Aldama, Ace Bailey/Nurkic; Jalen Duren HELD repeat-DNP). Questionable stars capped at strong YELLOW max, never GREEN/fire: Jayson Tatum (carded YELLOW PRA o35.5 stands as YELLOW only), Cooper Flagg, Immanuel Quickley, VJ Edgecombe, Ryan Rollins, Marcus Smart annotated; numbers not re-run for questionable status. Only GREEN/fire carded row is Wembanyama PRA o35.5 (no questionable tag).",
   "ATL: pipeline QB A. Dalton → verified starter Daniel Jones.",
   "NYG: pipeline QB J. McCarthy → verified starter Jameis Winston.",
   "PIT: pipeline QB M. Rudolph → verified starter Drew Allar.",
@@ -7870,16 +7876,16 @@
        "team": "JAX"
       },
       {
-       "light": "YELLOW",
+       "light": "GREEN",
        "line": "o4.5",
-       "note": "fair_p 0.541 mean 4.6 vs ref o4.5 · price-needed 122 (+20% edge, odds quota-skipped, not book) · gate pass",
+       "note": "fair_p 0.715 mean 5.2 vs ref o4.5 · price-needed -147 (+20% edge, odds quota-skipped, not book) · gate alt_up",
        "player": "A.Williams",
-       "price": 122,
+       "price": -147,
        "prop": "receptions",
        "team": "WAS"
       }
      ],
-     "note": "Volume-only, no TD leg. Joint model ~0.304. Probability pass, not value screen; +400 Lock Party base rate ~12%.",
+     "note": "Volume-only, no TD leg. Joint model ~0.401. Probability pass, not value screen; +400 Lock Party base rate ~12%.",
      "title": "Lock Party-format volume legs (Saturday only)"
     },
     "market": {
@@ -7897,21 +7903,21 @@
      },
      {
       "light": "GREEN",
+      "line": "o4.5",
+      "note": "fair_p 0.715 mean 5.2 vs ref o4.5 · price-needed -147 (+20% edge, odds quota-skipped, not book) · gate alt_up",
+      "player": "A.Williams",
+      "price": -147,
+      "prop": "receptions",
+      "team": "WAS"
+     },
+     {
+      "light": "GREEN",
       "line": "o13.5",
       "note": "fair_p 0.689 mean 15.6 vs ref o13.5 · price-needed -135 (+20% edge, odds quota-skipped, not book) · gate alt_up",
       "player": "B.Tuten",
       "price": -135,
       "prop": "rush attempts",
       "team": "JAX"
-     },
-     {
-      "light": "YELLOW",
-      "line": "o4.5",
-      "note": "fair_p 0.541 mean 4.6 vs ref o4.5 · price-needed 122 (+20% edge, odds quota-skipped, not book) · gate pass",
-      "player": "A.Williams",
-      "price": 122,
-      "prop": "receptions",
-      "team": "WAS"
      },
      {
       "light": "YELLOW",
@@ -7975,7 +7981,7 @@
        "team": "WAS"
       }
      ],
-     "note": "Joint fair_p 0.646, qualifies ≥ -117 (+20% edge) — not a +EV claim without book price.",
+     "note": "Joint fair_p 0.646, qualifies ≥ -117 (+20% edge) — not a +EV claim without book price. Rush legs unchanged by fix.",
      "title": "Generated slip — WAS @ JAX (own section)",
      "weakest": "Lowest fair_p leg above; concentration caution on bell-cow volume."
     },
@@ -7990,6 +7996,14 @@
      {
       "label": "Script",
       "text": "Coin-flip script per scout; volume legs preferred over TD legs."
+     },
+     {
+      "label": "QB name fix",
+      "text": "Jan 1: abbreviated QB names now resolve to full profiles; check-down shift removed for Mahomes/Herbert/Lawrence, stands for Daniels (no profile). Kelce rec corrected mean 7.8→6.6, fair_p 0.971→0.901."
+     },
+     {
+      "label": "Dead row",
+      "text": "D.Njoku receptions dropped: corrected fair_p 0.342, gate stay_away (was 0.641 inflated by TE shift). Replaced by R.Rice receptions 0.544."
      }
     ],
     "date": "2027-01-02",
@@ -8010,9 +8024,9 @@
       {
        "light": "GREEN",
        "line": "o4.5",
-       "note": "fair_p 0.971 mean 7.8 vs ref o4.5 · price-needed -424 (+20% edge, odds quota-skipped, not book) · gate pass",
+       "note": "fair_p 0.901 mean 6.6 vs ref o4.5 · price-needed -301 (+20% edge, odds quota-skipped, not book) · gate pass",
        "player": "T.Kelce",
-       "price": -424,
+       "price": -301,
        "prop": "receptions",
        "team": "KC"
       },
@@ -8037,29 +8051,20 @@
       {
        "light": "GREEN",
        "line": "o4.5",
-       "note": "fair_p 0.675 mean 5.1 vs ref o4.5 · price-needed -129 (+20% edge, odds quota-skipped, not book) · gate pass",
+       "note": "fair_p 0.799 mean 5.7 vs ref o4.5 · price-needed -199 (+20% edge, odds quota-skipped, not book) · gate alt_down",
        "player": "Q.Johnston",
-       "price": -129,
+       "price": -199,
        "prop": "receptions",
        "team": "LAC"
       }
      ],
-     "note": "Volume-only, no TD leg. Joint model ~0.470. Probability pass, not value screen; +400 Lock Party base rate ~12%.",
+     "note": "Volume-only, no TD leg. Joint model ~0.517. Probability pass, not value screen; +400 Lock Party base rate ~12%.",
      "title": "Lock Party-format volume legs (Saturday only)"
     },
     "market": {
      "text": "Gate market total 43.5; spread from scout gate table. Reference lines, not book lines — re-verify live."
     },
     "props": [
-     {
-      "light": "GREEN",
-      "line": "o4.5",
-      "note": "fair_p 0.971 mean 7.8 vs ref o4.5 · price-needed -424 (+20% edge, odds quota-skipped, not book) · gate pass",
-      "player": "T.Kelce",
-      "price": -424,
-      "prop": "receptions",
-      "team": "KC"
-     },
      {
       "light": "GREEN",
       "line": "o13.5",
@@ -8071,12 +8076,21 @@
      },
      {
       "light": "GREEN",
-      "line": "o54.5",
-      "note": "fair_p 0.843 mean 86.1 vs ref o54.5 · price-needed -236 (+20% edge, odds quota-skipped, not book) · gate pass",
+      "line": "o4.5",
+      "note": "fair_p 0.901 mean 6.6 vs ref o4.5 · price-needed -301 (+20% edge, odds quota-skipped, not book) · gate pass",
       "player": "T.Kelce",
-      "price": -236,
-      "prop": "rec yards",
+      "price": -301,
+      "prop": "receptions",
       "team": "KC"
+     },
+     {
+      "light": "GREEN",
+      "line": "o4.5",
+      "note": "fair_p 0.799 mean 5.7 vs ref o4.5 · price-needed -199 (+20% edge, odds quota-skipped, not book) · gate alt_down",
+      "player": "Q.Johnston",
+      "price": -199,
+      "prop": "receptions",
+      "team": "LAC"
      },
      {
       "light": "GREEN",
@@ -8090,7 +8104,7 @@
      {
       "light": "GREEN",
       "line": "o249.5",
-      "note": "fair_p 0.760 mean 288.0 vs ref o249.5 · price-needed -173 (+20% edge, odds quota-skipped, not book) · gate alt_down",
+      "note": "fair_p 0.760 mean 287.9 vs ref o249.5 · price-needed -173 (+20% edge, odds quota-skipped, not book) · gate alt_down",
       "player": "J.Herbert",
       "price": -173,
       "prop": "pass yards",
@@ -8106,22 +8120,22 @@
       "team": "KC"
      },
      {
-      "light": "GREEN",
-      "line": "o4.5",
-      "note": "fair_p 0.675 mean 5.1 vs ref o4.5 · price-needed -129 (+20% edge, odds quota-skipped, not book) · gate pass",
-      "player": "Q.Johnston",
-      "price": -129,
-      "prop": "receptions",
-      "team": "LAC"
+      "light": "YELLOW",
+      "line": "o54.5",
+      "note": "fair_p 0.638 mean 69.6 vs ref o54.5 · price-needed -114 (+20% edge, odds quota-skipped, not book) · gate alt_up",
+      "player": "T.Kelce",
+      "price": -114,
+      "prop": "rec yards",
+      "team": "KC"
      },
      {
       "light": "YELLOW",
       "line": "o4.5",
-      "note": "fair_p 0.641 mean 5.0 vs ref o4.5 · price-needed -115 (+20% edge, odds quota-skipped, not book) · gate alt_down",
-      "player": "D.Njoku",
-      "price": -115,
+      "note": "fair_p 0.544 mean 4.6 vs ref o4.5 · price-needed 121 (+20% edge, odds quota-skipped, not book) · gate pass",
+      "player": "R.Rice",
+      "price": 121,
       "prop": "receptions",
-      "team": "LAC"
+      "team": "KC"
      },
      {
       "light": "YELLOW",
@@ -8187,14 +8201,14 @@
       },
       {
        "line": "o4.5",
-       "note": "fair_p 0.971 · price-needed",
+       "note": "fair_p 0.901 · price-needed",
        "player": "T.Kelce",
-       "price": -424,
+       "price": -301,
        "prop": "receptions",
        "team": "KC"
       }
      ],
-     "note": "Joint fair_p 0.567, qualifies ≥ 112 (+20% edge) — not a +EV claim without book price.",
+     "note": "Joint fair_p 0.526 (correlation-adjusted, same 0.80 factor as prior card), qualifies ≥ 128 (+20% edge) — not a +EV claim without book price. Kelce leg corrected 0.971→0.901.",
      "title": "Generated slip — KC @ LAC (own section)",
      "weakest": "Lowest fair_p leg above; concentration caution on bell-cow volume."
     },
@@ -8610,7 +8624,7 @@
   "date": "2027-01-01",
   "dtd": [
    {
-    "note": "returning (day-to-day in the scout)",
+    "note": "day-to-day — gametime call",
     "player": "Patrick Kane",
     "team": "CHI"
    },
@@ -8623,7 +8637,9 @@
   "games": [
    {
     "away": "FLA",
-    "flags": [],
+    "flags": [
+     "FLA: starting goalie Akira Schmid (confirmed) differs from projected Jacob Markstrom"
+    ],
     "g": "FLA @ NSH",
     "ge": [
      3.1,
@@ -9499,9 +9515,9 @@
    }
   ],
   "lockNotes": [
-   "Patrick Kane (CHI) returning after the scout had him day-to-day.",
    "Jack Hughes (NJD) returning after the scout had him day-to-day.",
-   "Juuse Saros (NSH) still expected-only in net — not confirmed."
+   "Patrick Kane (CHI) is a game-time decision.",
+   "Juuse Saros (NSH), Jeremy Swayman (BOS) and Spencer Knight (CHI) still expected-only in net — not confirmed."
   ],
   "longshots": [
    {
@@ -10112,7 +10128,7 @@
   "meta": {
    "cardStatus": "Jan 1 deep scout loaded · 5 games",
    "records": "Inside Info running records: moneyline leans 14/17 (82.4%) · SOG overs (endorsed 🟢/🟡) 60/88 (68.2%) · assist overs (endorsed 🟢/🟡) 10/16 (62.5% — small sample, directional)",
-   "sub": "Deep scout + 5:13 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
+   "sub": "Deep scout + 5:31 PM ET lock notes · price-needed only — the pipeline scout attaches no book prices",
    "title": "Jan 1, 2027 — 5-game slate"
   },
   "outs": [
@@ -10717,7 +10733,7 @@
     "vol": "HIGH"
    },
    {
-    "fair": 0.733,
+    "fair": 0.533,
     "flag": "",
     "g": "FLA @ NSH",
     "ha": "A",
@@ -10730,23 +10746,23 @@
     "l5n": 5,
     "l5s": 19,
     "l5s2": 4,
-    "light": "YELLOW",
-    "line": "o2.5",
+    "light": "RED",
+    "line": "o3.5",
     "market": "SOG",
-    "note": "3.9 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.551]",
+    "note": "3.9 adj. SOG vs 3.5 line on coin-flip pace [alt-down from 3.5 line @ fair_p 0.551] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 7,
     "oppGoalie": "Juuse Saros",
     "oppGoalieSv": 0.894,
     "oppSoft": true,
     "player": "Brady Tkachuk",
-    "price": "-157",
+    "price": "+125",
     "sog7": 3.57,
     "team": "FLA",
     "vol": "HIGH"
    },
    {
-    "fair": 0.746,
+    "fair": 0.492,
     "flag": "",
     "g": "FLA @ NSH",
     "ha": "A",
@@ -10759,17 +10775,17 @@
     "l5n": 5,
     "l5s": 18,
     "l5s2": 4,
-    "light": "YELLOW",
-    "line": "o1.5",
+    "light": "RED",
+    "line": "o2.5",
     "market": "SOG",
-    "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.521]",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.521] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 7,
     "oppGoalie": "Juuse Saros",
     "oppGoalieSv": 0.894,
     "oppSoft": true,
     "player": "Sam Reinhart",
-    "price": "-164",
+    "price": "+144",
     "sog7": 3.29,
     "team": "FLA",
     "vol": "HIGH"
@@ -10804,7 +10820,7 @@
     "vol": "HIGH"
    },
    {
-    "fair": 0.756,
+    "fair": 0.512,
     "flag": "",
     "g": "FLA @ NSH",
     "ha": "A",
@@ -10817,17 +10833,17 @@
     "l5n": 5,
     "l5s": 17,
     "l5s2": 5,
-    "light": "GREEN",
-    "line": "o1.5",
+    "light": "RED",
+    "line": "o2.5",
     "market": "SOG",
-    "note": "2.8 adj. SOG vs 1.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.534]",
+    "note": "2.8 adj. SOG vs 2.5 line on coin-flip pace [alt-down from 2.5 line @ fair_p 0.534] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 7,
     "oppGoalie": "Juuse Saros",
     "oppGoalieSv": 0.894,
     "oppSoft": true,
     "player": "Sam Bennett",
-    "price": "-171",
+    "price": "+135",
     "sog7": 2.86,
     "team": "FLA",
     "vol": "HIGH"
@@ -11216,7 +11232,7 @@
     "vol": "LOW"
    },
    {
-    "fair": 0.717,
+    "fair": 0.505,
     "flag": "returning (day-to-day in the scout)",
     "g": "NJD @ ANA",
     "ha": "A",
@@ -11229,17 +11245,17 @@
     "l5n": 5,
     "l5s": 14,
     "l5s2": 2,
-    "light": "YELLOW",
-    "line": "o2.5",
+    "light": "RED",
+    "line": "o3.5",
     "market": "SOG",
-    "note": "3.8 adj. SOG vs 2.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.530]",
+    "note": "3.8 adj. SOG vs 3.5 line on track-meet pace [alt-down from 3.5 line @ fair_p 0.530] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 4,
     "oppGoalie": "Laurent Brossoit",
     "oppGoalieSv": null,
     "oppSoft": true,
     "player": "Jack Hughes",
-    "price": "-148",
+    "price": "+138",
     "sog7": 2.71,
     "team": "NJD",
     "vol": "HIGH"
@@ -11280,7 +11296,7 @@
     "cautions": [
      "⚠️ Troy Terry OUT flag"
     ],
-    "fair": 0.475,
+    "fair": 0.737,
     "flag": "",
     "g": "NJD @ ANA",
     "ha": "H",
@@ -11293,17 +11309,17 @@
     "l5n": 5,
     "l5s": 13,
     "l5s2": 5,
-    "light": "RED",
-    "line": "o2.5",
+    "light": "YELLOW",
+    "line": "o1.5",
     "market": "SOG",
-    "note": "2.7 adj. SOG vs 2.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.509] [book-line floor: lead moved from o1.5 to o2.5 — o1.5 kept as reference only, not a recommendation]",
+    "note": "2.7 adj. SOG vs 1.5 line on track-meet pace [alt-down from 2.5 line @ fair_p 0.509]",
     "oppDef": "—",
     "oppGA": 15,
     "oppGoalie": "C. Hellebuyck",
     "oppGoalieSv": 0.895,
     "oppSoft": true,
     "player": "Leo Carlsson",
-    "price": "+153",
+    "price": "-159",
     "sog7": 3.29,
     "team": "ANA",
     "vol": "HIGH"
@@ -11524,7 +11540,7 @@
     "vol": "LOW"
    },
    {
-    "fair": 0.611,
+    "fair": 0.391,
     "flag": "",
     "g": "PHI @ SJS",
     "ha": "H",
@@ -11537,17 +11553,17 @@
     "l5n": 5,
     "l5s": 16,
     "l5s2": 5,
-    "light": "YELLOW",
-    "line": "o2.5",
+    "light": "RED",
+    "line": "o3.5",
     "market": "SOG",
-    "note": "3.2 adj. SOG vs 2.5 line on grind pace [alt-down from 3.5 line @ fair_p 0.399]",
+    "note": "3.2 adj. SOG vs 3.5 line on grind pace [alt-down from 3.5 line @ fair_p 0.399] [book-line floor: lead moved from o2.5 to o3.5 — o2.5 kept as reference only, not a recommendation]",
     "oppDef": "—",
     "oppGA": 24,
     "oppGoalie": "Joseph Woll",
     "oppGoalieSv": 0.899,
     "oppSoft": false,
     "player": "Macklin Celebrini",
-    "price": "-104",
+    "price": "+207",
     "sog7": 3.14,
     "team": "SJS",
     "vol": "HIGH"
@@ -11882,6 +11898,46 @@
       "player": "Akira Schmid confirmed (FLA); Juuse Saros unconfirmed (NSH)",
       "status": "Goalie change / unconfirmed",
       "team": "FLA / NSH"
+     },
+     {
+      "affects": "Ice BOS @ CHI props Adjustment applied in this push: Unchanged card, caution on goalie-dependent reads until starters confirm.",
+      "answer": "Awaiting confirmed starters",
+      "changed": "No change vs scout; carded SOG rows (Geekie, Bertuzzi) stand YELLOW-range, numbers not re-run",
+      "detail": "Lock 12:31 PM ET: Bedard OUT and Kane DTD as scouted; Jeremy Swayman (BOS) and Spencer Knight (CHI) both still expected, neither confirmed.",
+      "game": "BOS @ CHI",
+      "player": "Connor Bedard OUT; Patrick Kane day-to-day; Swayman/Knight unconfirmed",
+      "status": "Out / DTD gametime call / goalies expected",
+      "team": "CHI / BOS"
+     },
+     {
+      "affects": "Ice NJD @ ANA props Adjustment applied in this push: DTD caution: treat Hughes rows as downgraded/not GREEN-eligible until confirmed in; if he plays just-injured cap = strong YELLOW max. Terry OUT already excluded from boards..",
+      "answer": "Lineup lock pre-puck",
+      "changed": "Hughes YELLOW assist downgraded/caution, just-injured cap if plays; Terry excluded",
+      "detail": "Hughes day-to-day; Terry OUT; Brossoit confirmed ANA, Hellebuyck expected NJD.",
+      "game": "NJD @ ANA",
+      "player": "Jack Hughes DTD; Troy Terry OUT",
+      "status": "DTD gametime call / Out",
+      "team": "NJD / ANA"
+     },
+     {
+      "affects": "Ice PHI @ SJS props Adjustment applied in this push: Carded rows stand with goalie caution until starters confirm; Tippett excluded..",
+      "answer": "Awaiting confirmed starters",
+      "changed": "Rows stand with goalie caution, numbers not re-run",
+      "detail": "Tippett OUT excluded; both starters expected/unconfirmed.",
+      "game": "PHI @ SJS",
+      "player": "Owen Tippett OUT; Woll/Nedeljkovic expected",
+      "status": "Out / goalies expected",
+      "team": "PHI / SJS"
+     },
+     {
+      "affects": "Ice MIN @ PIT props Adjustment applied in this push: SOG volume rows stand; PIT goal/assist expectancy vs confirmed Wallstedt caution, not re-run..",
+      "answer": "Lock check pre-puck",
+      "changed": "SOG rows stand; PIT scoring caution vs Wallstedt, not re-run",
+      "detail": "Wallstedt confirmed over Gustavsson; Murashov expected over Silovs.",
+      "game": "MIN @ PIT",
+      "player": "Wallstedt confirmed; Murashov expected",
+      "status": "Goalie confirmed / expected",
+      "team": "MIN / PIT"
      }
     ]
    },
@@ -11951,7 +12007,7 @@
     ]
    }
   },
-  "updatedAt": "2027-01-01T12:13:00-05:00"
+  "updatedAt": "2027-01-01T13:23:00-05:00"
  },
  "insurance": null,
  "lab": [
@@ -12304,24 +12360,10 @@
    0,
    "Opp pass #12 · mean/line 1.44 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 1/1",
    -190
-  ],
-  [
-   "Receiver",
-   "R. Virgil",
-   "ARI",
-   "LV @ ARI",
-   "Late",
-   "rec yards",
-   54.5,
-   0.504,
-   70.0,
-   0,
-   "Opp pass 🎯#28 · mean/line 1.43 · dog side — garbage-time volume only · generated from slate · scout ref line, book price HR 1/1",
-   210
   ]
  ],
  "meta": {
-  "buildNumber": 1119,
+  "buildNumber": 1123,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Said Benrahma (NEOM) OUT of matchday squad - confirmed XI (injuryWatch)",
@@ -12330,24 +12372,32 @@
     "cleared:Cristiano Ronaldo (Al-Nassr) STARTS - confirmed XI (daily,injuryWatch)",
     "annotate:Noah Okafor (Leeds) managed late call (injuryWatch)",
     "annotate:Salem Al-Dawsari / Akcicek do not start; Nasser Al-Dawsari in for Kanno (Al Hilal) (dna,injuryWatch)",
-    "annotate:Akira Schmid (FLA) confirmed starter over Jacob Markstrom; Juuse Saros (NSH) still expected/unconfirmed (daily,dna,injuryWatch)"
+    "annotate:Akira Schmid (FLA) confirmed starter over Jacob Markstrom; Juuse Saros (NSH) still expected/unconfirmed (daily,dna,injuryWatch)",
+    "annotate:Jeremy Swayman (BOS) / Spencer Knight (CHI) still expected/unconfirmed at lock; Connor Bedard OUT, Patrick Kane day-to-day (CHI) (dna,injuryWatch)",
+    "downgrade:Jack Hughes (NJD) day-to-day gametime call; Troy Terry (ANA) OUT (injuryWatch)",
+    "annotate:Laurent Brossoit (ANA) confirmed over Lukas Dostal; C. Hellebuyck (NJD) expected (dna)",
+    "annotate:Owen Tippett (PHI) OUT; Joseph Woll (PHI) / Alex Nedeljkovic (SJS) expected starters (injuryWatch)",
+    "annotate:Jesper Wallstedt (MIN) confirmed over Filip Gustavsson; Sergei Murashov (PIT) expected (daily,dna,injuryWatch)",
+    "downgrade:Jayson Tatum (BOS) questionable (nba,nbaLockParty)",
+    "annotate:Cooper Flagg (DAL) questionable (nba)",
+    "annotate:Immanuel Quickley (TOR) questionable (nba)"
    ],
    "date": "2027-01-01",
-   "summary": "Jan 1 Ice lock 12:13 PM ET: FLA @ NSH - Schmid confirmed over Markstrom, Saros still unconfirmed; SOG GREENs stand, goal/assist not re-run. Jan 1 soccer lock 11:04 AM ET: confirmed Al-Nassr-Al Hilal XI - Ronaldo STARTS (captain), 45-50% scorer read now unconditional on selection (not top tier, just-injured caution, estimates not re-run); Bento/Al-Najdi start, Coman not in XI; Hilal Bono/Watkins/Martinelli/Summerville start, Nasser Al-Dawsari in for Kanno, Salem Al-Dawsari/Akcicek do not start. Hilal LEAN (draw LIVE) / BTTS LEAN Yes / Over 2.5 LEAN stand. Earlier locks: Benrahma OUT of NEOM squad + Goncalves absent (08:15), Haraslin OUT of Al Fateh squad (07:34). Scout pass: Toney suspended + Mendy out, Okafor managed.",
-   "updatedAt": "2027-01-01 12:13 PM ET"
+   "summary": "Jan 1 Ice scout 1:20 PM ET (5 games): Jack Hughes DTD downgraded/caution, Terry/Tippett/Bedard OUT excluded, Kane DTD, goalies Schmid/Brossoit/Wallstedt confirmed, others expected/unconfirmed; numbers not re-run where flagged. Jan 1 Ice lock 12:31 PM ET: BOS @ CHI - Swayman (BOS) and Knight (CHI) both still expected/unconfirmed at lock; Bedard OUT, Kane day-to-day gametime call (both as scouted). Carded SOG rows stand as YELLOW-range, goal/assist numbers not re-run. Jan 1 Ice lock 12:13 PM ET: FLA @ NSH - Schmid confirmed over Markstrom, Saros still unconfirmed; SOG GREENs stand, goal/assist not re-run. Jan 1 soccer loc Jan 1 Hoops scout 1:21 PM ET (6 games): availability gate ESPN ok 12/12 rosters, 41 watch / 6 holds; OUTs excluded from cards (Fox/Castle/Harris/Champagnie/K.Johnson, K.George/D.Green/Moody/Porzingis, Banchero/F.Wagner/Black, Cunningham/J.Collins/Prince, Ingram/Garland/Strus, Barnes/Kawhi, Jaquez/Turner/Kuzma, P.J.Washington/Aldama, Ace Bailey/Nurkic; Jalen Duren HELD repeat-DNP). Questionable stars capped at strong YELLOW max, never GREEN/fire: Jayson Tatum (carded YELLOW PRA o35.5 stands as YELLOW only), Cooper Flagg, Immanuel Quickley, VJ Edgecombe, Ryan Rollins, Marcus Smart annotated; numbers not re-run for questionable status. Only GREEN/fire carded row is Wembanyama PRA o35.5 (no questionable tag).",
+   "updatedAt": "2027-01-01 1:23 PM ET"
   },
-  "labRows": 26,
+  "labRows": 25,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o23.5 + Bi.Robinson rush attempts o8.5 + J. Johnson rec yards o28.5 + C. Parkinson receptions o3.5 = <b>+1581</b>, joint 0.864 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 13",
-  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 7 names being watched today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 11 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-28) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 5 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
-    "alive": 97,
+    "alive": 96,
     "allstar": 10,
     "gates": 15,
     "lab": 30,
-    "pool": 173,
+    "pool": 174,
     "q1": 15,
     "top10": 10
    },
@@ -12363,7 +12413,7 @@
   },
   "sub": "15 games left · Sat Jan 2 + Sun Jan 3 + Mon Jan 4 · generated from slate_2026_w17.json (scout has no Lab/Top 10/Q1 tables) · market lines only, game model withheld · book prices HR 1/1 pull — verify live",
   "title": "Week 17",
-  "top10Pool": "173 → 97 alive → 10"
+  "top10Pool": "174 → 96 alive → 10"
  },
  "nba": {
   "cupCard": null,
@@ -12372,7 +12422,7 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.812,
+    "fair": 0.832,
     "fire": true,
     "floor": false,
     "floorNote": "",
@@ -12384,150 +12434,71 @@
     "line": "o35.5",
     "origLine": "",
     "player": "Victor Wembanyama",
-    "price": "-209",
-    "seasonHit": "season 28/32 (88%)",
+    "price": "-226",
+    "seasonHit": "season 29/33 (88%)",
     "stat": "PRA",
     "team": "SAS"
    },
    {
-    "altDown": false,
+    "altDown": true,
     "altUp": false,
-    "fair": 0.721,
-    "fire": true,
+    "fair": 0.748,
+    "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "SAS @ WAS",
+    "game": "ORL @ DET",
     "gem": false,
     "inLockParty": true,
     "inTop10": false,
     "light": "YELLOW",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Devin Vassell",
-    "price": "-136",
-    "seasonHit": "season 20/33 (61%)",
+    "line": "o9.5",
+    "origLine": "o10.5",
+    "player": "Tristan da Silva",
+    "price": "+156",
+    "seasonHit": "season 22/31 (71%)",
     "stat": "PTS",
-    "team": "SAS"
+    "team": "ORL"
    },
    {
     "altDown": false,
-    "altUp": false,
-    "fair": 0.695,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "DAL @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "YELLOW",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Naji Marshall",
-    "price": "-124",
-    "seasonHit": "season 14/27 (52%)",
-    "stat": "PRA",
-    "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.597,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "DAL @ HOU",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Naji Marshall",
-    "price": "+101",
-    "seasonHit": "season 12/27 (44%)",
-    "stat": "PTS",
-    "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.596,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "LAC @ TOR",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "RJ Barrett",
-    "price": "+101",
-    "seasonHit": "season 15/24 (62%)",
-    "stat": "AST",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.595,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ MIL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Ryan Rollins",
-    "price": "+102",
-    "seasonHit": "season 9/31 (29%)",
-    "stat": "PTS",
-    "team": "MIL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.594,
+    "altUp": true,
+    "fair": 0.676,
     "fire": false,
     "floor": false,
     "floorNote": "",
     "game": "BOS @ UTA",
     "gem": false,
-    "inLockParty": false,
+    "inLockParty": true,
     "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
+    "light": "YELLOW",
+    "line": "o35.5",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Tatum questionable — YELLOW cap, no GREEN/fire, numbers not re-run: was YELLOW PRA over 35.5, fair_p 0.676, price-needed -117 (BOS @ UTA 9:30 PM ET) → now Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status. Scout Smackers Edge BOS @ UTA: BOS star Jayson Tatum questionable. Availability gate did not exclude him; carded row already YELLOW.",
     "origLine": "",
-    "player": "Jaren Jackson Jr.",
-    "price": "+102",
-    "seasonHit": "season 3/12 (25%)",
-    "stat": "PTS",
-    "team": "UTA"
+    "player": "Jayson Tatum",
+    "price": "-117",
+    "seasonHit": "season 23/31 (74%)",
+    "stat": "PRA",
+    "team": "BOS"
    },
    {
     "altDown": false,
-    "altUp": false,
+    "altUp": true,
     "fair": 0.589,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "SAS @ WAS",
+    "game": "ORL @ DET",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o15.5",
+    "line": "o10.5",
     "origLine": "",
-    "player": "Dylan Harper",
+    "player": "Duncan Robinson",
     "price": "+104",
-    "seasonHit": "season 20/29 (69%)",
+    "seasonHit": "season 21/26 (81%)",
     "stat": "PTS",
-    "team": "SAS"
+    "team": "DET"
    },
    {
     "altDown": false,
@@ -12536,46 +12507,6 @@
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "BOS @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Payton Pritchard",
-    "price": "+104",
-    "seasonHit": "season 13/31 (42%)",
-    "stat": "PTS",
-    "team": "BOS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.585,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "SAS @ WAS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Julian Champagnie",
-    "price": "+105",
-    "seasonHit": "season 16/36 (44%)",
-    "stat": "PTS",
-    "team": "SAS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.578,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
     "game": "DAL @ HOU",
     "gem": false,
     "inLockParty": false,
@@ -12583,31 +12514,11 @@
     "light": "RED",
     "line": "o5.5",
     "origLine": "",
-    "player": "Cooper Flagg",
-    "price": "+108",
-    "seasonHit": "season 23/30 (77%)",
-    "stat": "AST",
-    "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.573,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "BOS @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o5.5",
-    "origLine": "",
-    "player": "Jayson Tatum",
-    "price": "+109",
-    "seasonHit": "season 24/31 (77%)",
-    "stat": "AST",
-    "team": "BOS"
+    "player": "Tari Eason",
+    "price": "+104",
+    "seasonHit": "season 17/31 (55%)",
+    "stat": "REB",
+    "team": "HOU"
    },
    {
     "altDown": false,
@@ -12632,26 +12543,6 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.57,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "ORL @ DET",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Kevin Porter Jr.",
-    "price": "+111",
-    "seasonHit": "season 3/13 (23%)",
-    "stat": "AST",
-    "team": "ORL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
     "fair": 0.569,
     "fire": false,
     "floor": false,
@@ -12672,7 +12563,7 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.567,
+    "fair": 0.563,
     "fire": false,
     "floor": false,
     "floorNote": "",
@@ -12681,37 +12572,17 @@
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o15.5",
+    "line": "o7.5",
     "origLine": "",
     "player": "Trae Young",
-    "price": "+112",
-    "seasonHit": "season 21/34 (62%)",
-    "stat": "PTS",
+    "price": "+113",
+    "seasonHit": "season 24/34 (71%)",
+    "stat": "AST",
     "team": "WAS"
    },
    {
     "altDown": false,
-    "altUp": false,
-    "fair": 0.562,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ MIL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o20.5",
-    "origLine": "",
-    "player": "LeBron James",
-    "price": "+114",
-    "seasonHit": "season 10/25 (40%)",
-    "stat": "PTS",
-    "team": "PHI"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
+    "altUp": true,
     "fair": 0.56,
     "fire": false,
     "floor": false,
@@ -12725,33 +12596,53 @@
     "origLine": "",
     "player": "Brook Lopez",
     "price": "+114",
-    "seasonHit": "season 21/32 (66%)",
+    "seasonHit": "season 22/33 (67%)",
     "stat": "REB",
     "team": "LAC"
    },
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.557,
+    "fair": 0.56,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "SAS @ WAS",
+    "game": "BOS @ UTA",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o10.5",
+    "line": "o20.5",
     "origLine": "",
-    "player": "Alex Sarr",
-    "price": "+115",
-    "seasonHit": "season 15/33 (46%)",
+    "player": "Lauri Markkanen",
+    "price": "+114",
+    "seasonHit": "season 8/18 (44%)",
     "stat": "PTS",
-    "team": "WAS"
+    "team": "UTA"
    },
    {
     "altDown": false,
     "altUp": false,
+    "fair": 0.558,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "PHI @ MIL",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o3.5",
+    "origLine": "",
+    "player": "Ousmane Dieng",
+    "price": "+115",
+    "seasonHit": "season 13/24 (54%)",
+    "stat": "AST",
+    "team": "MIL"
+   },
+   {
+    "altDown": false,
+    "altUp": true,
     "fair": 0.557,
     "fire": false,
     "floor": false,
@@ -12772,66 +12663,6 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.556,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "LAC @ TOR",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o7.5",
-    "origLine": "",
-    "player": "Immanuel Quickley",
-    "price": "+116",
-    "seasonHit": "season 9/29 (31%)",
-    "stat": "AST",
-    "team": "TOR"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.555,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "BOS @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o15.5",
-    "origLine": "",
-    "player": "Derrick White",
-    "price": "+116",
-    "seasonHit": "season 13/32 (41%)",
-    "stat": "PTS",
-    "team": "BOS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.551,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "BOS @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o20.5",
-    "origLine": "",
-    "player": "Keyonte George",
-    "price": "+118",
-    "seasonHit": "season 15/33 (46%)",
-    "stat": "PTS",
-    "team": "UTA"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
     "fair": 0.55,
     "fire": false,
     "floor": false,
@@ -12842,52 +12673,13 @@
     "inTop10": false,
     "light": "RED",
     "line": "o5.5",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
     "origLine": "",
     "player": "Cooper Flagg",
     "price": "+118",
     "seasonHit": "season 22/30 (73%)",
     "stat": "REB",
     "team": "DAL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.547,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "PHI @ MIL",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Ousmane Dieng",
-    "price": "+119",
-    "seasonHit": "season 12/23 (52%)",
-    "stat": "AST",
-    "team": "MIL"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.546,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "SAS @ WAS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o7.5",
-    "origLine": "",
-    "player": "Trae Young",
-    "price": "+120",
-    "seasonHit": "season 24/34 (71%)",
-    "stat": "AST",
-    "team": "WAS"
    },
    {
     "altDown": false,
@@ -12912,46 +12704,6 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.545,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "ORL @ DET",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Daniss Jenkins",
-    "price": "+120",
-    "seasonHit": "season 23/33 (70%)",
-    "stat": "PTS",
-    "team": "DET"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.545,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "BOS @ UTA",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o10.5",
-    "origLine": "",
-    "player": "Neemias Queta",
-    "price": "+120",
-    "seasonHit": "season 18/31 (58%)",
-    "stat": "PTS",
-    "team": "BOS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
     "fair": 0.543,
     "fire": false,
     "floor": false,
@@ -12963,11 +12715,72 @@
     "light": "RED",
     "line": "o10.5",
     "origLine": "",
-    "player": "Duncan Robinson",
+    "player": "Ausar Thompson",
     "price": "+121",
-    "seasonHit": "season 21/26 (81%)",
+    "seasonHit": "season 20/32 (62%)",
     "stat": "PTS",
     "team": "DET"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.535,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "LAC @ TOR",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o5.5",
+    "origLine": "",
+    "player": "Jamal Shead",
+    "price": "+124",
+    "seasonHit": "season 18/33 (55%)",
+    "stat": "AST",
+    "team": "TOR"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.534,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "DAL @ HOU",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o20.5",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
+    "origLine": "",
+    "player": "Cooper Flagg",
+    "price": "+125",
+    "seasonHit": "season 22/30 (73%)",
+    "stat": "PTS",
+    "team": "DAL"
+   },
+   {
+    "altDown": false,
+    "altUp": false,
+    "fair": 0.532,
+    "fire": false,
+    "floor": false,
+    "floorNote": "",
+    "game": "SAS @ WAS",
+    "gem": false,
+    "inLockParty": false,
+    "inTop10": false,
+    "light": "RED",
+    "line": "o30.5",
+    "origLine": "",
+    "player": "Victor Wembanyama",
+    "price": "+126",
+    "seasonHit": "season 16/33 (48%)",
+    "stat": "PTS",
+    "team": "SAS"
    },
    {
     "altDown": false,
@@ -12985,28 +12798,8 @@
     "origLine": "",
     "player": "Devin Vassell",
     "price": "+127",
-    "seasonHit": "season 18/33 (55%)",
+    "seasonHit": "season 19/34 (56%)",
     "stat": "REB",
-    "team": "SAS"
-   },
-   {
-    "altDown": false,
-    "altUp": false,
-    "fair": 0.526,
-    "fire": false,
-    "floor": false,
-    "floorNote": "",
-    "game": "SAS @ WAS",
-    "gem": false,
-    "inLockParty": false,
-    "inTop10": false,
-    "light": "RED",
-    "line": "o3.5",
-    "origLine": "",
-    "player": "Dylan Harper",
-    "price": "+128",
-    "seasonHit": "season 21/29 (72%)",
-    "stat": "AST",
     "team": "SAS"
    },
    {
@@ -13032,7 +12825,7 @@
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.523,
+    "fair": 0.525,
     "fire": false,
     "floor": false,
     "floorNote": "",
@@ -13041,145 +12834,147 @@
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o15.5",
+    "line": "o3.5",
     "origLine": "",
-    "player": "Amen Thompson",
+    "player": "Kevin Durant",
     "price": "+129",
-    "seasonHit": "season 17/32 (53%)",
-    "stat": "PTS",
+    "seasonHit": "season 14/32 (44%)",
+    "stat": "AST",
     "team": "HOU"
    },
    {
     "altDown": false,
     "altUp": false,
-    "fair": 0.521,
+    "fair": 0.524,
     "fire": false,
     "floor": false,
     "floorNote": "",
-    "game": "ORL @ DET",
+    "game": "PHI @ MIL",
     "gem": false,
     "inLockParty": false,
     "inTop10": false,
     "light": "RED",
-    "line": "o5.5",
+    "line": "o20.5",
     "origLine": "",
-    "player": "Ausar Thompson",
-    "price": "+130",
-    "seasonHit": "season 26/32 (81%)",
-    "stat": "REB",
-    "team": "DET"
+    "player": "Tyler Herro",
+    "price": "+129",
+    "seasonHit": "season 13/29 (45%)",
+    "stat": "PTS",
+    "team": "MIL"
    }
   ],
   "fantasy": [
    {
-    "ast": 3.1,
+    "ast": 3.2,
     "game": "SAS @ WAS",
     "note": "",
     "player": "Victor Wembanyama",
-    "pts": 30.2,
+    "pts": 31.2,
     "rank": 1,
     "reb": 11.8,
-    "score": 58.9,
+    "score": 60.1,
     "team": "SAS"
-   },
-   {
-    "ast": 6.4,
-    "game": "BOS @ UTA",
-    "note": "",
-    "player": "Jayson Tatum",
-    "pts": 22.6,
-    "rank": 2,
-    "reb": 10.2,
-    "score": 46.8,
-    "team": "BOS"
-   },
-   {
-    "ast": 5.9,
-    "game": "PHI @ MIL",
-    "note": "",
-    "player": "Joel Embiid",
-    "pts": 24.3,
-    "rank": 3,
-    "reb": 8.0,
-    "score": 45.2,
-    "team": "PHI"
-   },
-   {
-    "ast": 5.9,
-    "game": "PHI @ MIL",
-    "note": "",
-    "player": "Tyrese Maxey",
-    "pts": 24.8,
-    "rank": 4,
-    "reb": 4.1,
-    "score": 44.3,
-    "team": "PHI"
-   },
-   {
-    "ast": 6.7,
-    "game": "DAL @ HOU",
-    "note": "",
-    "player": "Alperen Sengun",
-    "pts": 19.6,
-    "rank": 5,
-    "reb": 9.1,
-    "score": 44.3,
-    "team": "HOU"
-   },
-   {
-    "ast": 6.4,
-    "game": "DAL @ HOU",
-    "note": "",
-    "player": "Cooper Flagg",
-    "pts": 20.4,
-    "rank": 6,
-    "reb": 6.5,
-    "score": 41.8,
-    "team": "DAL"
    },
    {
     "ast": 6.6,
+    "fire": false,
+    "game": "BOS @ UTA",
+    "gem": false,
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Tatum questionable — YELLOW cap, no GREEN/fire, numbers not re-run: was YELLOW PRA over 35.5, fair_p 0.676, price-needed -117 (BOS @ UTA 9:30 PM ET) → now Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status. Scout Smackers Edge BOS @ UTA: BOS star Jayson Tatum questionable. Availability gate did not exclude him; carded row already YELLOW.",
+    "player": "Jayson Tatum",
+    "pts": 23.4,
+    "rank": 2,
+    "reb": 10.2,
+    "score": 47.9,
+    "team": "BOS"
+   },
+   {
+    "ast": 6.0,
+    "game": "PHI @ MIL",
+    "note": "",
+    "player": "Joel Embiid",
+    "pts": 25.3,
+    "rank": 3,
+    "reb": 8.0,
+    "score": 46.4,
+    "team": "PHI"
+   },
+   {
+    "ast": 6.0,
+    "game": "PHI @ MIL",
+    "note": "",
+    "player": "Tyrese Maxey",
+    "pts": 25.8,
+    "rank": 4,
+    "reb": 4.1,
+    "score": 45.4,
+    "team": "PHI"
+   },
+   {
+    "ast": 6.8,
+    "game": "DAL @ HOU",
+    "note": "",
+    "player": "Alperen Sengun",
+    "pts": 20.2,
+    "rank": 5,
+    "reb": 9.1,
+    "score": 45.0,
+    "team": "HOU"
+   },
+   {
+    "ast": 6.8,
     "game": "PHI @ MIL",
     "note": "",
     "player": "LeBron James",
-    "pts": 21.7,
-    "rank": 7,
+    "pts": 22.5,
+    "rank": 6,
     "reb": 6.2,
-    "score": 41.4,
+    "score": 42.5,
     "team": "PHI"
    },
    {
-    "ast": 3.5,
+    "ast": 6.5,
+    "game": "DAL @ HOU",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
+    "player": "Cooper Flagg",
+    "pts": 21.0,
+    "rank": 7,
+    "reb": 6.5,
+    "score": 42.5,
+    "team": "DAL"
+   },
+   {
+    "ast": 3.6,
     "game": "PHI @ MIL",
     "note": "",
     "player": "Jaylen Brown",
-    "pts": 25.5,
+    "pts": 26.5,
     "rank": 8,
     "reb": 6.7,
-    "score": 39.4,
+    "score": 40.5,
     "team": "PHI"
    },
    {
-    "ast": 7.7,
-    "game": "SAS @ WAS",
-    "note": "",
-    "player": "Stephon Castle",
-    "pts": 18.7,
+    "ast": 8.7,
+    "game": "LAC @ TOR",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Quickley questionable — LAC +9.5 lean kill condition, numbers not re-run: was Fantasy Lab #9 proj 36.6; LAC +9.5 fire Edge lean (LAC @ TOR 7:30 PM ET) → now Annotated questionable — no carded prop; LAC cover lean flips toward TOR if Quickley plays full minutes; numbers not re-run. Scout Smackers Edge LAC @ TOR: TOR star Immanuel Quickley questionable; Barnes/Kawhi OUT.",
+    "player": "Immanuel Quickley",
+    "pts": 16.1,
     "rank": 9,
-    "reb": 5.5,
-    "score": 37.9,
-    "team": "SAS"
+    "reb": 4.0,
+    "score": 36.6,
+    "team": "TOR"
    },
    {
-    "ast": 8.6,
-    "game": "LAC @ TOR",
+    "ast": 5.5,
+    "game": "BOS @ UTA",
     "note": "",
-    "player": "Immanuel Quickley",
-    "pts": 15.6,
+    "player": "Derrick White",
+    "pts": 16.9,
     "rank": 10,
-    "reb": 4.0,
+    "reb": 4.5,
     "score": 36.0,
-    "team": "TOR"
+    "team": "BOS"
    }
   ],
   "games": [
@@ -13187,19 +12982,25 @@
     "away": "SAS",
     "dropped": [
      {
-      "fair": 0.753,
+      "fair": 0.767,
       "kind": "dropped",
       "light": "GREEN",
       "line": "o10.5",
-      "note": "opener MIN 19",
-      "player": "Tre Johnson",
+      "note": "opener MIN 13",
+      "player": "Luke Kornet",
       "stat": "PRA",
-      "team": "WAS"
+      "team": "SAS"
      },
      {
       "kind": "OUT",
       "note": "ESPN injury list: Out — Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
       "player": "De'Aaron Fox",
+      "team": "SAS"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Castle is out for Friday's game against the Wizards due to rest.",
+      "player": "Stephon Castle",
       "team": "SAS"
      },
      {
@@ -13210,7 +13011,13 @@
      },
      {
       "kind": "OUT",
-      "note": "ESPN injury list: Out — Johnson (hamstring) won't play Thursday against the Hornets.",
+      "note": "ESPN injury list: Out — Champagnie is out for Friday's game against the Wizards due to rest.",
+      "player": "Julian Champagnie",
+      "team": "SAS"
+     },
+     {
+      "kind": "OUT",
+      "note": "ESPN injury list: Out — Johnson (hamstring) is out for Friday's game against the Wizards.",
       "player": "Keldon Johnson",
       "team": "SAS"
      },
@@ -13282,44 +13089,26 @@
     ],
     "smackersEdge": {
      "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: SAS favored by 12.2 (proj SAS 123–111 WAS). Wait for a real line before taking a side. Availability: SAS without De'Aaron Fox, Tobias Harris; WAS without Kyshawn George, Draymond Green, Moses Moody."
+     "text": "Edge: pass — no side. Model has SAS by 12.2, Hard Rock has SAS -12.5; the number is fair and neither cover nor moneyline is mispriced enough to chase. Availability: SAS without De'Aaron Fox, Stephon Castle, Tobias Harris; WAS without Kyshawn George, Draymond Green, Moses Moody. Script: model total 234.2 vs book 217.5 — a 16.7-point disagreement, treat any total lean as model-vs-book argument, not a lock."
     },
     "spread": -12.2,
-    "time": "5:00 pm ET",
+    "time": "5:00 PM ET",
     "topProps": [
      {
-      "fair": 0.812,
+      "fair": 0.832,
       "flag": "",
       "game": "SAS @ WAS",
       "light": "GREEN",
       "line": "o35.5",
-      "mean": 45.1,
+      "mean": 46.2,
       "minOpener": "34",
       "minProj": 29,
-      "note": "rest rust x0.94 (77d since last game)",
+      "note": "",
       "oppDef": "",
       "player": "🔥 Victor Wembanyama",
-      "price": "-209",
-      "sd": 10.8,
+      "price": "-226",
+      "sd": 11.1,
       "stat": "PRA",
-      "team": "SAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.721,
-      "flag": "",
-      "game": "SAS @ WAS",
-      "light": "YELLOW",
-      "line": "o10.5",
-      "mean": 13.0,
-      "minOpener": "31",
-      "minProj": 30,
-      "note": "rest rust x0.94 (77d since last game)",
-      "oppDef": "",
-      "player": "🔥 Devin Vassell",
-      "price": "-136",
-      "sd": 4.1,
-      "stat": "PTS",
       "team": "SAS",
       "tier": "Core"
      }
@@ -13372,11 +13161,30 @@
     ],
     "smackersEdge": {
      "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: DET favored by 8.0 (proj ORL 112–120 DET). Wait for a real line before taking a side. Availability: ORL without Paolo Banchero, Franz Wagner, Anthony Black; DET without Cade Cunningham, Jalen Duren, John Collins."
+     "text": "Edge: pass — no side. Model has DET by 8.0, Hard Rock has DET -7.5; the number is fair and neither cover nor moneyline is mispriced enough to chase. Availability: ORL without Paolo Banchero, Franz Wagner, Anthony Black; DET without Cade Cunningham, Jalen Duren, John Collins. Script: model total 231.0 vs book 210.5 — a 20.5-point disagreement, treat any total lean as model-vs-book argument, not a lock; book total 210.5 is a grind — points are precious, which helps the dog cover."
     },
     "spread": 8.0,
-    "time": "7:30 pm ET",
-    "topProps": [],
+    "time": "7:30 PM ET",
+    "topProps": [
+     {
+      "fair": 0.748,
+      "flag": "",
+      "game": "ORL @ DET",
+      "light": "YELLOW",
+      "line": "o9.5",
+      "mean": 12.1,
+      "minOpener": "28",
+      "minProj": 25,
+      "note": "",
+      "oppDef": "🛡️#7",
+      "player": "Tristan da Silva",
+      "price": "+156",
+      "sd": 3.9,
+      "stat": "PTS",
+      "team": "ORL",
+      "tier": "Gem"
+     }
+    ],
     "total": 231.0
    },
    {
@@ -13427,11 +13235,11 @@
      114
     ],
     "smackersEdge": {
-     "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: TOR favored by 2.7 (proj LAC 114–117 TOR). Wait for a real line before taking a side. Availability: LAC without Brandon Ingram, Max Strus; TOR without Scottie Barnes, Kawhi Leonard; TOR star Immanuel Quickley questionable."
+     "fire": true,
+     "text": "Edge: LAC +9.5 cover — model TOR by only 2.7 vs book TOR -9.5 — LAC is getting 6.8 more points than the model says it needs. Availability: LAC without Brandon Ingram, Darius Garland, Max Strus; TOR without Scottie Barnes, Kawhi Leonard; TOR star Immanuel Quickley questionable. Script: model total 231.0 vs book 219.5 — a 11.5-point disagreement, treat any total lean as model-vs-book argument, not a lock. Kill condition: flips toward TOR if Immanuel Quickley plays full minutes."
     },
     "spread": 2.7,
-    "time": "7:30 pm ET",
+    "time": "7:30 PM ET",
     "topProps": [],
     "total": 231.0
    },
@@ -13453,10 +13261,10 @@
     ],
     "smackersEdge": {
      "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: PHI favored by 1.5 (proj PHI 116–114 MIL). Wait for a real line before taking a side. Availability: PHI star VJ Edgecombe questionable; MIL without Jaime Jaquez Jr., Myles Turner, Kyle Kuzma; MIL star Ryan Rollins questionable."
+     "text": "Edge: MIL +13.5 cover — model PHI by only 1.5 vs book PHI -13.5 — MIL is getting 12.0 more points than the model says it needs. Availability: PHI star VJ Edgecombe questionable; MIL without Jaime Jaquez Jr., Myles Turner, Kyle Kuzma; MIL star Ryan Rollins questionable. Kill condition: flips toward PHI if VJ Edgecombe plays full minutes; dies down if Ryan Rollins sits or is limited — just-injured/questionable means caution, never full conviction."
     },
     "spread": -1.5,
-    "time": "8:00 pm ET",
+    "time": "8:00 PM ET",
     "topProps": [],
     "total": 230.1
    },
@@ -13508,30 +13316,11 @@
     ],
     "smackersEdge": {
      "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: HOU favored by 11.4 (proj DAL 109–120 HOU). Wait for a real line before taking a side. Availability: DAL without P.J. Washington, Santi Aldama; DAL star Cooper Flagg questionable."
+     "text": "Edge: DAL +13.5 cover — model HOU by only 11.4 vs book HOU -13.5 — DAL is getting 2.1 more points than the model says it needs. Availability: DAL without P.J. Washington, Santi Aldama; DAL star Cooper Flagg questionable; HOU star Marcus Smart questionable. Kill condition: dies down if Cooper Flagg sits or is limited — just-injured/questionable means caution, never full conviction; flips toward HOU if Marcus Smart plays full minutes."
     },
     "spread": 11.4,
-    "time": "8:30 pm ET",
-    "topProps": [
-     {
-      "fair": 0.695,
-      "flag": "",
-      "game": "DAL @ HOU",
-      "light": "YELLOW",
-      "line": "o15.5",
-      "mean": 17.9,
-      "minOpener": "29",
-      "minProj": 30,
-      "note": "rest rust x0.94 (77d since last game)",
-      "oppDef": "",
-      "player": "Naji Marshall",
-      "price": "-124",
-      "sd": 4.5,
-      "stat": "PRA",
-      "team": "DAL",
-      "tier": "Core"
-     }
-    ],
+    "time": "8:30 PM ET",
+    "topProps": [],
     "total": 229.4
    },
    {
@@ -13577,11 +13366,32 @@
     ],
     "smackersEdge": {
      "fire": false,
-     "text": "Edge: no cover read — no book line in the local cache for this game, so this is model only: BOS favored by 9.3 (proj BOS 123–114 UTA). Wait for a real line before taking a side. Availability: BOS star Jayson Tatum questionable; UTA without Bez Mbeng, Ace Bailey, Jusuf Nurkić."
+     "text": "Edge: pass — no side. Model has BOS by 9.3, Hard Rock has BOS -8.5; the number is fair and neither cover nor moneyline is mispriced enough to chase. Availability: BOS star Jayson Tatum questionable; UTA without Bez Mbeng, Ace Bailey, Jusuf Nurkić. Script: model total 236.5 vs book 225.5 — a 11.0-point disagreement, treat any total lean as model-vs-book argument, not a lock."
     },
     "spread": -9.3,
-    "time": "9:30 pm ET",
-    "topProps": [],
+    "time": "9:30 PM ET",
+    "topProps": [
+     {
+      "fair": 0.676,
+      "fire": false,
+      "flag": "",
+      "game": "BOS @ UTA",
+      "gem": false,
+      "light": "YELLOW",
+      "line": "o35.5",
+      "mean": 40.1,
+      "minOpener": "38",
+      "minProj": 33,
+      "note": "Jan 1 Hoops scout 1:21 PM ET: Tatum questionable — YELLOW cap, no GREEN/fire, numbers not re-run: was YELLOW PRA over 35.5, fair_p 0.676, price-needed -117 (BOS @ UTA 9:30 PM ET) → now Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status. Scout Smackers Edge BOS @ UTA: BOS star Jayson Tatum questionable. Availability gate did not exclude him; carded row already YELLOW.",
+      "oppDef": "",
+      "player": "Jayson Tatum",
+      "price": "-117",
+      "sd": 9.7,
+      "stat": "PRA",
+      "team": "BOS",
+      "tier": "Core"
+     }
+    ],
     "total": 236.5
    }
   ],
@@ -13640,26 +13450,27 @@
   ],
   "lab": [
    {
-    "fair": 0.497,
+    "fair": 0.534,
     "game": "DAL @ HOU",
     "light": "RED",
     "line": "o20.5",
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
     "oppDef": "🛡️#8",
     "player": "Cooper Flagg",
-    "price": "+141",
+    "price": "+125",
     "star": false,
     "stat": "PTS",
     "streak": "25+ PTS in each of last 5",
     "team": "DAL"
    },
    {
-    "fair": 0.491,
+    "fair": 0.532,
     "game": "SAS @ WAS",
     "light": "RED",
     "line": "o30.5",
     "oppDef": "",
     "player": "Victor Wembanyama",
-    "price": "+144",
+    "price": "+126",
     "star": false,
     "stat": "PTS",
     "streak": "25+ PTS in each of last 5",
@@ -13667,15 +13478,15 @@
    }
   ],
   "lockParty": {
-   "candidates": 3,
-   "dec": 1.997,
+   "candidates": 4,
+   "dec": 1.655,
    "leftOut": [],
    "legs": [
     {
      "book": "hardrockbet",
-     "edge": -0.039,
-     "fair": 0.813,
-     "game": "",
+     "edge": -0.016,
+     "fair": 0.832,
+     "game": "SAS @ WAS",
      "inPlay": false,
      "l15Avg": 47.93,
      "l15Hits": 15,
@@ -13685,28 +13496,28 @@
      "price": -549,
      "stat": "PRA",
      "team": "SAS",
-     "tip": ""
+     "tip": "5:00 PM"
     },
     {
      "book": "hardrockbet",
-     "edge": 0.232,
-     "fair": 0.729,
-     "game": "",
+     "edge": 0.047,
+     "fair": 0.748,
+     "game": "ORL @ DET",
      "inPlay": false,
-     "l15Avg": 13.0,
-     "l15Hits": 11,
+     "l15Avg": 13.07,
+     "l15Hits": 12,
      "l15N": 15,
-     "line": "o10.5",
-     "player": "Devin Vassell",
-     "price": -145,
+     "line": "o9.5",
+     "player": "Tristan da Silva",
+     "price": -250,
      "stat": "PTS",
-     "team": "SAS",
-     "tip": ""
+     "team": "ORL",
+     "tip": "7:30 PM"
     }
    ],
-   "note": "Lock Party: 2 legs at -100 — BELOW the +400 floor even at 2 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "picked": 2,
-   "price": -100,
+   "note": "Lock Party: 3 legs at +110 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short). ⚠️ ADJUSTED — Jayson Tatum (BOS) questionable leg removed (PRA o35.5 @ -375); original superseded, slip rebuilt best-available at 2 legs -153, never padded. Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status",
+   "picked": 3,
+   "price": -153,
    "reaches400": false
   },
   "longShots": {
@@ -13770,57 +13581,57 @@
     {
      "game": "DAL @ HOU",
      "l5": [
-      8,
-      7,
-      15,
-      15,
-      10
+      48,
+      29,
+      39,
+      41,
+      39
      ],
-     "l5Avg": 11.0,
+     "l5Avg": 39.2,
      "light": "RED",
-     "mainLine": 5.5,
+     "mainLine": 20.5,
      "oppDef": "",
      "player": "Cooper Flagg",
      "rungs": [
       {
        "gp": 30,
-       "hits": 23,
+       "hits": 22,
        "l5Hits": 5,
        "label": "main",
-       "line": 5.5,
-       "priceNeeded": "−177",
-       "rate": 0.767
+       "line": 20.5,
+       "priceNeeded": "−157",
+       "rate": 0.733
       },
       {
        "gp": 30,
        "hits": 17,
-       "l5Hits": 4,
+       "l5Hits": 5,
        "label": "alt+1",
-       "line": 7.5,
+       "line": 25.5,
        "priceNeeded": "+112",
        "rate": 0.567
       },
       {
        "gp": 30,
-       "hits": 11,
-       "l5Hits": 3,
+       "hits": 12,
+       "l5Hits": 4,
        "label": "alt+2",
-       "line": 9.5,
-       "priceNeeded": "+227",
-       "rate": 0.367
+       "line": 30.5,
+       "priceNeeded": "+200",
+       "rate": 0.4
       },
       {
        "gp": 30,
-       "hits": 2,
-       "l5Hits": 2,
+       "hits": 1,
+       "l5Hits": 1,
        "label": "ceiling",
-       "line": 14.5,
-       "priceNeeded": "+1700",
-       "rate": 0.067
+       "line": 47.5,
+       "priceNeeded": "+3500",
+       "rate": 0.033
       }
      ],
-     "seasonAvg": 8.2,
-     "stat": "AST",
+     "seasonAvg": 28.0,
+     "stat": "PTS",
      "team": "DAL"
     },
     {
@@ -13882,62 +13693,6 @@
     {
      "game": "PHI @ MIL",
      "l5": [
-      19,
-      24,
-      20,
-      21,
-      6
-     ],
-     "l5Avg": 18.0,
-     "light": "RED",
-     "mainLine": 15.5,
-     "oppDef": "",
-     "player": "Ryan Rollins",
-     "rungs": [
-      {
-       "gp": 31,
-       "hits": 9,
-       "l5Hits": 4,
-       "label": "main",
-       "line": 15.5,
-       "priceNeeded": "+313",
-       "rate": 0.29
-      },
-      {
-       "gp": 31,
-       "hits": 5,
-       "l5Hits": 2,
-       "label": "alt+1",
-       "line": 20.5,
-       "priceNeeded": "+644",
-       "rate": 0.161
-      },
-      {
-       "gp": 31,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "alt+2",
-       "line": 25.5,
-       "priceNeeded": "+3620",
-       "rate": 0.032
-      },
-      {
-       "gp": 31,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "ceiling",
-       "line": 27.5,
-       "priceNeeded": "+3620",
-       "rate": 0.032
-      }
-     ],
-     "seasonAvg": 12.7,
-     "stat": "PTS",
-     "team": "MIL"
-    },
-    {
-     "game": "PHI @ MIL",
-     "l5": [
       6,
       4,
       5,
@@ -13990,62 +13745,6 @@
      "seasonAvg": 3.4,
      "stat": "REB",
      "team": "PHI"
-    },
-    {
-     "game": "SAS @ WAS",
-     "l5": [
-      2,
-      9,
-      8,
-      6,
-      7
-     ],
-     "l5Avg": 6.4,
-     "light": "RED",
-     "mainLine": 3.5,
-     "oppDef": "",
-     "player": "Dylan Harper",
-     "rungs": [
-      {
-       "gp": 30,
-       "hits": 22,
-       "l5Hits": 4,
-       "label": "main",
-       "line": 3.5,
-       "priceNeeded": "−157",
-       "rate": 0.733
-      },
-      {
-       "gp": 30,
-       "hits": 14,
-       "l5Hits": 4,
-       "label": "alt+1",
-       "line": 5.5,
-       "priceNeeded": "+157",
-       "rate": 0.467
-      },
-      {
-       "gp": 30,
-       "hits": 5,
-       "l5Hits": 2,
-       "label": "alt+2",
-       "line": 7.5,
-       "priceNeeded": "+620",
-       "rate": 0.167
-      },
-      {
-       "gp": 30,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "ceiling",
-       "line": 9.5,
-       "priceNeeded": "+3500",
-       "rate": 0.033
-      }
-     ],
-     "seasonAvg": 5.0,
-     "stat": "AST",
-     "team": "SAS"
     },
     {
      "game": "LAC @ TOR",
@@ -14104,62 +13803,6 @@
      "team": "LAC"
     },
     {
-     "game": "BOS @ UTA",
-     "l5": [
-      2,
-      17,
-      15,
-      16,
-      11
-     ],
-     "l5Avg": 12.2,
-     "light": "RED",
-     "mainLine": 10.5,
-     "oppDef": "",
-     "player": "Neemias Queta",
-     "rungs": [
-      {
-       "gp": 31,
-       "hits": 18,
-       "l5Hits": 4,
-       "label": "main",
-       "line": 10.5,
-       "priceNeeded": "+107",
-       "rate": 0.581
-      },
-      {
-       "gp": 31,
-       "hits": 7,
-       "l5Hits": 2,
-       "label": "alt+1",
-       "line": 15.5,
-       "priceNeeded": "+431",
-       "rate": 0.226
-      },
-      {
-       "gp": 31,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "alt+2",
-       "line": 20.5,
-       "priceNeeded": "+3620",
-       "rate": 0.032
-      },
-      {
-       "gp": 31,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "ceiling",
-       "line": 20.5,
-       "priceNeeded": "+3620",
-       "rate": 0.032
-      }
-     ],
-     "seasonAvg": 11.1,
-     "stat": "PTS",
-     "team": "BOS"
-    },
-    {
      "game": "SAS @ WAS",
      "l5": [
       11,
@@ -14216,172 +13859,116 @@
      "team": "WAS"
     },
     {
-     "game": "ORL @ DET",
+     "game": "BOS @ UTA",
      "l5": [
-      3,
-      0,
-      4,
-      4,
-      8
+      20,
+      30,
+      19,
+      25,
+      24
      ],
-     "l5Avg": 3.8,
+     "l5Avg": 23.6,
      "light": "RED",
-     "mainLine": 3.5,
+     "mainLine": 20.5,
      "oppDef": "",
-     "player": "Kevin Porter Jr.",
+     "player": "Lauri Markkanen",
      "rungs": [
       {
-       "gp": 14,
-       "hits": 4,
+       "gp": 18,
+       "hits": 8,
        "l5Hits": 3,
        "label": "main",
-       "line": 3.5,
-       "priceNeeded": "+320",
-       "rate": 0.286
+       "line": 20.5,
+       "priceNeeded": "+170",
+       "rate": 0.444
       },
       {
-       "gp": 14,
+       "gp": 18,
        "hits": 2,
        "l5Hits": 1,
        "label": "alt+1",
-       "line": 5.5,
-       "priceNeeded": "+740",
-       "rate": 0.143
+       "line": 25.5,
+       "priceNeeded": "+980",
+       "rate": 0.111
       },
       {
-       "gp": 14,
-       "hits": 1,
-       "l5Hits": 1,
+       "gp": 18,
+       "hits": 0,
+       "l5Hits": 0,
        "label": "alt+2",
-       "line": 7.5,
-       "priceNeeded": "+1580",
-       "rate": 0.071
+       "line": 30.5,
+       "priceNeeded": "n/a",
+       "rate": 0.0
       },
       {
-       "gp": 14,
+       "gp": 18,
        "hits": 1,
        "l5Hits": 1,
        "label": "ceiling",
-       "line": 7.5,
-       "priceNeeded": "+1580",
-       "rate": 0.071
+       "line": 29.5,
+       "priceNeeded": "+2060",
+       "rate": 0.056
       }
      ],
-     "seasonAvg": 2.8,
-     "stat": "AST",
-     "team": "ORL"
+     "seasonAvg": 18.8,
+     "stat": "PTS",
+     "team": "UTA"
     },
     {
      "game": "SAS @ WAS",
      "l5": [
-      12,
-      9,
-      24,
-      6,
-      24
+      2,
+      7,
+      7,
+      3,
+      6
      ],
-     "l5Avg": 15.0,
+     "l5Avg": 5.0,
      "light": "RED",
-     "mainLine": 10.5,
+     "mainLine": 3.5,
      "oppDef": "",
-     "player": "Alex Sarr",
+     "player": "Devin Vassell",
      "rungs": [
       {
-       "gp": 33,
-       "hits": 15,
+       "gp": 34,
+       "hits": 19,
        "l5Hits": 3,
        "label": "main",
-       "line": 10.5,
-       "priceNeeded": "+164",
-       "rate": 0.455
+       "line": 3.5,
+       "priceNeeded": "+115",
+       "rate": 0.559
       },
       {
-       "gp": 33,
-       "hits": 7,
-       "l5Hits": 2,
-       "label": "alt+1",
-       "line": 15.5,
-       "priceNeeded": "+466",
-       "rate": 0.212
-      },
-      {
-       "gp": 33,
-       "hits": 4,
-       "l5Hits": 2,
-       "label": "alt+2",
-       "line": 20.5,
-       "priceNeeded": "+890",
-       "rate": 0.121
-      },
-      {
-       "gp": 33,
-       "hits": 1,
-       "l5Hits": 0,
-       "label": "ceiling",
-       "line": 29.5,
-       "priceNeeded": "+3860",
-       "rate": 0.03
-      }
-     ],
-     "seasonAvg": 11.1,
-     "stat": "PTS",
-     "team": "WAS"
-    },
-    {
-     "game": "BOS @ UTA",
-     "l5": [
-      12,
-      11,
-      19,
-      28,
-      27
-     ],
-     "l5Avg": 19.4,
-     "light": "RED",
-     "mainLine": 15.5,
-     "oppDef": "",
-     "player": "Payton Pritchard",
-     "rungs": [
-      {
-       "gp": 31,
-       "hits": 13,
+       "gp": 34,
+       "hits": 8,
        "l5Hits": 3,
-       "label": "main",
-       "line": 15.5,
-       "priceNeeded": "+186",
-       "rate": 0.419
-      },
-      {
-       "gp": 31,
-       "hits": 6,
-       "l5Hits": 2,
        "label": "alt+1",
-       "line": 20.5,
-       "priceNeeded": "+520",
-       "rate": 0.194
+       "line": 5.5,
+       "priceNeeded": "+410",
+       "rate": 0.235
       },
       {
-       "gp": 31,
-       "hits": 4,
-       "l5Hits": 2,
-       "label": "alt+2",
-       "line": 25.5,
-       "priceNeeded": "+830",
-       "rate": 0.129
-      },
-      {
-       "gp": 31,
-       "hits": 1,
+       "gp": 34,
+       "hits": 0,
        "l5Hits": 0,
+       "label": "alt+2",
+       "line": 7.5,
+       "priceNeeded": "n/a",
+       "rate": 0.0
+      },
+      {
+       "gp": 34,
+       "hits": 3,
+       "l5Hits": 2,
        "label": "ceiling",
-       "line": 29.5,
-       "priceNeeded": "+3620",
-       "rate": 0.032
+       "line": 6.5,
+       "priceNeeded": "+1260",
+       "rate": 0.088
       }
      ],
-     "seasonAvg": 14.5,
-     "stat": "PTS",
-     "team": "BOS"
+     "seasonAvg": 4.0,
+     "stat": "REB",
+     "team": "SAS"
     }
    ],
    "firstBasket": {
@@ -14396,13 +13983,25 @@
          {
           "count": 7,
           "gp": 37,
+          "player": "Stephon Castle",
+          "share": 0.189
+         },
+         {
+          "count": 7,
+          "gp": 37,
           "player": "De'Aaron Fox",
           "share": 0.189
+         },
+         {
+          "count": 4,
+          "gp": 37,
+          "player": "Julian Champagnie",
+          "share": 0.108
          }
         ],
         "gameFirstTeam": 22,
         "gp": 37,
-        "nextUp": "Julian Champagnie",
+        "nextUp": "Dylan Harper",
         "team": "SAS",
         "tipWinRate": 0.806,
         "top2": [
@@ -14422,16 +14021,16 @@
          },
          {
           "caution": "",
-          "count": 7,
+          "count": 3,
           "excluded": false,
-          "firstShot": 8,
-          "firstShotShare": 0.216,
+          "firstShot": 11,
+          "firstShotShare": 0.297,
           "gameFirst": 3,
           "gp": 37,
-          "l10": 3,
-          "player": "Stephon Castle",
+          "l10": 0,
+          "player": "Devin Vassell",
           "rank": 2,
-          "share": 0.189,
+          "share": 0.081,
           "team": "SAS"
          }
         ]
@@ -14488,7 +14087,7 @@
         ]
        }
       ],
-      "time": "5:00 pm ET",
+      "time": "5:00 PM ET",
       "total": 234.2
      },
      {
@@ -14599,7 +14198,7 @@
         ]
        }
       ],
-      "time": "7:30 pm ET",
+      "time": "7:30 PM ET",
       "total": 231.0
      },
      {
@@ -14610,6 +14209,12 @@
        {
         "excludedTop": [
          {
+          "count": 8,
+          "gp": 33,
+          "player": "Darius Garland",
+          "share": 0.242
+         },
+         {
           "count": 2,
           "gp": 33,
           "player": "Brandon Ingram",
@@ -14618,24 +14223,10 @@
         ],
         "gameFirstTeam": 14,
         "gp": 33,
-        "nextUp": "Brook Lopez",
+        "nextUp": "Derrick Jones Jr.",
         "team": "LAC",
         "tipWinRate": 0.485,
         "top2": [
-         {
-          "caution": "",
-          "count": 8,
-          "excluded": false,
-          "firstShot": 8,
-          "firstShotShare": 0.242,
-          "gameFirst": 5,
-          "gp": 33,
-          "l10": 1,
-          "player": "Darius Garland",
-          "rank": 1,
-          "share": 0.242,
-          "team": "LAC"
-         },
          {
           "caution": "",
           "count": 6,
@@ -14646,8 +14237,22 @@
           "gp": 33,
           "l10": 1,
           "player": "Rui Hachimura",
-          "rank": 2,
+          "rank": 1,
           "share": 0.182,
+          "team": "LAC"
+         },
+         {
+          "caution": "",
+          "count": 4,
+          "excluded": false,
+          "firstShot": 6,
+          "firstShotShare": 0.182,
+          "gameFirst": 1,
+          "gp": 33,
+          "l10": 1,
+          "player": "Brook Lopez",
+          "rank": 2,
+          "share": 0.121,
           "team": "LAC"
          }
         ]
@@ -14698,7 +14303,7 @@
         ]
        }
       ],
-      "time": "7:30 pm ET",
+      "time": "7:30 PM ET",
       "total": 231.0
      },
      {
@@ -14802,7 +14407,7 @@
         ]
        }
       ],
-      "time": "8:00 pm ET",
+      "time": "8:00 PM ET",
       "total": 230.1
      },
      {
@@ -14900,7 +14505,7 @@
         ]
        }
       ],
-      "time": "8:30 pm ET",
+      "time": "8:30 PM ET",
       "total": 229.4
      },
      {
@@ -14992,14 +14597,14 @@
         ]
        }
       ],
-      "time": "9:30 pm ET",
+      "time": "9:30 PM ET",
       "total": 236.5
      }
     ],
     "meta": {
      "date": "2027-01-01",
      "gamesFinal": 506,
-     "generated": "2027-01-01T17:16:07",
+     "generated": "2027-01-01T18:25:26",
      "note": "Season first-basket history from ESPN play-by-play (506 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -15269,7 +14874,7 @@
      "total3pm": 87
     },
     {
-     "bothLists": false,
+     "bothLists": true,
      "ceiling": 7,
      "fg3a": 6.8333335,
      "fg3pct": 36.58536672592163,
@@ -15425,6 +15030,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
+     "dipGame": 1,
+     "dueScore": 3.0,
      "fg3a": 7.5,
      "fg3pct": 36.96969747543335,
      "game": "ORL @ DET",
@@ -15958,8 +15565,8 @@
     "date": "2027-01-01",
     "gpFloor": 8,
     "logThrough": "2026-12-31",
-    "note": "Tonight's slate only (150 shooters with ≥8 logged games); verified OUT / held players excluded. Lights (uncalibrated priors, hockey shape): GREEN = ≥6.5 3PA/g + form up + opportunity (teammate OUT / high total+pace / soft opp def); YELLOW = ≥5.0 3PA/g with form up, ≥7.0 3PA/g holding form with opportunity, or ≥2.5 3PM/g with both. Ladder rungs carry season + L5 hit rates; price-needed at +20% edge; no book 3PT line attached (pending the 11 AM pull).",
-    "pool": 150,
+    "note": "Tonight's slate only (147 shooters with ≥8 logged games); verified OUT / held players excluded. Lights (uncalibrated priors, hockey shape): GREEN = ≥6.5 3PA/g + form up + opportunity (teammate OUT / high total+pace / soft opp def); YELLOW = ≥5.0 3PA/g with form up, ≥7.0 3PA/g holding form with opportunity, or ≥2.5 3PM/g with both. Ladder rungs carry season + L5 hit rates; price-needed at +20% edge; no book 3PT line attached (pending the 11 AM pull).",
+    "pool": 147,
     "source": "ESPN box-score game log (current season)"
    },
    "season": [
@@ -16571,6 +16178,8 @@
     {
      "bothLists": true,
      "ceiling": 7,
+     "dipGame": 1,
+     "dueScore": 3.0,
      "fg3a": 7.5,
      "fg3pct": 36.96969747543335,
      "game": "ORL @ DET",
@@ -16740,99 +16349,6 @@
     },
     {
      "bothLists": false,
-     "ceiling": 8,
-     "fg3a": 6.9722223,
-     "fg3pct": 37.45020031929016,
-     "game": "SAS @ WAS",
-     "gp": 37,
-     "heatingUp": true,
-     "l10": [
-      1,
-      2,
-      4,
-      4,
-      2,
-      2,
-      2,
-      3,
-      3,
-      3
-     ],
-     "l10Rate": 2.6,
-     "l5": [
-      2,
-      2,
-      3,
-      3,
-      3
-     ],
-     "l5Fg3a": 6.0,
-     "l5Rate": 2.6,
-     "ladder": [
-      {
-       "gp": 37,
-       "hits": 16,
-       "l5Hits": 3,
-       "priceNeeded": "+177",
-       "rate": 0.432,
-       "rung": 3
-      },
-      {
-       "gp": 37,
-       "hits": 8,
-       "l5Hits": 0,
-       "priceNeeded": "+455",
-       "rate": 0.216,
-       "rung": 4
-      },
-      {
-       "gp": 37,
-       "hits": 3,
-       "l5Hits": 0,
-       "priceNeeded": "+1380",
-       "rate": 0.081,
-       "rung": 5
-      },
-      {
-       "gp": 37,
-       "hits": 3,
-       "l5Hits": 0,
-       "priceNeeded": "+1380",
-       "rate": 0.081,
-       "rung": 6
-      },
-      {
-       "gp": 37,
-       "hits": 2,
-       "l5Hits": 0,
-       "priceNeeded": "+2120",
-       "rate": 0.054,
-       "rung": 7
-      },
-      {
-       "gp": 37,
-       "hits": 1,
-       "l5Hits": 0,
-       "priceNeeded": "+4340",
-       "rate": 0.027,
-       "rung": 8
-      }
-     ],
-     "lastGame": "2026-12-31",
-     "light": "RED",
-     "lightWhy": "7.0 3PA/g; teammate OUT: De'Aaron Fox, Tobias Harris, Keldon Johnson",
-     "player": "Julian Champagnie",
-     "priceNeeded": "+177",
-     "rate": 2.57,
-     "rung": 3,
-     "rungHits": 16,
-     "rungRate": 0.432,
-     "team": "SAS",
-     "tonight": "@ WAS",
-     "total3pm": 95
-    },
-    {
-     "bothLists": false,
      "ceiling": 6,
      "fg3a": 6.888889,
      "fg3pct": 36.55914068222046,
@@ -16968,9 +16484,181 @@
      "team": "TOR",
      "tonight": "vs LAC",
      "total3pm": 72
+    },
+    {
+     "bothLists": true,
+     "ceiling": 7,
+     "fg3a": 6.8333335,
+     "fg3pct": 36.58536672592163,
+     "game": "BOS @ UTA",
+     "gp": 31,
+     "heatingUp": true,
+     "l10": [
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      3,
+      7,
+      5
+     ],
+     "l10Rate": 2.6,
+     "l5": [
+      2,
+      1,
+      3,
+      7,
+      5
+     ],
+     "l5Fg3a": 8.8,
+     "l5Rate": 3.6,
+     "ladder": [
+      {
+       "gp": 31,
+       "hits": 13,
+       "l5Hits": 3,
+       "priceNeeded": "+186",
+       "rate": 0.419,
+       "rung": 3
+      },
+      {
+       "gp": 31,
+       "hits": 9,
+       "l5Hits": 2,
+       "priceNeeded": "+313",
+       "rate": 0.29,
+       "rung": 4
+      },
+      {
+       "gp": 31,
+       "hits": 3,
+       "l5Hits": 2,
+       "priceNeeded": "+1140",
+       "rate": 0.097,
+       "rung": 5
+      },
+      {
+       "gp": 31,
+       "hits": 2,
+       "l5Hits": 1,
+       "priceNeeded": "+1760",
+       "rate": 0.065,
+       "rung": 6
+      },
+      {
+       "gp": 31,
+       "hits": 2,
+       "l5Hits": 1,
+       "priceNeeded": "+1760",
+       "rate": 0.065,
+       "rung": 7
+      }
+     ],
+     "lastGame": "2026-12-30",
+     "light": "GREEN",
+     "lightWhy": "6.8 3PA/g; form up (L5 3.6 3PM / 8.8 3PA vs season 2.5 / 6.8); teammate OUT: Devin Carter",
+     "player": "Payton Pritchard",
+     "priceNeeded": "+186",
+     "rate": 2.45,
+     "rung": 3,
+     "rungHits": 13,
+     "rungRate": 0.419,
+     "team": "BOS",
+     "tonight": "@ UTA",
+     "total3pm": 76
     }
    ],
    "upNext": [
+    {
+     "bothLists": true,
+     "ceiling": 7,
+     "dipGame": 1,
+     "dueScore": 3.0,
+     "fg3a": 7.5,
+     "fg3pct": 36.96969747543335,
+     "game": "ORL @ DET",
+     "gp": 22,
+     "heatingUp": true,
+     "l10": [
+      2,
+      1,
+      3,
+      3,
+      0,
+      4,
+      2,
+      7,
+      1,
+      1
+     ],
+     "l10Rate": 2.4,
+     "l5": [
+      4,
+      2,
+      7,
+      1,
+      1
+     ],
+     "l5Fg3a": 8.0,
+     "l5Rate": 3.0,
+     "ladder": [
+      {
+       "gp": 22,
+       "hits": 12,
+       "l5Hits": 2,
+       "priceNeeded": "+120",
+       "rate": 0.545,
+       "rung": 3
+      },
+      {
+       "gp": 22,
+       "hits": 8,
+       "l5Hits": 2,
+       "priceNeeded": "+230",
+       "rate": 0.364,
+       "rung": 4
+      },
+      {
+       "gp": 22,
+       "hits": 4,
+       "l5Hits": 1,
+       "priceNeeded": "+560",
+       "rate": 0.182,
+       "rung": 5
+      },
+      {
+       "gp": 22,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2540",
+       "rate": 0.045,
+       "rung": 6
+      },
+      {
+       "gp": 22,
+       "hits": 1,
+       "l5Hits": 1,
+       "priceNeeded": "+2540",
+       "rate": 0.045,
+       "rung": 7
+      }
+     ],
+     "lastGame": "2026-12-30",
+     "light": "YELLOW",
+     "lightWhy": "7.5 3PA/g; teammate OUT: Cade Cunningham, John Collins, Taurean Prince",
+     "player": "Isaiah Joe",
+     "priceNeeded": "+120",
+     "rate": 2.77,
+     "rung": 3,
+     "rungHits": 12,
+     "rungRate": 0.545,
+     "team": "DET",
+     "tonight": "vs ORL",
+     "total3pm": 61
+    },
     {
      "bothLists": false,
      "ceiling": 7,
@@ -17062,9 +16750,9 @@
   },
   "meta": {
    "cardStatus": "Jan 1, 2027 deep scout loaded · 6 games",
-   "edgeNote": "35 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 2 also in the Lock Party.",
-   "lockNote": "Lock Party: 2 legs at -100 — BELOW the +400 floor even at 2 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short).",
-   "sub": "Deep scout · run 2027-01-01 12:11 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
+   "edgeNote": "22 gate-passing props across the slate — every kept row after the script gate (Top Props + value boards), not only high-conviction or Lab games. 0 also in the Top 10, 3 also in the Lock Party.",
+   "lockNote": "Lock Party: 3 legs at +110 — BELOW the +400 floor even at 3 legs; a form slip, not a Lock Party slip by the standing rule (book lines on tonight's L15 passers are too short). ⚠️ ADJUSTED — Jayson Tatum (BOS) questionable leg removed (PRA o35.5 @ -375); original superseded, slip rebuilt best-available at 2 legs -153, never padded. Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status",
+   "sub": "Deep scout · run 2027-01-01 18:21 ET · per-game props are reference lines, price-needed only — Top 10 + Lock Party are book-grounded from the 11 AM OddsPapi pull",
    "title": "Jan 1, 2027 — 6-game slate",
    "top10Note": "No Top 10 rows qualified tonight — all 5 pool rows died on book lines, the script gate, the confidence rule (GREEN / 🔥 / Gem only), or the fair_p 0.60 floor. The list is not padded with dead rows. 0 rows were kept at the floor (lowest offered rung). Strict reading (Smacker Gems only): 0 Gem rows in the pool."
   },
@@ -17078,6 +16766,13 @@
    },
    {
     "game": "SAS @ WAS",
+    "note": "ESPN injury list: Out — Castle is out for Friday's game against the Wizards due to rest.",
+    "player": "Stephon Castle",
+    "reason": "OUT",
+    "team": "SAS"
+   },
+   {
+    "game": "SAS @ WAS",
     "note": "SAS — left calf strain (verified 2026-10-23; still out)",
     "player": "Tobias Harris",
     "reason": "OUT",
@@ -17085,7 +16780,14 @@
    },
    {
     "game": "SAS @ WAS",
-    "note": "ESPN injury list: Out — Johnson (hamstring) won't play Thursday against the Hornets.",
+    "note": "ESPN injury list: Out — Champagnie is out for Friday's game against the Wizards due to rest.",
+    "player": "Julian Champagnie",
+    "reason": "OUT",
+    "team": "SAS"
+   },
+   {
+    "game": "SAS @ WAS",
+    "note": "ESPN injury list: Out — Johnson (hamstring) is out for Friday's game against the Wizards.",
     "player": "Keldon Johnson",
     "reason": "OUT",
     "team": "SAS"
@@ -17171,6 +16873,13 @@
     "game": "LAC @ TOR",
     "note": "LAC — right heel surgery, no timeline (verified 2026-10-23)",
     "player": "Brandon Ingram",
+    "reason": "OUT",
+    "team": "LAC"
+   },
+   {
+    "game": "LAC @ TOR",
+    "note": "ESPN injury list: Out — Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
+    "player": "Darius Garland",
     "reason": "OUT",
     "team": "LAC"
    },
@@ -17298,57 +17007,59 @@
   "top10": [],
   "topProps": [
    {
-    "fair": 0.812,
+    "fair": 0.832,
     "flag": "",
     "game": "SAS @ WAS",
     "light": "GREEN",
     "line": "o35.5",
-    "mean": 45.1,
+    "mean": 46.2,
     "minOpener": "34",
     "minProj": 29,
-    "note": "rest rust x0.94 (77d since last game)",
+    "note": "",
     "oppDef": "",
     "player": "🔥 Victor Wembanyama",
-    "price": "-209",
-    "sd": 10.8,
+    "price": "-226",
+    "sd": 11.1,
     "stat": "PRA",
     "team": "SAS",
     "tier": "Core"
    },
    {
-    "fair": 0.721,
+    "fair": 0.748,
     "flag": "",
-    "game": "SAS @ WAS",
+    "game": "ORL @ DET",
     "light": "YELLOW",
-    "line": "o10.5",
-    "mean": 13.0,
-    "minOpener": "31",
-    "minProj": 30,
-    "note": "rest rust x0.94 (77d since last game)",
-    "oppDef": "",
-    "player": "🔥 Devin Vassell",
-    "price": "-136",
-    "sd": 4.1,
+    "line": "o9.5",
+    "mean": 12.1,
+    "minOpener": "28",
+    "minProj": 25,
+    "note": "",
+    "oppDef": "🛡️#7",
+    "player": "Tristan da Silva",
+    "price": "+156",
+    "sd": 3.9,
     "stat": "PTS",
-    "team": "SAS",
-    "tier": "Core"
+    "team": "ORL",
+    "tier": "Gem"
    },
    {
-    "fair": 0.695,
+    "fair": 0.676,
+    "fire": false,
     "flag": "",
-    "game": "DAL @ HOU",
+    "game": "BOS @ UTA",
+    "gem": false,
     "light": "YELLOW",
-    "line": "o15.5",
-    "mean": 17.9,
-    "minOpener": "29",
-    "minProj": 30,
-    "note": "rest rust x0.94 (77d since last game)",
+    "line": "o35.5",
+    "mean": 40.1,
+    "minOpener": "38",
+    "minProj": 33,
+    "note": "Jan 1 Hoops scout 1:21 PM ET: Tatum questionable — YELLOW cap, no GREEN/fire, numbers not re-run: was YELLOW PRA over 35.5, fair_p 0.676, price-needed -117 (BOS @ UTA 9:30 PM ET) → now Stands YELLOW only (just-injured/questionable cap: strong YELLOW max, never GREEN/fire this game); if limited/sits, leg dies — numbers not re-run for questionable status. Scout Smackers Edge BOS @ UTA: BOS star Jayson Tatum questionable. Availability gate did not exclude him; carded row already YELLOW.",
     "oppDef": "",
-    "player": "Naji Marshall",
-    "price": "-124",
-    "sd": 4.5,
+    "player": "Jayson Tatum",
+    "price": "-117",
+    "sd": 9.7,
     "stat": "PRA",
-    "team": "DAL",
+    "team": "BOS",
     "tier": "Core"
    }
   ],
@@ -17357,63 +17068,27 @@
     "g": "SAS @ WAS",
     "rows": [
      {
-      "fair": 0.589,
-      "game": "SAS @ WAS",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "",
-      "player": "Dylan Harper",
-      "price": "+104",
-      "stat": "PTS",
-      "team": "SAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.585,
-      "game": "SAS @ WAS",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "",
-      "player": "Julian Champagnie",
-      "price": "+105",
-      "stat": "PTS",
-      "team": "SAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.567,
-      "game": "SAS @ WAS",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🛡️#1",
-      "player": "Trae Young",
-      "price": "+112",
-      "stat": "PTS",
-      "team": "WAS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.557,
-      "game": "SAS @ WAS",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🛡️#1",
-      "player": "Alex Sarr",
-      "price": "+115",
-      "stat": "PTS",
-      "team": "WAS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.546,
+      "fair": 0.563,
       "game": "SAS @ WAS",
       "light": "RED",
       "line": "o7.5",
       "oppDef": "🛡️#1",
       "player": "Trae Young",
-      "price": "+120",
+      "price": "+113",
       "stat": "AST",
       "team": "WAS",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.532,
+      "game": "SAS @ WAS",
+      "light": "RED",
+      "line": "o30.5",
+      "oppDef": "",
+      "player": "Victor Wembanyama",
+      "price": "+126",
+      "stat": "PTS",
+      "team": "SAS",
       "tier": "Core"
      },
      {
@@ -17427,18 +17102,6 @@
       "stat": "REB",
       "team": "SAS",
       "tier": "Core"
-     },
-     {
-      "fair": 0.526,
-      "game": "SAS @ WAS",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "",
-      "player": "Dylan Harper",
-      "price": "+128",
-      "stat": "AST",
-      "team": "SAS",
-      "tier": "Core"
      }
     ]
    },
@@ -17446,25 +17109,13 @@
     "g": "ORL @ DET",
     "rows": [
      {
-      "fair": 0.57,
-      "game": "ORL @ DET",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "🛡️#7",
-      "player": "Kevin Porter Jr.",
-      "price": "+111",
-      "stat": "AST",
-      "team": "ORL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.545,
+      "fair": 0.589,
       "game": "ORL @ DET",
       "light": "RED",
       "line": "o10.5",
       "oppDef": "🛡️#3",
-      "player": "Daniss Jenkins",
-      "price": "+120",
+      "player": "Duncan Robinson",
+      "price": "+104",
       "stat": "PTS",
       "team": "DET",
       "tier": "Gem"
@@ -17475,21 +17126,9 @@
       "light": "RED",
       "line": "o10.5",
       "oppDef": "🛡️#3",
-      "player": "Duncan Robinson",
+      "player": "Ausar Thompson",
       "price": "+121",
       "stat": "PTS",
-      "team": "DET",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.521,
-      "game": "ORL @ DET",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "",
-      "player": "Ausar Thompson",
-      "price": "+130",
-      "stat": "REB",
       "team": "DET",
       "tier": "Core"
      }
@@ -17498,18 +17137,6 @@
    {
     "g": "LAC @ TOR",
     "rows": [
-     {
-      "fair": 0.596,
-      "game": "LAC @ TOR",
-      "light": "RED",
-      "line": "o3.5",
-      "oppDef": "🎯#29",
-      "player": "RJ Barrett",
-      "price": "+101",
-      "stat": "AST",
-      "team": "TOR",
-      "tier": "Gem"
-     },
      {
       "fair": 0.56,
       "game": "LAC @ TOR",
@@ -17523,13 +17150,13 @@
       "tier": "Gem"
      },
      {
-      "fair": 0.556,
+      "fair": 0.535,
       "game": "LAC @ TOR",
       "light": "RED",
-      "line": "o7.5",
+      "line": "o5.5",
       "oppDef": "🎯#29",
-      "player": "Immanuel Quickley",
-      "price": "+116",
+      "player": "Jamal Shead",
+      "price": "+124",
       "stat": "AST",
       "team": "TOR",
       "tier": "Gem"
@@ -17540,37 +17167,13 @@
     "g": "PHI @ MIL",
     "rows": [
      {
-      "fair": 0.595,
-      "game": "PHI @ MIL",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🛡️#10",
-      "player": "Ryan Rollins",
-      "price": "+102",
-      "stat": "PTS",
-      "team": "MIL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.562,
-      "game": "PHI @ MIL",
-      "light": "RED",
-      "line": "o20.5",
-      "oppDef": "🎯#27",
-      "player": "LeBron James",
-      "price": "+114",
-      "stat": "PTS",
-      "team": "PHI",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.547,
+      "fair": 0.558,
       "game": "PHI @ MIL",
       "light": "RED",
       "line": "o3.5",
       "oppDef": "🛡️#10",
       "player": "Ousmane Dieng",
-      "price": "+119",
+      "price": "+115",
       "stat": "AST",
       "team": "MIL",
       "tier": "Gem"
@@ -17586,6 +17189,18 @@
       "stat": "REB",
       "team": "PHI",
       "tier": "Core"
+     },
+     {
+      "fair": 0.524,
+      "game": "PHI @ MIL",
+      "light": "RED",
+      "line": "o20.5",
+      "oppDef": "🛡️#10",
+      "player": "Tyler Herro",
+      "price": "+129",
+      "stat": "PTS",
+      "team": "MIL",
+      "tier": "Core"
      }
     ]
    },
@@ -17593,28 +17208,16 @@
     "g": "DAL @ HOU",
     "rows": [
      {
-      "fair": 0.597,
-      "game": "DAL @ HOU",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🛡️#8",
-      "player": "Naji Marshall",
-      "price": "+101",
-      "stat": "PTS",
-      "team": "DAL",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.578,
+      "fair": 0.587,
       "game": "DAL @ HOU",
       "light": "RED",
       "line": "o5.5",
-      "oppDef": "🛡️#8",
-      "player": "Cooper Flagg",
-      "price": "+108",
-      "stat": "AST",
-      "team": "DAL",
-      "tier": "Core"
+      "oppDef": "",
+      "player": "Tari Eason",
+      "price": "+104",
+      "stat": "REB",
+      "team": "HOU",
+      "tier": "Gem"
      },
      {
       "fair": 0.571,
@@ -17633,6 +17236,7 @@
       "game": "DAL @ HOU",
       "light": "RED",
       "line": "o5.5",
+      "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
       "oppDef": "",
       "player": "Cooper Flagg",
       "price": "+118",
@@ -17653,14 +17257,27 @@
       "tier": "Gem"
      },
      {
-      "fair": 0.523,
+      "fair": 0.534,
       "game": "DAL @ HOU",
       "light": "RED",
-      "line": "o15.5",
-      "oppDef": "",
-      "player": "Amen Thompson",
-      "price": "+129",
+      "line": "o20.5",
+      "note": "Jan 1 Hoops scout 1:21 PM ET: Flagg questionable — value/Lab only, DAL lean conditional, numbers not re-run: was Lab/value RED rows PTS o20.5 fair_p 0.534, REB o5.5 fair_p 0.550 (DAL @ HOU 8:30 PM ET); DAL +13.5 Edge lean → now Annotated questionable — RED/value only, no promotion; DAL cover lean dies down if Flagg sits/limited; numbers not re-run. Scout Smackers Edge DAL @ HOU kill condition: dies down if Cooper Flagg sits or is limited.",
+      "oppDef": "🛡️#8",
+      "player": "Cooper Flagg",
+      "price": "+125",
       "stat": "PTS",
+      "team": "DAL",
+      "tier": "Core"
+     },
+     {
+      "fair": 0.525,
+      "game": "DAL @ HOU",
+      "light": "RED",
+      "line": "o3.5",
+      "oppDef": "",
+      "player": "Kevin Durant",
+      "price": "+129",
+      "stat": "AST",
       "team": "HOU",
       "tier": "Core"
      }
@@ -17669,42 +17286,6 @@
    {
     "g": "BOS @ UTA",
     "rows": [
-     {
-      "fair": 0.594,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🛡️#2",
-      "player": "Jaren Jackson Jr.",
-      "price": "+102",
-      "stat": "PTS",
-      "team": "UTA",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.587,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🎯#28",
-      "player": "Payton Pritchard",
-      "price": "+104",
-      "stat": "PTS",
-      "team": "BOS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.573,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o5.5",
-      "oppDef": "🎯#28",
-      "player": "Jayson Tatum",
-      "price": "+109",
-      "stat": "AST",
-      "team": "BOS",
-      "tier": "Core"
-     },
      {
       "fair": 0.569,
       "game": "BOS @ UTA",
@@ -17718,6 +17299,18 @@
       "tier": "Gem"
      },
      {
+      "fair": 0.56,
+      "game": "BOS @ UTA",
+      "light": "RED",
+      "line": "o20.5",
+      "oppDef": "🛡️#2",
+      "player": "Lauri Markkanen",
+      "price": "+114",
+      "stat": "PTS",
+      "team": "UTA",
+      "tier": "Core"
+     },
+     {
       "fair": 0.557,
       "game": "BOS @ UTA",
       "light": "RED",
@@ -17726,42 +17319,6 @@
       "player": "Neemias Queta",
       "price": "+115",
       "stat": "REB",
-      "team": "BOS",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.555,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o15.5",
-      "oppDef": "🎯#28",
-      "player": "Derrick White",
-      "price": "+116",
-      "stat": "PTS",
-      "team": "BOS",
-      "tier": "Core"
-     },
-     {
-      "fair": 0.551,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o20.5",
-      "oppDef": "🛡️#2",
-      "player": "Keyonte George",
-      "price": "+118",
-      "stat": "PTS",
-      "team": "UTA",
-      "tier": "Gem"
-     },
-     {
-      "fair": 0.545,
-      "game": "BOS @ UTA",
-      "light": "RED",
-      "line": "o10.5",
-      "oppDef": "🎯#28",
-      "player": "Neemias Queta",
-      "price": "+120",
-      "stat": "PTS",
       "team": "BOS",
       "tier": "Gem"
      }
@@ -28020,5 +27577,5 @@
    "mean 87.5 vs book o47.5 (ratio 1.84) · fair_p re-priced at HR 1/1 line · price-needed −167 (+20% edge) · faces 🛡️#8 pass D · ⚠️ Caution: projected for 37.3% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2027-01-01T12:13:58.585403-05:00"
+ "updatedAt": "2027-01-01T13:23:23.456315-05:00"
 }
