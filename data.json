@@ -7672,6 +7672,7 @@
      }
     ],
     "date": "2027-01-02",
+    "deepScout": "reports/deep_scout_2026_w17_sat_was_jax.md",
     "game": "WAS @ JAX",
     "headline": "Saturday holiday card — separated from Sunday sections. Market WAS @ JAX total 45.5; game model withheld. High-conviction/data props + Lock Party-format volume legs below; odds quota-skipped, price-needed only.",
     "injuries": [
@@ -7682,6 +7683,7 @@
      "QB/inactive change at lock rebuilds legs; never ON HOLD.",
      "Book line worse than price-needed = pass/step down."
     ],
+    "labLabel": "All props (not High Conviction Lab — JAX -6.5 passes primary gate but implied 25.0 <26 and WAS rush defense #6, secondary check fails)",
     "lockParty": {
      "legs": [
       {
@@ -7809,7 +7811,7 @@
       }
      ],
      "note": "Joint fair_p 0.646, qualifies ≥ -117 (+20% edge) — not a +EV claim without book price.",
-     "title": "Data-driven SSA slip (price-needed)",
+     "title": "Generated slip — WAS @ JAX (own section)",
      "weakest": "Lowest fair_p leg above; concentration caution on bell-cow volume."
     },
     "venue": "EverBank Stadium"
@@ -7826,6 +7828,7 @@
      }
     ],
     "date": "2027-01-02",
+    "deepScout": "reports/deep_scout_2026_w17_sat_kc_lac.md",
     "game": "KC @ LAC",
     "headline": "Saturday holiday card — separated from Sunday sections. Market KC @ LAC total 43.5; game model withheld. High-conviction/data props + Lock Party-format volume legs below; odds quota-skipped, price-needed only.",
     "injuries": [
@@ -7836,6 +7839,7 @@
      "QB/inactive change at lock rebuilds legs; never ON HOLD.",
      "Book line worse than price-needed = pass/step down."
     ],
+    "labLabel": "⭐ High Conviction Lab — qualifies: KC favorite by 7.5 (>3.5) + LAC rush defense #27 (bottom-10 secondary check); implied 25.5",
     "lockParty": {
      "legs": [
       {
@@ -8026,7 +8030,7 @@
       }
      ],
      "note": "Joint fair_p 0.567, qualifies ≥ 112 (+20% edge) — not a +EV claim without book price.",
-     "title": "Data-driven SSA slip (price-needed)",
+     "title": "Generated slip — KC @ LAC (own section)",
      "weakest": "Lowest fair_p leg above; concentration caution on bell-cow volume."
     },
     "venue": "SoFi Stadium"
@@ -12827,7 +12831,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1109,
+  "buildNumber": 1110,
   "dynamicAdjustments": {
    "applied": [
     "downgrade:Ivan Toney (Al Ahli) SUSPENDED + Edouard Mendy OUT (injuryWatch)",
@@ -15956,7 +15960,7 @@
     "meta": {
      "date": "2026-12-31",
      "gamesFinal": 497,
-     "generated": "2027-01-01T12:02:39",
+     "generated": "2027-01-01T12:04:36",
      "note": "Season first-basket history from ESPN play-by-play (497 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -16230,8 +16234,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 7.212121,
-     "fg3pct": 36.554622650146484,
+     "fg3a": 7.3235292,
+     "fg3pct": 37.34939694404602,
      "game": "MIA @ OKC",
      "gp": 33,
      "heatingUp": true,
@@ -16301,7 +16305,7 @@
      ],
      "lastGame": "2026-12-29",
      "light": "GREEN",
-     "lightWhy": "7.2 3PA/g; form up (L5 3.8 3PM / 9.4 3PA vs season 2.6 / 7.2); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
+     "lightWhy": "7.3 3PA/g; form up (L5 3.8 3PM / 9.4 3PA vs season 2.6 / 7.3); teammate OUT: Chet Holmgren, Jalen Williams, Cason Wallace",
      "player": "Jared McCain",
      "priceNeeded": "+164",
      "rate": 2.64,
@@ -16809,8 +16813,8 @@
     {
      "bothLists": true,
      "ceiling": 9,
-     "fg3a": 8.774194,
-     "fg3pct": 33.45588147640228,
+     "fg3a": 8.71875,
+     "fg3pct": 32.974910736083984,
      "game": "BKN @ SAC",
      "gp": 31,
      "heatingUp": true,
@@ -16888,7 +16892,7 @@
      ],
      "lastGame": "2026-12-29",
      "light": "YELLOW",
-     "lightWhy": "8.8 3PA/g; teammate OUT: Keegan Murray, Leaky Black, Maxime Raynaud",
+     "lightWhy": "8.7 3PA/g; teammate OUT: Keegan Murray, Leaky Black, Maxime Raynaud",
      "player": "Darius Acuff Jr.",
      "priceNeeded": "+132",
      "rate": 2.94,
@@ -17260,8 +17264,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 9.185185,
-     "fg3pct": 36.693549156188965,
+     "fg3a": 9.25,
+     "fg3pct": 36.67953610420227,
      "game": "DEN @ MIN",
      "gp": 27,
      "heatingUp": false,
@@ -17440,8 +17444,8 @@
     {
      "bothLists": false,
      "ceiling": 7,
-     "fg3a": 8.0,
-     "fg3pct": 40.416666865348816,
+     "fg3a": 7.967742,
+     "fg3pct": 40.48582911491394,
      "game": "ORL @ IND",
      "gp": 30,
      "heatingUp": false,
@@ -17780,8 +17784,8 @@
     {
      "bothLists": true,
      "ceiling": 9,
-     "fg3a": 8.774194,
-     "fg3pct": 33.45588147640228,
+     "fg3a": 8.71875,
+     "fg3pct": 32.974910736083984,
      "game": "BKN @ SAC",
      "gp": 31,
      "heatingUp": true,
@@ -17859,7 +17863,7 @@
      ],
      "lastGame": "2026-12-29",
      "light": "YELLOW",
-     "lightWhy": "8.8 3PA/g; teammate OUT: Keegan Murray, Leaky Black, Maxime Raynaud",
+     "lightWhy": "8.7 3PA/g; teammate OUT: Keegan Murray, Leaky Black, Maxime Raynaud",
      "player": "Darius Acuff Jr.",
      "priceNeeded": "+132",
      "rate": 2.94,
@@ -29188,5 +29192,5 @@
    "mean 94.0 vs book o53.5 (ratio 1.76) · fair_p re-priced at HR 12/31 line · price-needed −133 (+20% edge) · faces 🛡️#7 pass D"
   ]
  ],
- "updatedAt": "2027-01-01T07:01:12.570978-05:00"
+ "updatedAt": "2027-01-01T07:03:13.944976-05:00"
 }

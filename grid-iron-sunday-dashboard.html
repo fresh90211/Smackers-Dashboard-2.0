@@ -4467,7 +4467,8 @@ function vPlayoffSaturday(){
    (mk.text?'<p><b>Market:</b> '+esc(mk.text)+'</p>':"")+
    (g.weather?'<p><b>Weather:</b> '+esc(g.weather)+'</p>':"")+
    (g.injuries&&g.injuries.length?'<h3>Injuries / availability</h3><ul>'+g.injuries.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>":"")+
-   '<h3>Scouting deep dive</h3><ul>'+(g.analysis||[]).map(x=>"<li>"+(x.label?"<b>"+esc(x.label)+":</b> ":"")+esc(x.text)+"</li>").join("")+"</ul>";
+   (g.labLabel?'<p><b>'+esc(g.labLabel)+'</b></p>':"")+(g.deepScout?'<p class="note">Deep Scout report: '+esc(g.deepScout)+'</p>':"")+
+   '<h3>Deep Scout</h3><ul>'+(g.analysis||[]).map(x=>"<li>"+(x.label?"<b>"+esc(x.label)+":</b> ":"")+esc(x.text)+"</li>").join("")+"</ul>";
   if((g.leans||[]).length)c+='<h3>Game leans</h3>'+tbl(["Lean","Tier","Note"],g.leans.map(l=>"<tr>"+td("Lean","<b>"+esc(l.leg||l.player||"")+"</b>")+td("Tier",l.tier?pill(l.tier):"—")+td("Note",esc(l.note||""))+"</tr>").join(""));
   if((g.props||[]).length)c+='<h3>Props vs the book</h3>'+(g.propsNote?'<p class="note">'+esc(g.propsNote)+'</p>':"")+tbl(["Leg","Prop","Line","Price","Note"],psLegRows(g.props));
   c+=psSlipHtml(g,i,"slip","Suggested slip","🎟️");
