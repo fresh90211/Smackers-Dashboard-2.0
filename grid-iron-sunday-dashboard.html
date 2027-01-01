@@ -98,7 +98,11 @@ code{background:var(--chip);padding:1px 5px;border-radius:5px}pre{overflow:auto;
 .dnaCard .section{font-weight:700;color:var(--teal)}
 .dnaCard p{color:var(--mut);margin:0}
 .dnaCard .go{margin-top:auto;padding-top:10px;font-weight:800;color:var(--acc)}
-/* The Daily Smack (Fresh, Jan 1 2027): first in Smackers DNA + home */
+/* The Daily Smack (Fresh, Jan 1 2027): home = story graphic + Gambly
+   buttons only; detail first inside Smackers DNA, then Gang Green. */
+.dailySmackHome{margin:16px 0 0}
+.dailySmackHomeGraphic{width:min(520px,100%);height:auto;display:block;margin:0 auto;border-radius:18px;border:1px solid var(--line)}
+.dailySmackHome .gamblyBar{justify-content:center}
 .dailySmack{background:linear-gradient(150deg,#1a1206,var(--panel) 58%);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:18px;padding:20px;margin:16px 0}
 .dailySmack h2{margin:2px 0 0;color:var(--head);font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;text-transform:uppercase;font-size:34px;letter-spacing:.02em;line-height:1.05}
 .dailySmack .section{font-weight:700;color:var(--acc)}
@@ -3567,8 +3571,20 @@ function vLive(){const lv=liveData(),total=liveTotal();
 /* The Daily Smack (Fresh, Jan 1 2027): Best N is dynamic (never
    padded), approx total is the Hard Rock leg-price product, joint
    fair / price-needed shown, record graded nightly in the report
-   card. First thing inside Smackers DNA; compact copy on home. */
-function dailySmackHtml(home){
+   card. Detail lives first inside Smackers DNA only — home gets the
+   graphic + Gambly buttons, no big detail section (Fresh, Jan 1). */
+function dailySmackHomeHtml(){
+ const ds=(DATA.dna||{}).dailySmack;if(!ds||!(ds.legs||[]).length)return"";
+ const img=ds.storyGraphic||ds.cover;if(!img)return"";
+ return '<section class="dailySmackHome" aria-label="The Daily Smack">'
+  +'<img class="dailySmackHomeGraphic" src="'+img+'" alt="The Daily Smack — today\'s best GREENs, approx total '+(ds.approxBookTotal||"")+'" loading="lazy">'
+  +gamblyBarHtml("copyGamblyDailySmackHome","gamblyDailySmackHomeMsg",ds.legs.length)
+  +"</section>"}
+function bindDailySmackHome(){
+ const b=$("#copyGamblyDailySmackHome");if(!b)return;
+ const ds=(DATA.dna||{}).dailySmack||{};
+ b.onclick=()=>copyGamblyLines((ds.legs||[]).map(l=>l.copy),"gamblyDailySmackHomeMsg")}
+function dailySmackHtml(){
  const ds=(DATA.dna||{}).dailySmack;if(!ds||!(ds.legs||[]).length)return"";
  const fmtP=p=>p==null?"—":(p>0?"+":"")+p;
  const pct=v=>v==null?"—":Math.round(v*1000)/10+"%";
@@ -3577,7 +3593,8 @@ function dailySmackHtml(home){
   :"Record starts tonight — first card pending, graded in the report card";
  const legs=ds.legs.map((l,i)=>{
   const res=l.result==="hit"?'<span class="dsHit">✅ hit</span>':l.result==="miss"?'<span class="dsMiss">❌ miss</span>':"";
-  return '<li><b>'+(i+1)+". "+esc(l.player)+'</b>'+(l.team?" ("+esc(l.team)+")":"")+" — "+esc(l.pick)
+  const where=l.league&&l.teamName?l.league+" • "+l.teamName:(l.team||"");
+  return '<li><b>'+(i+1)+". "+esc(l.player)+'</b>'+(where?" ("+esc(where)+")":"")+" — "+esc(l.pick)
    +(l.weakestLeg?' <span class="dsWeak">weakest leg</span>':"")+(res?" "+res:"")
    +'<span class="dsMeta">'+(l.game?esc(l.game)+" · ":"")+"Book "+fmtP(l.bookPrice)+" (Hard Rock)"
    +(l.fairP!=null?" · fair_p "+Number(l.fairP).toFixed(3):"")+"</span></li>"}).join("");
@@ -3590,7 +3607,7 @@ function dailySmackHtml(home){
   +'<span>Price-needed '+esc(ds.priceNeeded||"—")+' (+20% edge)</span>'
   +'<span>Aim +300 or better</span></div>'
   +'<p class="note">'+esc(recTxt)+". "+esc(ds.disclaimer||"18+ · Analysis only.")+"</p>"
-  +(home?'<button class="btn2" data-sport="dna">Open Smackers DNA →</button>':"")
+  +gamblyBarHtml("copyGamblyDailySmack","gamblyDailySmackMsg",ds.legs.length)
   +"</div>"
   +(ds.cover?'<img class="dailySmackCover" src="'+ds.cover+'" alt="The Daily Smack carousel cover" loading="lazy">':"")
   +"</div></section>"}
@@ -3703,7 +3720,7 @@ function vDna(){
  const when=dnaScopeWord();
  let h='<section class="panel"><h2>Smackers DNA</h2><p class="note">Ready-made slips built from our own analysis — the strongest legs across every sport, combined for you. No padding, rebuilt fresh every day.</p>'+
   '<p><button class="btn2" data-home="1">← Back to all sports</button></p></section>';
- h+=dailySmackHtml(false);
+ h+=dailySmackHtml();
  h+=gangGreenHtml();
  h+=dnaFilterHtml();
  h+='<section class="panel"><h2>💎 DNA Value</h2><p class="note">Up to three slips of three legs. High-conviction only, every leg at -200 or better with a real book price. Nothing padded, nothing carried from yesterday.</p></section>';
@@ -3726,6 +3743,8 @@ function vDna(){
  h+=dnaSpecialsHtml("games");
  return h}
 function bindDnaCopy(){
+ const dsb=$("#copyGamblyDailySmack");
+ if(dsb)dsb.onclick=()=>copyGamblyLines((((DATA.dna||{}).dailySmack||{}).legs||[]).map(l=>l.copy),"gamblyDailySmackMsg");
  const sc=dnaScope();
  (sc.value&&sc.value.slips||[]).forEach((s,i)=>{const b=$("#copyGamblyDnaV"+i);
   if(b)b.onclick=()=>copyGamblyLines(s.legs.map(l=>l.copy),"gamblyDnaVMsg"+i)});
@@ -3778,7 +3797,7 @@ function bindInjuryWatch(){
   S.injurySport=b.dataset.injurySport;renderBody();
   const p=$("#injuryPanel");if(p)p.scrollIntoView({block:"start"})})}
 function vHome(){
- return dailySmackHtml(true)+dnaCardHtml()+dnaFilterHtml()+liveCardHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="college"&&DATA.college?esc(collegeCardStatus()):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+injuryWatchHtml()+archiveHtml()}
+ return dailySmackHomeHtml()+dnaCardHtml()+dnaFilterHtml()+liveCardHtml()+'<div class="sportGrid">'+SPORTS.map(sp=>'<button class="sportCard" data-sport="'+sp.id+'"><span class="icon">'+sp.icon+'</span><h2>'+sp.name+'</h2><span class="section">'+sp.section+'</span><p>'+sp.desc+'</p><p class="note">'+(sp.id==="football"?esc(DATA.meta.title):sp.id==="hockey"&&DATA.ice?esc(DATA.ice.meta.cardStatus):sp.id==="nba"&&DATA.nba?(nbaNoGamesToday()?"No games scheduled for today":esc(DATA.nba.meta.cardStatus)):sp.id==="college"&&DATA.college?esc(collegeCardStatus()):sp.id==="soccer"&&DATA.soccer?esc(DATA.soccer.meta.cardStatus):sp.status)+'</p><span class="go">Open '+sp.name+' →</span></button>').join("")+"</div>"+injuryWatchHtml()+archiveHtml()}
 
 /* ===== data.json shape normalization =====
    The scout builder publishes data.json in its own shapes (soccer
@@ -5248,7 +5267,7 @@ function renderBody(){
   return}
  if(S.sport==="dna"&&DATA.dna){$("#main").innerHTML=vDna();head();bindChrome();bindDnaCopy();return}
  if(S.sport==="live"){$("#main").innerHTML=vLive();head();bindChrome();return}
- if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();bindArchive();bindInjuryWatch();return}
+ if(S.sport!=="football"){$("#main").innerHTML=S.sport?vSport():vHome();head();bindChrome();bindDailySmackHome();bindArchive();bindInjuryWatch();return}
  $("#main").innerHTML=VIEWS[S.tab]();head();bindChrome();
  bind("labSec","labSec");bind("window","window");bind("sort","sort");bind("asMode","asMode");bind("t10Market","t10Market");bind("q1Game","q1Game");
  bind("minFair","minFair",v=>v.toFixed(2),1);bind("edge","edge",v=>"+"+v+"%",1);bind("tdGreen","tdGreen",v=>v.toFixed(2),1);
