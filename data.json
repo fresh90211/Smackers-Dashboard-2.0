@@ -7668,7 +7668,7 @@
   ]
  ],
  "flags": [
-  "🔄 Jan 2 Ice lock 10:31 AM ET MTL@FLA: Demidov OUT, Fowler (not Dobes) + Markstrom expected/unconfirmed. Jan 2 soccer lock 9:14 AM ET: 10 AM wave + Levante-Valencia confirmed XIs - Havertz/Rice benched + Saka bench (Arsenal 8 changes), Van Dijk/Gakpo absent + Barcola/Kerkez start, Thiago/Strand Larsen start, Diomande in/Milenkovic out + Andersen back, Le Fee/Angulo start + Ansah/Belloumi benched, Danjuma absent + Duro bench. STRONG Arsenal/Liverpool, LEAN Brentford/Forest stand, Sunderland-Hull Under + Levante coin flip stand, estimates not re-run. Earlier locks stand.",
+  "🔄 Jan 2 soccer lock 11:34 AM ET: Roma-Frosinone 12 PM + Bournemouth-Villa/Sociedad-Osasuna 12:30 PM confirmed XIs - Dybala/Mora benched (Pisilli in, Malen fire starts), Raimondo starts, Monterisi/Kvernadze bench; Manzambi benched + Cash out of squad (Villa), Hill benched, Tavernier restored, Lindelof/Alysson/Jackson start; Sociedad-Osasuna as scouted (Gorrotxategi mask start, Soler out, Budimir leads). No tier change: Roma LEAN strong-end thinner, Bournemouth-Villa coin flip/draw LIVE, Sociedad LEAN stand. Jan 2 Ice lock 10:31 AM ET MTL@FLA: Demidov OUT, Fowler (not Dobes) + Markstrom expected/unconfirmed. Jan 2 soccer lock 9:14 AM ET: 10 AM wave + Levante-Valencia confirmed XIs - Havertz/Rice benched + Saka bench (Arsenal 8 changes), Van Dijk/Gakpo absent + Barcola/Kerkez start, Thiago/Strand Larsen start, Diomande in/Milenkovic out + Andersen back, Le Fee/Angulo start + Ansah/Belloumi benched, Danjuma absent + Duro bench. STRONG Arsenal/Liverpool, LEAN Brentford/Forest stand, Sunderland-Hull Under + Levante coin flip stand, estimates not re-run. Earlier locks stand.",
   "ATL: pipeline QB A. Dalton → verified starter Daniel Jones.",
   "NYG: pipeline QB J. McCarthy → verified starter Jameis Winston.",
   "PIT: pipeline QB M. Rudolph → verified starter Drew Allar.",
@@ -11450,11 +11450,41 @@
       "player": "Danjuma absent confirmed, Duro benched (Valencia); Rey/Prpic start (Levante)",
       "status": "Confirmed XI",
       "team": ""
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Dybala/Mora starter legs killed, Pisilli supports Malen/Soule, Kone bench/De Roon in, Hermoso out; Malen fire + Soule start, Raimondo starts, Monterisi/Kvernadze bench (Frosinone); Roma LEAN strong-end stands thinner, BTTS/Over 2.5 LEAN strong-end stand, estimates not re-run.",
+      "answer": "Confirmed XI locked 11:34 AM ET",
+      "changed": "Dybala starter scorer/assist legs killed; Malen fire stands start-confirmed, Roma LEAN strong-end thinner, BTTS/Over 2.5 LEAN strong-end stand",
+      "detail": "Confirmed XI 11:34 AM ET: Dybala + Mora rested/benched, Pisilli supports Malen/Soule; Kone bench, Hermoso out. Frosinone: Raimondo starts, Monterisi/Kvernadze bench.",
+      "game": "Roma vs Frosinone 12:00 PM ET",
+      "player": "Paulo Dybala (Roma) BENCHED - confirmed XI",
+      "status": "Benched",
+      "team": "Roma"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Manzambi starter assist leg killed, Cash out of squad, Buendia/Alysson/Lindelof/Gomes start, Mings ban stands; Hill bench/Diakite in, Tavernier restored, Adli bench, Adams bench; coin flip/draw LIVE + BTTS/Over 2.5 LEAN stand, Jackson/Alysson/Tavernier/Evanilson start-confirmed, estimates not re-run.",
+      "answer": "Confirmed XI locked 11:34 AM ET",
+      "changed": "Manzambi starter assist leg killed; coin flip/draw LIVE + BTTS/Over 2.5 LEAN stand, Jackson/Alysson start-confirmed",
+      "detail": "Confirmed XI 11:34 AM ET: Manzambi sub, Cash absent, Lindelof/Alysson/Buendia/Gomes start, Mings ban stands. Bournemouth: Hill bench, Tavernier restored, Adli bench.",
+      "game": "Bournemouth vs Aston Villa 12:30 PM ET",
+      "player": "Johan Manzambi (Aston Villa) BENCHED; Matty Cash out of squad - confirmed XI",
+      "status": "Benched / out",
+      "team": "Aston Villa"
+     },
+     {
+      "affects": "Soccer scout tiers Adjustment applied in this push: Triggers resolve as scouted; Zubeldia in over Sarr, Guedes bench, Oskarsson leads, Sucic/Oyarzabal/Budimir start; Sociedad LEAN + BTTS/Over 2.5 LEAN stand, estimates not re-run.",
+      "answer": "Confirmed XI locked 11:34 AM ET",
+      "changed": "As scouted; Sociedad LEAN + BTTS/Over 2.5 LEAN stand, Budimir start-confirmed",
+      "detail": "Confirmed XI 11:34 AM ET: Gorrotxategi starts, Zubeldia in, Guedes bench, Oskarsson leads; Budimir leads Osasuna, Boyomo/Moncayola suspended.",
+      "game": "Real Sociedad vs Osasuna 12:30 PM ET",
+      "player": "Jon Gorrotxategi (Real Sociedad) mask START; Carlos Soler out confirmed",
+      "status": "Starts / out",
+      "team": "Real Sociedad"
      }
     ]
    }
   },
-  "updatedAt": "2027-01-02 10:31 AM ET"
+  "updatedAt": "2027-01-02 11:34 AM ET"
  },
  "insurance": null,
  "lab": [
@@ -11810,7 +11840,7 @@
   ]
  ],
  "meta": {
-  "buildNumber": 1155,
+  "buildNumber": 1156,
   "dynamicAdjustments": {
    "applied": [
     "annotate:Lamine Yamal (Barcelona) cleared to start - just-returned caution (injuryWatch)",
@@ -11826,16 +11856,19 @@
     "downgrade:Kai Havertz + Declan Rice (Arsenal) BENCHED - confirmed XI; Saka bench return (injuryWatch)",
     "downgrade:Ilyas Ansah + Belloumi (Hull) BENCHED; Le Fee/Angulo start (Sunderland) (injuryWatch)",
     "downgrade:Ivan Demidov (MTL) OUT (injuryWatch)",
-    "annotate:Jacob Fowler (MTL) / Jacob Markstrom (FLA) starters unconfirmed (injuryWatch)"
+    "annotate:Jacob Fowler (MTL) / Jacob Markstrom (FLA) starters unconfirmed (injuryWatch)",
+    "downgrade:Paulo Dybala (Roma) BENCHED - confirmed XI; Mora also bench, Pisilli in (injuryWatch)",
+    "downgrade:Johan Manzambi (Aston Villa) BENCHED - confirmed XI; Cash out of squad, Hill benched (Bournemouth) (injuryWatch)",
+    "annotate:Gorrotxategi mask START, Soler out confirmed (Sociedad); Budimir leads, Boyomo/Moncayola suspended (Osasuna) (injuryWatch)"
    ],
    "date": "2027-01-02",
-   "summary": "Jan 2 Ice lock 10:31 AM ET MTL@FLA: Demidov OUT, Fowler (not Dobes) + Markstrom expected/unconfirmed. Jan 2 soccer lock 9:14 AM ET: 10 AM wave + Levante-Valencia confirmed XIs - Havertz/Rice benched + Saka bench (Arsenal 8 changes), Van Dijk/Gakpo absent + Barcola/Kerkez start, Thiago/Strand Larsen start, Diomande in/Milenkovic out + Andersen back, Le Fee/Angulo start + Ansah/Belloumi benched, Danjuma absent + Duro bench. STRONG Arsenal/Liverpool, LEAN Brentford/Forest stand, Sunderland-Hull Under + Levante coin flip stand, estimates not re-run. Earlier locks stand.",
-   "updatedAt": "2027-01-02 10:31 AM ET"
+   "summary": "Jan 2 soccer lock 11:34 AM ET: Roma-Frosinone 12 PM + Bournemouth-Villa/Sociedad-Osasuna 12:30 PM confirmed XIs - Dybala/Mora benched (Pisilli in, Malen fire starts), Raimondo starts, Monterisi/Kvernadze bench; Manzambi benched + Cash out of squad (Villa), Hill benched, Tavernier restored, Lindelof/Alysson/Jackson start; Sociedad-Osasuna as scouted (Gorrotxategi mask start, Soler out, Budimir leads). No tier change: Roma LEAN strong-end thinner, Bournemouth-Villa coin flip/draw LIVE, Sociedad LEAN stand. Jan 2 Ice lock 10:31 AM ET MTL@FLA: Demidov OUT, Fowler (not Dobes) + Markstrom expected/unconfirmed. Jan 2 soccer lock 9:14 AM ET: 10 AM wave + Levante-Valencia confirmed XIs - Havertz/Rice benched + Saka bench (Arsenal 8 changes), Van Dijk/Gakpo absent + Barcola/Kerkez start, Thiago/Strand Larsen start, Diomande in/Milenkovic out + Andersen back, Le Fee/Angulo start + Ansah/Belloumi benched, Danjuma absent + Duro bench. STRONG Arsenal/Liverpool, LEAN Brentford/Forest stand, Sunderland-Hull Under + Levante coin flip stand, estimates not re-run. Earlier locks stand.",
+   "updatedAt": "2027-01-02 11:34 AM ET"
   },
   "labRows": 25,
   "lockNote": "Standing primary (volume legs only, no TD leg): E. Raridon rec yards o21.5 + Z. Ertz receptions o1.5 + J. Johnson rec yards o27.5 + E. Wilson rush yards o33.5 = <b>+1327</b>, joint 0.862 model (no L5 in slate). Backtest base rate: a +400 Lock Party slip hits ~12% (1 in 8) — probability-maximizing, not +EV.",
   "qualifying": "5 of 13",
-  "releaseNotes": "Smackers DNA — no slips qualified today.",
+  "releaseNotes": "Dynamic injury adjustments — affected props/slips downgraded, rebuilt best-available, or cleared; see Injury Watch + flags. Injury Watch at the bottom of the dashboard — 22 names being watched today.",
   "slateFallback": {
    "allstarNote": "All-Star Picks generated from season PBP TD totals (through 2026-12-28) + slate defense ranks + market implied totals from gates — OR rule as rendered (AND/OR still Fresh's open call); 5 of 10 top-10 GREEN before the builder date-gate drops already-played Thu/Sat rows; neither-modifier/bye hidden and named by the tab.",
    "counts": {
@@ -14009,7 +14042,7 @@
     "meta": {
      "date": "2027-01-01",
      "gamesFinal": 506,
-     "generated": "2027-01-02T16:12:07",
+     "generated": "2027-01-02T16:38:15",
      "note": "Season first-basket history from ESPN play-by-play (506 finals through yesterday; updates incrementally each build as games finish). Shares are descriptive on ~25-30 games/team — small samples, uncalibrated priors, no book first-basket prices wired yet, no +EV claim. Tip winner's team scored first in 59.8% of games this season. OUT/flagged leaders excluded with next man up; Q/probable/just-cleared caution-flagged.",
      "refreshed": true
     }
@@ -28719,5 +28752,5 @@
    "mean 87.5 vs book o47.5 (ratio 1.84) · fair_p re-priced at HR 1/2 line · price-needed −167 (+20% edge) · faces 🛡️#8 pass D · ⚠️ Caution: projected for 37.3% of team targets — heavy workload concentration · variance-guard fair_p cap 0.75"
   ]
  ],
- "updatedAt": "2027-01-02T11:10:40.631009-05:00"
+ "updatedAt": "2027-01-02T11:37:01.481360-05:00"
 }
