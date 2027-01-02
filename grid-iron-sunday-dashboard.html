@@ -3632,21 +3632,31 @@ function dailySmackHtml(){
   +"</div></section>"}
 /* Gang Green (Fresh, Jan 1 2027): all of today's system GREENs
    cross-sport, quick view, right after The Daily Smack in DNA. */
+function floorNote(r){const f=r.floor;if(!f)return"";
+ if(!f.verified)return" · floor check unverified";
+ let t=" · log "+f.hit+"/"+f.n+" ("+Math.round(f.rate*100)+"%) · L5 "+f.l5hit+"/"+f.l5n+" · mean "+f.mean;
+ if(f.stepDown!=null)t+=" · confirms at o"+f.stepDown;
+ return t}
 function gangGreenHtml(){
  const gg=(DATA.dna||{}).gangGreen;if(!gg)return"";
  const rows=gg.rows||[];
  const sportName={nba:"🏀 NBA",hockey:"🏒 Hockey",football:"🏈 Football",soccer:"⚽ Soccer"};
- let h='<section class="panel"><h2>🟢 Gang Green</h2><p class="note">'+esc(gg.note||"")+' Tap GREENs to build your own slip — selected legs copy for Gambly at price-needed.</p>';
+ let h='<section class="panel"><h2>🟢 Gang Green</h2><p class="note">Tap GREENs to build your own slip — selected legs copy for Gambly at price-needed.</p>';
  if(!rows.length)return h+'<p class="note">No GREENs on today\'s boards yet — nothing padded in.</p></section>';
- let cur=null;
+ let cur=null,curShelf=null;
  rows.forEach((r,i)=>{
+  const shelf=r.shelf==="top"?"top":"script";
+  if(shelf!==curShelf){curShelf=shelf;cur=null;
+   h+=shelf==="top"
+    ?"<h3>⭐ Top Greens</h3><p class=\"note\">"+esc(gg.topNote||"Top Greens passed the recent-form check — model green plus season hit rate, last-5 form and mean cushion at the exact rung all confirm.")+"</p>"
+    :"<h3>🟢 The Green Board</h3><p class=\"note\">"+esc(gg.note||"Projections based on game script and usage — these do not necessarily match recent form.")+"</p>"}
   if(r.sport!==cur){cur=r.sport;h+="<h3>"+esc(sportName[cur]||cur)+"</h3>"}
   const leg=r.market==="anytime goal"||r.market==="anytime TD"?r.market:r.market+" "+(r.line||"");
   const price=r.price==null?"—":(typeof r.price==="number"?(r.price>0?"+":"")+r.price:r.price);
   const sel=S.ggSel.has(i);
   h+='<div class="liveRow hit ggRow" style="margin:8px 0" tabindex="0" role="button" aria-selected="'+sel+'" data-gg-sel="'+i+'"><div class="who">'+(sel?'<span class="selMark">✓ </span>':"")+'🟢 '+esc(r.player)+(r.team?' <span>'+esc(r.team)+"</span>":"")+"</div>"
    +'<div class="prop">'+esc(leg)+"</div>"
-   +'<div class="stat">Price-needed '+esc(price)+(r.fairP!=null?" · fair_p "+Number(r.fairP).toFixed(3):"")+"</div>"
+   +'<div class="stat">Price-needed '+esc(price)+(r.fairP!=null?" · fair_p "+Number(r.fairP).toFixed(3):"")+floorNote(r)+"</div>"
    +'<div class="sec">'+esc(r.game||"")+gt(r.game,r.startTime)+(r.section?" · "+esc(r.section):"")+"</div></div>"});
  if((gg.excluded||[]).length)h+='<p class="note">Dropped from Gang Green: '+gg.excluded.map(esc).join("; ")+".</p>";
  h+='<p class="note"><b>'+S.ggSel.size+' selected</b></p>'
