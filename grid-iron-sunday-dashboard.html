@@ -54,6 +54,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 
 .bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--teal)}
 .note{color:var(--mut);font-size:13px}.noteLine{display:block}.cautionLine{display:block;margin-top:6px}
+.gameTime{color:var(--acc);font-weight:700;white-space:nowrap}
 .l5{font-weight:700}.l5good{color:var(--grn)}.l5bad{color:var(--red)}
 .edgeBadge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;vertical-align:1px;background:#123d26;color:#5eeaa0}
 .l5Alt{font-weight:600}.l5Alt.good{color:var(--grn)}.l5Alt.bad{color:var(--red)}
@@ -3346,6 +3347,8 @@ function matchupHtml(r){const rank=r[8];if(rank==null)return "";
  const base=seg?seg.trim():"faces "+(rank<=10?"🛡️":rank>=23?"🎯":"")+"#"+rank+" "+defType(r[3]);
  return '<span class="matchupLine">'+esc(base)+
   (rank<=10?' <span class="toughFlag">⚠️ tough defense (top-10)</span>':"")+"</span>"}
+function top10GameHtml(r){const lab=(DATA.lab||[]).find(x=>x[1]===r[1]&&x[5]===r[3]);
+ const game=lab?lab[3]:"";return game?'<span class="noteLine">'+esc(game)+gt(game)+"</span>":""}
 /* One clean line per selected leg for Gambly, naming the exact rung
    (e.g. "M. Hollins over 24.5 receiving yards (-110)") so it matches the
    right line. */
@@ -3480,6 +3483,20 @@ function cautionText(r){const m=String(r[10]||"").match(/projected for ([\d.]+% 
  return "⚠️ Caution: "+(m?"projected for "+m[1]+" — heavy workload concentration":"heavy projected share of team workload (concentration guard)")+", so decide whether to anchor on it"}
 function tbl(head,rows){return "<table><thead><tr>"+head.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows+"</tbody></table>"}
 function td(l,v){return '<td data-l="'+l+'">'+v+"</td>"}
+/* Event start time next to every named matchup (Fresh, Jan 2 2027):
+   "LAL @ CHI · 8:00 PM ET" on every card/leg/prop/moneyline row, so
+   at a glance you know if it already passed or how long is left.
+   Builder publishes DATA.gameTimes (normalized game -> ET label,
+   weekday-prefixed when not today) and stamps startTime on dict
+   rows; display only, Gambly copy stays clean. Unknown time = "". */
+function gtNorm(game){return String(game||"").replace(/\((?:away|home)\)/gi,"").replace(/\s+/g," ").trim().toUpperCase().replace(/ @ /g,"@")}
+function gt(game,rowTime){
+ const label=rowTime||(DATA.gameTimes||{})[gtNorm(game)];
+ return label?' <span class="gameTime">· '+esc(label)+"</span>":""}
+function gtTeam(team){
+ const t=String(team||"").toUpperCase();if(!t)return"";
+ const hit=Object.keys(DATA.gameTimes||{}).find(g=>g.split(/@| VS /).some(s=>s.trim()===t));
+ return hit?' <span class="gameTime">· '+esc(DATA.gameTimes[hit])+"</span>":""}
 const TABS=["Overview","Conviction Lab","All-Star Picks","Top 10 Data Driven Props","Lock Party","Q1 Props","Gates & Flags","Smackers Edge","TNF","MNF"].concat(SHOW_UPDATE?["Update / Netlify"]:[]);
 /* Playoff Saturday (Fresh, Dec 19 2026): one-day special tab, present
    only when data.json carries today's playoffSaturday card (builder
@@ -3548,7 +3565,7 @@ function liveRowHtml(r,cls){
  +'<div class="stat">'+esc(r.stat)+'</div>'
  +(typeof r.pct==="number"?'<div class="liveBar" role="img" aria-label="'+r.pct+'% of the line"><i style="width:'+r.pct+'%"></i></div>':"")
  +(r.context?'<div class="ctx">'+esc(r.context)+'</div>':"")
- +'<div class="sec">'+esc(r.game)+(r.section?" · "+esc(r.section):"")+'</div></div>'}
+ +'<div class="sec">'+esc(r.game)+gt(r.game,r.startTime)+(r.section?" · "+esc(r.section):"")+'</div></div>'}
 function vLive(){const lv=liveData(),total=liveTotal();
  let h='<section class="panel"><h2><span class="livePulse"></span>Smackers Live</h2>';
  if(!total){
@@ -3597,7 +3614,7 @@ function dailySmackHtml(){
   const where=l.league&&l.teamName?l.league+" • "+l.teamName:(l.team||"");
   return '<li><b>'+(i+1)+". "+esc(l.player)+'</b>'+(where?" ("+esc(where)+")":"")+" — "+esc(l.pick)
    +(l.liveLabel?' <span class="dsWeak">'+esc(l.liveLabel)+'</span>':"")+(l.weakestLeg?' <span class="dsWeak">weakest leg</span>':"")+(res?" "+res:"")
-   +'<span class="dsMeta">'+(l.game?esc(l.game)+" · ":"")+"Book "+fmtP(l.bookPrice)+" (Hard Rock)"
+   +'<span class="dsMeta">'+(l.game?esc(l.game)+gt(l.game,l.startTime)+" · ":"")+"Book "+fmtP(l.bookPrice)+" (Hard Rock)"
    +(l.fairP!=null?" · fair_p "+Number(l.fairP).toFixed(3):"")+"</span></li>"}).join("");
  const when=ds.isToday?"Today":("Latest card · "+fmtDateLabel(ds.date));
  return '<section class="dailySmack"><span class="section">🔥 '+esc(when)+' · '+esc(ds.label||("Best "+ds.legs.length))+' · never padded</span>'
@@ -3630,7 +3647,7 @@ function gangGreenHtml(){
   h+='<div class="liveRow hit ggRow" style="margin:8px 0" tabindex="0" role="button" aria-selected="'+sel+'" data-gg-sel="'+i+'"><div class="who">'+(sel?'<span class="selMark">✓ </span>':"")+'🟢 '+esc(r.player)+(r.team?' <span>'+esc(r.team)+"</span>":"")+"</div>"
    +'<div class="prop">'+esc(leg)+"</div>"
    +'<div class="stat">Price-needed '+esc(price)+(r.fairP!=null?" · fair_p "+Number(r.fairP).toFixed(3):"")+"</div>"
-   +'<div class="sec">'+esc(r.game||"")+(r.section?" · "+esc(r.section):"")+"</div></div>"});
+   +'<div class="sec">'+esc(r.game||"")+gt(r.game,r.startTime)+(r.section?" · "+esc(r.section):"")+"</div></div>"});
  if((gg.excluded||[]).length)h+='<p class="note">Dropped from Gang Green: '+gg.excluded.map(esc).join("; ")+".</p>";
  h+='<p class="note"><b>'+S.ggSel.size+' selected</b></p>'
   +gamblyBarHtml("copyGamblyGangGreen","gamblyGangGreenMsg",S.ggSel.size)
@@ -3654,7 +3671,7 @@ function dnaSlipHtml(kind,grp,i){
  const body=legs.map(l=>{
   const leg=l.market==="anytime goal"||l.market==="anytime TD"?l.market:l.market+" "+(l.line||"");
   return "<tr>"+td("Player","<b>"+esc(l.player)+"</b> ("+esc(l.team)+")"+(l.note?" — "+esc(l.note):""))+
-   td("Game",esc(l.game||"—"))+td("Leg",esc(leg))+
+   td("Game",esc(l.game||"—")+gt(l.game,l.startTime))+td("Leg",esc(leg))+
    td("Book",(l.price>0?"+":"")+l.price+" ("+esc(l.book||"")+")")+
    td("Source",esc(l.section)+(l.fair!=null?" · fair_p "+l.fair.toFixed(3):""))+"</tr>"}).join("");
  const id="copyGamblyDna"+kind+i,msg="gamblyDna"+kind+"Msg"+i;
@@ -3749,6 +3766,7 @@ function vDna(){
  if(r.legs&&r.legs.length)h+=r.legs.map((leg,i)=>{
   const id="copyGamblyDnaR"+i,msg="gamblyDnaRMsg"+i;
   return '<section class="panel"><h3>'+esc(leg.label)+' <span class="riskTag">Risk — high risk, possible setup</span></h3>'+
+   (leg.game?'<p class=note><b>'+esc(leg.game)+"</b>"+gt(leg.game,leg.startTime)+"</p>":"")+
    tbl(["Model line","Book line","Price"],"<tr>"+td("Model line",esc(leg.modelLine||"—"))+td("Book line",esc(leg.bookLine||"—"))+td("Price",(leg.price>0?"+":"")+leg.price+" ("+esc(leg.book||"")+")")+"</tr>")+
    "<p>"+esc(leg.reason||"")+"</p>"+
    gamblyBarHtml(id,msg,1)+"</section>"}).join("");
@@ -3801,7 +3819,7 @@ function injuryWatchHtml(){
   +"</div>";
  h+=iw.sports[cur].rows.map(r=>
   '<div class="injuryRow"><div class="injuryWho"><b>'+esc(r.player)+'</b>'
-  +'<span>'+esc(r.team)+(r.game?" · "+esc(r.game):"")+'</span><br>'
+  +'<span>'+esc(r.team)+(r.game?" · "+esc(r.game)+gt(r.game):"")+'</span><br>'
   +'<span class="statusChip '+injuryStatusClass(r.status)+'">'+esc(r.status||"Watch")+'</span>'
   +(r.detail?'<div class="injuryDetail">'+esc(r.detail)+"</div>":"")
   +'</div><div class="injuryFacts">'
@@ -3848,10 +3866,10 @@ function normalizeSoccer(sc){
  const bttsBy=byGame(sc.bttsAll),win2By=byGame(sc.winBy2),drawBy=byGame(sc.draws);
  return {date:sc.date||null,
   meta:Object.assign({},sc.meta,{note:(sc.meta&&sc.meta.note)||"Analyst-led tiers only — no model, no fair probability, no price-needed. Lineups are projected until official XIs; re-verify triggers are listed under Flags & caveats in Per-Game Tables."}),
-  hc:(sc.highConviction||[]).map(x=>({tier:x.tier==="🔥"?"FIRE":x.tier,
+  hc:(sc.highConviction||[]).map(x=>({tier:x.tier==="🔥"?"FIRE":x.tier,game:x.game,team:x.team,
    label:x.player?x.player+" anytime scorer ("+x.team+")":x.kind==="goals"?x.game+": goals read (BTTS / Over 2.5)":String(x.note).split(" — ")[0],
    note:x.note})),
-  moneylines:(sc.moneylines||[]).map(x=>({tier:x.tier,
+  moneylines:(sc.moneylines||[]).map(x=>({tier:x.tier,game:x.game,
    label:x.pick?x.pick+" to win ("+x.game+")":x.game+" — side is a coin flip",
    note:x.note+(x.odds?" · odds "+x.odds:"")})),
   btts:(sc.bttsAll||[]).map(x=>({g:x.game,tier:x.tier==="STRONG"?"STRONG":"LEAN",
@@ -4126,7 +4144,7 @@ function infoStripHtml(){
 function iceInfoStripHtml(){const ice=DATA.ice;let h="";
  const leans=ice.games.filter(g=>g.lean);
  if(leans.length)h+='<section aria-label="Moneyline leans"><h2>Moneyline leans</h2><div class="labChips">'+
-  leans.map(g=>'<span class="labChip">'+(g.lean.light==="GREEN"?"🟢":"🟡")+" "+esc(g.lean.team)+' <span>'+esc(g.g)+"</span></span>").join("")+"</div></section>";
+  leans.map(g=>'<span class="labChip">'+(g.lean.light==="GREEN"?"🟢":"🟡")+" "+esc(g.lean.team)+' <span>'+esc(g.g)+gt(g.g)+"</span></span>").join("")+"</div></section>";
  if(ice.outs.length)h+='<section aria-label="Out"><h2>OUT</h2><ul><li>'+
   ice.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+"</li></ul></section>";
  const exp=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="expected").map(x=>x.name+" ("+x.team+")"));
@@ -4139,7 +4157,7 @@ function nbaInfoStripHtml(){const nba=DATA.nba;let h="";
   top.map(x=>'<span class="labChip">🟡 '+esc(x.p.player)+' <span>'+esc(x.p.market+" "+x.p.line+" · "+x.p.fair.toFixed(3))+"</span></span>").join("")+"</div></section>";
  const totals=nba.games.slice().sort((a,b)=>b.total-a.total);
  h+='<section aria-label="Highest totals"><h2>Highest totals</h2><ul>'+
-  totals.map(g=>"<li>"+esc(g.g)+" — total "+g.total+" · pace "+g.pace+"</li>").join("")+"</ul></section>";
+  totals.map(g=>"<li>"+esc(g.g)+gt(g.g)+" — total "+g.total+" · pace "+g.pace+"</li>").join("")+"</ul></section>";
  if(nba.outs.length)h+='<section aria-label="Out"><h2>OUT — excluded ('+nba.outs.length+')</h2><ul><li>'+
   nba.outs.map(o=>esc(o.player)+" ("+esc(o.team)+")").join(" · ")+"</li></ul></section>";
  return h}
@@ -4149,7 +4167,7 @@ function soccerInfoStripHtml(){const sc=DATA.soccer;let h="";
   fire.map(x=>"<li>"+esc(x.label)+"</li>").join("")+"</ul></section>";
  const strong=sc.btts.filter(x=>x.tier==="STRONG"&&!/LANDED|landed/.test(x.note));
  if(strong.length)h+='<section aria-label="Strong BTTS"><h2>STRONG BTTS</h2><div class="labChips">'+
-  strong.map(x=>'<span class="labChip">'+esc(x.g)+"</span>").join("")+"</div></section>";
+  strong.map(x=>'<span class="labChip">'+esc(x.g)+gt(x.g)+"</span>").join("")+"</div></section>";
  const gk=sc.gk.filter(x=>x.fire);
  if(gk.length)h+='<section aria-label="GK saves"><h2>🔥 GK saves HIGH</h2><ul><li>'+
   gk.map(x=>esc(x.player)+" ("+esc(x.team)+")").join(" · ")+"</li></ul></section>";
@@ -4285,10 +4303,10 @@ function vDeepDives(){const dives=DATA.deepDives||[];
   const heads=d.headers&&d.headers.length?d.headers:["Leg","Book","Mean/line","L5"];
   const legRows=(d.legs||[]).map(cells=>"<tr>"+heads.map((h,j)=>td(h,esc(cells[j]||""))).join("")+"</tr>").join("");
   const notes=(d.notes||[]).map(n=>"<li>"+esc(n)+"</li>").join("");
-  return '<section class="panel" id="deepdive-'+i+'"><h2>🔎 Smackers Deep Dive — '+esc(d.game)+'</h2>'+
+  return '<section class="panel" id="deepdive-'+i+'"><h2>🔎 Smackers Deep Dive — '+esc(d.game)+gt(d.game)+'</h2>'+
    '<p class="note"><b>'+esc(d.tag||"🧪 Smackers High Conviction Lab")+'</b> · '+esc(d.title||d.game)+'</p>'+
    '<ul>'+analysis+'</ul></section>'+
-   '<section class="panel"><h2>🎟️ Smackers Deep Dive — Suggested Slip · '+esc(d.game)+'</h2>'+
+   '<section class="panel"><h2>🎟️ Smackers Deep Dive — Suggested Slip · '+esc(d.game)+gt(d.game)+'</h2>'+
    '<p class="note"><b>'+esc(d.slipTitle||"Suggested slip")+'</b> · Cached book prices — re-verify at lineup lock. Analysis only, no +EV claim.</p>'+
    tbl(heads,legRows)+
    (notes?'<ul>'+notes+'</ul>':"")+
@@ -4312,7 +4330,7 @@ function vInsurance(){const ins=DATA.insurance;
 function vOverview(){
  const fires=DATA.lab.filter(r=>r[9]).sort((a,b)=>b[7]-a[7]);
  return vPlayoffJumpCard()+vDeepDives()+vInsurance()+'<section class="panel"><h2>🔥 Fire legs across the Lab</h2><p class="note">Every 🔥 row from the RB / QB / Receiver Lab, sorted by fair_p. Price-needed uses your edge slider in the Lab tab (currently +'+S.edge+'%).</p>'+
- tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Book price","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",r[3])+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
+ tbl(["Player","Game","Prop","Line","Fair P","","Price-needed","Book price","Note"],fires.map(r=>"<tr>"+td("Player","<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0])+td("Game",esc(r[3])+gt(r[3]))+td("Prop",r[5])+td("Line",r[6])+td("Fair P",r[7].toFixed(3))+'<td><div class="bar"><i style="width:'+Math.round(r[7]*100)+'%"></i></div></td>'+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>How to use this page</h2><div class="grid">'+
  [["🧪 Conviction Lab","Filter RB / QB / Receiver, drag the fair_p floor and edge — lights and price-needed recompute live."],
   ["⭐ All-Star Picks","Top-10 season TD scorers. Drag the defense-rank and implied-total gates, flip AND/OR, watch who greens."],
@@ -4326,7 +4344,7 @@ function vLabGamesCard(){const dives=DATA.deepDives||[];
  if(!dives.length)return "";
  return '<section class="panel"><h2>⭐ Conviction Lab games</h2><p class="note">Scroll for each game\'s Smackers Deep Dive and suggested slip, or jump straight to the props.</p>'+
  '<p><button class="btn" type="button" onclick="goLabProps()">🧪 Conviction Lab Props</button></p>'+
- dives.map((d,i)=>'<div class="card"><b>⭐ '+esc(d.game)+'</b> <span class="note">'+esc(d.title||"")+'</span><br>'+
+ dives.map((d,i)=>'<div class="card"><b>⭐ '+esc(d.game)+gt(d.game)+'</b> <span class="note">'+esc(d.title||"")+'</span><br>'+
   '<span class="note">'+esc(d.slipTitle||"")+'</span> '+
   '<button class="btn" type="button" onclick="goDeepDive('+i+')">🔎 Smackers Deep Dive</button></div>').join("")+"</section>"}
 function vLab(){
@@ -4344,7 +4362,7 @@ function vLab(){
  gamblyBarHtml("copyGamblyLab","gamblyLabMsg",S.labSel.size)+
  tbl(["Player","Game","Prop","Line","Fair P","Light","Proj mean","Price-needed","Book price","Profile / flags"],rows.map(x=>{const r=x.r,sel=S.labSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-lab-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0]+(r[9]?" 🔥":""))+td("Game",r[3]+" · "+r[4])+td("Prop",r[5])+td("Line",r[6])+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+") · "+r[0]+(r[9]?" 🔥":""))+td("Game",esc(r[3])+gt(r[3])+" · "+r[4])+td("Prop",r[5])+td("Line",r[6])+
   td("Fair P",r[7].toFixed(3))+td("Light",pill(light(r[5],r[7])))+td("Mean",r[8])+td("Price-needed",am(r[7]/(1+S.edge/100)))+td("Book price",r[11]==null?"—":(r[11]>0?"+":"−")+Math.abs(r[11]))+td("Note",noteHtml(r[10],isTD(r[5])?null:r[6],{fairP:r[7],mean:r[8],section:r[0]}))+"</tr>"}).join(""))+"</section>"}
 function vAllStar(){
  const rows=DATA.allstar.map((r,i)=>{const a=r[5]!=null&&r[5]>=S.asDef,b=r[6]!=null&&r[6]>=S.asTotal;
@@ -4371,7 +4389,7 @@ function vAllStar(){
  gamblyBarHtml("copyGamblyAllStar","gamblyAllStarMsg",S.asSel.size)+
  tbl(["#","Player","Season TDs","Game","Opp def rank","A","Implied","B","Verdict","Note"],shown.map(x=>{const sel=S.asSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-as-sel="'+x.i+'">'+td("#",x.i+1)+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r[0])+"</b> "+x.r[1]+" · "+x.r[2])+td("TDs",x.r[3])+td("Game",x.r[4])+td("Def rank",x.r[5]?"#"+x.r[5]:"—")+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r[0])+"</b> "+x.r[1]+" · "+x.r[2])+td("TDs",x.r[3])+td("Game",esc(x.r[4])+gt(x.r[4]))+td("Def rank",x.r[5]?"#"+x.r[5]:"—")+
   td("A",x.a?"✓":"—")+td("Implied",x.r[6]!=null?x.r[6]:"—")+td("B",x.b?"✓":"—")+
   td("Verdict",x.pass?pill("GREEN"):'<span class="pill YELLOW">NEITHER</span>')+
   td("Note",esc(x.r[8]))+"</tr>"}).join(""))+
@@ -4385,7 +4403,7 @@ function vTop10(){
  gamblyBarHtml("copyGamblyTop10","gamblyTop10Msg",S.t10Sel.size)+
  tbl(["#","Player","Market","Book line","Price","Model fair_p","L5 hit","Faces def","Note"],rows.map(r=>{const sel=S.t10Sel.has(r[0]-1);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-t10-sel="'+(r[0]-1)+'">'+td("#",r[0])+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+")"+(r[9]?" ⚠️ caution":""))+td("Market",r[3])+td("Line",r[4])+td("Price",r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[1])+"</b> ("+r[2]+")"+(r[9]?" ⚠️ caution":"")+top10GameHtml(r))+td("Market",r[3])+td("Line",r[4])+td("Price",r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+
   td("Fair P",r[6].toFixed(3))+td("L5 hit",l5HitHtml(r))+td("Def","#"+r[8]+(r[8]>=23?" 🎯":r[8]<=10?" 🛡️":""))+td("Note",noteHtml(r[10],r[3]==="anytime TD"?null:r[4],top10Ctx(r)))+"</tr>"}).join(""))+"</section>"}
 function vLock(){
  const legs=DATA.top10.filter(r=>S.slip.has(r[0]-1));
@@ -4401,12 +4419,12 @@ function vLock(){
  '<a class="btn2" href="https://gambly.com" target="_blank" rel="noopener noreferrer">Open Gambly</a>'+
  '<span class="gamblyMsg" id="gamblyMsg" role="status" aria-live="polite">'+
  (legs.length?legs.length+" selected leg"+(legs.length===1?"":"s")+" will copy, one per line.":"Select at least one leg to copy.")+"</span></div>"+
- DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
+ DATA.top10.map((r,i)=>'<button class="leg" aria-pressed="'+S.slip.has(i)+'" data-leg="'+i+'"><span class="legName">#'+r[0]+" "+esc(r[1])+' <span class="legTeam">('+r[2]+")</span></span>"+top10GameHtml(r)+l5LineHtml(r)+matchupHtml(r)+'<span class="legMeta">'+r[3]+" "+r[4]+' · <span class="legPrice">'+(r[5]>0?"+"+r[5]:"−"+Math.abs(r[5]))+"</span> · "+l5HitHtml(r,1)+"</span>"+shiftLineHtml(r)+(r[9]?'<span class="note cautionLine">'+cautionText(r)+"</span>":"")+"</button>").join("")+
  ((DATA.meta&&DATA.meta.lockNote)?'<p class="note">'+DATA.meta.lockNote+'</p>':"")+'</section>'}
 function vQ1ReceptionBoard(){
  const b=DATA.q1ReceptionBoard;
  if(!b||!(b.windows||[]).length)return '<section class="panel"><h2>🎯 Q1 Reception Board</h2><p class="warn"><b>Empty by design.</b> No Q1 Reception Board for the current slate yet — it builds with the weekly scout (season Q1 hit rate + last five + QB Q1 target share + opponent Q1 completions allowed). Yesterday\'s board is never carried forward.</p></section>';
- const rowHtml=r=>'<tr>'+td("#",r.rank)+td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+td("Game",esc(r.game))+td("Season Q1 hit",esc(r.hit))+td("L5",esc(r.l5||"—"))+td("Q1 rec/g",r.recPg==null?"—":r.recPg)+td("QB Q1 share",esc(r.share||"—"))+td("Opp Q1 comp/g",esc(r.opp)+" "+(r.oppComp==null?"—":r.oppComp))+td("Note",esc(r.note||""))+"</tr>";
+ const rowHtml=r=>'<tr>'+td("#",r.rank)+td("Player","<b>"+esc(r.player)+"</b> ("+esc(r.team)+")")+td("Game",esc(r.game)+gt(r.game))+td("Season Q1 hit",esc(r.hit))+td("L5",esc(r.l5||"—"))+td("Q1 rec/g",r.recPg==null?"—":r.recPg)+td("QB Q1 share",esc(r.share||"—"))+td("Opp Q1 comp/g",esc(r.opp)+" "+(r.oppComp==null?"—":r.oppComp))+td("Note",esc(r.note||""))+"</tr>";
  return '<section class="panel"><h2>🎯 '+esc(b.title||"Q1 Reception Board")+'</h2><p class="note">'+esc(b.note||"")+'</p>'+
  b.windows.map(w=>'<div class="card" style="margin:10px 0"><b>'+esc(w.label)+'</b>'+(w.date?' · '+esc(w.date):"")+
   tbl(["#","Player","Game","Season Q1 hit","L5","Q1 rec/g","QB Q1 share","Opp Q1 comp/g","Note"],
@@ -4420,7 +4438,7 @@ function vQ1(){
  '<p class="note">Tap a Q1 team-market or early-script player row to select it for Gambly (copies the exact line and price where the row has one; rows without a price copy as plain text).</p>'+
  gamblyBarHtml("copyGamblyQ1","gamblyQ1Msg",S.q1Sel.size)+
  rows.map(x=>{const g=x.g;
-  return '<div class="card" style="margin:10px 0"><b>'+esc(g[0])+"</b> · "+esc(g[1])+
+  return '<div class="card" style="margin:10px 0"><b>'+esc(g[0])+"</b>"+gt(g[0])+" · "+esc(g[1])+
   tbl(["Q1 team market","Line","Price"],x.team.map(l=>{const sel=S.q1Sel.has(l.idx);
    return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-q1-sel="'+l.idx+'">'+
    td("Market",(sel?'<span class="selMark">✓ </span>':"")+esc(l.market))+td("Line",esc(l.line))+td("Price",esc(l.price))+"</tr>"}).join(""))+
@@ -4431,7 +4449,7 @@ function vQ1(){
 function vGates(){
  return '<section class="panel"><h2>Gate table — '+DATA.gates.length+' games left this week</h2><p class="note">Step 1 (locked): favorite by strictly more than 3.5. Step 2 (draft): implied favorite points ≥26.0 OR opponent defense bottom-10 (🎯), shown role-matched. Market spreads/totals, Hard Rock first, Dec 7 pull. Played games drop off this table — forward-looking only.</p>'+
  tbl(["Game","Favorite","Spread","Total","Implied fav pts","Opp rush def","Opp pass def","Qualifies"],DATA.gates.map(g=>"<tr>"+
-  td("Game","<b>"+g[0]+"</b>")+td("Fav",g[1])+td("Spread",g[2])+td("Total",g[3])+td("Implied",g[4].toFixed(2))+td("Rush def",g[5])+td("Pass def",g[6])+td("Qualifies",g[7])+"</tr>").join(""))+"</section>"+
+  td("Game","<b>"+esc(g[0])+"</b>"+gt(g[0]))+td("Fav",g[1])+td("Spread",g[2])+td("Total",g[3])+td("Implied",g[4].toFixed(2))+td("Rush def",g[5])+td("Pass def",g[6])+td("Qualifies",g[7])+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>🚩 Model input flags &amp; watch items</h2><ul>'+DATA.flags.map(f=>"<li>"+esc(f)+"</li>").join("")+"</ul></section>"}
 function vEdge(){
  const rows=DATA.edge||[];
@@ -4441,7 +4459,7 @@ function vEdge(){
  (rows.length?tbl(["Player","Game","Prop","Line","Fair P","Light","L7","L5 median","Volume","Opp def","Note"],rows.map((r,i)=>{const sel=S.edgeSel.has(i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-edge-sel="'+i+'">'+
   td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r[0])+"</b> ("+r[1]+") · "+r[2]+(r[17]?" 🔥":""))+
-  td("Game",r[19]+" · "+r[20])+td("Prop",r[3])+td("Line","o"+r[4]+(r[5]==="book"?" (book)":""))+
+  td("Game",esc(r[19])+gt(r[19])+" · "+r[20])+td("Prop",r[3])+td("Line","o"+r[4]+(r[5]==="book"?" (book)":""))+
   td("Fair P",r[6].toFixed(3))+td("Light",pill(r[16]))+
   td("L7",r[7]+"/7 "+esc(r[8]))+td("L5 med",r[10])+td("Volume",esc(r[11]))+
   td("Opp def","#"+r[13]+(r[13]>=23?" 🎯":"")+" · season #"+r[14]+" → L5 #"+r[15])+
@@ -4476,7 +4494,7 @@ function vSpotlight(win){
  const sp=(DATA.spotlight||{})[win];
  if(!sp)return '<section class="panel"><h2>🏈 '+label+' — '+full+'</h2><p class="warn"><b>No '+label+' game this week.</b> There is no '+full.toLowerCase()+' game on this week\'s slate, so there is no spotlight card to show.</p></section>';
  if(sp.preview){
-  return '<section class="panel"><h2>🏈 '+label+' — '+esc(sp.game)+' · Preview</h2>'+
+  return '<section class="panel"><h2>🏈 '+label+' — '+esc(sp.game)+gt(sp.game)+' · Preview</h2>'+
    '<p class="note">'+esc(sp.kickoff||"")+(sp.date?" · "+spotDate(sp.date):"")+' · '+esc(sp.venue||"")+'</p>'+
    (sp.headline?'<p><b>'+esc(sp.headline)+'</b></p>':"")+
    '<h3>Early pre-analysis</h3><ul>'+(sp.analysis||[]).map(a=>"<li>"+esc(a)+"</li>").join("")+'</ul>'+
@@ -4491,7 +4509,7 @@ function vSpotlight(win){
  const props=sp.props||[];
  const ou=sp.ou||{};
  const ouTxt=ou.verdict==="NEUTRAL"?"NEUTRAL — no case":ou.verdict+" ("+ou.strength+")";
- let h='<section class="panel"><h2>🏈 '+label+' — '+esc(sp.game)+'</h2>'+
+ let h='<section class="panel"><h2>🏈 '+label+' — '+esc(sp.game)+gt(sp.game)+'</h2>'+
   '<p class="note">'+esc(sp.kickoff)+(sp.date?" · "+spotDate(sp.date):"")+' · '+esc(sp.venue||"")+'</p>'+
   '<p><b>Market ('+esc(mk.book||"Hard Rock")+(mk.pull?", "+esc(mk.pull)+" pull":"")+'):</b> '+(mk.spread?esc(mk.spread):"spread —")+' · total '+(mk.total!=null?mk.total:"—")+' · moneyline '+mlTxt+'</p>'+
   '<h3>Game analysis</h3><ul>'+(sp.analysis||[]).map(a=>"<li>"+esc(a)+"</li>").join("")+'</ul>'+
@@ -4566,7 +4584,7 @@ function vPlayoffSaturday(){
    '<button class="btn" type="button" onclick="goPlayoffGame('+i+')">🔎 Deep Dive</button></div>').join("")+"</section>";
  h+=ps.games.map((g,i)=>{
   const mk=g.market||{};
-  let c='<section class="panel" id="psgame-'+i+'"><h2>'+esc(g.league||"")+' — '+esc(g.game)+'</h2>'+
+  let c='<section class="panel" id="psgame-'+i+'"><h2>'+esc(g.league||"")+' — '+esc(g.game)+gt(g.game)+'</h2>'+
    '<p class="note">'+esc(g.kickoff||"")+(g.venue?" · "+esc(g.venue):"")+(g.status?" · <b>"+esc(g.status)+"</b>":"")+'</p>'+
    (g.headline?'<p><b>'+esc(g.headline)+'</b></p>':"")+
    (mk.text?'<p><b>Market:</b> '+esc(mk.text)+'</p>':"")+
@@ -4593,8 +4611,8 @@ function vHolidayGames(){
  let h='<section class="panel"><h2>🎄 Holiday Games — '+esc(hg.title||"")+'</h2><p class="note">'+esc(hg.note||"")+'</p>'+
   hg.games.map((g,i)=>'<div class="card"><b>'+esc(g.game)+'</b> <span class="note">'+esc(g.kickoff||"")+'</span><br><span class="note">'+esc(g.headline||"")+'</span></div>').join("")+"</section>";
  h+=hg.games.map((g,i)=>{
-  if(g.previewOnly)return '<section class="panel"><h2>🎄 '+esc(g.game)+'</h2><p class="note">'+esc(g.kickoff||"")+'</p><p>'+esc(g.headline||"")+'</p><p class="warn"><b>'+esc(g.status||"Deep dive builds with the holiday primer.")+'</b></p></section>';
-  const mk=g.market||{};let c='<section class="panel"><h2>🎄 '+esc(g.game)+' — Holiday Deep Dive</h2>'+
+  if(g.previewOnly)return '<section class="panel"><h2>🎄 '+esc(g.game)+gt(g.game)+'</h2><p class="note">'+esc(g.kickoff||"")+'</p><p>'+esc(g.headline||"")+'</p><p class="warn"><b>'+esc(g.status||"Deep dive builds with the holiday primer.")+'</b></p></section>';
+  const mk=g.market||{};let c='<section class="panel"><h2>🎄 '+esc(g.game)+gt(g.game)+' — Holiday Deep Dive</h2>'+
    '<p class="note">'+esc(g.kickoff||"")+(g.venue?" · "+esc(g.venue):"")+'</p>'+(g.headline?'<p><b>'+esc(g.headline)+'</b></p>':"")+
    (mk.text?'<p><b>Market:</b> '+esc(mk.text)+'</p>':"")+(g.weather?'<p><b>Weather:</b> '+esc(g.weather)+'</p>':"")+
    ((g.injuries||[]).length?'<h3>Injuries / availability (verified)</h3><ul>'+g.injuries.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>":"")+
@@ -4650,7 +4668,7 @@ function vIceOverview(){const ice=DATA.ice;
  const conf=ice.games.flatMap(g=>g.goalies.filter(x=>x.status==="confirmed"));
  return '<section class="panel"><h2>🏒 Today\'s slate — '+esc(ice.meta.title)+'</h2><p class="note">'+esc(ice.meta.records)+'</p>'+
  tbl(["Game","Goal expectancy","Combined","Script","Moneyline lean","Goalies (status)"],
-  ice.games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+
+  ice.games.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>"+gt(g.g,g.startTime))+
    td("Expectancy",g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1))+
    td("Combined",(g.ge[0]+g.ge[1]).toFixed(1))+td("Script",esc(g.script))+
    td("Lean",g.lean?pill(g.lean.light)+" <b>"+esc(g.lean.team)+"</b>":"—")+
@@ -4677,7 +4695,7 @@ function vIceHC(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceHC","gamblyIceHCMsg",S.iceHcSel.size)+
  '<div class="grid">'+leans.map(x=>{const g=x.g,diff=Math.abs(g.ge[0]-g.ge[1]).toFixed(1),sel=S.iceHcSel.has(x.i);
   return '<div class="card selCard" role="button" tabindex="0" aria-pressed="'+sel+'" data-ice-hc-sel="'+x.i+'"><b style="font-size:20px">'+(sel?'<span class="selMark">✓ </span>':"")+esc(g.lean.team)+"</b> "+pill(g.lean.light)+
-  '<p class=note><b>'+esc(g.g)+"</b> · expectancy "+g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1)+
+  '<p class=note><b>'+esc(g.g)+"</b>"+gt(g.g,g.startTime)+" · expectancy "+g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1)+
   " (diff "+diff+") · "+esc(g.script)+" pace</p><ul>"+
   g.lean.reasons.map(r=>"<li>"+esc(r)+"</li>").join("")+"</ul>"+
   '<p class=note>Goalies: '+iceGoalieLine(g)+"</p>"+
@@ -4686,7 +4704,7 @@ function vIceHC(){const ice=DATA.ice;
  '<section class="panel"><h2>Strong-over environment (expectancy only)</h2>'+
  '<p class="note">Highest combined goal expectancy on the slate — the scoring environment, not an over lean and not a price claim.</p>'+
  tbl(["Game","Expectancy","Combined","Script","Note"],scoring.map(g=>"<tr>"+
-  td("Game","<b>"+esc(g.g)+"</b>")+td("Expectancy",g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1))+
+  td("Game","<b>"+esc(g.g)+"</b>"+gt(g.g,g.startTime))+td("Expectancy",g.away+" "+g.ge[0].toFixed(1)+" — "+g.home+" "+g.ge[1].toFixed(1))+
   td("Combined",(g.ge[0]+g.ge[1]).toFixed(1))+td("Script",esc(g.script))+
   td("Note",g.note?esc(g.note):"—")+"</tr>").join(""))+"</section>"}
 function iceFilter(rows){return rows.filter(r=>
@@ -4722,7 +4740,7 @@ function vIceAllStar(){const ice=DATA.ice;
  tbl(["Player","Game","Opp GA defense","A","Team total","B","Verdict","L5 goals","Opp goalie","Tonight note"],shown.map(x=>{const sel=S.iceAsSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-as-sel="'+x.i+'">'+
   td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(x.r.player)+"</b> ("+esc(x.r.team)+")"+iceVol(x.r)+iceCaution(x.r))+
-  td("Game",esc(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst · "+(x.r.oppDefWorst<=16?"bottom-16 soft":"top-16 hard"))+
+  td("Game",esc(x.r.g)+gt(x.r.g))+td("Opp GA defense",ord(x.r.oppDefWorst)+"-worst · "+(x.r.oppDefWorst<=16?"bottom-16 soft":"top-16 hard"))+
   td("A",x.a?"✓":"—")+td("Team total","~"+x.r.teamTotal.toFixed(1))+td("B",x.b?"✓":"—")+
   td("Verdict",pill("GREEN"))+td("L5 goals",iceL5Goals(x.r))+td("Opp goalie",iceOppGoalie(x.r))+td("Note",esc(x.r.note))+"</tr>"}).join(""))+"</section>"}
 function vIceTopProps(){const ice=DATA.ice;
@@ -4735,7 +4753,7 @@ function vIceTopProps(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceTop","gamblyIceTopMsg",S.iceTopSel.size)+
  tbl(["Player","Game","Prop","Line","Fair P","Light","Price-needed","Opp GA","L5","Opp goalie","Note"],rows.map(x=>{const r=x.r,sel=S.iceTopSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-top-sel="'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g)+gt(r.g))+
   td("Prop",r.market)+td("Line",r.line)+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+
   td("L5",r.market==="Assists"?iceL5Ast(r):iceL5Sog(r))+td("Opp goalie",iceOppGoalie(r))+td("Note",esc(r.note))+"</tr>"}).join(""))+"</section>"}
@@ -4748,7 +4766,7 @@ function vIceBoards(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceBoards","gamblyIceBoardsMsg",S.iceBoardSel.size)+
  tbl(["Player","Game","Line","Fair P","Light","Price-needed","Adj ast/gm (team GE)","Opp GA","L5 ast","Opp goalie"],ast.map(x=>{const r=x.r,sel=S.iceBoardSel.has("a:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="a:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g)+gt(r.g))+
   td("Line","o0.5")+td("Fair P",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Adj",r.adj.toFixed(2)+" ("+r.teamGE.toFixed(1)+")")+
   td("Opp GA",iceOppGA(r))+td("L5 ast",iceL5Ast(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+"</section>"+
@@ -4757,7 +4775,7 @@ function vIceBoards(){const ice=DATA.ice;
  gamblyBarHtml("copyGamblyIceBoards2","gamblyIceBoards2Msg",S.iceBoardSel.size)+
  tbl(["Player","Game","P(goal)","Light","Price-needed","Opp GA","L5 goals","Opp goalie"],goal.map(x=>{const r=x.r,sel=S.iceBoardSel.has("g:"+x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-board-sel="g:'+x.i+'">'+
-  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g))+
+  td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+td("Game",esc(r.g)+gt(r.g))+
   td("P(goal)",r.fair.toFixed(3))+td("Light",pill(r.light))+
   td("Price-needed",icePrice(r.price))+td("Opp GA",iceOppGA(r))+td("L5 goals",iceL5Goals(r))+td("Opp goalie",iceOppGoalie(r))+"</tr>"}).join(""))+
  '<p class="note">Opp GA is annotation only — worst-rank, 1 = most goals allowed; bottom-16 = soft matchup, top-16 = hard. L5 tallies are from NHL game logs (last 5 games before today). It never changes fair_p, lights or 🔥.</p></section>'}
@@ -4770,12 +4788,12 @@ function vIceGates(){const ice=DATA.ice;
   td("Player","<b>"+esc(o.player)+"</b>")+td("Team",esc(o.team))+td("Status",esc(o.note))+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>🥅 Goalies — confirmed vs expected</h2>'+
  tbl(["Game","Team","Goalie","Status"],ice.games.flatMap(g=>g.goalies.map(x=>"<tr>"+
-  td("Game",esc(g.g))+td("Team",esc(x.team))+td("Goalie","<b>"+esc(x.name)+"</b>")+
+  td("Game",esc(g.g)+gt(g.g))+td("Team",esc(x.team))+td("Goalie","<b>"+esc(x.name)+"</b>")+
   td("Status",x.status==="confirmed"?pill("GREEN")+" confirmed":pill("YELLOW")+" expected only")+
   "</tr>")).join(""))+
  '<p class="note">Expected-only means the starter was not confirmed at scout/lock time — the goalie edge follows the verified starter, so re-check before using a lean that rides on one.</p></section>'+
  '<section class="panel"><h2>🚩 Roster flags (scout pass)</h2><ul>'+
-  ice.games.filter(g=>g.flags.length).map(g=>"<li><b>"+esc(g.g)+":</b> "+g.flags.map(esc).join("; ")+"</li>").join("")+
+  ice.games.filter(g=>g.flags.length).map(g=>"<li><b>"+esc(g.g)+"</b>"+gt(g.g)+": "+g.flags.map(esc).join("; ")+"</li>").join("")+
   '</ul><p class="note">Lock notes above supersede these where they differ (Stone returning, Zibanejad out).</p></section>'+
  '<section class="panel"><h2>How the Ice gates work</h2><ul>'+
  '<li><b>Price-needed only.</b> The pipeline scout attaches no book prices, so no row here claims +EV — compare price-needed to a real book line yourself.</li>'+
@@ -4791,7 +4809,7 @@ function vIcePointsLeaders(){const ice=DATA.ice;const pl=ice.pointsLeaders||{sea
  const meta=pl.meta||{};
  const tagHtml=r=>r.tag?" "+pill(r.tag)+((r.tagSources&&r.tagSources.length)?' <span class="note">('+esc(r.tagSources.join(" + "))+")</span>":""):"";
  const markHtml=r=>(r.bothLists?' <span title="On both the season and last-5 lists">★</span>':"")+(r.heatingUp?' <span title="Heating up: last-5 pts/game above his season rate">↗</span>':"");
- const tonightHtml=r=>r.tonight?esc((r.tonight.ha==="H"?"vs ":"@ ")+r.tonight.opp)+(r.tonight.oppGA?' <span class="note">('+(r.tonight.oppSoft?"soft":"hard")+" def, GA #"+r.tonight.oppGA+")</span>":""):"—";
+ const tonightHtml=r=>r.tonight?esc((r.tonight.ha==="H"?"vs ":"@ ")+r.tonight.opp)+gtTeam(r.team)+(r.tonight.oppGA?' <span class="note">('+(r.tonight.oppSoft?"soft":"hard")+" def, GA #"+r.tonight.oppGA+")</span>":""):"—";
  const nameHtml=r=>(S.icePlSel.has(r.player)?'<span class="selMark">✓ </span>':"")+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+(r.pos?" · "+esc(r.pos):"")+")"+markHtml(r)+tagHtml(r)+iceCaution(r);
  const rowAttrs=r=>'class="selRow" tabindex="0" aria-selected="'+S.icePlSel.has(r.player)+'" data-ice-pl-sel="'+esc(r.player)+'"';
  const seasonTbl=tbl(["#","Player","GP","Pts","G","A","Pts/G","Tonight"],(pl.season||[]).map((r,i)=>"<tr "+rowAttrs(r)+">"+
@@ -4832,7 +4850,7 @@ function vIceLongShots(){const ice=DATA.ice;
  (rows.length?tbl(["Player","Game","Price","Share","L10","L5","SOG/gm","Opp GA","Opp goalie","Light","Note"],rows.map(x=>{const r=x.r,sel=S.iceLsSel.has(x.i);
   return '<tr class="selRow" tabindex="0" aria-selected="'+sel+'" data-ice-ls-sel="'+x.i+'">'+
   td("Player",(sel?'<span class="selMark">✓ </span>':"")+"<b>"+(r.fire?"🔥 ":"")+esc(r.player)+"</b> ("+esc(r.team)+" · "+esc(r.pos)+")"+iceVol(r)+iceFlag(r)+iceCaution(r))+
-  td("Game","<b>"+esc(r.g)+"</b>"+(r.inPlay?" <b>(in play)</b>":""))+
+  td("Game","<b>"+esc(r.g)+"</b>"+gt(r.g,r.startTime)+(r.inPlay?" <b>(in play)</b>":""))+
   td("Price","<b>+"+r.price+"</b> "+esc(r.book))+
   td("Share",(r.share*100).toFixed(0)+"%")+td("L10",r.l10)+td("L5",iceL5Goals(r))+td("SOG/gm",r.sog_g.toFixed(2))+
   td("Opp GA",iceOppGA(r))+td("Opp goalie",iceOppGoalie(r))+
@@ -4854,7 +4872,7 @@ function nbaPropRows(games,set,attr){
   .map(p=>{const text=nbaCopy(p);
    return "<tr "+copyAttrs(set,text,attr)+">"+
    td("Player",selMark(set,text)+"<b>"+esc(p.player)+"</b> ("+esc(p.team)+") · "+esc(p.tier))+
-   td("Game",esc(g.g))+td("Prop",p.market+" "+p.line)+
+   td("Game",esc(g.g)+gt(g.g))+td("Prop",p.market+" "+p.line)+
    td("Mean",p.mean.toFixed(1)+" (sd "+p.sd.toFixed(1)+")")+td("Fair P",p.fair.toFixed(3))+
    td("Light",pill(p.light))+td("Price-needed",esc(p.price.replace("-","−")))+
    td("Opp Def",esc(p.oppDef))+td("Note",esc(p.note))+"</tr>"})) }
@@ -4900,7 +4918,7 @@ function vNbaOverview(){const nba=DATA.nba;
  '<section class="panel"><h2>🎯 Soft-matchup rows</h2>'+
  '<p class="note">Opponent defense bottom-10 (annotation only — never changes fair_p, lights or 🔥).</p>'+
  tbl(["Player","Game","Prop","Light","Opp Def"],nba.soft.map(p=>"<tr>"+
-  td("Player","<b>"+esc(p.player)+"</b> ("+esc(p.team)+")")+td("Game",esc(p.g))+
+  td("Player","<b>"+esc(p.player)+"</b> ("+esc(p.team)+")")+td("Game",esc(p.g)+gt(p.g))+
   td("Prop",p.market+" "+p.line)+td("Light",pill(p.light))+td("Opp Def",esc(p.oppDef))+"</tr>").join(""))+"</section>"}
 function vNbaHC(){const nba=DATA.nba;
  const totals=nba.games.slice().sort((a,b)=>b.total-a.total);
@@ -4908,13 +4926,13 @@ function vNbaHC(){const nba=DATA.nba;
  const rows=leans.map(x=>{const text=nbaCopy(x.p);
   return "<tr "+copyAttrs(S.nbaSel,text,"data-nba-copy")+">"+
   td("Player",selMark(S.nbaSel,text)+"<b>"+esc(x.p.player)+"</b> ("+esc(x.p.team)+") · "+esc(x.p.tier))+
-  td("Game",esc(x.g.g)+" · total "+x.g.total)+td("Prop",x.p.market+" "+x.p.line)+
+  td("Game",esc(x.g.g)+gt(x.g.g)+" · total "+x.g.total)+td("Prop",x.p.market+" "+x.p.line)+
   td("Mean",x.p.mean.toFixed(1)+" (sd "+x.p.sd.toFixed(1)+")")+td("Fair P",x.p.fair.toFixed(3))+
   td("Light",pill(x.p.light))+td("Price-needed",esc(x.p.price.replace("-","−")))+
   td("Opp Def",esc(x.p.oppDef))+td("Note",esc(x.p.note))+"</tr>"});
  return '<section class="panel"><h2>🏀 High Conviction — biggest leans, highest totals</h2>'+
  '<p class="warn"><b>No GREEN and no 🔥 row in this scout</b> — every carded top prop is 🟡 YELLOW (lights: 🟢 ≥ 0.75, 🟡 ≥ 0.65). High Conviction here is the scout\'s biggest fair_p leans in its highest-total games; there is no football-style gate system behind it.</p>'+
- tbl(["Game","Model","Total","Pace"],totals.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>")+
+ tbl(["Game","Model","Total","Pace"],totals.map(g=>"<tr>"+td("Game","<b>"+esc(g.g)+"</b>"+gt(g.g))+
   td("Model",esc(g.model))+td("Total",g.total)+td("Pace",g.pace)+"</tr>").join(""))+
  '<p class="note">Tap a lean to select it for Gambly (copies at price-needed — reference line, not a book line).</p>'+
  gamblyBarHtml("copyGamblyNbaHC","gamblyNbaHCMsg",S.nbaSel.size)+
@@ -4923,7 +4941,7 @@ function vNbaLab(){const nba=DATA.nba;
  const rows=nba.lab.map(p=>{const text=nbaCopy(p);
   return "<tr "+copyAttrs(S.nbaLabSel,text,"data-nba-lab-copy")+">"+
   td("Player",selMark(S.nbaLabSel,text)+"🧪 <b>"+esc(p.player)+"</b> ("+esc(p.team)+")")+
-  td("Game",esc(p.g))+td("Streak",esc(p.streak))+td("Prop",p.market+" "+p.line)+
+  td("Game",esc(p.g)+gt(p.g))+td("Streak",esc(p.streak))+td("Prop",p.market+" "+p.line)+
   td("Fair P",p.fair.toFixed(3))+td("Light",pill(p.light))+
   td("Price-needed",esc(p.price.replace("-","−")))+td("Opp Def",esc(p.oppDef))+
   td("Note",esc(p.note))+"</tr>"});
@@ -4935,7 +4953,7 @@ function vNbaLab(){const nba=DATA.nba;
  '<section class="panel"><h2>🏀 Fantasy Lab — top 10 projected fantasy scores</h2>'+
  '<p class="note">Scoring: PTS 1.0, REB 1.2, AST 1.5, STL/BLK 3.0, TOV −1.0. A projected-score ranking, not a prop card.</p>'+
  tbl(["#","Player","Game","Proj. fantasy","Projection","Note"],nba.fantasy.map((f,i)=>"<tr>"+
-  td("#",i+1)+td("Player","<b>"+esc(f.player)+"</b> ("+esc(f.team)+")")+td("Game",esc(f.g))+
+  td("#",i+1)+td("Player","<b>"+esc(f.player)+"</b> ("+esc(f.team)+")")+td("Game",esc(f.g)+gt(f.g))+
   td("Fantasy","<b>"+f.score.toFixed(1)+"</b>")+td("Projection",esc(f.line))+td("Note",esc(f.note))+"</tr>").join(""))+"</section>"}
 function vNbaEmpty(kind){const nba=DATA.nba;const note=kind==="top10"?(nba.meta&&nba.meta.top10Note):(nba.meta&&nba.meta.lockNote);
  return '<section class="panel"><h2>'+(kind==="top10"?"🔟 Top 10":"🎉 Lock Party")+'</h2>'+
@@ -4947,7 +4965,7 @@ function vNbaTop10(){const nba=DATA.nba;const rows=nba.top10||[];
  const body=rows.map(r=>{const text=nbaCopy({player:r.player,line:r.line,market:r.stat,price:fmtP(r.price)});
   return "<tr "+copyAttrs(S.nbaT10Sel,text,"data-nba-t10-copy")+">"+
   td("#",r.rank)+td("Player",selMark(S.nbaT10Sel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.inPlay?" ⚠️ IN PLAY":""))+
-  td("Game",esc(r.game)+" · "+esc(r.tip||""))+td("Book play",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
+  td("Game",esc(r.game)+gt(r.game,r.startTime))+td("Book play",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
   td("Fair P",r.fair.toFixed(3)+" · "+esc(r.seasonHit||""))+td("Price-needed",fmtP(r.priceNeeded))+
   td("Why",esc(r.why||""))+"</tr>"}).join("");
  return '<section class="panel"><h2>🔟 Top 10 Highest Conviction — book-grounded</h2>'+
@@ -4961,7 +4979,7 @@ function vNbaLockParty(){const nba=DATA.nba;const lp=nba.lockParty;const legs=(l
   const edge=r.edge>=0.20?"clears the bar":r.edge>=0?"under the bar":"negative edge";
   return "<tr "+copyAttrs(S.nbaLockSel,text,"data-nba-lock-copy")+">"+
   td("#",i+1)+td("Player",selMark(S.nbaLockSel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.inPlay?" ⚠️ IN PLAY":""))+
-  td("Game",esc(r.game)+" · "+esc(r.tip||""))+td("Leg",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
+  td("Game",esc(r.game)+gt(r.game,r.startTime))+td("Leg",r.stat+" "+r.line+" @ "+fmtP(r.price)+" ("+(r.book==="hardrockbet"?"Hard Rock":"Pinnacle")+")")+
   td("L15 avg vs line",r.l15Avg.toFixed(2)+" vs "+r.line)+td("L15 hit rate",r.l15Hits+"/"+r.l15N)+
   td("Book-bar edge",(r.edge*100).toFixed(1)+"% — "+edge)+"</tr>"}).join("");
  return '<section class="panel"><h2>🎉 Lock Party — tonight (probability pass, NOT a value screen)</h2>'+
@@ -4973,7 +4991,7 @@ function vNbaValue(){const nba=DATA.nba;
  return '<section class="panel"><h2>💰 Value boards</h2>'+
  '<p class="note">Plus-money price-needed, fair_p ≥ 0.52 — higher lines, real chance. All 🔴 RED by the standard lights; price-needed only, never +EV. Tap a row to select it for Gambly.</p>'+
  gamblyBarHtml("copyGamblyNbaValue","gamblyNbaValueMsg",S.nbaValueSel.size)+
- nba.value.map(v=>"<h3>"+esc(v.g)+"</h3>"+
+ nba.value.map(v=>"<h3>"+esc(v.g)+gt(v.g)+"</h3>"+
   tbl(["Player","Prop","Fair P","Light","Price-needed","Opp Def"],v.rows.map(p=>{const text=nbaCopy(p);
    return "<tr "+copyAttrs(S.nbaValueSel,text,"data-nba-value-copy")+">"+
    td("Player",selMark(S.nbaValueSel,text)+esc(p.tier)+" <b>"+esc(p.player)+"</b> ("+esc(p.team)+")")+
@@ -4986,7 +5004,7 @@ function vNbaEdge(){const nba=DATA.nba;const rows=nba.edge||[];
   const also=[r.inTop10?"Top 10":"",r.inLockParty?"Lock Party":""].filter(Boolean).join(" + ");
   return "<tr "+copyAttrs(S.nbaEdgeSel,text,"data-nba-edge-copy")+">"+
   td("#",i+1)+td("Player",selMark(S.nbaEdgeSel,text)+"<b>"+esc(r.player)+"</b> ("+esc(r.team)+")"+(r.fire?" 🔥":""))+
-  td("Game",esc(r.game))+td("Prop",r.stat+" "+r.line)+td("Fair P",r.fair.toFixed(3))+
+  td("Game",esc(r.game)+gt(r.game,r.startTime))+td("Prop",r.stat+" "+r.line)+td("Fair P",r.fair.toFixed(3))+
   td("Price-needed",esc(r.price))+td("Season HR",esc(r.seasonHit||"—"))+
   td("Also in",also||"—")+
   td("Markers",esc(marks)+(r.floor&&r.floorNote?" — "+esc(r.floorNote):""))+"</tr>"}).join("");
@@ -5006,7 +5024,7 @@ function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],l
   td("Season",r.rate.toFixed(2)+" · GP "+r.gp)+
   td("L5",esc((r.l5||[]).join("/")))+
   td("Volume",(r.fg3a?r.fg3a.toFixed(1)+" 3PA/g · "+r.fg3pct.toFixed(1)+"%":"—")+(r.l5Fg3a?"<br>L5 "+r.l5Fg3a.toFixed(1)+" 3PA/g":""))+
-  td("Tonight",esc(r.tonight||r.game))+
+  td("Tonight",esc(r.tonight||r.game)+gt(r.game))+
   td("Light",pill(r.light||"RED")+'<br><span class="note">'+esc(r.lightWhy||"")+"</span>")+
   td("Alt-up ladder",ladderHtml(r))+"</tr>"};
  const head=["#","Player","3PM/g","Season","L5","Volume","Tonight","Light","Alt-up ladder (season hits · L5 · price-needed)"];
@@ -5016,7 +5034,7 @@ function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],l
   td("Prop",r.stat+" o"+r.mainLine+(r.oppDef?" "+esc(r.oppDef):""))+
   td("Form","L5 "+r.l5Avg+" vs season "+r.seasonAvg+"<br>"+esc((r.l5||[]).join("/")))+
   td("Rungs",r.rungs.map(x=>esc(x.label)+" o"+x.line+": "+x.hits+"/"+x.gp+" ("+Math.round(x.rate*100)+"%, L5 "+x.l5Hits+"/5) "+esc(x.priceNeeded)).join("<br>"))+
-  td("Game",esc(r.game||""))+"</tr>"}).join("");
+  td("Game",esc(r.game||"")+gt(r.game))+"</tr>"}).join("");
  const fb=ls.firstBasket||{games:[],meta:{}};
  const fbRows=(fb.games||[]).flatMap(g=>(g.teams||[]).flatMap(t=>(t.top2||[]).map(c=>{
   const text=c.player+" first basket scorer";
@@ -5055,7 +5073,7 @@ function vNbaLongShots(){const nba=DATA.nba;const ls=nba.longShots||{season:[],l
   td("#",i+1)+td("Player",selMark(S.nbaLsSel,text)+nameHtml(r))+
   td("L10 tally",tally)+td("Season / L10",r.rate.toFixed(2)+" / <b>"+Number(r.l10Rate).toFixed(2)+"</b>")+
   td("Volume",(r.fg3a?r.fg3a.toFixed(1)+" 3PA/g":"—")+(r.l5Fg3a?"<br>L5 "+r.l5Fg3a.toFixed(1):""))+
-  td("Tonight",esc(r.tonight||r.game))+
+  td("Tonight",esc(r.tonight||r.game)+gt(r.game))+
   td("Light",pill(r.light||"RED")+'<br><span class="note">'+esc(r.lightWhy||"")+"</span>")+
   td("Alt-up ladder",ladderHtml(r))+"</tr>"}).join("")):'<p class="warn"><b>Nobody is due tonight</b> — no season+L10 leader dipped last game off a hot baseline. Empty by design, never padded.</p>')+
  fbHtml+
@@ -5067,10 +5085,10 @@ function vNbaGates(){const nba=DATA.nba;
  return '<section class="panel"><h2>🔒 Availability gate</h2>'+
  '<p class="note">Gate run at scout time: ESPN data ok, rosters checked for 8/8 teams. Excluded players are footer-only — never carded.</p>'+
  tbl(["Player","Game","Status"],nba.outs.concat(nba.held).map(o=>"<tr>"+
-  td("Player","<b>"+esc(o.player)+"</b> ("+esc(o.team)+")")+td("Game",esc(o.g))+
+  td("Player","<b>"+esc(o.player)+"</b> ("+esc(o.team)+")")+td("Game",esc(o.g)+gt(o.g))+
   td("Status",esc(o.note))+"</tr>").join(""))+"</section>"+
  '<section class="panel"><h2>🚩 Status flags by game</h2><ul>'+
-  nba.games.map(g=>"<li><b>"+esc(g.g)+":</b> "+g.flags.map(esc).join("; ")+"</li>").join("")+"</ul></section>"+
+  nba.games.map(g=>"<li><b>"+esc(g.g)+"</b>"+gt(g.g)+": "+g.flags.map(esc).join("; ")+"</li>").join("")+"</ul></section>"+
  '<section class="panel"><h2>How the Hoops gates work</h2><ul>'+
   nba.limitations.map(l=>"<li>"+esc(l)+"</li>").join("")+"</ul></section>"}
 function vNbaNoGames(){const nba=DATA.nba;
@@ -5106,21 +5124,21 @@ function vSoccerHC(){const sc=DATA.soccer;
  gamblyBarHtml("copyGamblySoccerHC","gamblySoccerHCMsg",S.soccerHcSel.size)+
  '<div class="grid">'+sc.hc.map(x=>{const text=soccerHcCopy(x),sel=S.soccerHcSel.has(text);
   return '<div class="card selCard" role="button" tabindex="0" aria-pressed="'+sel+'" data-soccer-hc-copy="'+esc(text)+'"><b style="font-size:18px">'+
-  (sel?'<span class="selMark">✓ </span>':"")+esc(text)+"</b> "+tierPill(x.tier)+
+  (sel?'<span class="selMark">✓ </span>':"")+esc(text)+"</b>"+(x.game?'<span class="noteLine">'+esc(x.game)+gt(x.game)+"</span>":gtTeam(x.team))+" "+tierPill(x.tier)+
   '<p class=note>'+esc(x.note)+"</p></div>"}).join("")+"</div></section>"+
  '<section class="panel"><h2>High-conviction moneylines — likeliest winners</h2>'+
  tbl(["Tier","Read","Why"],sc.moneylines.map(x=>"<tr>"+td("Tier",tierPill(x.tier))+
-  td("Read","<b>"+esc(x.label)+"</b>")+td("Why",esc(x.note))+"</tr>").join(""))+"</section>"}
+  td("Read","<b>"+esc(x.label)+"</b>"+gt(x.game))+td("Why",esc(x.note))+"</tr>").join(""))+"</section>"}
 function vSoccerBtts(){const sc=DATA.soccer;
  const bttsRows=sc.btts.map(x=>{
-  if(/landed/i.test(x.note))return "<tr>"+td("Game","<b>"+esc(x.g)+"</b>")+td("Tier",tierPill(x.tier))+td("Note",esc(x.note))+"</tr>";
+  if(/landed/i.test(x.note))return "<tr>"+td("Game","<b>"+esc(x.g)+"</b>"+gt(x.g))+td("Tier",tierPill(x.tier))+td("Note",esc(x.note))+"</tr>";
   const text=x.g+" both teams to score "+(/LEAN NO/.test(x.note)?"No":"Yes");
   return "<tr "+copyAttrs(S.soccerBttsSel,text,"data-soccer-btts-copy")+">"+
-   td("Game",selMark(S.soccerBttsSel,text)+"<b>"+esc(x.g)+"</b>")+td("Tier",tierPill(x.tier))+
+   td("Game",selMark(S.soccerBttsSel,text)+"<b>"+esc(x.g)+"</b>"+gt(x.g))+td("Tier",tierPill(x.tier))+
    td("Note",esc(x.note))+"</tr>"});
  const totalRows=sc.totals.map(x=>{const text=x.g+" over 2.5 goals";
   return "<tr "+copyAttrs(S.soccerBttsSel,text,"data-soccer-btts-copy")+">"+
-   td("Game",selMark(S.soccerBttsSel,text)+"<b>"+esc(x.g)+"</b>")+td("Tier",tierPill(x.tier))+
+   td("Game",selMark(S.soccerBttsSel,text)+"<b>"+esc(x.g)+"</b>"+gt(x.g))+td("Tier",tierPill(x.tier))+
    td("Note",esc(x.note))+"</tr>"});
  return '<section class="panel"><h2>⚽ BTTS board</h2>'+
  '<p class="note">Analyst tiers only. Tap a row to select it for Gambly. The two early games already landed in play and are not selectable.</p>'+
@@ -5136,9 +5154,9 @@ function vSoccerScorers(){const sc=DATA.soccer;
  tbl(["Player","Team","Analyst est."],sc.scorers.map(p=>{const text=p.player+" anytime goalscorer";
   return "<tr "+copyAttrs(S.soccerScorerSel,text,"data-soccer-scorer-copy")+">"+
   td("Player",selMark(S.soccerScorerSel,text)+"<b>"+(p.fire?"🔥 ":"")+esc(p.player)+"</b>")+
-  td("Team",esc(p.team))+td("Est.",esc(p.est))+"</tr>"}).join(""))+"</section>"+
+  td("Team",esc(p.team)+gtTeam(p.team))+td("Est.",esc(p.est))+"</tr>"}).join(""))+"</section>"+
  '<section class="panel"><h2>Top assist candidates (analyst est.)</h2>'+
- tbl(["Player(s)","Read"],sc.assists.map(a=>"<tr>"+td("Player","<b>"+esc(a.label)+"</b>")+
+ tbl(["Player(s)","Read"],sc.assists.map(a=>"<tr>"+td("Player","<b>"+esc(a.label)+"</b>"+gtTeam((a.label.match(/\(([^)]+)\)/)||[])[1]))+
   td("Read",esc(a.note))+"</tr>").join(""))+"</section>"}
 function vSoccerGk(){const sc=DATA.soccer;
  return '<section class="panel"><h2>🧤 Goalkeeper saves</h2>'+
@@ -5147,7 +5165,7 @@ function vSoccerGk(){const sc=DATA.soccer;
  tbl(["Goalkeeper","Team","Game","Band","Read"],sc.gk.map(x=>{const text=x.player+" goalkeeper saves";
   return "<tr "+copyAttrs(S.soccerGkSel,text,"data-soccer-gk-copy")+">"+
   td("Goalkeeper",selMark(S.soccerGkSel,text)+"<b>"+(x.fire?"🔥 ":"")+esc(x.player)+"</b>")+
-  td("Team",esc(x.team))+td("Game",esc(x.g))+td("Band",tierPill(x.band))+
+  td("Team",esc(x.team))+td("Game",esc(x.g)+gt(x.g))+td("Band",tierPill(x.band))+
   td("Read",esc(x.note))+"</tr>"}).join(""))+"</section>"}
 function vSoccerGames(){const sc=DATA.soccer;
  return '<section class="panel"><h2>⚽ Per-game tables</h2><p class="note">'+esc(sc.meta.note)+'</p>'+
@@ -5172,7 +5190,7 @@ function collegeCardStatus(){const col=DATA.college;if(!col)return"";
 function collegeInfoStripHtml(){const col=DATA.college;let h="";
  const greens=[];
  ["cbb","cfb"].forEach(k=>col.sports[k].games.forEach(g=>(g.leans||[]).forEach(l=>{
-  if(l.light==="GREEN")greens.push(l.pick+" ("+g.away.abbr+" @ "+g.home.abbr+")")})));
+  if(l.light==="GREEN")greens.push(l.pick+" ("+g.away.abbr+" @ "+g.home.abbr+" · "+g.tip_et+")")})));
  if(greens.length)h+='<section aria-label="Green Edge leans"><h2>🟢 Green Edge leans</h2><div class="labChips">'+
   greens.map(x=>'<span class="labChip">🟢 '+esc(x)+"</span>").join("")+"</div></section>";
  const ups=[];
@@ -5184,7 +5202,7 @@ function collegeInfoStripHtml(){const col=DATA.college;let h="";
 function collegeLight(l){return l==="GREEN"?"🟢 GREEN":l==="YELLOW"?"🟡 YELLOW":"⚪ WATCH"}
 function collegeGameHtml(g){
  const upset=(g.angles||[]).some(a=>a.tag==="UPSET_ALERT");
- let h='<section class="panel"><h2>'+(upset?"🔺 ":"")+esc(g.away.name)+" at "+esc(g.home.name)+"</h2>";
+ let h='<section class="panel"><h2>'+(upset?"🔺 ":"")+esc(g.away.name)+" at "+esc(g.home.name)+" · "+esc(g.tip_et)+"</h2>";
  h+='<p class="note">'+esc(g.tip_et)+(g.venue?" · "+esc(g.venue):"")+
   (g.notes&&g.notes.length?" · "+esc(g.notes.join("; ")):"")+"</p>";
  h+="<p><b>Market ("+esc(g.book||"DraftKings")+"):</b> "+esc(g.favorite)+" -"+g.spread+
